@@ -1,26 +1,41 @@
 {
-  "updated": "12月9日 早上",
+  "updated": "12月9日 9点",
   "items": [
     {
-      "title": "苹果测试版大砍语音助手额度",
-      "source": "AI Tools Recap"
+      "title": "阿里千问四开源小模型可本地跑",
+      "category": "AI·新模型",
+      "source": "No Code MBA / Qwen",
+      "url": "https://www.nocode.mba/ai-release-tracker/releases/qwen4-35b-a3b",
+      "why": "开源多模态百万上下文，可在本机处理长文档且成本极低"
     },
     {
-      "title": "微软新模型能自主操作安卓机",
-      "source": "IT之家"
+      "title": "克劳德现可在苹果手表语音对话",
+      "category": "AI·克劳德技巧",
+      "source": "Claude 帮助中心",
+      "url": "https://support.claude.com/en/articles/18637277",
+      "why": "抬腕即可语音问克劳德，不掏手机也能用"
     },
     {
-      "title": "谷歌拟在双子座应用投放广告",
-      "source": "IT之家"
+      "title": "澳洲央行维持利率通胀明年仍高",
+      "category": "世界经济",
+      "source": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-08/reserve-bank-december-interest-rates-on-hold/107474602",
+      "why": "现金利率维持四点八五，下次议息在二月，房贷月供暂不再涨"
     },
     {
-      "title": "字节跳动掌门人兼任模型主管",
-      "source": "IT之家"
+      "title": "战锤行商浪人最终资料片已上线",
+      "category": "游戏·等距角色扮演",
+      "source": "Turn Based Lovers",
+      "url": "https://turnbasedlovers.com/news/december-2026s-biggest-turn-based-rpg-releases/",
+      "why": "经典战锤电脑角色扮演的第四部也是最后一部扩展"
     },
     {
-      "title": "科学家发现人体炎症关闭开关",
-      "source": "ScienceDaily"
+      "title": "美国心理学会支招工作狂找平衡",
+      "category": "研究·工作狂",
+      "source": "APA Monitor",
+      "url": "https://www.apa.org/monitor/2026/10/workaholics-balance",
+      "why": "综述工作狂成因与干预手段，可用于研究和教学"
     }
   ],
-  "text": "苹果测试版大砍语音助手额度\n微软新模型能自主操作安卓机\n谷歌拟在双子座应用投放广告\n字节跳动掌门人兼任模型主管\n科学家发现人体炎症关闭开关"
+  "text": "阿里千问四开源小模型可本地跑\n克劳德现可在苹果手表语音对话\n澳洲央行维持利率通胀明年仍高\n战锤行商浪人最终资料片已上线\n美国心理学会支招工作狂找平衡"
 }
