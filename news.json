@@ -1,41 +1,41 @@
 {
-  "updated": "12月9日 14点",
+  "updated": "12月9日 15点",
   "items": [
     {
-      "title": "莫利克教你按任务挑选最佳模型",
-      "category": "AI·大模型",
-      "source": "Ethan Mollick · One Useful Thing",
-      "url": "https://www.oneusefulthing.org/p/an-opinionated-guide-to-which-ai-b22",
-      "why": "沃顿教授的选型指南：写作、研究、编程各该用哪个模型，省去反复试错。"
-    },
-    {
-      "title": "克劳德连接器支持技能后台任务",
+      "title": "克劳德新版网页可分组整理对话",
       "category": "AI·克劳德技巧",
-      "source": "Claude 官方资源",
-      "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
-      "why": "连接器现可自带技能、在后台跑长任务并中途向你确认，适合搭自动化工作流。"
+      "source": "TestingCatalog",
+      "url": "https://www.testingcatalog.com/anthropic-rolling-out-a-new-look-for-claude-on-the-web/",
+      "why": "新版侧栏可把对话按工作、待读、点子等自建分组，项目入口上移，多线程研究更好找。"
     },
     {
-      "title": "澳洲消费信心连续十周低于七十",
+      "title": "莫利克谈组织智能鸿沟可做咨询",
+      "category": "AI·变现",
+      "source": "Ethan Mollick · One Useful Thing",
+      "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+      "why": "个人会用而组织不会用的落差，正是管理学者做高管培训和企业咨询的切入点。"
+    },
+    {
+      "title": "十一家银行四天内下调固定利率",
       "category": "世界经济",
-      "source": "ANZ-Roy Morgan（经 WiseVoter）",
-      "url": "https://wisevoter.com/world/au/2026/12/08/australian-consumer-confidence-falls-december-2026",
-      "why": "信心指数跌至六十七，家庭普遍悲观，消费疲软会减轻央行继续加息的压力，关乎房贷。"
+      "source": "Canstar",
+      "url": "https://www.canstar.com.au/news/house-prices-face-potential-292k-wipeout/",
+      "why": "固定利率开始回落，国民银行同时预测悉尼房价或跌近两成，影响房贷选择与投资房估值。"
     },
     {
-      "title": "足球经理二七实测三中卫胜率高",
-      "category": "游戏·足球经理",
-      "source": "Ingenuity Fantasy / metaFM",
-      "url": "https://ingenuityfantasy.com/feature-articles/fm27-best-tactics-tested/",
-      "why": "三十八万场模拟测试：前五战术全是持球三中卫、防守五后卫，可直接拿来做起点。"
+      "title": "流放之路二正式版周末免费上线",
+      "category": "游戏·角色扮演",
+      "source": "PC Gamer",
+      "url": "https://www.pcgamer.com/games/pc-game-release-dates-december-2026/",
+      "why": "俯视角动作角色扮演结束两年抢先体验，本月另有行商浪人和卡维斯奎德新资料片。"
     },
     {
-      "title": "夜猫子因病提前退休风险高七成",
-      "category": "健康·睡眠",
-      "source": "ScienceDaily",
-      "url": "https://sciencedaily.com/releases/2026/11/261128014308.htm",
-      "why": "芬兰十二年研究：晚睡型人群因健康提前退休风险明显更高，规律早睡有助健康到老。"
+      "title": "大连英博逆转夺冠中超观众大增",
+      "category": "中国足球",
+      "source": "China Daily HK",
+      "url": "https://www.chinadailyhk.com/article/643411",
+      "why": "中超场均近三万人、同比增一成五，明年试行支出上限，联赛走向更健康。"
     }
   ],
-  "text": "莫利克教你按任务挑选最佳模型\n克劳德连接器支持技能后台任务\n澳洲消费信心连续十周低于七十\n足球经理二七实测三中卫胜率高\n夜猫子因病提前退休风险高七成"
+  "text": "克劳德新版网页可分组整理对话\n莫利克谈组织智能鸿沟可做咨询\n十一家银行四天内下调固定利率\n流放之路二正式版周末免费上线\n大连英博逆转夺冠中超观众大增"
 }

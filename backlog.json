@@ -1,11 +1,5 @@
 [
   {
-    "title": "Ethan Mollick：组织层面的AI鸿沟",
-    "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
-    "category": "AI·变现/工作",
-    "note": "可作为高管培训与咨询素材"
-  },
-  {
     "title": "克劳德项目功能测试版：协调多线程并行工作",
     "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
     "category": "AI·克劳德技巧",
@@ -58,5 +52,11 @@
     "url": "https://www.greenmangaming.com/blog/best-football-manager-27-tactics-for-beginners/",
     "category": "游戏·足球经理",
     "note": "入门战术"
+  },
+  {
+    "title": "JustAnswer：专业人士利用碎片时间付费答疑",
+    "url": "https://www.consumeraffairs.com/news/the-anti-hustle-hustle-is-booming-and-its-built-on-what-you-already-know-031926.html",
+    "category": "AI·变现/工作",
+    "note": "专业知识变现案例，非AI专题，可配合AI答疑服务思路使用"
   }
 ]
