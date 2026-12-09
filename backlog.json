@@ -36,22 +36,10 @@
     "note": "同文另有验证技巧（浏览器扩展、/simplify）与每次纠错后更新 CLAUDE.md，可分天使用（注意避开七天内重复网址）"
   },
   {
-    "title": "FM27 战术效能新机制应对指南",
-    "url": "https://ingenuityfantasy.com/feature-articles/how-to-deal-with-the-new-tactical-effectiveness-in-fm27/",
-    "category": "游戏·足球经理",
-    "note": "FM27 新战术效能系统详解"
-  },
-  {
     "title": "FM27 新手战术指南",
     "url": "https://www.greenmangaming.com/blog/best-football-manager-27-tactics-for-beginners/",
     "category": "游戏·足球经理",
     "note": "入门战术"
-  },
-  {
-    "title": "JustAnswer：专业人士利用碎片时间付费答疑",
-    "url": "https://www.consumeraffairs.com/news/the-anti-hustle-hustle-is-booming-and-its-built-on-what-you-already-know-031926.html",
-    "category": "AI·变现/工作",
-    "note": "专业知识变现案例，非AI专题，可配合AI答疑服务思路使用"
   },
   {
     "title": "过度运动或让大脑难以入睡放松",
@@ -88,5 +76,11 @@
     "url": "https://turnbasedlovers.com/lists/top-10-upcoming-isometric-turn-based-rpgs-to-watch-in-2027/",
     "category": "游戏·角色扮演",
     "note": "可拆分逐日介绍"
+  },
+  {
+    "title": "Esoteric Ebb 讽刺牧师题材CRPG公布发售窗口",
+    "url": "https://turnbasedlovers.com/news/esoteric-ebbs-satirical-cleric-crpg-finally-gets-a-launch-window-alongside-new-trailer/",
+    "category": "游戏·角色扮演",
+    "note": "等距叙事CRPG新消息"
   }
 ]

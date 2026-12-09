@@ -1,41 +1,41 @@
 {
-  "updated": "12月9日 17点",
+  "updated": "12月9日 18点",
   "items": [
     {
-      "title": "千问四开源仅激活三十亿参数笔记本可跑",
-      "category": "AI·大模型",
-      "source": "Writingmate",
-      "url": "https://writingmate.ai/blog/ai-news-week-of-2026-12-08",
-      "why": "阿里开源千问四小模型，百万上下文、本地可跑，适合低成本自动化"
+      "title": "克劳德编程设禁止规则防误删数据库文件",
+      "category": "AI·克劳德技巧",
+      "source": "DEV Community",
+      "url": "https://dev.to/oikon/24-claude-code-tips-claudecodeadventcalendar-52b5",
+      "why": "在设置中加入禁止规则，拦截删除文件和清空数据表等危险命令，自动化更安心"
     },
     {
-      "title": "教授靠智能素养通讯开付费课接咨询演讲",
+      "title": "专家用碎片时间在问答平台付费答疑增收",
       "category": "AI·变现",
-      "source": "Learn Grow Monetize",
-      "url": "https://learngrowmonetize.substack.com/p/sam-illingworth-from-slow-ai-building",
-      "why": "一位教授从免费通讯起步，发展出付费课程、咨询与演讲的组合收入"
+      "source": "ConsumerAffairs",
+      "url": "https://www.consumeraffairs.com/news/the-anti-hustle-hustle-is-booming-and-its-built-on-what-you-already-know-031926.html",
+      "why": "专业人士按次付费解答问题，是低门槛的知识变现副业"
     },
     {
-      "title": "美国十年期国债破五厘全球房贷成本承压",
+      "title": "澳洲央行利率稳四点八五市场押明年降息",
       "category": "经济",
-      "source": "Saxo",
-      "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--09-december-2026-09122026",
-      "why": "美债收益率走高且美联储料再加息，抬升全球融资成本并压制澳元"
+      "source": "FXStreet",
+      "url": "https://www.fxstreet.com/news/rba-expected-to-hold-interest-rates-at-485-amid-persistent-inflation-slower-growth-202612072330",
+      "why": "澳洲央行维持利率，市场预计明年约降息半厘，直接关系房贷还款"
     },
     {
-      "title": "路途守望者作者推开放世界文字角色扮演",
-      "category": "游戏·角色扮演",
-      "source": "PC Gamer",
-      "url": "https://www.pcgamer.com/games/rpg/the-creator-of-roadwarden-is-back-with-an-open-world-text-rpg-roadless/",
-      "why": "口碑文字角色扮演游戏作者的新作，适合碎片时间"
+      "title": "足球经理二七新增战术效能机制应对攻略",
+      "category": "游戏·足球经理",
+      "source": "Ingenuity Fantasy",
+      "url": "https://ingenuityfantasy.com/feature-articles/how-to-deal-with-the-new-tactical-effectiveness-in-fm27/",
+      "why": "解读二七版新增的战术效能机制及应对思路"
     },
     {
-      "title": "同事工作狂若图私利会引发同僚背后诋毁",
-      "category": "研究·工作狂",
-      "source": "PsyPost",
-      "url": "https://www.psypost.org/the-social-fallout-of-working-alongside-an-office-workaholic/",
-      "why": "新研究揭示工作狂同事动机如何影响团队行为"
+      "title": "普切出任国青主帅剑指洛杉矶奥运预选赛",
+      "category": "中国足球",
+      "source": "光明网",
+      "url": "https://m.gmw.cn/2026-12/06/content_1304592375.htm",
+      "why": "带队获亚运铜牌的西班牙教练执掌二十一岁以下国家队备战奥运"
     }
   ],
-  "text": "千问四开源仅激活三十亿参数笔记本可跑\n教授靠智能素养通讯开付费课接咨询演讲\n美国十年期国债破五厘全球房贷成本承压\n路途守望者作者推开放世界文字角色扮演\n同事工作狂若图私利会引发同僚背后诋毁"
+  "text": "克劳德编程设禁止规则防误删数据库文件\n专家用碎片时间在问答平台付费答疑增收\n澳洲央行利率稳四点八五市场押明年降息\n足球经理二七新增战术效能机制应对攻略\n普切出任国青主帅剑指洛杉矶奥运预选赛"
 }
