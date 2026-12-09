@@ -1,11 +1,5 @@
 [
   {
-    "title": "克劳德项目功能测试版：协调多线程并行工作",
-    "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
-    "category": "AI·克劳德技巧",
-    "note": "团队版和企业版"
-  },
-  {
     "title": "FM26 The Hare 4-2-3-1 战术",
     "url": "https://www.fmscout.com/a-the-hare-4231-fm26-tactic.html",
     "category": "游戏·足球经理",
@@ -70,5 +64,23 @@
     "url": "https://sciencedaily.com/releases/2026/11/261116014842.htm",
     "category": "健康·睡眠",
     "note": "ScienceDaily 2026-11-16：非药物改善睡眠的新技术"
+  },
+  {
+    "title": "拉瑞安神界：战斗设计重返元素互动",
+    "url": "https://www.pcgamer.com/games/rpg/larian-design-lead-on-divinity-combat-the-big-thing-that-is-coming-back-is-the-elemental-interactions/",
+    "category": "游戏·角色扮演",
+    "note": "神界系列专题第二篇"
+  },
+  {
+    "title": "拉瑞安神界：世界会随选择大幅改变",
+    "url": "https://www.pcgamer.com/games/rpg/larian-says-divinity-will-go-hard-on-world-changes-and-it-sounds-to-me-like-what-if-you-could-see-bg3s-shadow-cursed-lands-after-you-uncurse-them/",
+    "category": "游戏·角色扮演",
+    "note": "神界系列专题第三篇"
+  },
+  {
+    "title": "Roadwarden 作者新作开放世界文字角色扮演 Roadless",
+    "url": "https://www.pcgamer.com/games/rpg/the-creator-of-roadwarden-is-back-with-an-open-world-text-rpg-roadless/",
+    "category": "游戏·角色扮演",
+    "note": "独立叙事RPG"
   }
 ]

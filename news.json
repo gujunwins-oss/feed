@@ -1,41 +1,41 @@
 {
-  "updated": "12月9日 16点",
+  "updated": "12月9日 17点",
   "items": [
     {
-      "title": "智谱五点四百万上下文价格低廉",
-      "category": "AI·新模型",
-      "source": "Opper AI 模型发布追踪",
-      "url": "https://opper.ai/model-releases",
-      "why": "智谱十二月二日发布五点四版，百万上下文、输出价约为顶级模型零头，适合长文献批量处理。"
-    },
-    {
-      "title": "克劳德答错时改原提示别再纠正",
+      "title": "克劳德项目测试版可协调多线程",
       "category": "AI·克劳德技巧",
-      "source": "Ruben Hassid",
-      "url": "https://ruben.substack.com/p/1800-hours-of-claude",
-      "why": "回到上一条提示编辑重发，错误答案不留在上下文里，比追问纠错更省额度、结果更准。"
+      "source": "Claude",
+      "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+      "why": "项目测试版能把多条并行任务放在一处协调，适合同时推进论文和课程材料"
     },
     {
-      "title": "胡塞袭沙特气厂布伦特油破九十",
+      "title": "管理专家兼职训模型时薪达百五",
+      "category": "AI·变现",
+      "source": "Sabrina Ramonov",
+      "url": "https://www.sabrina.dev/p/8-income-streams-you-can-build-while-employed",
+      "why": "管理与项目类专家为模型训练平台兼职，时薪约九十至一百五十美元"
+    },
+    {
+      "title": "两大银行预测澳洲央行二月加息",
       "category": "世界经济",
-      "source": "Reuters via Investing.com",
-      "url": "https://za.investing.com/news/economy-news/asian-shares-extend-slump-as-ai-jitters-weigh-oil-aussie-dollar-fall-4615837",
-      "why": "油价回升叠加美联储料再加息，美元走强澳元承压，澳洲通胀与房贷利率下行空间更小。"
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/australia/currency/news/510113",
+      "why": "联邦银行与国民银行预计央行最早二月加息，直接影响房贷还款"
     },
     {
-      "title": "等距动作沃尔森二明年抢先体验",
+      "title": "拉瑞安称神界抉择远超博德之门",
       "category": "游戏·角色扮演",
-      "source": "WorthPlaying",
-      "url": "https://worthplaying.com/article/2026/12/7/news/151596-wolcen-ii-details-2027-roadmap-ahead-of-q2-2027-steam-early-access-launch/",
-      "why": "暗黑风等距动作角色扮演公布路线图，无固定职业，明年二季度登陆蒸汽平台抢先体验。"
+      "source": "PC Gamer",
+      "url": "https://www.pcgamer.com/games/rpg/divinitys-choices-make-bg3-look-like-it-was-a-linear-game-says-larian-boss-swen-vincke/",
+      "why": "拉瑞安新作神界的选择分支更多，是等距角色扮演迷最值得期待的作品"
     },
     {
-      "title": "长期服用褪黑素心衰风险高九成",
-      "category": "健康·睡眠",
-      "source": "ScienceDaily",
-      "url": "https://sciencedaily.com/releases/2026/12/261203012508.htm",
-      "why": "常用助眠补充剂长期服用与心衰风险上升相关，靠作息和放松改善睡眠更稳妥。"
+      "title": "三体动画短篇集十二月廿三上线",
+      "category": "动漫",
+      "source": "IT之家",
+      "url": "https://tech.ifeng.com/c/8yHSv9gvJtl",
+      "why": "哔哩哔哩三体衍生动画短篇集十二月二十三日首播，六个独立故事"
     }
   ],
-  "text": "智谱五点四百万上下文价格低廉\n克劳德答错时改原提示别再纠正\n胡塞袭沙特气厂布伦特油破九十\n等距动作沃尔森二明年抢先体验\n长期服用褪黑素心衰风险高九成"
+  "text": "克劳德项目测试版可协调多线程\n管理专家兼职训模型时薪达百五\n两大银行预测澳洲央行二月加息\n拉瑞安称神界抉择远超博德之门\n三体动画短篇集十二月廿三上线"
 }
