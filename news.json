@@ -1,41 +1,41 @@
 {
-  "updated": "12月9日 11点",
+  "updated": "12月9日 12点",
   "items": [
     {
-      "title": "稀宇四代多模态模型百万长文本",
-      "category": "AI·新模型",
-      "source": "MiniMax / nocode.mba 模型发布追踪",
-      "url": "https://www.nocode.mba/ai-release-tracker/releases/minimax-m4",
-      "why": "国产多模态大模型支持百万上下文，适合整本书或大批文献一次读入"
+      "title": "双子座四实时语音能边聊边思考",
+      "category": "AI·最新模型",
+      "source": "No Code MBA 模型发布追踪",
+      "url": "https://www.nocode.mba/ai-release-tracker/2026/12",
+      "why": "谷歌新实时语音模型支持深度思考与自定义声音，可用于口语化的教学和会议辅助。"
     },
     {
-      "title": "克劳德编程先进规划模式再动手",
-      "category": "AI·克劳德技巧",
-      "source": "Claude 帮助中心：Claude Code 高手技巧",
-      "url": "https://support.claude.com/en/articles/14554000-claude-code-power-user-tips",
-      "why": "按切换键加制表键进入规划模式，先定方案再自动改，跑偏就回到规划重来"
+      "title": "高管智能课程市场将增至三百亿",
+      "category": "AI·变现",
+      "source": "AI Weekly（据彭博）",
+      "url": "https://aiweekly.co/alerts/elite-schools-cash-in-on-ai-executive-courses",
+      "why": "名校五天高管AI课程每人一万二美元以上，商学院教授做AI高管培训有真实市场。"
     },
     {
-      "title": "美联储料加息澳元跌至年内低点",
+      "title": "全球十七家央行加息潮推高房贷",
       "category": "世界经济",
-      "source": "FinScans / 智通财经",
-      "url": "https://finscans.com/news/2026/12/08/audusd-trades-near-06560-as-rba-holds-rates-at-485-amid-fed",
-      "why": "美联储加息而澳洲央行按兵不动，澳元承压，市场押注明年中澳洲降息，关乎房贷走向"
+      "source": "OilPrice.com",
+      "url": "https://oilprice.com/energy/oil-prices/global-central-banks-hike-interest-rates-amid-high-energy-prices.html",
+      "why": "能源价格推动全球加息潮，美联储十二月几乎必加息，澳洲房贷利率压力难以很快缓解。"
     },
     {
-      "title": "等距魂系新作记忆苏醒二月发售",
+      "title": "猫头鹰十周年坚守经典角色扮演",
       "category": "游戏·等距角色扮演",
-      "source": "Final Weapon",
-      "url": "https://finalweapon.net/2026/12/01/isometric-soulslike-rpg-memoria-wake-releases-in-february-2027/",
-      "why": "等距视角动作角色扮演新作，Steam 已有试玩可先体验"
+      "source": "GamesRadar+",
+      "url": "https://www.gamesradar.com/games/rpg/pathfinder-and-warhammer-40k-rpg-developer-owlcat-games-on-speedrunning-its-first-10-years-and-what-comes-next-we-wont-be-quitting-the-crpg-genre/",
+      "why": "开拓者与战锤四万开发商深度访谈，透露暗黑异端等后续经典角色扮演计划。"
     },
     {
-      "title": "中超明年设工资帽青训投一成五",
-      "category": "中国足球",
-      "source": "China Daily HK",
-      "url": "https://www.chinadailyhk.com/article/643743",
-      "why": "大连英博夺冠后联赛推出支出上限、工资帽和青训投入不低于一成五的新规"
+      "title": "一次正念练习可护心理健康四天",
+      "category": "健康·正念",
+      "source": "PsyPost（Mindfulness期刊）",
+      "url": "https://www.psypost.org/how-a-single-mindful-moment-improves-mental-health-for-days/",
+      "why": "研究发现某天的正念可减少次日的反刍和思维干扰，心理健康改善可持续约四天。"
     }
   ],
-  "text": "稀宇四代多模态模型百万长文本\n克劳德编程先进规划模式再动手\n美联储料加息澳元跌至年内低点\n等距魂系新作记忆苏醒二月发售\n中超明年设工资帽青训投一成五"
+  "text": "双子座四实时语音能边聊边思考\n高管智能课程市场将增至三百亿\n全球十七家央行加息潮推高房贷\n猫头鹰十周年坚守经典角色扮演\n一次正念练习可护心理健康四天"
 }
