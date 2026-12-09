@@ -1,41 +1,41 @@
 {
-  "updated": "12月9日 19点",
+  "updated": "12月9日 20点",
   "items": [
     {
-      "title": "克劳德技巧把成功流程写成技能一键复用",
+      "title": "传克劳德新版上下文将翻倍至两百万词元",
+      "category": "AI·新模型",
+      "source": "AIbase",
+      "url": "https://news.aibase.com/zh/news/785639333554463544",
+      "why": "年末各家新模型将密集上新，提前了解可选最强工具"
+    },
+    {
+      "title": "克劳德编程一句话批量转录访谈录音成稿",
       "category": "AI·克劳德技巧",
-      "source": "AI Fire",
-      "url": "https://www.aifire.co/p/10-claude-tips-to-make-everyday-work-easier-than-expected",
-      "why": "把已跑通的工作流程整理成可复用技能，备课写信等重复任务一键完成"
+      "source": "ykdojo/claude-code-tips",
+      "url": "https://github.com/ykdojo/claude-code-tips",
+      "why": "不写代码也能让克劳德批量处理访谈和数据，节省研究时间"
     },
     {
-      "title": "专家办智能产品训练营百期成七位数副业",
-      "category": "AI·变现",
-      "source": "Marily Nika Substack",
-      "url": "https://marily.substack.com/p/how-i-grew-my-ai-pm-bootcamp-and",
-      "why": "从三小时工作坊起步做到百期课程和二十五场企业培训，可借鉴做高管教育"
-    },
-    {
-      "title": "美国再制裁伊朗油运网布伦特稳九十美元",
+      "title": "澳洲央行行长称若衰退能降通胀不算失败",
       "category": "经济",
-      "source": "HDFC SKY",
-      "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-9-2026-brent-declines-0-3percent-to-90-5-wti-at-82-as-us-inventory-build-weighs-on-sentiment",
-      "why": "油价高位影响通胀与各国央行利率走向，进而影响房贷"
+      "source": "Grafa",
+      "url": "https://grafa.com/en/news/australia/rba-governor-bullock-warns-of-recession-risk-as-rates-hold-at-4-85",
+      "why": "央行维持高利率且市场押明年降息，直接影响房贷还款"
     },
     {
-      "title": "拉瑞安新作神界战斗将回归元素互动玩法",
+      "title": "开拓者开发商十周年称绝不放弃等距游戏",
       "category": "游戏·角色扮演",
-      "source": "PC Gamer",
-      "url": "https://www.pcgamer.com/games/rpg/larian-design-lead-on-divinity-combat-the-big-thing-that-is-coming-back-is-the-elemental-interactions/",
-      "why": "神界系列专题第二篇：设计负责人谈回合制战斗的元素互动"
+      "source": "GamesRadar",
+      "url": "https://www.gamesradar.com/games/rpg/pathfinder-and-warhammer-40k-rpg-developer-owlcat-games-on-speedrunning-its-first-10-years-and-what-comes-next-we-wont-be-quitting-the-crpg-genre/",
+      "why": "等距角色扮演主力厂商承诺继续做该类型，新作在制作中"
     },
     {
-      "title": "研究发现规律作息者疼痛更少抑郁也更轻",
-      "category": "健康·睡眠",
-      "source": "ScienceDaily",
-      "url": "https://sciencedaily.com/releases/2026/11/261113231624.htm",
-      "why": "固定作息时间是改善情绪与身体感受的简单习惯"
+      "title": "体育总局定调中超明年要冲亚洲一流联赛",
+      "category": "中国足球",
+      "source": "光明网",
+      "url": "https://m.gmw.cn/2026-12/06/content_1304592295.htm",
+      "why": "中超明年改革方向定调，关注联赛质量与净比赛时间"
     }
   ],
-  "text": "克劳德技巧把成功流程写成技能一键复用\n专家办智能产品训练营百期成七位数副业\n美国再制裁伊朗油运网布伦特稳九十美元\n拉瑞安新作神界战斗将回归元素互动玩法\n研究发现规律作息者疼痛更少抑郁也更轻"
+  "text": "传克劳德新版上下文将翻倍至两百万词元\n克劳德编程一句话批量转录访谈录音成稿\n澳洲央行行长称若衰退能降通胀不算失败\n开拓者开发商十周年称绝不放弃等距游戏\n体育总局定调中超明年要冲亚洲一流联赛"
 }

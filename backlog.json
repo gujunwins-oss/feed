@@ -72,15 +72,15 @@
     "note": "等距叙事CRPG新消息"
   },
   {
-    "title": "Owlcat 十周年：不会离开CRPG，暗黑异端在制作中",
-    "url": "https://www.gamesradar.com/games/rpg/pathfinder-and-warhammer-40k-rpg-developer-owlcat-games-on-speedrunning-its-first-10-years-and-what-comes-next-we-wont-be-quitting-the-crpg-genre/",
-    "category": "游戏·角色扮演",
-    "note": "GamesRadar 2026-08 专访"
-  },
-  {
     "title": "等距CRPG将是角色扮演的未来",
     "url": "https://www.gamesradar.com/games/rpg/the-future-of-rpgs-is-isometric/",
     "category": "游戏·角色扮演",
     "note": "GamesRadar 2026-03 评论：博德之门三与极乐迪斯科之后的等距复兴"
+  },
+  {
+    "title": "Claude Code 技巧合集：遇重复任务让克劳德写成技能或脚本（第41条）",
+    "url": "https://cdn.jsdelivr.net/gh/ykdojo/claude-code-tips@main/README.md",
+    "category": "AI·克劳德技巧",
+    "note": "同一合集，可分多日逐条提供：第25条文献研究并逐条核实、第8条交接文档"
   }
 ]
