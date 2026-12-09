@@ -18,12 +18,6 @@
     "note": "FM Scout 战术系列第三篇"
   },
   {
-    "title": "Caves of Qud 首个扩展 Diaspora 抢先体验",
-    "url": "https://turnbasedlovers.com/news/december-2026s-biggest-turn-based-rpg-releases/",
-    "category": "游戏·角色扮演",
-    "note": "12月9日上线，同文含战争传说新扩展"
-  },
-  {
     "title": "Claude Code 高手技巧：用 /permissions 通配规则预先放行安全命令",
     "url": "https://support.claude.com/en/articles/14554000-claude-code-power-user-tips",
     "category": "AI·克劳德技巧",
@@ -54,24 +48,6 @@
     "note": "神界系列专题第三篇"
   },
   {
-    "title": "APA：工作狂如何找回平衡",
-    "url": "https://www.apa.org/monitor/2026/10/workaholics-balance",
-    "category": "研究·工作狂",
-    "note": "APA Monitor 2026年10月专题"
-  },
-  {
-    "title": "Esoteric Ebb 讽刺牧师题材CRPG公布发售窗口",
-    "url": "https://turnbasedlovers.com/news/esoteric-ebbs-satirical-cleric-crpg-finally-gets-a-launch-window-alongside-new-trailer/",
-    "category": "游戏·角色扮演",
-    "note": "等距叙事CRPG新消息"
-  },
-  {
-    "title": "等距CRPG将是角色扮演的未来",
-    "url": "https://www.gamesradar.com/games/rpg/the-future-of-rpgs-is-isometric/",
-    "category": "游戏·角色扮演",
-    "note": "GamesRadar 2026-03 评论：博德之门三与极乐迪斯科之后的等距复兴"
-  },
-  {
     "title": "Claude Code 技巧合集：遇重复任务让克劳德写成技能或脚本（第41条）",
     "url": "https://cdn.jsdelivr.net/gh/ykdojo/claude-code-tips@main/README.md",
     "category": "AI·克劳德技巧",
@@ -82,5 +58,17 @@
     "url": "https://mercor.com/resources/experts/best-ai-side-hustles/",
     "category": "AI·变现",
     "note": "费率未注明来源，宜谨慎引用"
+  },
+  {
+    "title": "Claude Code 与 Cowork 学术研究指南：每篇论文一个项目、/schedule 每周文献摘要",
+    "url": "https://cornwl.github.io/files/claude-academic-guide.html",
+    "category": "AI·克劳德技巧",
+    "note": "2026年4月更新；定时任务描述要写到无需追问即可执行"
+  },
+  {
+    "title": "同文另一技巧：用 Gmail 连接器每周汇总谷歌学术提醒并按主题分组",
+    "url": "https://groundwater.usu.edu/blog/2026/Academic-Usecase-with-Claude/",
+    "category": "AI·克劳德技巧",
+    "note": "与12月10日所用同一网址，七天后再用"
   }
 ]

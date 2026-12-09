@@ -1,41 +1,41 @@
 {
-  "updated": "12月9日 21点",
+  "updated": "12月10日 7点",
   "items": [
     {
-      "title": "科希尔开源转录二代纳米版手机可离线跑",
+      "title": "克勞德連佐特羅文獻庫總結杜絕虛構引用",
+      "category": "AI·克劳德技巧",
+      "source": "Utah State University 研究组博客",
+      "url": "https://groundwater.usu.edu/blog/2026/Academic-Usecase-with-Claude/",
+      "why": "用佐特罗连接器让克劳德只在自己的文献库里检索和写笔记，避免引用不存在的论文"
+    },
+    {
+      "title": "美塔新模型強化編程智能體取消長文加價",
       "category": "AI·新模型",
-      "source": "Cohere / TechCrunch",
-      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
-      "why": "开源语音转写模型，错词率约百分之四点四，可本地转录访谈和课堂录音"
+      "source": "Meta / NoCode MBA 模型追踪",
+      "url": "https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1",
+      "why": "Muse Ember 1.1 改进多步工具调用和长文本处理，并降低词元价格、取消长上下文溢价"
     },
     {
-      "title": "播客拆解智能咨询副业按项目收两千美元",
-      "category": "AI·变现",
-      "source": "Surviving AI 播客",
-      "url": "https://survivingai.buzzsprout.com/2567506/episodes/18927024-side-income-vs-ai-job-loss-how-a-2-000-month-side-business-covers-57-of-expenses",
-      "why": "讲清智能咨询副业的定价、工具和起步清单，专家咨询时薪一百五至三百美元"
-    },
-    {
-      "title": "美联储明晨议息加息概率九成五澳元承压",
+      "title": "美聯儲加息至四釐二五預告明年再加兩次",
       "category": "经济",
-      "source": "FinScans / FXStreet",
-      "url": "https://finscans.com/news/2026/12/09/audusd-holds-at-06580-as-china-inflation-data-meets",
-      "why": "美联储加息压低澳元、推高进口通胀，影响澳洲央行明年降息时点"
+      "source": "StockTitan / StockAnalysis",
+      "url": "https://www.stocktitan.net/articles/fed-rate-decision-december-9-2026",
+      "why": "美联储十二比零加息至百分之四至四点二五，美元走强压澳元、推高进口通胀，增加澳洲央行加息压力和房贷成本"
     },
     {
-      "title": "盘点明年十款值得期待的等距回合制新作",
+      "title": "中世紀傭兵團角色扮演僱傭之刃搶先體驗",
       "category": "游戏·角色扮演",
       "source": "Turn Based Lovers",
-      "url": "https://turnbasedlovers.com/lists/top-10-upcoming-isometric-turn-based-rpgs-to-watch-in-2027/",
-      "why": "提前规划明年值得玩的等距回合制角色扮演游戏"
+      "url": "https://turnbasedlovers.com/news/new-turn-based-rpgs-to-play-december-05-2026/",
+      "why": "电脑独占的佣兵团经营回合制角色扮演，六角格程序生成地图，酒馆还能玩骰子扑克"
     },
     {
-      "title": "法国试验每天冥想二十分钟四周抑郁减轻",
-      "category": "健康·冥想",
-      "source": "PsyPost / Mindfulness",
-      "url": "https://www.psypost.org/two-styles-of-meditation-eased-depressive-symptoms-in-a-four-week-trial-possibly-through-different-routes/",
-      "why": "专注式和自我探询式冥想每天二十分钟，四周都能减轻抑郁情绪"
+      "title": "申花絕殺柴楨成首支亞冠二級出線中超隊",
+      "category": "中国足球·申花",
+      "source": "新浪体育",
+      "url": "https://sports.sina.cn/china/2026-12-04/detail-inkaxtcn9904960.d.html",
+      "why": "替补韩嘉文第八十三分钟破门，申花一比零取胜以小组第二晋级淘汰赛"
     }
   ],
-  "text": "科希尔开源转录二代纳米版手机可离线跑\n播客拆解智能咨询副业按项目收两千美元\n美联储明晨议息加息概率九成五澳元承压\n盘点明年十款值得期待的等距回合制新作\n法国试验每天冥想二十分钟四周抑郁减轻"
+  "text": "克勞德連佐特羅文獻庫總結杜絕虛構引用\n美塔新模型強化編程智能體取消長文加價\n美聯儲加息至四釐二五預告明年再加兩次\n中世紀傭兵團角色扮演僱傭之刃搶先體驗\n申花絕殺柴楨成首支亞冠二級出線中超隊"
 }
