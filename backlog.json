@@ -24,12 +24,6 @@
     "note": "自动化工作流"
   },
   {
-    "title": "把工件安装成桌面应用",
-    "url": "https://claude.com/resources/articles/install-as-app",
-    "category": "AI·克劳德技巧",
-    "note": "Mac 和 Windows 测试版"
-  },
-  {
     "title": "FM26 The Hare 4-2-3-1 战术",
     "url": "https://www.fmscout.com/a-the-hare-4231-fm26-tactic.html",
     "category": "游戏·足球经理",
@@ -70,17 +64,5 @@
     "url": "https://support.claude.com/en/articles/14554000-claude-code-power-user-tips",
     "category": "AI·克劳德技巧",
     "note": "同文另有验证技巧（浏览器扩展、/simplify）与每次纠错后更新 CLAUDE.md，可分天使用（注意避开七天内重复网址）"
-  },
-  {
-    "title": "GamesRadar：角色扮演的未来是等距视角",
-    "url": "https://www.gamesradar.com/games/rpg/the-future-of-rpgs-is-isometric/",
-    "category": "游戏·等距角色扮演",
-    "note": "深度评论，谈博德之门三之后等距 CRPG 复兴"
-  },
-  {
-    "title": "Nature：学者为何应多做咨询（英国学术咨询合同十年降三成八）",
-    "url": "https://news.slashdot.org/story/25/12/29/173237/why-academics-should-do-more-consulting",
-    "category": "AI·变现/工作",
-    "note": "学术咨询市场数据，可作教授副业参考"
   }
 ]

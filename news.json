@@ -1,41 +1,41 @@
 {
-  "updated": "12月9日 12点",
+  "updated": "12月9日 13点",
   "items": [
     {
-      "title": "双子座四实时语音能边聊边思考",
-      "category": "AI·最新模型",
-      "source": "No Code MBA 模型发布追踪",
-      "url": "https://www.nocode.mba/ai-release-tracker/2026/12",
-      "why": "谷歌新实时语音模型支持深度思考与自定义声音，可用于口语化的教学和会议辅助。"
+      "title": "克劳德工件可装成电脑桌面应用",
+      "category": "AI·克劳德技巧",
+      "source": "Claude 官方资源",
+      "url": "https://claude.com/resources/articles/install-as-app",
+      "why": "把做好的工件装成 Mac 或 Windows 桌面应用（测试版），常用小工具可随手打开。"
     },
     {
-      "title": "高管智能课程市场将增至三百亿",
+      "title": "自然杂志呼吁学者多接企业咨询",
       "category": "AI·变现",
-      "source": "AI Weekly（据彭博）",
-      "url": "https://aiweekly.co/alerts/elite-schools-cash-in-on-ai-executive-courses",
-      "why": "名校五天高管AI课程每人一万二美元以上，商学院教授做AI高管培训有真实市场。"
+      "source": "Nature（经 Slashdot）",
+      "url": "https://news.slashdot.org/story/25/12/29/173237/why-academics-should-do-more-consulting",
+      "why": "英国学术咨询合同十年降约三成八，教授用专业加AI做咨询是可行的增收路径。"
     },
     {
-      "title": "全球十七家央行加息潮推高房贷",
+      "title": "霍尔木兹石油流量仅剩战前一半",
       "category": "世界经济",
-      "source": "OilPrice.com",
-      "url": "https://oilprice.com/energy/oil-prices/global-central-banks-hike-interest-rates-amid-high-energy-prices.html",
-      "why": "能源价格推动全球加息潮，美联储十二月几乎必加息，澳洲房贷利率压力难以很快缓解。"
+      "source": "Dow Jones / Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202612045861/the-week-in-oil-crude-between-surplus-prospects-middle-east-attacks",
+      "why": "海峡油运仅恢复约五成三，布油守在九十美元以上，通胀和加息压力难消，影响房贷利率。"
     },
     {
-      "title": "猫头鹰十周年坚守经典角色扮演",
+      "title": "评论称等距视角是角色扮演未来",
       "category": "游戏·等距角色扮演",
       "source": "GamesRadar+",
-      "url": "https://www.gamesradar.com/games/rpg/pathfinder-and-warhammer-40k-rpg-developer-owlcat-games-on-speedrunning-its-first-10-years-and-what-comes-next-we-wont-be-quitting-the-crpg-genre/",
-      "why": "开拓者与战锤四万开发商深度访谈，透露暗黑异端等后续经典角色扮演计划。"
+      "url": "https://www.gamesradar.com/games/rpg/the-future-of-rpgs-is-isometric/",
+      "why": "深度评论：博德之门三之后等距经典角色扮演正在复兴。"
     },
     {
-      "title": "一次正念练习可护心理健康四天",
-      "category": "健康·正念",
-      "source": "PsyPost（Mindfulness期刊）",
-      "url": "https://www.psypost.org/how-a-single-mindful-moment-improves-mental-health-for-days/",
-      "why": "研究发现某天的正念可减少次日的反刍和思维干扰，心理健康改善可持续约四天。"
+      "title": "武动乾坤动画第七季登腾讯视频",
+      "category": "动漫·网文",
+      "source": "中国作家网 网络文艺一周资讯",
+      "url": "https://www.chinawriter.com.cn/n1/2026/1127/c404023-40841672.html",
+      "why": "天蚕土豆网文改编动画新季上线，同期还有宿命之环有声剧等网文改编动态。"
     }
   ],
-  "text": "双子座四实时语音能边聊边思考\n高管智能课程市场将增至三百亿\n全球十七家央行加息潮推高房贷\n猫头鹰十周年坚守经典角色扮演\n一次正念练习可护心理健康四天"
+  "text": "克劳德工件可装成电脑桌面应用\n自然杂志呼吁学者多接企业咨询\n霍尔木兹石油流量仅剩战前一半\n评论称等距视角是角色扮演未来\n武动乾坤动画第七季登腾讯视频"
 }
