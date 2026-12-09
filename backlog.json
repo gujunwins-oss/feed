@@ -18,12 +18,6 @@
     "note": "FM Scout 战术系列第三篇"
   },
   {
-    "title": "Claude Code 高手技巧：用 /permissions 通配规则预先放行安全命令",
-    "url": "https://support.claude.com/en/articles/14554000-claude-code-power-user-tips",
-    "category": "AI·克劳德技巧",
-    "note": "同文另有验证技巧（浏览器扩展、/simplify）与每次纠错后更新 CLAUDE.md，可分天使用（注意避开七天内重复网址）"
-  },
-  {
     "title": "FM27 新手战术指南",
     "url": "https://www.greenmangaming.com/blog/best-football-manager-27-tactics-for-beginners/",
     "category": "游戏·足球经理",
@@ -42,28 +36,10 @@
     "note": "ScienceDaily 2026-11-16：非药物改善睡眠的新技术"
   },
   {
-    "title": "拉瑞安神界：世界会随选择大幅改变",
-    "url": "https://www.pcgamer.com/games/rpg/larian-says-divinity-will-go-hard-on-world-changes-and-it-sounds-to-me-like-what-if-you-could-see-bg3s-shadow-cursed-lands-after-you-uncurse-them/",
-    "category": "游戏·角色扮演",
-    "note": "神界系列专题第三篇"
-  },
-  {
     "title": "Claude Code 技巧合集：遇重复任务让克劳德写成技能或脚本（第41条）",
     "url": "https://cdn.jsdelivr.net/gh/ykdojo/claude-code-tips@main/README.md",
     "category": "AI·克劳德技巧",
     "note": "同一合集，可分多日逐条提供：第25条文献研究并逐条核实、第8条交接文档"
-  },
-  {
-    "title": "Claude Code 与 Cowork 学术研究指南：每篇论文一个项目、/schedule 每周文献摘要",
-    "url": "https://cornwl.github.io/files/claude-academic-guide.html",
-    "category": "AI·克劳德技巧",
-    "note": "2026年4月更新；定时任务描述要写到无需追问即可执行"
-  },
-  {
-    "title": "同文另一技巧：用 Gmail 连接器每周汇总谷歌学术提醒并按主题分组",
-    "url": "https://groundwater.usu.edu/blog/2026/Academic-Usecase-with-Claude/",
-    "category": "AI·克劳德技巧",
-    "note": "与12月10日所用同一网址，七天后再用"
   },
   {
     "title": "Anthropic：克劳德在公开望远镜数据中发现矮行星候选体",
@@ -72,21 +48,15 @@
     "note": "克劳德自写图像对齐程序、五小时内找到候选体，可作科研用法案例"
   },
   {
-    "title": "暗黑风等距动作角色扮演《沃尔森二》公布明年路线图",
-    "url": "https://worthplaying.com/article/2026/12/7/news/151596-wolcen-ii-details-2027-roadmap-ahead-of-q2-2027-steam-early-access-launch/",
-    "category": "游戏·等距角色扮演",
-    "note": "第三次测试与抢先体验均定于明年第二季度，抢先体验含完整第一幕、四人合作"
-  },
-  {
     "title": "起点国际征文揭晓：玄鉴仙族等六部中国网文入藏大英图书馆",
     "url": "https://www.ifanr.com/digest/1697274",
     "category": "动漫·网文",
     "note": "大英图书馆累计收藏四十四部中国网文；近五万作者参赛"
   },
   {
-    "title": "《卡德沼泽》首个资料片 Diaspora 抢先体验",
-    "url": "https://turnbasedlovers.com/news/december-2026s-biggest-turn-based-rpg-releases/",
-    "category": "游戏·角色扮演",
-    "note": "可从变异动植物开局；此月度清单网址近期已展示过，需换独立来源再用"
+    "title": "APA Monitor：帮工作狂找回平衡（冥想训练随机试验等研究汇总）",
+    "url": "https://www.apa.org/monitor/2026/10/workaholics-balance",
+    "category": "研究·工作狂",
+    "note": "2026年10月综述，含冥想觉察训练降低工作狂倾向的随机试验、领导支持恢复的日记研究，可作研究或健康槽"
   }
 ]

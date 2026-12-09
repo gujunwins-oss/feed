@@ -1,41 +1,41 @@
 {
-  "updated": "12月10日 9点",
+  "updated": "12月10日 10点",
   "items": [
     {
-      "title": "克勞德探索頁上線可複製同事做的小工具",
-      "category": "AI·克劳德用法",
-      "source": "9to5Mac",
-      "url": "https://9to5mac.com/2026/12/09/anthropic-launches-explore-for-sharing-claude-tools-at-work/",
-      "why": "克劳德新推探索页测试版：团队可浏览同事用克劳德做的仪表盘、计算器等工具，一键做私人副本再让克劳德改，公开页可看官方精选作品"
+      "title": "克勞德學術指南一文一項目每週推送文獻",
+      "category": "AI·克劳德技巧",
+      "source": "cornwl.github.io（Claude Code 与 Cowork 学术研究指南）",
+      "url": "https://cornwl.github.io/files/claude-academic-guide.html",
+      "why": "学术用克劳德的实操指南：每篇论文单独建一个项目放资料和要求，再用定时任务每周自动汇总新文献，写论文和追文献都省时"
     },
     {
-      "title": "谷歌納米香蕉三上線可分圖層做透明底圖",
-      "category": "AI·新模型",
-      "source": "AGI HUNT 每日 AI 要闻",
-      "url": "https://agihunt.info/en/daily/2026-12-09",
-      "why": "谷歌新一代图像模型纳米香蕉三开始在双子座应用分批推送，支持可编辑图层、透明背景和多轮修改保持一致，做课件插图和海报更省事"
+      "title": "付費書摘通訊月費七美元三個月收入破千",
+      "category": "AI·变现",
+      "source": "Side Hustle School",
+      "url": "https://www.sidehustleschool.com/guides/ai-side-hustles/",
+      "why": "案例：用智能工具辅助写付费书摘通讯，月费七美元、三个月一百五十名订户收入过千美元；教授可改做本领域研究简报，指南也列出失败风险"
     },
     {
-      "title": "經濟學家稱澳洲央行明年上半年或再加息",
+      "title": "澳洲房價離頂跌近一成大行料共跌一成四",
       "category": "经济",
-      "source": "SSBCrack（引 EY、Betashares 经济学家）",
-      "url": "https://news.ssbcrack.com/australians-urged-to-brace-for-stubborn-inflation-and-possible-mortgage-rate-rises-in-2027/",
-      "why": "澳洲央行利率停在四点八五至二月，有经济学家认为明年三月或五月再加息可能性过半，央行预计今年底通胀约四点五，房贷还款压力未解"
+      "source": "MPA（Mortgage Professional Australia）",
+      "url": "https://www.mpamag.com/au/news/general/rbas-final-call-of-2026-what-to-expect/600033",
+      "why": "澳洲房价十一月跌一点七%，较四月高点跌八点五%，联邦银行仍预测全国最终跌一成四；利率四点八五、失业率升至四点九，投资房估值承压"
     },
     {
-      "title": "戰爭傳說新資料片上線免費加入騎馬作戰",
+      "title": "拉瑞安新作神界世界會隨玩家選擇大變樣",
       "category": "游戏·角色扮演",
-      "source": "RPGamer",
-      "url": "https://rpgamer.com/2026/11/wartaless-knights-of-fardensa-expansion-set-for-december/",
-      "why": "佣兵回合制角色扮演《战争传说》新资料片《法登萨骑士》十二月九日登陆电脑，同步免费更新为本体加入骑兵单位、养马和新职业"
+      "source": "PC Gamer",
+      "url": "https://www.pcgamer.com/games/rpg/larian-says-divinity-will-go-hard-on-world-changes-and-it-sounds-to-me-like-what-if-you-could-see-bg3s-shadow-cursed-lands-after-you-uncurse-them/",
+      "why": "博德之门三团队的新作《神界》将大幅强化选择后果：世界会随玩家决定明显改变，类似解除诅咒后还能回到暗影诅咒之地看变化"
     },
     {
-      "title": "鬥破劇場版蕭炎成炎帝刷新騰訊熱度紀錄",
-      "category": "动漫·网文",
-      "source": "中国作家网 网络文学一周动态",
-      "url": "https://www.chinawriter.com.cn/n1/2026/1130/c404023-40843168.html",
-      "why": "天蚕土豆《斗破苍穹》剧场版《双帝之战》上线腾讯视频，讲萧炎对决魂天帝成为炎帝，创平台动画热度新高；同周《武动乾坤》第七季开播"
+      "title": "想在好上司前顯完美的員工更易成工作狂",
+      "category": "研究·工作狂",
+      "source": "Information Age (ACS)",
+      "url": "https://ia.acs.org.au/article/2026/when-good-bosses-fuel-employee-burnout.html",
+      "why": "发表于《人际关系》期刊的三项研究、七百多名中英员工：想在支持型上司面前显得完美的人更易揽活过劳、成工作狂；建议上司明说不要求完美"
     }
   ],
-  "text": "克勞德探索頁上線可複製同事做的小工具\n谷歌納米香蕉三上線可分圖層做透明底圖\n經濟學家稱澳洲央行明年上半年或再加息\n戰爭傳說新資料片上線免費加入騎馬作戰\n鬥破劇場版蕭炎成炎帝刷新騰訊熱度紀錄"
+  "text": "克勞德學術指南一文一項目每週推送文獻\n付費書摘通訊月費七美元三個月收入破千\n澳洲房價離頂跌近一成大行料共跌一成四\n拉瑞安新作神界世界會隨玩家選擇大變樣\n想在好上司前顯完美的員工更易成工作狂"
 }
