@@ -1,41 +1,41 @@
 {
-  "updated": "12月9日 13点",
+  "updated": "12月9日 14点",
   "items": [
     {
-      "title": "克劳德工件可装成电脑桌面应用",
+      "title": "莫利克教你按任务挑选最佳模型",
+      "category": "AI·大模型",
+      "source": "Ethan Mollick · One Useful Thing",
+      "url": "https://www.oneusefulthing.org/p/an-opinionated-guide-to-which-ai-b22",
+      "why": "沃顿教授的选型指南：写作、研究、编程各该用哪个模型，省去反复试错。"
+    },
+    {
+      "title": "克劳德连接器支持技能后台任务",
       "category": "AI·克劳德技巧",
       "source": "Claude 官方资源",
-      "url": "https://claude.com/resources/articles/install-as-app",
-      "why": "把做好的工件装成 Mac 或 Windows 桌面应用（测试版），常用小工具可随手打开。"
+      "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
+      "why": "连接器现可自带技能、在后台跑长任务并中途向你确认，适合搭自动化工作流。"
     },
     {
-      "title": "自然杂志呼吁学者多接企业咨询",
-      "category": "AI·变现",
-      "source": "Nature（经 Slashdot）",
-      "url": "https://news.slashdot.org/story/25/12/29/173237/why-academics-should-do-more-consulting",
-      "why": "英国学术咨询合同十年降约三成八，教授用专业加AI做咨询是可行的增收路径。"
-    },
-    {
-      "title": "霍尔木兹石油流量仅剩战前一半",
+      "title": "澳洲消费信心连续十周低于七十",
       "category": "世界经济",
-      "source": "Dow Jones / Morningstar",
-      "url": "https://www.morningstar.com/news/dow-jones/202612045861/the-week-in-oil-crude-between-surplus-prospects-middle-east-attacks",
-      "why": "海峡油运仅恢复约五成三，布油守在九十美元以上，通胀和加息压力难消，影响房贷利率。"
+      "source": "ANZ-Roy Morgan（经 WiseVoter）",
+      "url": "https://wisevoter.com/world/au/2026/12/08/australian-consumer-confidence-falls-december-2026",
+      "why": "信心指数跌至六十七，家庭普遍悲观，消费疲软会减轻央行继续加息的压力，关乎房贷。"
     },
     {
-      "title": "评论称等距视角是角色扮演未来",
-      "category": "游戏·等距角色扮演",
-      "source": "GamesRadar+",
-      "url": "https://www.gamesradar.com/games/rpg/the-future-of-rpgs-is-isometric/",
-      "why": "深度评论：博德之门三之后等距经典角色扮演正在复兴。"
+      "title": "足球经理二七实测三中卫胜率高",
+      "category": "游戏·足球经理",
+      "source": "Ingenuity Fantasy / metaFM",
+      "url": "https://ingenuityfantasy.com/feature-articles/fm27-best-tactics-tested/",
+      "why": "三十八万场模拟测试：前五战术全是持球三中卫、防守五后卫，可直接拿来做起点。"
     },
     {
-      "title": "武动乾坤动画第七季登腾讯视频",
-      "category": "动漫·网文",
-      "source": "中国作家网 网络文艺一周资讯",
-      "url": "https://www.chinawriter.com.cn/n1/2026/1127/c404023-40841672.html",
-      "why": "天蚕土豆网文改编动画新季上线，同期还有宿命之环有声剧等网文改编动态。"
+      "title": "夜猫子因病提前退休风险高七成",
+      "category": "健康·睡眠",
+      "source": "ScienceDaily",
+      "url": "https://sciencedaily.com/releases/2026/11/261128014308.htm",
+      "why": "芬兰十二年研究：晚睡型人群因健康提前退休风险明显更高，规律早睡有助健康到老。"
     }
   ],
-  "text": "克劳德工件可装成电脑桌面应用\n自然杂志呼吁学者多接企业咨询\n霍尔木兹石油流量仅剩战前一半\n评论称等距视角是角色扮演未来\n武动乾坤动画第七季登腾讯视频"
+  "text": "莫利克教你按任务挑选最佳模型\n克劳德连接器支持技能后台任务\n澳洲消费信心连续十周低于七十\n足球经理二七实测三中卫胜率高\n夜猫子因病提前退休风险高七成"
 }

@@ -1,11 +1,5 @@
 [
   {
-    "title": "Ethan Mollick：按任务挑选AI的指南（2026夏季版）",
-    "url": "https://www.oneusefulthing.org/p/an-opinionated-guide-to-which-ai-b22",
-    "category": "AI·使用技巧",
-    "note": "实用选型指南"
-  },
-  {
     "title": "Ethan Mollick：组织层面的AI鸿沟",
     "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
     "category": "AI·变现/工作",
@@ -16,12 +10,6 @@
     "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
     "category": "AI·克劳德技巧",
     "note": "团队版和企业版"
-  },
-  {
-    "title": "MCP 技能、后台任务与中途询问",
-    "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
-    "category": "AI·克劳德技巧",
-    "note": "自动化工作流"
   },
   {
     "title": "FM26 The Hare 4-2-3-1 战术",
@@ -48,12 +36,6 @@
     "note": "12月9日上线，同文含战争传说新扩展"
   },
   {
-    "title": "夜猫子因健康提前退休风险高七成（芬兰十二年研究）",
-    "url": "https://sciencedaily.com/releases/2026/11/261128014308.htm",
-    "category": "健康·睡眠",
-    "note": "作息与长期健康、退休相关"
-  },
-  {
     "title": "规律作息与更少疼痛和抑郁相关",
     "url": "https://sciencedaily.com/releases/2026/11/261113231624.htm",
     "category": "健康·睡眠",
@@ -64,5 +46,17 @@
     "url": "https://support.claude.com/en/articles/14554000-claude-code-power-user-tips",
     "category": "AI·克劳德技巧",
     "note": "同文另有验证技巧（浏览器扩展、/simplify）与每次纠错后更新 CLAUDE.md，可分天使用（注意避开七天内重复网址）"
+  },
+  {
+    "title": "FM27 战术效能新机制应对指南",
+    "url": "https://ingenuityfantasy.com/feature-articles/how-to-deal-with-the-new-tactical-effectiveness-in-fm27/",
+    "category": "游戏·足球经理",
+    "note": "FM27 新战术效能系统详解"
+  },
+  {
+    "title": "FM27 新手战术指南",
+    "url": "https://www.greenmangaming.com/blog/best-football-manager-27-tactics-for-beginners/",
+    "category": "游戏·足球经理",
+    "note": "入门战术"
   }
 ]
