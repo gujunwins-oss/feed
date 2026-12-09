@@ -54,12 +54,6 @@
     "note": "同一合集，可分多日逐条提供：第25条文献研究并逐条核实、第8条交接文档"
   },
   {
-    "title": "Mercor：专家为AI模型打分训练的副业（法律、教育、咨询等领域）",
-    "url": "https://mercor.com/resources/experts/best-ai-side-hustles/",
-    "category": "AI·变现",
-    "note": "费率未注明来源，宜谨慎引用"
-  },
-  {
     "title": "Claude Code 与 Cowork 学术研究指南：每篇论文一个项目、/schedule 每周文献摘要",
     "url": "https://cornwl.github.io/files/claude-academic-guide.html",
     "category": "AI·克劳德技巧",
@@ -70,5 +64,11 @@
     "url": "https://groundwater.usu.edu/blog/2026/Academic-Usecase-with-Claude/",
     "category": "AI·克劳德技巧",
     "note": "与12月10日所用同一网址，七天后再用"
+  },
+  {
+    "title": "Anthropic：克劳德在公开望远镜数据中发现矮行星候选体",
+    "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+    "category": "AI·克劳德用法",
+    "note": "克劳德自写图像对齐程序、五小时内找到候选体，可作科研用法案例"
   }
 ]

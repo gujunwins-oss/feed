@@ -1,41 +1,41 @@
 {
-  "updated": "12月10日 7点",
+  "updated": "12月10日 8点",
   "items": [
     {
-      "title": "克勞德連佐特羅文獻庫總結杜絕虛構引用",
-      "category": "AI·克劳德技巧",
-      "source": "Utah State University 研究组博客",
-      "url": "https://groundwater.usu.edu/blog/2026/Academic-Usecase-with-Claude/",
-      "why": "用佐特罗连接器让克劳德只在自己的文献库里检索和写笔记，避免引用不存在的论文"
+      "title": "社科學者用克勞德半年實證項目多一成四",
+      "category": "AI·克劳德用法",
+      "source": "The Neuron（引 Anthropic 随机对照试验）",
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-9-2026/",
+      "why": "四百名社科学者随机试验：用克劳德编程半年后实证项目多开百分之十四，但投稿论文未显著增加，瓶颈在数据获取和写作"
     },
     {
-      "title": "美塔新模型強化編程智能體取消長文加價",
-      "category": "AI·新模型",
-      "source": "Meta / NoCode MBA 模型追踪",
-      "url": "https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1",
-      "why": "Muse Ember 1.1 改进多步工具调用和长文本处理，并降低词元价格、取消长上下文溢价"
+      "title": "智能課程副業要半年到一年才有穩定收入",
+      "category": "AI·变现",
+      "source": "Mercor",
+      "url": "https://mercor.com/resources/experts/best-ai-side-hustles/",
+      "why": "课程和辅导副业起步每月几百美元，通常六到十二个月才稳定，成熟后月入可超五千美元；专家级模型评测时薪可达两百美元"
     },
     {
-      "title": "美聯儲加息至四釐二五預告明年再加兩次",
+      "title": "美國加息澳元跌至六五點七美分央行更難",
       "category": "经济",
-      "source": "StockTitan / StockAnalysis",
-      "url": "https://www.stocktitan.net/articles/fed-rate-decision-december-9-2026",
-      "why": "美联储十二比零加息至百分之四至四点二五，美元走强压澳元、推高进口通胀，增加澳洲央行加息压力和房贷成本"
+      "source": "ABC News 市场直播",
+      "url": "https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258",
+      "why": "美联储加息至四至四点二五并暗示明年再加，澳元跌至六十五点七美分，进口物价上升令澳洲央行压通胀更难，房贷利率下行更远"
     },
     {
-      "title": "中世紀傭兵團角色扮演僱傭之刃搶先體驗",
-      "category": "游戏·角色扮演",
-      "source": "Turn Based Lovers",
-      "url": "https://turnbasedlovers.com/news/new-turn-based-rpgs-to-play-december-05-2026/",
-      "why": "电脑独占的佣兵团经营回合制角色扮演，六角格程序生成地图，酒馆还能玩骰子扑克"
+      "title": "戰錘行商浪人終章上線新增泣血聖女同伴",
+      "category": "游戏·等距角色扮演",
+      "source": "PC Gamer",
+      "url": "https://www.pcgamer.com/games/rpg/rogue-trader-is-coming-to-an-end-with-miracles-madness-and-tears-of-blood/",
+      "why": "猫头鹰工作室《行商浪人》最后一部资料片十二月八日上线，新增狂信者职业、泣血圣女同伴和影响全队的疯狂机制"
     },
     {
-      "title": "申花絕殺柴楨成首支亞冠二級出線中超隊",
-      "category": "中国足球·申花",
-      "source": "新浪体育",
-      "url": "https://sports.sina.cn/china/2026-12-04/detail-inkaxtcn9904960.d.html",
-      "why": "替补韩嘉文第八十三分钟破门，申花一比零取胜以小组第二晋级淘汰赛"
+      "title": "五十七項腦研究顯示失眠者丘腦區域縮小",
+      "category": "健康·睡眠",
+      "source": "ScienceDaily / FIU",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261104012303.htm",
+      "why": "汇总五十七项脑影像研究：失眠、睡眠呼吸暂停等与负责注意力的丘脑枕区体积偏小相关，因果尚未确定"
     }
   ],
-  "text": "克勞德連佐特羅文獻庫總結杜絕虛構引用\n美塔新模型強化編程智能體取消長文加價\n美聯儲加息至四釐二五預告明年再加兩次\n中世紀傭兵團角色扮演僱傭之刃搶先體驗\n申花絕殺柴楨成首支亞冠二級出線中超隊"
+  "text": "社科學者用克勞德半年實證項目多一成四\n智能課程副業要半年到一年才有穩定收入\n美國加息澳元跌至六五點七美分央行更難\n戰錘行商浪人終章上線新增泣血聖女同伴\n五十七項腦研究顯示失眠者丘腦區域縮小"
 }
