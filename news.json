@@ -1,41 +1,41 @@
 {
-  "updated": "12月10日 8点",
+  "updated": "12月10日 9点",
   "items": [
     {
-      "title": "社科學者用克勞德半年實證項目多一成四",
+      "title": "克勞德探索頁上線可複製同事做的小工具",
       "category": "AI·克劳德用法",
-      "source": "The Neuron（引 Anthropic 随机对照试验）",
-      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-9-2026/",
-      "why": "四百名社科学者随机试验：用克劳德编程半年后实证项目多开百分之十四，但投稿论文未显著增加，瓶颈在数据获取和写作"
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/09/anthropic-launches-explore-for-sharing-claude-tools-at-work/",
+      "why": "克劳德新推探索页测试版：团队可浏览同事用克劳德做的仪表盘、计算器等工具，一键做私人副本再让克劳德改，公开页可看官方精选作品"
     },
     {
-      "title": "智能課程副業要半年到一年才有穩定收入",
-      "category": "AI·变现",
-      "source": "Mercor",
-      "url": "https://mercor.com/resources/experts/best-ai-side-hustles/",
-      "why": "课程和辅导副业起步每月几百美元，通常六到十二个月才稳定，成熟后月入可超五千美元；专家级模型评测时薪可达两百美元"
+      "title": "谷歌納米香蕉三上線可分圖層做透明底圖",
+      "category": "AI·新模型",
+      "source": "AGI HUNT 每日 AI 要闻",
+      "url": "https://agihunt.info/en/daily/2026-12-09",
+      "why": "谷歌新一代图像模型纳米香蕉三开始在双子座应用分批推送，支持可编辑图层、透明背景和多轮修改保持一致，做课件插图和海报更省事"
     },
     {
-      "title": "美國加息澳元跌至六五點七美分央行更難",
+      "title": "經濟學家稱澳洲央行明年上半年或再加息",
       "category": "经济",
-      "source": "ABC News 市场直播",
-      "url": "https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258",
-      "why": "美联储加息至四至四点二五并暗示明年再加，澳元跌至六十五点七美分，进口物价上升令澳洲央行压通胀更难，房贷利率下行更远"
+      "source": "SSBCrack（引 EY、Betashares 经济学家）",
+      "url": "https://news.ssbcrack.com/australians-urged-to-brace-for-stubborn-inflation-and-possible-mortgage-rate-rises-in-2027/",
+      "why": "澳洲央行利率停在四点八五至二月，有经济学家认为明年三月或五月再加息可能性过半，央行预计今年底通胀约四点五，房贷还款压力未解"
     },
     {
-      "title": "戰錘行商浪人終章上線新增泣血聖女同伴",
-      "category": "游戏·等距角色扮演",
-      "source": "PC Gamer",
-      "url": "https://www.pcgamer.com/games/rpg/rogue-trader-is-coming-to-an-end-with-miracles-madness-and-tears-of-blood/",
-      "why": "猫头鹰工作室《行商浪人》最后一部资料片十二月八日上线，新增狂信者职业、泣血圣女同伴和影响全队的疯狂机制"
+      "title": "戰爭傳說新資料片上線免費加入騎馬作戰",
+      "category": "游戏·角色扮演",
+      "source": "RPGamer",
+      "url": "https://rpgamer.com/2026/11/wartaless-knights-of-fardensa-expansion-set-for-december/",
+      "why": "佣兵回合制角色扮演《战争传说》新资料片《法登萨骑士》十二月九日登陆电脑，同步免费更新为本体加入骑兵单位、养马和新职业"
     },
     {
-      "title": "五十七項腦研究顯示失眠者丘腦區域縮小",
-      "category": "健康·睡眠",
-      "source": "ScienceDaily / FIU",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261104012303.htm",
-      "why": "汇总五十七项脑影像研究：失眠、睡眠呼吸暂停等与负责注意力的丘脑枕区体积偏小相关，因果尚未确定"
+      "title": "鬥破劇場版蕭炎成炎帝刷新騰訊熱度紀錄",
+      "category": "动漫·网文",
+      "source": "中国作家网 网络文学一周动态",
+      "url": "https://www.chinawriter.com.cn/n1/2026/1130/c404023-40843168.html",
+      "why": "天蚕土豆《斗破苍穹》剧场版《双帝之战》上线腾讯视频，讲萧炎对决魂天帝成为炎帝，创平台动画热度新高；同周《武动乾坤》第七季开播"
     }
   ],
-  "text": "社科學者用克勞德半年實證項目多一成四\n智能課程副業要半年到一年才有穩定收入\n美國加息澳元跌至六五點七美分央行更難\n戰錘行商浪人終章上線新增泣血聖女同伴\n五十七項腦研究顯示失眠者丘腦區域縮小"
+  "text": "克勞德探索頁上線可複製同事做的小工具\n谷歌納米香蕉三上線可分圖層做透明底圖\n經濟學家稱澳洲央行明年上半年或再加息\n戰爭傳說新資料片上線免費加入騎馬作戰\n鬥破劇場版蕭炎成炎帝刷新騰訊熱度紀錄"
 }
