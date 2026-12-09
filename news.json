@@ -2,40 +2,40 @@
   "updated": "12月9日 17点",
   "items": [
     {
-      "title": "克劳德项目测试版可协调多线程",
-      "category": "AI·克劳德技巧",
-      "source": "Claude",
-      "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
-      "why": "项目测试版能把多条并行任务放在一处协调，适合同时推进论文和课程材料"
+      "title": "千问四开源仅激活三十亿参数笔记本可跑",
+      "category": "AI·大模型",
+      "source": "Writingmate",
+      "url": "https://writingmate.ai/blog/ai-news-week-of-2026-12-08",
+      "why": "阿里开源千问四小模型，百万上下文、本地可跑，适合低成本自动化"
     },
     {
-      "title": "管理专家兼职训模型时薪达百五",
+      "title": "教授靠智能素养通讯开付费课接咨询演讲",
       "category": "AI·变现",
-      "source": "Sabrina Ramonov",
-      "url": "https://www.sabrina.dev/p/8-income-streams-you-can-build-while-employed",
-      "why": "管理与项目类专家为模型训练平台兼职，时薪约九十至一百五十美元"
+      "source": "Learn Grow Monetize",
+      "url": "https://learngrowmonetize.substack.com/p/sam-illingworth-from-slow-ai-building",
+      "why": "一位教授从免费通讯起步，发展出付费课程、咨询与演讲的组合收入"
     },
     {
-      "title": "两大银行预测澳洲央行二月加息",
-      "category": "世界经济",
-      "source": "Trading Economics",
-      "url": "https://tradingeconomics.com/australia/currency/news/510113",
-      "why": "联邦银行与国民银行预计央行最早二月加息，直接影响房贷还款"
+      "title": "美国十年期国债破五厘全球房贷成本承压",
+      "category": "经济",
+      "source": "Saxo",
+      "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--09-december-2026-09122026",
+      "why": "美债收益率走高且美联储料再加息，抬升全球融资成本并压制澳元"
     },
     {
-      "title": "拉瑞安称神界抉择远超博德之门",
+      "title": "路途守望者作者推开放世界文字角色扮演",
       "category": "游戏·角色扮演",
       "source": "PC Gamer",
-      "url": "https://www.pcgamer.com/games/rpg/divinitys-choices-make-bg3-look-like-it-was-a-linear-game-says-larian-boss-swen-vincke/",
-      "why": "拉瑞安新作神界的选择分支更多，是等距角色扮演迷最值得期待的作品"
+      "url": "https://www.pcgamer.com/games/rpg/the-creator-of-roadwarden-is-back-with-an-open-world-text-rpg-roadless/",
+      "why": "口碑文字角色扮演游戏作者的新作，适合碎片时间"
     },
     {
-      "title": "三体动画短篇集十二月廿三上线",
-      "category": "动漫",
-      "source": "IT之家",
-      "url": "https://tech.ifeng.com/c/8yHSv9gvJtl",
-      "why": "哔哩哔哩三体衍生动画短篇集十二月二十三日首播，六个独立故事"
+      "title": "同事工作狂若图私利会引发同僚背后诋毁",
+      "category": "研究·工作狂",
+      "source": "PsyPost",
+      "url": "https://www.psypost.org/the-social-fallout-of-working-alongside-an-office-workaholic/",
+      "why": "新研究揭示工作狂同事动机如何影响团队行为"
     }
   ],
-  "text": "克劳德项目测试版可协调多线程\n管理专家兼职训模型时薪达百五\n两大银行预测澳洲央行二月加息\n拉瑞安称神界抉择远超博德之门\n三体动画短篇集十二月廿三上线"
+  "text": "千问四开源仅激活三十亿参数笔记本可跑\n教授靠智能素养通讯开付费课接咨询演讲\n美国十年期国债破五厘全球房贷成本承压\n路途守望者作者推开放世界文字角色扮演\n同事工作狂若图私利会引发同僚背后诋毁"
 }
