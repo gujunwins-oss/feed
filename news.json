@@ -1,41 +1,41 @@
 {
-  "updated": "12月9日 10点",
+  "updated": "12月9日 11点",
   "items": [
     {
-      "title": "专业加智能接项目时薪高三成四",
-      "category": "AI·变现",
-      "source": "Self Employed / Upwork 未来劳动力指数",
-      "url": "https://www.selfemployed.com/news/upwork-future-workforce-index-ai-earnings-2026/",
-      "why": "通用代工类智能订单降价，结合专业的复杂项目收入涨两到四成，副业应走专家路线"
+      "title": "稀宇四代多模态模型百万长文本",
+      "category": "AI·新模型",
+      "source": "MiniMax / nocode.mba 模型发布追踪",
+      "url": "https://www.nocode.mba/ai-release-tracker/releases/minimax-m4",
+      "why": "国产多模态大模型支持百万上下文，适合整本书或大批文献一次读入"
     },
     {
-      "title": "设计功能并入克劳德旧站月中停",
+      "title": "克劳德编程先进规划模式再动手",
       "category": "AI·克劳德技巧",
-      "source": "Claude 发布说明",
-      "url": "https://support.claude.com/en/articles/12138966-release-notes",
-      "why": "克劳德设计已整合进主应用，独立网址十二月十四日关闭，需改从主应用使用"
+      "source": "Claude 帮助中心：Claude Code 高手技巧",
+      "url": "https://support.claude.com/en/articles/14554000-claude-code-power-user-tips",
+      "why": "按切换键加制表键进入规划模式，先定方案再自动改，跑偏就回到规划重来"
     },
     {
-      "title": "油价跌破九十美元通胀压力缓解",
+      "title": "美联储料加息澳元跌至年内低点",
       "category": "世界经济",
-      "source": "Narrowit / Reuters",
-      "url": "https://www.narrowit.com/news/brent-below-90-opec-holds-quotas-iea-surplus-2026-12-08",
-      "why": "欧佩克维持配额且能源署预计过剩，油价回落有助通胀降温和加息压力减轻"
+      "source": "FinScans / 智通财经",
+      "url": "https://finscans.com/news/2026/12/08/audusd-trades-near-06560-as-rba-holds-rates-at-485-amid-fed",
+      "why": "美联储加息而澳洲央行按兵不动，澳元承压，市场押注明年中澳洲降息，关乎房贷走向"
     },
     {
-      "title": "足球经理二七四二三一战术详解",
-      "category": "游戏·足球经理",
-      "source": "That Love Podcast",
-      "url": "https://www.thatlovepodcast.com/post/fm27-best-4-2-3-1-tactic-player-roles-team-instructions-and-setup-guide/",
-      "why": "逐个讲解角色分工与球队指令，可直接套用到存档"
+      "title": "等距魂系新作记忆苏醒二月发售",
+      "category": "游戏·等距角色扮演",
+      "source": "Final Weapon",
+      "url": "https://finalweapon.net/2026/12/01/isometric-soulslike-rpg-memoria-wake-releases-in-february-2027/",
+      "why": "等距视角动作角色扮演新作，Steam 已有试玩可先体验"
     },
     {
-      "title": "熬夜后运动二十分钟可护记忆力",
-      "category": "健康·睡眠",
-      "source": "ScienceDaily",
-      "url": "https://sciencedaily.com/releases/2026/11/261129061059.htm",
-      "why": "研究发现短时运动与九十分钟小睡一样能减轻缺觉后的记忆损失"
+      "title": "中超明年设工资帽青训投一成五",
+      "category": "中国足球",
+      "source": "China Daily HK",
+      "url": "https://www.chinadailyhk.com/article/643743",
+      "why": "大连英博夺冠后联赛推出支出上限、工资帽和青训投入不低于一成五的新规"
     }
   ],
-  "text": "专业加智能接项目时薪高三成四\n设计功能并入克劳德旧站月中停\n油价跌破九十美元通胀压力缓解\n足球经理二七四二三一战术详解\n熬夜后运动二十分钟可护记忆力"
+  "text": "稀宇四代多模态模型百万长文本\n克劳德编程先进规划模式再动手\n美联储料加息澳元跌至年内低点\n等距魂系新作记忆苏醒二月发售\n中超明年设工资帽青训投一成五"
 }

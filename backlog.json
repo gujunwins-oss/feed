@@ -54,12 +54,6 @@
     "note": "12月9日上线，同文含战争传说新扩展"
   },
   {
-    "title": "等距魂系角色扮演 Memoria Wake 二月发售",
-    "url": "https://finalweapon.net/2026/12/01/isometric-soulslike-rpg-memoria-wake-releases-in-february-2027/",
-    "category": "游戏·等距角色扮演",
-    "note": "Steam 已有试玩"
-  },
-  {
     "title": "夜猫子因健康提前退休风险高七成（芬兰十二年研究）",
     "url": "https://sciencedaily.com/releases/2026/11/261128014308.htm",
     "category": "健康·睡眠",
@@ -70,5 +64,17 @@
     "url": "https://sciencedaily.com/releases/2026/11/261113231624.htm",
     "category": "健康·睡眠",
     "note": "实用的日常作息建议"
+  },
+  {
+    "title": "Claude Code 高手技巧：用 /permissions 通配规则预先放行安全命令",
+    "url": "https://support.claude.com/en/articles/14554000-claude-code-power-user-tips",
+    "category": "AI·克劳德技巧",
+    "note": "同文另有验证技巧（浏览器扩展、/simplify）与每次纠错后更新 CLAUDE.md，可分天使用（注意避开七天内重复网址）"
+  },
+  {
+    "title": "GamesRadar：角色扮演的未来是等距视角",
+    "url": "https://www.gamesradar.com/games/rpg/the-future-of-rpgs-is-isometric/",
+    "category": "游戏·等距角色扮演",
+    "note": "深度评论，谈博德之门三之后等距 CRPG 复兴"
   }
 ]
