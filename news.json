@@ -1,41 +1,41 @@
 {
-  "updated": "12月9日 20点",
+  "updated": "12月9日 21点",
   "items": [
     {
-      "title": "传克劳德新版上下文将翻倍至两百万词元",
+      "title": "科希尔开源转录二代纳米版手机可离线跑",
       "category": "AI·新模型",
-      "source": "AIbase",
-      "url": "https://news.aibase.com/zh/news/785639333554463544",
-      "why": "年末各家新模型将密集上新，提前了解可选最强工具"
+      "source": "Cohere / TechCrunch",
+      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "why": "开源语音转写模型，错词率约百分之四点四，可本地转录访谈和课堂录音"
     },
     {
-      "title": "克劳德编程一句话批量转录访谈录音成稿",
-      "category": "AI·克劳德技巧",
-      "source": "ykdojo/claude-code-tips",
-      "url": "https://github.com/ykdojo/claude-code-tips",
-      "why": "不写代码也能让克劳德批量处理访谈和数据，节省研究时间"
+      "title": "播客拆解智能咨询副业按项目收两千美元",
+      "category": "AI·变现",
+      "source": "Surviving AI 播客",
+      "url": "https://survivingai.buzzsprout.com/2567506/episodes/18927024-side-income-vs-ai-job-loss-how-a-2-000-month-side-business-covers-57-of-expenses",
+      "why": "讲清智能咨询副业的定价、工具和起步清单，专家咨询时薪一百五至三百美元"
     },
     {
-      "title": "澳洲央行行长称若衰退能降通胀不算失败",
+      "title": "美联储今晚议息加息概率九成五澳元承压",
       "category": "经济",
-      "source": "Grafa",
-      "url": "https://grafa.com/en/news/australia/rba-governor-bullock-warns-of-recession-risk-as-rates-hold-at-4-85",
-      "why": "央行维持高利率且市场押明年降息，直接影响房贷还款"
+      "source": "FinScans / FXStreet",
+      "url": "https://finscans.com/news/2026/12/09/audusd-holds-at-06580-as-china-inflation-data-meets",
+      "why": "美联储加息压低澳元、推高进口通胀，影响澳洲央行明年降息时点"
     },
     {
-      "title": "开拓者开发商十周年称绝不放弃等距游戏",
+      "title": "盘点明年十款值得期待的等距回合制新作",
       "category": "游戏·角色扮演",
-      "source": "GamesRadar",
-      "url": "https://www.gamesradar.com/games/rpg/pathfinder-and-warhammer-40k-rpg-developer-owlcat-games-on-speedrunning-its-first-10-years-and-what-comes-next-we-wont-be-quitting-the-crpg-genre/",
-      "why": "等距角色扮演主力厂商承诺继续做该类型，新作在制作中"
+      "source": "Turn Based Lovers",
+      "url": "https://turnbasedlovers.com/lists/top-10-upcoming-isometric-turn-based-rpgs-to-watch-in-2027/",
+      "why": "提前规划明年值得玩的等距回合制角色扮演游戏"
     },
     {
-      "title": "体育总局定调中超明年要冲亚洲一流联赛",
-      "category": "中国足球",
-      "source": "光明网",
-      "url": "https://m.gmw.cn/2026-12/06/content_1304592295.htm",
-      "why": "中超明年改革方向定调，关注联赛质量与净比赛时间"
+      "title": "法国试验每天冥想二十分钟四周抑郁减轻",
+      "category": "健康·冥想",
+      "source": "PsyPost / Mindfulness",
+      "url": "https://www.psypost.org/two-styles-of-meditation-eased-depressive-symptoms-in-a-four-week-trial-possibly-through-different-routes/",
+      "why": "专注式和自我探询式冥想每天二十分钟，四周都能减轻抑郁情绪"
     }
   ],
-  "text": "传克劳德新版上下文将翻倍至两百万词元\n克劳德编程一句话批量转录访谈录音成稿\n澳洲央行行长称若衰退能降通胀不算失败\n开拓者开发商十周年称绝不放弃等距游戏\n体育总局定调中超明年要冲亚洲一流联赛"
+  "text": "科希尔开源转录二代纳米版手机可离线跑\n播客拆解智能咨询副业按项目收两千美元\n美联储今晚议息加息概率九成五澳元承压\n盘点明年十款值得期待的等距回合制新作\n法国试验每天冥想二十分钟四周抑郁减轻"
 }

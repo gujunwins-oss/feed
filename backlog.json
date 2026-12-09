@@ -60,12 +60,6 @@
     "note": "APA Monitor 2026年10月专题"
   },
   {
-    "title": "十款值得期待的二七年等距回合制角色扮演",
-    "url": "https://turnbasedlovers.com/lists/top-10-upcoming-isometric-turn-based-rpgs-to-watch-in-2027/",
-    "category": "游戏·角色扮演",
-    "note": "可拆分逐日介绍"
-  },
-  {
     "title": "Esoteric Ebb 讽刺牧师题材CRPG公布发售窗口",
     "url": "https://turnbasedlovers.com/news/esoteric-ebbs-satirical-cleric-crpg-finally-gets-a-launch-window-alongside-new-trailer/",
     "category": "游戏·角色扮演",
@@ -82,5 +76,11 @@
     "url": "https://cdn.jsdelivr.net/gh/ykdojo/claude-code-tips@main/README.md",
     "category": "AI·克劳德技巧",
     "note": "同一合集，可分多日逐条提供：第25条文献研究并逐条核实、第8条交接文档"
+  },
+  {
+    "title": "Mercor：专家为AI模型打分训练的副业（法律、教育、咨询等领域）",
+    "url": "https://mercor.com/resources/experts/best-ai-side-hustles/",
+    "category": "AI·变现",
+    "note": "费率未注明来源，宜谨慎引用"
   }
 ]
