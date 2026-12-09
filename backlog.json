@@ -24,12 +24,6 @@
     "note": "12月9日上线，同文含战争传说新扩展"
   },
   {
-    "title": "规律作息与更少疼痛和抑郁相关",
-    "url": "https://sciencedaily.com/releases/2026/11/261113231624.htm",
-    "category": "健康·睡眠",
-    "note": "实用的日常作息建议"
-  },
-  {
     "title": "Claude Code 高手技巧：用 /permissions 通配规则预先放行安全命令",
     "url": "https://support.claude.com/en/articles/14554000-claude-code-power-user-tips",
     "category": "AI·克劳德技巧",
@@ -54,12 +48,6 @@
     "note": "ScienceDaily 2026-11-16：非药物改善睡眠的新技术"
   },
   {
-    "title": "拉瑞安神界：战斗设计重返元素互动",
-    "url": "https://www.pcgamer.com/games/rpg/larian-design-lead-on-divinity-combat-the-big-thing-that-is-coming-back-is-the-elemental-interactions/",
-    "category": "游戏·角色扮演",
-    "note": "神界系列专题第二篇"
-  },
-  {
     "title": "拉瑞安神界：世界会随选择大幅改变",
     "url": "https://www.pcgamer.com/games/rpg/larian-says-divinity-will-go-hard-on-world-changes-and-it-sounds-to-me-like-what-if-you-could-see-bg3s-shadow-cursed-lands-after-you-uncurse-them/",
     "category": "游戏·角色扮演",
@@ -82,5 +70,17 @@
     "url": "https://turnbasedlovers.com/news/esoteric-ebbs-satirical-cleric-crpg-finally-gets-a-launch-window-alongside-new-trailer/",
     "category": "游戏·角色扮演",
     "note": "等距叙事CRPG新消息"
+  },
+  {
+    "title": "Owlcat 十周年：不会离开CRPG，暗黑异端在制作中",
+    "url": "https://www.gamesradar.com/games/rpg/pathfinder-and-warhammer-40k-rpg-developer-owlcat-games-on-speedrunning-its-first-10-years-and-what-comes-next-we-wont-be-quitting-the-crpg-genre/",
+    "category": "游戏·角色扮演",
+    "note": "GamesRadar 2026-08 专访"
+  },
+  {
+    "title": "等距CRPG将是角色扮演的未来",
+    "url": "https://www.gamesradar.com/games/rpg/the-future-of-rpgs-is-isometric/",
+    "category": "游戏·角色扮演",
+    "note": "GamesRadar 2026-03 评论：博德之门三与极乐迪斯科之后的等距复兴"
   }
 ]
