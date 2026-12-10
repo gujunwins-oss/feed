@@ -1,41 +1,34 @@
 {
-  "updated": "12月10日 19点",
+  "updated": "12月10日 20点",
   "items": [
     {
-      "title": "數學家用克勞德編程按文件行號精準審稿",
-      "category": "AI·克劳德技巧",
-      "source": "University of Oregon（Lipshitz）",
-      "url": "https://pages.uoregon.edu/lipshitz/projects/claude/index.html",
-      "why": "用 /init 生成 CLAUDE.md，再用 @文件加行号让克劳德逐段审稿，适合论文校对和合作者版本追踪"
+      "title": "用克勞德學者多開題未多發",
+      "category": "AI·克劳德用法",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/research/social-science-rct",
+      "why": "960名社会科学学者随机试验：用克劳德编程者多开一成四实证项目，但投稿量无显著增加；瓶颈在数据获取和写作，需围绕智能体重构整个研究流程"
     },
     {
-      "title": "智能工作坊七成課件複用三成定製更賺錢",
-      "category": "AI·变现",
-      "source": "Startupik",
-      "url": "https://startupik.com/ai-workshop-business-model-how-one-day-trainings-make-money/",
-      "why": "一日企业AI工作坊的报价与获客：课程七成标准化、三成按客户定制，可直接套用到高管教育副业"
+      "title": "論文一篇沒多續費從不落下",
+      "category": "笑話",
+      "source": "",
+      "url": "",
+      "why": "接上一条：试用结束后付费比例翻倍"
     },
     {
-      "title": "澳洲年中預算週五出爐料通脹失業均偏高",
+      "title": "澳房價或再跌百分之六見底",
       "category": "经济",
-      "source": "ABC News",
-      "url": "https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258",
-      "why": "财政部预测或显示通胀和失业高于预期、百余项削支；预算松紧会影响澳洲央行明年何时降息"
+      "source": "CommBank",
+      "url": "https://www.commbank.com.au/articles/newsroom/2026/12/how-much-further-could-australian-home-prices-fall.html",
+      "why": "联邦银行维持澳洲房价峰谷跌一成四预测，现已跌八点五个百分点，预计二〇二七年下半年降息后企稳，关系房产估值和房贷"
     },
     {
-      "title": "足球經理二七新手戰術指南從陣型到指令",
-      "category": "游戏·足球经理",
-      "source": "Green Man Gaming",
-      "url": "https://www.greenmangaming.com/blog/best-football-manager-27-tactics-for-beginners/",
-      "why": "FM27入门战术梳理：常用阵型与球队指令搭配，新存档开局可参考"
-    },
-    {
-      "title": "研究稱三成日常互動含談判常談者更幸福",
-      "category": "研究·谈判",
-      "source": "ESMT Berlin",
-      "url": "https://esmt.berlin/about/press/negotiation-routine-part-daily-life-not-rare-high-stakes-event-finds-new-study-esmt",
-      "why": "302人经验取样、5286条数据：三成以上日常互动含谈判，与同事互动中达54%；谈判多者整体幸福感更高，可用于谈判课"
+      "title": "好上司反令完美控成工作狂",
+      "category": "研究·工作狂",
+      "source": "Scimex / Human Relations",
+      "url": "https://www.scimex.org/newsfeed/perfect-employees-and-managers-may-not-be-the-perfect-match",
+      "why": "三项研究七百余名员工：想在上司面前显得完美的员工，遇到支持型领导反而更投入过度、更工作狂，可用于领导力课"
     }
   ],
-  "text": "數學家用克勞德編程按文件行號精準審稿\n智能工作坊七成課件複用三成定製更賺錢\n澳洲年中預算週五出爐料通脹失業均偏高\n足球經理二七新手戰術指南從陣型到指令\n研究稱三成日常互動含談判常談者更幸福"
+  "text": "用克勞德學者多開題未多發\n論文一篇沒多續費從不落下\n澳房價或再跌百分之六見底\n好上司反令完美控成工作狂"
 }

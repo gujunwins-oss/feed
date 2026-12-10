@@ -42,12 +42,6 @@
     "note": "价格对比角度，可另日用"
   },
   {
-    "title": "联邦银行：澳洲央行明年八月和十一月降息至四点三五，房价或跌一成四",
-    "url": "https://www.commbank.com.au/articles/newsroom/2026/12/commbank-view-domestic-view.html",
-    "category": "经济",
-    "note": "十二月三日发布，经济槽位无新闻时可用"
-  },
-  {
     "title": "等距暗黑动作角色扮演沃尔肯二：二〇二七年路线图与第三次测试",
     "url": "https://worthplaying.com/article/2026/12/7/news/151596-wolcen-ii-details-2027-roadmap-ahead-of-q2-2027-steam-early-access-launch/",
     "category": "游戏·角色扮演",
@@ -58,5 +52,11 @@
     "url": "https://fastcompany.com/91651594/workers-are-languishing-new-data-says-the-remedy-is-this",
     "category": "研究·领导力",
     "note": "2026年12月3日，4420名员工8000份调查"
+  },
+  {
+    "title": "优化陷阱：职场健康计划如何制造工作成瘾者",
+    "url": "https://businessthink.unsw.edu.au/articles/workplace-wellness-programs-work-addiction",
+    "category": "研究·工作狂",
+    "note": "Organisation Studies 概念论文：工作狂与“被优化的成瘾者”两种形象，附八条给管理者的建议"
   }
 ]
