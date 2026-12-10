@@ -1,41 +1,41 @@
 {
- "updated": "12月10日 15點",
+ "updated": "12月10日 16點",
  "items": [
   {
-   "title": "克勞德貼入調查數據一句話生成交互圖表",
+   "title": "谷歌雙子座四語音版上線回應提速三倍多",
+   "category": "AI·新模型",
+   "source": "Android Authority",
+   "url": "https://www.androidauthority.com/gemini-4-live-and-live-translate-launch-3742277/",
+   "why": "谷歌语音模型首音延迟降到约零点四秒，实时翻译覆盖七十多种语言，可对比克劳德语音功能选工具"
+  },
+  {
+   "title": "克勞德小工具一鍵裝成電腦應用免寫代碼",
    "category": "AI·克劳德技巧",
-   "source": "Cash & Cache",
-   "url": "https://cashandcache.substack.com/p/claude-just-had-a-crazy-2026-the",
-   "why": "把问卷或实验结果直接贴进对话，让克劳德生成可交互图表并导出网页文件，适合课件和组会汇报"
+   "source": "Tom's Guide",
+   "url": "https://www.tomsguide.com/ai/claude/claude-just-got-a-major-update-that-lets-you-build-your-own-desktop-apps-no-coding-required",
+   "why": "让克劳德做好的小工具在分享菜单选“安装为应用”，就能像普通软件一样在Mac或Windows上打开，适合把常用教学或研究工具固定下来"
   },
   {
-   "title": "七位數智能諮詢經驗先自己做工具再公開",
-   "category": "AI·变现",
-   "source": "Every",
-   "url": "https://every.to/p/how-we-built-a-7-figure-ai-consulting-business-in-less-than-a-yea",
-   "why": "一年做到七位数咨询收入的团队总结：做实践者而非顾问，公开实验过程，客户会主动上门"
-  },
-  {
-   "title": "澳洲急召數百家銀行和超級基金開網安會",
+   "title": "西太銀行稱澳洲加息結束明年八月或降息",
    "category": "经济",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196",
-   "why": "多家大企业和银行遭网络攻击，监管机构紧急召集银行、超级年金和保险机构开会，留意网银和年金账户安全及诈骗邮件"
+   "source": "Westpac IQ",
+   "url": "https://www.westpaciq.com.au/economics/2026/12/westpac-housing-pulse-december-2026",
+   "why": "西太银行认为澳洲央行加息周期已结束，最早明年八月降息，同时预计全国房价从高点下跌约一成三，关系房贷和投资房估值"
   },
   {
-   "title": "星際探索者餘暉隊伍制角色扮演一月上線",
+   "title": "怪物廚師白天獵怪晚上開店角色扮演試玩",
    "category": "游戏·角色扮演",
-   "source": "RPG Site",
-   "url": "https://www.rpgsite.net/news/21879-party-based-crpg-starfinder-afterlight-launches-in-early-access-on-january-21-2027",
-   "why": "开拓者同系列科幻队伍制角色扮演，二〇二七年一月二十一日登陆PC抢先体验，先开放第一幕"
+   "source": "Gamer Social Club",
+   "url": "https://gamersocialclub.ca/2026/12/09/everything-we-saw-at-the-day-of-the-devs-the-game-awards-edition-2026-showcase/",
+   "why": "游戏大奖开发者日展示的PC动作角色扮演新作，白天猎杀怪物晚上经营旅店，试玩版已上线，预计二〇二七年第三季度发售"
   },
   {
-   "title": "首位歸化國腳李可傷病纏身或在申花退役",
-   "category": "中国足球·申花",
-   "source": "新浪体育 / 体坛周报",
-   "url": "https://sports.sina.cn/2026-12-05/detail-inkcathq7980579.d.html",
-   "why": "亚冠二级小组赛后李可称自己应该结束了，小腿动脉栓塞困扰多年，申花官方尚未确认"
+   "title": "研究稱工作狂上司讓新員工更投入上手快",
+   "category": "研究·领导力",
+   "source": "Behavioral Sciences / PMC",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13510286/",
+   "why": "三百七十五名新员工三轮追踪调查：工作狂领导通过提升新人投入度促进任务掌握和角色清晰，认同领导时效果更强，可作工作狂研究的新证据"
   }
  ],
- "text": "克勞德貼入調查數據一句話生成交互圖表\n七位數智能諮詢經驗先自己做工具再公開\n澳洲急召數百家銀行和超級基金開網安會\n星際探索者餘暉隊伍制角色扮演一月上線\n首位歸化國腳李可傷病纏身或在申花退役"
+ "text": "谷歌雙子座四語音版上線回應提速三倍多\n克勞德小工具一鍵裝成電腦應用免寫代碼\n西太銀行稱澳洲加息結束明年八月或降息\n怪物廚師白天獵怪晚上開店角色扮演試玩\n研究稱工作狂上司讓新員工更投入上手快"
 }
