@@ -28,5 +28,11 @@
     "url": "https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x",
     "category": "AI·新模型",
     "note": "价格对比角度，可另日用"
+  },
+  {
+    "title": "Claude Code 高手技巧（二）：/batch 把大迁移分给多个工作树代理各开PR",
+    "url": "https://support.claude.com/en/articles/14554000-claude-code-power-user-tips",
+    "category": "AI·Claude技巧",
+    "note": "同一官方页另一条技巧，可隔日使用（URL 为规范地址）"
   }
 ]
