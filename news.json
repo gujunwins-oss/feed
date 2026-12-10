@@ -1,41 +1,41 @@
 {
- "updated": "12月10日 16點",
+ "updated": "12月10日 17點",
  "items": [
   {
-   "title": "谷歌雙子座四語音版上線回應提速三倍多",
-   "category": "AI·新模型",
-   "source": "Android Authority",
-   "url": "https://www.androidauthority.com/gemini-4-live-and-live-translate-launch-3742277/",
-   "why": "谷歌语音模型首音延迟降到约零点四秒，实时翻译覆盖七十多种语言，可对比克劳德语音功能选工具"
-  },
-  {
-   "title": "克勞德小工具一鍵裝成電腦應用免寫代碼",
+   "title": "教授用克勞德編程備課先配三個技能起步",
    "category": "AI·克劳德技巧",
-   "source": "Tom's Guide",
-   "url": "https://www.tomsguide.com/ai/claude/claude-just-got-a-major-update-that-lets-you-build-your-own-desktop-apps-no-coding-required",
-   "why": "让克劳德做好的小工具在分享菜单选“安装为应用”，就能像普通软件一样在Mac或Windows上打开，适合把常用教学或研究工具固定下来"
+   "source": "Pedro H. C. Sant'Anna",
+   "url": "https://psantanna.com/claude-code-my-workflow/workflow-guide",
+   "why": "经济学教授的克劳德编程备课流程：先只写说明文件加编译、校对、提交三个技能，再用无界面模式一句话批量编译全部讲义"
   },
   {
-   "title": "西太銀行稱澳洲加息結束明年八月或降息",
+   "title": "智能副業做市場調研報告單份收兩千美元",
+   "category": "AI·变现",
+   "source": "DEV Community (ComputeLeap)",
+   "url": "https://dev.to/max_quimby/10-ai-side-hustles-that-actually-work-in-2026-with-real-numbers-cf4",
+   "why": "十种智能副业估算对比：市场调研报告每份约两千至五千美元，与教授的研究能力最匹配；数字为作者估算，提示词市场等被列为过度炒作"
+  },
+  {
+   "title": "澳洲預算週五削支近兩百億免給央行添亂",
    "category": "经济",
-   "source": "Westpac IQ",
-   "url": "https://www.westpaciq.com.au/economics/2026/12/westpac-housing-pulse-december-2026",
-   "why": "西太银行认为澳洲央行加息周期已结束，最早明年八月降息，同时预计全国房价从高点下跌约一成三，关系房贷和投资房估值"
+   "source": "CommBank",
+   "url": "https://www.commbank.com.au/articles/newsroom/2026/12/myefo-2026-preview-do-no-harm.html",
+   "why": "澳洲年中预算更新十二月十一日公布，联邦银行预计削支约一百八十五亿澳元、不新增生活补贴，以免推高通胀逼央行再加息"
   },
   {
-   "title": "怪物廚師白天獵怪晚上開店角色扮演試玩",
+   "title": "流放之路二一點零補丁說明長三萬六千字",
    "category": "游戏·角色扮演",
-   "source": "Gamer Social Club",
-   "url": "https://gamersocialclub.ca/2026/12/09/everything-we-saw-at-the-day-of-the-devs-the-game-awards-edition-2026-showcase/",
-   "why": "游戏大奖开发者日展示的PC动作角色扮演新作，白天猎杀怪物晚上经营旅店，试玩版已上线，预计二〇二七年第三季度发售"
+   "source": "PC Gamer",
+   "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2s-1-0-patch-notes-are-36-000-words-long-heres-what-you-need-to-know-before-launch/",
+   "why": "等距动作角色扮演流放之路二正式版上线前发布三万六千字补丁说明，PC玩家看要点即可"
   },
   {
-   "title": "研究稱工作狂上司讓新員工更投入上手快",
-   "category": "研究·领导力",
-   "source": "Behavioral Sciences / PMC",
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13510286/",
-   "why": "三百七十五名新员工三轮追踪调查：工作狂领导通过提升新人投入度促进任务掌握和角色清晰，认同领导时效果更强，可作工作狂研究的新证据"
+   "title": "鬥羅三龍王傳說動畫首曝海報製作方換人",
+   "category": "动漫·网文改编",
+   "source": "新浪动漫",
+   "url": "https://cj.sina.com.cn/articles/view/7857201856/1d45362c001908wr8o",
+   "why": "网文改编动画斗罗大陆第三部龙王传说发布首张海报，承制方由玄机科技换成原力数字科技，腾讯视频独播"
   }
  ],
- "text": "谷歌雙子座四語音版上線回應提速三倍多\n克勞德小工具一鍵裝成電腦應用免寫代碼\n西太銀行稱澳洲加息結束明年八月或降息\n怪物廚師白天獵怪晚上開店角色扮演試玩\n研究稱工作狂上司讓新員工更投入上手快"
+ "text": "教授用克勞德編程備課先配三個技能起步\n智能副業做市場調研報告單份收兩千美元\n澳洲預算週五削支近兩百億免給央行添亂\n流放之路二一點零補丁說明長三萬六千字\n鬥羅三龍王傳說動畫首曝海報製作方換人"
 }
