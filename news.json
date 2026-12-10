@@ -2,33 +2,33 @@
   "updated": "12月10日 20点",
   "items": [
     {
-      "title": "用克勞德學者多開題未多發",
-      "category": "AI·克劳德用法",
-      "source": "Anthropic",
-      "url": "https://www.anthropic.com/research/social-science-rct",
-      "why": "960名社会科学学者随机试验：用克劳德编程者多开一成四实证项目，但投稿量无显著增加；瓶颈在数据获取和写作，需围绕智能体重构整个研究流程"
+      "title": "申花亞冠出線冬窗按需引援",
+      "category": "足球·申花",
+      "source": "懂球帝/网易",
+      "url": "https://www.163.com/dy/article/LDES89SJ0549BAP0.html",
+      "why": "申花已进亚冠精英联赛淘汰赛，俱乐部按教练组战术需要推进冬窗引援，新赛季约二月十日开打，元旦后集结赴海外冬训"
     },
     {
-      "title": "論文一篇沒多續費從不落下",
+      "title": "克勞德翻數據疑找到矮行星",
+      "category": "AI·克劳德用法",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+      "why": "Anthropic研究：克劳德在公开望远镜数据中筛出一颗矮行星候选体，展示用它深挖现成公开数据做科研的思路"
+    },
+    {
+      "title": "近六成員工萎靡放權最能治",
+      "category": "研究·领导力",
+      "source": "Fast Company",
+      "url": "https://fastcompany.com/91651594/workers-are-languishing-new-data-says-the-remedy-is-this",
+      "why": "伊利诺伊大学职场幸福研究：百分之五十七员工萎靡；上司分享信息并让员工参与决策时，高自主比例为七成四对两成五，可用于领导力教学"
+    },
+    {
+      "title": "我學會放權孩子學會了奪權",
       "category": "笑話",
       "source": "",
       "url": "",
-      "why": "接上一条：试用结束后付费比例翻倍"
-    },
-    {
-      "title": "澳房價或再跌百分之六見底",
-      "category": "经济",
-      "source": "CommBank",
-      "url": "https://www.commbank.com.au/articles/newsroom/2026/12/how-much-further-could-australian-home-prices-fall.html",
-      "why": "联邦银行维持澳洲房价峰谷跌一成四预测，现已跌八点五个百分点，预计二〇二七年下半年降息后企稳，关系房产估值和房贷"
-    },
-    {
-      "title": "好上司反令完美控成工作狂",
-      "category": "研究·工作狂",
-      "source": "Scimex / Human Relations",
-      "url": "https://www.scimex.org/newsfeed/perfect-employees-and-managers-may-not-be-the-perfect-match",
-      "why": "三项研究七百余名员工：想在上司面前显得完美的员工，遇到支持型领导反而更投入过度、更工作狂，可用于领导力课"
+      "why": "接上一条：领导力里的放权"
     }
   ],
-  "text": "用克勞德學者多開題未多發\n論文一篇沒多續費從不落下\n澳房價或再跌百分之六見底\n好上司反令完美控成工作狂"
+  "text": "申花亞冠出線冬窗按需引援\n克勞德翻數據疑找到矮行星\n近六成員工萎靡放權最能治\n我學會放權孩子學會了奪權"
 }
