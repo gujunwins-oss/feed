@@ -1,41 +1,41 @@
 {
-  "updated": "12月10日 12点",
-  "items": [
-    {
-      "title": "克勞德編程聊過三十輪先壓縮再開大任務",
-      "category": "AI·克劳德技巧",
-      "source": "DEV Community（Claude Code 高手技巧）",
-      "url": "https://dev.to/claudeguide/30-claude-code-tips-from-power-users-2026-1gh3",
-      "why": "会话超过三四十轮后先用 /compact 压缩上下文再交大任务；另可在 CLAUDE.md 写明禁止事项和测试命令"
-    },
-    {
-      "title": "專家幫智能公司訓練模型時薪均八十美元",
-      "category": "AI·变现",
-      "source": "Fast Company",
-      "url": "https://www.fastcompany.com/91568141/ai-companies-want-to-pick-your-brain-for-cash",
-      "why": "Mercor 等平台按小时付费请专业人士设计和评估任务，平均约八十美元一小时，可作学术专长的副业渠道"
-    },
-    {
-      "title": "澳洲約二十家銀行逆勢降房貸僅限新客戶",
-      "category": "经济",
-      "source": "Newsbeep（转载澳洲财经报道）",
-      "url": "https://www.newsbeep.com/au/992325/",
-      "why": "央行按兵不动后约二十家贷款机构下调浮动利率，但仅限新客户，四大行未跟；现有房贷可借此议价或考虑转贷"
-    },
-    {
-      "title": "舊共和國武士重製版截圖疑洩露畫風忠實",
-      "category": "游戏·角色扮演",
-      "source": "PC Gamer",
-      "url": "https://www.pcgamer.com/games/rpg/aspyrs-kotor-remake-purportedly-shown-in-leaked-screens-and-yup-looks-like-kotor-to-me/",
-      "why": "经典角色扮演重制版疑似截图流出，风格贴近原作，项目仍在推进"
-    },
-    {
-      "title": "申花冬窗大換血特謝拉馬納法等七人或走",
-      "category": "足球·申花",
-      "source": "新浪体育",
-      "url": "https://sports.sina.cn/china/2026-12-07/detail-inkchqqr3457770.d.html",
-      "why": "特谢拉、马纳法合同到期，李可或因伤退役，共七人可能离队；林良铭、钟义浩据报已基本谈妥加盟"
-    }
-  ],
-  "text": "克勞德編程聊過三十輪先壓縮再開大任務\n專家幫智能公司訓練模型時薪均八十美元\n澳洲約二十家銀行逆勢降房貸僅限新客戶\n舊共和國武士重製版截圖疑洩露畫風忠實\n申花冬窗大換血特謝拉馬納法等七人或走"
+ "updated": "12月10日 13点",
+ "items": [
+  {
+   "title": "阿里千問音頻新模型可分人轉錄多人錄音",
+   "category": "AI·最新模型",
+   "source": "阿里云百炼",
+   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models",
+   "why": "12月8日上线的音频理解模型能按说话人转录多人录音，适合访谈和会议整理"
+  },
+  {
+   "title": "克勞德編程新版輸入倉庫地址即可裝插件",
+   "category": "AI·克劳德技巧",
+   "source": "AI Parabellum",
+   "url": "https://aiparabellum.com/whats-new-in-claude-code-nov-30-dec-6/",
+   "why": "新版可用 /plugin install 加仓库地址直接装插件，另支持斜杠命令参数Tab补全；插件会运行代码，只装可信来源"
+  },
+  {
+   "title": "澳洲利率不變六十萬房貸明年多還兩千七",
+   "category": "经济",
+   "source": "The Nightly (AAP)",
+   "url": "https://thenightly.com.au/business/rba-decision-borrowers-not-out-of-the-woods-despite-likely-rate-hold-c-23266121",
+   "why": "今年五次加息的全年效应：即使利率维持四点八五，六十万房贷明年仍多还约两千七百澳元"
+  },
+  {
+   "title": "卡德洞窟首個資料片上線可扮演植物動物",
+   "category": "游戏·角色扮演",
+   "source": "RPG Site",
+   "url": "https://www.rpgsite.net/news/21543-caves-of-qud-dlc-release-date-expansion-diaspora-new-features",
+   "why": "经典角色扮演游戏首个资料片12月9日抢先体验，可从树或动物开局并变异成人"
+  },
+  {
+   "title": "起點清理智能代寫超一成網文三千部掉榜",
+   "category": "网文",
+   "source": "网易号/新商业派",
+   "url": "https://www.163.com/dy/article/L4UDBF2U0511T7D3.html",
+   "why": "起点对智能代写超一成的作品撤出榜单和推荐，说明网文平台对智能写作的底线"
+  }
+ ],
+ "text": "阿里千問音頻新模型可分人轉錄多人錄音\n克勞德編程新版輸入倉庫地址即可裝插件\n澳洲利率不變六十萬房貸明年多還兩千七\n卡德洞窟首個資料片上線可扮演植物動物\n起點清理智能代寫超一成網文三千部掉榜"
 }

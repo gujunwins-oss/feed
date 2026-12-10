@@ -1,62 +1,68 @@
 [
-  {
-    "title": "FM26 The Hare 4-2-3-1 战术",
-    "url": "https://www.fmscout.com/a-the-hare-4231-fm26-tactic.html",
-    "category": "游戏·足球经理",
-    "note": "FM Scout 战术系列第一篇；暂无 FM27 版本时备用"
-  },
-  {
-    "title": "FM26 加斯佩里尼 3-4-2-1 战术",
-    "url": "https://www.fmscout.com/a-gasperini-3421-atalanta-fm26-tactic.html",
-    "category": "游戏·足球经理",
-    "note": "FM Scout 战术系列第二篇"
-  },
-  {
-    "title": "FM26 泽曼 4-3-3 战术",
-    "url": "https://www.fmscout.com/a-zdenek-zeman-433-fm26-tactic.html",
-    "category": "游戏·足球经理",
-    "note": "FM Scout 战术系列第三篇"
-  },
-  {
-    "title": "FM27 新手战术指南",
-    "url": "https://www.greenmangaming.com/blog/best-football-manager-27-tactics-for-beginners/",
-    "category": "游戏·足球经理",
-    "note": "入门战术"
-  },
-  {
-    "title": "过度运动或让大脑难以入睡放松",
-    "url": "https://sciencedaily.com/releases/2026/11/261117033923.htm",
-    "category": "健康·睡眠",
-    "note": "ScienceDaily 2026-11-18：运动过量与大脑过度兴奋、睡眠受影响的研究"
-  },
-  {
-    "title": "可穿戴超声贴片无药提升快速眼动睡眠",
-    "url": "https://sciencedaily.com/releases/2026/11/261116014842.htm",
-    "category": "健康·睡眠",
-    "note": "ScienceDaily 2026-11-16：非药物改善睡眠的新技术"
-  },
-  {
-    "title": "Claude Code 技巧合集：遇重复任务让克劳德写成技能或脚本（第41条）",
-    "url": "https://cdn.jsdelivr.net/gh/ykdojo/claude-code-tips@main/README.md",
-    "category": "AI·克劳德技巧",
-    "note": "同一合集，可分多日逐条提供：第25条文献研究并逐条核实、第8条交接文档"
-  },
-  {
-    "title": "Anthropic：克劳德在公开望远镜数据中发现矮行星候选体",
-    "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
-    "category": "AI·克劳德用法",
-    "note": "克劳德自写图像对齐程序、五小时内找到候选体，可作科研用法案例"
-  },
-  {
-    "title": "APA Monitor：帮工作狂找回平衡（冥想训练随机试验等研究汇总）",
-    "url": "https://www.apa.org/monitor/2026/10/workaholics-balance",
-    "category": "研究·工作狂",
-    "note": "2026年10月综述，含冥想觉察训练降低工作狂倾向的随机试验、领导支持恢复的日记研究，可作研究或健康槽"
-  },
-  {
-    "title": "流放之路二 一点零版本三万六千字补丁要点",
-    "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2s-1-0-patch-notes-are-36-000-words-long-heres-what-you-need-to-know-before-launch/",
-    "category": "游戏·角色扮演",
-    "note": "PC动作角色扮演正式版上线前的改动汇总"
-  }
+ {
+  "title": "FM26 The Hare 4-2-3-1 战术",
+  "url": "https://www.fmscout.com/a-the-hare-4231-fm26-tactic.html",
+  "category": "游戏·足球经理",
+  "note": "FM Scout 战术系列第一篇；暂无 FM27 版本时备用"
+ },
+ {
+  "title": "FM26 加斯佩里尼 3-4-2-1 战术",
+  "url": "https://www.fmscout.com/a-gasperini-3421-atalanta-fm26-tactic.html",
+  "category": "游戏·足球经理",
+  "note": "FM Scout 战术系列第二篇"
+ },
+ {
+  "title": "FM26 泽曼 4-3-3 战术",
+  "url": "https://www.fmscout.com/a-zdenek-zeman-433-fm26-tactic.html",
+  "category": "游戏·足球经理",
+  "note": "FM Scout 战术系列第三篇"
+ },
+ {
+  "title": "FM27 新手战术指南",
+  "url": "https://www.greenmangaming.com/blog/best-football-manager-27-tactics-for-beginners/",
+  "category": "游戏·足球经理",
+  "note": "入门战术"
+ },
+ {
+  "title": "过度运动或让大脑难以入睡放松",
+  "url": "https://sciencedaily.com/releases/2026/11/261117033923.htm",
+  "category": "健康·睡眠",
+  "note": "ScienceDaily 2026-11-18：运动过量与大脑过度兴奋、睡眠受影响的研究"
+ },
+ {
+  "title": "可穿戴超声贴片无药提升快速眼动睡眠",
+  "url": "https://sciencedaily.com/releases/2026/11/261116014842.htm",
+  "category": "健康·睡眠",
+  "note": "ScienceDaily 2026-11-16：非药物改善睡眠的新技术"
+ },
+ {
+  "title": "Claude Code 技巧合集：遇重复任务让克劳德写成技能或脚本（第41条）",
+  "url": "https://cdn.jsdelivr.net/gh/ykdojo/claude-code-tips@main/README.md",
+  "category": "AI·克劳德技巧",
+  "note": "同一合集，可分多日逐条提供：第25条文献研究并逐条核实、第8条交接文档"
+ },
+ {
+  "title": "Anthropic：克劳德在公开望远镜数据中发现矮行星候选体",
+  "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+  "category": "AI·克劳德用法",
+  "note": "克劳德自写图像对齐程序、五小时内找到候选体，可作科研用法案例"
+ },
+ {
+  "title": "APA Monitor：帮工作狂找回平衡（冥想训练随机试验等研究汇总）",
+  "url": "https://www.apa.org/monitor/2026/10/workaholics-balance",
+  "category": "研究·工作狂",
+  "note": "2026年10月综述，含冥想觉察训练降低工作狂倾向的随机试验、领导支持恢复的日记研究，可作研究或健康槽"
+ },
+ {
+  "title": "流放之路二 一点零版本三万六千字补丁要点",
+  "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2s-1-0-patch-notes-are-36-000-words-long-heres-what-you-need-to-know-before-launch/",
+  "category": "游戏·角色扮演",
+  "note": "PC动作角色扮演正式版上线前的改动汇总"
+ },
+ {
+  "title": "Claude Code 每周更新：/autocompact 调整自动压缩阈值、/code-review 遵循 REVIEW.md",
+  "url": "https://aiparabellum.com/whats-new-in-claude-code-nov-30-dec-6/",
+  "category": "AI·克劳德技巧",
+  "note": "同文其余技巧，可另日提供"
+ }
 ]

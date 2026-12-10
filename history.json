@@ -1,502 +1,527 @@
 [
-  {
-    "title": "阿里千问四开源小模型可本地跑",
-    "url": "https://www.nocode.mba/ai-release-tracker/releases/qwen4-35b-a3b",
-    "shown": "2026-12-09"
-  },
-  {
-    "title": "克劳德现可在苹果手表语音对话",
-    "url": "https://support.claude.com/en/articles/18637277",
-    "shown": "2026-12-09"
-  },
-  {
-    "title": "澳洲央行维持利率通胀明年仍高",
-    "url": "https://www.abc.net.au/news/2026-12-08/reserve-bank-december-interest-rates-on-hold/107474602",
-    "shown": "2026-12-09"
-  },
-  {
-    "title": "战锤行商浪人最终资料片已上线",
-    "url": "https://turnbasedlovers.com/news/december-2026s-biggest-turn-based-rpg-releases/",
-    "shown": "2026-12-09"
-  },
-  {
-    "title": "美国心理学会支招工作狂找平衡",
-    "url": "https://www.apa.org/monitor/2026/10/workaholics-balance",
-    "shown": "2026-12-09"
-  },
-  {
-    "title": "专业加智能接项目时薪高三成四",
-    "url": "https://www.selfemployed.com/news/upwork-future-workforce-index-ai-earnings-2026/",
-    "shown": "2026-12-09"
-  },
-  {
-    "title": "设计功能并入克劳德旧站月中停",
-    "url": "https://support.claude.com/en/articles/12138966-release-notes",
-    "shown": "2026-12-09"
-  },
-  {
-    "title": "油价跌破九十美元通胀压力缓解",
-    "url": "https://www.narrowit.com/news/brent-below-90-opec-holds-quotas-iea-surplus-2026-12-08",
-    "shown": "2026-12-09"
-  },
-  {
-    "title": "足球经理二七四二三一战术详解",
-    "url": "https://www.thatlovepodcast.com/post/fm27-best-4-2-3-1-tactic-player-roles-team-instructions-and-setup-guide/",
-    "shown": "2026-12-09"
-  },
-  {
-    "title": "熬夜后运动二十分钟可护记忆力",
-    "url": "https://sciencedaily.com/releases/2026/11/261129061059.htm",
-    "shown": "2026-12-09"
-  },
-  {
-    "title": "稀宇四代多模态模型百万长文本",
-    "url": "https://www.nocode.mba/ai-release-tracker/releases/minimax-m4",
-    "shown": "2026-12-09"
-  },
-  {
-    "title": "克劳德编程先进规划模式再动手",
-    "url": "https://support.claude.com/en/articles/14554000-claude-code-power-user-tips",
-    "shown": "2026-12-09"
-  },
-  {
-    "title": "美联储料加息澳元跌至年内低点",
-    "url": "https://finscans.com/news/2026/12/08/audusd-trades-near-06560-as-rba-holds-rates-at-485-amid-fed",
-    "shown": "2026-12-09"
-  },
-  {
-    "title": "等距魂系新作记忆苏醒二月发售",
-    "url": "https://finalweapon.net/2026/12/01/isometric-soulslike-rpg-memoria-wake-releases-in-february-2027/",
-    "shown": "2026-12-09"
-  },
-  {
-    "title": "中超明年设工资帽青训投一成五",
-    "url": "https://www.chinadailyhk.com/article/643743",
-    "shown": "2026-12-09"
-  },
-  {
-    "title": "双子座四实时语音能边聊边思考",
-    "url": "https://www.nocode.mba/ai-release-tracker/2026/12",
-    "shown": "2026-12-09"
-  },
-  {
-    "title": "高管智能课程市场将增至三百亿",
-    "url": "https://aiweekly.co/alerts/elite-schools-cash-in-on-ai-executive-courses",
-    "shown": "2026-12-09"
-  },
-  {
-    "title": "全球十七家央行加息潮推高房贷",
-    "url": "https://oilprice.com/energy/oil-prices/global-central-banks-hike-interest-rates-amid-high-energy-prices.html",
-    "shown": "2026-12-09"
-  },
-  {
-    "title": "猫头鹰十周年坚守经典角色扮演",
-    "url": "https://www.gamesradar.com/games/rpg/pathfinder-and-warhammer-40k-rpg-developer-owlcat-games-on-speedrunning-its-first-10-years-and-what-comes-next-we-wont-be-quitting-the-crpg-genre/",
-    "shown": "2026-12-09"
-  },
-  {
-    "title": "一次正念练习可护心理健康四天",
-    "url": "https://www.psypost.org/how-a-single-mindful-moment-improves-mental-health-for-days/",
-    "shown": "2026-12-09"
-  },
-  {
-    "title": "克劳德工件可装成电脑桌面应用",
-    "url": "https://claude.com/resources/articles/install-as-app",
-    "shown": "2026-12-09T02:29:55+00:00"
-  },
-  {
-    "title": "自然杂志呼吁学者多接企业咨询",
-    "url": "https://news.slashdot.org/story/25/12/29/173237/why-academics-should-do-more-consulting",
-    "shown": "2026-12-09T02:29:55+00:00"
-  },
-  {
-    "title": "霍尔木兹石油流量仅剩战前一半",
-    "url": "https://www.morningstar.com/news/dow-jones/202612045861/the-week-in-oil-crude-between-surplus-prospects-middle-east-attacks",
-    "shown": "2026-12-09T02:29:55+00:00"
-  },
-  {
-    "title": "评论称等距视角是角色扮演未来",
-    "url": "https://www.gamesradar.com/games/rpg/the-future-of-rpgs-is-isometric/",
-    "shown": "2026-12-09T02:29:55+00:00"
-  },
-  {
-    "title": "武动乾坤动画第七季登腾讯视频",
-    "url": "https://www.chinawriter.com.cn/n1/2026/1127/c404023-40841672.html",
-    "shown": "2026-12-09T02:29:55+00:00"
-  },
-  {
-    "title": "莫利克教你按任务挑选最佳模型",
-    "url": "https://www.oneusefulthing.org/p/an-opinionated-guide-to-which-ai-b22",
-    "shown": "2026-12-09T03:30:56+00:00"
-  },
-  {
-    "title": "克劳德连接器支持技能后台任务",
-    "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
-    "shown": "2026-12-09T03:30:56+00:00"
-  },
-  {
-    "title": "澳洲消费信心连续十周低于七十",
-    "url": "https://wisevoter.com/world/au/2026/12/08/australian-consumer-confidence-falls-december-2026",
-    "shown": "2026-12-09T03:30:56+00:00"
-  },
-  {
-    "title": "足球经理二七实测三中卫胜率高",
-    "url": "https://ingenuityfantasy.com/feature-articles/fm27-best-tactics-tested/",
-    "shown": "2026-12-09T03:30:56+00:00"
-  },
-  {
-    "title": "夜猫子因病提前退休风险高七成",
-    "url": "https://sciencedaily.com/releases/2026/11/261128014308.htm",
-    "shown": "2026-12-09T03:30:56+00:00"
-  },
-  {
-    "title": "克劳德新版网页可分组整理对话",
-    "url": "https://www.testingcatalog.com/anthropic-rolling-out-a-new-look-for-claude-on-the-web/",
-    "shown": "2026-12-09T04:30:44+00:00"
-  },
-  {
-    "title": "莫利克谈组织智能鸿沟可做咨询",
-    "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
-    "shown": "2026-12-09T04:30:44+00:00"
-  },
-  {
-    "title": "十一家银行四天内下调固定利率",
-    "url": "https://www.canstar.com.au/news/house-prices-face-potential-292k-wipeout/",
-    "shown": "2026-12-09T04:30:44+00:00"
-  },
-  {
-    "title": "流放之路二正式版周末免费上线",
-    "url": "https://www.pcgamer.com/games/pc-game-release-dates-december-2026/",
-    "shown": "2026-12-09T04:30:44+00:00"
-  },
-  {
-    "title": "大连英博逆转夺冠中超观众大增",
-    "url": "https://www.chinadailyhk.com/article/643411",
-    "shown": "2026-12-09T04:30:44+00:00"
-  },
-  {
-    "title": "智谱五点四百万上下文价格低廉",
-    "url": "https://opper.ai/model-releases",
-    "shown": "2026-12-09T05:26:13+00:00"
-  },
-  {
-    "title": "克劳德答错时改原提示别再纠正",
-    "url": "https://ruben.substack.com/p/1800-hours-of-claude",
-    "shown": "2026-12-09T05:26:13+00:00"
-  },
-  {
-    "title": "胡塞袭沙特气厂布伦特油破九十",
-    "url": "https://za.investing.com/news/economy-news/asian-shares-extend-slump-as-ai-jitters-weigh-oil-aussie-dollar-fall-4615837",
-    "shown": "2026-12-09T05:26:13+00:00"
-  },
-  {
-    "title": "等距动作沃尔森二明年抢先体验",
-    "url": "https://worthplaying.com/article/2026/12/7/news/151596-wolcen-ii-details-2027-roadmap-ahead-of-q2-2027-steam-early-access-launch/",
-    "shown": "2026-12-09T05:26:13+00:00"
-  },
-  {
-    "title": "长期服用褪黑素心衰风险高九成",
-    "url": "https://sciencedaily.com/releases/2026/12/261203012508.htm",
-    "shown": "2026-12-09T05:26:13+00:00"
-  },
-  {
-    "title": "克劳德项目测试版可协调多线程",
-    "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
-    "shown": "2026-12-09T06:25:19+00:00"
-  },
-  {
-    "title": "管理专家兼职训模型时薪达百五",
-    "url": "https://www.sabrina.dev/p/8-income-streams-you-can-build-while-employed",
-    "shown": "2026-12-09T06:25:19+00:00"
-  },
-  {
-    "title": "两大银行预测澳洲央行二月加息",
-    "url": "https://tradingeconomics.com/australia/currency/news/510113",
-    "shown": "2026-12-09T06:25:19+00:00"
-  },
-  {
-    "title": "拉瑞安称神界抉择远超博德之门",
-    "url": "https://www.pcgamer.com/games/rpg/divinitys-choices-make-bg3-look-like-it-was-a-linear-game-says-larian-boss-swen-vincke/",
-    "shown": "2026-12-09T06:25:19+00:00"
-  },
-  {
-    "title": "三体动画短篇集十二月廿三上线",
-    "url": "https://tech.ifeng.com/c/8yHSv9gvJtl",
-    "shown": "2026-12-09T06:25:19+00:00"
-  },
-  {
-    "title": "千问四开源仅激活三十亿参数笔记本可跑",
-    "url": "https://writingmate.ai/blog/ai-news-week-of-2026-12-08",
-    "shown": "2026-12-09T06:35:45+00:00"
-  },
-  {
-    "title": "教授靠智能素养通讯开付费课接咨询演讲",
-    "url": "https://learngrowmonetize.substack.com/p/sam-illingworth-from-slow-ai-building",
-    "shown": "2026-12-09T06:35:45+00:00"
-  },
-  {
-    "title": "美国十年期国债破五厘全球房贷成本承压",
-    "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--09-december-2026-09122026",
-    "shown": "2026-12-09T06:35:45+00:00"
-  },
-  {
-    "title": "路途守望者作者推开放世界文字角色扮演",
-    "url": "https://www.pcgamer.com/games/rpg/the-creator-of-roadwarden-is-back-with-an-open-world-text-rpg-roadless/",
-    "shown": "2026-12-09T06:35:45+00:00"
-  },
-  {
-    "title": "同事工作狂若图私利会引发同僚背后诋毁",
-    "url": "https://www.psypost.org/the-social-fallout-of-working-alongside-an-office-workaholic/",
-    "shown": "2026-12-09T06:35:45+00:00"
-  },
-  {
-    "title": "克劳德编程设禁止规则防误删数据库文件",
-    "url": "https://dev.to/oikon/24-claude-code-tips-claudecodeadventcalendar-52b5",
-    "shown": "2026-12-09T07:30:05+00:00"
-  },
-  {
-    "title": "专家用碎片时间在问答平台付费答疑增收",
-    "url": "https://www.consumeraffairs.com/news/the-anti-hustle-hustle-is-booming-and-its-built-on-what-you-already-know-031926.html",
-    "shown": "2026-12-09T07:30:05+00:00"
-  },
-  {
-    "title": "澳洲央行利率稳四点八五市场押明年降息",
-    "url": "https://www.fxstreet.com/news/rba-expected-to-hold-interest-rates-at-485-amid-persistent-inflation-slower-growth-202612072330",
-    "shown": "2026-12-09T07:30:05+00:00"
-  },
-  {
-    "title": "足球经理二七新增战术效能机制应对攻略",
-    "url": "https://ingenuityfantasy.com/feature-articles/how-to-deal-with-the-new-tactical-effectiveness-in-fm27/",
-    "shown": "2026-12-09T07:30:05+00:00"
-  },
-  {
-    "title": "普切出任国青主帅剑指洛杉矶奥运预选赛",
-    "url": "https://m.gmw.cn/2026-12/06/content_1304592375.htm",
-    "shown": "2026-12-09T07:30:05+00:00"
-  },
-  {
-    "title": "克劳德技巧把成功流程写成技能一键复用",
-    "url": "https://www.aifire.co/p/10-claude-tips-to-make-everyday-work-easier-than-expected",
-    "shown": "2026-12-09T08:31:38+00:00"
-  },
-  {
-    "title": "专家办智能产品训练营百期成七位数副业",
-    "url": "https://marily.substack.com/p/how-i-grew-my-ai-pm-bootcamp-and",
-    "shown": "2026-12-09T08:31:38+00:00"
-  },
-  {
-    "title": "美国再制裁伊朗油运网布伦特稳九十美元",
-    "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-9-2026-brent-declines-0-3percent-to-90-5-wti-at-82-as-us-inventory-build-weighs-on-sentiment",
-    "shown": "2026-12-09T08:31:38+00:00"
-  },
-  {
-    "title": "拉瑞安新作神界战斗将回归元素互动玩法",
-    "url": "https://www.pcgamer.com/games/rpg/larian-design-lead-on-divinity-combat-the-big-thing-that-is-coming-back-is-the-elemental-interactions/",
-    "shown": "2026-12-09T08:31:38+00:00"
-  },
-  {
-    "title": "研究发现规律作息者疼痛更少抑郁也更轻",
-    "url": "https://sciencedaily.com/releases/2026/11/261113231624.htm",
-    "shown": "2026-12-09T08:31:38+00:00"
-  },
-  {
-    "title": "传克劳德新版上下文将翻倍至两百万词元",
-    "url": "https://news.aibase.com/zh/news/785639333554463544",
-    "shown": "2026-12-09T09:30:45+00:00"
-  },
-  {
-    "title": "克劳德编程一句话批量转录访谈录音成稿",
-    "url": "https://github.com/ykdojo/claude-code-tips",
-    "shown": "2026-12-09T09:30:45+00:00"
-  },
-  {
-    "title": "澳洲央行行长称若衰退能降通胀不算失败",
-    "url": "https://grafa.com/en/news/australia/rba-governor-bullock-warns-of-recession-risk-as-rates-hold-at-4-85",
-    "shown": "2026-12-09T09:30:45+00:00"
-  },
-  {
-    "title": "开拓者开发商十周年称绝不放弃等距游戏",
-    "url": "https://www.gamesradar.com/games/rpg/pathfinder-and-warhammer-40k-rpg-developer-owlcat-games-on-speedrunning-its-first-10-years-and-what-comes-next-we-wont-be-quitting-the-crpg-genre/",
-    "shown": "2026-12-09T09:30:45+00:00"
-  },
-  {
-    "title": "体育总局定调中超明年要冲亚洲一流联赛",
-    "url": "https://m.gmw.cn/2026-12/06/content_1304592295.htm",
-    "shown": "2026-12-09T09:30:45+00:00"
-  },
-  {
-    "title": "科希尔开源转录二代纳米版手机可离线跑",
-    "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
-    "shown": "2026-12-09T10:31:10+00:00"
-  },
-  {
-    "title": "播客拆解智能咨询副业按项目收两千美元",
-    "url": "https://survivingai.buzzsprout.com/2567506/episodes/18927024-side-income-vs-ai-job-loss-how-a-2-000-month-side-business-covers-57-of-expenses",
-    "shown": "2026-12-09T10:31:10+00:00"
-  },
-  {
-    "title": "美联储明晨议息加息概率九成五澳元承压",
-    "url": "https://finscans.com/news/2026/12/09/audusd-holds-at-06580-as-china-inflation-data-meets",
-    "shown": "2026-12-09T10:31:10+00:00"
-  },
-  {
-    "title": "盘点明年十款值得期待的等距回合制新作",
-    "url": "https://turnbasedlovers.com/lists/top-10-upcoming-isometric-turn-based-rpgs-to-watch-in-2027/",
-    "shown": "2026-12-09T10:31:10+00:00"
-  },
-  {
-    "title": "法国试验每天冥想二十分钟四周抑郁减轻",
-    "url": "https://www.psypost.org/two-styles-of-meditation-eased-depressive-symptoms-in-a-four-week-trial-possibly-through-different-routes/",
-    "shown": "2026-12-09T10:31:10+00:00"
-  },
-  {
-    "title": "克勞德連佐特羅文獻庫總結杜絕虛構引用",
-    "url": "https://groundwater.usu.edu/blog/2026/Academic-Usecase-with-Claude/",
-    "shown": "2026-12-09T20:32:37+00:00"
-  },
-  {
-    "title": "美塔新模型強化編程智能體取消長文加價",
-    "url": "https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1",
-    "shown": "2026-12-09T20:32:37+00:00"
-  },
-  {
-    "title": "美聯儲加息至四釐二五預告明年再加兩次",
-    "url": "https://www.stocktitan.net/articles/fed-rate-decision-december-9-2026",
-    "shown": "2026-12-09T20:32:37+00:00"
-  },
-  {
-    "title": "中世紀傭兵團角色扮演僱傭之刃搶先體驗",
-    "url": "https://turnbasedlovers.com/news/new-turn-based-rpgs-to-play-december-05-2026/",
-    "shown": "2026-12-09T20:32:37+00:00"
-  },
-  {
-    "title": "申花絕殺柴楨成首支亞冠二級出線中超隊",
-    "url": "https://sports.sina.cn/china/2026-12-04/detail-inkaxtcn9904960.d.html",
-    "shown": "2026-12-09T20:32:37+00:00"
-  },
-  {
-    "title": "社科學者用克勞德半年實證項目多一成四",
-    "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-9-2026/",
-    "shown": "2026-12-09T21:32:16+00:00"
-  },
-  {
-    "title": "智能課程副業要半年到一年才有穩定收入",
-    "url": "https://mercor.com/resources/experts/best-ai-side-hustles/",
-    "shown": "2026-12-09T21:32:16+00:00"
-  },
-  {
-    "title": "美國加息澳元跌至六五點七美分央行更難",
-    "url": "https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258",
-    "shown": "2026-12-09T21:32:16+00:00"
-  },
-  {
-    "title": "戰錘行商浪人終章上線新增泣血聖女同伴",
-    "url": "https://www.pcgamer.com/games/rpg/rogue-trader-is-coming-to-an-end-with-miracles-madness-and-tears-of-blood/",
-    "shown": "2026-12-09T21:32:16+00:00"
-  },
-  {
-    "title": "五十七項腦研究顯示失眠者丘腦區域縮小",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261104012303.htm",
-    "shown": "2026-12-09T21:32:16+00:00"
-  },
-  {
-    "title": "克勞德探索頁上線可複製同事做的小工具",
-    "url": "https://9to5mac.com/2026/12/09/anthropic-launches-explore-for-sharing-claude-tools-at-work/",
-    "shown": "2026-12-09T22:27:18+00:00"
-  },
-  {
-    "title": "谷歌納米香蕉三上線可分圖層做透明底圖",
-    "url": "https://agihunt.info/en/daily/2026-12-09",
-    "shown": "2026-12-09T22:27:18+00:00"
-  },
-  {
-    "title": "經濟學家稱澳洲央行明年上半年或再加息",
-    "url": "https://news.ssbcrack.com/australians-urged-to-brace-for-stubborn-inflation-and-possible-mortgage-rate-rises-in-2027/",
-    "shown": "2026-12-09T22:27:18+00:00"
-  },
-  {
-    "title": "戰爭傳說新資料片上線免費加入騎馬作戰",
-    "url": "https://rpgamer.com/2026/11/wartaless-knights-of-fardensa-expansion-set-for-december/",
-    "shown": "2026-12-09T22:27:18+00:00"
-  },
-  {
-    "title": "鬥破劇場版蕭炎成炎帝刷新騰訊熱度紀錄",
-    "url": "https://www.chinawriter.com.cn/n1/2026/1130/c404023-40843168.html",
-    "shown": "2026-12-09T22:27:18+00:00"
-  },
-  {
-    "title": "克勞德學術指南一文一項目每週推送文獻",
-    "url": "https://cornwl.github.io/files/claude-academic-guide.html",
-    "shown": "2026-12-09T23:31:38+00:00"
-  },
-  {
-    "title": "付費書摘通訊月費七美元三個月收入破千",
-    "url": "https://www.sidehustleschool.com/guides/ai-side-hustles/",
-    "shown": "2026-12-09T23:31:38+00:00"
-  },
-  {
-    "title": "澳洲房價離頂跌近一成大行料共跌一成四",
-    "url": "https://www.mpamag.com/au/news/general/rbas-final-call-of-2026-what-to-expect/600033",
-    "shown": "2026-12-09T23:31:38+00:00"
-  },
-  {
-    "title": "拉瑞安新作神界世界會隨玩家選擇大變樣",
-    "url": "https://www.pcgamer.com/games/rpg/larian-says-divinity-will-go-hard-on-world-changes-and-it-sounds-to-me-like-what-if-you-could-see-bg3s-shadow-cursed-lands-after-you-uncurse-them/",
-    "shown": "2026-12-09T23:31:38+00:00"
-  },
-  {
-    "title": "想在好上司前顯完美的員工更易成工作狂",
-    "url": "https://ia.acs.org.au/article/2026/when-good-bosses-fuel-employee-burnout.html",
-    "shown": "2026-12-09T23:31:38+00:00"
-  },
-  {
-    "title": "信通院評測克勞德第一國產僅一款進前十",
-    "url": "http://k.sina.com.cn/article_5953189932_162d6782c067055yhr.html",
-    "shown": "2026-12-10T00:31:52+00:00"
-  },
-  {
-    "title": "亞馬遜首推萬億開源模型主打智能體編程",
-    "url": "https://letsdatascience.com/blog/amazon-ergo-wins-own-coding-tests-kimi-wins-public-ones",
-    "shown": "2026-12-10T00:31:52+00:00"
-  },
-  {
-    "title": "霍爾木茲船遇襲破一百五十起油價反走低",
-    "url": "https://engine.online/news/middle-east-war-oil-unbothered-by-attacks-on-commercial-vessels-8509",
-    "shown": "2026-12-10T00:31:52+00:00"
-  },
-  {
-    "title": "足球經理二七年末更新少遠射球探懂戰術",
-    "url": "https://realsport101.com/article/football-manager-27-update-2720-brings-massive-match-engine-tactical-effectiveness-and-ui-improvements",
-    "shown": "2026-12-10T00:31:52+00:00"
-  },
-  {
-    "title": "玄鑑仙族等六部中國網文入藏大英圖書館",
-    "url": "https://www.ifanr.com/digest/1697274",
-    "shown": "2026-12-10T00:31:52+00:00"
-  },
-  {
-    "title": "克勞德編程聊過三十輪先壓縮再開大任務",
-    "url": "https://dev.to/claudeguide/30-claude-code-tips-from-power-users-2026-1gh3",
-    "shown": "2026-12-10T01:45:00+00:00"
-  },
-  {
-    "title": "專家幫智能公司訓練模型時薪均八十美元",
-    "url": "https://www.fastcompany.com/91568141/ai-companies-want-to-pick-your-brain-for-cash",
-    "shown": "2026-12-10T01:45:00+00:00"
-  },
-  {
-    "title": "澳洲約二十家銀行逆勢降房貸僅限新客戶",
-    "url": "https://www.newsbeep.com/au/992325/",
-    "shown": "2026-12-10T01:45:00+00:00"
-  },
-  {
-    "title": "舊共和國武士重製版截圖疑洩露畫風忠實",
-    "url": "https://www.pcgamer.com/games/rpg/aspyrs-kotor-remake-purportedly-shown-in-leaked-screens-and-yup-looks-like-kotor-to-me/",
-    "shown": "2026-12-10T01:45:00+00:00"
-  },
-  {
-    "title": "申花冬窗大換血特謝拉馬納法等七人或走",
-    "url": "https://sports.sina.cn/china/2026-12-07/detail-inkchqqr3457770.d.html",
-    "shown": "2026-12-10T01:45:00+00:00"
-  }
+ {
+  "title": "阿里千问四开源小模型可本地跑",
+  "url": "https://www.nocode.mba/ai-release-tracker/releases/qwen4-35b-a3b",
+  "shown": "2026-12-09"
+ },
+ {
+  "title": "克劳德现可在苹果手表语音对话",
+  "url": "https://support.claude.com/en/articles/18637277",
+  "shown": "2026-12-09"
+ },
+ {
+  "title": "澳洲央行维持利率通胀明年仍高",
+  "url": "https://www.abc.net.au/news/2026-12-08/reserve-bank-december-interest-rates-on-hold/107474602",
+  "shown": "2026-12-09"
+ },
+ {
+  "title": "战锤行商浪人最终资料片已上线",
+  "url": "https://turnbasedlovers.com/news/december-2026s-biggest-turn-based-rpg-releases/",
+  "shown": "2026-12-09"
+ },
+ {
+  "title": "美国心理学会支招工作狂找平衡",
+  "url": "https://www.apa.org/monitor/2026/10/workaholics-balance",
+  "shown": "2026-12-09"
+ },
+ {
+  "title": "专业加智能接项目时薪高三成四",
+  "url": "https://www.selfemployed.com/news/upwork-future-workforce-index-ai-earnings-2026/",
+  "shown": "2026-12-09"
+ },
+ {
+  "title": "设计功能并入克劳德旧站月中停",
+  "url": "https://support.claude.com/en/articles/12138966-release-notes",
+  "shown": "2026-12-09"
+ },
+ {
+  "title": "油价跌破九十美元通胀压力缓解",
+  "url": "https://www.narrowit.com/news/brent-below-90-opec-holds-quotas-iea-surplus-2026-12-08",
+  "shown": "2026-12-09"
+ },
+ {
+  "title": "足球经理二七四二三一战术详解",
+  "url": "https://www.thatlovepodcast.com/post/fm27-best-4-2-3-1-tactic-player-roles-team-instructions-and-setup-guide/",
+  "shown": "2026-12-09"
+ },
+ {
+  "title": "熬夜后运动二十分钟可护记忆力",
+  "url": "https://sciencedaily.com/releases/2026/11/261129061059.htm",
+  "shown": "2026-12-09"
+ },
+ {
+  "title": "稀宇四代多模态模型百万长文本",
+  "url": "https://www.nocode.mba/ai-release-tracker/releases/minimax-m4",
+  "shown": "2026-12-09"
+ },
+ {
+  "title": "克劳德编程先进规划模式再动手",
+  "url": "https://support.claude.com/en/articles/14554000-claude-code-power-user-tips",
+  "shown": "2026-12-09"
+ },
+ {
+  "title": "美联储料加息澳元跌至年内低点",
+  "url": "https://finscans.com/news/2026/12/08/audusd-trades-near-06560-as-rba-holds-rates-at-485-amid-fed",
+  "shown": "2026-12-09"
+ },
+ {
+  "title": "等距魂系新作记忆苏醒二月发售",
+  "url": "https://finalweapon.net/2026/12/01/isometric-soulslike-rpg-memoria-wake-releases-in-february-2027/",
+  "shown": "2026-12-09"
+ },
+ {
+  "title": "中超明年设工资帽青训投一成五",
+  "url": "https://www.chinadailyhk.com/article/643743",
+  "shown": "2026-12-09"
+ },
+ {
+  "title": "双子座四实时语音能边聊边思考",
+  "url": "https://www.nocode.mba/ai-release-tracker/2026/12",
+  "shown": "2026-12-09"
+ },
+ {
+  "title": "高管智能课程市场将增至三百亿",
+  "url": "https://aiweekly.co/alerts/elite-schools-cash-in-on-ai-executive-courses",
+  "shown": "2026-12-09"
+ },
+ {
+  "title": "全球十七家央行加息潮推高房贷",
+  "url": "https://oilprice.com/energy/oil-prices/global-central-banks-hike-interest-rates-amid-high-energy-prices.html",
+  "shown": "2026-12-09"
+ },
+ {
+  "title": "猫头鹰十周年坚守经典角色扮演",
+  "url": "https://www.gamesradar.com/games/rpg/pathfinder-and-warhammer-40k-rpg-developer-owlcat-games-on-speedrunning-its-first-10-years-and-what-comes-next-we-wont-be-quitting-the-crpg-genre/",
+  "shown": "2026-12-09"
+ },
+ {
+  "title": "一次正念练习可护心理健康四天",
+  "url": "https://www.psypost.org/how-a-single-mindful-moment-improves-mental-health-for-days/",
+  "shown": "2026-12-09"
+ },
+ {
+  "title": "克劳德工件可装成电脑桌面应用",
+  "url": "https://claude.com/resources/articles/install-as-app",
+  "shown": "2026-12-09T02:29:55+00:00"
+ },
+ {
+  "title": "自然杂志呼吁学者多接企业咨询",
+  "url": "https://news.slashdot.org/story/25/12/29/173237/why-academics-should-do-more-consulting",
+  "shown": "2026-12-09T02:29:55+00:00"
+ },
+ {
+  "title": "霍尔木兹石油流量仅剩战前一半",
+  "url": "https://www.morningstar.com/news/dow-jones/202612045861/the-week-in-oil-crude-between-surplus-prospects-middle-east-attacks",
+  "shown": "2026-12-09T02:29:55+00:00"
+ },
+ {
+  "title": "评论称等距视角是角色扮演未来",
+  "url": "https://www.gamesradar.com/games/rpg/the-future-of-rpgs-is-isometric/",
+  "shown": "2026-12-09T02:29:55+00:00"
+ },
+ {
+  "title": "武动乾坤动画第七季登腾讯视频",
+  "url": "https://www.chinawriter.com.cn/n1/2026/1127/c404023-40841672.html",
+  "shown": "2026-12-09T02:29:55+00:00"
+ },
+ {
+  "title": "莫利克教你按任务挑选最佳模型",
+  "url": "https://www.oneusefulthing.org/p/an-opinionated-guide-to-which-ai-b22",
+  "shown": "2026-12-09T03:30:56+00:00"
+ },
+ {
+  "title": "克劳德连接器支持技能后台任务",
+  "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
+  "shown": "2026-12-09T03:30:56+00:00"
+ },
+ {
+  "title": "澳洲消费信心连续十周低于七十",
+  "url": "https://wisevoter.com/world/au/2026/12/08/australian-consumer-confidence-falls-december-2026",
+  "shown": "2026-12-09T03:30:56+00:00"
+ },
+ {
+  "title": "足球经理二七实测三中卫胜率高",
+  "url": "https://ingenuityfantasy.com/feature-articles/fm27-best-tactics-tested/",
+  "shown": "2026-12-09T03:30:56+00:00"
+ },
+ {
+  "title": "夜猫子因病提前退休风险高七成",
+  "url": "https://sciencedaily.com/releases/2026/11/261128014308.htm",
+  "shown": "2026-12-09T03:30:56+00:00"
+ },
+ {
+  "title": "克劳德新版网页可分组整理对话",
+  "url": "https://www.testingcatalog.com/anthropic-rolling-out-a-new-look-for-claude-on-the-web/",
+  "shown": "2026-12-09T04:30:44+00:00"
+ },
+ {
+  "title": "莫利克谈组织智能鸿沟可做咨询",
+  "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+  "shown": "2026-12-09T04:30:44+00:00"
+ },
+ {
+  "title": "十一家银行四天内下调固定利率",
+  "url": "https://www.canstar.com.au/news/house-prices-face-potential-292k-wipeout/",
+  "shown": "2026-12-09T04:30:44+00:00"
+ },
+ {
+  "title": "流放之路二正式版周末免费上线",
+  "url": "https://www.pcgamer.com/games/pc-game-release-dates-december-2026/",
+  "shown": "2026-12-09T04:30:44+00:00"
+ },
+ {
+  "title": "大连英博逆转夺冠中超观众大增",
+  "url": "https://www.chinadailyhk.com/article/643411",
+  "shown": "2026-12-09T04:30:44+00:00"
+ },
+ {
+  "title": "智谱五点四百万上下文价格低廉",
+  "url": "https://opper.ai/model-releases",
+  "shown": "2026-12-09T05:26:13+00:00"
+ },
+ {
+  "title": "克劳德答错时改原提示别再纠正",
+  "url": "https://ruben.substack.com/p/1800-hours-of-claude",
+  "shown": "2026-12-09T05:26:13+00:00"
+ },
+ {
+  "title": "胡塞袭沙特气厂布伦特油破九十",
+  "url": "https://za.investing.com/news/economy-news/asian-shares-extend-slump-as-ai-jitters-weigh-oil-aussie-dollar-fall-4615837",
+  "shown": "2026-12-09T05:26:13+00:00"
+ },
+ {
+  "title": "等距动作沃尔森二明年抢先体验",
+  "url": "https://worthplaying.com/article/2026/12/7/news/151596-wolcen-ii-details-2027-roadmap-ahead-of-q2-2027-steam-early-access-launch/",
+  "shown": "2026-12-09T05:26:13+00:00"
+ },
+ {
+  "title": "长期服用褪黑素心衰风险高九成",
+  "url": "https://sciencedaily.com/releases/2026/12/261203012508.htm",
+  "shown": "2026-12-09T05:26:13+00:00"
+ },
+ {
+  "title": "克劳德项目测试版可协调多线程",
+  "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+  "shown": "2026-12-09T06:25:19+00:00"
+ },
+ {
+  "title": "管理专家兼职训模型时薪达百五",
+  "url": "https://www.sabrina.dev/p/8-income-streams-you-can-build-while-employed",
+  "shown": "2026-12-09T06:25:19+00:00"
+ },
+ {
+  "title": "两大银行预测澳洲央行二月加息",
+  "url": "https://tradingeconomics.com/australia/currency/news/510113",
+  "shown": "2026-12-09T06:25:19+00:00"
+ },
+ {
+  "title": "拉瑞安称神界抉择远超博德之门",
+  "url": "https://www.pcgamer.com/games/rpg/divinitys-choices-make-bg3-look-like-it-was-a-linear-game-says-larian-boss-swen-vincke/",
+  "shown": "2026-12-09T06:25:19+00:00"
+ },
+ {
+  "title": "三体动画短篇集十二月廿三上线",
+  "url": "https://tech.ifeng.com/c/8yHSv9gvJtl",
+  "shown": "2026-12-09T06:25:19+00:00"
+ },
+ {
+  "title": "千问四开源仅激活三十亿参数笔记本可跑",
+  "url": "https://writingmate.ai/blog/ai-news-week-of-2026-12-08",
+  "shown": "2026-12-09T06:35:45+00:00"
+ },
+ {
+  "title": "教授靠智能素养通讯开付费课接咨询演讲",
+  "url": "https://learngrowmonetize.substack.com/p/sam-illingworth-from-slow-ai-building",
+  "shown": "2026-12-09T06:35:45+00:00"
+ },
+ {
+  "title": "美国十年期国债破五厘全球房贷成本承压",
+  "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--09-december-2026-09122026",
+  "shown": "2026-12-09T06:35:45+00:00"
+ },
+ {
+  "title": "路途守望者作者推开放世界文字角色扮演",
+  "url": "https://www.pcgamer.com/games/rpg/the-creator-of-roadwarden-is-back-with-an-open-world-text-rpg-roadless/",
+  "shown": "2026-12-09T06:35:45+00:00"
+ },
+ {
+  "title": "同事工作狂若图私利会引发同僚背后诋毁",
+  "url": "https://www.psypost.org/the-social-fallout-of-working-alongside-an-office-workaholic/",
+  "shown": "2026-12-09T06:35:45+00:00"
+ },
+ {
+  "title": "克劳德编程设禁止规则防误删数据库文件",
+  "url": "https://dev.to/oikon/24-claude-code-tips-claudecodeadventcalendar-52b5",
+  "shown": "2026-12-09T07:30:05+00:00"
+ },
+ {
+  "title": "专家用碎片时间在问答平台付费答疑增收",
+  "url": "https://www.consumeraffairs.com/news/the-anti-hustle-hustle-is-booming-and-its-built-on-what-you-already-know-031926.html",
+  "shown": "2026-12-09T07:30:05+00:00"
+ },
+ {
+  "title": "澳洲央行利率稳四点八五市场押明年降息",
+  "url": "https://www.fxstreet.com/news/rba-expected-to-hold-interest-rates-at-485-amid-persistent-inflation-slower-growth-202612072330",
+  "shown": "2026-12-09T07:30:05+00:00"
+ },
+ {
+  "title": "足球经理二七新增战术效能机制应对攻略",
+  "url": "https://ingenuityfantasy.com/feature-articles/how-to-deal-with-the-new-tactical-effectiveness-in-fm27/",
+  "shown": "2026-12-09T07:30:05+00:00"
+ },
+ {
+  "title": "普切出任国青主帅剑指洛杉矶奥运预选赛",
+  "url": "https://m.gmw.cn/2026-12/06/content_1304592375.htm",
+  "shown": "2026-12-09T07:30:05+00:00"
+ },
+ {
+  "title": "克劳德技巧把成功流程写成技能一键复用",
+  "url": "https://www.aifire.co/p/10-claude-tips-to-make-everyday-work-easier-than-expected",
+  "shown": "2026-12-09T08:31:38+00:00"
+ },
+ {
+  "title": "专家办智能产品训练营百期成七位数副业",
+  "url": "https://marily.substack.com/p/how-i-grew-my-ai-pm-bootcamp-and",
+  "shown": "2026-12-09T08:31:38+00:00"
+ },
+ {
+  "title": "美国再制裁伊朗油运网布伦特稳九十美元",
+  "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-9-2026-brent-declines-0-3percent-to-90-5-wti-at-82-as-us-inventory-build-weighs-on-sentiment",
+  "shown": "2026-12-09T08:31:38+00:00"
+ },
+ {
+  "title": "拉瑞安新作神界战斗将回归元素互动玩法",
+  "url": "https://www.pcgamer.com/games/rpg/larian-design-lead-on-divinity-combat-the-big-thing-that-is-coming-back-is-the-elemental-interactions/",
+  "shown": "2026-12-09T08:31:38+00:00"
+ },
+ {
+  "title": "研究发现规律作息者疼痛更少抑郁也更轻",
+  "url": "https://sciencedaily.com/releases/2026/11/261113231624.htm",
+  "shown": "2026-12-09T08:31:38+00:00"
+ },
+ {
+  "title": "传克劳德新版上下文将翻倍至两百万词元",
+  "url": "https://news.aibase.com/zh/news/785639333554463544",
+  "shown": "2026-12-09T09:30:45+00:00"
+ },
+ {
+  "title": "克劳德编程一句话批量转录访谈录音成稿",
+  "url": "https://github.com/ykdojo/claude-code-tips",
+  "shown": "2026-12-09T09:30:45+00:00"
+ },
+ {
+  "title": "澳洲央行行长称若衰退能降通胀不算失败",
+  "url": "https://grafa.com/en/news/australia/rba-governor-bullock-warns-of-recession-risk-as-rates-hold-at-4-85",
+  "shown": "2026-12-09T09:30:45+00:00"
+ },
+ {
+  "title": "开拓者开发商十周年称绝不放弃等距游戏",
+  "url": "https://www.gamesradar.com/games/rpg/pathfinder-and-warhammer-40k-rpg-developer-owlcat-games-on-speedrunning-its-first-10-years-and-what-comes-next-we-wont-be-quitting-the-crpg-genre/",
+  "shown": "2026-12-09T09:30:45+00:00"
+ },
+ {
+  "title": "体育总局定调中超明年要冲亚洲一流联赛",
+  "url": "https://m.gmw.cn/2026-12/06/content_1304592295.htm",
+  "shown": "2026-12-09T09:30:45+00:00"
+ },
+ {
+  "title": "科希尔开源转录二代纳米版手机可离线跑",
+  "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+  "shown": "2026-12-09T10:31:10+00:00"
+ },
+ {
+  "title": "播客拆解智能咨询副业按项目收两千美元",
+  "url": "https://survivingai.buzzsprout.com/2567506/episodes/18927024-side-income-vs-ai-job-loss-how-a-2-000-month-side-business-covers-57-of-expenses",
+  "shown": "2026-12-09T10:31:10+00:00"
+ },
+ {
+  "title": "美联储明晨议息加息概率九成五澳元承压",
+  "url": "https://finscans.com/news/2026/12/09/audusd-holds-at-06580-as-china-inflation-data-meets",
+  "shown": "2026-12-09T10:31:10+00:00"
+ },
+ {
+  "title": "盘点明年十款值得期待的等距回合制新作",
+  "url": "https://turnbasedlovers.com/lists/top-10-upcoming-isometric-turn-based-rpgs-to-watch-in-2027/",
+  "shown": "2026-12-09T10:31:10+00:00"
+ },
+ {
+  "title": "法国试验每天冥想二十分钟四周抑郁减轻",
+  "url": "https://www.psypost.org/two-styles-of-meditation-eased-depressive-symptoms-in-a-four-week-trial-possibly-through-different-routes/",
+  "shown": "2026-12-09T10:31:10+00:00"
+ },
+ {
+  "title": "克勞德連佐特羅文獻庫總結杜絕虛構引用",
+  "url": "https://groundwater.usu.edu/blog/2026/Academic-Usecase-with-Claude/",
+  "shown": "2026-12-09T20:32:37+00:00"
+ },
+ {
+  "title": "美塔新模型強化編程智能體取消長文加價",
+  "url": "https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1",
+  "shown": "2026-12-09T20:32:37+00:00"
+ },
+ {
+  "title": "美聯儲加息至四釐二五預告明年再加兩次",
+  "url": "https://www.stocktitan.net/articles/fed-rate-decision-december-9-2026",
+  "shown": "2026-12-09T20:32:37+00:00"
+ },
+ {
+  "title": "中世紀傭兵團角色扮演僱傭之刃搶先體驗",
+  "url": "https://turnbasedlovers.com/news/new-turn-based-rpgs-to-play-december-05-2026/",
+  "shown": "2026-12-09T20:32:37+00:00"
+ },
+ {
+  "title": "申花絕殺柴楨成首支亞冠二級出線中超隊",
+  "url": "https://sports.sina.cn/china/2026-12-04/detail-inkaxtcn9904960.d.html",
+  "shown": "2026-12-09T20:32:37+00:00"
+ },
+ {
+  "title": "社科學者用克勞德半年實證項目多一成四",
+  "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-9-2026/",
+  "shown": "2026-12-09T21:32:16+00:00"
+ },
+ {
+  "title": "智能課程副業要半年到一年才有穩定收入",
+  "url": "https://mercor.com/resources/experts/best-ai-side-hustles/",
+  "shown": "2026-12-09T21:32:16+00:00"
+ },
+ {
+  "title": "美國加息澳元跌至六五點七美分央行更難",
+  "url": "https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258",
+  "shown": "2026-12-09T21:32:16+00:00"
+ },
+ {
+  "title": "戰錘行商浪人終章上線新增泣血聖女同伴",
+  "url": "https://www.pcgamer.com/games/rpg/rogue-trader-is-coming-to-an-end-with-miracles-madness-and-tears-of-blood/",
+  "shown": "2026-12-09T21:32:16+00:00"
+ },
+ {
+  "title": "五十七項腦研究顯示失眠者丘腦區域縮小",
+  "url": "https://www.sciencedaily.com/releases/2026/11/261104012303.htm",
+  "shown": "2026-12-09T21:32:16+00:00"
+ },
+ {
+  "title": "克勞德探索頁上線可複製同事做的小工具",
+  "url": "https://9to5mac.com/2026/12/09/anthropic-launches-explore-for-sharing-claude-tools-at-work/",
+  "shown": "2026-12-09T22:27:18+00:00"
+ },
+ {
+  "title": "谷歌納米香蕉三上線可分圖層做透明底圖",
+  "url": "https://agihunt.info/en/daily/2026-12-09",
+  "shown": "2026-12-09T22:27:18+00:00"
+ },
+ {
+  "title": "經濟學家稱澳洲央行明年上半年或再加息",
+  "url": "https://news.ssbcrack.com/australians-urged-to-brace-for-stubborn-inflation-and-possible-mortgage-rate-rises-in-2027/",
+  "shown": "2026-12-09T22:27:18+00:00"
+ },
+ {
+  "title": "戰爭傳說新資料片上線免費加入騎馬作戰",
+  "url": "https://rpgamer.com/2026/11/wartaless-knights-of-fardensa-expansion-set-for-december/",
+  "shown": "2026-12-09T22:27:18+00:00"
+ },
+ {
+  "title": "鬥破劇場版蕭炎成炎帝刷新騰訊熱度紀錄",
+  "url": "https://www.chinawriter.com.cn/n1/2026/1130/c404023-40843168.html",
+  "shown": "2026-12-09T22:27:18+00:00"
+ },
+ {
+  "title": "克勞德學術指南一文一項目每週推送文獻",
+  "url": "https://cornwl.github.io/files/claude-academic-guide.html",
+  "shown": "2026-12-09T23:31:38+00:00"
+ },
+ {
+  "title": "付費書摘通訊月費七美元三個月收入破千",
+  "url": "https://www.sidehustleschool.com/guides/ai-side-hustles/",
+  "shown": "2026-12-09T23:31:38+00:00"
+ },
+ {
+  "title": "澳洲房價離頂跌近一成大行料共跌一成四",
+  "url": "https://www.mpamag.com/au/news/general/rbas-final-call-of-2026-what-to-expect/600033",
+  "shown": "2026-12-09T23:31:38+00:00"
+ },
+ {
+  "title": "拉瑞安新作神界世界會隨玩家選擇大變樣",
+  "url": "https://www.pcgamer.com/games/rpg/larian-says-divinity-will-go-hard-on-world-changes-and-it-sounds-to-me-like-what-if-you-could-see-bg3s-shadow-cursed-lands-after-you-uncurse-them/",
+  "shown": "2026-12-09T23:31:38+00:00"
+ },
+ {
+  "title": "想在好上司前顯完美的員工更易成工作狂",
+  "url": "https://ia.acs.org.au/article/2026/when-good-bosses-fuel-employee-burnout.html",
+  "shown": "2026-12-09T23:31:38+00:00"
+ },
+ {
+  "title": "信通院評測克勞德第一國產僅一款進前十",
+  "url": "http://k.sina.com.cn/article_5953189932_162d6782c067055yhr.html",
+  "shown": "2026-12-10T00:31:52+00:00"
+ },
+ {
+  "title": "亞馬遜首推萬億開源模型主打智能體編程",
+  "url": "https://letsdatascience.com/blog/amazon-ergo-wins-own-coding-tests-kimi-wins-public-ones",
+  "shown": "2026-12-10T00:31:52+00:00"
+ },
+ {
+  "title": "霍爾木茲船遇襲破一百五十起油價反走低",
+  "url": "https://engine.online/news/middle-east-war-oil-unbothered-by-attacks-on-commercial-vessels-8509",
+  "shown": "2026-12-10T00:31:52+00:00"
+ },
+ {
+  "title": "足球經理二七年末更新少遠射球探懂戰術",
+  "url": "https://realsport101.com/article/football-manager-27-update-2720-brings-massive-match-engine-tactical-effectiveness-and-ui-improvements",
+  "shown": "2026-12-10T00:31:52+00:00"
+ },
+ {
+  "title": "玄鑑仙族等六部中國網文入藏大英圖書館",
+  "url": "https://www.ifanr.com/digest/1697274",
+  "shown": "2026-12-10T00:31:52+00:00"
+ },
+ {
+  "title": "克勞德編程聊過三十輪先壓縮再開大任務",
+  "url": "https://dev.to/claudeguide/30-claude-code-tips-from-power-users-2026-1gh3",
+  "shown": "2026-12-10T01:45:00+00:00"
+ },
+ {
+  "title": "專家幫智能公司訓練模型時薪均八十美元",
+  "url": "https://www.fastcompany.com/91568141/ai-companies-want-to-pick-your-brain-for-cash",
+  "shown": "2026-12-10T01:45:00+00:00"
+ },
+ {
+  "title": "澳洲約二十家銀行逆勢降房貸僅限新客戶",
+  "url": "https://www.newsbeep.com/au/992325/",
+  "shown": "2026-12-10T01:45:00+00:00"
+ },
+ {
+  "title": "舊共和國武士重製版截圖疑洩露畫風忠實",
+  "url": "https://www.pcgamer.com/games/rpg/aspyrs-kotor-remake-purportedly-shown-in-leaked-screens-and-yup-looks-like-kotor-to-me/",
+  "shown": "2026-12-10T01:45:00+00:00"
+ },
+ {
+  "title": "申花冬窗大換血特謝拉馬納法等七人或走",
+  "url": "https://sports.sina.cn/china/2026-12-07/detail-inkchqqr3457770.d.html",
+  "shown": "2026-12-10T01:45:00+00:00"
+ },
+ {
+  "title": "阿里千問音頻新模型可分人轉錄多人錄音",
+  "url": "https://help.aliyun.com/zh/model-studio/newly-released-models",
+  "shown": "2026-12-10T02:33:48+00:00"
+ },
+ {
+  "title": "克勞德編程新版輸入倉庫地址即可裝插件",
+  "url": "https://aiparabellum.com/whats-new-in-claude-code-nov-30-dec-6/",
+  "shown": "2026-12-10T02:33:48+00:00"
+ },
+ {
+  "title": "澳洲利率不變六十萬房貸明年多還兩千七",
+  "url": "https://thenightly.com.au/business/rba-decision-borrowers-not-out-of-the-woods-despite-likely-rate-hold-c-23266121",
+  "shown": "2026-12-10T02:33:48+00:00"
+ },
+ {
+  "title": "卡德洞窟首個資料片上線可扮演植物動物",
+  "url": "https://www.rpgsite.net/news/21543-caves-of-qud-dlc-release-date-expansion-diaspora-new-features",
+  "shown": "2026-12-10T02:33:48+00:00"
+ },
+ {
+  "title": "起點清理智能代寫超一成網文三千部掉榜",
+  "url": "https://www.163.com/dy/article/L4UDBF2U0511T7D3.html",
+  "shown": "2026-12-10T02:33:48+00:00"
+ }
 ]
