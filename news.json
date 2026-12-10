@@ -1,41 +1,41 @@
 {
- "updated": "12月10日 17點",
- "items": [
-  {
-   "title": "教授用克勞德編程備課先配三個技能起步",
-   "category": "AI·克劳德技巧",
-   "source": "Pedro H. C. Sant'Anna",
-   "url": "https://psantanna.com/claude-code-my-workflow/workflow-guide",
-   "why": "经济学教授的克劳德编程备课流程：先只写说明文件加编译、校对、提交三个技能，再用无界面模式一句话批量编译全部讲义"
-  },
-  {
-   "title": "智能副業做市場調研報告單份收兩千美元",
-   "category": "AI·变现",
-   "source": "DEV Community (ComputeLeap)",
-   "url": "https://dev.to/max_quimby/10-ai-side-hustles-that-actually-work-in-2026-with-real-numbers-cf4",
-   "why": "十种智能副业估算对比：市场调研报告每份约两千至五千美元，与教授的研究能力最匹配；数字为作者估算，提示词市场等被列为过度炒作"
-  },
-  {
-   "title": "澳洲預算週五削支近兩百億免給央行添亂",
-   "category": "经济",
-   "source": "CommBank",
-   "url": "https://www.commbank.com.au/articles/newsroom/2026/12/myefo-2026-preview-do-no-harm.html",
-   "why": "澳洲年中预算更新十二月十一日公布，联邦银行预计削支约一百八十五亿澳元、不新增生活补贴，以免推高通胀逼央行再加息"
-  },
-  {
-   "title": "流放之路二一點零補丁說明長三萬六千字",
-   "category": "游戏·角色扮演",
-   "source": "PC Gamer",
-   "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2s-1-0-patch-notes-are-36-000-words-long-heres-what-you-need-to-know-before-launch/",
-   "why": "等距动作角色扮演流放之路二正式版上线前发布三万六千字补丁说明，PC玩家看要点即可"
-  },
-  {
-   "title": "鬥羅三龍王傳說動畫首曝海報製作方換人",
-   "category": "动漫·网文改编",
-   "source": "新浪动漫",
-   "url": "https://cj.sina.com.cn/articles/view/7857201856/1d45362c001908wr8o",
-   "why": "网文改编动画斗罗大陆第三部龙王传说发布首张海报，承制方由玄机科技换成原力数字科技，腾讯视频独播"
-  }
- ],
- "text": "教授用克勞德編程備課先配三個技能起步\n智能副業做市場調研報告單份收兩千美元\n澳洲預算週五削支近兩百億免給央行添亂\n流放之路二一點零補丁說明長三萬六千字\n鬥羅三龍王傳說動畫首曝海報製作方換人"
+  "updated": "12月10日 18点",
+  "items": [
+    {
+      "title": "智譜五點四層跑兩遍七千五百億比肩萬億",
+      "category": "AI·新模型",
+      "source": "VKTR",
+      "url": "https://www.vktr.com/ai-platforms/zais-glm54-runs-its-layers-twice-to-rival-2t-3t-parameter-models/",
+      "why": "智谱GLM-5.4用循环架构让7500亿参数模型接近2-3万亿级，擅长泛化编程，国产模型选型可参考"
+    },
+    {
+      "title": "官方指南用克勞德先說清資料來源和格式",
+      "category": "AI·克劳德技巧",
+      "source": "Claude 官方指南",
+      "url": "https://claude.com/resources/guides/claude-cowork-product-guide/best-practices-and-tips",
+      "why": "官方建议：点明文件夹和日期范围、写清输出格式和读者、八成对就原地改，马上能用在备课和邮件"
+    },
+    {
+      "title": "美國加息後澳元跌破六十六美分待看通脹",
+      "category": "经济",
+      "source": "FXStreet",
+      "url": "https://www.fxstreet.com/news/australian-dollar-weakens-below-06600-after-fed-rate-hike-traders-await-us-cpi-inflation-data-202612100222",
+      "why": "美联储加息至4-4.25%后澳元跌到0.658附近，澳元走弱推高进口通胀，影响澳洲央行降息时点和房贷"
+    },
+    {
+      "title": "回合制傭兵角色扮演失落謀略二月登電腦",
+      "category": "游戏·角色扮演",
+      "source": "RPG Site",
+      "url": "https://www.rpgsite.net/news/21880-strategy-rpg-visual-novel-hybrid-stratagem-lost-launches-on-february-9-2027-for-pc",
+      "why": "回合制佣兵策略RPG《Stratagem Lost》2027年2月9日登Steam，200多技能25章，售价19.99美元"
+    },
+    {
+      "title": "千人調查完美主義者戴睡眠追蹤器更焦慮",
+      "category": "健康·睡眠",
+      "source": "mindbodygreen（Sleep Health 期刊研究）",
+      "url": "https://www.mindbodygreen.com/articles/using-sleep-tracker-may-increase-anxiety-for-people-with-this-common-trait",
+      "why": "1050人调查：完美主义者用睡眠追踪更焦虑；建议看周趋势而非单晚分数，焦虑时暂停查看"
+    }
+  ],
+  "text": "智譜五點四層跑兩遍七千五百億比肩萬億\n官方指南用克勞德先說清資料來源和格式\n美國加息後澳元跌破六十六美分待看通脹\n回合制傭兵角色扮演失落謀略二月登電腦\n千人調查完美主義者戴睡眠追蹤器更焦慮"
 }
