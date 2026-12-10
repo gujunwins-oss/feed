@@ -1,41 +1,41 @@
 {
-  "updated": "12月10日 11点",
+  "updated": "12月10日 12点",
   "items": [
     {
-      "title": "信通院評測克勞德第一國產僅一款進前十",
-      "category": "AI·大模型",
-      "source": "新浪科技（中国信通院方升评测）",
-      "url": "http://k.sina.com.cn/article_5953189932_162d6782c067055yhr.html",
-      "why": "信通院十二月方升评测三十多个模型、一百三十二轮测试，克劳德综合第一，国产仅迷你极M4进前十；选工具时可参考"
+      "title": "克勞德編程聊過三十輪先壓縮再開大任務",
+      "category": "AI·克劳德技巧",
+      "source": "DEV Community（Claude Code 高手技巧）",
+      "url": "https://dev.to/claudeguide/30-claude-code-tips-from-power-users-2026-1gh3",
+      "why": "会话超过三四十轮后先用 /compact 压缩上下文再交大任务；另可在 CLAUDE.md 写明禁止事项和测试命令"
     },
     {
-      "title": "亞馬遜首推萬億開源模型主打智能體編程",
-      "category": "AI·大模型",
-      "source": "Let's Data Science",
-      "url": "https://letsdatascience.com/blog/amazon-ergo-wins-own-coding-tests-kimi-wins-public-ones",
-      "why": "亚马逊Ergo一点一万亿参数、可商用免费下载，主打智能体与编程；但公开榜单多项输给Kimi且耗词元多，不必急着换"
+      "title": "專家幫智能公司訓練模型時薪均八十美元",
+      "category": "AI·变现",
+      "source": "Fast Company",
+      "url": "https://www.fastcompany.com/91568141/ai-companies-want-to-pick-your-brain-for-cash",
+      "why": "Mercor 等平台按小时付费请专业人士设计和评估任务，平均约八十美元一小时，可作学术专长的副业渠道"
     },
     {
-      "title": "霍爾木茲船遇襲破一百五十起油價反走低",
+      "title": "澳洲約二十家銀行逆勢降房貸僅限新客戶",
       "category": "经济",
-      "source": "Engine Online",
-      "url": "https://engine.online/news/middle-east-war-oil-unbothered-by-attacks-on-commercial-vessels-8509",
-      "why": "海峡船只遇袭累计一百五十一起、通行量极低，但布伦特油价反而走低；市场已麻木，油价不再推高通胀对房贷是好事"
+      "source": "Newsbeep（转载澳洲财经报道）",
+      "url": "https://www.newsbeep.com/au/992325/",
+      "why": "央行按兵不动后约二十家贷款机构下调浮动利率，但仅限新客户，四大行未跟；现有房贷可借此议价或考虑转贷"
     },
     {
-      "title": "足球經理二七年末更新少遠射球探懂戰術",
-      "category": "游戏·足球经理",
-      "source": "RealSport101",
-      "url": "https://realsport101.com/article/football-manager-27-update-2720-brings-massive-match-engine-tactical-effectiveness-and-ui-improvements",
-      "why": "二七点二点零为年内最后更新：减少无指令远射、后腰更守位置，战术效能接入球探报告、引援和训练建议"
+      "title": "舊共和國武士重製版截圖疑洩露畫風忠實",
+      "category": "游戏·角色扮演",
+      "source": "PC Gamer",
+      "url": "https://www.pcgamer.com/games/rpg/aspyrs-kotor-remake-purportedly-shown-in-leaked-screens-and-yup-looks-like-kotor-to-me/",
+      "why": "经典角色扮演重制版疑似截图流出，风格贴近原作，项目仍在推进"
     },
     {
-      "title": "玄鑑仙族等六部中國網文入藏大英圖書館",
-      "category": "动漫·网文",
-      "source": "爱范儿",
-      "url": "https://www.ifanr.com/digest/1697274",
-      "why": "起点国际征文揭晓，玄鉴仙族等六部入藏，大英图书馆累计收藏四十四部中国网文，可当新书单"
+      "title": "申花冬窗大換血特謝拉馬納法等七人或走",
+      "category": "足球·申花",
+      "source": "新浪体育",
+      "url": "https://sports.sina.cn/china/2026-12-07/detail-inkchqqr3457770.d.html",
+      "why": "特谢拉、马纳法合同到期，李可或因伤退役，共七人可能离队；林良铭、钟义浩据报已基本谈妥加盟"
     }
   ],
-  "text": "信通院評測克勞德第一國產僅一款進前十\n亞馬遜首推萬億開源模型主打智能體編程\n霍爾木茲船遇襲破一百五十起油價反走低\n足球經理二七年末更新少遠射球探懂戰術\n玄鑑仙族等六部中國網文入藏大英圖書館"
+  "text": "克勞德編程聊過三十輪先壓縮再開大任務\n專家幫智能公司訓練模型時薪均八十美元\n澳洲約二十家銀行逆勢降房貸僅限新客戶\n舊共和國武士重製版截圖疑洩露畫風忠實\n申花冬窗大換血特謝拉馬納法等七人或走"
 }
