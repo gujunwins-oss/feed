@@ -1,34 +1,34 @@
 {
-  "updated": "12月10日 21点",
+  "updated": "12月11日 7点",
   "items": [
     {
-      "title": "克勞德上蘋果手錶張口就問",
-      "category": "AI·克劳德用法",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-      "why": "克劳德推出苹果手表应用，可语音对话并调用提醒、日历和位置，免费版也能用，需 watchOS 26"
+      "title": "通義新模型轉錄能標說話人",
+      "category": "AI·新模型",
+      "source": "CSuite",
+      "url": "https://csuite.so/blog/ai-models-roundup-december-2026",
+      "why": "阿里巴巴十二月八日发布千问音频三点一理解版，转录时能标出谁在说话并可就录音提问，整理访谈和会议记录更省事"
     },
     {
-      "title": "致敬晨風新作一月搶先體驗",
-      "category": "游戏·角色扮演",
-      "source": "RPG Site",
-      "url": "https://www.rpgsite.net/news/21903-scrolls-like-rpg-ardenfall-launches-in-early-access-on-january-25-2027",
-      "why": "受《晨风》启发的电脑端沙盒角色扮演 Ardenfall 定于二〇二七年一月二十五日在 Steam 抢先体验，阵营选择会改变世界"
+      "title": "開拓者廠商已規劃多款新作",
+      "category": "游戏·等距角色扮演",
+      "source": "GamesRadar",
+      "url": "https://www.gamesradar.com/games/rpg/pathfinder-and-warhammer-40k-rpg-developer-owlcat-games-on-speedrunning-its-first-10-years-and-what-comes-next-we-wont-be-quitting-the-crpg-genre/",
+      "why": "《开拓者》《行商浪人》开发商十周年访谈：不会离开电脑角色扮演类型，已规划多款新作"
     },
     {
-      "title": "運動過量或令大腦難以入睡",
-      "category": "健康·睡眠",
-      "source": "ScienceDaily",
-      "url": "https://sciencedaily.com/releases/2026/11/261117033923.htm",
-      "why": "研究提示运动量过大可能让大脑难以放松入睡，安排训练强度时可兼顾睡眠"
+      "title": "美國通脹居高聯儲擬再加息",
+      "category": "经济·利率",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/10/u-s-cpi-fell-in-november-but-core-inflation-pressures-remained-well-above-fed-s-2-target",
+      "why": "美国十一月通胀百分之三点七、核心升至二点九，联储刚加息并称明年续加，全球利率偏高关系澳元和房贷"
     },
     {
-      "title": "總裁睡眠滿分僱人替他失眠",
+      "title": "央行唯一說到做到的是加息",
       "category": "笑話",
       "source": "",
       "url": "",
-      "why": "接上一条：睡眠"
+      "why": "接上一条：加息"
     }
   ],
-  "text": "克勞德上蘋果手錶張口就問\n致敬晨風新作一月搶先體驗\n運動過量或令大腦難以入睡\n總裁睡眠滿分僱人替他失眠"
+  "text": "通義新模型轉錄能標說話人\n開拓者廠商已規劃多款新作\n美國通脹居高聯儲擬再加息\n央行唯一說到做到的是加息"
 }
