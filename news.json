@@ -1,41 +1,41 @@
 {
-  "updated": "12月10日 18点",
+  "updated": "12月10日 19点",
   "items": [
     {
-      "title": "智譜五點四層跑兩遍七千五百億比肩萬億",
-      "category": "AI·新模型",
-      "source": "VKTR",
-      "url": "https://www.vktr.com/ai-platforms/zais-glm54-runs-its-layers-twice-to-rival-2t-3t-parameter-models/",
-      "why": "智谱GLM-5.4用循环架构让7500亿参数模型接近2-3万亿级，擅长泛化编程，国产模型选型可参考"
-    },
-    {
-      "title": "官方指南用克勞德先說清資料來源和格式",
+      "title": "數學家用克勞德編程按文件行號精準審稿",
       "category": "AI·克劳德技巧",
-      "source": "Claude 官方指南",
-      "url": "https://claude.com/resources/guides/claude-cowork-product-guide/best-practices-and-tips",
-      "why": "官方建议：点明文件夹和日期范围、写清输出格式和读者、八成对就原地改，马上能用在备课和邮件"
+      "source": "University of Oregon（Lipshitz）",
+      "url": "https://pages.uoregon.edu/lipshitz/projects/claude/index.html",
+      "why": "用 /init 生成 CLAUDE.md，再用 @文件加行号让克劳德逐段审稿，适合论文校对和合作者版本追踪"
     },
     {
-      "title": "美國加息後澳元跌破六十六美分待看通脹",
+      "title": "智能工作坊七成課件複用三成定製更賺錢",
+      "category": "AI·变现",
+      "source": "Startupik",
+      "url": "https://startupik.com/ai-workshop-business-model-how-one-day-trainings-make-money/",
+      "why": "一日企业AI工作坊的报价与获客：课程七成标准化、三成按客户定制，可直接套用到高管教育副业"
+    },
+    {
+      "title": "澳洲年中預算週五出爐料通脹失業均偏高",
       "category": "经济",
-      "source": "FXStreet",
-      "url": "https://www.fxstreet.com/news/australian-dollar-weakens-below-06600-after-fed-rate-hike-traders-await-us-cpi-inflation-data-202612100222",
-      "why": "美联储加息至4-4.25%后澳元跌到0.658附近，澳元走弱推高进口通胀，影响澳洲央行降息时点和房贷"
+      "source": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258",
+      "why": "财政部预测或显示通胀和失业高于预期、百余项削支；预算松紧会影响澳洲央行明年何时降息"
     },
     {
-      "title": "回合制傭兵角色扮演失落謀略二月登電腦",
-      "category": "游戏·角色扮演",
-      "source": "RPG Site",
-      "url": "https://www.rpgsite.net/news/21880-strategy-rpg-visual-novel-hybrid-stratagem-lost-launches-on-february-9-2027-for-pc",
-      "why": "回合制佣兵策略RPG《Stratagem Lost》2027年2月9日登Steam，200多技能25章，售价19.99美元"
+      "title": "足球經理二七新手戰術指南從陣型到指令",
+      "category": "游戏·足球经理",
+      "source": "Green Man Gaming",
+      "url": "https://www.greenmangaming.com/blog/best-football-manager-27-tactics-for-beginners/",
+      "why": "FM27入门战术梳理：常用阵型与球队指令搭配，新存档开局可参考"
     },
     {
-      "title": "千人調查完美主義者戴睡眠追蹤器更焦慮",
-      "category": "健康·睡眠",
-      "source": "mindbodygreen（Sleep Health 期刊研究）",
-      "url": "https://www.mindbodygreen.com/articles/using-sleep-tracker-may-increase-anxiety-for-people-with-this-common-trait",
-      "why": "1050人调查：完美主义者用睡眠追踪更焦虑；建议看周趋势而非单晚分数，焦虑时暂停查看"
+      "title": "研究稱三成日常互動含談判常談者更幸福",
+      "category": "研究·谈判",
+      "source": "ESMT Berlin",
+      "url": "https://esmt.berlin/about/press/negotiation-routine-part-daily-life-not-rare-high-stakes-event-finds-new-study-esmt",
+      "why": "302人经验取样、5286条数据：三成以上日常互动含谈判，与同事互动中达54%；谈判多者整体幸福感更高，可用于谈判课"
     }
   ],
-  "text": "智譜五點四層跑兩遍七千五百億比肩萬億\n官方指南用克勞德先說清資料來源和格式\n美國加息後澳元跌破六十六美分待看通脹\n回合制傭兵角色扮演失落謀略二月登電腦\n千人調查完美主義者戴睡眠追蹤器更焦慮"
+  "text": "數學家用克勞德編程按文件行號精準審稿\n智能工作坊七成課件複用三成定製更賺錢\n澳洲年中預算週五出爐料通脹失業均偏高\n足球經理二七新手戰術指南從陣型到指令\n研究稱三成日常互動含談判常談者更幸福"
 }

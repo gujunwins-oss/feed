@@ -1,74 +1,62 @@
 [
- {
-  "title": "FM26 The Hare 4-2-3-1 战术",
-  "url": "https://www.fmscout.com/a-the-hare-4231-fm26-tactic.html",
-  "category": "游戏·足球经理",
-  "note": "FM Scout 战术系列第一篇；暂无 FM27 版本时备用"
- },
- {
-  "title": "FM26 加斯佩里尼 3-4-2-1 战术",
-  "url": "https://www.fmscout.com/a-gasperini-3421-atalanta-fm26-tactic.html",
-  "category": "游戏·足球经理",
-  "note": "FM Scout 战术系列第二篇"
- },
- {
-  "title": "FM26 泽曼 4-3-3 战术",
-  "url": "https://www.fmscout.com/a-zdenek-zeman-433-fm26-tactic.html",
-  "category": "游戏·足球经理",
-  "note": "FM Scout 战术系列第三篇"
- },
- {
-  "title": "FM27 新手战术指南",
-  "url": "https://www.greenmangaming.com/blog/best-football-manager-27-tactics-for-beginners/",
-  "category": "游戏·足球经理",
-  "note": "入门战术"
- },
- {
-  "title": "过度运动或让大脑难以入睡放松",
-  "url": "https://sciencedaily.com/releases/2026/11/261117033923.htm",
-  "category": "健康·睡眠",
-  "note": "ScienceDaily 2026-11-18：运动过量与大脑过度兴奋、睡眠受影响的研究"
- },
- {
-  "title": "可穿戴超声贴片无药提升快速眼动睡眠",
-  "url": "https://sciencedaily.com/releases/2026/11/261116014842.htm",
-  "category": "健康·睡眠",
-  "note": "ScienceDaily 2026-11-16：非药物改善睡眠的新技术"
- },
- {
-  "title": "Anthropic：克劳德在公开望远镜数据中发现矮行星候选体",
-  "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
-  "category": "AI·克劳德用法",
-  "note": "克劳德自写图像对齐程序、五小时内找到候选体，可作科研用法案例"
- },
- {
-  "title": "一日智能工作坊的商业模式：报价、获客与复用课程",
-  "url": "https://startupik.com/ai-workshop-business-model-how-one-day-trainings-make-money/",
-  "category": "AI·变现",
-  "note": "私人企业工作坊每天三千至一万五美元；七成标准化三成定制"
- },
- {
-  "title": "Gemini 4 Live 与 Live Translate 细节（开发者两千多种预设声音、思考等级可调）",
-  "url": "https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x",
-  "category": "AI·新模型",
-  "note": "价格对比角度，可另日用"
- },
- {
-  "title": "数学家用 Claude Code：/init 生成 CLAUDE.md，用 @文件加行号精确审稿",
-  "url": "https://pages.uoregon.edu/lipshitz/projects/claude/index.html",
-  "category": "AI·克劳德技巧",
-  "note": "适合论文校对和合作者版本追踪"
- },
- {
-  "title": "联邦银行：澳洲央行明年八月和十一月降息至四点三五，房价或跌一成四",
-  "url": "https://www.commbank.com.au/articles/newsroom/2026/12/commbank-view-domestic-view.html",
-  "category": "经济",
-  "note": "十二月三日发布，经济槽位无新闻时可用"
- },
- {
-  "title": "等距暗黑动作角色扮演沃尔肯二：二〇二七年路线图与第三次测试",
-  "url": "https://worthplaying.com/article/2026/12/7/news/151596-wolcen-ii-details-2027-roadmap-ahead-of-q2-2027-steam-early-access-launch/",
-  "category": "游戏·角色扮演",
-  "note": "十二月十六日后可再用（已于十二月九日展示过）"
- }
+  {
+    "title": "FM26 The Hare 4-2-3-1 战术",
+    "url": "https://www.fmscout.com/a-the-hare-4231-fm26-tactic.html",
+    "category": "游戏·足球经理",
+    "note": "FM Scout 战术系列第一篇；暂无 FM27 版本时备用"
+  },
+  {
+    "title": "FM26 加斯佩里尼 3-4-2-1 战术",
+    "url": "https://www.fmscout.com/a-gasperini-3421-atalanta-fm26-tactic.html",
+    "category": "游戏·足球经理",
+    "note": "FM Scout 战术系列第二篇"
+  },
+  {
+    "title": "FM26 泽曼 4-3-3 战术",
+    "url": "https://www.fmscout.com/a-zdenek-zeman-433-fm26-tactic.html",
+    "category": "游戏·足球经理",
+    "note": "FM Scout 战术系列第三篇"
+  },
+  {
+    "title": "过度运动或让大脑难以入睡放松",
+    "url": "https://sciencedaily.com/releases/2026/11/261117033923.htm",
+    "category": "健康·睡眠",
+    "note": "ScienceDaily 2026-11-18：运动过量与大脑过度兴奋、睡眠受影响的研究"
+  },
+  {
+    "title": "可穿戴超声贴片无药提升快速眼动睡眠",
+    "url": "https://sciencedaily.com/releases/2026/11/261116014842.htm",
+    "category": "健康·睡眠",
+    "note": "ScienceDaily 2026-11-16：非药物改善睡眠的新技术"
+  },
+  {
+    "title": "Anthropic：克劳德在公开望远镜数据中发现矮行星候选体",
+    "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+    "category": "AI·克劳德用法",
+    "note": "克劳德自写图像对齐程序、五小时内找到候选体，可作科研用法案例"
+  },
+  {
+    "title": "Gemini 4 Live 与 Live Translate 细节（开发者两千多种预设声音、思考等级可调）",
+    "url": "https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x",
+    "category": "AI·新模型",
+    "note": "价格对比角度，可另日用"
+  },
+  {
+    "title": "联邦银行：澳洲央行明年八月和十一月降息至四点三五，房价或跌一成四",
+    "url": "https://www.commbank.com.au/articles/newsroom/2026/12/commbank-view-domestic-view.html",
+    "category": "经济",
+    "note": "十二月三日发布，经济槽位无新闻时可用"
+  },
+  {
+    "title": "等距暗黑动作角色扮演沃尔肯二：二〇二七年路线图与第三次测试",
+    "url": "https://worthplaying.com/article/2026/12/7/news/151596-wolcen-ii-details-2027-roadmap-ahead-of-q2-2027-steam-early-access-launch/",
+    "category": "游戏·角色扮演",
+    "note": "十二月十六日后可再用（已于十二月九日展示过）"
+  },
+  {
+    "title": "伊利诺伊大学职场幸福研究：57%员工萎靡，上司分享信息和让员工参与决策时高自主比例74%对25%",
+    "url": "https://fastcompany.com/91651594/workers-are-languishing-new-data-says-the-remedy-is-this",
+    "category": "研究·领导力",
+    "note": "2026年12月3日，4420名员工8000份调查"
+  }
 ]
