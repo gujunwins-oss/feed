@@ -1,41 +1,41 @@
 {
-  "updated": "12月10日 10点",
+  "updated": "12月10日 11点",
   "items": [
     {
-      "title": "克勞德學術指南一文一項目每週推送文獻",
-      "category": "AI·克劳德技巧",
-      "source": "cornwl.github.io（Claude Code 与 Cowork 学术研究指南）",
-      "url": "https://cornwl.github.io/files/claude-academic-guide.html",
-      "why": "学术用克劳德的实操指南：每篇论文单独建一个项目放资料和要求，再用定时任务每周自动汇总新文献，写论文和追文献都省时"
+      "title": "信通院評測克勞德第一國產僅一款進前十",
+      "category": "AI·大模型",
+      "source": "新浪科技（中国信通院方升评测）",
+      "url": "http://k.sina.com.cn/article_5953189932_162d6782c067055yhr.html",
+      "why": "信通院十二月方升评测三十多个模型、一百三十二轮测试，克劳德综合第一，国产仅迷你极M4进前十；选工具时可参考"
     },
     {
-      "title": "付費書摘通訊月費七美元三個月收入破千",
-      "category": "AI·变现",
-      "source": "Side Hustle School",
-      "url": "https://www.sidehustleschool.com/guides/ai-side-hustles/",
-      "why": "案例：用智能工具辅助写付费书摘通讯，月费七美元、三个月一百五十名订户收入过千美元；教授可改做本领域研究简报，指南也列出失败风险"
+      "title": "亞馬遜首推萬億開源模型主打智能體編程",
+      "category": "AI·大模型",
+      "source": "Let's Data Science",
+      "url": "https://letsdatascience.com/blog/amazon-ergo-wins-own-coding-tests-kimi-wins-public-ones",
+      "why": "亚马逊Ergo一点一万亿参数、可商用免费下载，主打智能体与编程；但公开榜单多项输给Kimi且耗词元多，不必急着换"
     },
     {
-      "title": "澳洲房價離頂跌近一成大行料共跌一成四",
+      "title": "霍爾木茲船遇襲破一百五十起油價反走低",
       "category": "经济",
-      "source": "MPA（Mortgage Professional Australia）",
-      "url": "https://www.mpamag.com/au/news/general/rbas-final-call-of-2026-what-to-expect/600033",
-      "why": "澳洲房价十一月跌一点七%，较四月高点跌八点五%，联邦银行仍预测全国最终跌一成四；利率四点八五、失业率升至四点九，投资房估值承压"
+      "source": "Engine Online",
+      "url": "https://engine.online/news/middle-east-war-oil-unbothered-by-attacks-on-commercial-vessels-8509",
+      "why": "海峡船只遇袭累计一百五十一起、通行量极低，但布伦特油价反而走低；市场已麻木，油价不再推高通胀对房贷是好事"
     },
     {
-      "title": "拉瑞安新作神界世界會隨玩家選擇大變樣",
-      "category": "游戏·角色扮演",
-      "source": "PC Gamer",
-      "url": "https://www.pcgamer.com/games/rpg/larian-says-divinity-will-go-hard-on-world-changes-and-it-sounds-to-me-like-what-if-you-could-see-bg3s-shadow-cursed-lands-after-you-uncurse-them/",
-      "why": "博德之门三团队的新作《神界》将大幅强化选择后果：世界会随玩家决定明显改变，类似解除诅咒后还能回到暗影诅咒之地看变化"
+      "title": "足球經理二七年末更新少遠射球探懂戰術",
+      "category": "游戏·足球经理",
+      "source": "RealSport101",
+      "url": "https://realsport101.com/article/football-manager-27-update-2720-brings-massive-match-engine-tactical-effectiveness-and-ui-improvements",
+      "why": "二七点二点零为年内最后更新：减少无指令远射、后腰更守位置，战术效能接入球探报告、引援和训练建议"
     },
     {
-      "title": "想在好上司前顯完美的員工更易成工作狂",
-      "category": "研究·工作狂",
-      "source": "Information Age (ACS)",
-      "url": "https://ia.acs.org.au/article/2026/when-good-bosses-fuel-employee-burnout.html",
-      "why": "发表于《人际关系》期刊的三项研究、七百多名中英员工：想在支持型上司面前显得完美的人更易揽活过劳、成工作狂；建议上司明说不要求完美"
+      "title": "玄鑑仙族等六部中國網文入藏大英圖書館",
+      "category": "动漫·网文",
+      "source": "爱范儿",
+      "url": "https://www.ifanr.com/digest/1697274",
+      "why": "起点国际征文揭晓，玄鉴仙族等六部入藏，大英图书馆累计收藏四十四部中国网文，可当新书单"
     }
   ],
-  "text": "克勞德學術指南一文一項目每週推送文獻\n付費書摘通訊月費七美元三個月收入破千\n澳洲房價離頂跌近一成大行料共跌一成四\n拉瑞安新作神界世界會隨玩家選擇大變樣\n想在好上司前顯完美的員工更易成工作狂"
+  "text": "信通院評測克勞德第一國產僅一款進前十\n亞馬遜首推萬億開源模型主打智能體編程\n霍爾木茲船遇襲破一百五十起油價反走低\n足球經理二七年末更新少遠射球探懂戰術\n玄鑑仙族等六部中國網文入藏大英圖書館"
 }
