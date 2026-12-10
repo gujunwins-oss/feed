@@ -1,41 +1,41 @@
 {
- "updated": "12月10日 13点",
+ "updated": "12月10日 14点",
  "items": [
   {
-   "title": "阿里千問音頻新模型可分人轉錄多人錄音",
-   "category": "AI·最新模型",
-   "source": "阿里云百炼",
-   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models",
-   "why": "12月8日上线的音频理解模型能按说话人转录多人录音，适合访谈和会议整理"
-  },
-  {
-   "title": "克勞德編程新版輸入倉庫地址即可裝插件",
+   "title": "克勞德編程技巧重複的活交給它寫成技能",
    "category": "AI·克劳德技巧",
-   "source": "AI Parabellum",
-   "url": "https://aiparabellum.com/whats-new-in-claude-code-nov-30-dec-6/",
-   "why": "新版可用 /plugin install 加仓库地址直接装插件，另支持斜杠命令参数Tab补全；插件会运行代码，只装可信来源"
+   "source": "claude-code-tips (ykdojo)",
+   "url": "https://cdn.jsdelivr.net/gh/ykdojo/claude-code-tips@main/README.md",
+   "why": "同一类任务做第二遍时，让克劳德把流程写成技能或脚本，以后一句话调用，省掉重复提示"
   },
   {
-   "title": "澳洲利率不變六十萬房貸明年多還兩千七",
+   "title": "企業智能培訓一天市價兩千五至九千美元",
+   "category": "AI·变现",
+   "source": "SFAI Labs",
+   "url": "https://sfailabs.com/guides/how-much-does-a-one-day-ai-workshop-cost-in-2026",
+   "why": "2026年企业一日智能工作坊（10至20人）市价约两千五至九千美元，定制内容和第二位讲师更贵，可作为教授开培训副业的报价参考"
+  },
+  {
+   "title": "澳洲五次加息房貸族每天多付六千八百萬",
    "category": "经济",
-   "source": "The Nightly (AAP)",
-   "url": "https://thenightly.com.au/business/rba-decision-borrowers-not-out-of-the-woods-despite-likely-rate-hold-c-23266121",
-   "why": "今年五次加息的全年效应：即使利率维持四点八五，六十万房贷明年仍多还约两千七百澳元"
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-09/rate-rises-cost-68m-a-day/107476382",
+   "why": "今年五次加息后利率停在四点八五，全澳浮动利率房贷每天多付约六千八百万澳元利息，值得比较利率或考虑再融资"
   },
   {
-   "title": "卡德洞窟首個資料片上線可扮演植物動物",
+   "title": "封建朋克等距回合制新作玻璃屋試玩上線",
    "category": "游戏·角色扮演",
    "source": "RPG Site",
-   "url": "https://www.rpgsite.net/news/21543-caves-of-qud-dlc-release-date-expansion-diaspora-new-features",
-   "why": "经典角色扮演游戏首个资料片12月9日抢先体验，可从树或动物开局并变异成人"
+   "url": "https://www.rpgsite.net/news/21885-isometric-turn-based-feudalpunk-crpg-glasshouse-demo-steam-gog-download-kickstarter",
+   "why": "Flat28 的等距回合制角色扮演新作推出免费PC试玩，将上Steam和GOG，众筹预热中"
   },
   {
-   "title": "起點清理智能代寫超一成網文三千部掉榜",
-   "category": "网文",
-   "source": "网易号/新商业派",
-   "url": "https://www.163.com/dy/article/L4UDBF2U0511T7D3.html",
-   "why": "起点对智能代写超一成的作品撤出榜单和推荐，说明网文平台对智能写作的底线"
+   "title": "兩萬人研究作息越不規律越容易重度抑鬱",
+   "category": "健康·睡眠",
+   "source": "Fortune / Scientific Reports",
+   "url": "https://fortune.com/2026/11/27/irregular-sleep-depression-loneliness-oura-study/",
+   "why": "两万多人戒指数据：作息规律指数每降五分，重度抑郁几率约增五成；作者建议每天固定起床时间"
   }
  ],
- "text": "阿里千問音頻新模型可分人轉錄多人錄音\n克勞德編程新版輸入倉庫地址即可裝插件\n澳洲利率不變六十萬房貸明年多還兩千七\n卡德洞窟首個資料片上線可扮演植物動物\n起點清理智能代寫超一成網文三千部掉榜"
+ "text": "克勞德編程技巧重複的活交給它寫成技能\n企業智能培訓一天市價兩千五至九千美元\n澳洲五次加息房貸族每天多付六千八百萬\n封建朋克等距回合制新作玻璃屋試玩上線\n兩萬人研究作息越不規律越容易重度抑鬱"
 }

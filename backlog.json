@@ -36,12 +36,6 @@
   "note": "ScienceDaily 2026-11-16：非药物改善睡眠的新技术"
  },
  {
-  "title": "Claude Code 技巧合集：遇重复任务让克劳德写成技能或脚本（第41条）",
-  "url": "https://cdn.jsdelivr.net/gh/ykdojo/claude-code-tips@main/README.md",
-  "category": "AI·克劳德技巧",
-  "note": "同一合集，可分多日逐条提供：第25条文献研究并逐条核实、第8条交接文档"
- },
- {
   "title": "Anthropic：克劳德在公开望远镜数据中发现矮行星候选体",
   "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
   "category": "AI·克劳德用法",
@@ -64,5 +58,17 @@
   "url": "https://aiparabellum.com/whats-new-in-claude-code-nov-30-dec-6/",
   "category": "AI·克劳德技巧",
   "note": "同文其余技巧，可另日提供"
+ },
+ {
+  "title": "Starfinder: Afterlight 队伍制CRPG 2027年1月21日抢先体验",
+  "url": "https://www.rpgsite.net/news/21879-party-based-crpg-starfinder-afterlight-launches-in-early-access-on-january-21-2027",
+  "category": "游戏·角色扮演",
+  "note": "临近1月21日时使用"
+ },
+ {
+  "title": "一日智能工作坊的商业模式：报价、获客与复用课程",
+  "url": "https://startupik.com/ai-workshop-business-model-how-one-day-trainings-make-money/",
+  "category": "AI·变现",
+  "note": "私人企业工作坊每天三千至一万五美元；七成标准化三成定制"
  }
 ]
