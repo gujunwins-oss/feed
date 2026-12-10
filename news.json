@@ -1,34 +1,34 @@
 {
-  "updated": "12月10日 20点",
+  "updated": "12月10日 21点",
   "items": [
     {
-      "title": "申花亞冠出線冬窗按需引援",
-      "category": "足球·申花",
-      "source": "懂球帝/网易",
-      "url": "https://www.163.com/dy/article/LDES89SJ0549BAP0.html",
-      "why": "申花已进亚冠精英联赛淘汰赛，俱乐部按教练组战术需要推进冬窗引援，新赛季约二月十日开打，元旦后集结赴海外冬训"
-    },
-    {
-      "title": "克勞德翻數據疑找到矮行星",
+      "title": "克勞德上蘋果手錶張口就問",
       "category": "AI·克劳德用法",
-      "source": "Anthropic",
-      "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
-      "why": "Anthropic研究：克劳德在公开望远镜数据中筛出一颗矮行星候选体，展示用它深挖现成公开数据做科研的思路"
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+      "why": "克劳德推出苹果手表应用，可语音对话并调用提醒、日历和位置，免费版也能用，需 watchOS 26"
     },
     {
-      "title": "近六成員工萎靡放權最能治",
-      "category": "研究·领导力",
-      "source": "Fast Company",
-      "url": "https://fastcompany.com/91651594/workers-are-languishing-new-data-says-the-remedy-is-this",
-      "why": "伊利诺伊大学职场幸福研究：百分之五十七员工萎靡；上司分享信息并让员工参与决策时，高自主比例为七成四对两成五，可用于领导力教学"
+      "title": "致敬晨風新作一月搶先體驗",
+      "category": "游戏·角色扮演",
+      "source": "RPG Site",
+      "url": "https://www.rpgsite.net/news/21903-scrolls-like-rpg-ardenfall-launches-in-early-access-on-january-25-2027",
+      "why": "受《晨风》启发的电脑端沙盒角色扮演 Ardenfall 定于二〇二七年一月二十五日在 Steam 抢先体验，阵营选择会改变世界"
     },
     {
-      "title": "我學會放權孩子學會了奪權",
+      "title": "運動過量或令大腦難以入睡",
+      "category": "健康·睡眠",
+      "source": "ScienceDaily",
+      "url": "https://sciencedaily.com/releases/2026/11/261117033923.htm",
+      "why": "研究提示运动量过大可能让大脑难以放松入睡，安排训练强度时可兼顾睡眠"
+    },
+    {
+      "title": "總裁睡眠滿分僱人替他失眠",
       "category": "笑話",
       "source": "",
       "url": "",
-      "why": "接上一条：领导力里的放权"
+      "why": "接上一条：睡眠"
     }
   ],
-  "text": "申花亞冠出線冬窗按需引援\n克勞德翻數據疑找到矮行星\n近六成員工萎靡放權最能治\n我學會放權孩子學會了奪權"
+  "text": "克勞德上蘋果手錶張口就問\n致敬晨風新作一月搶先體驗\n運動過量或令大腦難以入睡\n總裁睡眠滿分僱人替他失眠"
 }
