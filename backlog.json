@@ -1,74 +1,86 @@
 [
- {
-  "title": "可穿戴超声贴片无药提升快速眼动睡眠",
-  "url": "https://sciencedaily.com/releases/2026/11/261116014842.htm",
-  "category": "健康·睡眠",
-  "note": "ScienceDaily 2026-11-16：非药物改善睡眠的新技术"
- },
- {
-  "title": "Gemini 4 Live 与 Live Translate 细节（开发者两千多种预设声音、思考等级可调）",
-  "url": "https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x",
-  "category": "AI·新模型",
-  "note": "价格对比角度，可另日用"
- },
- {
-  "title": "Jakob Kerr《Dead Money》2026爱伦坡奖最佳处女作",
-  "url": "https://crimereads.com/mwa-announces-the-2026-edgar-award-winners",
-  "category": "发现·犯罪小说",
-  "note": "爱伦坡奖得主，题材待查证后再推"
- },
- {
-  "title": "《危险关系》豆瓣8.1 现实题材悬疑剧",
-  "url": "https://www.beauty321.com/post/73886",
-  "category": "发现·犯罪剧",
-  "note": "单亲母亲卧底上流圈查闺蜜之死，对上操纵型心理医生"
- },
- {
-  "title": "《余红旧事》豆瓣7.8 九十年代东北悬疑剧",
-  "url": "https://www.beauty321.com/post/73886",
-  "category": "发现·犯罪剧",
-  "note": "衰落工业小镇连串怪死，东北悬疑一路"
- },
- {
-  "title": "FM27 4-2-4-0 无锋极端战术（sortitoutsi，自称赛季九十四球）",
-  "url": "https://sortitoutsi.net/content/76682/this-tactic-is-destructive-meta-4-2-4-0-94-gols",
-  "category": "游戏·足球经理",
-  "note": "四后卫四中场零前锋的极端阵型，可下载；用前先核实版本与战绩"
- },
- {
-  "title": "Amal El-Mohtar《The River Has Roots》2026雨果最佳中篇",
-  "url": "https://lithub.com/here-are-the-winners-of-the-2026-hugo-awards/",
-  "category": "发现·奇幻",
-  "note": "诗意短篇奇幻，可作文学向推荐"
- },
- {
-  "title": "Lost Order 松野泰己参与的新奇幻作（游戏大奖公布，PC/手机，2027）",
-  "url": "https://worthplaying.com/article/2026/12/10/news/151635-the-game-awards-2026-every-game-announcement-trailer/",
-  "category": "游戏·待观察",
-  "note": "松野泰己与吉田明彦参与；类型未明，若确认为战棋可推"
- },
- {
-  "title": "Tana French《The Keeper》Cal Hooper三部曲终章（CrimeReads 2026年度犯罪小说）",
-  "url": "https://crimereads.com/the-best-books-of-2026-crime-fiction/",
-  "category": "发现·犯罪小说",
-  "note": "退休警察查案，爱尔兰乡村，系列侦探"
- },
- {
-  "title": "James Lee Burke《Hadacol Boogie》Dave Robicheaux新作（CrimeReads 2026年度）",
-  "url": "https://crimereads.com/the-best-books-of-2026-crime-fiction/",
-  "category": "发现·犯罪小说",
-  "note": "硬派警察系列，倔强探长"
- },
- {
-  "title": "Michael Connelly《The Hollow》（CrimeReads 2026年度入选）",
-  "url": "https://crimereads.com/the-best-books-of-2026-crime-fiction/",
-  "category": "犯罪小说",
-  "note": "博斯宇宙新作"
- },
- {
-  "title": "Crimson Freedom：Stardock发行的火星剧情即时战略，2027登Steam",
-  "url": "https://www.webull.com/news/15271709982598144",
-  "category": "游戏·即时战略",
-  "note": "基地建设+三阵营战役"
- }
+  {
+    "title": "可穿戴超声贴片无药提升快速眼动睡眠",
+    "url": "https://sciencedaily.com/releases/2026/11/261116014842.htm",
+    "category": "健康·睡眠",
+    "note": "ScienceDaily 2026-11-16：非药物改善睡眠的新技术"
+  },
+  {
+    "title": "Gemini 4 Live 与 Live Translate 细节（开发者两千多种预设声音、思考等级可调）",
+    "url": "https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x",
+    "category": "AI·新模型",
+    "note": "价格对比角度，可另日用"
+  },
+  {
+    "title": "Jakob Kerr《Dead Money》2026爱伦坡奖最佳处女作",
+    "url": "https://crimereads.com/mwa-announces-the-2026-edgar-award-winners",
+    "category": "发现·犯罪小说",
+    "note": "爱伦坡奖得主，题材待查证后再推"
+  },
+  {
+    "title": "《危险关系》豆瓣8.1 现实题材悬疑剧",
+    "url": "https://www.beauty321.com/post/73886",
+    "category": "发现·犯罪剧",
+    "note": "单亲母亲卧底上流圈查闺蜜之死，对上操纵型心理医生"
+  },
+  {
+    "title": "《余红旧事》豆瓣7.8 九十年代东北悬疑剧",
+    "url": "https://www.beauty321.com/post/73886",
+    "category": "发现·犯罪剧",
+    "note": "衰落工业小镇连串怪死，东北悬疑一路"
+  },
+  {
+    "title": "FM27 4-2-4-0 无锋极端战术（sortitoutsi，自称赛季九十四球）",
+    "url": "https://sortitoutsi.net/content/76682/this-tactic-is-destructive-meta-4-2-4-0-94-gols",
+    "category": "游戏·足球经理",
+    "note": "四后卫四中场零前锋的极端阵型，可下载；用前先核实版本与战绩"
+  },
+  {
+    "title": "Amal El-Mohtar《The River Has Roots》2026雨果最佳中篇",
+    "url": "https://lithub.com/here-are-the-winners-of-the-2026-hugo-awards/",
+    "category": "发现·奇幻",
+    "note": "诗意短篇奇幻，可作文学向推荐"
+  },
+  {
+    "title": "Lost Order 松野泰己参与的新奇幻作（游戏大奖公布，PC/手机，2027）",
+    "url": "https://worthplaying.com/article/2026/12/10/news/151635-the-game-awards-2026-every-game-announcement-trailer/",
+    "category": "游戏·待观察",
+    "note": "松野泰己与吉田明彦参与；类型未明，若确认为战棋可推"
+  },
+  {
+    "title": "Tana French《The Keeper》Cal Hooper三部曲终章（CrimeReads 2026年度犯罪小说）",
+    "url": "https://crimereads.com/the-best-books-of-2026-crime-fiction/",
+    "category": "发现·犯罪小说",
+    "note": "退休警察查案，爱尔兰乡村，系列侦探"
+  },
+  {
+    "title": "James Lee Burke《Hadacol Boogie》Dave Robicheaux新作（CrimeReads 2026年度）",
+    "url": "https://crimereads.com/the-best-books-of-2026-crime-fiction/",
+    "category": "发现·犯罪小说",
+    "note": "硬派警察系列，倔强探长"
+  },
+  {
+    "title": "Michael Connelly《The Hollow》（CrimeReads 2026年度入选）",
+    "url": "https://crimereads.com/the-best-books-of-2026-crime-fiction/",
+    "category": "犯罪小说",
+    "note": "博斯宇宙新作"
+  },
+  {
+    "title": "Crimson Freedom：Stardock发行的火星剧情即时战略，2027登Steam",
+    "url": "https://www.webull.com/news/15271709982598144",
+    "category": "游戏·即时战略",
+    "note": "基地建设+三阵营战役"
+  },
+  {
+    "title": "Night City Stories",
+    "url": "https://www.videogameschronicle.com/news/heres-everything-announced-at-the-game-awards-2026/",
+    "category": "動漫·待觀察",
+    "note": "遊戲大獎公布的網飛夜之城新動畫項目，細節待查"
+  },
+  {
+    "title": "Sword & Fairy: The Twin Blade 仙劍新作回合制",
+    "url": "https://www.videogameschronicle.com/news/heres-everything-announced-at-the-game-awards-2026/",
+    "category": "遊戲·回合制",
+    "note": "遊戲大獎公布，二〇二七年五月二十八日發售"
+  }
 ]
