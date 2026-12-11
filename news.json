@@ -1,34 +1,39 @@
 {
-  "updated": "12月12日 9点",
+  "updated": "12月12日 10點",
+  "draw": "新聞四條（無笑話）：抽到十四鑑賞、九喜劇、八網文、三聽風的蠶；聽風的蠶無新片由後備十六藝術片頂上（發現推薦）；喜劇無新特輯改用同區發現推薦",
   "items": [
     {
-      "title": "功夫四二四可下載稱九十球",
-      "category": "足球經理",
-      "source": "FMPortugal",
-      "url": "https://fmportugal.net/en/tatica-kung-fu-424-fm27/",
-      "why": "十一月底發布的足球經理二七四二四陣型，雙後腰加四前鋒，作者稱本菲卡一季進九十球拿三冠。戰績是作者自報未經獨立測試，下載回去自己調順眼再說。"
+      "title": "朗格鉑金運動錶限量二百五",
+      "area": 14,
+      "category": "鑑賞",
+      "source": "Monochrome Watches",
+      "url": "https://monochrome-watches.com/2026-a-lange-sohne-odysseus-platinum-limited-edition-new-micro-adjustment-clasp-review-price/",
+      "why": "朗格奧德修斯出了第五款，九五零鉑金四十點五毫米，限量二百五十枚，新加鉑金微調錶扣。價格只說來電詢問，問價的人都懂；要買得排隊，看看就好。"
     },
     {
-      "title": "伯克硬派警探新作入年度榜",
-      "category": "犯罪小說·推薦",
-      "source": "CrimeReads",
-      "url": "https://crimereads.com/the-best-books-of-2026-crime-fiction/",
-      "why": "詹姆斯·李·伯克的戴夫·羅比修警探系列新作《Hadacol Boogie》入選CrimeReads二〇二六年度犯罪小說。老派南方硬漢警探，一具女屍送到家門口，喜歡倔強老探長的可以排上。"
-    },
-    {
-      "title": "陳曉卿新季帶吃六城配飯看",
-      "category": "美食",
+      "title": "畢贛狂野時代百年夢值得補",
+      "area": 16,
+      "category": "藝術片·推薦",
       "source": "澎湃新聞",
-      "url": "https://m.thepaper.cn/newsDetail_forward_34251681",
-      "why": "陳曉卿《我的美食嚮導》第二季十月開播，走樂山、天津、漳州、拉薩、上海、北海六城。第一季豆瓣八點四，這季口碑未定，樂山那集先看。"
+      "url": "https://m.thepaper.cn/detail/30873960",
+      "why": "畢贛新片在康城主競賽拿了特別獎，易烊千璽舒淇主演，一個人在夢裡穿過一個世紀的電影史。慢、長、美，像塔可夫斯基遇上王家衛，留一個安靜晚上看。"
     },
     {
-      "title": "婚姻導師新書致謝三位前妻",
-      "category": "笑話",
-      "source": "",
-      "url": "",
-      "why": ""
+      "title": "諸天榜第一流竄諸天的災厄",
+      "area": 8,
+      "category": "網文",
+      "source": "起點中文網",
+      "url": "https://m.qidian.com/rank/yuepiao/catid20109/",
+      "why": "起點諸天無限分類十二月月票榜目前第一，萬象初心寫的多世界亂入；第六名星宮少主加入聊天群是群聊式諸天，也可順手翻翻。月初排名還會變，先試讀幾章再決定。"
+    },
+    {
+      "title": "嘴最毒的官場喜劇幕後危機",
+      "area": 9,
+      "category": "喜劇·推薦",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/The_Thick_of_It",
+      "why": "英國諷刺劇The Thick of It，伊恩努奇手筆，政客和公關的髒話比政策多。罵權貴罵得最準的一部，四季加特別篇，配飯看正好。"
     }
   ],
-  "text": "功夫四二四可下載稱九十球\n伯克硬派警探新作入年度榜\n陳曉卿新季帶吃六城配飯看\n婚姻導師新書致謝三位前妻"
+  "text": "朗格鉑金運動錶限量二百五\n畢贛狂野時代百年夢值得補\n諸天榜第一流竄諸天的災厄\n嘴最毒的官場喜劇幕後危機"
 }
