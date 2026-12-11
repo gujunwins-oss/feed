@@ -1,34 +1,34 @@
 {
-  "updated": "12月11日 17点",
+  "updated": "12月11日 18点",
   "items": [
     {
-      "title": "澳息停在四八五別急等降息",
-      "category": "經濟·澳洲",
-      "source": "Westpac",
-      "url": "https://www.westpac.com.au/news/making-news/2026/12/rba-last-hold-of-the-year-comes-with-a-catch/",
-      "why": "澳洲央行年內最後一次會議按兵不動，現金利率停在百分之四點八五，今年已加息五次。失業率升、增長放緩，但央行不敢宣佈勝利；西太預計首次降息要到明年八月，二月前別指望鬆動。"
+      "title": "千問四首個開源版可本地跑",
+      "category": "AI·新模型",
+      "source": "TechNode",
+      "url": "https://technode.com/2026/12/04/alibaba-opens-qwen4-35b-a3b-with-multimodal-input-and-million-token-context/",
+      "why": "阿里千問四首個開源權重模型，三百五十億參數只激活三十億，百萬上下文，能看圖看視頻。想在自己電腦上跑大模型的，這個值得裝來試。"
     },
     {
-      "title": "舊共和國武士重製版明年見",
-      "category": "遊戲·角色扮演",
-      "source": "VGC",
-      "url": "https://www.videogameschronicle.com/news/heres-everything-announced-at-the-game-awards-2026/",
-      "why": "年度遊戲大獎上，《星球大戰：舊共和國武士》重製版正式亮相，定在二〇二七年。經典劇情選擇型角色扮演，等實機再判斷改得好不好。"
+      "title": "精靈球探二七公開版已上線",
+      "category": "遊戲·足球經理",
+      "source": "FM Scout",
+      "url": "https://www.fmscout.com/c-news.html",
+      "why": "足球經理二七的老牌第三方球探工具出了公開版，翻全庫找年輕球員一眼看完。配合編輯器建自定義聯賽的玩家，省掉大把翻頁時間。"
     },
     {
-      "title": "奈斯博新哈利霍勒二月上市",
-      "category": "犯罪小說",
-      "source": "Penguin Random House",
-      "url": "https://www.penguinrandomhouse.com/books/770826/kill-shot-by-jo-nesbo/",
-      "why": "哈利·霍勒系列新作《Kill Shot》美版二〇二七年二月二十三日出：奧斯陸連環兇案各自模仿經典電影，線索指向一部爛尾電影。老哈利還在，值得預訂。"
+      "title": "老警察寫的硬城入圍愛倫坡",
+      "category": "發現·犯罪小說",
+      "source": "CrimeReads",
+      "url": "https://crimereads.com/mwa-announces-the-2026-edgar-award-winners",
+      "why": "前警察普蘭廷加寫的警察小說《Hard Town》入圍今年愛倫坡獎最佳長篇。行內人寫警局，硬派又有細節，喜歡博斯和侠探傑克的可以讀。"
     },
     {
-      "title": "正念大師教放下我放下了錢",
+      "title": "投資大師教人耐心收費按秒",
       "category": "笑話",
       "source": "",
       "url": "",
       "why": ""
     }
   ],
-  "text": "澳息停在四八五別急等降息\n舊共和國武士重製版明年見\n奈斯博新哈利霍勒二月上市\n正念大師教放下我放下了錢"
+  "text": "千問四首個開源版可本地跑\n精靈球探二七公開版已上線\n老警察寫的硬城入圍愛倫坡\n投資大師教人耐心收費按秒"
 }
