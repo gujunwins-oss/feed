@@ -1,39 +1,39 @@
 {
-  "updated": "12月12日 19点",
-  "draw": "抽籤：有體徵；新聞抽到二十、九、十二，後備十六、三、四。九號區無好新聞，改用後備十六。聽風的蠶無新片。順序：體徵、隨想、實用科技、藝術電影",
+  "updated": "12月12日 20点",
+  "draw": "抽籤：有體徵；新聞抽到十三、七、八，後備十七、二、六。十三號區無新美食片，改用後備十七；八號區網文無好新書，改用後備二。聽風的蠶無新片。順序：旅遊、體徵、犯罪小說、經濟",
   "health_status": "ok",
   "items": [
     {
-      "title": "這週步數少兩成明天走遠點",
+      "title": "日本沒有退休簽證養老另找",
+      "area": 17,
+      "category": "旅遊與退休地",
+      "source": "Akiya Japan",
+      "url": "https://www.akiyajapan.com/guide/can-i-retire-in-japan",
+      "why": "日本沒有退休簽證，最接近的長住觀光簽要存款三千萬日元、最多一年、不能工作也不入醫保。想在日本養老，只能當長假，別當歸宿。"
+    },
+    {
+      "title": "恢復平穩明天走路加段爬坡",
       "area": 19,
       "category": "體徵",
       "source": "intervals.icu",
-      "why": "一週日均約六千五百步，比自己四週均值八千四少兩成，七天只記到一次散步。明天加一趟長走。"
+      "why": "心率變異二十五、準備度七十八都在一週高位，靜息心率只比基線高一兩下。今天走了五十分鐘，身體接得住，明天加一段上坡。"
     },
     {
-      "title": "叫人別做的事反而教會了他",
-      "area": 20,
-      "category": "隨想",
-      "source": "Lemmy Showerthoughts",
-      "url": "https://lemy.lol/post/75426744",
-      "why": "原句：You got to be careful what you tell people not to do, most probably didn't even know it was an option till you said it（84分）"
+      "title": "艾洛伊新長篇直追洛城機密",
+      "area": 7,
+      "category": "犯罪小說",
+      "source": "CrimeReads",
+      "url": "https://crimereads.com/the-best-books-of-2026-crime-fiction/",
+      "why": "艾洛伊新作《Red Sheet》寫六十年代洛杉磯警局的地下擺平人撞上政治陰謀，CrimeReads年度榜評為《洛城機密》以來他最好的一本。冷硬派老饕可以排上。"
     },
     {
-      "title": "手錶下版系統助理會說繁中",
-      "area": 12,
-      "category": "實用科技",
-      "source": "9to5Mac",
-      "url": "https://9to5mac.com/2026/11/11/watchos-27-3-three-new-features-coming-soon-to-apple-watch/",
-      "why": "watchOS 27.3 測試版給智能助理加了繁體中文和更多應用操作，正式版預計本月推出。等正式版再升，別裝測試版。"
-    },
-    {
-      "title": "荷索灰熊人進標準收藏該補",
-      "area": 16,
-      "category": "藝術電影",
-      "source": "InSession Film",
-      "url": "https://insessionfilm.com/criterion-collection-december-2026/",
-      "why": "標準收藏十二月片單收入荷索的《灰熊人》，是他第一部進這套收藏的片子。人與荒野的孤獨對話，值得一看。"
+      "title": "澳負扣稅新法過關舊房照扣",
+      "area": 2,
+      "category": "經濟與退休",
+      "source": "Property Council of Australia",
+      "url": "https://www.propertycouncil.com.au/national/federal-tax-changes-pass-parliament-as-canberra-turns-a-tin-ear-to-housing-warnings",
+      "why": "澳洲國會通過第二批稅改：二七年七月起負扣稅原則上只限新房，已有合資格投資豁免；資本利得五折改為通脹指數化加百分之三十最低稅。舊盤別急著賣，新買只看新房。"
     }
   ],
-  "text": "這週步數少兩成明天走遠點\n叫人別做的事反而教會了他\n手錶下版系統助理會說繁中\n荷索灰熊人進標準收藏該補"
+  "text": "日本沒有退休簽證養老另找\n恢復平穩明天走路加段爬坡\n艾洛伊新長篇直追洛城機密\n澳負扣稅新法過關舊房照扣"
 }
