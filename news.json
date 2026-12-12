@@ -1,39 +1,40 @@
 {
-  "updated": "12月12日 10點",
-  "draw": "新聞四條（無笑話）：抽到十四鑑賞、九喜劇、八網文、三聽風的蠶；聽風的蠶無新片由後備十六藝術片頂上（發現推薦）；喜劇無新特輯改用同區發現推薦",
+  "updated": "12月12日 11點",
+  "draw": "新聞四條（無笑話、無體徵）：抽到十科幻、九喜劇、五遊戲、十八大學職場；後備六、十五、十七；喜劇無新特輯改用同區發現推薦；聽風的蠶未見新片",
+  "health_status": "blocked",
   "items": [
     {
-      "title": "朗格鉑金運動錶限量二百五",
-      "area": 14,
-      "category": "鑑賞",
-      "source": "Monochrome Watches",
-      "url": "https://monochrome-watches.com/2026-a-lange-sohne-odysseus-platinum-limited-edition-new-micro-adjustment-clasp-review-price/",
-      "why": "朗格奧德修斯出了第五款，九五零鉑金四十點五毫米，限量二百五十枚，新加鉑金微調錶扣。價格只說來電詢問，問價的人都懂；要買得排隊，看看就好。"
+      "title": "行商浪人最終資料片已上線",
+      "area": 5,
+      "category": "遊戲",
+      "source": "Turn Based Lovers",
+      "url": "https://turnbasedlovers.com/news/december-2026s-biggest-turn-based-rpg-releases/",
+      "why": "貓頭鷹工作室的戰錘四十K行商浪人，第四部也是最後一部資料片《詛咒者的遊行》十二月八日上了PC。存檔還在的，可以給這艘船一個結局。"
     },
     {
-      "title": "畢贛狂野時代百年夢值得補",
-      "area": 16,
-      "category": "藝術片·推薦",
-      "source": "澎湃新聞",
-      "url": "https://m.thepaper.cn/detail/30873960",
-      "why": "畢贛新片在康城主競賽拿了特別獎，易烊千璽舒淇主演，一個人在夢裡穿過一個世紀的電影史。慢、長、美，像塔可夫斯基遇上王家衛，留一個安靜晚上看。"
+      "title": "神經漫遊者劇一月廿二首播",
+      "area": 10,
+      "category": "科幻",
+      "source": "Inverse",
+      "url": "https://www.inverse.com/entertainment/neuromancer-release-date-trailer-cast-plot",
+      "why": "吉布森的神經漫遊者終於拍成劇，蘋果TV明年一月二十二日首播兩集，共十集每週五更。卡勒姆特納演凱斯，作者本人當顧問；口碑未出，先別信預告片。"
     },
     {
-      "title": "諸天榜第一流竄諸天的災厄",
-      "area": 8,
-      "category": "網文",
-      "source": "起點中文網",
-      "url": "https://m.qidian.com/rank/yuepiao/catid20109/",
-      "why": "起點諸天無限分類十二月月票榜目前第一，萬象初心寫的多世界亂入；第六名星宮少主加入聊天群是群聊式諸天，也可順手翻翻。月初排名還會變，先試讀幾章再決定。"
-    },
-    {
-      "title": "嘴最毒的官場喜劇幕後危機",
+      "title": "斯洛斯專場看完有人鬧分手",
       "area": 9,
       "category": "喜劇·推薦",
       "source": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/The_Thick_of_It",
-      "why": "英國諷刺劇The Thick of It，伊恩努奇手筆，政客和公關的髒話比政策多。罵權貴罵得最準的一部，四季加特別篇，配飯看正好。"
+      "url": "https://en.wikipedia.org/wiki/Daniel_Sloss",
+      "why": "蘇格蘭毒舌丹尼爾斯洛斯的網飛專場《拼圖》，拆穿愛情神話，他自稱看完分手的情侶數以萬計。黑、準、結尾翻臉，像傑塞尼克的長篇版。"
+    },
+    {
+      "title": "迪肯大學開放自願離職計劃",
+      "area": 18,
+      "category": "大學職場",
+      "source": "Times Higher Education / WSWS",
+      "url": "https://www.timeshighereducation.com/news/cuts-loom-victorian-universities-visa-restrictions-bite",
+      "why": "澳洲迪肯大學預計到二零二九年收入少兩到二點五億，已推出自願裁員計劃，申請一月十五日截止，人數未公佈。維州高校收縮才開頭，墨爾本大學也在砍約一百八十個崗位。"
     }
   ],
-  "text": "朗格鉑金運動錶限量二百五\n畢贛狂野時代百年夢值得補\n諸天榜第一流竄諸天的災厄\n嘴最毒的官場喜劇幕後危機"
+  "text": "行商浪人最終資料片已上線\n神經漫遊者劇一月廿二首播\n斯洛斯專場看完有人鬧分手\n迪肯大學開放自願離職計劃"
 }
