@@ -1,39 +1,38 @@
 {
-  "updated": "12月12日 21点",
-  "draw": "抽籤：有體徵；新聞抽到十、三、十一，後備九、一、十三。聽風的蠶有新片（空警500A）。順序：聽風的蠶、健康研究、體徵、科幻",
+  "updated": "12月13日 7点",
+  "draw": "抽籤：有體徵兩條（恢復壓力、強度）；新聞抽到六、十八，後備四、十三、九。十八無新貨，由後備四補上；聽風的蠶無新片。順序：體徵、動畫、體徵、足球經理",
   "health_status": "ok",
   "items": [
     {
-      "title": "聽風的蠶聊空警五百預警機",
-      "area": 3,
-      "category": "評論節目",
-      "source": "YouTube",
-      "url": "https://www.youtube.com/watch?v=ziaah6Cl_3A",
-      "why": "聽風的蠶珠海航展系列新一集，談空警五百甲預警機。想知道預警機在體系作戰裡管什麼，這集可以聽。"
-    },
-    {
-      "title": "七千五步夾快走早死少四成",
-      "area": 11,
-      "category": "健康研究",
-      "source": "British Journal of Sports Medicine（經華盛頓郵報）",
-      "url": "https://www.phillytrib.com/news/health/scientists-may-have-found-the-walking-sweet-spot-for-longevity/article_8ac2265f-2ad7-4087-8fa7-bd5a1ffce315.html",
-      "why": "英國生物銀行六萬四千多人戴手環一週：每天七千五到一萬步且有一段快走的人，早死風險約低百分之四十三。觀察研究不證因果，但萬步不是神數，步子走快才是重點。"
-    },
-    {
-      "title": "體能退了一成半明天接著走",
+      "title": "壓力退了身體還在回血早睡",
       "area": 19,
       "category": "體徵",
       "source": "intervals.icu",
-      "why": "體能分數從十一月底高點八點六退到七點三，約掉一成半；今天五十分鐘快走（約十五分鐘心率過一百二）是九天來第一次，只拉回一點，明天接著走才止得住。"
+      "why": "綜合壓力六號以來回到平常水平，但心率變異七天均值約二十三，仍低於月均二十八，身體還在補，今晚早點睡比硬練划算。"
     },
     {
-      "title": "流浪地球三大年初一見分曉",
-      "area": 10,
-      "category": "科幻",
-      "source": "澎湃新聞",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34659045",
-      "why": "《流浪地球3》定檔二〇二七年大年初一，首支片段曝光南極庇護所和人工智能MOSS要把人類文明數據送上黑洞視界的計劃。設定夠大，成色等上映見分曉，片段先別當定論。"
+      "title": "電鋸人刺客篇廿號登臺再說",
+      "area": 6,
+      "category": "動畫",
+      "source": "CBR",
+      "url": "https://www.cbr.com/chainsaw-man-assassins-arc-anime-santa-claus-hint/",
+      "why": "電鋸人刺客篇在做，但播出日期和是劇集還是電影都沒定；十二月二十日跳躍節有半小時專場，外媒標題說十二月回歸是誇大，等當天官宣再說。"
+    },
+    {
+      "title": "七天只喘十五分鐘今天爬坡",
+      "area": 19,
+      "category": "體徵",
+      "source": "intervals.icu",
+      "why": "過去七天只有昨天一趟五十分鐘快走，心率過一百二約十五分鐘；今天找段坡走，把心率推上去一陣就夠。"
+    },
+    {
+      "title": "砍掉中鋒的三四三零可下載",
+      "area": 4,
+      "category": "足球經理",
+      "source": "FM Scout",
+      "url": "https://www.fmscout.com/c-fm27-tactics.html?id=14099",
+      "why": "足球經理二七的無中鋒三四三零戰術，三中衛加三前腰，靠後插上進球，可直接下載；陣型夠怪，拿強隊試最好玩。"
     }
   ],
-  "text": "聽風的蠶聊空警五百預警機\n七千五步夾快走早死少四成\n體能退了一成半明天接著走\n流浪地球三大年初一見分曉"
+  "text": "壓力退了身體還在回血早睡\n電鋸人刺客篇廿號登臺再說\n七天只喘十五分鐘今天爬坡\n砍掉中鋒的三四三零可下載"
 }
