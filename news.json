@@ -1,40 +1,39 @@
 {
-  "updated": "12月12日 18點",
-  "draw": "抽籤：有體徵；新聞抽到十七、一、四，後備九、八、十二。聽風的蠶頻道源暫不可達，蜻蜓備份無新片。順序：克勞德區、體徵、足球經理、旅行",
+  "updated": "12月12日 19点",
+  "draw": "抽籤：有體徵；新聞抽到二十、九、十二，後備十六、三、四。九號區無好新聞，改用後備十六。聽風的蠶無新片。順序：體徵、隨想、實用科技、藝術電影",
   "health_status": "ok",
   "items": [
     {
-      "title": "開放智能新模型連幹一整天",
-      "area": 1,
-      "category": "AI",
-      "source": "DataCamp",
-      "url": "https://www.datacamp.com/blog/gpt-6-3-astra",
-      "why": "開放智能十二月十一日推出 GPT-6.3 Astra，原生讀音視頻，持久模式單個任務可連跑二十四小時；付費版和 API 先用，實際口碑還要等幾天，別急著搬家。"
-    },
-    {
-      "title": "三晚睡足欠覺還清今晚照舊",
+      "title": "這週步數少兩成明天走遠點",
       "area": 19,
       "category": "體徵",
       "source": "intervals.icu",
-      "url": "",
-      "why": "週初兩晚只睡五個半鐘頭，之後三晚睡了九個半、八個半和七個半，七天總睡眠已比每晚七小時多出近兩小時；今晚按時睡，別把還清的債又欠回去。"
+      "why": "一週日均約六千五百步，比自己四週均值八千四少兩成，七天只記到一次散步。明天加一趟長走。"
     },
     {
-      "title": "伯恩茅斯靠四前鋒連奪歐冠",
-      "area": 4,
-      "category": "足球經理",
-      "source": "FM Scout",
-      "url": "https://www.fmscout.com/c-fm27-tactics.html?id=14471",
-      "why": "FM Scout 十二月十日上傳的足球經理二七四二四進攻戰術，四前鋒、無球時收成四二二二，作者稱用伯恩茅斯連拿兩屆歐冠；可直接下載，陣型對稱，適合拿去魔改。"
+      "title": "叫人別做的事反而教會了他",
+      "area": 20,
+      "category": "隨想",
+      "source": "Lemmy Showerthoughts",
+      "url": "https://lemy.lol/post/75426744",
+      "why": "原句：You got to be careful what you tell people not to do, most probably didn't even know it was an option till you said it（84分）"
     },
     {
-      "title": "日本入境卡新問你守不守法",
-      "area": 17,
-      "category": "旅行",
-      "source": "Travel Market Report",
-      "url": "https://www.travelmarketreport.com/destinations/articles/japan-to-add-rule-following-question-to-entry-form-in-2027",
-      "why": "日本擬於二〇二七年在外國人入境卡加一道是否願意遵守日本法規的是非題，是二〇一六年來首次改卡；不收費，答否可能被加問甚至拒入境。照實勾是就行。"
+      "title": "手錶下版系統助理會說繁中",
+      "area": 12,
+      "category": "實用科技",
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/11/11/watchos-27-3-three-new-features-coming-soon-to-apple-watch/",
+      "why": "watchOS 27.3 測試版給智能助理加了繁體中文和更多應用操作，正式版預計本月推出。等正式版再升，別裝測試版。"
+    },
+    {
+      "title": "荷索灰熊人進標準收藏該補",
+      "area": 16,
+      "category": "藝術電影",
+      "source": "InSession Film",
+      "url": "https://insessionfilm.com/criterion-collection-december-2026/",
+      "why": "標準收藏十二月片單收入荷索的《灰熊人》，是他第一部進這套收藏的片子。人與荒野的孤獨對話，值得一看。"
     }
   ],
-  "text": "開放智能新模型連幹一整天\n三晚睡足欠覺還清今晚照舊\n伯恩茅斯靠四前鋒連奪歐冠\n日本入境卡新問你守不守法"
+  "text": "這週步數少兩成明天走遠點\n叫人別做的事反而教會了他\n手錶下版系統助理會說繁中\n荷索灰熊人進標準收藏該補"
 }
