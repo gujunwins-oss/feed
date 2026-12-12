@@ -1,40 +1,40 @@
 {
-  "updated": "12月12日 13點",
-  "draw": "抽籤：笑話輪（權力類）＋體徵一條；新聞抽到十二實用科技、十一健康，後備四、八、十六。聽風的蠶有新片，按規則替換最後抽中的十一；十二無新且好的內容，後備四的候選已播過，八隻有舊榜單，改用後備十六。順序隨機：笑話、體徵、藝術電影、聽風的蠶",
+  "updated": "12月12日 14點",
+  "draw": "抽籤：非笑話輪，無體徵（上一輪已有，隔輪規則）；新聞抽到八、七、九、十，後備十八、六、十六。聽風的蠶有待播新片，按規則替換最後抽中的十；八抽中發現推薦。順序隨機：黑幫劇、聽風的蠶、網文推薦、成人動畫",
   "health_status": "ok",
   "items": [
     {
-      "title": "競選承諾全兌現了在競選時",
-      "area": 0,
-      "category": "笑話",
-      "source": "",
-      "url": "",
-      "why": "承諾的保質期，剛好到投票那天。"
+      "title": "地獄廚房黑幫劇續訂第二季",
+      "area": 7,
+      "category": "黑幫劇",
+      "source": "Ready Steady Cut",
+      "url": "https://readysteadycut.com/2026/12/09/the-westies-season-2-confirmed/",
+      "why": "MGM+正式續訂《The Westies》第二季：八十年代紐約地獄廚房，愛爾蘭幫和意大利幫爭地盤，J.K.西蒙斯坐鎮。上線日期未定，第一季可以先補。"
     },
     {
-      "title": "歇了八天今天走了明天別停",
-      "area": 19,
-      "category": "體徵",
-      "source": "intervals.icu",
-      "url": "",
-      "why": "十二月三日後八天沒有記錄運動，今天終於走了五十分鐘、心率一二零以上約十五分鐘；昨晚睡七點四小時屬正常，體能底子薄，明天接著走才算數。"
-    },
-    {
-      "title": "韋斯安德森新片傳明年開拍",
-      "area": 16,
-      "category": "藝術電影",
-      "source": "World of Reel",
-      "url": "https://www.worldofreel.com/blog/2026/12/4/wes-andersons-next-movie-to-star-josh-finan-shoot-set-for-2027",
-      "why": "據報韋斯安德森下一部片定了首位演員喬許芬南，理查德艾尤阿德參與編劇，預計明年開拍，片名未定，他自己說這片帶點黑暗。消息源是單一博客，發行方也未證實，先當傳聞聽。"
-    },
-    {
-      "title": "聽風的蠶新片講航展上殲十",
+      "title": "聽風的蠶新片談電戰殲十六",
       "area": 3,
-      "category": "評論",
+      "category": "時評",
       "source": "YouTube",
-      "url": "https://www.youtube.com/watch?v=dIF3mAimCJU",
-      "why": "聽風的蠶珠海航展系列更新到殲十C，這兩天還有殲十六D、彩虹七無人機和運九Q，後面幾期排隊播報。"
+      "url": "https://www.youtube.com/watch?v=TE2dRpZezl4",
+      "why": "珠海航展系列又一集，這次講殲十六D電子戰機。"
+    },
+    {
+      "title": "搞笑群聊文可看修真聊天群",
+      "area": 8,
+      "category": "網文推薦",
+      "source": "起點中文網",
+      "url": "",
+      "why": "聖騎士的傳說《修真聊天群》：普通大學生被拉進一個全是修真前輩的聊天群，一路誤會一路升級。已完本，篇幅夠長，笑點密，適合睡前翻。"
+    },
+    {
+      "title": "開心漢堡店聖誕特輯已上線",
+      "area": 9,
+      "category": "成人動畫",
+      "source": "TVLine",
+      "url": "https://www.tvline.com/2283118/bobs-burgers-christmas-special-bloodaxe-season-1-release-dates/",
+      "why": "《開心漢堡店》聖誕特輯《On the Fort Day of Christmas》十二月七日起在Hulu獨家上線。一家人互相嫌棄又護短，老味道。"
     }
   ],
-  "text": "競選承諾全兌現了在競選時\n歇了八天今天走了明天別停\n韋斯安德森新片傳明年開拍\n聽風的蠶新片講航展上殲十"
+  "text": "地獄廚房黑幫劇續訂第二季\n聽風的蠶新片談電戰殲十六\n搞笑群聊文可看修真聊天群\n開心漢堡店聖誕特輯已上線"
 }
