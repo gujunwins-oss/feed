@@ -1,40 +1,40 @@
 {
-  "updated": "12月12日 16點",
-  "draw": "抽籤：非笑話輪，有體徵；新聞抽到十、三、五，後備一、八、六。聽風的蠶本身被抽中，播待播新片。順序隨機：體徵、療癒劇、聽風的蠶、遊戲模組",
+  "updated": "12月12日 17點",
+  "draw": "抽籤：有體徵；新聞抽到六、十八、十二，後備一、八、七。十八號區無新料換後備一；六號區擲中推薦。聽風的蠶頻道源暫不可達，蜻蜓備份無四十八小時內新片。順序：體徵、手錶、動畫推薦、克勞德",
   "health_status": "ok",
   "items": [
     {
-      "title": "快走十五分鐘夠喘明天再來",
+      "title": "運動量三週連跌今晚補一趟",
       "area": 19,
       "category": "體徵",
       "source": "intervals.icu",
       "url": "",
-      "why": "今早五十分鐘快走，心率一百二以上約十五分鐘、一百一以上四十六分鐘，是歇了八天後的第一課；明天照樣走一趟，把連續性接上。"
+      "why": "每週運動分鐘三週裡從約四百六十掉到一百九再到五十，這七天只動了一天；今晚推車再走三十分鐘，別讓體能值接著往下滑。"
     },
     {
-      "title": "孤獨美食家跨年被派去泰國",
-      "area": 10,
-      "category": "療癒",
-      "source": "東京電視台",
-      "url": "https://www.tv-tokyo.co.jp/kodokunogurume_omisoka2026/",
-      "why": "連續第十年的大晦日特輯，十二月三十一日晚十點播，五郎年底先到佐賀，再被臨時派去泰國，兩地都是首訪。跨年夜配這個比看晚會強。"
+      "title": "新系統能倒帶對話舊錶沒份",
+      "area": 12,
+      "category": "手錶",
+      "source": "9to5Mac / MacRumors",
+      "url": "https://idevice.com/watchos-27-3-release-candidate-live-rewind-siri-recap.md",
+      "why": "watchOS 27.3 候選版十二月七日推送，雙按錶冠可轉寫剛才十五秒的對話，另有每日對話摘要；但只支持 Series 12 和 Ultra 4，老錶升級也用不上。"
     },
     {
-      "title": "聽風的蠶新片談航展運九機",
-      "area": 3,
-      "category": "時評",
-      "source": "YouTube",
-      "url": "https://www.youtube.com/watch?v=xR8yT9jAnjI",
-      "why": "珠海航展系列又一集，這回講運九Q。"
+      "title": "愛看星際牛仔就補大欺詐師",
+      "area": 6,
+      "category": "動畫推薦",
+      "source": "Wit Studio",
+      "url": "https://en.wikipedia.org/wiki/Great_Pretender",
+      "why": "二〇二〇年 Wit Studio 的騙子團夥群像，一群各懷鬼胎的騙子聯手坑富豪惡人，爵士味、幽默和風格都在線，二十三集正好一個週末。"
     },
     {
-      "title": "電馭叛客片尾致謝模組作者",
-      "area": 5,
-      "category": "遊戲模組",
-      "source": "Game*Spark",
-      "url": "https://en.gamespark.jp/article/2026/12/10/3192.html",
-      "why": "二點五一版更新悄悄把模組貢獻者寫進製作名單，官方公告都沒提。開發商向不按劇本玩的人鞠躬，少見。"
+      "title": "克勞德派遣退役趕緊導數據",
+      "area": 1,
+      "category": "克勞德技巧",
+      "source": "Claude 更新日誌",
+      "url": "https://claude.com/changelog",
+      "why": "官方十二月十一日宣佈退役 Cowork 裡的 Dispatch 派活功能，桌面版只在有限時間內可導出原數據；用過的趕緊存一份。"
     }
   ],
-  "text": "快走十五分鐘夠喘明天再來\n孤獨美食家跨年被派去泰國\n聽風的蠶新片談航展運九機\n電馭叛客片尾致謝模組作者"
+  "text": "運動量三週連跌今晚補一趟\n新系統能倒帶對話舊錶沒份\n愛看星際牛仔就補大欺詐師\n克勞德派遣退役趕緊導數據"
 }
