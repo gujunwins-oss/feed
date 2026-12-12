@@ -1,40 +1,40 @@
 {
-  "updated": "12月12日 15點",
-  "draw": "抽籤：笑話輪，有體徵；新聞抽到十二、四，後備十八、十、六。聽風的蠶有待播新片，按規則替換最後抽中的四。順序隨機：體徵、笑話、聽風的蠶、手錶技巧",
+  "updated": "12月12日 16點",
+  "draw": "抽籤：非笑話輪，有體徵；新聞抽到十、三、五，後備一、八、六。聽風的蠶本身被抽中，播待播新片。順序隨機：體徵、療癒劇、聽風的蠶、遊戲模組",
   "health_status": "ok",
   "items": [
     {
-      "title": "日均步數少兩千傍晚再走走",
+      "title": "快走十五分鐘夠喘明天再來",
       "area": 19,
       "category": "體徵",
       "source": "intervals.icu",
       "url": "",
-      "why": "過去七天日均約六千五百步，比四週均值八千四少兩千左右；今早那趟走得不錯，傍晚再補一圈就把這週拉回來。"
+      "why": "今早五十分鐘快走，心率一百二以上約十五分鐘、一百一以上四十六分鐘，是歇了八天後的第一課；明天照樣走一趟，把連續性接上。"
     },
     {
-      "title": "團建後全員團結一起找工作",
-      "area": 0,
-      "category": "笑話",
-      "source": "",
-      "url": "",
-      "why": ""
+      "title": "孤獨美食家跨年被派去泰國",
+      "area": 10,
+      "category": "療癒",
+      "source": "東京電視台",
+      "url": "https://www.tv-tokyo.co.jp/kodokunogurume_omisoka2026/",
+      "why": "連續第十年的大晦日特輯，十二月三十一日晚十點播，五郎年底先到佐賀，再被臨時派去泰國，兩地都是首訪。跨年夜配這個比看晚會強。"
     },
     {
-      "title": "聽風的蠶談彩虹七隱身飛翼",
+      "title": "聽風的蠶新片談航展運九機",
       "area": 3,
       "category": "時評",
       "source": "YouTube",
-      "url": "https://www.youtube.com/watch?v=2wWpnYYTxbs",
-      "why": "珠海航展系列續集，講彩虹七隱身飛翼無人機。"
+      "url": "https://www.youtube.com/watch?v=xR8yT9jAnjI",
+      "why": "珠海航展系列又一集，這回講運九Q。"
     },
     {
-      "title": "按住錶面底部就能切換應用",
-      "area": 12,
-      "category": "手錶技巧",
-      "source": "9to5Mac",
-      "url": "https://9to5mac.com/2026/12/04/watchos-27-2-adds-new-apple-watch-trick-thats-very-convenient/",
-      "why": "watchOS 27.2起，在任何應用裡按住屏幕底部就彈出最近應用列表，替代被拿走的雙擊表冠切換。升級後就能用，值得記住。"
+      "title": "電馭叛客片尾致謝模組作者",
+      "area": 5,
+      "category": "遊戲模組",
+      "source": "Game*Spark",
+      "url": "https://en.gamespark.jp/article/2026/12/10/3192.html",
+      "why": "二點五一版更新悄悄把模組貢獻者寫進製作名單，官方公告都沒提。開發商向不按劇本玩的人鞠躬，少見。"
     }
   ],
-  "text": "日均步數少兩千傍晚再走走\n團建後全員團結一起找工作\n聽風的蠶談彩虹七隱身飛翼\n按住錶面底部就能切換應用"
+  "text": "快走十五分鐘夠喘明天再來\n孤獨美食家跨年被派去泰國\n聽風的蠶新片談航展運九機\n電馭叛客片尾致謝模組作者"
 }
