@@ -1,40 +1,40 @@
 {
-  "updated": "12月12日 11點",
-  "draw": "新聞四條（無笑話、無體徵）：抽到十科幻、九喜劇、五遊戲、十八大學職場；後備六、十五、十七；喜劇無新特輯改用同區發現推薦；聽風的蠶未見新片",
+  "updated": "12月12日 12點",
+  "draw": "新聞四條（無笑話、無體徵）：抽到二經濟、十七退休去處、十三美食、七犯罪小說；後備十二、四、一；聽風的蠶有新節目，按規則替換最後一個抽中的七區；十三區未觸發發現推薦",
   "health_status": "blocked",
   "items": [
     {
-      "title": "行商浪人最終資料片已上線",
-      "area": 5,
-      "category": "遊戲",
-      "source": "Turn Based Lovers",
-      "url": "https://turnbasedlovers.com/news/december-2026s-biggest-turn-based-rpg-releases/",
-      "why": "貓頭鷹工作室的戰錘四十K行商浪人，第四部也是最後一部資料片《詛咒者的遊行》十二月八日上了PC。存檔還在的，可以給這艘船一個結局。"
+      "title": "下週英歐日央行料再齊加息",
+      "area": 2,
+      "category": "經濟",
+      "source": "FXStreet / investingLive",
+      "url": "https://investinglive.com/news/what-s-on-tap-next-week-us-retail-sales-and-three-big-central-bank-decisions/",
+      "why": "美聯儲本週已加息二十五點，下週英國央行料加到四點二五、歐洲央行到二點九、日本央行到一點五。全球還在收緊，降息的故事先別信。"
     },
     {
-      "title": "神經漫遊者劇一月廿二首播",
-      "area": 10,
-      "category": "科幻",
-      "source": "Inverse",
-      "url": "https://www.inverse.com/entertainment/neuromancer-release-date-trailer-cast-plot",
-      "why": "吉布森的神經漫遊者終於拍成劇，蘋果TV明年一月二十二日首播兩集，共十集每週五更。卡勒姆特納演凱斯，作者本人當顧問；口碑未出，先別信預告片。"
+      "title": "人生一串第四季上線很下飯",
+      "area": 13,
+      "category": "美食",
+      "source": "HKCinema",
+      "url": "https://hkcinema.cn/film/59728",
+      "why": "燒烤紀錄片人生一串第四季十一月五日上線，講地方性格、手藝、怪食材和深夜小攤。吃不了的串，看著最香。"
     },
     {
-      "title": "斯洛斯專場看完有人鬧分手",
-      "area": 9,
-      "category": "喜劇·推薦",
-      "source": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Daniel_Sloss",
-      "why": "蘇格蘭毒舌丹尼爾斯洛斯的網飛專場《拼圖》，拆穿愛情神話，他自稱看完分手的情侶數以萬計。黑、準、結尾翻臉，像傑塞尼克的長篇版。"
+      "title": "聽風的蠶新節目談直十武直",
+      "area": 3,
+      "category": "評論",
+      "source": "蜻蜓FM",
+      "url": "https://m.qtfm.cn/vchannels/484466/",
+      "why": "聽風的蠶十二月十日更新珠海航展系列，這期講直十武裝直升機，五分鐘一集，前一天還有一期談航展缺席的直二。"
     },
     {
-      "title": "迪肯大學開放自願離職計劃",
-      "area": 18,
-      "category": "大學職場",
-      "source": "Times Higher Education / WSWS",
-      "url": "https://www.timeshighereducation.com/news/cuts-loom-victorian-universities-visa-restrictions-bite",
-      "why": "澳洲迪肯大學預計到二零二九年收入少兩到二點五億，已推出自願裁員計劃，申請一月十五日截止，人數未公佈。維州高校收縮才開頭，墨爾本大學也在砍約一百八十個崗位。"
+      "title": "退休榜葡萄牙第一泰國第九",
+      "area": 17,
+      "category": "退休去處",
+      "source": "401k Specialist / International Living",
+      "url": "https://401kspecialistmag.com/2027s-best-countries-for-retirement-portugal-back-on-top/",
+      "why": "國際生活二零二七全球退休指數，葡萄牙八十八點四分重回榜首，希臘、巴拿馬次之；亞洲只有泰國第九、馬來西亞第十。暖和、便宜、英語通，排名只是起點，要自己去住住看。"
     }
   ],
-  "text": "行商浪人最終資料片已上線\n神經漫遊者劇一月廿二首播\n斯洛斯專場看完有人鬧分手\n迪肯大學開放自願離職計劃"
+  "text": "下週英歐日央行料再齊加息\n人生一串第四季上線很下飯\n聽風的蠶新節目談直十武直\n退休榜葡萄牙第一泰國第九"
 }
