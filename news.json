@@ -1,40 +1,40 @@
 {
-  "updated": "12月12日 14點",
-  "draw": "抽籤：非笑話輪，無體徵（上一輪已有，隔輪規則）；新聞抽到八、七、九、十，後備十八、六、十六。聽風的蠶有待播新片，按規則替換最後抽中的十；八抽中發現推薦。順序隨機：黑幫劇、聽風的蠶、網文推薦、成人動畫",
+  "updated": "12月12日 15點",
+  "draw": "抽籤：笑話輪，有體徵；新聞抽到十二、四，後備十八、十、六。聽風的蠶有待播新片，按規則替換最後抽中的四。順序隨機：體徵、笑話、聽風的蠶、手錶技巧",
   "health_status": "ok",
   "items": [
     {
-      "title": "地獄廚房黑幫劇續訂第二季",
-      "area": 7,
-      "category": "黑幫劇",
-      "source": "Ready Steady Cut",
-      "url": "https://readysteadycut.com/2026/12/09/the-westies-season-2-confirmed/",
-      "why": "MGM+正式續訂《The Westies》第二季：八十年代紐約地獄廚房，愛爾蘭幫和意大利幫爭地盤，J.K.西蒙斯坐鎮。上線日期未定，第一季可以先補。"
+      "title": "日均步數少兩千傍晚再走走",
+      "area": 19,
+      "category": "體徵",
+      "source": "intervals.icu",
+      "url": "",
+      "why": "過去七天日均約六千五百步，比四週均值八千四少兩千左右；今早那趟走得不錯，傍晚再補一圈就把這週拉回來。"
     },
     {
-      "title": "聽風的蠶新片談電戰殲十六",
+      "title": "團建後全員團結一起找工作",
+      "area": 0,
+      "category": "笑話",
+      "source": "",
+      "url": "",
+      "why": ""
+    },
+    {
+      "title": "聽風的蠶談彩虹七隱身飛翼",
       "area": 3,
       "category": "時評",
       "source": "YouTube",
-      "url": "https://www.youtube.com/watch?v=TE2dRpZezl4",
-      "why": "珠海航展系列又一集，這次講殲十六D電子戰機。"
+      "url": "https://www.youtube.com/watch?v=2wWpnYYTxbs",
+      "why": "珠海航展系列續集，講彩虹七隱身飛翼無人機。"
     },
     {
-      "title": "搞笑群聊文可看修真聊天群",
-      "area": 8,
-      "category": "網文推薦",
-      "source": "起點中文網",
-      "url": "",
-      "why": "聖騎士的傳說《修真聊天群》：普通大學生被拉進一個全是修真前輩的聊天群，一路誤會一路升級。已完本，篇幅夠長，笑點密，適合睡前翻。"
-    },
-    {
-      "title": "開心漢堡店聖誕特輯已上線",
-      "area": 9,
-      "category": "成人動畫",
-      "source": "TVLine",
-      "url": "https://www.tvline.com/2283118/bobs-burgers-christmas-special-bloodaxe-season-1-release-dates/",
-      "why": "《開心漢堡店》聖誕特輯《On the Fort Day of Christmas》十二月七日起在Hulu獨家上線。一家人互相嫌棄又護短，老味道。"
+      "title": "按住錶面底部就能切換應用",
+      "area": 12,
+      "category": "手錶技巧",
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/04/watchos-27-2-adds-new-apple-watch-trick-thats-very-convenient/",
+      "why": "watchOS 27.2起，在任何應用裡按住屏幕底部就彈出最近應用列表，替代被拿走的雙擊表冠切換。升級後就能用，值得記住。"
     }
   ],
-  "text": "地獄廚房黑幫劇續訂第二季\n聽風的蠶新片談電戰殲十六\n搞笑群聊文可看修真聊天群\n開心漢堡店聖誕特輯已上線"
+  "text": "日均步數少兩千傍晚再走走\n團建後全員團結一起找工作\n聽風的蠶談彩虹七隱身飛翼\n按住錶面底部就能切換應用"
 }
