@@ -1,38 +1,38 @@
 {
-  "updated": "12月13日 9点",
-  "draw": "抽籤：有體徵兩條（恢復、趨勢）；新聞抽到三、八、六，後備十八、十六；聽風的蠶無新片、網文無新貨，改用六和十八；六號為發現推薦。順序：體徵、漫畫、體徵、大學職位",
+  "updated": "12月13日 10点",
+  "draw": "抽籤：體徵兩條（壓力、負荷）；新聞抽到二、九，後備五、十一、三；聽風的蠶無新片；二號財經本週大事已報過，改用後備五（發現推薦）；九號為發現推薦。順序：喜劇、遊戲、體徵、體徵",
   "health_status": "ok",
   "items": [
     {
-      "title": "恢復還欠火候只走路別衝坡",
+      "title": "愛看幕後危機接著追副總統",
+      "area": 9,
+      "category": "喜劇·推薦",
+      "source": "HBO / Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Veep",
+      "why": "《副總統》出自《幕後危機》的編劇伊安努奇，把倫敦官場那把毒舌刀搬進白宮，七季全完結，一口氣追完不吃虧。"
+    },
+    {
+      "title": "劍士沙盒沒主線怎麼玩都行",
+      "area": 5,
+      "category": "遊戲·推薦",
+      "source": "Steam",
+      "url": "https://store.steampowered.com/app/233860/Kenshi/",
+      "why": "《劍士》是一款沒有主線的末世沙盒角色扮演：從乞丐、奴隸到建城立國全憑你自己定，模組社群龐大，正合「你教我怎麼玩我偏不」的路數。"
+    },
+    {
+      "title": "連續五天壓力平穩照舊早睡",
       "area": 19,
       "category": "體徵",
       "source": "intervals.icu",
-      "why": "恢復還沒跟上：心率變異七天平均約二十三，比月均二十八低一截，今天走路就好，坡留到數字回來再衝。"
+      "why": "壓力在退：恢復各項指標連續五天都在平常水準，昨晚身體的緊繃度是一週最低；心率變異還略低，作息照舊別熬夜。"
     },
     {
-      "title": "九九九號室奪漫畫榜首該追",
-      "area": 6,
-      "category": "漫畫·推薦",
-      "source": "OtakuKart / マンガペディア",
-      "url": "https://otakukart.com/dec-11-kono-manga-ga-sugoi-2027-reveals-its-top-20-manga-rankings-for-men-and-women-room-999-and-fumi-yoshinagas-talent-take-first-place/",
-      "why": "《這本漫畫真厲害二零二七》男性編第一，一百四十七分甩開第二名一截；極權國度裡的郵差在九龍城寨式巨樓給怪物住戶送信，黑色喜劇裹著反烏托邦，才兩卷，現在追正好。"
-    },
-    {
-      "title": "體能掉了快兩成今天就出門",
+      "title": "本週只練一回週日別再空著",
       "area": 19,
       "category": "體徵",
       "source": "intervals.icu",
-      "why": "體能從六週內高點約八點六滑到七點一，掉了快兩成，這七天只出門練了一次；今天再走一趟把下滑止住。"
-    },
-    {
-      "title": "阿德萊德大學擬設提前退休",
-      "area": 18,
-      "category": "大學職位",
-      "source": "Times Higher Education",
-      "url": "https://www.timeshighereducation.com/news/more-australian-universities-mull-staff-cuts-enrolments-fall",
-      "why": "阿德萊德大學面對國際生收入九千萬澳元缺口，提出自願提前退休計劃、後面可能再來一輪自願裁員；方案尚未確認，條件出來前別急著表態。"
+      "why": "這週（七日到今天）只在十二日走了一次五十分鐘，日均步數約六千八，比月均八千五少兩成；今天出門走一趟把這週收住。"
     }
   ],
-  "text": "恢復還欠火候只走路別衝坡\n九九九號室奪漫畫榜首該追\n體能掉了快兩成今天就出門\n阿德萊德大學擬設提前退休"
+  "text": "愛看幕後危機接著追副總統\n劍士沙盒沒主線怎麼玩都行\n連續五天壓力平穩照舊早睡\n本週只練一回週日別再空著"
 }
