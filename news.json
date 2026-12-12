@@ -1,39 +1,39 @@
 {
-  "updated": "12月12日 20点",
-  "draw": "抽籤：有體徵；新聞抽到十三、七、八，後備十七、二、六。十三號區無新美食片，改用後備十七；八號區網文無好新書，改用後備二。聽風的蠶無新片。順序：旅遊、體徵、犯罪小說、經濟",
+  "updated": "12月12日 21点",
+  "draw": "抽籤：有體徵；新聞抽到十、三、十一，後備九、一、十三。聽風的蠶有新片（空警500A）。順序：聽風的蠶、健康研究、體徵、科幻",
   "health_status": "ok",
   "items": [
     {
-      "title": "日本沒有退休簽證養老另找",
-      "area": 17,
-      "category": "旅遊與退休地",
-      "source": "Akiya Japan",
-      "url": "https://www.akiyajapan.com/guide/can-i-retire-in-japan",
-      "why": "日本沒有退休簽證，最接近的長住觀光簽要存款三千萬日元、最多一年、不能工作也不入醫保。想在日本養老，只能當長假，別當歸宿。"
+      "title": "聽風的蠶聊空警五百預警機",
+      "area": 3,
+      "category": "評論節目",
+      "source": "YouTube",
+      "url": "https://www.youtube.com/watch?v=ziaah6Cl_3A",
+      "why": "聽風的蠶珠海航展系列新一集，談空警五百甲預警機。想知道預警機在體系作戰裡管什麼，這集可以聽。"
     },
     {
-      "title": "恢復平穩明天走路加段爬坡",
+      "title": "七千五步夾快走早死少四成",
+      "area": 11,
+      "category": "健康研究",
+      "source": "British Journal of Sports Medicine（經華盛頓郵報）",
+      "url": "https://www.phillytrib.com/news/health/scientists-may-have-found-the-walking-sweet-spot-for-longevity/article_8ac2265f-2ad7-4087-8fa7-bd5a1ffce315.html",
+      "why": "英國生物銀行六萬四千多人戴手環一週：每天七千五到一萬步且有一段快走的人，早死風險約低百分之四十三。觀察研究不證因果，但萬步不是神數，步子走快才是重點。"
+    },
+    {
+      "title": "體能退了一成半明天接著走",
       "area": 19,
       "category": "體徵",
       "source": "intervals.icu",
-      "why": "心率變異二十五、準備度七十八都在一週高位，靜息心率只比基線高一兩下。今天走了五十分鐘，身體接得住，明天加一段上坡。"
+      "why": "體能分數從十一月底高點八點六退到七點三，約掉一成半；今天五十分鐘快走（約十五分鐘心率過一百二）是九天來第一次，只拉回一點，明天接著走才止得住。"
     },
     {
-      "title": "艾洛伊新長篇直追洛城機密",
-      "area": 7,
-      "category": "犯罪小說",
-      "source": "CrimeReads",
-      "url": "https://crimereads.com/the-best-books-of-2026-crime-fiction/",
-      "why": "艾洛伊新作《Red Sheet》寫六十年代洛杉磯警局的地下擺平人撞上政治陰謀，CrimeReads年度榜評為《洛城機密》以來他最好的一本。冷硬派老饕可以排上。"
-    },
-    {
-      "title": "澳負扣稅新法過關舊房照扣",
-      "area": 2,
-      "category": "經濟與退休",
-      "source": "Property Council of Australia",
-      "url": "https://www.propertycouncil.com.au/national/federal-tax-changes-pass-parliament-as-canberra-turns-a-tin-ear-to-housing-warnings",
-      "why": "澳洲國會通過第二批稅改：二七年七月起負扣稅原則上只限新房，已有合資格投資豁免；資本利得五折改為通脹指數化加百分之三十最低稅。舊盤別急著賣，新買只看新房。"
+      "title": "流浪地球三大年初一見分曉",
+      "area": 10,
+      "category": "科幻",
+      "source": "澎湃新聞",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34659045",
+      "why": "《流浪地球3》定檔二〇二七年大年初一，首支片段曝光南極庇護所和人工智能MOSS要把人類文明數據送上黑洞視界的計劃。設定夠大，成色等上映見分曉，片段先別當定論。"
     }
   ],
-  "text": "日本沒有退休簽證養老另找\n恢復平穩明天走路加段爬坡\n艾洛伊新長篇直追洛城機密\n澳負扣稅新法過關舊房照扣"
+  "text": "聽風的蠶聊空警五百預警機\n七千五步夾快走早死少四成\n體能退了一成半明天接著走\n流浪地球三大年初一見分曉"
 }
