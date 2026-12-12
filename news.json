@@ -1,40 +1,40 @@
 {
-  "updated": "12月12日 12點",
-  "draw": "新聞四條（無笑話、無體徵）：抽到二經濟、十七退休去處、十三美食、七犯罪小說；後備十二、四、一；聽風的蠶有新節目，按規則替換最後一個抽中的七區；十三區未觸發發現推薦",
-  "health_status": "blocked",
+  "updated": "12月12日 13點",
+  "draw": "抽籤：笑話輪（權力類）＋體徵一條；新聞抽到十二實用科技、十一健康，後備四、八、十六。聽風的蠶有新片，按規則替換最後抽中的十一；十二無新且好的內容，後備四的候選已播過，八隻有舊榜單，改用後備十六。順序隨機：笑話、體徵、藝術電影、聽風的蠶",
+  "health_status": "ok",
   "items": [
     {
-      "title": "下週英歐日央行料再齊加息",
-      "area": 2,
-      "category": "經濟",
-      "source": "FXStreet / investingLive",
-      "url": "https://investinglive.com/news/what-s-on-tap-next-week-us-retail-sales-and-three-big-central-bank-decisions/",
-      "why": "美聯儲本週已加息二十五點，下週英國央行料加到四點二五、歐洲央行到二點九、日本央行到一點五。全球還在收緊，降息的故事先別信。"
+      "title": "競選承諾全兌現了在競選時",
+      "area": 0,
+      "category": "笑話",
+      "source": "",
+      "url": "",
+      "why": "承諾的保質期，剛好到投票那天。"
     },
     {
-      "title": "人生一串第四季上線很下飯",
-      "area": 13,
-      "category": "美食",
-      "source": "HKCinema",
-      "url": "https://hkcinema.cn/film/59728",
-      "why": "燒烤紀錄片人生一串第四季十一月五日上線，講地方性格、手藝、怪食材和深夜小攤。吃不了的串，看著最香。"
+      "title": "歇了八天今天走了明天別停",
+      "area": 19,
+      "category": "體徵",
+      "source": "intervals.icu",
+      "url": "",
+      "why": "十二月三日後八天沒有記錄運動，今天終於走了五十分鐘、心率一二零以上約十五分鐘；昨晚睡七點四小時屬正常，體能底子薄，明天接著走才算數。"
     },
     {
-      "title": "聽風的蠶新節目談直十武直",
+      "title": "韋斯安德森新片傳明年開拍",
+      "area": 16,
+      "category": "藝術電影",
+      "source": "World of Reel",
+      "url": "https://www.worldofreel.com/blog/2026/12/4/wes-andersons-next-movie-to-star-josh-finan-shoot-set-for-2027",
+      "why": "據報韋斯安德森下一部片定了首位演員喬許芬南，理查德艾尤阿德參與編劇，預計明年開拍，片名未定，他自己說這片帶點黑暗。消息源是單一博客，發行方也未證實，先當傳聞聽。"
+    },
+    {
+      "title": "聽風的蠶新片講航展上殲十",
       "area": 3,
       "category": "評論",
-      "source": "蜻蜓FM",
-      "url": "https://m.qtfm.cn/vchannels/484466/",
-      "why": "聽風的蠶十二月十日更新珠海航展系列，這期講直十武裝直升機，五分鐘一集，前一天還有一期談航展缺席的直二。"
-    },
-    {
-      "title": "退休榜葡萄牙第一泰國第九",
-      "area": 17,
-      "category": "退休去處",
-      "source": "401k Specialist / International Living",
-      "url": "https://401kspecialistmag.com/2027s-best-countries-for-retirement-portugal-back-on-top/",
-      "why": "國際生活二零二七全球退休指數，葡萄牙八十八點四分重回榜首，希臘、巴拿馬次之；亞洲只有泰國第九、馬來西亞第十。暖和、便宜、英語通，排名只是起點，要自己去住住看。"
+      "source": "YouTube",
+      "url": "https://www.youtube.com/watch?v=dIF3mAimCJU",
+      "why": "聽風的蠶珠海航展系列更新到殲十C，這兩天還有殲十六D、彩虹七無人機和運九Q，後面幾期排隊播報。"
     }
   ],
-  "text": "下週英歐日央行料再齊加息\n人生一串第四季上線很下飯\n聽風的蠶新節目談直十武直\n退休榜葡萄牙第一泰國第九"
+  "text": "競選承諾全兌現了在競選時\n歇了八天今天走了明天別停\n韋斯安德森新片傳明年開拍\n聽風的蠶新片講航展上殲十"
 }
