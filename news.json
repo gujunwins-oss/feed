@@ -1,38 +1,38 @@
 {
-  "updated": "12月13日 14点",
-  "draw": "抽籤：體徵兩條（睡眠、活動）；新聞抽到三、四，後備六、八、十七；聽風的蠶無新片，三號換成後備；六號無合適國漫、八號群聊文剛推過，改用十七。順序：足球經理、體徵、旅行、體徵",
+  "updated": "12月13日 15点",
+  "draw": "抽籤：體徵兩條（恢復、趨勢）；新聞抽到六、十三，後備十、十八、七；聽風的蠶無新片；十三號無新鮮美食片，換成後備十號。順序：體徵、科幻、動畫、體徵",
   "health_status": "ok",
   "items": [
     {
-      "title": "足球經理新補丁專治亂遠射",
-      "area": 4,
-      "category": "足球經理",
-      "source": "TwistedVoxel",
-      "url": "https://twistedvoxel.com/football-manager-27-update-27-2-0-patch-notes/",
-      "why": "二七點二是今年最後一個補丁：沒下指令的亂遠射少了，前鋒門前決斷改善，後腰進攻時不再壓得太前；編輯器沒動，長檔只說更穩，玩全攻陣型的可以更新再看。"
-    },
-    {
-      "title": "這週深睡少了兩成今晚早躺",
+      "title": "心率變異一週偏低今晚早睡",
       "area": 19,
       "category": "體徵",
       "source": "intervals.icu",
-      "why": "近七天平均深睡約三十四分鐘，比月均四十三分鐘少兩成，昨晚只有二十五分鐘；睡夠了時長但不夠沉，今晚早點熄燈。"
+      "why": "近七天心率變異平均二十三，比月均二十八低近兩成，還在自己的常態下沿以下；整體壓力不算高，今晚早點熄燈讓身體補回來。"
     },
     {
-      "title": "東京住宿明春加稅想去趁早",
-      "area": 17,
-      "category": "旅行",
-      "source": "Ulysse",
-      "url": "https://ulysse.com/en/news/japan-is-getting-more-expensive-for-tourists-in-2027-and-the-new-costs-add-up-fast",
-      "why": "據報東京二〇二七年四月一日起按房價抽百分之三住宿稅，每人每晚一萬三千日元以下免；按入住日計，早訂沒用，想去就趕在四月前。"
+      "title": "萊基重返拉德奇小人物好看",
+      "area": 10,
+      "category": "科幻",
+      "source": "Publishers Weekly",
+      "url": "https://publishersweekly.com/9780316290357",
+      "why": "安·萊基新長篇《光輝之星》重回雨果星雲雙冠的拉德奇宇宙，獨立成篇；書評說它轉寫小人物，令人意外又討喜。想念正義號的可以開讀。"
     },
     {
-      "title": "活動量只剩月均兩成快出門",
+      "title": "黃金神威收官電影三月必看",
+      "area": 6,
+      "category": "動畫",
+      "source": "Anime Corner",
+      "url": "https://animecorner.me/golden-kamuy-runaway-train-final-arc-reveals-teaser-trailer-two-key-visuals-and-march-2027-theatrical-release/",
+      "why": "《黃金神威》最終章「暴走列車」公佈預告和主視覺，二〇二七年三月日本院線上映。一路追過來的，這一程別落下。"
+    },
+    {
+      "title": "體能退回三週前今天去補走",
       "area": 19,
       "category": "體徵",
       "source": "intervals.icu",
-      "why": "近七天只走了一回共五十分鐘，過去四週平均每週約二百五十分鐘；今天週日還沒動，下午推車走一圈。"
+      "why": "體能值從本月初峰值約八點六掉回七點一，等於回到三週前；今天週日還沒有運動記錄，傍晚推車走五十分鐘就能止跌。"
     }
   ],
-  "text": "足球經理新補丁專治亂遠射\n這週深睡少了兩成今晚早躺\n東京住宿明春加稅想去趁早\n活動量只剩月均兩成快出門"
+  "text": "心率變異一週偏低今晚早睡\n萊基重返拉德奇小人物好看\n黃金神威收官電影三月必看\n體能退回三週前今天去補走"
 }
