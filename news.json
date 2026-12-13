@@ -1,38 +1,38 @@
 {
-  "updated": "12月13日 15点",
-  "draw": "抽籤：體徵兩條（恢復、趨勢）；新聞抽到六、十三，後備十、十八、七；聽風的蠶無新片；十三號無新鮮美食片，換成後備十號。順序：體徵、科幻、動畫、體徵",
+  "updated": "12月13日 16点",
+  "draw": "抽籤：體徵兩條（壓力、強度）；新聞抽到十二、十一，後備八、十五、一；聽風的蠶無新片。順序：健康新聞、科技、體徵、體徵",
   "health_status": "ok",
   "items": [
     {
-      "title": "心率變異一週偏低今晚早睡",
+      "title": "助眠運動瑜伽居首週練兩回",
+      "area": 11,
+      "category": "健康",
+      "source": "Futura-Sciences / Sleep and Biological Rhythms",
+      "why": "哈爾濱體育學院的網狀薈萃分析合併三十項隨機試驗、兩千五百多人，助眠效果瑜伽排第一，其次是走路；最佳組合是每週兩次、每次不到半小時的高強度瑜伽，八到十週見效。多為間接比較，作者自己也說要謹慎看。",
+      "url": "https://www.futura-sciences.com/en/not-walking-not-weights-the-form-of-exercise-that-improved-sleep-the-most-across-30-trials-twice-a-week-under-30-minutes-c1_902505/"
+    },
+    {
+      "title": "訓練平臺接克勞德圖不用看",
+      "area": 12,
+      "category": "科技",
+      "source": "Intervals.icu forum",
+      "why": "intervals.icu 十二月八日起提供官方 MCP 伺服器，可把克勞德等助手接上自己的訓練和身體數據直接提問；同批更新還有新版活動摘要版面。不想自己啃圖表的，接上就行。",
+      "url": "https://forum.intervals.icu/t/intervals-icu-news-2026-12-08/134119"
+    },
+    {
+      "title": "壓力退潮睡著時心跳降得深",
       "area": 19,
       "category": "體徵",
       "source": "intervals.icu",
-      "why": "近七天心率變異平均二十三，比月均二十八低近兩成，還在自己的常態下沿以下；整體壓力不算高，今晚早點熄燈讓身體補回來。"
+      "why": "今天壓力指標約五點八，低於月均八；這一週睡著時心率比白天靜息低四點六下，平常只低兩點五，睡眠在幫身體卸力。"
     },
     {
-      "title": "萊基重返拉德奇小人物好看",
-      "area": 10,
-      "category": "科幻",
-      "source": "Publishers Weekly",
-      "url": "https://publishersweekly.com/9780316290357",
-      "why": "安·萊基新長篇《光輝之星》重回雨果星雲雙冠的拉德奇宇宙，獨立成篇；書評說它轉寫小人物，令人意外又討喜。想念正義號的可以開讀。"
-    },
-    {
-      "title": "黃金神威收官電影三月必看",
-      "area": 6,
-      "category": "動畫",
-      "source": "Anime Corner",
-      "url": "https://animecorner.me/golden-kamuy-runaway-train-final-arc-reveals-teaser-trailer-two-key-visuals-and-march-2027-theatrical-release/",
-      "why": "《黃金神威》最終章「暴走列車」公佈預告和主視覺，二〇二七年三月日本院線上映。一路追過來的，這一程別落下。"
-    },
-    {
-      "title": "體能退回三週前今天去補走",
+      "title": "這週出力僅一刻鐘快走爬坡",
       "area": 19,
       "category": "體徵",
       "source": "intervals.icu",
-      "why": "體能值從本月初峰值約八點六掉回七點一，等於回到三週前；今天週日還沒有運動記錄，傍晚推車走五十分鐘就能止跌。"
+      "why": "近七天只有昨天一次五十分鐘的走路，心率過一二零的時間合計約十五分鐘，上上週同期多得多。傍晚推車快走半小時，中間找坡上三趟讓心率過一二零，回家加二十個深蹲。"
     }
   ],
-  "text": "心率變異一週偏低今晚早睡\n萊基重返拉德奇小人物好看\n黃金神威收官電影三月必看\n體能退回三週前今天去補走"
+  "text": "助眠運動瑜伽居首週練兩回\n訓練平臺接克勞德圖不用看\n壓力退潮睡著時心跳降得深\n這週出力僅一刻鐘快走爬坡"
 }
