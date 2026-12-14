@@ -1,15 +1,5 @@
 [
   {
-    "title": "阿里千问四开源小模型可本地跑",
-    "url": "https://www.nocode.mba/ai-release-tracker/releases/qwen4-35b-a3b",
-    "shown": "2026-12-09"
-  },
-  {
-    "title": "克劳德现可在苹果手表语音对话",
-    "url": "https://support.claude.com/en/articles/18637277",
-    "shown": "2026-12-09"
-  },
-  {
     "title": "澳洲央行维持利率通胀明年仍高",
     "url": "https://www.abc.net.au/news/2026-12-08/reserve-bank-december-interest-rates-on-hold/107474602",
     "shown": "2026-12-09"
@@ -3005,5 +2995,82 @@
     "title": "擦點保濕",
     "url": "",
     "shown": "2026-12-14T06:25:34Z"
+  },
+  {
+    "area": 19,
+    "subtopic": "趨勢",
+    "title": "體能退潮抱娃蹲二十下止血",
+    "url": "",
+    "shown": "2026-12-14T07:25:34Z"
+  },
+  {
+    "area": 21,
+    "subtopic": "飲食",
+    "title": "晚飯七分飽塞內卡叫它自由",
+    "url": "",
+    "shown": "2026-12-14T07:25:34Z"
+  },
+  {
+    "area": 19,
+    "subtopic": "恢復",
+    "title": "心率高四拍今晚手機滾出去",
+    "url": "",
+    "shown": "2026-12-14T07:25:34Z"
+  },
+  {
+    "area": 21,
+    "subtopic": "自我照顧",
+    "title": "今晚牙線走一遍牙比你先死",
+    "url": "",
+    "shown": "2026-12-14T07:25:34Z"
+  },
+  {
+    "area": 21,
+    "subtopic": "提示",
+    "title": "晚飯七分飽就停",
+    "url": "",
+    "shown": "2026-12-14T07:25:34Z"
+  },
+  {
+    "area": 21,
+    "subtopic": "提示",
+    "title": "洗漱順手用牙線",
+    "url": "",
+    "shown": "2026-12-14T07:25:34Z"
+  },
+  {
+    "area": 21,
+    "subtopic": "提示",
+    "title": "抱娃深蹲二十下",
+    "url": "",
+    "shown": "2026-12-14T07:25:34Z"
+  },
+  {
+    "area": 21,
+    "subtopic": "提示",
+    "title": "用用牙線",
+    "url": "",
+    "shown": "2026-12-14T07:25:34Z"
+  },
+  {
+    "area": 21,
+    "subtopic": "提示",
+    "title": "七分就停",
+    "url": "",
+    "shown": "2026-12-14T07:25:34Z"
+  },
+  {
+    "area": 21,
+    "subtopic": "提示",
+    "title": "抱娃深蹲",
+    "url": "",
+    "shown": "2026-12-14T07:25:34Z"
+  },
+  {
+    "area": 21,
+    "subtopic": "提示",
+    "title": "肩膀放下",
+    "url": "",
+    "shown": "2026-12-14T07:25:34Z"
   }
 ]
