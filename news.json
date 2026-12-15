@@ -1,40 +1,94 @@
 {
- "updated": "12月15日 10點",
+ "updated": "12月15日 11點",
  "day_type": "home",
  "health_status": "ok",
  "items": [
   {
-   "title": "人體是最難學的一件弦樂器",
-   "area": 20,
-   "category": "隨想",
-   "source": "Lemmy showerthoughts",
-   "url": "https://lemy.lol/post/75573152",
-   "why": "有人說：大多數人一輩子學著演奏的最複雜的弦樂器，就是自己的身體（Lemmy 得票三十四）。"
+   "title": "深睡才十四分午覺閉眼補回",
+   "area": 19,
+   "category": "體徵",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "昨晚睡了近九小時，但深睡只有十四分鐘，約是平常的四分之一；中午找空閉眼補半小時。"
   },
   {
-   "title": "早餐有蛋有麵包開了個好頭",
+   "title": "陪娃玩時踮腳三十下做兩組",
+   "area": 19,
+   "category": "體徵",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "今天在家帶娃不必專門練：盯娃時做兩組各三十下的踮腳提踵，組間歇三十秒，不用手腕，小腿和心率都能動一動。"
+  },
+  {
+   "title": "這兩天吃得雜午飯吃清淡點",
    "area": 21,
    "category": "照顧",
    "source": "自訂",
    "url": "",
-   "why": "今天早餐有蛋白質也有主食，吃不下就停也是對的，不必硬塞。"
+   "why": "這兩天零食和加工肉多了些，午飯挑有青菜、少油的就好，不必算多少。"
   },
   {
-   "title": "身體狀態平穩肩膀放下來吧",
-   "area": 19,
-   "category": "體徵",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "心率變異二十五、睡眠心率六十一，都在自己的正常範圍內，身體沒在硬撐；帶娃一天容易繃著，想起來就把肩膀放下、慢呼一口氣。"
+   "title": "克勞德能幫你做手機小組件",
+   "area": 1,
+   "category": "AI",
+   "source": "Claude changelog",
+   "url": "https://claude.com/changelog",
+   "why": "十二月十四日上線的測試功能：在克勞德手機應用裡直接說想要什麼，它就幫你做一個自己的桌面小組件，值得試。"
   },
   {
-   "title": "盯娃時順手做二十個弓步蹲",
-   "area": 19,
-   "category": "體徵",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "最近一次記錄的運動是三天前的步行，體能分數在緩慢回落；今天在家帶娃不必專門練，盯娃時順手做兩組反向弓步，每條腿各五個、共二十個，不用手腕。"
+   "title": "伊朗降溫油價探新低",
+   "area": 2,
+   "category": "大事",
+   "source": "www.xtb.com",
+   "url": "https://www.xtb.com/int/market-analysis/news-and-research/daily-summary-tech-leads-wall-street-rebound-as-oil-and-gas-plunge",
+   "why": "十二月十一日布蘭特原油單日跌約百分之五到八十五美元附近，數月新低，原因是伊朗局勢降溫預期；油價要鬆一點。",
+   "slot": "grid"
+  },
+  {
+   "title": "神界新作水面能導電",
+   "area": 5,
+   "category": "遊戲",
+   "source": "turnbasedlovers.com",
+   "url": "https://turnbasedlovers.com/news/divinity-brings-back-elemental-combat-and-lets-early-choices-reshape-rivellon/",
+   "why": "拉瑞安新作神界：任何水面都導電，選擇會改變派系走向，對話量比博德之門三還多；尚無發售日。",
+   "slot": "grid"
+  },
+  {
+   "title": "克勞德聊天能挪專案",
+   "area": 1,
+   "category": "AI",
+   "source": "claude.com",
+   "url": "https://claude.com/changelog",
+   "why": "十二月十四日起，Pro、Max、Ultra 用戶可把自己的聊天挪進私人專案（測試版），整理舊對話好用。",
+   "slot": "grid"
+  },
+  {
+   "title": "深度求索新版跑長活",
+   "area": 1,
+   "category": "AI",
+   "source": "beevr.ai",
+   "url": "https://beevr.ai/blog/ai-model-releases-december-2026",
+   "why": "據第三方追蹤站，深度求索十二月十四日更新閃電版，專攻長代理任務、並行調工具和操作電腦，價格不變；可試。",
+   "slot": "grid"
+  },
+  {
+   "title": "初步白天多曬睡更深",
+   "area": 11,
+   "category": "健康研究",
+   "source": "www.sciencedaily.com",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261211205623.htm",
+   "why": "曼徹斯特大學八十九人的觀察研究：白天光照多、明暗切換少的人，前半夜深睡更穩；小樣本、只是關聯。",
+   "slot": "grid"
+  },
+  {
+   "title": "身體是最難學的樂器",
+   "area": 20,
+   "category": "隨想",
+   "source": "lemy.lol",
+   "url": "https://lemy.lol/post/75573152",
+   "why": "有人說，人一輩子學著演奏的最複雜的弦樂器，就是自己的身體（Lemmy 得票三十四）。",
+   "slot": "grid"
   }
  ],
- "text": "人體是最難學的一件弦樂器\n早餐有蛋有麵包開了個好頭\n身體狀態平穩肩膀放下來吧\n盯娃時順手做二十個弓步蹲"
+ "text": "克勞德能幫你做手機小組件\n這兩天吃得雜午飯吃清淡點\n深睡才十四分午覺閉眼補回\n陪娃玩時踮腳三十下做兩組"
 }
