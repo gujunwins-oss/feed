@@ -1,104 +1,104 @@
 {
- "updated": "2026年12月15日21時",
- "day_type": "home",
+ "updated": "2026年12月16日7時",
+ "day_type": "daycare",
  "health_status": "ok",
  "items": [
   {
-   "title": "放下手機戴上眼罩吧",
-   "area": 21,
-   "category": "照顧",
-   "source": "自訂",
-   "url": "",
-   "why": "九點過了，放下手機、戴上眼罩，前半夜的深睡最值錢。"
-  },
-  {
-   "title": "昨晚睡了將近九小時",
+   "title": "一週睡足不欠睡眠債",
    "area": 19,
    "category": "體徵",
    "source": "intervals.icu",
    "url": "",
-   "why": "昨晚實睡約八小時五十分，比月均多一個多小時。"
+   "why": "過去七晚平均約八小時，沒有睡眠債；昨晚的數據還沒同步，晚點再看。"
   },
   {
-   "title": "睡著時心率比平時低",
+   "title": "恢復正常今天能加量",
    "area": 19,
    "category": "體徵",
    "source": "intervals.icu",
    "url": "",
-   "why": "昨晚睡眠心率六十一，低於月均約六十三，夜裡身體在好好降速。"
+   "why": "心率變異二十五、靜息心率六十七，都在你的常態內，身體撐得住多一點的活動量。"
   },
   {
-   "title": "帶娃一整天真辛苦了",
+   "title": "早餐先吃蛋再喝咖啡",
    "area": 21,
    "category": "照顧",
    "source": "自訂",
    "url": "",
-   "why": "帶孩子的一天不必再補運動，能躺下就是收工。"
+   "why": "早上先把蛋白質吃進去，下午才不會餓到發慌。"
   },
   {
-   "title": "零食吃一片就停了好",
-   "area": 21,
-   "category": "照顧",
-   "source": "自訂",
-   "url": "",
-   "why": "晚上零食淺嘗就停，這份剋制值得記一筆。"
-  },
-  {
-   "title": "明天弓步深蹲各二十",
+   "title": "四天沒練體能在下滑",
    "area": 19,
    "category": "體徵",
    "source": "intervals.icu",
    "url": "",
-   "why": "上次正式運動是三天前五十分鐘快走（心率過一二零約十五分鐘）；明天找十分鐘做兩輪：反向弓步每腿十個加徒手深蹲二十個，不碰手腕。"
+   "why": "上次有記錄的運動是四天前，這七天步數比月平均少了約三成，體能值一週內往下走。"
   },
   {
-   "title": "情歌大多在委婉求歡",
+   "title": "推車爬坡走三十分鐘",
+   "area": 19,
+   "category": "體徵",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "上次五十分鐘快走有十五分鐘心率過一百二；推車找段坡來回走三十分鐘，爬坡時走快一點把心率推上去。"
+  },
+  {
+   "title": "飯前深蹲弓步各二十",
+   "area": 19,
+   "category": "體徵",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "兩週多沒記錄力量訓練：飯前深蹲二十個、左右弓步各十個，做一輪就好，不壓手腕。"
+  },
+  {
+   "title": "克勞德能續上回進度",
+   "area": 1,
+   "category": "AI",
+   "source": "Claude changelog",
+   "url": "https://claude.com/ja/changelog/also-shipped-december-7-2026",
+   "why": "十二月初起克勞德代碼可從上次停下的地方接著做，長任務不用再從頭交代，值得用。"
+  },
+  {
+   "title": "牢籠教你什麼叫自由",
    "area": 20,
    "category": "隨想",
    "source": "Lemmy showerthoughts",
-   "url": "https://lemmy.today/post/64952656",
-   "why": "有人發現幾十年來的熱門情歌，很多隻是換個說法在講想上床（約一百五十票）。"
+   "url": "https://lemmy.ca/post/75381391",
+   "why": "花一輩子想逃離一個體制，最後發現你心裡的自由長什麼樣，正是它塑造的。（七十六票）"
   },
   {
-   "title": "一說別做才知道能做",
+   "title": "先換好番茄再買好鍋",
+   "area": 20,
+   "category": "隨想",
+   "source": "Seth Godin",
+   "url": "https://seths.blog/2026/12/the-leverage-ladder/",
+   "why": "想做好番茄醬，先別買電磁爐和名刀，多花五毛錢換好罐頭番茄；最貴的那一步通常放在最後。"
+  },
+  {
+   "title": "存款是會餓的遊戲幣",
    "area": 20,
    "category": "隨想",
    "source": "Lemmy showerthoughts",
-   "url": "https://lemy.lol/post/75426744",
-   "why": "叫人別做某事要小心，很多人原本根本沒想到還有這個選項（約一百三十票）。"
+   "url": "https://piefed.ca/c/showerthoughts@lemmy.world/p/1131114/sometimes-the-digits-displaying-on-your-online-banking-kinda-feels-like-a-video-game-curren",
+   "why": "網銀裡的數字有時像遊戲金幣一樣虛，只是這個遊戲有飢餓條。（三十四票）"
   },
   {
-   "title": "少時看世界餘生糾錯",
-   "area": 20,
-   "category": "隨想",
-   "source": "Lemmy showerthoughts",
-   "url": "https://lemmy.zip/post/75098365",
-   "why": "少年時期搭起對世界的看法，此後一生都在發現它錯在哪。"
-  },
-  {
-   "title": "冬夜腳底貼著熱水袋",
+   "title": "曬過太陽的被子很香",
    "area": 20,
    "category": "隨想",
    "source": "自訂",
    "url": "",
-   "why": "冷天鑽被窩，腳底貼上熱水袋那一下，是被低估的小確幸。"
+   "why": "小確幸：曬過一天太陽的被子，晚上鑽進去那股暖香。"
   },
   {
-   "title": "回覆收到其實沒看完",
+   "title": "差強人意本是還不錯",
    "area": 20,
    "category": "隨想",
    "source": "自訂",
    "url": "",
-   "why": "職場最常見的兩個字是收到，最少見的是真的看完。"
-  },
-  {
-   "title": "明日黃花本指過時物",
-   "area": 20,
-   "category": "隨想",
-   "source": "自訂",
-   "url": "",
-   "why": "出自蘇軾「明日黃花蝶也愁」，指重陽過後的菊花，比喻過時的事物；常被誤寫成昨日黃花。"
+   "why": "差強人意出自後漢書吳漢傳，「差」是略、「強」是振奮，原意是大體還能讓人滿意，不是不好。"
   }
  ],
- "text": "放下手機戴上眼罩吧情歌大多在委婉求歡\n昨晚睡了將近九小時一說別做才知道能做\n睡著時心率比平時低少時看世界餘生糾錯\n帶娃一整天真辛苦了冬夜腳底貼著熱水袋\n零食吃一片就停了好回覆收到其實沒看完\n明天弓步深蹲各二十明日黃花本指過時物"
+ "text": "一週睡足不欠睡眠債克勞德能續上回進度\n恢復正常今天能加量牢籠教你什麼叫自由\n早餐先吃蛋再喝咖啡先換好番茄再買好鍋\n四天沒練體能在下滑存款是會餓的遊戲幣\n推車爬坡走三十分鐘曬過太陽的被子很香\n飯前深蹲弓步各二十差強人意本是還不錯"
 }
