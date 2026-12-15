@@ -1,85 +1,5 @@
 [
  {
-  "title": "起點清理智能代寫超一成網文三千部掉榜",
-  "url": "https://www.163.com/dy/article/L4UDBF2U0511T7D3.html",
-  "shown": "2026-12-10T02:33:48+00:00"
- },
- {
-  "title": "克勞德編程技巧重複的活交給它寫成技能",
-  "url": "https://cdn.jsdelivr.net/gh/ykdojo/claude-code-tips@main/README.md",
-  "shown": "2026-12-10T03:26:37+00:00"
- },
- {
-  "title": "企業智能培訓一天市價兩千五至九千美元",
-  "url": "https://sfailabs.com/guides/how-much-does-a-one-day-ai-workshop-cost-in-2026",
-  "shown": "2026-12-10T03:26:37+00:00"
- },
- {
-  "title": "澳洲五次加息房貸族每天多付六千八百萬",
-  "url": "https://www.abc.net.au/news/2026-12-09/rate-rises-cost-68m-a-day/107476382",
-  "shown": "2026-12-10T03:26:37+00:00"
- },
- {
-  "title": "封建朋克等距回合制新作玻璃屋試玩上線",
-  "url": "https://www.rpgsite.net/news/21885-isometric-turn-based-feudalpunk-crpg-glasshouse-demo-steam-gog-download-kickstarter",
-  "shown": "2026-12-10T03:26:37+00:00"
- },
- {
-  "title": "兩萬人研究作息越不規律越容易重度抑鬱",
-  "url": "https://fortune.com/2026/11/27/irregular-sleep-depression-loneliness-oura-study/",
-  "shown": "2026-12-10T03:26:37+00:00"
- },
- {
-  "title": "克勞德貼入調查數據一句話生成交互圖表",
-  "url": "https://cashandcache.substack.com/p/claude-just-had-a-crazy-2026-the",
-  "shown": "2026-12-10T04:27:09+00:00"
- },
- {
-  "title": "七位數智能諮詢經驗先自己做工具再公開",
-  "url": "https://every.to/p/how-we-built-a-7-figure-ai-consulting-business-in-less-than-a-yea",
-  "shown": "2026-12-10T04:27:09+00:00"
- },
- {
-  "title": "澳洲急召數百家銀行和超級基金開網安會",
-  "url": "https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196",
-  "shown": "2026-12-10T04:27:09+00:00"
- },
- {
-  "title": "星際探索者餘暉隊伍制角色扮演一月上線",
-  "url": "https://www.rpgsite.net/news/21879-party-based-crpg-starfinder-afterlight-launches-in-early-access-on-january-21-2027",
-  "shown": "2026-12-10T04:27:09+00:00"
- },
- {
-  "title": "首位歸化國腳李可傷病纏身或在申花退役",
-  "url": "https://sports.sina.cn/2026-12-05/detail-inkcathq7980579.d.html",
-  "shown": "2026-12-10T04:27:09+00:00"
- },
- {
-  "title": "谷歌雙子座四語音版上線回應提速三倍多",
-  "url": "https://www.androidauthority.com/gemini-4-live-and-live-translate-launch-3742277/",
-  "shown": "2026-12-10T05:32:04+00:00"
- },
- {
-  "title": "克勞德小工具一鍵裝成電腦應用免寫代碼",
-  "url": "https://www.tomsguide.com/ai/claude/claude-just-got-a-major-update-that-lets-you-build-your-own-desktop-apps-no-coding-required",
-  "shown": "2026-12-10T05:32:04+00:00"
- },
- {
-  "title": "西太銀行稱澳洲加息結束明年八月或降息",
-  "url": "https://www.westpaciq.com.au/economics/2026/12/westpac-housing-pulse-december-2026",
-  "shown": "2026-12-10T05:32:04+00:00"
- },
- {
-  "title": "怪物廚師白天獵怪晚上開店角色扮演試玩",
-  "url": "https://gamersocialclub.ca/2026/12/09/everything-we-saw-at-the-day-of-the-devs-the-game-awards-edition-2026-showcase/",
-  "shown": "2026-12-10T05:32:04+00:00"
- },
- {
-  "title": "研究稱工作狂上司讓新員工更投入上手快",
-  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13510286/",
-  "shown": "2026-12-10T05:32:04+00:00"
- },
- {
   "title": "教授用克勞德編程備課先配三個技能起步",
   "url": "https://psantanna.com/claude-code-my-workflow/workflow-guide",
   "shown": "2026-12-10T06:34:26+00:00"
@@ -3276,5 +3196,117 @@
   "title": "踮腳三十",
   "url": "",
   "shown": "2026-12-15T00:28:17Z"
+ },
+ {
+  "area": 19,
+  "subtopic": "睡眠",
+  "title": "一週睡夠身體在還債",
+  "url": "",
+  "shown": "2026-12-15T01:25:17Z"
+ },
+ {
+  "area": 19,
+  "subtopic": "恢復",
+  "title": "身體不繃恢復算正常",
+  "url": "",
+  "shown": "2026-12-15T01:25:17Z"
+ },
+ {
+  "area": 21,
+  "subtopic": "睡眠",
+  "title": "趁娃午睡閉眼半小時",
+  "url": "",
+  "shown": "2026-12-15T01:25:17Z"
+ },
+ {
+  "area": 19,
+  "subtopic": "活動",
+  "title": "下午陪娃散步二十分",
+  "url": "",
+  "shown": "2026-12-15T01:25:17Z"
+ },
+ {
+  "area": 21,
+  "subtopic": "飲食",
+  "title": "午飯有菜有肉就夠了",
+  "url": "",
+  "shown": "2026-12-15T01:25:17Z"
+ },
+ {
+  "area": 21,
+  "subtopic": "睡眠",
+  "title": "早睡見效了今晚照抄",
+  "url": "",
+  "shown": "2026-12-15T01:25:17Z"
+ },
+ {
+  "area": 2,
+  "subtopic": "大事",
+  "title": "伊朗降溫油價探新低",
+  "url": "https://www.xtb.com/int/market-analysis/news-and-research/daily-summary-tech-leads-wall-street-rebound-as-oil-and-gas-plunge",
+  "shown": "2026-12-15T01:25:17Z"
+ },
+ {
+  "area": 5,
+  "subtopic": "遊戲",
+  "title": "神界新作水面能導電",
+  "url": "https://turnbasedlovers.com/news/divinity-brings-back-elemental-combat-and-lets-early-choices-reshape-rivellon/",
+  "shown": "2026-12-15T01:25:17Z"
+ },
+ {
+  "area": 1,
+  "subtopic": "AI",
+  "title": "克勞德聊天能挪專案",
+  "url": "https://claude.com/changelog",
+  "shown": "2026-12-15T01:25:17Z"
+ },
+ {
+  "area": 1,
+  "subtopic": "AI",
+  "title": "深度求索新版跑長活",
+  "url": "https://beevr.ai/blog/ai-model-releases-december-2026",
+  "shown": "2026-12-15T01:25:17Z"
+ },
+ {
+  "area": 11,
+  "subtopic": "健康研究",
+  "title": "初步白天多曬睡更深",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261211205623.htm",
+  "shown": "2026-12-15T01:25:17Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想",
+  "title": "身體是最難學的樂器",
+  "url": "https://lemy.lol/post/75573152",
+  "shown": "2026-12-15T01:25:17Z"
+ },
+ {
+  "area": 21,
+  "subtopic": "提示",
+  "title": "趁娃午睡閉會眼",
+  "url": "",
+  "shown": "2026-12-15T01:25:17Z"
+ },
+ {
+  "area": 21,
+  "subtopic": "提示",
+  "title": "午飯有菜又有肉",
+  "url": "",
+  "shown": "2026-12-15T01:25:17Z"
+ },
+ {
+  "area": 21,
+  "subtopic": "提示",
+  "title": "今晚照昨晚早睡",
+  "url": "",
+  "shown": "2026-12-15T01:25:17Z"
+ },
+ {
+  "area": 21,
+  "subtopic": "提示",
+  "title": "洗澡刮鬍真清爽",
+  "url": "",
+  "shown": "2026-12-15T01:25:17Z"
  }
 ]
