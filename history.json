@@ -1,82 +1,5 @@
 [
  {
-  "title": "量量腰圍",
-  "url": "",
-  "area": 21,
-  "subtopic": "提示",
-  "shown": "2026-12-13T20:25:36Z"
- },
- {
-  "title": "吃點青菜",
-  "url": "",
-  "area": 21,
-  "subtopic": "提示",
-  "shown": "2026-12-13T20:25:36Z"
- },
- {
-  "title": "先吃早餐",
-  "url": "",
-  "area": 21,
-  "subtopic": "提示",
-  "shown": "2026-12-13T20:25:36Z"
- },
- {
-  "title": "擦防曬霜",
-  "url": "",
-  "area": 21,
-  "subtopic": "提示",
-  "shown": "2026-12-13T20:25:36Z"
- },
- {
-  "title": "肩膀放鬆",
-  "url": "",
-  "area": 21,
-  "subtopic": "提示",
-  "shown": "2026-12-13T20:25:36Z"
- },
- {
-  "title": "喝杯水吧",
-  "url": "",
-  "area": 21,
-  "subtopic": "提示",
-  "shown": "2026-12-13T20:25:36Z"
- },
- {
-  "title": "昨晚沒吃到菜午飯加份青菜",
-  "url": "",
-  "area": 21,
-  "subtopic": "飲食",
-  "shown": "2026-12-13T21:26:13Z"
- },
- {
-  "title": "深睡只剩平常六成今晚早睡",
-  "url": "",
-  "area": 19,
-  "subtopic": "睡眠",
-  "shown": "2026-12-13T21:26:13Z"
- },
- {
-  "title": "推車出門前先把防曬霜擦上",
-  "url": "",
-  "area": 21,
-  "subtopic": "自我照顧",
-  "shown": "2026-12-13T21:26:13Z"
- },
- {
-  "title": "兩週沒練腿深蹲弓步各十五",
-  "url": "",
-  "area": 19,
-  "subtopic": "強度",
-  "shown": "2026-12-13T21:26:13Z"
- },
- {
-  "title": "早餐前量量腰圍",
-  "url": "",
-  "area": 21,
-  "subtopic": "提示",
-  "shown": "2026-12-13T21:26:13Z"
- },
- {
   "title": "午飯加一份青菜",
   "url": "",
   "area": 21,
@@ -3498,5 +3421,82 @@
   "title": "弓步五",
   "url": "",
   "shown": "2026-12-15T22:31:41Z"
+ },
+ {
+  "area": 19,
+  "subtopic": "恢復",
+  "title": "睡得深恢復好",
+  "url": "",
+  "shown": "2026-12-15T23:31:21Z"
+ },
+ {
+  "area": 19,
+  "subtopic": "活動",
+  "title": "推車走半小時",
+  "url": "",
+  "shown": "2026-12-15T23:31:21Z"
+ },
+ {
+  "area": 1,
+  "subtopic": "克勞德技巧",
+  "title": "克勞德能幫你做手機小組件",
+  "url": "https://claude.com/ja/changelog/home-screen-widgets-from-claude",
+  "shown": "2026-12-15T23:31:21Z"
+ },
+ {
+  "area": 21,
+  "subtopic": "飲食",
+  "title": "午餐配菜下午不發慌",
+  "url": "",
+  "shown": "2026-12-15T23:31:21Z"
+ },
+ {
+  "area": 21,
+  "subtopic": "提示",
+  "title": "踮腳尖",
+  "url": "",
+  "shown": "2026-12-15T23:31:21Z"
+ },
+ {
+  "area": 21,
+  "subtopic": "提示",
+  "title": "看看樹",
+  "url": "",
+  "shown": "2026-12-15T23:31:21Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "lemmy-showerthoughts",
+  "title": "你療傷多年他早忘了",
+  "url": "https://lemmy.ca/post/75223982",
+  "shown": "2026-12-15T23:31:21Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-c",
+  "title": "曬過的被子很香",
+  "url": "",
+  "shown": "2026-12-15T23:31:21Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-d",
+  "title": "群組靜音最清靜",
+  "url": "",
+  "shown": "2026-12-15T23:31:21Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-b",
+  "title": "排隊總選慢那條",
+  "url": "",
+  "shown": "2026-12-15T23:31:21Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-e",
+  "title": "先想怎樣會熬夜",
+  "url": "",
+  "shown": "2026-12-15T23:31:21Z"
  }
 ]
