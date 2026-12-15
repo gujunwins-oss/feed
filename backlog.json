@@ -6,5 +6,21 @@
   "url": "https://thursdai.news/releases/2026-12",
   "date": "2026-12-08",
   "note": "Nano Banana 3: layered output, transparent backgrounds, layered SVG, 4K/8K upscale (aggregator, verify before use)"
+ },
+ {
+  "area": 1,
+  "subtopic": "克勞德技巧",
+  "title": "克勞德外掛介面正式開放",
+  "url": "https://claude.com/ja/changelog/plugins-api-is-generally-available",
+  "date": "2026-12-14",
+  "note": "Plugins API GA for enterprise admins"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-a",
+  "title": "年少建模一生改錯",
+  "url": "https://lemmy.zip/post/75098365",
+  "date": "2026-12-15",
+  "note": "formative years model of the world, rest of life learning how wrong"
  }
 ]
