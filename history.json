@@ -1,145 +1,5 @@
 [
  {
-  "title": "擦點乳液",
-  "url": "",
-  "area": 21,
-  "subtopic": "提示",
-  "shown": "2026-12-13T09:25:27Z"
- },
- {
-  "title": "放下手機戴上眼罩現在就睡",
-  "url": "",
-  "area": 21,
-  "subtopic": "睡前",
-  "shown": "2026-12-13T10:24:47Z"
- },
- {
-  "title": "帶娃一天夠累明天推車快走",
-  "url": "",
-  "area": 19,
-  "subtopic": "活動",
-  "shown": "2026-12-13T10:24:47Z"
- },
- {
-  "title": "恢復還沒跟上今晚早睡最補",
-  "url": "",
-  "area": 19,
-  "subtopic": "恢復",
-  "shown": "2026-12-13T10:24:47Z"
- },
- {
-  "title": "明早起床先量腰圍再吃早餐",
-  "url": "",
-  "area": 21,
-  "subtopic": "自我照顧",
-  "shown": "2026-12-13T10:24:47Z"
- },
- {
-  "title": "放下手機戴眼罩",
-  "url": "",
-  "area": 21,
-  "subtopic": "提示",
-  "shown": "2026-12-13T10:24:47Z"
- },
- {
-  "title": "明早空腹量腰圍",
-  "url": "",
-  "area": 21,
-  "subtopic": "提示",
-  "shown": "2026-12-13T10:24:47Z"
- },
- {
-  "title": "深吸慢呼入睡吧",
-  "url": "",
-  "area": 21,
-  "subtopic": "提示",
-  "shown": "2026-12-13T10:24:47Z"
- },
- {
-  "title": "戴上眼罩",
-  "url": "",
-  "area": 21,
-  "subtopic": "提示",
-  "shown": "2026-12-13T10:24:47Z"
- },
- {
-  "title": "手機放下",
-  "url": "",
-  "area": 21,
-  "subtopic": "提示",
-  "shown": "2026-12-13T10:24:47Z"
- },
- {
-  "title": "量量腰圍",
-  "url": "",
-  "area": 21,
-  "subtopic": "提示",
-  "shown": "2026-12-13T10:24:47Z"
- },
- {
-  "title": "早點上床",
-  "url": "",
-  "area": 21,
-  "subtopic": "提示",
-  "shown": "2026-12-13T10:24:47Z"
- },
- {
-  "title": "用用牙線",
-  "url": "",
-  "area": 21,
-  "subtopic": "提示",
-  "shown": "2026-12-13T10:24:47Z"
- },
- {
-  "title": "喝咖啡前先吃兩個蛋墊墊底",
-  "url": "",
-  "area": 21,
-  "subtopic": "飲食",
-  "shown": "2026-12-13T20:25:36Z"
- },
- {
-  "title": "壓力不高恢復慢今天別硬練",
-  "url": "",
-  "area": 19,
-  "subtopic": "壓力",
-  "shown": "2026-12-13T20:25:36Z"
- },
- {
-  "title": "早餐前先繞肚臍量一圈腰圍",
-  "url": "",
-  "area": 21,
-  "subtopic": "自我照顧",
-  "shown": "2026-12-13T20:25:36Z"
- },
- {
-  "title": "推車走四十分鐘再做二十蹲",
-  "url": "",
-  "area": 19,
-  "subtopic": "活動",
-  "shown": "2026-12-13T20:25:36Z"
- },
- {
-  "title": "早餐前量量腰圍",
-  "url": "",
-  "area": 21,
-  "subtopic": "提示",
-  "shown": "2026-12-13T20:25:36Z"
- },
- {
-  "title": "先吃蛋再喝咖啡",
-  "url": "",
-  "area": 21,
-  "subtopic": "提示",
-  "shown": "2026-12-13T20:25:36Z"
- },
- {
-  "title": "出門先擦防曬霜",
-  "url": "",
-  "area": 21,
-  "subtopic": "提示",
-  "shown": "2026-12-13T20:25:36Z"
- },
- {
   "title": "量量腰圍",
   "url": "",
   "area": 21,
@@ -3498,5 +3358,145 @@
   "title": "鬆肩膀",
   "url": "",
   "shown": "2026-12-15T22:31:42Z"
+ },
+ {
+  "area": 19,
+  "subtopic": "睡眠",
+  "title": "夜醒一小時午間補眠",
+  "url": "",
+  "shown": "2026-12-15T22:31:41Z"
+ },
+ {
+  "area": 19,
+  "subtopic": "壓力",
+  "title": "壓力回落身體不繃了",
+  "url": "",
+  "shown": "2026-12-15T22:31:41Z"
+ },
+ {
+  "area": 19,
+  "subtopic": "活動",
+  "title": "抱娃弓步左右各十下",
+  "url": "",
+  "shown": "2026-12-15T22:31:41Z"
+ },
+ {
+  "area": 21,
+  "subtopic": "飲食",
+  "title": "早餐吃了蛋午餐配菜",
+  "url": "",
+  "shown": "2026-12-15T22:31:41Z"
+ },
+ {
+  "area": 19,
+  "subtopic": "恢復",
+  "title": "睡時心率六十很平穩",
+  "url": "",
+  "shown": "2026-12-15T22:31:41Z"
+ },
+ {
+  "area": 21,
+  "subtopic": "照顧",
+  "title": "曬太陽前先擦防曬霜",
+  "url": "",
+  "shown": "2026-12-15T22:31:41Z"
+ },
+ {
+  "area": 1,
+  "subtopic": "克勞德技巧",
+  "title": "克勞德等工具不乾等",
+  "url": "https://claude.com/ja/changelog/async-tools-keep-claude-working",
+  "shown": "2026-12-15T22:31:41Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "lemmy-showerthoughts",
+  "title": "預測都低估權貴貪蠢",
+  "url": "https://lemmy.world/post/55728742",
+  "shown": "2026-12-15T22:31:41Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-d",
+  "title": "說兩分鐘的會沒短過",
+  "url": "",
+  "shown": "2026-12-15T22:31:41Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-c",
+  "title": "冷天被窩裡腳暖過來",
+  "url": "",
+  "shown": "2026-12-15T22:31:41Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-b",
+  "title": "帶娃出門像搬一次家",
+  "url": "",
+  "shown": "2026-12-15T22:31:41Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-g",
+  "title": "急事也只能一件件做",
+  "url": "",
+  "shown": "2026-12-15T22:31:41Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-c",
+  "title": "雨聲比鬧鐘好聽",
+  "url": "",
+  "shown": "2026-12-15T22:31:41Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-c",
+  "title": "新襪子穿上最爽",
+  "url": "",
+  "shown": "2026-12-15T22:31:41Z"
+ },
+ {
+  "area": 21,
+  "subtopic": "提示",
+  "title": "抱娃蹲",
+  "url": "",
+  "shown": "2026-12-15T22:31:41Z"
+ },
+ {
+  "area": 21,
+  "subtopic": "提示",
+  "title": "陪娃跑",
+  "url": "",
+  "shown": "2026-12-15T22:31:41Z"
+ },
+ {
+  "area": 21,
+  "subtopic": "提示",
+  "title": "推車走",
+  "url": "",
+  "shown": "2026-12-15T22:31:41Z"
+ },
+ {
+  "area": 21,
+  "subtopic": "提示",
+  "title": "擦防曬",
+  "url": "",
+  "shown": "2026-12-15T22:31:41Z"
+ },
+ {
+  "area": 21,
+  "subtopic": "提示",
+  "title": "吃口菜",
+  "url": "",
+  "shown": "2026-12-15T22:31:41Z"
+ },
+ {
+  "area": 21,
+  "subtopic": "提示",
+  "title": "弓步五",
+  "url": "",
+  "shown": "2026-12-15T22:31:41Z"
  }
 ]
