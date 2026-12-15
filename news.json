@@ -1,98 +1,104 @@
 {
- "updated": "12月15日 17點",
+ "updated": "12月15日 18點",
  "day_type": "home",
  "health_status": "ok",
  "items": [
   {
-   "title": "晚飯點了沙拉做得對",
+   "title": "今晚爭取九點前睡著",
+   "area": 19,
+   "category": "體徵",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "睡得早的那一段深睡最多，孩子一睡就收工洗漱，九點前躺平。"
+  },
+  {
+   "title": "近七晚都睡滿七小時",
+   "area": 19,
+   "category": "體徵",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "近七晚每晚都在七小時以上，平均約七個半小時，睡眠債基本還清了。"
+  },
+  {
+   "title": "靜息和睡眠心率都穩",
+   "area": 19,
+   "category": "體徵",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "睡眠心率六十一，跟月均六十三差不多；帶娃一天身體沒繃著。"
+  },
+  {
+   "title": "明天找空快走半小時",
+   "area": 19,
+   "category": "體徵",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "上次正式快走是週六，五十分鐘裡約十五分鐘心率過一二零；明天找個空檔推車或空手快走三十分鐘，中段爬個坡。"
+  },
+  {
+   "title": "明天午飯配一份青菜",
    "area": 21,
    "category": "照顧",
    "source": "自訂",
-   "why": "晚飯選了清爽的沙拉碗、避開油炸，這一頓選得對。"
+   "url": "",
+   "why": "今天午飯太單一、缺纖維，下午就餓得慌；明天午飯加一份青菜或沙拉，晚飯前不容易餓。"
   },
   {
-   "title": "沙拉加把堅果更頂餓",
+   "title": "今晚刷牙順手用牙線",
    "area": 21,
    "category": "照顧",
    "source": "自訂",
-   "why": "沙拉怕不頂餓，撒一把原味堅果補點好脂肪和蛋白質，晚上不容易餓。"
+   "url": "",
+   "why": "牙線跟刷牙綁在一起，三十秒的事。"
   },
   {
-   "title": "昨晚深睡偏少早點躺",
-   "area": 19,
-   "category": "體徵",
-   "source": "intervals.icu",
-   "why": "昨晚總睡眠近九小時，但深睡只有十幾分鐘，遠低於他月均約四十分鐘；今晚孩子睡了就洗漱上床。"
+   "title": "克勞德二重奏轉正了",
+   "area": 1,
+   "category": "AI·克勞德技巧",
+   "source": "Anthropic",
+   "url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+   "why": "二重奏結束研究預覽，Pro、Max、Ultra、Team 都能用，跟克勞德代碼共用額度；值得試。"
   },
   {
-   "title": "心率變異今天回升了",
-   "area": 19,
-   "category": "體徵",
-   "source": "intervals.icu",
-   "why": "今早心率變異二十五，比前三天的二十三回升，接近他月均二十六，恢復在往回走。"
-  },
-  {
-   "title": "陪娃跑跳也算運動了",
-   "area": 19,
-   "category": "體徵",
-   "source": "intervals.icu",
-   "why": "帶娃日不必專門練：上次正式運動是週六快走，今天陪孩子跑跳、抱娃蹲幾下就算數，週三再安排。"
-  },
-  {
-   "title": "帶娃一整天已經夠累",
-   "area": 19,
-   "category": "體徵",
-   "source": "intervals.icu",
-   "why": "帶娃一整天身心都在耗，晚上別再給自己加任務，鬆鬆肩就好。"
-  },
-  {
-   "title": "美聯儲加息明年還加",
-   "area": 2,
-   "category": "大事",
-   "source": "Latin Times",
-   "url": "https://www.latintimes.com/fed-raises-rates-signals-more-hikes-through-2027-602494",
-   "why": "美聯儲十二月九日一致決定加息一碼到百分之四至四點二五，點陣圖中位數顯示明年再加至少兩次；美元利率高位要撐久，全球借貸成本先別指望降。"
-  },
-  {
-   "title": "極樂式新作免費試玩",
-   "area": 5,
-   "category": "遊戲",
-   "source": "RPG Site",
-   "url": "https://www.rpgsite.net/news/21885-isometric-turn-based-feudalpunk-crpg-glasshouse-demo-steam-gog-download-kickstarter",
-   "why": "封建龐克等距回合制角色扮演《玻璃屋》以極樂迪斯科為靈感，十二月九日放出免費試玩並開了眾籌預告頁，發售日未定；值得試。"
-  },
-  {
-   "title": "該能找別家人事訴苦",
+   "title": "做決定像電流走捷徑",
    "area": 20,
    "category": "隨想",
    "source": "Lemmy showerthoughts",
-   "why": "有人說：應該有個服務，讓你去跟別家公司的人事部訴苦。七十二票。",
-   "url": "https://lemmy.world/post/55453557"
+   "url": "https://lemmy.dbzer0.com/post/79754475",
+   "why": "有人說人做決定跟電流一樣，總往阻力最小的路走。四十四票。"
   },
   {
-   "title": "裁了門衛才知他值錢",
+   "title": "冷天鑽進捂熱的被窩",
    "area": 20,
    "category": "隨想",
-   "source": "Lemmy til",
-   "why": "門衛謬誤：以為門衛只是開門，換成自動門才發現他還管安全、迎客和收件。五百一十三票。",
-   "url": "https://lemmy.zip/post/76779263"
+   "source": "自訂",
+   "url": "",
+   "why": "冷夜裡被窩已經被捂熱的那一刻，是不花錢的小確幸。"
   },
   {
-   "title": "如今沒人喊駭進主機",
+   "title": "想早睡先想怎麼熬夜",
    "area": 20,
    "category": "隨想",
-   "source": "Lemmy showerthoughts",
-   "why": "八十年代電影讓人以為長大後天天有人要駭進主機，結果現實裡幾乎沒人這麼說。一百四十四票。",
-   "url": "https://lemmy.world/post/55454064"
+   "source": "自訂",
+   "url": "",
+   "why": "倒過來想：先找出讓你熬夜的那件事，把它拿走，早睡自己就來了。"
   },
   {
-   "title": "大多數蜂種都是獨居",
+   "title": "全員回覆是現代瘟疫",
    "area": 20,
    "category": "隨想",
-   "source": "Lemmy til",
-   "why": "絕大多數蜂種是獨居的，不住蜂巢也沒有蜂后。一百五十四票。",
-   "url": "https://lemmy.world/post/55454952"
+   "source": "自訂",
+   "url": "",
+   "why": "一封全員回覆能讓幾百人一起分心，傳染力比流感還強。"
+  },
+  {
+   "title": "吃飯的時候只管吃飯",
+   "area": 20,
+   "category": "隨想",
+   "source": "自訂",
+   "url": "",
+   "why": "一次只做一件事：吃飯就專心吃飯，別邊吃邊刷。"
   }
  ],
- "text": "晚飯點了沙拉做得對美聯儲加息明年還加\n沙拉加把堅果更頂餓極樂式新作免費試玩\n昨晚深睡偏少早點躺該能找別家人事訴苦\n心率變異今天回升了裁了門衛才知他值錢\n陪娃跑跳也算動起來如今沒人喊駭進主機\n帶娃一整天已經夠累大多數蜂種都是獨居"
+ "text": "今晚爭取九點前睡著克勞德二重奏轉正了\n近七晚都睡滿七小時做決定像電流走捷徑\n靜息和睡眠心率都穩冷天鑽進捂熱的被窩\n明天找空快走半小時想早睡先想怎麼熬夜\n明天午飯配一份青菜全員回覆是現代瘟疫\n今晚刷牙順手用牙線吃飯的時候只管吃飯"
 }
