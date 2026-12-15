@@ -1,104 +1,104 @@
 {
- "updated": "2026年12月16日7時",
- "day_type": "daycare",
+ "updated": "2026年12月16日8時",
+ "day_type": "home",
  "health_status": "ok",
  "items": [
   {
-   "title": "一週睡足不欠睡眠債",
+   "title": "睡了七個半深睡回升",
    "area": 19,
    "category": "體徵",
    "source": "intervals.icu",
    "url": "",
-   "why": "過去七晚平均約八小時，沒有睡眠債；昨晚的數據還沒同步，晚點再看。"
+   "why": "昨晚實睡約七個半小時，深睡約四十分鐘，比前一晚多了近三倍，回到你的常態。"
   },
   {
-   "title": "恢復正常今天能加量",
+   "title": "心率變異升到週高點",
    "area": 19,
    "category": "體徵",
    "source": "intervals.icu",
    "url": "",
-   "why": "心率變異二十五、靜息心率六十七，都在你的常態內，身體撐得住多一點的活動量。"
+   "why": "心率變異二十七，是這八天裡最高的一次，睡著時心率六十，身體恢復得不錯。"
   },
   {
-   "title": "早餐先吃蛋再喝咖啡",
+   "title": "香蕉不夠再補兩個蛋",
    "area": 21,
    "category": "照顧",
    "source": "自訂",
    "url": "",
-   "why": "早上先把蛋白質吃進去，下午才不會餓到發慌。"
+   "why": "早上只墊了點水果，咖啡前補點蛋白質，才撐得到中午。"
   },
   {
-   "title": "四天沒練體能在下滑",
+   "title": "恢復好抱娃蹲二十下",
    "area": 19,
    "category": "體徵",
    "source": "intervals.icu",
    "url": "",
-   "why": "上次有記錄的運動是四天前，這七天步數比月平均少了約三成，體能值一週內往下走。"
+   "why": "恢復指標都在好的一邊，可以加點量：抱著孩子做兩組深蹲各十下，膝蓋對腳尖，背挺直。"
   },
   {
-   "title": "推車爬坡走三十分鐘",
-   "area": 19,
-   "category": "體徵",
-   "source": "intervals.icu",
+   "title": "昨晚選沙拉沒碰炸的",
+   "area": 21,
+   "category": "照顧",
+   "source": "自訂",
    "url": "",
-   "why": "上次五十分鐘快走有十五分鐘心率過一百二；推車找段坡來回走三十分鐘，爬坡時走快一點把心率推上去。"
+   "why": "昨晚選了蔬菜多的沙拉碗，沒點炸的，這個選擇值得記一筆。"
   },
   {
-   "title": "飯前深蹲弓步各二十",
-   "area": 19,
-   "category": "體徵",
-   "source": "intervals.icu",
+   "title": "推車出門前先擦防曬",
+   "area": 21,
+   "category": "照顧",
+   "source": "自訂",
    "url": "",
-   "why": "兩週多沒記錄力量訓練：飯前深蹲二十個、左右弓步各十個，做一輪就好，不壓手腕。"
+   "why": "上午推車出門走二十到三十分鐘，找段上坡走兩三趟；夏天日照強，出門前先擦防曬。"
   },
   {
-   "title": "克勞德能續上回進度",
+   "title": "克勞德讀整份微軟檔",
    "area": 1,
    "category": "AI",
-   "source": "Claude changelog",
-   "url": "https://claude.com/ja/changelog/also-shipped-december-7-2026",
-   "why": "十二月初起克勞德代碼可從上次停下的地方接著做，長任務不用再從頭交代，值得用。"
+   "source": "Claude 更新日誌",
+   "url": "https://claude.com/ja/changelog/request-full-microsoft-365-files",
+   "why": "克勞德現在能直接取用整份微軟三六五文件，不只是抽出來的文字；用學校微軟帳號的人，表格和簡報可以整份丟給它處理，值得試。"
   },
   {
-   "title": "牢籠教你什麼叫自由",
+   "title": "雪糕車冬天該改賣湯",
    "area": 20,
    "category": "隨想",
    "source": "Lemmy showerthoughts",
-   "url": "https://lemmy.ca/post/75381391",
-   "why": "花一輩子想逃離一個體制，最後發現你心裡的自由長什麼樣，正是它塑造的。（七十六票）"
+   "url": "https://lemmy.world/post/55255812",
+   "why": "冬天沒人買雪糕，雪糕車不如改賣熱湯，連音樂都換一首（六百五十八票）。"
   },
   {
-   "title": "先換好番茄再買好鍋",
-   "area": 20,
-   "category": "隨想",
-   "source": "Seth Godin",
-   "url": "https://seths.blog/2026/12/the-leverage-ladder/",
-   "why": "想做好番茄醬，先別買電磁爐和名刀，多花五毛錢換好罐頭番茄；最貴的那一步通常放在最後。"
-  },
-  {
-   "title": "存款是會餓的遊戲幣",
+   "title": "同樣拼命起點不同命",
    "area": 20,
    "category": "隨想",
    "source": "Lemmy showerthoughts",
-   "url": "https://piefed.ca/c/showerthoughts@lemmy.world/p/1131114/sometimes-the-digits-displaying-on-your-online-banking-kinda-feels-like-a-video-game-curren",
-   "why": "網銀裡的數字有時像遊戲金幣一樣虛，只是這個遊戲有飢餓條。（三十四票）"
+   "url": "https://lemmy.ca/post/74836126",
+   "why": "兩個人一樣努力，只因起點不同，最後過的是完全不同的日子（四百二十一票）。"
   },
   {
-   "title": "曬過太陽的被子很香",
+   "title": "剝橘皮一整片沒斷開",
    "area": 20,
    "category": "隨想",
    "source": "自訂",
    "url": "",
-   "why": "小確幸：曬過一天太陽的被子，晚上鑽進去那股暖香。"
+   "why": "被忽略的小快樂：橘子皮一口氣剝下來，整片沒斷。"
   },
   {
-   "title": "差強人意本是還不錯",
+   "title": "叫快速同步的會最長",
    "area": 20,
    "category": "隨想",
    "source": "自訂",
    "url": "",
-   "why": "差強人意出自後漢書吳漢傳，「差」是略、「強」是振奮，原意是大體還能讓人滿意，不是不好。"
+   "why": "會議名字越短越輕鬆，開起來往往越長，冷麵觀察。"
+  },
+  {
+   "title": "度假久了才想自己床",
+   "area": 20,
+   "category": "隨想",
+   "source": "自訂",
+   "url": "",
+   "why": "在外面住久了，最想念的不是景點，是自己那張床。"
   }
  ],
- "text": "一週睡足不欠睡眠債克勞德能續上回進度\n恢復正常今天能加量牢籠教你什麼叫自由\n早餐先吃蛋再喝咖啡先換好番茄再買好鍋\n四天沒練體能在下滑存款是會餓的遊戲幣\n推車爬坡走三十分鐘曬過太陽的被子很香\n飯前深蹲弓步各二十差強人意本是還不錯"
+ "text": "睡了七個半深睡回升克勞德讀整份微軟檔\n心率變異升到週高點雪糕車冬天該改賣湯\n香蕉不夠再補兩個蛋同樣拼命起點不同命\n恢復好抱娃蹲二十下剝橘皮一整片沒斷開\n昨晚選沙拉沒碰炸的叫快速同步的會最長\n推車出門前先擦防曬度假久了才想自己床"
 }
