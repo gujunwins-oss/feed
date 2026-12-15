@@ -1,80 +1,5 @@
 [
  {
-  "title": "教授用克勞德編程備課先配三個技能起步",
-  "url": "https://psantanna.com/claude-code-my-workflow/workflow-guide",
-  "shown": "2026-12-10T06:34:26+00:00"
- },
- {
-  "title": "智能副業做市場調研報告單份收兩千美元",
-  "url": "https://dev.to/max_quimby/10-ai-side-hustles-that-actually-work-in-2026-with-real-numbers-cf4",
-  "shown": "2026-12-10T06:34:26+00:00"
- },
- {
-  "title": "澳洲預算週五削支近兩百億免給央行添亂",
-  "url": "https://www.commbank.com.au/articles/newsroom/2026/12/myefo-2026-preview-do-no-harm.html",
-  "shown": "2026-12-10T06:34:26+00:00"
- },
- {
-  "title": "流放之路二一點零補丁說明長三萬六千字",
-  "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2s-1-0-patch-notes-are-36-000-words-long-heres-what-you-need-to-know-before-launch/",
-  "shown": "2026-12-10T06:34:26+00:00"
- },
- {
-  "title": "鬥羅三龍王傳說動畫首曝海報製作方換人",
-  "url": "https://cj.sina.com.cn/articles/view/7857201856/1d45362c001908wr8o",
-  "shown": "2026-12-10T06:34:26+00:00"
- },
- {
-  "title": "智譜五點四層跑兩遍七千五百億比肩萬億",
-  "url": "https://www.vktr.com/ai-platforms/zais-glm54-runs-its-layers-twice-to-rival-2t-3t-parameter-models/",
-  "shown": "2026-12-10T07:31:56+00:00"
- },
- {
-  "title": "官方指南用克勞德先說清資料來源和格式",
-  "url": "https://claude.com/resources/guides/claude-cowork-product-guide/best-practices-and-tips",
-  "shown": "2026-12-10T07:31:56+00:00"
- },
- {
-  "title": "美國加息後澳元跌破六十六美分待看通脹",
-  "url": "https://www.fxstreet.com/news/australian-dollar-weakens-below-06600-after-fed-rate-hike-traders-await-us-cpi-inflation-data-202612100222",
-  "shown": "2026-12-10T07:31:56+00:00"
- },
- {
-  "title": "回合制傭兵角色扮演失落謀略二月登電腦",
-  "url": "https://www.rpgsite.net/news/21880-strategy-rpg-visual-novel-hybrid-stratagem-lost-launches-on-february-9-2027-for-pc",
-  "shown": "2026-12-10T07:31:56+00:00"
- },
- {
-  "title": "千人調查完美主義者戴睡眠追蹤器更焦慮",
-  "url": "https://www.mindbodygreen.com/articles/using-sleep-tracker-may-increase-anxiety-for-people-with-this-common-trait",
-  "shown": "2026-12-10T07:31:56+00:00"
- },
- {
-  "title": "數學家用克勞德編程按文件行號精準審稿",
-  "url": "https://pages.uoregon.edu/lipshitz/projects/claude/index.html",
-  "shown": "2026-12-10T08:32:42+00:00"
- },
- {
-  "title": "智能工作坊七成課件複用三成定製更賺錢",
-  "url": "https://startupik.com/ai-workshop-business-model-how-one-day-trainings-make-money/",
-  "shown": "2026-12-10T08:32:42+00:00"
- },
- {
-  "title": "澳洲年中預算週五出爐料通脹失業均偏高",
-  "url": "https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258",
-  "shown": "2026-12-10T08:32:42+00:00"
- },
- {
-  "title": "足球經理二七新手戰術指南從陣型到指令",
-  "url": "https://www.greenmangaming.com/blog/best-football-manager-27-tactics-for-beginners/",
-  "shown": "2026-12-10T08:32:42+00:00"
- },
- {
-  "title": "研究稱三成日常互動含談判常談者更幸福",
-  "url": "https://esmt.berlin/about/press/negotiation-routine-part-daily-life-not-rare-high-stakes-event-finds-new-study-esmt",
-  "shown": "2026-12-10T08:32:42+00:00"
- },
- {
   "title": "用克勞德學者多開題未多發",
   "url": "https://www.anthropic.com/research/social-science-rct",
   "shown": "2026-12-10T09:23:01+00:00"
@@ -3308,5 +3233,110 @@
   "title": "洗澡刮鬍真清爽",
   "url": "",
   "shown": "2026-12-15T01:25:17Z"
+ },
+ {
+  "area": 19,
+  "subtopic": "睡眠",
+  "title": "深睡少今晚早放手機",
+  "url": "",
+  "shown": "2026-12-15T02:26:20Z"
+ },
+ {
+  "area": 21,
+  "subtopic": "飲食",
+  "title": "午飯趁現在吃點熱的",
+  "url": "",
+  "shown": "2026-12-15T02:26:20Z"
+ },
+ {
+  "area": 19,
+  "subtopic": "活動",
+  "title": "抱娃深蹲十個做三組",
+  "url": "",
+  "shown": "2026-12-15T02:26:20Z"
+ },
+ {
+  "area": 19,
+  "subtopic": "壓力",
+  "title": "下午繃緊時深呼三口",
+  "url": "",
+  "shown": "2026-12-15T02:26:20Z"
+ },
+ {
+  "area": 21,
+  "subtopic": "照顧",
+  "title": "帶娃出門前先擦防曬",
+  "url": "",
+  "shown": "2026-12-15T02:26:20Z"
+ },
+ {
+  "area": 19,
+  "subtopic": "強度",
+  "title": "陪娃追跑十分鐘就算",
+  "url": "",
+  "shown": "2026-12-15T02:26:20Z"
+ },
+ {
+  "area": 2,
+  "subtopic": "大事",
+  "title": "伊朗降溫油價探新低",
+  "url": "https://www.xtb.com/int/market-analysis/news-and-research/daily-summary-tech-leads-wall-street-rebound-as-oil-and-gas-plunge",
+  "shown": "2026-12-15T02:26:20Z"
+ },
+ {
+  "area": 5,
+  "subtopic": "遊戲",
+  "title": "神界新作水面能導電",
+  "url": "https://turnbasedlovers.com/news/divinity-brings-back-elemental-combat-and-lets-early-choices-reshape-rivellon/",
+  "shown": "2026-12-15T02:26:20Z"
+ },
+ {
+  "area": 1,
+  "subtopic": "AI",
+  "title": "克勞德聊天能挪專案",
+  "url": "https://claude.com/changelog",
+  "shown": "2026-12-15T02:26:20Z"
+ },
+ {
+  "area": 1,
+  "subtopic": "AI",
+  "title": "深度求索新版跑長活",
+  "url": "https://beevr.ai/blog/ai-model-releases-december-2026",
+  "shown": "2026-12-15T02:26:20Z"
+ },
+ {
+  "area": 11,
+  "subtopic": "健康研究",
+  "title": "初步白天多曬睡更深",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261211205623.htm",
+  "shown": "2026-12-15T02:26:20Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "showerthoughts",
+  "title": "活成新我也丟了舊我",
+  "url": "https://lemmy.ca/post/75131081",
+  "shown": "2026-12-15T02:26:20Z"
+ },
+ {
+  "area": 21,
+  "subtopic": "提示",
+  "title": "午飯吃點熱乎的",
+  "url": "",
+  "shown": "2026-12-15T02:26:20Z"
+ },
+ {
+  "area": 21,
+  "subtopic": "提示",
+  "title": "抱娃深蹲做三組",
+  "url": "",
+  "shown": "2026-12-15T02:26:20Z"
+ },
+ {
+  "area": 21,
+  "subtopic": "提示",
+  "title": "今晚早點放手機",
+  "url": "",
+  "shown": "2026-12-15T02:26:20Z"
  }
 ]
