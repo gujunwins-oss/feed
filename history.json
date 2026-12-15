@@ -1,110 +1,5 @@
 [
  {
-  "title": "用用牙線",
-  "url": "",
-  "area": 21,
-  "subtopic": "提示",
-  "shown": "2026-12-13T08:25:27Z"
- },
- {
-  "title": "早點上床",
-  "url": "",
-  "area": 21,
-  "subtopic": "提示",
-  "shown": "2026-12-13T08:25:27Z"
- },
- {
-  "title": "沖個熱澡",
-  "url": "",
-  "area": 21,
-  "subtopic": "提示",
-  "shown": "2026-12-13T08:25:27Z"
- },
- {
-  "title": "擦點乳液",
-  "url": "",
-  "area": 21,
-  "subtopic": "提示",
-  "shown": "2026-12-13T08:25:27Z"
- },
- {
-  "title": "肩膀放鬆",
-  "url": "",
-  "area": 21,
-  "subtopic": "提示",
-  "shown": "2026-12-13T08:25:27Z"
- },
- {
-  "title": "明早先吃蛋再喝咖啡別空腹",
-  "url": "",
-  "area": 21,
-  "subtopic": "飲食",
-  "shown": "2026-12-13T09:25:27Z"
- },
- {
-  "title": "明天先做五分鐘核心再推車",
-  "url": "",
-  "area": 19,
-  "subtopic": "活動",
-  "shown": "2026-12-13T09:25:27Z"
- },
- {
-  "title": "昨晚深睡偏少今晚早點躺平",
-  "url": "",
-  "area": 19,
-  "subtopic": "睡眠",
-  "shown": "2026-12-13T09:25:27Z"
- },
- {
-  "title": "孩子睡了就去洗漱刷牙牙線",
-  "url": "",
-  "area": 21,
-  "subtopic": "睡前",
-  "shown": "2026-12-13T09:25:27Z"
- },
- {
-  "title": "孩子睡了去洗漱",
-  "url": "",
-  "area": 21,
-  "subtopic": "提示",
-  "shown": "2026-12-13T09:25:27Z"
- },
- {
-  "title": "手機放客廳充電",
-  "url": "",
-  "area": 21,
-  "subtopic": "提示",
-  "shown": "2026-12-13T09:25:27Z"
- },
- {
-  "title": "刷牙順手用牙線",
-  "url": "",
-  "area": 21,
-  "subtopic": "提示",
-  "shown": "2026-12-13T09:25:27Z"
- },
- {
-  "title": "早點上床",
-  "url": "",
-  "area": 21,
-  "subtopic": "提示",
-  "shown": "2026-12-13T09:25:27Z"
- },
- {
-  "title": "用用牙線",
-  "url": "",
-  "area": 21,
-  "subtopic": "提示",
-  "shown": "2026-12-13T09:25:27Z"
- },
- {
-  "title": "手機放下",
-  "url": "",
-  "area": 21,
-  "subtopic": "提示",
-  "shown": "2026-12-13T09:25:27Z"
- },
- {
   "title": "擦點乳液",
   "url": "",
   "area": 21,
@@ -3498,5 +3393,110 @@
   "title": "看光影",
   "url": "",
   "shown": "2026-12-15T21:27:37Z"
+ },
+ {
+  "area": 19,
+  "subtopic": "壓力",
+  "title": "這週身體最鬆今天可以加量",
+  "url": "",
+  "shown": "2026-12-15T22:31:42Z"
+ },
+ {
+  "area": 19,
+  "subtopic": "活動",
+  "title": "推車快走二十分心率過百二",
+  "url": "",
+  "shown": "2026-12-15T22:31:42Z"
+ },
+ {
+  "area": 21,
+  "subtopic": "飲食",
+  "title": "連兩天早餐都有蛋了",
+  "url": "",
+  "shown": "2026-12-15T22:31:42Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "lemmy-showerthoughts",
+  "title": "沒想到同齡人也一個個老了",
+  "url": "https://lemmy.world/post/55144337",
+  "shown": "2026-12-15T22:31:42Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "lemmy-showerthoughts",
+  "title": "存的梗比網友老",
+  "url": "https://piefed.world/c/showerthoughts/p/1547963/there-memes-in-my-images-folder-that-are-older-than-a-lot-of-people-here",
+  "shown": "2026-12-15T22:31:42Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "lemmy-showerthoughts",
+  "title": "只修臉不修性格",
+  "url": "https://lemmy.world/post/54617795",
+  "shown": "2026-12-15T22:31:42Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-b",
+  "title": "旅行最累是收拾",
+  "url": "",
+  "shown": "2026-12-15T22:31:42Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-c",
+  "title": "冷天鑽進熱被窩",
+  "url": "",
+  "shown": "2026-12-15T22:31:42Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-c",
+  "title": "新手機撕膜很爽",
+  "url": "",
+  "shown": "2026-12-15T22:31:42Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-d",
+  "title": "回覆全部最危險",
+  "url": "",
+  "shown": "2026-12-15T22:31:42Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-d",
+  "title": "會議紀要沒人看",
+  "url": "",
+  "shown": "2026-12-15T22:31:42Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-e",
+  "title": "先列不想做的事",
+  "url": "",
+  "shown": "2026-12-15T22:31:42Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-g",
+  "title": "累了就承認累了",
+  "url": "",
+  "shown": "2026-12-15T22:31:42Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-f",
+  "title": "七月流火指轉涼",
+  "url": "",
+  "shown": "2026-12-15T22:31:42Z"
+ },
+ {
+  "area": 21,
+  "subtopic": "提示",
+  "title": "鬆肩膀",
+  "url": "",
+  "shown": "2026-12-15T22:31:42Z"
  }
 ]
