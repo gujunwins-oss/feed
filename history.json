@@ -1,75 +1,5 @@
 [
  {
-  "area": 21,
-  "subtopic": "提示",
-  "title": "娃睡你也閉眼歇",
-  "url": "",
-  "shown": "2026-12-14T01:25:53Z"
- },
- {
-  "area": 21,
-  "subtopic": "提示",
-  "title": "曬太陽前抹防曬",
-  "url": "",
-  "shown": "2026-12-14T01:25:53Z"
- },
- {
-  "area": 21,
-  "subtopic": "提示",
-  "title": "吃點青菜",
-  "url": "",
-  "shown": "2026-12-14T01:25:53Z"
- },
- {
-  "area": 21,
-  "subtopic": "提示",
-  "title": "喝杯水吧",
-  "url": "",
-  "shown": "2026-12-14T01:25:53Z"
- },
- {
-  "area": 21,
-  "subtopic": "提示",
-  "title": "閉眼歇會",
-  "url": "",
-  "shown": "2026-12-14T01:25:53Z"
- },
- {
-  "area": 21,
-  "subtopic": "提示",
-  "title": "擦防曬霜",
-  "url": "",
-  "shown": "2026-12-14T01:25:53Z"
- },
- {
-  "area": 21,
-  "subtopic": "提示",
-  "title": "肩膀放鬆",
-  "url": "",
-  "shown": "2026-12-14T01:25:53Z"
- },
- {
-  "area": 21,
-  "subtopic": "飲食",
-  "title": "下盤全綠否則動脈替你收屍",
-  "url": "",
-  "shown": "2026-12-14T02:25:26Z"
- },
- {
-  "area": 21,
-  "subtopic": "自我照顧",
-  "title": "學平山看樹一分鐘手機滾開",
-  "url": "",
-  "shown": "2026-12-14T02:25:26Z"
- },
- {
-  "area": 19,
-  "subtopic": "活動",
-  "title": "盯娃踮三十下小腿比你先死",
-  "url": "",
-  "shown": "2026-12-14T02:25:26Z"
- },
- {
   "area": 19,
   "subtopic": "壓力",
   "title": "身體還繃著先呼六秒再罵娘",
@@ -3498,5 +3428,75 @@
   "title": "線下聰明網上笨",
   "url": "https://sh.itjust.works/post/71272915",
   "shown": "2026-12-16T04:23:00Z"
+ },
+ {
+  "area": 19,
+  "subtopic": "恢復",
+  "title": "心率變異回升身體緩過來了",
+  "url": "",
+  "shown": "2026-12-16T05:23:00Z"
+ },
+ {
+  "area": 19,
+  "subtopic": "活動",
+  "title": "等飯時靠牆蹲一分鐘",
+  "url": "",
+  "shown": "2026-12-16T05:23:00Z"
+ },
+ {
+  "area": 21,
+  "subtopic": "提示",
+  "title": "望遠處",
+  "url": "",
+  "shown": "2026-12-16T05:23:00Z"
+ },
+ {
+  "area": 23,
+  "subtopic": "熱鬧",
+  "title": "飯桌上多問一句近況",
+  "url": "",
+  "shown": "2026-12-16T05:23:00Z"
+ },
+ {
+  "area": 21,
+  "subtopic": "提示",
+  "title": "深呼吸",
+  "url": "",
+  "shown": "2026-12-16T05:23:00Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "lemmy-showerthoughts",
+  "title": "你嚮往的自由也是體制教的",
+  "url": "https://lemmy.ca/post/75381391",
+  "shown": "2026-12-16T05:23:00Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-c",
+  "title": "熱水澡後的被窩",
+  "url": "",
+  "shown": "2026-12-16T05:23:00Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-d",
+  "title": "群發最怕手一滑",
+  "url": "",
+  "shown": "2026-12-16T05:23:00Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-g",
+  "title": "煩惱多半是預支",
+  "url": "",
+  "shown": "2026-12-16T05:23:00Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-b",
+  "title": "你也是他人路人",
+  "url": "",
+  "shown": "2026-12-16T05:23:00Z"
  }
 ]
