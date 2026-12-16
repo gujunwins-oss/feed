@@ -1,75 +1,5 @@
 [
  {
-  "area": 19,
-  "subtopic": "睡眠",
-  "title": "深睡縮水近四成九點就裝死",
-  "url": "",
-  "shown": "2026-12-14T03:25:55Z"
- },
- {
-  "area": 19,
-  "subtopic": "強度",
-  "title": "推娃上坡廿分當回西西弗斯",
-  "url": "",
-  "shown": "2026-12-14T03:25:55Z"
- },
- {
-  "area": 21,
-  "subtopic": "提示",
-  "title": "晚飯青菜佔一半",
-  "url": "",
-  "shown": "2026-12-14T03:25:55Z"
- },
- {
-  "area": 21,
-  "subtopic": "提示",
-  "title": "推娃上坡二十分",
-  "url": "",
-  "shown": "2026-12-14T03:25:55Z"
- },
- {
-  "area": 21,
-  "subtopic": "提示",
-  "title": "今晚九點就躺下",
-  "url": "",
-  "shown": "2026-12-14T03:25:55Z"
- },
- {
-  "area": 21,
-  "subtopic": "提示",
-  "title": "吃點青菜",
-  "url": "",
-  "shown": "2026-12-14T03:25:55Z"
- },
- {
-  "area": 21,
-  "subtopic": "提示",
-  "title": "喝杯水吧",
-  "url": "",
-  "shown": "2026-12-14T03:25:55Z"
- },
- {
-  "area": 21,
-  "subtopic": "提示",
-  "title": "推娃爬坡",
-  "url": "",
-  "shown": "2026-12-14T03:25:55Z"
- },
- {
-  "area": 21,
-  "subtopic": "提示",
-  "title": "擦防曬霜",
-  "url": "",
-  "shown": "2026-12-14T03:25:55Z"
- },
- {
-  "area": 21,
-  "subtopic": "提示",
-  "title": "用用牙線",
-  "url": "",
-  "shown": "2026-12-14T03:25:55Z"
- },
- {
   "area": 21,
   "subtopic": "提示",
   "title": "肩膀放鬆",
@@ -3498,5 +3428,75 @@
   "title": "風來了樹不爭辯",
   "url": "",
   "shown": "2026-12-16T06:23:00Z"
+ },
+ {
+  "area": 19,
+  "subtopic": "睡眠",
+  "title": "這週睡得夠今晚九點前躺下",
+  "url": "",
+  "shown": "2026-12-16T07:23:00Z"
+ },
+ {
+  "area": 21,
+  "subtopic": "自理",
+  "title": "沖個澡",
+  "url": "",
+  "shown": "2026-12-16T07:23:00Z"
+ },
+ {
+  "area": 19,
+  "subtopic": "強度",
+  "title": "抱娃蹲",
+  "url": "",
+  "shown": "2026-12-16T07:23:00Z"
+ },
+ {
+  "area": 21,
+  "subtopic": "飲食",
+  "title": "這頓晚飯吃足",
+  "url": "",
+  "shown": "2026-12-16T07:23:00Z"
+ },
+ {
+  "area": 23,
+  "subtopic": "老友",
+  "title": "老朋友多半也在等你先開口",
+  "url": "",
+  "shown": "2026-12-16T07:23:00Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "lemmy-showerthoughts",
+  "title": "龍有四條腿兩隻翅膀算昆蟲",
+  "url": "https://lemmy.world/post/54988072",
+  "shown": "2026-12-16T07:23:00Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "lemmy-showerthoughts",
+  "title": "燈泡碎聲快絕跡",
+  "url": "https://feddit.uk/post/59306500",
+  "shown": "2026-12-16T07:23:00Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "lemmy-showerthoughts",
+  "title": "報佳音還索布丁",
+  "url": "https://sh.itjust.works/post/71077273",
+  "shown": "2026-12-16T07:23:00Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "lemmy-showerthoughts",
+  "title": "人行道上沒限速",
+  "url": "https://lemmy.world/post/55755312",
+  "shown": "2026-12-16T07:23:00Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-c",
+  "title": "晚風從紗窗進來",
+  "url": "",
+  "shown": "2026-12-16T07:23:00Z"
  }
 ]
