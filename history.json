@@ -1,89 +1,5 @@
 [
  {
-  "area": 19,
-  "subtopic": "活動",
-  "title": "陪娃玩時踮腳三十下做兩組",
-  "url": "",
-  "shown": "2026-12-15T00:28:17Z"
- },
- {
-  "area": 21,
-  "subtopic": "飲食",
-  "title": "這兩天吃得雜午飯吃清淡點",
-  "url": "",
-  "shown": "2026-12-15T00:28:17Z"
- },
- {
-  "area": 1,
-  "subtopic": "克勞德技巧",
-  "title": "克勞德能幫你做手機小組件",
-  "url": "https://claude.com/changelog",
-  "shown": "2026-12-15T00:28:17Z"
- },
- {
-  "area": 2,
-  "subtopic": "油價",
-  "title": "伊朗降溫油價探新低",
-  "url": "https://www.xtb.com/int/market-analysis/news-and-research/daily-summary-tech-leads-wall-street-rebound-as-oil-and-gas-plunge",
-  "shown": "2026-12-15T00:28:17Z"
- },
- {
-  "area": 5,
-  "subtopic": "CRPG",
-  "title": "神界新作水面能導電",
-  "url": "https://turnbasedlovers.com/news/divinity-brings-back-elemental-combat-and-lets-early-choices-reshape-rivellon/",
-  "shown": "2026-12-15T00:28:17Z"
- },
- {
-  "area": 1,
-  "subtopic": "克勞德技巧",
-  "title": "克勞德聊天能挪專案",
-  "url": "https://claude.com/changelog",
-  "shown": "2026-12-15T00:28:17Z"
- },
- {
-  "area": 1,
-  "subtopic": "新模型",
-  "title": "深度求索新版跑長活",
-  "url": "https://beevr.ai/blog/ai-model-releases-december-2026",
-  "shown": "2026-12-15T00:28:17Z"
- },
- {
-  "area": 11,
-  "subtopic": "睡眠",
-  "title": "初步白天多曬睡更深",
-  "url": "https://www.sciencedaily.com/releases/2026/12/261211205623.htm",
-  "shown": "2026-12-15T00:28:17Z"
- },
- {
-  "area": 20,
-  "subtopic": "showerthoughts",
-  "title": "身體是最難學的樂器",
-  "url": "https://lemy.lol/post/75573152",
-  "shown": "2026-12-15T00:28:17Z"
- },
- {
-  "area": 21,
-  "subtopic": "提示",
-  "title": "睡了快九個小時",
-  "url": "",
-  "shown": "2026-12-15T00:28:17Z"
- },
- {
-  "area": 21,
-  "subtopic": "提示",
-  "title": "深睡只有十四分",
-  "url": "",
-  "shown": "2026-12-15T00:28:17Z"
- },
- {
-  "area": 21,
-  "subtopic": "提示",
-  "title": "娃睡你也閉會眼",
-  "url": "",
-  "shown": "2026-12-15T00:28:17Z"
- },
- {
   "area": 21,
   "subtopic": "提示",
   "title": "盯娃時踮腳三十",
@@ -3498,5 +3414,89 @@
   "title": "風猛避樹",
   "url": "",
   "shown": "2026-12-17T03:27:12Z"
+ },
+ {
+  "area": 19,
+  "subtopic": "壓力",
+  "title": "身體壓力十天最低照這樣過",
+  "url": "",
+  "shown": "2026-12-17T04:27:53Z"
+ },
+ {
+  "area": 1,
+  "subtopic": "新模型",
+  "title": "開放智能新模型自己幹一天",
+  "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+  "shown": "2026-12-17T04:27:53Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-d",
+  "title": "大風替你把頭髮梳了一下午",
+  "url": "",
+  "shown": "2026-12-17T04:27:53Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-c",
+  "title": "傍晚斜光照進來灰塵都好看",
+  "url": "",
+  "shown": "2026-12-17T04:27:53Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-d",
+  "title": "放假第一課是忘了今天週幾",
+  "url": "",
+  "shown": "2026-12-17T04:27:53Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-b",
+  "title": "堵車時你也正是別人的堵車",
+  "url": "",
+  "shown": "2026-12-17T04:27:53Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-g",
+  "title": "每一步其實都在為身體存錢",
+  "url": "",
+  "shown": "2026-12-17T04:27:53Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-d",
+  "title": "越是著急出門越找不到鑰匙",
+  "url": "",
+  "shown": "2026-12-17T04:27:53Z"
+ },
+ {
+  "area": 25,
+  "subtopic": "此刻",
+  "title": "吹風喝水",
+  "url": "",
+  "shown": "2026-12-17T04:27:53Z"
+ },
+ {
+  "area": 25,
+  "subtopic": "此刻",
+  "title": "抱娃看影",
+  "url": "",
+  "shown": "2026-12-17T04:27:53Z"
+ },
+ {
+  "area": 25,
+  "subtopic": "此刻",
+  "title": "鬆肩望遠",
+  "url": "",
+  "shown": "2026-12-17T04:27:53Z"
+ },
+ {
+  "area": 25,
+  "subtopic": "此刻",
+  "title": "蹲下牽手",
+  "url": "",
+  "shown": "2026-12-17T04:27:53Z"
  }
 ]
