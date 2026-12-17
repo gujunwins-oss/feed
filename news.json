@@ -1,264 +1,264 @@
 {
- "updated": "2026-12-17T20:33:06Z",
- "day_type": "daycare weekday (holiday; movement treated as home-type)",
+ "updated": "2026-12-17T21:27:28Z",
+ "day_type": "daycare weekday (holiday; kids home; movement treated as home-type)",
  "health_status": "ok",
  "items": [
   {
-   "title": "恢復好可加練",
+   "title": "身體一月最鬆",
    "area": 19,
-   "category": "恢復",
+   "category": "壓力",
    "source": "intervals.icu",
    "url": "",
-   "why": "心率變異近三晚二十五到二十八、準備度八十九，恢復到位"
+   "why": "昨夜身體緊繃度五點四，四週最低（平均約八），心率變異二十八連穩"
   },
   {
-   "title": "後院跳繩三組",
-   "area": 19,
-   "category": "活動",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "恢復好且昨天後院練得順，給一個十分鐘內的不傷手腕方案"
-  },
-  {
-   "title": "步數少了兩成",
+   "title": "弓步蹲加臀橋",
    "area": 19,
    "category": "活動",
    "source": "intervals.icu",
    "url": "",
-   "why": "近七天日均約五千九百步，近四週約七千八百步"
+   "why": "恢復到位，接著昨天的後院小練，換成不傷手腕的下肢動作"
   },
   {
-   "title": "推娃走半小時",
-   "area": 19,
-   "category": "活動",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "補步數的最省事做法"
-  },
-  {
-   "title": "今天最高十九",
-   "area": 22,
-   "category": "早報",
-   "source": "AccuWeather",
-   "url": "",
-   "why": "今天最高約十九度，多雲"
-  },
-  {
-   "title": "陰天帶件外套",
-   "area": 22,
-   "category": "早報",
-   "source": "AccuWeather",
-   "url": "",
-   "why": "全天多雲、陣風約四十五公里"
-  },
-  {
-   "title": "今天沖個快澡",
-   "area": 21,
-   "category": "照顧",
-   "source": "今日",
-   "url": "",
-   "why": "自我照顧記錄三天沒有洗澡"
-  },
-  {
-   "title": "洗淨心神雜念",
-   "area": 25,
-   "category": "成語解釋",
-   "source": "庫",
-   "url": "",
-   "why": "澡雪精神：洗滌心靈使之純淨"
-  },
-  {
-   "title": "伊朗襲船油漲",
-   "area": 2,
-   "category": "油價",
-   "source": "Saxo / AP",
-   "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---chipmakers-lead-wall-street-rebound-while-oil-climbs-again---17-december-2026-17122026",
-   "why": "伊朗加強襲擊油輪，布蘭特油價從四個月低點回升到約八十八美元"
-  },
-  {
-   "title": "娃比鬧鐘還準",
-   "area": 20,
-   "category": "隨想-d",
-   "source": "今日",
-   "url": "",
-   "why": "孩子早上準時把人叫醒"
-  },
-  {
-   "title": "剝橘滿手清香",
-   "area": 20,
-   "category": "隨想-c",
-   "source": "庫",
-   "url": "",
-   "why": "剝橘子滿手清香"
-  },
-  {
-   "title": "會可以是郵件",
-   "area": 20,
-   "category": "隨想-d",
-   "source": "庫",
-   "url": "",
-   "why": "會議可以是郵件"
-  },
-  {
-   "title": "陰天光最柔和",
-   "area": 20,
-   "category": "隨想-c",
-   "source": "今日",
-   "url": "",
-   "why": "今天多雲，光線柔"
-  },
-  {
-   "title": "進門忘了幹嘛",
-   "area": 20,
-   "category": "隨想-d",
-   "source": "庫",
-   "url": "",
-   "why": "進門就忘了幹嘛"
-  },
-  {
-   "title": "最壞不過如此",
-   "area": 20,
-   "category": "隨想-g",
-   "source": "庫",
-   "url": "",
-   "why": "最壞也不過如此"
-  },
-  {
-   "title": "光從葉縫漏下",
-   "area": 20,
-   "category": "隨想-c",
-   "source": "庫",
-   "url": "",
-   "why": "光從樹葉縫漏下"
-  },
-  {
-   "title": "深睡比平時少",
+   "title": "覺淺但底子穩",
    "area": 19,
    "category": "睡眠",
    "source": "intervals.icu",
    "url": "",
-   "why": "近七晚深睡約佔百分之七，之前四週約百分之十一"
+   "why": "昨晚睡約七小時十五分、深睡二十二分偏少，但睡眠心率五十九、心率變異二十八穩"
   },
   {
-   "title": "白天動夠睡深",
+   "title": "今晚九點熄燈",
    "area": 19,
    "category": "睡眠",
    "source": "intervals.icu",
    "url": "",
-   "why": "白天活動量足，夜裡深睡較多"
+   "why": "淺睡一晚靠早睡補，目標九點前睡著"
   },
   {
-   "title": "對話可搬專案",
-   "area": 1,
-   "category": "新功能",
-   "source": "Claude changelog",
-   "url": "https://claude.com/ja/changelog",
-   "why": "克勞德可把私人對話移進專案（測試版，十二月十四日）"
-  },
-  {
-   "title": "洗澡順手刮鬍",
-   "area": 21,
-   "category": "照顧",
+   "title": "放假天天週五",
+   "area": 20,
+   "category": "隨想-d",
    "source": "今日",
    "url": "",
-   "why": "記錄裡上次刮鬍是三天前"
+   "why": "今日"
   },
   {
-   "title": "今晚補個牙線",
-   "area": 21,
-   "category": "照顧",
-   "source": "今日",
+   "title": "煎蛋邊緣焦脆",
+   "area": 20,
+   "category": "隨想-c",
+   "source": "庫",
    "url": "",
-   "why": "記錄裡牙線已隔幾天"
+   "why": "庫"
   },
   {
-   "title": "洗淨心神雜念",
+   "title": "樹葉風裡翻面",
+   "area": 20,
+   "category": "隨想-c",
+   "source": "庫",
+   "url": "",
+   "why": "庫"
+  },
+  {
+   "title": "萬物各得其所",
    "area": 25,
    "category": "成語解釋",
-   "source": "庫",
+   "source": "chengyu.txt",
    "url": "",
-   "why": "澡雪精神：洗滌心靈使之純淨"
+   "why": "角落成語鳶飛魚躍的解釋"
   },
   {
-   "title": "林林一臉淡定",
-   "area": 20,
-   "category": "隨想-d",
-   "source": "今日",
-   "url": "",
-   "why": "姐姐抱得再緊弟弟也淡定"
-  },
-  {
-   "title": "橘子慢慢變黃",
-   "area": 20,
-   "category": "隨想-c",
-   "source": "今日",
-   "url": "",
-   "why": "院子裡的橘子還半青"
-  },
-  {
-   "title": "茶涼才想起喝",
-   "area": 20,
-   "category": "隨想-d",
-   "source": "庫",
-   "url": "",
-   "why": "茶涼了才想起喝"
-  },
-  {
-   "title": "海風帶點鹹味",
-   "area": 20,
-   "category": "隨想-c",
-   "source": "庫",
-   "url": "",
-   "why": "海風帶點鹹味道"
-  },
-  {
-   "title": "陪娃跑也算練",
+   "title": "堵車你也是堵",
    "area": 20,
    "category": "隨想-b",
    "source": "庫",
    "url": "",
-   "why": "陪娃跑也算運動"
+   "why": "庫"
   },
   {
-   "title": "餓時那口最香",
-   "area": 20,
-   "category": "隨想-c",
-   "source": "庫",
-   "url": "",
-   "why": "餓了那一口最香"
-  },
-  {
-   "title": "腳踩濕的沙灘",
-   "area": 20,
-   "category": "隨想-c",
-   "source": "庫",
-   "url": "",
-   "why": "腳踩在濕沙灘上"
-  },
-  {
-   "title": "今天只做一事",
+   "title": "道歉越早越省",
    "area": 20,
    "category": "隨想-e",
    "source": "庫",
    "url": "",
-   "why": "今天只做一件事"
+   "why": "庫"
   },
   {
-   "title": "熱茶捂手真好",
+   "title": "雲影在坡上走",
    "area": 20,
    "category": "隨想-c",
    "source": "庫",
    "url": "",
-   "why": "熱茶捂手最舒服"
+   "why": "庫"
   },
   {
-   "title": "被子重量剛好",
+   "title": "熱湯一口暖胃",
    "area": 20,
    "category": "隨想-c",
    "source": "庫",
    "url": "",
-   "why": "被子剛好的重量"
+   "why": "庫"
+  },
+  {
+   "title": "舊衣摸出零錢",
+   "area": 20,
+   "category": "隨想-c",
+   "source": "庫",
+   "url": "",
+   "why": "庫"
+  },
+  {
+   "title": "紀要沒人會看",
+   "area": 20,
+   "category": "隨想-d",
+   "source": "庫",
+   "url": "",
+   "why": "庫"
+  },
+  {
+   "title": "手空了才能接",
+   "area": 20,
+   "category": "隨想-g",
+   "source": "庫",
+   "url": "",
+   "why": "庫"
+  },
+  {
+   "title": "小手抓住手指",
+   "area": 20,
+   "category": "隨想-c",
+   "source": "庫",
+   "url": "",
+   "why": "庫"
+  },
+  {
+   "title": "睡前擦點面霜",
+   "area": 21,
+   "category": "照顧",
+   "source": "自我照顧",
+   "url": "",
+   "why": "記錄裡一直沒有晚上保濕"
+  },
+  {
+   "title": "萬物各得其所",
+   "area": 25,
+   "category": "成語解釋",
+   "source": "chengyu.txt",
+   "url": "",
+   "why": "角落成語鳶飛魚躍的解釋"
+  },
+  {
+   "title": "等水開蹲十下",
+   "area": 20,
+   "category": "隨想-h",
+   "source": "庫",
+   "url": "",
+   "why": "庫"
+  },
+  {
+   "title": "推車上坡練腿",
+   "area": 20,
+   "category": "隨想-b",
+   "source": "庫",
+   "url": "",
+   "why": "庫"
+  },
+  {
+   "title": "比較偷走快樂",
+   "area": 20,
+   "category": "隨想-g",
+   "source": "庫",
+   "url": "",
+   "why": "庫"
+  },
+  {
+   "title": "走錯才認得路",
+   "area": 20,
+   "category": "隨想-b",
+   "source": "庫",
+   "url": "",
+   "why": "庫"
+  },
+  {
+   "title": "已讀不回最靜",
+   "area": 20,
+   "category": "隨想-d",
+   "source": "庫",
+   "url": "",
+   "why": "庫"
+  },
+  {
+   "title": "收件箱清零了",
+   "area": 20,
+   "category": "隨想-c",
+   "source": "庫",
+   "url": "",
+   "why": "庫"
+  },
+  {
+   "title": "雨聲勝白噪音",
+   "area": 20,
+   "category": "隨想-c",
+   "source": "庫",
+   "url": "",
+   "why": "庫"
+  },
+  {
+   "title": "晨光照在被上",
+   "area": 20,
+   "category": "隨想-c",
+   "source": "庫",
+   "url": "",
+   "why": "庫"
+  },
+  {
+   "title": "大哈欠真舒服",
+   "area": 20,
+   "category": "隨想-c",
+   "source": "庫",
+   "url": "",
+   "why": "庫"
+  },
+  {
+   "title": "外賣提前送到",
+   "area": 20,
+   "category": "隨想-c",
+   "source": "庫",
+   "url": "",
+   "why": "庫"
+  },
+  {
+   "title": "遙控器又失蹤",
+   "area": 20,
+   "category": "隨想-d",
+   "source": "庫",
+   "url": "",
+   "why": "庫"
+  },
+  {
+   "title": "娃挑食像大人",
+   "area": 20,
+   "category": "隨想-d",
+   "source": "庫",
+   "url": "",
+   "why": "庫"
+  },
+  {
+   "title": "當爹才懂老爸",
+   "area": 20,
+   "category": "隨想-b",
+   "source": "庫",
+   "url": "",
+   "why": "庫"
+  },
+  {
+   "title": "平凡也是運氣",
+   "area": 20,
+   "category": "隨想-g",
+   "source": "庫",
+   "url": "",
+   "why": "庫"
   }
  ],
- "text": "恢復好可加練後院跳繩三組\n步數少了兩成推娃走半小時\n今天最高十九陰天帶件外套\n今天沖個快澡洗淨心神雜念\n深睡比平時少白天動夠睡深\n對話可搬專案洗澡順手刮鬍\n今晚補個牙線洗淨心神雜念\n林林一臉淡定橘子慢慢變黃\n伊朗襲船油漲娃比鬧鐘還準\n剝橘滿手清香會可以是郵件\n陰天光最柔和進門忘了幹嘛\n最壞不過如此光從葉縫漏下\n茶涼才想起喝海風帶點鹹味\n陪娃跑也算練餓時那口最香\n腳踩濕的沙灘今天只做一事\n熱茶捂手真好被子重量剛好"
+ "text": "身體一月最鬆弓步蹲加臀橋\n覺淺但底子穩今晚九點熄燈\n放假天天週五煎蛋邊緣焦脆\n樹葉風裡翻面萬物各得其所\n睡前擦點面霜萬物各得其所\n等水開蹲十下推車上坡練腿\n比較偷走快樂走錯才認得路\n已讀不回最靜收件箱清零了\n堵車你也是堵道歉越早越省\n雲影在坡上走熱湯一口暖胃\n舊衣摸出零錢紀要沒人會看\n手空了才能接小手抓住手指\n雨聲勝白噪音晨光照在被上\n大哈欠真舒服外賣提前送到\n遙控器又失蹤娃挑食像大人\n當爹才懂老爸平凡也是運氣"
 }

@@ -1,5 +1,349 @@
 [
  {
+  "time": "2026-12-17T21:27:28Z",
+  "day_type": "daycare weekday (holiday; kids home; movement treated as home-type)",
+  "health": {
+   "facets": {
+    "sleep_last_h": 7.24,
+    "sleep_28d_mean_h": 7.26,
+    "sleep_7d_mean_h": 8.02,
+    "sleep_score_last": 68,
+    "deep_last_min": 22,
+    "rem_last_h": 1.27,
+    "hrv_last3": [
+     27,
+     28,
+     28
+    ],
+    "hrv_28d_mean": 25.5,
+    "sleeping_hr_last": 59,
+    "stress_index_last": 5.42,
+    "stress_index_28d_mean": 7.96,
+    "stress_index_z": -1.85,
+    "readiness_last": 87,
+    "steps_7d_mean": 5947,
+    "steps_28d_mean": 7844,
+    "ctl": 6.42,
+    "ramp": -0.64,
+    "min_ge120_yesterday": 9.0,
+    "min_ge120_last_walk_12dec": 15.4,
+    "days_since_last_walk": 6,
+    "workout_logged_today": false
+   },
+   "finding": "Morning sleep verdict plus training fit. Item 1 (壓力): last night stress index 5.4, lowest of four weeks (z about -1.9) with HRV 28 holding, so body is relaxed; concrete wrist-free session: split squats plus glute bridges (new vs yesterday rope/push-ups). Sleep: score 68 is the week low and deep 22 min, but sleeping HR 59 and HRV steady, so verdict light-but-solid and tonight lights out by 21:00. Steps-down and deep-sleep-share findings already shown in last 3 runs; not restated. Holiday with kids home: no inactivity nagging.",
+   "line1_subtopic": "壓力"
+  },
+  "weather": "Open-Meteo daily limit hit; AccuWeather hourly: max about 19, cloudy, S gusts 41-46, no rain, UV max 3.5; BOM only marine wind warning summary; CFA total fire ban only Mallee and Wimmera, Central none; no trigger, no weather item",
+  "calendar": "no events in next 40 h; no item",
+  "citations": "no scholar alert emails since last run",
+  "searches": [
+   {
+    "area": 2,
+    "query": "Bank of Japan rate decision December 18 2026",
+    "top_results": [
+     "BoJ rate decision calendar entry 18 Dec 2026 (forexfundamentals)",
+     "Japan raises policy rate to highest since 1995 (Dec 2025)"
+    ],
+    "used": null,
+    "rejected_because": "decision not yet announced at run time; others older than 7 days"
+   },
+   {
+    "area": 2,
+    "query": "oil prices markets Iran ASX news December 18 2026 (+ extended: markets news December 18 2026 stocks Wall Street oil dollar)",
+    "top_results": [
+     "Brent falls 6% after US House votes to curb Iran war involvement (11 Dec 2026)",
+     "Oil prices slid after Netanyahu departs (11 Dec 2026)",
+     "Global shares advance after Wall Street best day in weeks (CP24, 17 Dec 2026)"
+    ],
+    "used": null,
+    "rejected_because": "oil moves already shown; rally not crash-sized; nothing new since last run"
+   },
+   {
+    "area": 1,
+    "query": "Anthropic Claude new release December 2026",
+    "top_results": [
+     "Claude release notes (undated)",
+     "Opus 4.8 (May 2026)",
+     "Opus 5.5 (Sep 2026)"
+    ],
+    "used": null,
+    "rejected_because": "older than 7 days or already shown"
+   },
+   {
+    "area": 1,
+    "query": "OpenAI OR Gemini OR DeepSeek OR Qwen new model launch December 17 2026 (+ extended: 量子位 大模型 发布 12月17日)",
+    "top_results": [
+     "MiniMax M4 tops CAICT list (qbitai, Dec 2026)",
+     "China Telecom 285B model (qbitai, Dec 2026)",
+     "Google AlphaFold new version (qbitai, Dec 2026)"
+    ],
+    "used": null,
+    "rejected_because": "not one of the tracked model families or science news; DeepSeek/OpenAI items already shown"
+   },
+   {
+    "area": 5,
+    "query": "isometric CRPG news December 2026 patch OR announcement (+ site check rpgcodex.net; fetched turnbasedlovers December 2026 list and PC Gamer December 2026 updates)",
+    "top_results": [
+     "Rogue Trader Processional of the Damned (8 Dec 2026)",
+     "Path of Exile 2 1.0 (11 Dec 2026)",
+     "Wolcen II roadmap (7 Dec 2026)"
+    ],
+    "used": null,
+    "rejected_because": "Rogue Trader DLC older than 7 days; others action RPGs"
+   },
+   {
+    "area": 11,
+    "query": "study sleep OR exercise OR longevity trial published December 2026 JAMA OR Lancet OR BMJ",
+    "top_results": [
+     "Small changes in sleep, diet and exercise add years (Jan 2026)",
+     "Excessive napping and mortality (Mass General Brigham, older)"
+    ],
+    "used": null,
+    "rejected_because": "older than 7 days"
+   }
+  ],
+  "thoughts": {
+   "fresh": [
+    "放假天天週五"
+   ],
+   "library": [
+    "煎蛋邊緣焦脆",
+    "樹葉風裡翻面",
+    "堵車你也是堵",
+    "道歉越早越省",
+    "雲影在坡上走",
+    "熱湯一口暖胃",
+    "舊衣摸出零錢",
+    "紀要沒人會看",
+    "手空了才能接",
+    "小手抓住手指",
+    "等水開蹲十下",
+    "推車上坡練腿",
+    "比較偷走快樂",
+    "走錯才認得路",
+    "已讀不回最靜",
+    "收件箱清零了",
+    "雨聲勝白噪音",
+    "晨光照在被上",
+    "大哈欠真舒服",
+    "外賣提前送到",
+    "遙控器又失蹤",
+    "娃挑食像大人",
+    "當爹才懂老爸",
+    "平凡也是運氣"
+   ],
+   "live_source_tried": "none this run (library ample; compressed 7-character lines kept only where idea survived)"
+  },
+  "corner": {
+   "lines": [
+    "聽風看雲",
+    "牽桂看樹",
+    "細嚼慢吃",
+    "聽浪遠眺",
+    "雲在青天",
+    "鳶飛魚躍"
+   ],
+   "kinds": [
+    "moment",
+    "moment",
+    "moment",
+    "tips2",
+    "zen4",
+    "chengyu"
+   ],
+   "urgent": false,
+   "reason": "no event, rain or danger within 75 min; quota: cloudy windy morning, toddler at home, breakfast; tips2 sea-listening; zen 雲在青天 for a grey sky; idiom 鳶飛魚躍 explained on both pages"
+  },
+  "scores": [
+   {
+    "item": "身體一月最鬆",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "弓步蹲加臀橋",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "覺淺但底子穩",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "今晚九點熄燈",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "放假天天週五",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "煎蛋邊緣焦脆",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "樹葉風裡翻面",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "萬物各得其所",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "堵車你也是堵",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "道歉越早越省",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "雲影在坡上走",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "熱湯一口暖胃",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "舊衣摸出零錢",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "紀要沒人會看",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "手空了才能接",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "小手抓住手指",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "睡前擦點面霜",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "萬物各得其所",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "等水開蹲十下",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "推車上坡練腿",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "比較偷走快樂",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "走錯才認得路",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "已讀不回最靜",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "收件箱清零了",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "雨聲勝白噪音",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "晨光照在被上",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "大哈欠真舒服",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "外賣提前送到",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "遙控器又失蹤",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "娃挑食像大人",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "當爹才懂老爸",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "平凡也是運氣",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "排隊時開新窗",
+    "score": 3,
+    "replaced": true
+   }
+  ],
+  "checks": {
+   "grid_format": true,
+   "corner_format": true,
+   "corner_quota": true,
+   "corner_sources": true,
+   "idiom_explained_both_pages": true,
+   "thoughts_A_ge4": true,
+   "thoughts_B_ge4": true,
+   "no_cross_page_dup": true,
+   "no_dup_within_page": true,
+   "no_repeat_24h": true,
+   "thoughts_not_used_14d": true,
+   "all_items_have_meta": true,
+   "no_news_repeat_7d": true,
+   "item1_subtopic_differs": true,
+   "opencc_unchanged": true,
+   "read_all_health_files": true,
+   "computed_health": true,
+   "required_searches": true,
+   "privacy_scan": true
+  }
+ },
+ {
   "time": "2026-12-17T20:33:06Z",
   "day_type": "daycare weekday (holiday; kids home; movement treated as home-type)",
   "health": {

@@ -1,272 +1,6 @@
 [
  {
   "area": 20,
-  "subtopic": "隨想-g",
-  "title": "煩惱大多住在明天裡",
-  "url": "",
-  "shown": "2026-12-15T08:31:59Z"
- },
- {
-  "area": 20,
-  "subtopic": "隨想-b",
-  "title": "鬧鐘是昨天的你",
-  "url": "",
-  "shown": "2026-12-15T08:31:59Z"
- },
- {
-  "area": 20,
-  "subtopic": "隨想-d",
-  "title": "排隊總選錯一行",
-  "url": "",
-  "shown": "2026-12-15T08:31:59Z"
- },
- {
-  "area": 21,
-  "subtopic": "提示",
-  "title": "慢呼吸",
-  "url": "",
-  "shown": "2026-12-15T08:31:59Z"
- },
- {
-  "area": 21,
-  "subtopic": "提示",
-  "title": "鬆肩膀",
-  "url": "",
-  "shown": "2026-12-15T08:31:59Z"
- },
- {
-  "area": 21,
-  "subtopic": "提示",
-  "title": "放手機",
-  "url": "",
-  "shown": "2026-12-15T08:31:59Z"
- },
- {
-  "area": 21,
-  "subtopic": "提示",
-  "title": "抱娃蹲",
-  "url": "",
-  "shown": "2026-12-15T08:31:59Z"
- },
- {
-  "area": 21,
-  "subtopic": "提示",
-  "title": "牙線",
-  "url": "",
-  "shown": "2026-12-15T08:31:59Z"
- },
- {
-  "area": 21,
-  "subtopic": "提示",
-  "title": "關燈",
-  "url": "",
-  "shown": "2026-12-15T08:31:59Z"
- },
- {
-  "area": 21,
-  "subtopic": "壓力",
-  "title": "孩子睡了就快去洗漱",
-  "url": "",
-  "shown": "2026-12-15T09:23:00Z"
- },
- {
-  "area": 19,
-  "subtopic": "睡眠",
-  "title": "這週平均睡足八小時",
-  "url": "",
-  "shown": "2026-12-15T09:23:00Z"
- },
- {
-  "area": 19,
-  "subtopic": "睡眠",
-  "title": "深睡偏少早睡補回來",
-  "url": "",
-  "shown": "2026-12-15T09:23:00Z"
- },
- {
-  "area": 19,
-  "subtopic": "恢復",
-  "title": "身體還沒緩過來別熬",
-  "url": "",
-  "shown": "2026-12-15T09:23:00Z"
- },
- {
-  "area": 21,
-  "subtopic": "飲食",
-  "title": "晚飯一碗青菜吃得好",
-  "url": "",
-  "shown": "2026-12-15T09:23:00Z"
- },
- {
-  "area": 19,
-  "subtopic": "活動",
-  "title": "明天推車快走半小時",
-  "url": "",
-  "shown": "2026-12-15T09:23:00Z"
- },
- {
-  "area": 1,
-  "subtopic": "克勞德技巧",
-  "title": "克勞德可自動挑模型",
-  "url": "https://claude.com/ja/changelog/auto-model-router-beta",
-  "shown": "2026-12-15T09:23:00Z"
- },
- {
-  "area": 20,
-  "subtopic": "隨想-a",
-  "title": "網上的字全是你口音",
-  "url": "https://lemmy.ca/post/74816084",
-  "shown": "2026-12-15T09:23:00Z"
- },
- {
-  "area": 20,
-  "subtopic": "隨想-f",
-  "title": "七月流火本指天轉涼",
-  "url": "",
-  "shown": "2026-12-15T09:23:00Z"
- },
- {
-  "area": 20,
-  "subtopic": "隨想-a",
-  "title": "扒手是走歪的魔術師",
-  "url": "https://lemmy.world/post/54608566",
-  "shown": "2026-12-15T09:23:00Z"
- },
- {
-  "area": 20,
-  "subtopic": "隨想-b",
-  "title": "孩子睡了屋子變大了",
-  "url": "",
-  "shown": "2026-12-15T09:23:00Z"
- },
- {
-  "area": 20,
-  "subtopic": "隨想-g",
-  "title": "累了就歇不必找理由",
-  "url": "",
-  "shown": "2026-12-15T09:23:00Z"
- },
- {
-  "area": 20,
-  "subtopic": "隨想-a",
-  "title": "最後的灰掃不完",
-  "url": "https://lemmy.ca/post/74835724",
-  "shown": "2026-12-15T09:23:00Z"
- },
- {
-  "area": 20,
-  "subtopic": "隨想-a",
-  "title": "兒時盼的都能做",
-  "url": "https://lemmy.world/post/54567078",
-  "shown": "2026-12-15T09:23:00Z"
- },
- {
-  "area": 21,
-  "subtopic": "提示",
-  "title": "放手機",
-  "url": "",
-  "shown": "2026-12-15T09:23:00Z"
- },
- {
-  "area": 21,
-  "subtopic": "提示",
-  "title": "戴眼罩",
-  "url": "",
-  "shown": "2026-12-15T09:23:00Z"
- },
- {
-  "area": 21,
-  "subtopic": "提示",
-  "title": "用牙線",
-  "url": "",
-  "shown": "2026-12-15T09:23:00Z"
- },
- {
-  "area": 21,
-  "subtopic": "提示",
-  "title": "塞耳塞",
-  "url": "",
-  "shown": "2026-12-15T09:23:00Z"
- },
- {
-  "area": 21,
-  "subtopic": "提示",
-  "title": "蓋厚被",
-  "url": "",
-  "shown": "2026-12-15T09:23:00Z"
- },
- {
-  "area": 21,
-  "subtopic": "提示",
-  "title": "慢呼吸",
-  "url": "",
-  "shown": "2026-12-15T09:23:00Z"
- },
- {
-  "area": 21,
-  "subtopic": "提示",
-  "title": "關燈",
-  "url": "",
-  "shown": "2026-12-15T09:23:00Z"
- },
- {
-  "area": 21,
-  "subtopic": "提示",
-  "title": "刷牙",
-  "url": "",
-  "shown": "2026-12-15T09:23:00Z"
- },
- {
-  "area": 21,
-  "subtopic": "睡眠",
-  "title": "放下手機戴上眼罩吧",
-  "url": "",
-  "shown": "2026-12-15T10:26:28Z"
- },
- {
-  "area": 19,
-  "subtopic": "睡眠",
-  "title": "昨晚睡了將近九小時",
-  "url": "",
-  "shown": "2026-12-15T10:26:28Z"
- },
- {
-  "area": 19,
-  "subtopic": "恢復",
-  "title": "睡著時心率比平時低",
-  "url": "",
-  "shown": "2026-12-15T10:26:28Z"
- },
- {
-  "area": 21,
-  "subtopic": "壓力",
-  "title": "帶娃一整天真辛苦了",
-  "url": "",
-  "shown": "2026-12-15T10:26:28Z"
- },
- {
-  "area": 21,
-  "subtopic": "飲食",
-  "title": "零食吃一片就停了好",
-  "url": "",
-  "shown": "2026-12-15T10:26:28Z"
- },
- {
-  "area": 19,
-  "subtopic": "強度",
-  "title": "明天弓步深蹲各二十",
-  "url": "",
-  "shown": "2026-12-15T10:26:28Z"
- },
- {
-  "area": 20,
-  "subtopic": "lemmy-showerthoughts",
-  "title": "情歌大多在委婉求歡",
-  "url": "https://lemmy.today/post/64952656",
-  "shown": "2026-12-15T10:26:28Z"
- },
- {
-  "area": 20,
   "subtopic": "lemmy-showerthoughts",
   "title": "一說別做才知道能做",
   "url": "https://lemy.lol/post/75426744",
@@ -3498,5 +3232,271 @@
   "title": "澡雪精神",
   "url": "",
   "shown": "2026-12-17T20:33:06Z"
+ },
+ {
+  "area": 19,
+  "subtopic": "壓力",
+  "title": "身體一月最鬆",
+  "url": "",
+  "shown": "2026-12-17T21:27:28Z"
+ },
+ {
+  "area": 19,
+  "subtopic": "活動",
+  "title": "弓步蹲加臀橋",
+  "url": "",
+  "shown": "2026-12-17T21:27:28Z"
+ },
+ {
+  "area": 19,
+  "subtopic": "睡眠",
+  "title": "覺淺但底子穩",
+  "url": "",
+  "shown": "2026-12-17T21:27:28Z"
+ },
+ {
+  "area": 19,
+  "subtopic": "睡眠",
+  "title": "今晚九點熄燈",
+  "url": "",
+  "shown": "2026-12-17T21:27:28Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-d",
+  "title": "放假天天週五",
+  "url": "",
+  "shown": "2026-12-17T21:27:28Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-c",
+  "title": "煎蛋邊緣焦脆",
+  "url": "",
+  "shown": "2026-12-17T21:27:28Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-c",
+  "title": "樹葉風裡翻面",
+  "url": "",
+  "shown": "2026-12-17T21:27:28Z"
+ },
+ {
+  "area": 25,
+  "subtopic": "成語解釋",
+  "title": "萬物各得其所",
+  "url": "",
+  "shown": "2026-12-17T21:27:28Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-b",
+  "title": "堵車你也是堵",
+  "url": "",
+  "shown": "2026-12-17T21:27:28Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-e",
+  "title": "道歉越早越省",
+  "url": "",
+  "shown": "2026-12-17T21:27:28Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-c",
+  "title": "雲影在坡上走",
+  "url": "",
+  "shown": "2026-12-17T21:27:28Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-c",
+  "title": "熱湯一口暖胃",
+  "url": "",
+  "shown": "2026-12-17T21:27:28Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-c",
+  "title": "舊衣摸出零錢",
+  "url": "",
+  "shown": "2026-12-17T21:27:28Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-d",
+  "title": "紀要沒人會看",
+  "url": "",
+  "shown": "2026-12-17T21:27:28Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-g",
+  "title": "手空了才能接",
+  "url": "",
+  "shown": "2026-12-17T21:27:28Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-c",
+  "title": "小手抓住手指",
+  "url": "",
+  "shown": "2026-12-17T21:27:28Z"
+ },
+ {
+  "area": 21,
+  "subtopic": "照顧",
+  "title": "睡前擦點面霜",
+  "url": "",
+  "shown": "2026-12-17T21:27:28Z"
+ },
+ {
+  "area": 25,
+  "subtopic": "成語解釋",
+  "title": "萬物各得其所",
+  "url": "",
+  "shown": "2026-12-17T21:27:28Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-h",
+  "title": "等水開蹲十下",
+  "url": "",
+  "shown": "2026-12-17T21:27:28Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-b",
+  "title": "推車上坡練腿",
+  "url": "",
+  "shown": "2026-12-17T21:27:28Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-g",
+  "title": "比較偷走快樂",
+  "url": "",
+  "shown": "2026-12-17T21:27:28Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-b",
+  "title": "走錯才認得路",
+  "url": "",
+  "shown": "2026-12-17T21:27:28Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-d",
+  "title": "已讀不回最靜",
+  "url": "",
+  "shown": "2026-12-17T21:27:28Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-c",
+  "title": "收件箱清零了",
+  "url": "",
+  "shown": "2026-12-17T21:27:28Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-c",
+  "title": "雨聲勝白噪音",
+  "url": "",
+  "shown": "2026-12-17T21:27:28Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-c",
+  "title": "晨光照在被上",
+  "url": "",
+  "shown": "2026-12-17T21:27:28Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-c",
+  "title": "大哈欠真舒服",
+  "url": "",
+  "shown": "2026-12-17T21:27:28Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-c",
+  "title": "外賣提前送到",
+  "url": "",
+  "shown": "2026-12-17T21:27:28Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-d",
+  "title": "遙控器又失蹤",
+  "url": "",
+  "shown": "2026-12-17T21:27:28Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-d",
+  "title": "娃挑食像大人",
+  "url": "",
+  "shown": "2026-12-17T21:27:28Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-b",
+  "title": "當爹才懂老爸",
+  "url": "",
+  "shown": "2026-12-17T21:27:28Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-g",
+  "title": "平凡也是運氣",
+  "url": "",
+  "shown": "2026-12-17T21:27:28Z"
+ },
+ {
+  "area": 25,
+  "subtopic": "此刻",
+  "title": "聽風看雲",
+  "url": "",
+  "shown": "2026-12-17T21:27:28Z"
+ },
+ {
+  "area": 25,
+  "subtopic": "此刻",
+  "title": "牽桂看樹",
+  "url": "",
+  "shown": "2026-12-17T21:27:28Z"
+ },
+ {
+  "area": 25,
+  "subtopic": "此刻",
+  "title": "細嚼慢吃",
+  "url": "",
+  "shown": "2026-12-17T21:27:28Z"
+ },
+ {
+  "area": 25,
+  "subtopic": "tips2",
+  "title": "聽浪遠眺",
+  "url": "",
+  "shown": "2026-12-17T21:27:28Z"
+ },
+ {
+  "area": 25,
+  "subtopic": "禪",
+  "title": "雲在青天",
+  "url": "",
+  "shown": "2026-12-17T21:27:28Z"
+ },
+ {
+  "area": 25,
+  "subtopic": "成語",
+  "title": "鳶飛魚躍",
+  "url": "",
+  "shown": "2026-12-17T21:27:28Z"
  }
 ]
