@@ -2,90 +2,6 @@
  {
   "area": 21,
   "subtopic": "提示",
-  "title": "早餐吃蛋",
-  "url": "",
-  "shown": "2026-12-14T20:23:00Z"
- },
- {
-  "area": 21,
-  "subtopic": "提示",
-  "title": "睡得夠了",
-  "url": "",
-  "shown": "2026-12-14T20:23:00Z"
- },
- {
-  "area": 21,
-  "subtopic": "提示",
-  "title": "追娃踮腳",
-  "url": "",
-  "shown": "2026-12-14T20:23:00Z"
- },
- {
-  "area": 21,
-  "subtopic": "提示",
-  "title": "出門防曬",
-  "url": "",
-  "shown": "2026-12-14T20:23:00Z"
- },
- {
-  "area": 21,
-  "subtopic": "提示",
-  "title": "還在回血",
-  "url": "",
-  "shown": "2026-12-14T20:23:00Z"
- },
- {
-  "area": 19,
-  "subtopic": "睡眠",
-  "title": "深睡連兩晚偏少中午補一覺",
-  "url": "",
-  "shown": "2026-12-14T21:31:06Z"
- },
- {
-  "area": 20,
-  "subtopic": "showerthoughts",
-  "title": "富豪的傲慢是在掩飾靠運氣",
-  "url": "https://europe.pub/post/18330860",
-  "shown": "2026-12-14T21:31:06Z"
- },
- {
-  "area": 19,
-  "subtopic": "強度",
-  "title": "盯娃時靠牆蹲兩組各半分鐘",
-  "url": "",
-  "shown": "2026-12-14T21:31:06Z"
- },
- {
-  "area": 21,
-  "subtopic": "飲食",
-  "title": "晚飯吃少了早餐吃頓實在的",
-  "url": "",
-  "shown": "2026-12-14T21:31:06Z"
- },
- {
-  "area": 21,
-  "subtopic": "提示",
-  "title": "深睡兩晚都偏少",
-  "url": "",
-  "shown": "2026-12-14T21:31:06Z"
- },
- {
-  "area": 21,
-  "subtopic": "提示",
-  "title": "早餐吃頓實在的",
-  "url": "",
-  "shown": "2026-12-14T21:31:06Z"
- },
- {
-  "area": 21,
-  "subtopic": "提示",
-  "title": "中午閉眼補一覺",
-  "url": "",
-  "shown": "2026-12-14T21:31:06Z"
- },
- {
-  "area": 21,
-  "subtopic": "提示",
   "title": "深睡偏少",
   "url": "",
   "shown": "2026-12-14T21:31:06Z"
@@ -3498,5 +3414,89 @@
   "title": "流點汗心就輕了",
   "url": "",
   "shown": "2026-12-17T00:31:03Z"
+ },
+ {
+  "area": 19,
+  "subtopic": "活動",
+  "title": "拳頭撐地開了張今天算動了",
+  "url": "",
+  "shown": "2026-12-17T00:49:46Z"
+ },
+ {
+  "area": 19,
+  "subtopic": "睡眠",
+  "title": "一週夜夜過七小時覺債還清",
+  "url": "",
+  "shown": "2026-12-17T00:49:46Z"
+ },
+ {
+  "area": 21,
+  "subtopic": "照顧",
+  "title": "下午找空檔沖五分鐘熱水澡",
+  "url": "",
+  "shown": "2026-12-17T00:49:46Z"
+ },
+ {
+  "area": 21,
+  "subtopic": "飲食",
+  "title": "三天沒碰炸的清淡繼續保持",
+  "url": "",
+  "shown": "2026-12-17T00:49:46Z"
+ },
+ {
+  "area": 11,
+  "subtopic": "睡眠",
+  "title": "觀察發現按時睡比睡長護心",
+  "url": "https://parade.com/health/sleep-habit-heart-health-study",
+  "shown": "2026-12-17T00:49:46Z"
+ },
+ {
+  "area": 1,
+  "subtopic": "克勞德技巧",
+  "title": "克勞德寫程式能語音對話了",
+  "url": "https://claude.com/changelog/voice-conversations-in-claude-code",
+  "shown": "2026-12-17T00:49:46Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-d",
+  "title": "做俯臥撐桂桂在旁邊當裁判",
+  "url": "",
+  "shown": "2026-12-17T00:49:46Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-c",
+  "title": "第一口冰水下肚整個人醒了",
+  "url": "",
+  "shown": "2026-12-17T00:49:46Z"
+ },
+ {
+  "area": 25,
+  "subtopic": "此刻",
+  "title": "踩草聽風",
+  "url": "",
+  "shown": "2026-12-17T00:49:46Z"
+ },
+ {
+  "area": 25,
+  "subtopic": "此刻",
+  "title": "喝水遮陽",
+  "url": "",
+  "shown": "2026-12-17T00:49:46Z"
+ },
+ {
+  "area": 25,
+  "subtopic": "此刻",
+  "title": "鬆肩看葉",
+  "url": "",
+  "shown": "2026-12-17T00:49:46Z"
+ },
+ {
+  "area": 25,
+  "subtopic": "此刻",
+  "title": "抱娃看光",
+  "url": "",
+  "shown": "2026-12-17T00:49:46Z"
  }
 ]

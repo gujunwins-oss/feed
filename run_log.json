@@ -1,0 +1,194 @@
+[
+ {
+  "time": "2026-12-17T00:49:46Z",
+  "day_type": "daycare",
+  "health": {
+   "facets": {
+    "sleep_7night_mean_h": 8.0,
+    "sleep_28d_mean_h": 7.2,
+    "nights_under_6h_7d": 0,
+    "hrv_latest": 28,
+    "hrv_28d_mean": 25.6,
+    "ln_hrv_7d_in_band": true,
+    "sleeping_hr_latest": 59,
+    "sleeping_hr_28d_mean": 62.9,
+    "strain_score": -0.95,
+    "ctl": 6.45,
+    "ctl_42d_peak": 8.6,
+    "min_at_or_above_120_last7d": 15.7,
+    "workout_logged_today": true
+   },
+   "finding": "Short fist-based strength session logged today, so movement prompts stop for the day; week of sleep all above 7 h (new weekly finding). Recovery/relaxed and CTL decline were shown in the last 3 runs, not repeated.",
+   "line1_subtopic": "活動"
+  },
+  "searches": [
+   {
+    "area": 2,
+    "query": "RBA Fed interest rate decision December 2026",
+    "top_results": [
+     "RBA holds at 4.85% (8 Dec 2026)",
+     "Westpac: RBA's last hold of the year (Dec 2026)"
+    ],
+    "used": null,
+    "rejected_because": "RBA hold on 8 Dec is older than 7 days and routine; Fed hike already shown 15 Dec"
+   },
+   {
+    "area": 2,
+    "query": "oil prices markets war escalation news this week December 2026",
+    "top_results": [
+     "Oil rebounds from 4-month lows on Middle East attacks (14 Dec 2026)",
+     "The Week in Oil (4 Dec 2026)"
+    ],
+    "used": null,
+    "rejected_because": "routine price moves; Iran de-escalation already shown"
+   },
+   {
+    "area": 2,
+    "query": "stocks oil markets December 17 2026",
+    "top_results": [
+     "Wall Street halts global sell-off as oil drops (11 Dec 2026)",
+     "Stock Market Live December 17: Venezuela Blockaded (year unverified)"
+    ],
+    "used": null,
+    "rejected_because": "routine market commentary; Venezuela item date could not be confirmed as 2026"
+   },
+   {
+    "area": 1,
+    "query": "new AI model release December 2026 Claude OpenAI Gemini DeepSeek Qwen",
+    "top_results": [
+     "qcode.cc model news as of 9-14 Dec 2026 (GPT-6.3 Astra 11 Dec, third-party)"
+    ],
+    "used": null,
+    "rejected_because": "third-party reseller page; model release unverified at source"
+   },
+   {
+    "area": 1,
+    "query": "Claude Code new feature tips Simon Willison December 2026 + fetch claude.com/changelog",
+    "top_results": [
+     "Voice conversations in Claude Code (15 Dec 2026)",
+     "Claude for PowerPoint builds slides in parallel (16 Dec 2026)",
+     "MCP events beta in Claude Code (15 Dec 2026)"
+    ],
+    "used": "Voice conversations in Claude Code",
+    "rejected_because": null
+   },
+   {
+    "area": 5,
+    "query": "isometric CRPG news December 2026 patch release Owlcat Pillars Baldur's Gate",
+    "top_results": [
+     "Pillars of Eternity turn-based mode (older)",
+     "Owlcat isometric sale press release"
+    ],
+    "used": null,
+    "rejected_because": "older than 7 days or sales promotion"
+   },
+   {
+    "area": 5,
+    "query": "RPG Codex news December 2026 (site check)",
+    "top_results": [
+     "rpgcodex user pages only"
+    ],
+    "used": null,
+    "rejected_because": "no dated news surfaced"
+   },
+   {
+    "area": 5,
+    "query": "PC Gamer CRPG isometric RPG news December 2026 (site check)",
+    "top_results": [
+     "PC Gamer news archive Dec 2026",
+     "RPGamer round-up 6-13 Dec"
+    ],
+    "used": null,
+    "rejected_because": "no qualifying CRPG item found in results"
+   },
+   {
+    "area": 11,
+    "query": "meta-analysis trial sleep exercise longevity study December 2026 BMJ Lancet JAMA",
+    "top_results": [
+     "Small changes in sleep, diet, exercise (Jan 2026)"
+    ],
+    "used": null,
+    "rejected_because": "older than 7 days"
+   },
+   {
+    "area": 11,
+    "query": "new study December 2026 exercise sleep heart health large trial findings",
+    "top_results": [
+     "Sleep regularity vs duration and heart risk, 10,362 adults (Parade 14 Dec 2026)",
+     "Exercise cut AF burden 45% (Dec 2026)"
+    ],
+    "used": "Sleep regularity tied to heart risk more than duration (observational)",
+    "rejected_because": null
+   }
+  ],
+  "thoughts": {
+   "fresh_written": [
+    "做俯臥撐桂桂在旁邊當裁判"
+   ],
+   "library_used": [
+    "第一口冰水下肚整個人醒了"
+   ],
+   "live_source_tried": "Lemmy showerthoughts TopDay: 3 posts, top one too thin to retell"
+  },
+  "corner": {
+   "level": 2,
+   "reason": "No event or rain; sunny, gusty, UV high around noon, outdoors on grass just after a short session: grass, wind, water, shade"
+  },
+  "scores": [
+   {
+    "line": "拳頭撐地開了張今天算動了",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "line": "一週夜夜過七小時覺債還清",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "line": "下午找空檔沖五分鐘熱水澡",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "line": "三天沒碰炸的清淡繼續保持",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "line": "觀察發現按時睡比睡長護心",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "line": "克勞德寫程式能語音對話了",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "line": "做俯臥撐桂桂在旁邊當裁判",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "line": "第一口冰水下肚整個人醒了",
+    "score": 4,
+    "replaced": false
+   }
+  ],
+  "checks": {
+   "grid_4x12_cjk": true,
+   "corner_1to6x4": true,
+   "has_area20": true,
+   "no_24h_repeat": true,
+   "no_news_repeat_7d": true,
+   "line1_subtopic_differs": true,
+   "required_searches": true,
+   "opencc_clean": true,
+   "read_all_health_files": true,
+   "computed_health_fresh": true,
+   "every_line_new_concrete_clear": true,
+   "corner_fits_now": true
+  }
+ }
+]
