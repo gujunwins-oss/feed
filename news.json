@@ -1,50 +1,82 @@
 {
- "updated": "2026-12-17T09:26:45Z",
- "day_type": "daycare (holiday; movement treated as home-type)",
+ "updated": "2026-12-17T10:30:22Z",
+ "day_type": "daycare weekday (holiday; movement treated as home-type)",
  "health_status": "ok",
  "items": [
   {
-   "title": "娃一睡著就去洗漱刷牙牙線",
+   "title": "放下手機睡吧",
    "area": 21,
-   "category": "洗漱",
-   "source": "日誌",
+   "category": "睡前",
+   "source": "今日",
    "url": "",
-   "why": "晚間洗漱提醒，刷牙牙線綁在一起"
+   "why": "睡前放下手機的提醒"
   },
   {
-   "title": "做夢睡眠一月最長照昨晚睡",
+   "title": "這週覺睡足了",
    "area": 19,
    "category": "睡眠",
    "source": "intervals.icu",
    "url": "",
-   "why": "昨夜做夢睡眠約兩小時二十八分，高於近四週平均一小時三十一分"
+   "why": "近七晚平均睡約八小時，高於近四週平均約七小時十分"
   },
   {
-   "title": "後院樹蔭是免月費的健身房",
-   "area": 20,
-   "category": "隨想-b",
-   "source": "今日",
+   "title": "明天後院再練",
+   "area": 19,
+   "category": "活動",
+   "source": "intervals.icu",
    "url": "",
-   "why": "今日"
+   "why": "今天上午跳繩和力量練習共約十五分鐘，之前五天沒練"
   },
   {
-   "title": "連著四天都有蔬菜這勢頭好",
+   "title": "再加二十臀橋",
+   "area": 19,
+   "category": "動作",
+   "source": "教練",
+   "url": "",
+   "why": "不壓手腕的臀部練習，接在深蹲後面"
+  },
+  {
+   "title": "明天最高十七",
+   "area": 22,
+   "category": "變天",
+   "source": "Open-Meteo",
+   "url": "",
+   "why": "明天最高約十七度，比今天低約六度"
+  },
+  {
+   "title": "明早先喝杯水",
    "area": 21,
-   "category": "飲食",
+   "category": "照顧",
    "source": "日誌",
    "url": "",
-   "why": "近四天每天都吃到蔬菜"
+   "why": "晚上吃得偏鹹，早上先補水"
   },
   {
-   "title": "開放智能開口就能操作電腦",
-   "area": 1,
-   "category": "新功能",
-   "source": "愛范兒",
-   "url": "https://www.ifanr.com/1701326",
-   "why": "開放智能為蘋果電腦版推出語音操控電腦功能（愛范兒早報，12月15日）"
+   "title": "按時睡更護心",
+   "area": 11,
+   "category": "睡眠",
+   "source": "Parade",
+   "url": "https://parade.com/health/sleep-habit-heart-health-study",
+   "why": "約一萬人百萬晚穿戴資料：作息越不規律心臟事件風險越高，觀察研究"
   },
   {
-   "title": "睡不夠的時候看誰都不順眼",
+   "title": "星斜天快亮了",
+   "area": 25,
+   "category": "成語解釋",
+   "source": "chengyu.txt",
+   "url": "",
+   "why": "斗轉參橫的意思"
+  },
+  {
+   "title": "明天沒有安排",
+   "area": 23,
+   "category": "提醒",
+   "source": "日曆",
+   "url": "",
+   "why": "明天日曆上沒有安排"
+  },
+  {
+   "title": "開會為約下次",
    "area": 20,
    "category": "隨想-d",
    "source": "庫",
@@ -52,15 +84,167 @@
    "why": "庫"
   },
   {
-   "title": "房間稍微涼一點反而更好睡",
+   "title": "拖延在等靈感",
    "area": 20,
-   "category": "隨想-h",
+   "category": "隨想-d",
    "source": "庫",
    "url": "",
    "why": "庫"
   },
   {
-   "title": "呼吸慢下來以後睏意就來了",
+   "title": "找眼鏡時戴著",
+   "area": 20,
+   "category": "隨想-d",
+   "source": "庫",
+   "url": "",
+   "why": "庫"
+  },
+  {
+   "title": "充電線差一截",
+   "area": 20,
+   "category": "隨想-d",
+   "source": "庫",
+   "url": "",
+   "why": "庫"
+  },
+  {
+   "title": "鬧鐘前就醒了",
+   "area": 20,
+   "category": "隨想-c",
+   "source": "庫",
+   "url": "",
+   "why": "庫"
+  },
+  {
+   "title": "剛洗車就下雨",
+   "area": 20,
+   "category": "隨想-d",
+   "source": "庫",
+   "url": "",
+   "why": "庫"
+  },
+  {
+   "title": "眼罩一戴天黑",
+   "area": 20,
+   "category": "隨想-c",
+   "source": "庫",
+   "url": "",
+   "why": "庫"
+  },
+  {
+   "title": "月亮替你守夜",
+   "area": 20,
+   "category": "隨想-c",
+   "source": "庫",
+   "url": "",
+   "why": "庫"
+  },
+  {
+   "title": "桂的愛有點重",
+   "area": 20,
+   "category": "隨想-d",
+   "source": "庫",
+   "url": "",
+   "why": "庫"
+  },
+  {
+   "title": "睡衣先過聖誕",
+   "area": 20,
+   "category": "隨想-d",
+   "source": "今日",
+   "url": "",
+   "why": "今日"
+  },
+  {
+   "title": "鹹過才知淡好",
+   "area": 20,
+   "category": "隨想-g",
+   "source": "今日",
+   "url": "",
+   "why": "今日"
+  },
+  {
+   "title": "夏天還蓋棉被",
+   "area": 20,
+   "category": "隨想-b",
+   "source": "今日",
+   "url": "",
+   "why": "今日"
+  },
+  {
+   "title": "枕頭翻到涼面",
+   "area": 20,
+   "category": "隨想-c",
+   "source": "庫",
+   "url": "",
+   "why": "庫"
+  },
+  {
+   "title": "中年快樂是睡",
+   "area": 20,
+   "category": "隨想-d",
+   "source": "庫",
+   "url": "",
+   "why": "庫"
+  },
+  {
+   "title": "夜裡風涼涼的",
+   "area": 20,
+   "category": "隨想-c",
+   "source": "庫",
+   "url": "",
+   "why": "庫"
+  },
+  {
+   "title": "襪子剛好成雙",
+   "area": 20,
+   "category": "隨想-c",
+   "source": "庫",
+   "url": "",
+   "why": "庫"
+  },
+  {
+   "title": "煩惱多沒發生",
+   "area": 20,
+   "category": "隨想-g",
+   "source": "庫",
+   "url": "",
+   "why": "庫"
+  },
+  {
+   "title": "先想不要什麼",
+   "area": 20,
+   "category": "隨想-e",
+   "source": "庫",
+   "url": "",
+   "why": "庫"
+  },
+  {
+   "title": "慢下來路變短",
+   "area": 20,
+   "category": "隨想-b",
+   "source": "庫",
+   "url": "",
+   "why": "庫"
+  },
+  {
+   "title": "紅燈剛到變綠",
+   "area": 20,
+   "category": "隨想-c",
+   "source": "庫",
+   "url": "",
+   "why": "庫"
+  },
+  {
+   "title": "停車一把停好",
+   "area": 20,
+   "category": "隨想-c",
+   "source": "庫",
+   "url": "",
+   "why": "庫"
+  },
+  {
+   "title": "光腳踩涼地板",
    "area": 20,
    "category": "隨想-c",
    "source": "庫",
@@ -68,5 +252,5 @@
    "why": "庫"
   }
  ],
- "text": "娃一睡著就去洗漱刷牙牙線\n做夢睡眠一月最長照昨晚睡\n後院樹蔭是免月費的健身房\n連著四天都有蔬菜這勢頭好\n開放智能開口就能操作電腦\n睡不夠的時候看誰都不順眼\n房間稍微涼一點反而更好睡\n呼吸慢下來以後睏意就來了"
+ "text": "放下手機睡吧這週覺睡足了\n明天後院再練再加二十臀橋\n明天最高十七明早先喝杯水\n按時睡更護心星斜天快亮了\n明天沒有安排星斜天快亮了\n開會為約下次拖延在等靈感\n找眼鏡時戴著充電線差一截\n鬧鐘前就醒了剛洗車就下雨\n眼罩一戴天黑月亮替你守夜\n桂的愛有點重睡衣先過聖誕\n鹹過才知淡好夏天還蓋棉被\n枕頭翻到涼面中年快樂是睡\n夜裡風涼涼的襪子剛好成雙\n煩惱多沒發生先想不要什麼\n慢下來路變短紅燈剛到變綠\n停車一把停好光腳踩涼地板"
 }

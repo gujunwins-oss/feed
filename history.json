@@ -1,271 +1,5 @@
 [
  {
-  "area": 5,
-  "subtopic": "遊戲",
-  "title": "神界新作水面能導電",
-  "url": "https://turnbasedlovers.com/news/divinity-brings-back-elemental-combat-and-lets-early-choices-reshape-rivellon/",
-  "shown": "2026-12-15T04:26:13Z"
- },
- {
-  "area": 1,
-  "subtopic": "AI",
-  "title": "克勞德聊天能挪專案",
-  "url": "https://claude.com/changelog",
-  "shown": "2026-12-15T04:26:13Z"
- },
- {
-  "area": 1,
-  "subtopic": "AI",
-  "title": "深度求索新版跑長活",
-  "url": "https://beevr.ai/blog/ai-model-releases-december-2026",
-  "shown": "2026-12-15T04:26:13Z"
- },
- {
-  "area": 11,
-  "subtopic": "健康研究",
-  "title": "初步白天多曬睡更深",
-  "url": "https://www.sciencedaily.com/releases/2026/12/261211205623.htm",
-  "shown": "2026-12-15T04:26:13Z"
- },
- {
-  "area": 20,
-  "subtopic": "zenhabits",
-  "title": "最大心魔是怕不夠好",
-  "url": "https://zenhabits.net/egolessness/",
-  "shown": "2026-12-15T04:26:13Z"
- },
- {
-  "area": 20,
-  "subtopic": "showerthoughts",
-  "title": "古人免聽己錄音",
-  "url": "https://piefed.social/c/showerthoughts@lemmy.world/p/2696302/nobody-before-the-late-1800s-ever-experienced-the-cringe-of-hearing-their-own-voice-pla",
-  "shown": "2026-12-15T04:26:13Z"
- },
- {
-  "area": 20,
-  "subtopic": "showerthoughts",
-  "title": "線下聰明網上傻",
-  "url": "https://sh.itjust.works/post/71272915",
-  "shown": "2026-12-15T04:26:13Z"
- },
- {
-  "area": 21,
-  "subtopic": "提示",
-  "title": "帶娃追跑抱娃蹲",
-  "url": "",
-  "shown": "2026-12-15T04:26:13Z"
- },
- {
-  "area": 21,
-  "subtopic": "提示",
-  "title": "晚飯補青菜",
-  "url": "",
-  "shown": "2026-12-15T04:26:13Z"
- },
- {
-  "area": 21,
-  "subtopic": "提示",
-  "title": "九點前熄燈",
-  "url": "",
-  "shown": "2026-12-15T04:26:13Z"
- },
- {
-  "area": 19,
-  "subtopic": "活動",
-  "title": "傍晚推娃出門走一圈",
-  "url": null,
-  "shown": "2026-12-15T05:28:39Z"
- },
- {
-  "area": 19,
-  "subtopic": "強度",
-  "title": "抱娃深蹲兩組各十下",
-  "url": null,
-  "shown": "2026-12-15T05:28:39Z"
- },
- {
-  "area": 19,
-  "subtopic": "恢復",
-  "title": "靜息心率回落是好事",
-  "url": null,
-  "shown": "2026-12-15T05:28:39Z"
- },
- {
-  "area": 19,
-  "subtopic": "壓力",
-  "title": "身體沒繃著心放寬點",
-  "url": null,
-  "shown": "2026-12-15T05:28:39Z"
- },
- {
-  "area": 21,
-  "subtopic": "飲食",
-  "title": "晚飯少油多夾幾口菜",
-  "url": null,
-  "shown": "2026-12-15T05:28:39Z"
- },
- {
-  "area": 21,
-  "subtopic": "睡眠",
-  "title": "今晚照昨天節奏早睡",
-  "url": null,
-  "shown": "2026-12-15T05:28:39Z"
- },
- {
-  "area": 2,
-  "subtopic": "利率",
-  "title": "美聯儲加息明年還加",
-  "url": "https://www.latintimes.com/fed-raises-rates-signals-more-hikes-through-2027-602494",
-  "shown": "2026-12-15T05:28:39Z"
- },
- {
-  "area": 5,
-  "subtopic": "CRPG",
-  "title": "極樂式新作免費試玩",
-  "url": "https://www.rpgsite.net/news/21885-isometric-turn-based-feudalpunk-crpg-glasshouse-demo-steam-gog-download-kickstarter",
-  "shown": "2026-12-15T05:28:39Z"
- },
- {
-  "area": 1,
-  "subtopic": "克勞德技巧",
-  "title": "克勞德能讀終端報錯",
-  "url": "https://claude.com/changelog/vs-code-reads-terminal-and-tabs",
-  "shown": "2026-12-15T05:28:39Z"
- },
- {
-  "area": 1,
-  "subtopic": "新模型",
-  "title": "雙子座轉錄帶時間戳",
-  "url": "https://beevr.ai/blog/ai-model-releases-december-2026",
-  "shown": "2026-12-15T05:28:39Z"
- },
- {
-  "area": 11,
-  "subtopic": "睡眠",
-  "title": "史家說怕失眠才失眠",
-  "url": "https://www.sciencedaily.com/releases/2026/12/261209235634.htm",
-  "shown": "2026-12-15T05:28:39Z"
- },
- {
-  "area": 20,
-  "subtopic": "showerthoughts",
-  "title": "發明大學者上過大學",
-  "url": "https://lemmy.world/post/55605627",
-  "shown": "2026-12-15T05:28:39Z"
- },
- {
-  "area": 20,
-  "subtopic": "showerthoughts",
-  "title": "鷹嘴豆版花生醬",
-  "url": "https://jlai.lu/post/47484905",
-  "shown": "2026-12-15T05:28:39Z"
- },
- {
-  "area": 21,
-  "subtopic": "提示",
-  "title": "推娃走走",
-  "url": null,
-  "shown": "2026-12-15T05:28:39Z"
- },
- {
-  "area": 21,
-  "subtopic": "提示",
-  "title": "抱娃蹲",
-  "url": null,
-  "shown": "2026-12-15T05:28:39Z"
- },
- {
-  "area": 21,
-  "subtopic": "提示",
-  "title": "鬆肩膀",
-  "url": null,
-  "shown": "2026-12-15T05:28:39Z"
- },
- {
-  "area": 21,
-  "subtopic": "提示",
-  "title": "吃口菜",
-  "url": null,
-  "shown": "2026-12-15T05:28:39Z"
- },
- {
-  "area": 21,
-  "subtopic": "提示",
-  "title": "早點睡",
-  "url": null,
-  "shown": "2026-12-15T05:28:39Z"
- },
- {
-  "area": 21,
-  "subtopic": "飲食",
-  "title": "晚飯點了沙拉做得對",
-  "url": null,
-  "shown": "2026-12-15T06:31:25Z"
- },
- {
-  "area": 21,
-  "subtopic": "飲食",
-  "title": "沙拉加把堅果更頂餓",
-  "url": null,
-  "shown": "2026-12-15T06:31:25Z"
- },
- {
-  "area": 19,
-  "subtopic": "睡眠",
-  "title": "昨晚深睡偏少早點躺",
-  "url": null,
-  "shown": "2026-12-15T06:31:25Z"
- },
- {
-  "area": 19,
-  "subtopic": "恢復",
-  "title": "心率變異今天回升了",
-  "url": null,
-  "shown": "2026-12-15T06:31:25Z"
- },
- {
-  "area": 19,
-  "subtopic": "活動",
-  "title": "陪娃跑跳也算運動了",
-  "url": null,
-  "shown": "2026-12-15T06:31:25Z"
- },
- {
-  "area": 19,
-  "subtopic": "壓力",
-  "title": "帶娃一整天已經夠累",
-  "url": null,
-  "shown": "2026-12-15T06:31:25Z"
- },
- {
-  "area": 2,
-  "subtopic": "利率",
-  "title": "美聯儲加息明年還加",
-  "url": "https://www.latintimes.com/fed-raises-rates-signals-more-hikes-through-2027-602494",
-  "shown": "2026-12-15T06:31:25Z"
- },
- {
-  "area": 5,
-  "subtopic": "CRPG",
-  "title": "極樂式新作免費試玩",
-  "url": "https://www.rpgsite.net/news/21885-isometric-turn-based-feudalpunk-crpg-glasshouse-demo-steam-gog-download-kickstarter",
-  "shown": "2026-12-15T06:31:25Z"
- },
- {
-  "area": 20,
-  "subtopic": "showerthoughts",
-  "title": "該能找別家人事訴苦",
-  "url": "https://lemmy.world/post/55453557",
-  "shown": "2026-12-15T06:31:25Z"
- },
- {
-  "area": 20,
-  "subtopic": "til",
-  "title": "裁了門衛才知他值錢",
-  "url": "https://lemmy.zip/post/76779263",
-  "shown": "2026-12-15T06:31:25Z"
- },
- {
   "area": 20,
   "subtopic": "showerthoughts",
   "title": "如今沒人喊駭進主機",
@@ -3498,5 +3232,271 @@
   "title": "慢呼垂肩",
   "url": "",
   "shown": "2026-12-17T09:26:45Z"
+ },
+ {
+  "area": 21,
+  "subtopic": "睡前",
+  "title": "放下手機睡吧",
+  "url": "",
+  "shown": "2026-12-17T10:30:22Z"
+ },
+ {
+  "area": 19,
+  "subtopic": "睡眠",
+  "title": "這週覺睡足了",
+  "url": "",
+  "shown": "2026-12-17T10:30:22Z"
+ },
+ {
+  "area": 19,
+  "subtopic": "活動",
+  "title": "明天後院再練",
+  "url": "",
+  "shown": "2026-12-17T10:30:22Z"
+ },
+ {
+  "area": 19,
+  "subtopic": "動作",
+  "title": "再加二十臀橋",
+  "url": "",
+  "shown": "2026-12-17T10:30:22Z"
+ },
+ {
+  "area": 22,
+  "subtopic": "變天",
+  "title": "明天最高十七",
+  "url": "",
+  "shown": "2026-12-17T10:30:22Z"
+ },
+ {
+  "area": 21,
+  "subtopic": "照顧",
+  "title": "明早先喝杯水",
+  "url": "",
+  "shown": "2026-12-17T10:30:22Z"
+ },
+ {
+  "area": 11,
+  "subtopic": "睡眠",
+  "title": "按時睡更護心",
+  "url": "https://parade.com/health/sleep-habit-heart-health-study",
+  "shown": "2026-12-17T10:30:22Z"
+ },
+ {
+  "area": 25,
+  "subtopic": "成語解釋",
+  "title": "星斜天快亮了",
+  "url": "",
+  "shown": "2026-12-17T10:30:22Z"
+ },
+ {
+  "area": 23,
+  "subtopic": "提醒",
+  "title": "明天沒有安排",
+  "url": "",
+  "shown": "2026-12-17T10:30:22Z"
+ },
+ {
+  "area": 25,
+  "subtopic": "成語解釋",
+  "title": "星斜天快亮了",
+  "url": "",
+  "shown": "2026-12-17T10:30:22Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-d",
+  "title": "開會為約下次",
+  "url": "",
+  "shown": "2026-12-17T10:30:22Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-d",
+  "title": "拖延在等靈感",
+  "url": "",
+  "shown": "2026-12-17T10:30:22Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-d",
+  "title": "找眼鏡時戴著",
+  "url": "",
+  "shown": "2026-12-17T10:30:22Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-d",
+  "title": "充電線差一截",
+  "url": "",
+  "shown": "2026-12-17T10:30:22Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-c",
+  "title": "鬧鐘前就醒了",
+  "url": "",
+  "shown": "2026-12-17T10:30:22Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-d",
+  "title": "剛洗車就下雨",
+  "url": "",
+  "shown": "2026-12-17T10:30:22Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-c",
+  "title": "眼罩一戴天黑",
+  "url": "",
+  "shown": "2026-12-17T10:30:22Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-c",
+  "title": "月亮替你守夜",
+  "url": "",
+  "shown": "2026-12-17T10:30:22Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-d",
+  "title": "桂的愛有點重",
+  "url": "",
+  "shown": "2026-12-17T10:30:22Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-d",
+  "title": "睡衣先過聖誕",
+  "url": "",
+  "shown": "2026-12-17T10:30:22Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-g",
+  "title": "鹹過才知淡好",
+  "url": "",
+  "shown": "2026-12-17T10:30:22Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-b",
+  "title": "夏天還蓋棉被",
+  "url": "",
+  "shown": "2026-12-17T10:30:22Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-c",
+  "title": "枕頭翻到涼面",
+  "url": "",
+  "shown": "2026-12-17T10:30:22Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-d",
+  "title": "中年快樂是睡",
+  "url": "",
+  "shown": "2026-12-17T10:30:22Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-c",
+  "title": "夜裡風涼涼的",
+  "url": "",
+  "shown": "2026-12-17T10:30:22Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-c",
+  "title": "襪子剛好成雙",
+  "url": "",
+  "shown": "2026-12-17T10:30:22Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-g",
+  "title": "煩惱多沒發生",
+  "url": "",
+  "shown": "2026-12-17T10:30:22Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-e",
+  "title": "先想不要什麼",
+  "url": "",
+  "shown": "2026-12-17T10:30:22Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-b",
+  "title": "慢下來路變短",
+  "url": "",
+  "shown": "2026-12-17T10:30:22Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-c",
+  "title": "紅燈剛到變綠",
+  "url": "",
+  "shown": "2026-12-17T10:30:22Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-c",
+  "title": "停車一把停好",
+  "url": "",
+  "shown": "2026-12-17T10:30:22Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-c",
+  "title": "光腳踩涼地板",
+  "url": "",
+  "shown": "2026-12-17T10:30:22Z"
+ },
+ {
+  "area": 25,
+  "subtopic": "此刻",
+  "title": "熄燈閉眼",
+  "url": "",
+  "shown": "2026-12-17T10:30:22Z"
+ },
+ {
+  "area": 25,
+  "subtopic": "此刻",
+  "title": "塞耳側躺",
+  "url": "",
+  "shown": "2026-12-17T10:30:22Z"
+ },
+ {
+  "area": 25,
+  "subtopic": "此刻",
+  "title": "聽風鬆顎",
+  "url": "",
+  "shown": "2026-12-17T10:30:22Z"
+ },
+ {
+  "area": 25,
+  "subtopic": "tips2",
+  "title": "聽夜鬆眉",
+  "url": "",
+  "shown": "2026-12-17T10:30:22Z"
+ },
+ {
+  "area": 25,
+  "subtopic": "禪",
+  "title": "放下自在",
+  "url": "",
+  "shown": "2026-12-17T10:30:22Z"
+ },
+ {
+  "area": 25,
+  "subtopic": "成語",
+  "title": "斗轉參橫",
+  "url": "",
+  "shown": "2026-12-17T10:30:22Z"
  }
 ]

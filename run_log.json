@@ -1,5 +1,373 @@
 [
  {
+  "time": "2026-12-17T10:30:22Z",
+  "day_type": "daycare weekday (holiday; movement treated as home-type)",
+  "health": {
+   "facets": {
+    "sleep_7d_mean_h": 8.0,
+    "sleep_28d_mean_h": 7.17,
+    "sleep_last_h": 8.93,
+    "hrv_last3": [
+     25,
+     27,
+     28
+    ],
+    "hrv_28d_mean": 25.6,
+    "resting_hr_yday": 63,
+    "resting_hr_28d": 65.9,
+    "sleeping_hr_last3": [
+     60,
+     60,
+     59
+    ],
+    "respiration_last2": [
+     14.9,
+     14.9
+    ],
+    "stress_index_latest": 7.53,
+    "steps_7d_mean": 5835,
+    "ctl": 6.57,
+    "days_since_prior_session": 5,
+    "today_sessions": "jump rope 10 min + strength about 5 min",
+    "workout_logged_today": true
+   },
+   "finding": "Bedtime run: item 1 is the phone-down cue (subtopic 睡前; last two item 1 were 洗漱, 恢復). New weekly sleep verdict: 7-night mean about 8.0 h vs 28-day 7.2 h, sleep caught up. Evening plan for tomorrow: repeat the backyard session and add glute bridges (wrist-free). Food: salty snack tonight plus a morning headache he linked to low fluid -> water first thing tomorrow. HRV rise, low sleeping HR, low strain, processed-meat and vegetable trends were all shown in the last 24 h, so not restated."
+  },
+  "weather": "tonight min about 15 (feels 12), gusts easing to about 30-40, no rain; tomorrow max about 17 (6 degrees cooler) shown as tomorrow plan; BOM only marine wind warning summary",
+  "calendar": "no events in the next 36 h",
+  "citations": "no scholar alert emails in the last day",
+  "searches": [
+   {
+    "area": 2,
+    "query": "oil prices Iran markets news December 17 2026 + fetch hurriyet, bgov, shipandbunker",
+    "top_results": [
+     "Oil prices fall as fears of wider war ease (Hurriyet, 13 Dec 2026)",
+     "Oil Declines to Four-Month Low (Bloomberg Law, 15 Dec 2026)",
+     "Oil rangebound as US crushes Iran lifeline (Ship & Bunker, about 8 Dec 2026)"
+    ],
+    "used": null,
+    "rejected_because": "oil-down development already shown 15 Dec; nothing newer"
+   },
+   {
+    "area": 2,
+    "query": "Bank of Japan OR Bank of England rate decision December 18 2026",
+    "top_results": [
+     "BoJ rate decision December 2026 preview (Admiral Markets, page failed to load)",
+     "BoJ decision calendar entry 18 Dec 2026"
+    ],
+    "used": null,
+    "rejected_because": "decision not yet made; previews are routine"
+   },
+   {
+    "area": 1,
+    "query": "Anthropic Claude announcement December 17 2026",
+    "top_results": [
+     "Anthropic removes Claude Sonnet 4.6 from model selector (8 Dec 2026)",
+     "Anthropic news index (undated)"
+    ],
+    "used": null,
+    "rejected_because": "older than 7 days"
+   },
+   {
+    "area": 1,
+    "query": "Gemini OpenAI DeepSeek Qwen new model released this week December 2026",
+    "top_results": [
+     "LLM drops: DeepSeek V4.1 Flash (already shown)",
+     "Qwen4 tag page (undated)"
+    ],
+    "used": null,
+    "rejected_because": "already shown or undated"
+   },
+   {
+    "area": 1,
+    "query": "Claude tip OR feature new Claude app skills projects December 15 2026 (extended) + fetch claudaily, parikshitkhanna",
+    "top_results": [
+     "Claude December 2026: Duet, Design, Auto router (updated 15 Dec 2026)",
+     "Claudaily December updates (last updated 8 Dec 2026)"
+    ],
+    "used": null,
+    "rejected_because": "Duet and Auto router already shown 15 Dec; Design-into-chat item could not be made clear in 6 characters"
+   },
+   {
+    "area": 5,
+    "query": "isometric CRPG news December 2026 Pathfinder Pillars Wasteland Underrail Encased",
+    "top_results": [
+     "Owlcat isometric sale (promotion)",
+     "Wolcen II roadmap (7 Dec 2026, action RPG)"
+    ],
+    "used": null,
+    "rejected_because": "promotion or not a CRPG"
+   },
+   {
+    "area": 5,
+    "query": "Rock Paper Shotgun CRPG December 2026 + site check PC Gamer news archive Dec 2026",
+    "top_results": [
+     "Larian will reveal Divinity gameplay at PAX East (14 Dec 2026)",
+     "KOTOR remake still party-based (14 Dec 2026)"
+    ],
+    "used": null,
+    "rejected_because": "Divinity item already shown 16 Dec; KOTOR is not an isometric CRPG"
+   },
+   {
+    "area": 11,
+    "query": "study sleep OR exercise OR diet mortality published December 2026 BMJ OR Lancet OR Nature Medicine",
+    "top_results": [
+     "Small changes in sleep diet activity (Jan 2026)"
+    ],
+    "used": null,
+    "rejected_because": "older than 7 days"
+   },
+   {
+    "area": 11,
+    "query": "new study December 2026 sleep exercise heart health large trial findings (extended) + fetch Parade, Bay Area Brief",
+    "top_results": [
+     "This sleep habit matters more for your heart than hours (Parade, 14 Dec 2026; Circulation: Population Health and Outcomes; 10,362 adults; observational)",
+     "Sleep consistency and heart health (Bay Area Brief, 16 Dec 2026)"
+    ],
+    "used": "按時睡更護心",
+    "rejected_because": null
+   }
+  ],
+  "thoughts": {
+   "fresh": [
+    "鹹過才知淡好",
+    "睡衣先過聖誕",
+    "夏天還蓋棉被"
+   ],
+   "library": [
+    "開會為約下次",
+    "拖延在等靈感",
+    "找眼鏡時戴著",
+    "充電線差一截",
+    "鬧鐘前就醒了",
+    "剛洗車就下雨",
+    "眼罩一戴天黑",
+    "月亮替你守夜",
+    "桂的愛有點重",
+    "枕頭翻到涼面",
+    "中年快樂是睡",
+    "夜裡風涼涼的",
+    "襪子剛好成雙",
+    "煩惱多沒發生",
+    "先想不要什麼",
+    "慢下來路變短",
+    "紅燈剛到變綠",
+    "停車一把停好",
+    "光腳踩涼地板"
+   ],
+   "live_source_tried": "none this run (library ample for 6-character items)"
+  },
+  "corner": {
+   "lines": [
+    "熄燈閉眼",
+    "塞耳側躺",
+    "聽風鬆顎",
+    "聽夜鬆眉",
+    "放下自在",
+    "斗轉參橫"
+   ],
+   "kinds": [
+    "moment",
+    "moment",
+    "moment",
+    "tips2",
+    "zen4",
+    "chengyu"
+   ],
+   "urgent": false,
+   "reason": "bedtime: lights out, earplugs, wind easing; library tip; zen 放下自在 for putting the phone down; idiom 斗轉參橫 (night feed before dawn) explained on both pages"
+  },
+  "scores": [
+   {
+    "item": "放下手機睡吧",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "這週覺睡足了",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "明天後院再練",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "再加二十臀橋",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "明天最高十七",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "明早先喝杯水",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "按時睡更護心",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "星斜天快亮了",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "明天沒有安排",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "開會為約下次",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "拖延在等靈感",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "找眼鏡時戴著",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "充電線差一截",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "鬧鐘前就醒了",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "剛洗車就下雨",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "眼罩一戴天黑",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "月亮替你守夜",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "桂的愛有點重",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "睡衣先過聖誕",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "鹹過才知淡好",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "夏天還蓋棉被",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "枕頭翻到涼面",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "中年快樂是睡",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "夜裡風涼涼的",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "襪子剛好成雙",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "煩惱多沒發生",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "先想不要什麼",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "慢下來路變短",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "紅燈剛到變綠",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "停車一把停好",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "光腳踩涼地板",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "外賣提前到了",
+    "score": 3,
+    "replaced": true
+   },
+   {
+    "item": "鬧鐘前一刻醒",
+    "score": 3,
+    "replaced": true
+   }
+  ],
+  "checks": {
+   "grid_8_lines_each": true,
+   "grid_12chars_cjk": true,
+   "all_items_known": true,
+   "four_thoughts_each_page": true,
+   "no_cross_page_dup_except_idiom": true,
+   "no_dup_within_page": true,
+   "no_repeat_24h": true,
+   "thoughts_not_used_14d": true,
+   "corner_6x4": true,
+   "corner_quota": true,
+   "idiom_explained_both_pages": true,
+   "corner_not_repeat_24h": true,
+   "opencc_unchanged_new_text": true,
+   "item1_subtopic_ok": true,
+   "required_searches": true,
+   "privacy_scan": true,
+   "read_all_health_files": true,
+   "health_computed_fresh": true,
+   "every_item_new_clear": true,
+   "nothing_private": true
+  }
+ },
+ {
   "time": "2026-12-17T09:26:45Z",
   "day_type": "daycare (holiday; movement treated as home-type)",
   "health": {
