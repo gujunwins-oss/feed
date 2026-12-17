@@ -1,5 +1,181 @@
 [
  {
+  "time": "2026-12-17T01:26:55Z",
+  "day_type": "daycare",
+  "health": {
+   "facets": {
+    "hrv_last4": [
+     23,
+     25,
+     27,
+     28
+    ],
+    "hrv_28d_mean": 25.6,
+    "sleeping_hr_latest": 59,
+    "sleeping_hr_28d_mean": 62.9,
+    "sleep_7night_mean_h": 8.1,
+    "deep_7d_min": 32,
+    "deep_28d_min": 42,
+    "steps_7d_mean": 5834,
+    "steps_28d_mean": 7922,
+    "ctl": 6.57,
+    "ctl_42d_peak": 8.6,
+    "today_min_at_or_above_120": 9.2,
+    "workout_logged_today": true
+   },
+   "finding": "HRV has risen three days running and sleeping HR is at its 28-day low: recovery trending up (new). Today's short sets plus walk gave about nine minutes at or above 120 (new effort finding). Workout logged so no movement prompts; lower weekly steps not raised because the holiday weeks are home-type days.",
+   "line1_subtopic": "恢復"
+  },
+  "searches": [
+   {
+    "area": 2,
+    "query": "Fed RBA interest rate decision December 2026",
+    "top_results": [
+     "RBA holds at 4.85% (8 Dec 2026)",
+     "Westpac: RBA's last hold of the year (Dec 2026)"
+    ],
+    "used": null,
+    "rejected_because": "RBA hold older than 7 days and routine; no new Fed decision found"
+   },
+   {
+    "area": 2,
+    "query": "oil prices war markets news December 17 2026",
+    "top_results": [
+     "Oil: escalation in the Middle East moving further away (11 Dec 2026)",
+     "Oil prices drop to lowest level in months (Dec 2026)"
+    ],
+    "used": null,
+    "rejected_because": "routine price moves, de-escalation already shown"
+   },
+   {
+    "area": 1,
+    "query": "new AI model release this week December 2026 OpenAI Gemini DeepSeek Qwen Claude + fetch thursdai.news/releases/2026-12",
+    "top_results": [
+     "ThursdAI Dec 2026 list: only Black Forest Labs robotics acquisition (10 Dec) in window"
+    ],
+    "used": null,
+    "rejected_because": "no major model release 10-17 Dec in fetched list; acquisitions are business news"
+   },
+   {
+    "area": 1,
+    "query": "Simon Willison Claude tips December 2026",
+    "top_results": [
+     "simonwillison.net tag pages (undated)"
+    ],
+    "used": null,
+    "rejected_because": "no dated new tip surfaced; Claude Code voice already shown"
+   },
+   {
+    "area": 5,
+    "query": "isometric CRPG news December 2026 Pathfinder Pillars Wasteland Underrail release patch + fetch RPGWatch Underrail Final Patch",
+    "top_results": [
+     "Underrail - Final Patch (RPGWatch, 1 Feb 2022)",
+     "Owlcat isometric sale press release"
+    ],
+    "used": null,
+    "rejected_because": "Underrail patch dates from 2022; sale is a promotion"
+   },
+   {
+    "area": 5,
+    "query": "Rock Paper Shotgun RPG news December 2026 (site check)",
+    "top_results": [
+     "RPS Steam news feed (undated)",
+     "RPGamer round-up 6-13 Dec 2026"
+    ],
+    "used": null,
+    "rejected_because": "no qualifying isometric CRPG item"
+   },
+   {
+    "area": 11,
+    "query": "study December 2026 exercise muscle ageing trial JAMA BMJ Lancet findings + fetch lifespan.io",
+    "top_results": [
+     "Regular training erases parts of muscle aging signature (Nature Aging, 21 Jul 2026, n=47)",
+     "Resistance training preserves lean mass on weight-loss drug (Healio 4 Dec 2026)"
+    ],
+    "used": null,
+    "rejected_because": "Nature Aging piece is from July and small; Healio item older than 7 days and drug-related"
+   }
+  ],
+  "thoughts": {
+   "fresh_written": [
+    "桂桂把深蹲的爸爸當花來澆",
+    "後院樹蔭才是最近的健身房",
+    "孩子記不住的快樂照樣算數"
+   ],
+   "library_used": [
+    "冰箱打開三次裡面也不會變",
+    "一排隊旁邊就開了新的窗口"
+   ],
+   "live_source_tried": "Lemmy showerthoughts TopDay: 3 posts; top one (sidewalks have no speed limit) too thin to retell"
+  },
+  "corner": {
+   "level": 2,
+   "reason": "No event or rain within 75 min; sunny, windy, lunchtime at home with the kids after a short session"
+  },
+  "scores": [
+   {
+    "line": "心率變異三連升身體在回血",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "line": "又曬又起風下午水杯別離手",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "line": "短短三組心跳也上了一百二",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "line": "桂桂把深蹲的爸爸當花來澆",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "line": "後院樹蔭才是最近的健身房",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "line": "孩子記不住的快樂照樣算數",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "line": "冰箱打開三次裡面也不會變",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "line": "一排隊旁邊就開了新的窗口",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "line": "臉吹了一天風睡前擦點乳液",
+    "score": 3,
+    "replaced": true
+   }
+  ],
+  "checks": {
+   "grid_4x12_cjk": true,
+   "corner_1to6x4": true,
+   "has_area20": true,
+   "no_24h_repeat": true,
+   "no_news_repeat_7d": true,
+   "line1_subtopic_differs": true,
+   "opencc_clean": true,
+   "required_searches": true,
+   "read_all_health_files": true,
+   "computed_health_fresh": true,
+   "every_line_new_concrete_clear": true,
+   "corner_fits_now": true,
+   "no_private_in_public": true
+  }
+ },
+ {
   "time": "2026-12-17T00:49:46Z",
   "day_type": "daycare",
   "health": {

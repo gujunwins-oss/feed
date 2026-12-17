@@ -1,58 +1,34 @@
 {
- "updated": "2026年12月17日11時",
+ "updated": "2026-12-17T01:26:55Z",
  "day_type": "daycare",
  "health_status": "ok",
  "items": [
   {
-   "title": "拳頭撐地開了張今天算動了",
+   "title": "心率變異三連升身體在回血",
    "area": 19,
-   "category": "活動",
+   "category": "恢復",
    "source": "intervals.icu",
    "url": "",
-   "why": "今天記了一小段力量訓練，用拳頭撐地護手腕；動過了，今天不再催運動。"
+   "why": "心率變異連續三晚上升（二十五、二十七、二十八），睡眠心率降到五十九"
   },
   {
-   "title": "一週夜夜過七小時覺債還清",
-   "area": 19,
-   "category": "睡眠",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "最近七晚每晚都睡過七小時，平均約八小時，高於四週均值約七點二小時。"
-  },
-  {
-   "title": "下午找空檔沖五分鐘熱水澡",
+   "title": "又曬又起風下午水杯別離手",
    "area": 21,
    "category": "照顧",
-   "source": "自訂",
+   "source": "health",
    "url": "",
-   "why": "上次記錄沖澡已過兩天，五分鐘就夠。"
+   "why": "下午紫外線高、陣風強，空氣乾，容易缺水"
   },
   {
-   "title": "三天沒碰炸的清淡繼續保持",
-   "area": 21,
-   "category": "飲食",
-   "source": "自訂",
+   "title": "短短三組心跳也上了一百二",
+   "area": 19,
+   "category": "強度",
+   "source": "intervals.icu",
    "url": "",
-   "why": "最近三天多的飲食記錄裡沒有油炸食物，好勢頭。"
+   "why": "今天三小組力量加十分鐘快走，心率一百二以上共約九分鐘"
   },
   {
-   "title": "觀察發現按時睡比睡長護心",
-   "area": 11,
-   "category": "睡眠",
-   "source": "Parade / Circulation: Population Health and Outcomes",
-   "url": "https://parade.com/health/sleep-habit-heart-health-study",
-   "why": "一萬多名成人、上百萬晚的穿戴數據：入睡時間越規律心臟風險越低，睡多久關聯不顯著；屬觀察研究，不能證明因果。"
-  },
-  {
-   "title": "克勞德寫程式能語音對話了",
-   "area": 1,
-   "category": "克勞德技巧",
-   "source": "Claude changelog",
-   "url": "https://claude.com/changelog/voice-conversations-in-claude-code",
-   "why": "十二月十五日起克勞德寫程式工具在網頁和桌面版支援語音對話（測試版）。"
-  },
-  {
-   "title": "做俯臥撐桂桂在旁邊當裁判",
+   "title": "桂桂把深蹲的爸爸當花來澆",
    "area": 20,
    "category": "隨想-d",
    "source": "今日",
@@ -60,13 +36,37 @@
    "why": "今日"
   },
   {
-   "title": "第一口冰水下肚整個人醒了",
+   "title": "後院樹蔭才是最近的健身房",
    "area": 20,
-   "category": "隨想-c",
+   "category": "隨想-b",
+   "source": "今日",
+   "url": "",
+   "why": "今日"
+  },
+  {
+   "title": "孩子記不住的快樂照樣算數",
+   "area": 20,
+   "category": "隨想-g",
+   "source": "今日",
+   "url": "",
+   "why": "今日"
+  },
+  {
+   "title": "冰箱打開三次裡面也不會變",
+   "area": 20,
+   "category": "隨想-d",
+   "source": "庫",
+   "url": "",
+   "why": "庫"
+  },
+  {
+   "title": "一排隊旁邊就開了新的窗口",
+   "area": 20,
+   "category": "隨想-d",
    "source": "庫",
    "url": "",
    "why": "庫"
   }
  ],
- "text": "拳頭撐地開了張今天算動了\n一週夜夜過七小時覺債還清\n下午找空檔沖五分鐘熱水澡\n三天沒碰炸的清淡繼續保持\n觀察發現按時睡比睡長護心\n克勞德寫程式能語音對話了\n做俯臥撐桂桂在旁邊當裁判\n第一口冰水下肚整個人醒了"
+ "text": "心率變異三連升身體在回血\n又曬又起風下午水杯別離手\n短短三組心跳也上了一百二\n桂桂把深蹲的爸爸當花來澆\n後院樹蔭才是最近的健身房\n孩子記不住的快樂照樣算數\n冰箱打開三次裡面也不會變\n一排隊旁邊就開了新的窗口"
 }
