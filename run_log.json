@@ -1,5 +1,186 @@
 [
  {
+  "time": "2026-12-17T02:27:33Z",
+  "day_type": "daycare",
+  "health": {
+   "facets": {
+    "rem_last_night_h": 2.47,
+    "rem_28d_mean_h": 1.52,
+    "sleep_last_h": 8.93,
+    "hrv_latest": 28,
+    "hrv_28d_mean": 25.6,
+    "sleeping_hr_latest": 59,
+    "stress_index_latest": 7.53,
+    "stress_index_28d_mean": 8.1,
+    "strain_score_est": -0.7,
+    "strength_min_today": 5.1,
+    "strength_28d_prev_max_min": 4.0,
+    "days_since_previous_strength": 17,
+    "min_at_or_above_120_today": 9.2,
+    "ctl": 6.57,
+    "ctl_42d_peak": 8.6,
+    "workout_logged_today": true
+   },
+   "finding": "New: dream (REM) sleep last night about one hour above his 28-day mean; today's strength work is the longest in 28 days (first since 30 Nov). Workout logged so no movement prompts. Line 1 subtopic 睡眠 differs from last two runs (恢復, 活動).",
+   "line1_subtopic": "睡眠"
+  },
+  "searches": [
+   {
+    "area": 2,
+    "query": "Fed RBA rate decision news December 17 2026",
+    "top_results": [
+     "RBA holds at 4.85% (8 Dec 2026)",
+     "Westpac cliff notes (11 Dec 2026)"
+    ],
+    "used": null,
+    "rejected_because": "RBA hold older than 7 days; no new Fed decision"
+   },
+   {
+    "area": 2,
+    "query": "oil price war escalation markets news December 16 2026 + fetch oilprice Brent below 90",
+    "top_results": [
+     "Brent breaks below 90 as 2027 demand outlook darkens (8 Dec 2026)",
+     "Oil trades near August low as glut outweighs Hormuz (Dec 2026)"
+    ],
+    "used": null,
+    "rejected_because": "older than 7 days or routine price moves; de-escalation already shown"
+   },
+   {
+    "area": 1,
+    "query": "new AI model released December 2026 OpenAI Gemini Qwen DeepSeek Claude",
+    "top_results": [
+     "qcode.cc model news as of 9 Dec 2026 (third-party)",
+     "llmgateway release timeline 2026"
+    ],
+    "used": null,
+    "rejected_because": "no verified major release within 7 days at a primary source"
+   },
+   {
+    "area": 1,
+    "query": "Claude skills Claude Code tips new feature December 2026 + fetch claude.com/changelog/claude-code-skill-doctor",
+    "top_results": [
+     "Claude Code skill doctor (4 Sep 2026)"
+    ],
+    "used": null,
+    "rejected_because": "published September, older than 7 days"
+   },
+   {
+    "area": 5,
+    "query": "isometric CRPG news this week December 2026 patch release Rogue Trader Pillars Wasteland Shadowrun + fetch turnbasedlovers 12 Dec, PC Gamer Dec releases",
+    "top_results": [
+     "Rogue Trader - Processional of the Damned DLC (8 Dec 2026)",
+     "Wartales Knights of Fardensa (9 Dec 2026)"
+    ],
+    "used": null,
+    "rejected_because": "Rogue Trader DLC released 9 days ago (outside 7-day window); Wartales not an isometric story CRPG"
+   },
+   {
+    "area": 5,
+    "query": "Nexus Mods CRPG mod December 2026 Baldur's Gate 3 Pathfinder (site check: Nexus Mods)",
+    "top_results": [
+     "BG3 mod pages (undated)",
+     "TechRadar best BG3 mods (evergreen)"
+    ],
+    "used": null,
+    "rejected_because": "no dated new mod or editor news"
+   },
+   {
+    "area": 11,
+    "query": "new study December 2026 exercise sleep heart longevity trial meta-analysis",
+    "top_results": [
+     "Small changes in sleep diet exercise (Jan 2026)"
+    ],
+    "used": null,
+    "rejected_because": "older than 7 days"
+   },
+   {
+    "area": 11,
+    "query": "study published this week JAMA OR BMJ OR Lancet OR Nature Medicine December 2026 sleep OR exercise OR diet (extended) + fetch ScienceAlert",
+    "top_results": [
+     "Sleep and activity patterns linked to nearly double dementia risk (ScienceAlert 11 Dec 2026, JAMA Netw Open cohort n=3973)",
+     "Exercise timing meta-analysis (Int J Obesity, fetch failed)"
+    ],
+    "used": "Sleep and activity patterns linked to nearly double dementia risk",
+    "rejected_because": null
+   }
+  ],
+  "thoughts": {
+   "fresh_written": [
+    "風大到連海鷗都在原地踏步"
+   ],
+   "library_used": [
+    "最好的運動是你真會去做的",
+    "開會一小時結論是下次再約"
+   ],
+   "live_source_tried": null
+  },
+  "weather": "gusts near 80 km/h and UV 9 this afternoon; gust line shown about 3 h ago and unchanged, so only UV used via sunscreen line; no warnings for the area, no fire ban in district, thunderstorm asthma rating not readable (map only), no rain",
+  "calendar": "no events today",
+  "citations": "no new alert emails",
+  "corner": {
+   "level": 2,
+   "reason": "just finished lunch at home, windy sunny afternoon with the kids; tips not used in last 3 h"
+  },
+  "scores": [
+   {
+    "line": "做夢睡眠多一小時腦子充飽",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "line": "紫外線九級推車前擦好防曬",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "line": "黃瓜加蒸菜兩天蔬菜沒斷檔",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "line": "作息亂又少動失智險近翻倍",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "line": "力量五分鐘是近一個月最多",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "line": "風大到連海鷗都在原地踏步",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "line": "最好的運動是你真會去做的",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "line": "開會一小時結論是下次再約",
+    "score": 4,
+    "replaced": false
+   }
+  ],
+  "checks": {
+   "grid_12char_cjk": true,
+   "corner_4char": true,
+   "shower_thought_present": true,
+   "no_repeat_24h": true,
+   "no_news_repeat_7d": true,
+   "line1_subtopic_differs": true,
+   "corner_tip_3h": true,
+   "required_searches": true,
+   "privacy_scan": true,
+   "simplified_converted": true,
+   "read_all_health_files": true,
+   "health_recomputed": true,
+   "lines_new_concrete_clear": true,
+   "corner_fits_now": true
+  }
+ },
+ {
   "time": "2026-12-17T01:26:55Z",
   "day_type": "daycare",
   "health": {
