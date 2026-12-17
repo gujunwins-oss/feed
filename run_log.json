@@ -1,5 +1,203 @@
 [
  {
+  "time": "2026-12-17T07:27:35Z",
+  "day_type": "daycare (holiday; movement treated as home-type)",
+  "health": {
+   "facets": {
+    "ctl_last6": [
+     7.27,
+     7.1,
+     6.93,
+     6.77,
+     6.61,
+     6.57
+    ],
+    "ctl_42d_peak": 8.6,
+    "atl_last2": [
+     3.18,
+     3.55
+    ],
+    "hrv_latest": 28,
+    "hrv_28d_mean": 25.6,
+    "sleeping_hr_latest": 59,
+    "readiness_last4": [
+     86,
+     86,
+     88,
+     89
+    ],
+    "sleep_last2_h": [
+     7.54,
+     8.93
+    ],
+    "steps_28d_mean": 8269,
+    "new_activities_since_last_run": 0,
+    "workout_logged_today": true,
+    "sleep_latency_recent_min": "about 40-50"
+   },
+   "finding": "Evening verdict. New: fitness decline (five straight days) nearly halted today after the morning sets (daily drop about a quarter of previous days). Line 1 subtopic 趨勢 differs from last two (飲食, 睡眠). Sleep angle new: recent nights take 40-50 min to fall asleep after lying down, so to be asleep by 21:00 he should lie down around 20:15. Self-care: shower overdue; tied to kids' bath time. No movement prompt (workout logged). Food: no dinner logged yet; hunger already addressed last run.",
+   "line1_subtopic": "趨勢"
+  },
+  "weather": "tonight min about 15 (feels 12), gusts easing from 71 to under 47 by 21:00, no rain; BOM only marine wind warning; CFA feed blocked by challenge page (skipped); thunderstorm asthma not checked this run",
+  "calendar": "no events in next 30 h",
+  "citations": "no scholar alert emails in last day",
+  "searches": [
+   {
+    "area": 2,
+    "query": "RBA Fed oil Iran markets news December 17 2026",
+    "top_results": [
+     "RBA holds at 4.85% (TMGM, 8 Dec 2026)",
+     "Morningstar market minute (undated)",
+     "older Iran-war RBA items"
+    ],
+    "used": null,
+    "rejected_because": "older than 7 days or routine; no new top-tier event"
+   },
+   {
+    "area": 2,
+    "query": "Australia superannuation property investor tax policy announcement December 2026",
+    "top_results": [
+     "Property Council: federal tax changes pass parliament (undated)",
+     "Budget 2026-27 CGT and negative gearing analyses (May 2026)"
+    ],
+    "used": null,
+    "rejected_because": "older than 7 days; no new policy this week"
+   },
+   {
+    "area": 1,
+    "query": "Anthropic Claude new feature announced this week December 2026",
+    "top_results": [
+     "claude.com changelog (undated entries)",
+     "Opus 4.6 coverage (Feb 2026)"
+    ],
+    "used": null,
+    "rejected_because": "nothing dated within 7 days not already shown"
+   },
+   {
+    "area": 1,
+    "query": "new AI model release Gemini OpenAI DeepSeek Qwen December 17 2026 + fetch thursdai.news/releases/2026-12",
+    "top_results": [
+     "Claude Explore (9 Dec 2026)",
+     "Nano Banana 3 (8 Dec 2026)",
+     "Qwen4-35B-A3B (4 Dec 2026)"
+    ],
+    "used": null,
+    "rejected_because": "older than 7 days; page has nothing after 10 Dec"
+   },
+   {
+    "area": 5,
+    "query": "isometric CRPG news December 2026 Pillars Pathfinder Owlcat Underrail patch + fetch turnbasedlovers 12 Dec list, pcgamer December dates",
+    "top_results": [
+     "Rogue Trader Processional of the Damned DLC (8 Dec 2026)",
+     "Owlcat Isometric Sale (store promotion)",
+     "Underrail final patch (undated)"
+    ],
+    "used": null,
+    "rejected_because": "DLC 9 days old (outside 7 days); sale is a promotion; others undated"
+   },
+   {
+    "area": 5,
+    "query": "RPGWatch December 2026 news (site check: RPGWatch)",
+    "top_results": [
+     "RPGamer round-up 6-13 Dec",
+     "RPGFan coming this week 13-19 Dec"
+    ],
+    "used": null,
+    "rejected_because": "no isometric CRPG item within 7 days"
+   },
+   {
+    "area": 11,
+    "query": "large study meta-analysis sleep exercise longevity published December 2026",
+    "top_results": [
+     "Small changes in sleep, diet, activity linked to longer life (Jan 2026)"
+    ],
+    "used": null,
+    "rejected_because": "older than 7 days"
+   },
+   {
+    "area": 11,
+    "query": "randomized trial OR meta-analysis sleep exercise heart study December 2026 BMJ Lancet JAMA (extended) + fetch pubmed 42632303",
+    "top_results": [
+     "Morning vs evening exercise on sleep meta-analysis (PubMed, date unread)",
+     "Frontiers exercise therapies and sleep (2026)"
+    ],
+    "used": null,
+    "rejected_because": "PubMed page unreachable, date unverifiable; others older"
+   }
+  ],
+  "thoughts": {
+   "fresh_written": [
+    "颳了一天的風傍晚累了也歇"
+   ],
+   "library_used": [
+    "手機電量剩一成時特別專心",
+    "剛煮好的米飯香氣飄滿了屋"
+   ],
+   "live_source_tried": "lemmy.world showerthoughts TopDay (2 posts), TopWeek, TopMonth; used dust-pan line (lemmy.ca/post/74835724); youshouldknow TopDay empty"
+  },
+  "corner": {
+   "level": 2,
+   "reason": "dinner time with the kids, wind easing, evening light; tips not used within 3 h"
+  },
+  "scores": [
+   {
+    "line": "體能跌了五天今天基本穩住",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "line": "今夜最低十五度娃穿長袖睡",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "line": "想九點睡著八點一刻就躺下",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "line": "給娃洗澡時自己順手沖一下",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "line": "最後一道灰永遠掃不進簸箕",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "line": "颳了一天的風傍晚累了也歇",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "line": "手機電量剩一成時特別專心",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "line": "剛煮好的米飯香氣飄滿了屋",
+    "score": 4,
+    "replaced": false
+   }
+  ],
+  "checks": {
+   "read_every_health_file": true,
+   "health_computed_fresh": true,
+   "required_searches_logged": true,
+   "shower_thought_present": true,
+   "grid_12_chars_cjk": true,
+   "corner_4_chars": true,
+   "no_repeat_24h": true,
+   "no_news_repeat_7d": true,
+   "line1_subtopic_differs": true,
+   "opencc_traditional": true,
+   "privacy_scan": true,
+   "all_lines_new_clear": true,
+   "corner_fits_now": true
+  }
+ },
+ {
   "time": "2026-12-17T06:31:28Z",
   "day_type": "daycare (holiday; movement treated as home-type)",
   "health": {

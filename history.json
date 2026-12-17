@@ -1,90 +1,6 @@
 [
  {
   "area": 19,
-  "subtopic": "壓力",
-  "title": "下午繃緊時深呼三口",
-  "url": "",
-  "shown": "2026-12-15T02:26:20Z"
- },
- {
-  "area": 21,
-  "subtopic": "照顧",
-  "title": "帶娃出門前先擦防曬",
-  "url": "",
-  "shown": "2026-12-15T02:26:20Z"
- },
- {
-  "area": 19,
-  "subtopic": "強度",
-  "title": "陪娃追跑十分鐘就算",
-  "url": "",
-  "shown": "2026-12-15T02:26:20Z"
- },
- {
-  "area": 2,
-  "subtopic": "大事",
-  "title": "伊朗降溫油價探新低",
-  "url": "https://www.xtb.com/int/market-analysis/news-and-research/daily-summary-tech-leads-wall-street-rebound-as-oil-and-gas-plunge",
-  "shown": "2026-12-15T02:26:20Z"
- },
- {
-  "area": 5,
-  "subtopic": "遊戲",
-  "title": "神界新作水面能導電",
-  "url": "https://turnbasedlovers.com/news/divinity-brings-back-elemental-combat-and-lets-early-choices-reshape-rivellon/",
-  "shown": "2026-12-15T02:26:20Z"
- },
- {
-  "area": 1,
-  "subtopic": "AI",
-  "title": "克勞德聊天能挪專案",
-  "url": "https://claude.com/changelog",
-  "shown": "2026-12-15T02:26:20Z"
- },
- {
-  "area": 1,
-  "subtopic": "AI",
-  "title": "深度求索新版跑長活",
-  "url": "https://beevr.ai/blog/ai-model-releases-december-2026",
-  "shown": "2026-12-15T02:26:20Z"
- },
- {
-  "area": 11,
-  "subtopic": "健康研究",
-  "title": "初步白天多曬睡更深",
-  "url": "https://www.sciencedaily.com/releases/2026/12/261211205623.htm",
-  "shown": "2026-12-15T02:26:20Z"
- },
- {
-  "area": 20,
-  "subtopic": "showerthoughts",
-  "title": "活成新我也丟了舊我",
-  "url": "https://lemmy.ca/post/75131081",
-  "shown": "2026-12-15T02:26:20Z"
- },
- {
-  "area": 21,
-  "subtopic": "提示",
-  "title": "午飯吃點熱乎的",
-  "url": "",
-  "shown": "2026-12-15T02:26:20Z"
- },
- {
-  "area": 21,
-  "subtopic": "提示",
-  "title": "抱娃深蹲做三組",
-  "url": "",
-  "shown": "2026-12-15T02:26:20Z"
- },
- {
-  "area": 21,
-  "subtopic": "提示",
-  "title": "今晚早點放手機",
-  "url": "",
-  "shown": "2026-12-15T02:26:20Z"
- },
- {
-  "area": 19,
   "subtopic": "恢復",
   "title": "恢復剛夠今天別硬撐",
   "url": "",
@@ -3498,5 +3414,89 @@
   "title": "看樹聽風",
   "url": "",
   "shown": "2026-12-17T06:31:28Z"
+ },
+ {
+  "area": 19,
+  "subtopic": "趨勢",
+  "title": "體能跌了五天今天基本穩住",
+  "url": "",
+  "shown": "2026-12-17T07:27:35Z"
+ },
+ {
+  "area": 22,
+  "subtopic": "晚報",
+  "title": "今夜最低十五度娃穿長袖睡",
+  "url": "",
+  "shown": "2026-12-17T07:27:35Z"
+ },
+ {
+  "area": 19,
+  "subtopic": "睡眠",
+  "title": "想九點睡著八點一刻就躺下",
+  "url": "",
+  "shown": "2026-12-17T07:27:35Z"
+ },
+ {
+  "area": 21,
+  "subtopic": "照顧",
+  "title": "給娃洗澡時自己順手沖一下",
+  "url": "",
+  "shown": "2026-12-17T07:27:35Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "lemmy-showerthoughts",
+  "title": "最後一道灰永遠掃不進簸箕",
+  "url": "https://lemmy.ca/post/74835724",
+  "shown": "2026-12-17T07:27:35Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-d",
+  "title": "颳了一天的風傍晚累了也歇",
+  "url": "",
+  "shown": "2026-12-17T07:27:35Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-d",
+  "title": "手機電量剩一成時特別專心",
+  "url": "",
+  "shown": "2026-12-17T07:27:35Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-c",
+  "title": "剛煮好的米飯香氣飄滿了屋",
+  "url": "",
+  "shown": "2026-12-17T07:27:35Z"
+ },
+ {
+  "area": 25,
+  "subtopic": "此刻",
+  "title": "細嚼放慢",
+  "url": "",
+  "shown": "2026-12-17T07:27:35Z"
+ },
+ {
+  "area": 25,
+  "subtopic": "此刻",
+  "title": "蹲下牽手",
+  "url": "",
+  "shown": "2026-12-17T07:27:35Z"
+ },
+ {
+  "area": 25,
+  "subtopic": "此刻",
+  "title": "看影鬆顎",
+  "url": "",
+  "shown": "2026-12-17T07:27:35Z"
+ },
+ {
+  "area": 25,
+  "subtopic": "此刻",
+  "title": "親娃吹風",
+  "url": "",
+  "shown": "2026-12-17T07:27:35Z"
  }
 ]
