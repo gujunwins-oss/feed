@@ -1,42 +1,98 @@
 {
- "updated": "2026-12-17T21:27:28Z",
+ "updated": "2026-12-17T22:33:08Z",
  "day_type": "daycare weekday (holiday; kids home; movement treated as home-type)",
  "health_status": "ok",
  "items": [
   {
-   "title": "身體一月最鬆",
+   "title": "體能掉兩成多",
    "area": 19,
-   "category": "壓力",
+   "category": "趨勢",
    "source": "intervals.icu",
    "url": "",
-   "why": "昨夜身體緊繃度五點四，四週最低（平均約八），心率變異二十八連穩"
+   "why": "體能分數兩週前高點約八點六，今天約六點四，假期以來一路緩跌"
   },
   {
-   "title": "弓步蹲加臀橋",
+   "title": "天天動才止跌",
    "area": 19,
    "category": "活動",
    "source": "intervals.icu",
    "url": "",
-   "why": "恢復到位，接著昨天的後院小練，換成不傷手腕的下肢動作"
+   "why": "昨天後院一輪的訓練量約等於維持現有體能每天所需，隔天不動就再往下掉"
   },
   {
-   "title": "覺淺但底子穩",
+   "title": "做夢睡眠少了",
    "area": 19,
    "category": "睡眠",
    "source": "intervals.icu",
    "url": "",
-   "why": "昨晚睡約七小時十五分、深睡二十二分偏少，但睡眠心率五十九、心率變異二十八穩"
+   "why": "昨夜做夢睡眠約七十六分鐘，前一週平均約一百一十分鐘"
   },
   {
-   "title": "今晚九點熄燈",
+   "title": "午後瞇十分鐘",
    "area": 19,
    "category": "睡眠",
    "source": "intervals.icu",
    "url": "",
-   "why": "淺睡一晚靠早睡補，目標九點前睡著"
+   "why": "睡眠偏淺時白天短暫閉眼補一點，不影響晚上九點前入睡"
   },
   {
-   "title": "放假天天週五",
+   "title": "抱桂深蹲十下",
+   "area": 19,
+   "category": "活動",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "孩子在家的假期，邊帶娃邊做的不傷手腕下肢動作"
+  },
+  {
+   "title": "南風吹來海味",
+   "area": 20,
+   "category": "隨想-c",
+   "source": "今日",
+   "url": "",
+   "why": "今天南風陣風四十多"
+  },
+  {
+   "title": "陰天最適合走",
+   "area": 20,
+   "category": "隨想-b",
+   "source": "今日",
+   "url": "",
+   "why": "今天全天多雲，紫外線不高"
+  },
+  {
+   "title": "雲天倒映水中",
+   "area": 25,
+   "category": "成語解釋",
+   "source": "庫",
+   "url": "",
+   "why": "天光雲影"
+  },
+  {
+   "title": "酪梨樹下乘涼",
+   "area": 20,
+   "category": "隨想-c",
+   "source": "今日",
+   "url": "",
+   "why": "後院樹蔭"
+  },
+  {
+   "title": "林林一笑全值",
+   "area": 20,
+   "category": "隨想-c",
+   "source": "今日",
+   "url": "",
+   "why": "今日"
+  },
+  {
+   "title": "身體比腦誠實",
+   "area": 20,
+   "category": "隨想-g",
+   "source": "庫",
+   "url": "",
+   "why": "庫"
+  },
+  {
+   "title": "急件從來不急",
    "area": 20,
    "category": "隨想-d",
    "source": "今日",
@@ -44,71 +100,15 @@
    "why": "今日"
   },
   {
-   "title": "煎蛋邊緣焦脆",
+   "title": "拖鞋踩草微涼",
    "area": 20,
    "category": "隨想-c",
-   "source": "庫",
+   "source": "今日",
    "url": "",
-   "why": "庫"
+   "why": "今日"
   },
   {
-   "title": "樹葉風裡翻面",
-   "area": 20,
-   "category": "隨想-c",
-   "source": "庫",
-   "url": "",
-   "why": "庫"
-  },
-  {
-   "title": "萬物各得其所",
-   "area": 25,
-   "category": "成語解釋",
-   "source": "chengyu.txt",
-   "url": "",
-   "why": "角落成語鳶飛魚躍的解釋"
-  },
-  {
-   "title": "堵車你也是堵",
-   "area": 20,
-   "category": "隨想-b",
-   "source": "庫",
-   "url": "",
-   "why": "庫"
-  },
-  {
-   "title": "道歉越早越省",
-   "area": 20,
-   "category": "隨想-e",
-   "source": "庫",
-   "url": "",
-   "why": "庫"
-  },
-  {
-   "title": "雲影在坡上走",
-   "area": 20,
-   "category": "隨想-c",
-   "source": "庫",
-   "url": "",
-   "why": "庫"
-  },
-  {
-   "title": "熱湯一口暖胃",
-   "area": 20,
-   "category": "隨想-c",
-   "source": "庫",
-   "url": "",
-   "why": "庫"
-  },
-  {
-   "title": "舊衣摸出零錢",
-   "area": 20,
-   "category": "隨想-c",
-   "source": "庫",
-   "url": "",
-   "why": "庫"
-  },
-  {
-   "title": "紀要沒人會看",
+   "title": "電梯每層都停",
    "area": 20,
    "category": "隨想-d",
    "source": "庫",
@@ -116,7 +116,15 @@
    "why": "庫"
   },
   {
-   "title": "手空了才能接",
+   "title": "冷氣不如海風",
+   "area": 20,
+   "category": "隨想-b",
+   "source": "今日",
+   "url": "",
+   "why": "今日"
+  },
+  {
+   "title": "放下才走得遠",
    "area": 20,
    "category": "隨想-g",
    "source": "庫",
@@ -124,47 +132,71 @@
    "why": "庫"
   },
   {
-   "title": "小手抓住手指",
-   "area": 20,
-   "category": "隨想-c",
-   "source": "庫",
-   "url": "",
-   "why": "庫"
-  },
-  {
-   "title": "睡前擦點面霜",
+   "title": "昨晚牙線到位",
    "area": 21,
    "category": "照顧",
-   "source": "自我照顧",
+   "source": "self-care",
    "url": "",
-   "why": "記錄裡一直沒有晚上保濕"
+   "why": "睡前刷牙牙線都做了，保持"
   },
   {
-   "title": "萬物各得其所",
+   "title": "剛出爐麵包香",
+   "area": 20,
+   "category": "隨想-c",
+   "source": "庫",
+   "url": "",
+   "why": "庫"
+  },
+  {
+   "title": "密碼總差一位",
+   "area": 20,
+   "category": "隨想-d",
+   "source": "庫",
+   "url": "",
+   "why": "庫"
+  },
+  {
+   "title": "包子咬到肉餡",
+   "area": 20,
+   "category": "隨想-c",
+   "source": "庫",
+   "url": "",
+   "why": "庫"
+  },
+  {
+   "title": "天黑前那抹藍",
+   "area": 20,
+   "category": "隨想-c",
+   "source": "庫",
+   "url": "",
+   "why": "庫"
+  },
+  {
+   "title": "耳機線自打結",
+   "area": 20,
+   "category": "隨想-d",
+   "source": "庫",
+   "url": "",
+   "why": "庫"
+  },
+  {
+   "title": "外婆菜最好吃",
+   "area": 20,
+   "category": "隨想-c",
+   "source": "庫",
+   "url": "",
+   "why": "庫"
+  },
+  {
+   "title": "雲天倒映水中",
    "area": 25,
    "category": "成語解釋",
-   "source": "chengyu.txt",
-   "url": "",
-   "why": "角落成語鳶飛魚躍的解釋"
-  },
-  {
-   "title": "等水開蹲十下",
-   "area": 20,
-   "category": "隨想-h",
    "source": "庫",
    "url": "",
-   "why": "庫"
+   "why": "天光雲影"
   },
   {
-   "title": "推車上坡練腿",
-   "area": 20,
-   "category": "隨想-b",
-   "source": "庫",
-   "url": "",
-   "why": "庫"
-  },
-  {
-   "title": "比較偷走快樂",
+   "title": "不回也是回覆",
    "area": 20,
    "category": "隨想-g",
    "source": "庫",
@@ -172,15 +204,23 @@
    "why": "庫"
   },
   {
-   "title": "走錯才認得路",
+   "title": "獨自吃飯也香",
    "area": 20,
-   "category": "隨想-b",
+   "category": "隨想-c",
    "source": "庫",
    "url": "",
    "why": "庫"
   },
   {
-   "title": "已讀不回最靜",
+   "title": "娃睡著的鼻息",
+   "area": 20,
+   "category": "隨想-c",
+   "source": "庫",
+   "url": "",
+   "why": "庫"
+  },
+  {
+   "title": "襪穿反沒人知",
    "area": 20,
    "category": "隨想-d",
    "source": "庫",
@@ -188,7 +228,7 @@
    "why": "庫"
   },
   {
-   "title": "收件箱清零了",
+   "title": "鞋踩碎石沙沙",
    "area": 20,
    "category": "隨想-c",
    "source": "庫",
@@ -196,39 +236,7 @@
    "why": "庫"
   },
   {
-   "title": "雨聲勝白噪音",
-   "area": 20,
-   "category": "隨想-c",
-   "source": "庫",
-   "url": "",
-   "why": "庫"
-  },
-  {
-   "title": "晨光照在被上",
-   "area": 20,
-   "category": "隨想-c",
-   "source": "庫",
-   "url": "",
-   "why": "庫"
-  },
-  {
-   "title": "大哈欠真舒服",
-   "area": 20,
-   "category": "隨想-c",
-   "source": "庫",
-   "url": "",
-   "why": "庫"
-  },
-  {
-   "title": "外賣提前送到",
-   "area": 20,
-   "category": "隨想-c",
-   "source": "庫",
-   "url": "",
-   "why": "庫"
-  },
-  {
-   "title": "遙控器又失蹤",
+   "title": "群聊永遠在吵",
    "area": 20,
    "category": "隨想-d",
    "source": "庫",
@@ -236,29 +244,21 @@
    "why": "庫"
   },
   {
-   "title": "娃挑食像大人",
-   "area": 20,
-   "category": "隨想-d",
-   "source": "庫",
-   "url": "",
-   "why": "庫"
-  },
-  {
-   "title": "當爹才懂老爸",
-   "area": 20,
-   "category": "隨想-b",
-   "source": "庫",
-   "url": "",
-   "why": "庫"
-  },
-  {
-   "title": "平凡也是運氣",
+   "title": "抱一下勝千言",
    "area": 20,
    "category": "隨想-g",
+   "source": "庫",
+   "url": "",
+   "why": "庫"
+  },
+  {
+   "title": "收到手寫的信",
+   "area": 20,
+   "category": "隨想-c",
    "source": "庫",
    "url": "",
    "why": "庫"
   }
  ],
- "text": "身體一月最鬆弓步蹲加臀橋\n覺淺但底子穩今晚九點熄燈\n放假天天週五煎蛋邊緣焦脆\n樹葉風裡翻面萬物各得其所\n睡前擦點面霜萬物各得其所\n等水開蹲十下推車上坡練腿\n比較偷走快樂走錯才認得路\n已讀不回最靜收件箱清零了\n堵車你也是堵道歉越早越省\n雲影在坡上走熱湯一口暖胃\n舊衣摸出零錢紀要沒人會看\n手空了才能接小手抓住手指\n雨聲勝白噪音晨光照在被上\n大哈欠真舒服外賣提前送到\n遙控器又失蹤娃挑食像大人\n當爹才懂老爸平凡也是運氣"
+ "text": "體能掉兩成多天天動才止跌\n做夢睡眠少了午後瞇十分鐘\n抱桂深蹲十下南風吹來海味\n陰天最適合走雲天倒映水中\n昨晚牙線到位剛出爐麵包香\n密碼總差一位包子咬到肉餡\n天黑前那抹藍耳機線自打結\n外婆菜最好吃雲天倒映水中\n酪梨樹下乘涼林林一笑全值\n身體比腦誠實急件從來不急\n拖鞋踩草微涼電梯每層都停\n冷氣不如海風放下才走得遠\n不回也是回覆獨自吃飯也香\n娃睡著的鼻息襪穿反沒人知\n鞋踩碎石沙沙群聊永遠在吵\n抱一下勝千言收到手寫的信"
 }

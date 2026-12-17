@@ -1,5 +1,356 @@
 [
  {
+  "time": "2026-12-17T22:33:08Z",
+  "day_type": "daycare weekday (holiday; kids home; movement treated as home-type)",
+  "health": {
+   "facets": {
+    "sleep_last_h": 7.24,
+    "rem_last_min": 76,
+    "rem_7d_mean_min": 110,
+    "deep_last_min": 22,
+    "hrv_last3": [
+     27,
+     28,
+     28
+    ],
+    "hrv_28d_mean": 25.5,
+    "resting_hr_7d": 65.3,
+    "sleeping_hr_7d": 60.7,
+    "sleeping_hr_28d": 62.6,
+    "stress_index_last": 5.42,
+    "strain_score_private": -0.8,
+    "readiness_7d": 83.6,
+    "steps_7d_mean": 5947,
+    "steps_28d_mean": 7844,
+    "ctl": 6.42,
+    "ctl_42d_peak": 8.6,
+    "ctl_change_from_peak_pct": -25,
+    "load_yesterday": 6,
+    "min_ge120_yesterday": 9.2,
+    "min_ge120_12dec_walk": 15.4,
+    "workout_logged_today": false
+   },
+   "finding": "Late-morning facet (recovery and movement). Item 1 subtopic 趨勢 (last two item 1: 壓力, 恢復). Fitness score has slid about 25 percent from its 42-day peak and fell again today despite yesterday's backyard session, whose load roughly equals the daily load needed to hold it, so the move is a little movement every day (child-friendly squats while holding the toddler). Body-and-mind: REM last night about 76 min vs about 110 min 7-day mean (new vs deep-sleep and stress findings already shown) -> short afternoon eyes-closed rest. Stress, recovery, steps-down, deep-sleep findings shown in the last 3 runs, not restated. Holiday with kids home: no inactivity nagging.",
+   "line1_subtopic": "趨勢"
+  },
+  "weather": "Open-Meteo daily limit hit; AccuWeather hourly: max about 19, cloudy, S gusts 41-46, rain 0 percent, UV max 3.5; BOM only marine wind warning summary; CFA Central no total fire ban (moderate); no trigger, no weather item. Next week shows a 39 degree day on Tuesday 22 Dec (watch from that day).",
+  "calendar": "no events in the next 40 h; no item",
+  "citations": "no scholar alert emails in the last 2 days",
+  "searches": [
+   {
+    "area": 2,
+    "query": "Bank of Japan rate decision December 18 2026",
+    "top_results": [
+     "BoJ rate decision calendar entry 18 Dec 2026 (forexfundamentals)",
+     "Bank of Japan Rate Decision December 2026 (financecalendar)"
+    ],
+    "used": null,
+    "rejected_because": "decision not yet announced at run time (due in Tokyo afternoon)"
+   },
+   {
+    "area": 2,
+    "query": "oil prices Iran stock market news December 18 2026",
+    "top_results": [
+     "Brent falls 2% to 88.4 as Iran war risk premium eases (HDFC Sky, 11 Dec 2026)",
+     "Oil prices fall as fears of wider war ease (Hurriyet, 13 Dec 2026)",
+     "Oil rangebound as US crushes Iran lifeline (Ship & Bunker)"
+    ],
+    "used": null,
+    "rejected_because": "oil-down development already shown; nothing new within 24 h"
+   },
+   {
+    "area": 1,
+    "query": "Anthropic Claude announcement December 2026",
+    "top_results": [
+     "Anthropic news index (undated)",
+     "Claude Opus 5.5 unveiled (BNN Bloomberg, 22 Sep 2026)"
+    ],
+    "used": null,
+    "rejected_because": "older than 7 days"
+   },
+   {
+    "area": 1,
+    "query": "new AI model release this week Gemini OpenAI DeepSeek Qwen December 2026 (+ fetched thursdai.news/releases/2026-12)",
+    "top_results": [
+     "Black Forest Labs acquires mimic robotics (10 Dec 2026)",
+     "Claude Explore gallery (9 Dec 2026)",
+     "Qwen4-35B-A3B open weights (4 Dec 2026)"
+    ],
+    "used": null,
+    "rejected_because": "no model release from the watched labs dated 11-18 Dec; acquisition is business news; others older than 7 days"
+   },
+   {
+    "area": 5,
+    "query": "isometric CRPG news December 2026 patch release (+ site check PC Gamer December 2026 calendar, Turn Based Lovers December list)",
+    "top_results": [
+     "Rogue Trader: Processional of the Damned expansion (8 Dec 2026)",
+     "Legends of the Round Table free DLC (10 Dec 2026)",
+     "Caves of Qud: Diaspora (9 Dec 2026)"
+    ],
+    "used": null,
+    "rejected_because": "Rogue Trader expansion 10 days old (outside 7-day window); others roguelike or not story CRPG"
+   },
+   {
+    "area": 11,
+    "query": "sleep exercise study meta-analysis December 2026 (+ fetched Sleep Medicine Reviews PDF)",
+    "top_results": [
+     "Morning vs evening exercise on sleep: systematic review and meta-analysis, Sleep Med Rev 2026 (online 20 Aug 2026)"
+    ],
+    "used": null,
+    "rejected_because": "published Aug 2026, older than 7 days"
+   },
+   {
+    "area": 18,
+    "query": "professor business school Level E Australia job December 2026 (+ THE UniJobs Australia listing fetch)",
+    "top_results": [
+     "Deakin Discipline Group Chair and Professor in Management (careers.deakin.edu.au, date unknown)",
+     "Western Sydney Professor in AI, Digital Technologies and Analytics (date unknown)"
+    ],
+    "used": null,
+    "rejected_because": "THE UniJobs fetch blocked; posting dates unverifiable within 7 days"
+   }
+  ],
+  "thoughts": {
+   "fresh_written": [
+    "南風吹來海味",
+    "陰天最適合走",
+    "酪梨樹下乘涼",
+    "林林一笑全值",
+    "急件從來不急",
+    "拖鞋踩草微涼",
+    "冷氣不如海風"
+   ],
+   "library_used": [
+    "體能掉兩成多",
+    "天天動才止跌",
+    "做夢睡眠少了",
+    "午後瞇十分鐘",
+    "抱桂深蹲十下",
+    "身體比腦誠實",
+    "電梯每層都停",
+    "放下才走得遠",
+    "昨晚牙線到位",
+    "剛出爐麵包香",
+    "密碼總差一位",
+    "包子咬到肉餡",
+    "天黑前那抹藍",
+    "耳機線自打結",
+    "外婆菜最好吃",
+    "不回也是回覆",
+    "獨自吃飯也香",
+    "娃睡著的鼻息",
+    "襪穿反沒人知",
+    "鞋踩碎石沙沙",
+    "群聊永遠在吵",
+    "抱一下勝千言",
+    "收到手寫的信"
+   ],
+   "live_source_tried": "none this run (library ample; time)"
+  },
+  "corner": {
+   "lines": [
+    "聞海看葉",
+    "逗林抱桂",
+    "踮腳轉肩",
+    "仰望吐氣",
+    "一朝風月",
+    "天光雲影"
+   ],
+   "kinds": [
+    "moment",
+    "moment",
+    "moment",
+    "tips2",
+    "zen4",
+    "chengyu"
+   ],
+   "urgent": false,
+   "reason": "no event, rain or danger within 75 min; quota: moment x3 (sea breeze, kids home, backyard), tips2, zen4, chengyu 天光雲影 (cloudy sky) explained on both pages"
+  },
+  "scores": [
+   {
+    "item": "體能掉兩成多",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "天天動才止跌",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "做夢睡眠少了",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "午後瞇十分鐘",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "抱桂深蹲十下",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "南風吹來海味",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "陰天最適合走",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "雲天倒映水中",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "酪梨樹下乘涼",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "林林一笑全值",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "身體比腦誠實",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "急件從來不急",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "拖鞋踩草微涼",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "電梯每層都停",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "冷氣不如海風",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "放下才走得遠",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "昨晚牙線到位",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "剛出爐麵包香",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "密碼總差一位",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "包子咬到肉餡",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "天黑前那抹藍",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "耳機線自打結",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "外婆菜最好吃",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "雲天倒映水中",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "不回也是回覆",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "獨自吃飯也香",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "娃睡著的鼻息",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "襪穿反沒人知",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "鞋踩碎石沙沙",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "群聊永遠在吵",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "抱一下勝千言",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "收到手寫的信",
+    "score": 4,
+    "replaced": false
+   }
+  ],
+  "checks": {
+   "grid_8_lines_each": true,
+   "grid_12_cjk": true,
+   "corner_6x4": true,
+   "corner_quota": true,
+   "idiom_expl_both_pages": true,
+   "thoughts_pageA>=4": true,
+   "thoughts_pageB>=4": true,
+   "no_cross_page_repeat": true,
+   "no_repeat_24h": true,
+   "thoughts_no_repeat_14d": true,
+   "no_simplified": true,
+   "item1_subtopic_differs": true,
+   "privacy_scan": true,
+   "read_every_health_file": true,
+   "computed_health_check": true,
+   "required_searches_logged": true,
+   "news_none_qualified": true,
+   "privacy_public_files": true
+  }
+ },
+ {
   "time": "2026-12-17T21:27:28Z",
   "day_type": "daycare weekday (holiday; kids home; movement treated as home-type)",
   "health": {
