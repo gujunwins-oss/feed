@@ -1,256 +1,264 @@
 {
- "updated": "2026-12-17T10:30:22Z",
+ "updated": "2026-12-17T20:33:06Z",
  "day_type": "daycare weekday (holiday; movement treated as home-type)",
  "health_status": "ok",
  "items": [
   {
-   "title": "放下手機睡吧",
-   "area": 21,
-   "category": "睡前",
-   "source": "今日",
-   "url": "",
-   "why": "睡前放下手機的提醒"
-  },
-  {
-   "title": "這週覺睡足了",
+   "title": "恢復好可加練",
    "area": 19,
-   "category": "睡眠",
+   "category": "恢復",
    "source": "intervals.icu",
    "url": "",
-   "why": "近七晚平均睡約八小時，高於近四週平均約七小時十分"
+   "why": "心率變異近三晚二十五到二十八、準備度八十九，恢復到位"
   },
   {
-   "title": "明天後院再練",
+   "title": "後院跳繩三組",
    "area": 19,
    "category": "活動",
    "source": "intervals.icu",
    "url": "",
-   "why": "今天上午跳繩和力量練習共約十五分鐘，之前五天沒練"
+   "why": "恢復好且昨天後院練得順，給一個十分鐘內的不傷手腕方案"
   },
   {
-   "title": "再加二十臀橋",
+   "title": "步數少了兩成",
    "area": 19,
-   "category": "動作",
-   "source": "教練",
+   "category": "活動",
+   "source": "intervals.icu",
    "url": "",
-   "why": "不壓手腕的臀部練習，接在深蹲後面"
+   "why": "近七天日均約五千九百步，近四週約七千八百步"
   },
   {
-   "title": "明天最高十七",
+   "title": "推娃走半小時",
+   "area": 19,
+   "category": "活動",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "補步數的最省事做法"
+  },
+  {
+   "title": "今天最高十九",
    "area": 22,
-   "category": "變天",
-   "source": "Open-Meteo",
+   "category": "早報",
+   "source": "AccuWeather",
    "url": "",
-   "why": "明天最高約十七度，比今天低約六度"
+   "why": "今天最高約十九度，多雲"
   },
   {
-   "title": "明早先喝杯水",
+   "title": "陰天帶件外套",
+   "area": 22,
+   "category": "早報",
+   "source": "AccuWeather",
+   "url": "",
+   "why": "全天多雲、陣風約四十五公里"
+  },
+  {
+   "title": "今天沖個快澡",
    "area": 21,
    "category": "照顧",
-   "source": "日誌",
+   "source": "今日",
    "url": "",
-   "why": "晚上吃得偏鹹，早上先補水"
+   "why": "自我照顧記錄三天沒有洗澡"
   },
   {
-   "title": "按時睡更護心",
-   "area": 11,
-   "category": "睡眠",
-   "source": "Parade",
-   "url": "https://parade.com/health/sleep-habit-heart-health-study",
-   "why": "約一萬人百萬晚穿戴資料：作息越不規律心臟事件風險越高，觀察研究"
-  },
-  {
-   "title": "星斜天快亮了",
+   "title": "洗淨心神雜念",
    "area": 25,
    "category": "成語解釋",
-   "source": "chengyu.txt",
-   "url": "",
-   "why": "斗轉參橫的意思"
-  },
-  {
-   "title": "明天沒有安排",
-   "area": 23,
-   "category": "提醒",
-   "source": "日曆",
-   "url": "",
-   "why": "明天日曆上沒有安排"
-  },
-  {
-   "title": "開會為約下次",
-   "area": 20,
-   "category": "隨想-d",
    "source": "庫",
    "url": "",
-   "why": "庫"
+   "why": "澡雪精神：洗滌心靈使之純淨"
   },
   {
-   "title": "拖延在等靈感",
-   "area": 20,
-   "category": "隨想-d",
-   "source": "庫",
-   "url": "",
-   "why": "庫"
+   "title": "伊朗襲船油漲",
+   "area": 2,
+   "category": "油價",
+   "source": "Saxo / AP",
+   "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---chipmakers-lead-wall-street-rebound-while-oil-climbs-again---17-december-2026-17122026",
+   "why": "伊朗加強襲擊油輪，布蘭特油價從四個月低點回升到約八十八美元"
   },
   {
-   "title": "找眼鏡時戴著",
-   "area": 20,
-   "category": "隨想-d",
-   "source": "庫",
-   "url": "",
-   "why": "庫"
-  },
-  {
-   "title": "充電線差一截",
-   "area": 20,
-   "category": "隨想-d",
-   "source": "庫",
-   "url": "",
-   "why": "庫"
-  },
-  {
-   "title": "鬧鐘前就醒了",
-   "area": 20,
-   "category": "隨想-c",
-   "source": "庫",
-   "url": "",
-   "why": "庫"
-  },
-  {
-   "title": "剛洗車就下雨",
-   "area": 20,
-   "category": "隨想-d",
-   "source": "庫",
-   "url": "",
-   "why": "庫"
-  },
-  {
-   "title": "眼罩一戴天黑",
-   "area": 20,
-   "category": "隨想-c",
-   "source": "庫",
-   "url": "",
-   "why": "庫"
-  },
-  {
-   "title": "月亮替你守夜",
-   "area": 20,
-   "category": "隨想-c",
-   "source": "庫",
-   "url": "",
-   "why": "庫"
-  },
-  {
-   "title": "桂的愛有點重",
-   "area": 20,
-   "category": "隨想-d",
-   "source": "庫",
-   "url": "",
-   "why": "庫"
-  },
-  {
-   "title": "睡衣先過聖誕",
+   "title": "娃比鬧鐘還準",
    "area": 20,
    "category": "隨想-d",
    "source": "今日",
    "url": "",
-   "why": "今日"
+   "why": "孩子早上準時把人叫醒"
   },
   {
-   "title": "鹹過才知淡好",
+   "title": "剝橘滿手清香",
+   "area": 20,
+   "category": "隨想-c",
+   "source": "庫",
+   "url": "",
+   "why": "剝橘子滿手清香"
+  },
+  {
+   "title": "會可以是郵件",
+   "area": 20,
+   "category": "隨想-d",
+   "source": "庫",
+   "url": "",
+   "why": "會議可以是郵件"
+  },
+  {
+   "title": "陰天光最柔和",
+   "area": 20,
+   "category": "隨想-c",
+   "source": "今日",
+   "url": "",
+   "why": "今天多雲，光線柔"
+  },
+  {
+   "title": "進門忘了幹嘛",
+   "area": 20,
+   "category": "隨想-d",
+   "source": "庫",
+   "url": "",
+   "why": "進門就忘了幹嘛"
+  },
+  {
+   "title": "最壞不過如此",
    "area": 20,
    "category": "隨想-g",
-   "source": "今日",
+   "source": "庫",
    "url": "",
-   "why": "今日"
+   "why": "最壞也不過如此"
   },
   {
-   "title": "夏天還蓋棉被",
+   "title": "光從葉縫漏下",
+   "area": 20,
+   "category": "隨想-c",
+   "source": "庫",
+   "url": "",
+   "why": "光從樹葉縫漏下"
+  },
+  {
+   "title": "深睡比平時少",
+   "area": 19,
+   "category": "睡眠",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "近七晚深睡約佔百分之七，之前四週約百分之十一"
+  },
+  {
+   "title": "白天動夠睡深",
+   "area": 19,
+   "category": "睡眠",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "白天活動量足，夜裡深睡較多"
+  },
+  {
+   "title": "對話可搬專案",
+   "area": 1,
+   "category": "新功能",
+   "source": "Claude changelog",
+   "url": "https://claude.com/ja/changelog",
+   "why": "克勞德可把私人對話移進專案（測試版，十二月十四日）"
+  },
+  {
+   "title": "洗澡順手刮鬍",
+   "area": 21,
+   "category": "照顧",
+   "source": "今日",
+   "url": "",
+   "why": "記錄裡上次刮鬍是三天前"
+  },
+  {
+   "title": "今晚補個牙線",
+   "area": 21,
+   "category": "照顧",
+   "source": "今日",
+   "url": "",
+   "why": "記錄裡牙線已隔幾天"
+  },
+  {
+   "title": "洗淨心神雜念",
+   "area": 25,
+   "category": "成語解釋",
+   "source": "庫",
+   "url": "",
+   "why": "澡雪精神：洗滌心靈使之純淨"
+  },
+  {
+   "title": "林林一臉淡定",
+   "area": 20,
+   "category": "隨想-d",
+   "source": "今日",
+   "url": "",
+   "why": "姐姐抱得再緊弟弟也淡定"
+  },
+  {
+   "title": "橘子慢慢變黃",
+   "area": 20,
+   "category": "隨想-c",
+   "source": "今日",
+   "url": "",
+   "why": "院子裡的橘子還半青"
+  },
+  {
+   "title": "茶涼才想起喝",
+   "area": 20,
+   "category": "隨想-d",
+   "source": "庫",
+   "url": "",
+   "why": "茶涼了才想起喝"
+  },
+  {
+   "title": "海風帶點鹹味",
+   "area": 20,
+   "category": "隨想-c",
+   "source": "庫",
+   "url": "",
+   "why": "海風帶點鹹味道"
+  },
+  {
+   "title": "陪娃跑也算練",
    "area": 20,
    "category": "隨想-b",
-   "source": "今日",
+   "source": "庫",
    "url": "",
-   "why": "今日"
+   "why": "陪娃跑也算運動"
   },
   {
-   "title": "枕頭翻到涼面",
+   "title": "餓時那口最香",
    "area": 20,
    "category": "隨想-c",
    "source": "庫",
    "url": "",
-   "why": "庫"
+   "why": "餓了那一口最香"
   },
   {
-   "title": "中年快樂是睡",
-   "area": 20,
-   "category": "隨想-d",
-   "source": "庫",
-   "url": "",
-   "why": "庫"
-  },
-  {
-   "title": "夜裡風涼涼的",
+   "title": "腳踩濕的沙灘",
    "area": 20,
    "category": "隨想-c",
    "source": "庫",
    "url": "",
-   "why": "庫"
+   "why": "腳踩在濕沙灘上"
   },
   {
-   "title": "襪子剛好成雙",
-   "area": 20,
-   "category": "隨想-c",
-   "source": "庫",
-   "url": "",
-   "why": "庫"
-  },
-  {
-   "title": "煩惱多沒發生",
-   "area": 20,
-   "category": "隨想-g",
-   "source": "庫",
-   "url": "",
-   "why": "庫"
-  },
-  {
-   "title": "先想不要什麼",
+   "title": "今天只做一事",
    "area": 20,
    "category": "隨想-e",
    "source": "庫",
    "url": "",
-   "why": "庫"
+   "why": "今天只做一件事"
   },
   {
-   "title": "慢下來路變短",
-   "area": 20,
-   "category": "隨想-b",
-   "source": "庫",
-   "url": "",
-   "why": "庫"
-  },
-  {
-   "title": "紅燈剛到變綠",
+   "title": "熱茶捂手真好",
    "area": 20,
    "category": "隨想-c",
    "source": "庫",
    "url": "",
-   "why": "庫"
+   "why": "熱茶捂手最舒服"
   },
   {
-   "title": "停車一把停好",
+   "title": "被子重量剛好",
    "area": 20,
    "category": "隨想-c",
    "source": "庫",
    "url": "",
-   "why": "庫"
-  },
-  {
-   "title": "光腳踩涼地板",
-   "area": 20,
-   "category": "隨想-c",
-   "source": "庫",
-   "url": "",
-   "why": "庫"
+   "why": "被子剛好的重量"
   }
  ],
- "text": "放下手機睡吧這週覺睡足了\n明天後院再練再加二十臀橋\n明天最高十七明早先喝杯水\n按時睡更護心星斜天快亮了\n明天沒有安排星斜天快亮了\n開會為約下次拖延在等靈感\n找眼鏡時戴著充電線差一截\n鬧鐘前就醒了剛洗車就下雨\n眼罩一戴天黑月亮替你守夜\n桂的愛有點重睡衣先過聖誕\n鹹過才知淡好夏天還蓋棉被\n枕頭翻到涼面中年快樂是睡\n夜裡風涼涼的襪子剛好成雙\n煩惱多沒發生先想不要什麼\n慢下來路變短紅燈剛到變綠\n停車一把停好光腳踩涼地板"
+ "text": "恢復好可加練後院跳繩三組\n步數少了兩成推娃走半小時\n今天最高十九陰天帶件外套\n今天沖個快澡洗淨心神雜念\n深睡比平時少白天動夠睡深\n對話可搬專案洗澡順手刮鬍\n今晚補個牙線洗淨心神雜念\n林林一臉淡定橘子慢慢變黃\n伊朗襲船油漲娃比鬧鐘還準\n剝橘滿手清香會可以是郵件\n陰天光最柔和進門忘了幹嘛\n最壞不過如此光從葉縫漏下\n茶涼才想起喝海風帶點鹹味\n陪娃跑也算練餓時那口最香\n腳踩濕的沙灘今天只做一事\n熱茶捂手真好被子重量剛好"
 }

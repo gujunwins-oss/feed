@@ -1,5 +1,324 @@
 [
  {
+  "time": "2026-12-17T20:33:06Z",
+  "day_type": "daycare weekday (holiday; kids home; movement treated as home-type)",
+  "health": {
+   "facets": {
+    "last_night": "not yet synced at 7:23",
+    "hrv_last3": [
+     25,
+     27,
+     28
+    ],
+    "hrv_28d_mean": 25.5,
+    "resting_hr_yday": 63,
+    "readiness_last": 89,
+    "sleep_7d_mean_h": 8.02,
+    "sleep_28d_mean_h": 7.26,
+    "deep_share_7d": 0.069,
+    "deep_share_prior_28d": 0.108,
+    "steps_7d_mean": 5945,
+    "steps_28d_mean": 7843,
+    "ctl": 6.42,
+    "ctl_42d_peak": 8.6,
+    "min_ge120_yesterday": 9.2,
+    "workout_logged_today": false
+   },
+   "finding": "Morning: last night not synced, so verdict from trend: recovery is good (HRV 28, resting HR 63, readiness 89) so training suits a short wrist-free rope session. New movement finding: 7-day steps about 24 percent below 4-week mean since arriving for holidays; pram walk. Page B new sleep finding: deep-sleep share about 7 percent this week vs about 11 percent before; daytime activity helps. Sleep total, HRV rise, low strain already shown in last 24 h.",
+   "line1_subtopic": "恢復"
+  },
+  "weather": "Open-Meteo daily limit hit; AccuWeather: max about 19, cloudy, gusts about 45, no rain, UV moderate; BOM fire weather warning and CFA total fire ban only for other districts; Central moderate; thunderstorm asthma page fetch failed",
+  "calendar": "no events in next 40 h; overview item skipped because the empty-day line was shown last night",
+  "citations": "no scholar alert emails",
+  "searches": [
+   {
+    "area": 2,
+    "query": "RBA OR Fed OR oil prices markets news December 18 2026 (+ extended: Wall Street stocks oil December 17 2026; fetched Saxo, AP via CP24, Korea Times)",
+    "top_results": [
+     "Chipmakers lead Wall Street rebound while oil climbs again (Saxo, 17 Dec 2026)",
+     "Global shares advance after Wall Street rallies to best day in weeks (AP/CP24, 17 Dec 2026)",
+     "RBA holds at 4.85% (8 Dec 2026)"
+    ],
+    "used": "伊朗襲船油漲",
+    "rejected_because": "RBA hold older and already past; Dow erasing 2026 gain judged not crash-sized"
+   },
+   {
+    "area": 2,
+    "query": "Iran war escalation OR Bank of Japan rate decision December 18 2026",
+    "top_results": [
+     "BoJ holds rates amid Iran war (Apr 2026)",
+     "Bank of Japan hikes to 31-year high (Jun 2026)"
+    ],
+    "used": null,
+    "rejected_because": "older than 7 days; BoJ December decision not yet reported"
+   },
+   {
+    "area": 1,
+    "query": "Anthropic Claude new feature announcement December 2026 (+ fetched claude.com/ja/changelog)",
+    "top_results": [
+     "Move chats into projects beta (14 Dec 2026)",
+     "Plugins API GA (14 Dec 2026)",
+     "Model router beta (14 Dec 2026, already shown)"
+    ],
+    "used": "對話可搬專案",
+    "rejected_because": "Plugins API and org Home are admin-only"
+   },
+   {
+    "area": 1,
+    "query": "new AI model release this week Gemini OpenAI DeepSeek Qwen December 17 2026 (+ fetched thursdai.news/releases/2026-12; 量子位 search, fetched qbitai 515753)",
+    "top_results": [
+     "ThursdAI December list, newest entry 10 Dec 2026",
+     "China Telecom Xing 4.1 Preview 285B (QbitAI, 7 Dec 2026)"
+    ],
+    "used": null,
+    "rejected_because": "older than 7 days or minor"
+   },
+   {
+    "area": 5,
+    "query": "isometric CRPG news December 2026 Pillars of Eternity OR Pathfinder OR Rogue Trader OR Wasteland patch (+ site check Rock Paper Shotgun; fetched PC Gamer December 2026 release list)",
+    "top_results": [
+     "Rogue Trader final DLC Processional of the Damned (8 Dec 2026)",
+     "Pillars of Eternity turn-based items (2025-2026, old)"
+    ],
+    "used": null,
+    "rejected_because": "Rogue Trader DLC is 10 days old; final-chapter story already shown 15 Dec"
+   },
+   {
+    "area": 11,
+    "query": "study exercise OR sleep longevity trial published December 2026 JAMA OR Lancet OR BMJ (+ extended: new study December 2026 meta-analysis exercise muscle OR sleep OR heart health)",
+    "top_results": [
+     "Small lifestyle changes and longevity (Jan 2026)",
+     "Frontiers exercise-and-sleep meta-analyses (2026, undated)"
+    ],
+    "used": null,
+    "rejected_because": "older than 7 days or small journals without clear date"
+   }
+  ],
+  "thoughts": {
+   "fresh": [
+    "娃比鬧鐘還準",
+    "陰天光最柔和",
+    "林林一臉淡定",
+    "橘子慢慢變黃"
+   ],
+   "library": [
+    "剝橘滿手清香",
+    "會可以是郵件",
+    "進門忘了幹嘛",
+    "最壞不過如此",
+    "光從葉縫漏下",
+    "茶涼才想起喝",
+    "海風帶點鹹味",
+    "陪娃跑也算練",
+    "餓時那口最香",
+    "腳踩濕的沙灘",
+    "今天只做一事",
+    "熱茶捂手真好",
+    "被子重量剛好"
+   ],
+   "live_source_tried": "none this run (library ample)"
+  },
+  "corner": {
+   "lines": [
+    "倒水伸腰",
+    "抱林看窗",
+    "聽鳥迎風",
+    "剝橘遠眺",
+    "照顧腳下",
+    "澡雪精神"
+   ],
+   "kinds": [
+    "moment",
+    "moment",
+    "moment",
+    "tips2",
+    "zen4",
+    "chengyu"
+   ],
+   "urgent": false,
+   "reason": "no event, rain or danger within 75 min; quota"
+  },
+  "scores": [
+   {
+    "item": "恢復好可加練",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "後院跳繩三組",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "步數少了兩成",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "推娃走半小時",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "今天最高十九",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "陰天帶件外套",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "今天沖個快澡",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "洗淨心神雜念",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "伊朗襲船油漲",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "娃比鬧鐘還準",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "剝橘滿手清香",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "會可以是郵件",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "陰天光最柔和",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "進門忘了幹嘛",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "最壞不過如此",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "光從葉縫漏下",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "深睡比平時少",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "白天動夠睡深",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "對話可搬專案",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "洗澡順手刮鬍",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "今晚補個牙線",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "洗淨心神雜念",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "林林一臉淡定",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "橘子慢慢變黃",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "茶涼才想起喝",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "海風帶點鹹味",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "陪娃跑也算練",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "餓時那口最香",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "腳踩濕的沙灘",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "今天只做一事",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "熱茶捂手真好",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "被子重量剛好",
+    "score": 4,
+    "replaced": false
+   }
+  ],
+  "checks": {
+   "grid_format": true,
+   "corner_format": true,
+   "corner_quota": true,
+   "idiom_explained_both_pages": true,
+   "thoughts_A_ge4": true,
+   "thoughts_B_ge4": true,
+   "no_cross_page_dup": true,
+   "no_repeat_24h": true,
+   "no_news_repeat_7d": true,
+   "item1_subtopic_differs": true,
+   "opencc_unchanged": true,
+   "read_all_health_files": true,
+   "computed_health": true,
+   "required_searches": true,
+   "privacy_scan": true
+  }
+ },
+ {
   "time": "2026-12-17T10:30:22Z",
   "day_type": "daycare weekday (holiday; movement treated as home-type)",
   "health": {
