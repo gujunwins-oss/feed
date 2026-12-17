@@ -1,72 +1,72 @@
 {
- "updated": "2026-12-17T04:27:53Z",
- "day_type": "daycare",
+ "updated": "2026-12-17T05:26:47Z",
+ "day_type": "daycare (holiday; movement treated as home-type)",
  "health_status": "ok",
  "items": [
   {
-   "title": "身體壓力十天最低照這樣過",
+   "title": "覺已睡夠只差九點前就睡著",
    "area": 19,
-   "category": "health",
+   "category": "睡眠",
    "source": "intervals.icu",
    "url": "",
-   "why": "心率變異、睡眠心率、呼吸等合起來看，今天是十天來最放鬆的一天"
+   "why": "近四晚睡八到九小時，入睡在九點半後，離九點前睡著的目標差半小時左右"
   },
   {
-   "title": "開放智能新模型自己幹一天",
-   "area": 1,
-   "category": "ai",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-   "why": "開放智能十二月十一日發布新旗艦模型，持續模式可獨自處理一個問題長達二十四小時"
+   "title": "下午加餐啃生胡蘿蔔這招好",
+   "area": 21,
+   "category": "飲食",
+   "source": "food log",
+   "url": "",
+   "why": "今天下午加餐是生胡蘿蔔，零食換成蔬菜"
   },
   {
-   "title": "大風替你把頭髮梳了一下午",
+   "title": "風一停院子裡的鳥就開口了",
    "area": 20,
-   "category": "thought",
+   "category": "隨想-c",
    "source": "今日",
    "url": "",
    "why": "今日"
   },
   {
-   "title": "傍晚斜光照進來灰塵都好看",
+   "title": "收衣服時滿手都是太陽味道",
    "area": 20,
-   "category": "thought",
+   "category": "隨想-c",
    "source": "庫",
    "url": "",
    "why": "庫"
   },
   {
-   "title": "放假第一課是忘了今天週幾",
+   "title": "找東西總是在最後一個地方",
    "area": 20,
-   "category": "thought",
-   "source": "今日",
-   "url": "",
-   "why": "今日"
-  },
-  {
-   "title": "堵車時你也正是別人的堵車",
-   "area": 20,
-   "category": "thought",
+   "category": "隨想-d",
    "source": "庫",
    "url": "",
    "why": "庫"
   },
   {
-   "title": "每一步其實都在為身體存錢",
+   "title": "給晚歸的人留一盞燈也是愛",
    "area": 20,
-   "category": "thought",
+   "category": "隨想-b",
    "source": "庫",
    "url": "",
    "why": "庫"
   },
   {
-   "title": "越是著急出門越找不到鑰匙",
+   "title": "洗完碗擦乾手那一刻最輕鬆",
    "area": 20,
-   "category": "thought",
+   "category": "隨想-c",
+   "source": "庫",
+   "url": "",
+   "why": "庫"
+  },
+  {
+   "title": "累了先去睡覺問題明天再說",
+   "area": 20,
+   "category": "隨想-g",
    "source": "庫",
    "url": "",
    "why": "庫"
   }
  ],
- "text": "身體壓力十天最低照這樣過\n開放智能新模型自己幹一天\n大風替你把頭髮梳了一下午\n傍晚斜光照進來灰塵都好看\n放假第一課是忘了今天週幾\n堵車時你也正是別人的堵車\n每一步其實都在為身體存錢\n越是著急出門越找不到鑰匙"
+ "text": "覺已睡夠只差九點前就睡著\n下午加餐啃生胡蘿蔔這招好\n風一停院子裡的鳥就開口了\n收衣服時滿手都是太陽味道\n找東西總是在最後一個地方\n給晚歸的人留一盞燈也是愛\n洗完碗擦乾手那一刻最輕鬆\n累了先去睡覺問題明天再說"
 }

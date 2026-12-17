@@ -1,5 +1,177 @@
 [
  {
+  "time": "2026-12-17T05:26:47Z",
+  "day_type": "daycare (holiday; movement treated as home-type)",
+  "health": {
+   "facets": {
+    "sleep_h_last4": [
+     7.63,
+     8.89,
+     7.54,
+     8.93
+    ],
+    "sleep_28d_mean_h": 7.17,
+    "hrv_latest": 28,
+    "readiness_last5": [
+     80,
+     86,
+     86,
+     88,
+     89
+    ],
+    "resting_hr_yday": 63,
+    "steps_7d_mean": 5834,
+    "steps_28d_mean": 7922,
+    "ctl": 6.57,
+    "new_activities_since_last_run": 0,
+    "workout_logged_today": true
+   },
+   "finding": "Sleep length now above his baseline (two of last three nights near 9 h); the remaining gap is the time of falling asleep versus his 21:00 goal. New angle, evening is near. Line 1 subtopic 睡眠 differs from last two runs (天氣, 壓力). Steps below baseline but holiday days are treated as home-type and a workout is logged, so no movement prompt. Food: afternoon snack was a raw vegetable (praise).",
+   "line1_subtopic": "睡眠"
+  },
+  "weather": "wind easing (gusts 75 now, near 50 by 20:00), no rain, tomorrow cooler; nothing meeting thresholds not already shown; no total fire ban in Central; BOM fire weather warning not for this district; thunderstorm asthma page fetched but today rating not in stored copy",
+  "calendar": "no events in next 30 h",
+  "citations": "no new scholar alert emails",
+  "searches": [
+   {
+    "area": 2,
+    "query": "markets oil Iran news December 17 2026 + fetch shipandbunker, newsquawk",
+    "top_results": [
+     "Oil rangebound as US sanctions Iran shadow oil network (shipandbunker, mid-Dec 2026, exact date unconfirmed)",
+     "Crude extends lower on US-Iran deal optimism (newsquawk, 10 Nov 2026)"
+    ],
+    "used": null,
+    "rejected_because": "sanctions are routine, date unconfirmed; other item older than 7 days"
+   },
+   {
+    "area": 2,
+    "query": "Australia housing investors superannuation policy news this week December 2026",
+    "top_results": [
+     "Housing missing from mid-year budget update (API Magazine)",
+     "Property Council MYEFO response"
+    ],
+    "used": null,
+    "rejected_because": "commentary only, no new policy"
+   },
+   {
+    "area": 1,
+    "query": "Claude Anthropic new feature announced December 2026 + fetch neowin",
+    "top_results": [
+     "Claude visuals pane (neowin, 12 Mar 2026)",
+     "Claude Duet (9to5mac, 21 Oct 2026)"
+    ],
+    "used": null,
+    "rejected_because": "older than 7 days"
+   },
+   {
+    "area": 1,
+    "query": "DeepSeek OR Qwen OR Gemini new model release December 16 2026",
+    "top_results": [
+     "DeepSeek V4 (Apr 2026)",
+     "Interconnects open artifacts (undated)"
+    ],
+    "used": null,
+    "rejected_because": "older than 7 days; GPT-6.3 Astra already shown"
+   },
+   {
+    "area": 5,
+    "query": "Rock Paper Shotgun CRPG isometric RPG news December 2026 (site check: Rock Paper Shotgun) + fetch turnbasedlovers",
+    "top_results": [
+     "Revenge of the Firstborn announcement (3 Feb 2025)",
+     "New turn-based RPGs 12 Dec 2026",
+     "Owlcat 10-year interview (undated)"
+    ],
+    "used": null,
+    "rejected_because": "no qualifying isometric CRPG item within 7 days"
+   },
+   {
+    "area": 11,
+    "query": "new study published December 2026 walking OR sleep OR diet mortality cohort trial",
+    "top_results": [
+     "Small changes in sleep, activity, diet linked to longer life (Jan 2026)",
+     "5 extra minutes walking or sleep (Jan 2026)"
+    ],
+    "used": null,
+    "rejected_because": "older than 7 days"
+   }
+  ],
+  "thoughts": {
+   "fresh_written": [
+    "風一停院子裡的鳥就開口了"
+   ],
+   "library_used": [
+    "收衣服時滿手都是太陽味道",
+    "找東西總是在最後一個地方",
+    "給晚歸的人留一盞燈也是愛",
+    "洗完碗擦乾手那一刻最輕鬆",
+    "累了先去睡覺問題明天再說"
+   ],
+   "live_source_tried": "none (library and fresh sufficient)"
+  },
+  "corner": {
+   "level": 2,
+   "reason": "no event, rain or danger within 75 min; late sunny afternoon with easing wind, at home with the kids before dinner"
+  },
+  "scores": [
+   {
+    "line": "覺已睡夠只差九點前就睡著",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "line": "下午加餐啃生胡蘿蔔這招好",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "line": "風一停院子裡的鳥就開口了",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "line": "收衣服時滿手都是太陽味道",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "line": "找東西總是在最後一個地方",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "line": "給晚歸的人留一盞燈也是愛",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "line": "洗完碗擦乾手那一刻最輕鬆",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "line": "累了先去睡覺問題明天再說",
+    "score": 4,
+    "replaced": false
+   }
+  ],
+  "checks": {
+   "grid_4x2_12chars_cjk": true,
+   "corner_ok": true,
+   "has_shower_thought": true,
+   "no_repeat_24h": true,
+   "news_url_not_in_history": true,
+   "line1_subtopic_rule": true,
+   "no_simplified": true,
+   "privacy_scan": true,
+   "required_searches": true,
+   "read_all_health_files": true,
+   "health_computed_fresh": true,
+   "every_line_new_clear": true,
+   "corner_fits_now": true,
+   "nothing_private_public": true
+  }
+ },
+ {
   "time": "2026-12-17T04:27:53Z",
   "day_type": "daycare (holiday; movement treated as home-type)",
   "health": {
