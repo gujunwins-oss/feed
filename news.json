@@ -1,72 +1,72 @@
 {
- "updated": "2026-12-17T08:26:26Z",
+ "updated": "2026-12-17T09:26:45Z",
  "day_type": "daycare (holiday; movement treated as home-type)",
  "health_status": "ok",
  "items": [
   {
-   "title": "心率變異連漲三天身體回血",
-   "area": 19,
-   "category": "健康",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "心率變異三天由二十三升到二十八，身體在恢復"
-  },
-  {
-   "title": "手機今晚留客廳充電不進房",
-   "area": 19,
-   "category": "健康",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "九點前睡著的最大障礙是床上滑手機"
-  },
-  {
-   "title": "這幾天香腸吃得多明天換魚",
+   "title": "娃一睡著就去洗漱刷牙牙線",
    "area": 21,
-   "category": "提醒",
-   "source": "今日",
+   "category": "洗漱",
+   "source": "日誌",
    "url": "",
-   "why": "三天內兩頓加工肉，換成飽和脂肪少的魚"
+   "why": "晚間洗漱提醒，刷牙牙線綁在一起"
   },
   {
-   "title": "深蹲時被娃當花澆了一回水",
-   "area": 20,
-   "category": "隨想",
-   "source": "今日",
+   "title": "做夢睡眠一月最長照昨晚睡",
+   "area": 19,
+   "category": "睡眠",
+   "source": "intervals.icu",
    "url": "",
-   "why": "今日"
+   "why": "昨夜做夢睡眠約兩小時二十八分，高於近四週平均一小時三十一分"
   },
   {
-   "title": "熱水沖過肩膀的那一個瞬間",
+   "title": "後院樹蔭是免月費的健身房",
    "area": 20,
-   "category": "隨想",
-   "source": "庫",
-   "url": "",
-   "why": "庫"
-  },
-  {
-   "title": "放下手機連天花板也挺好看",
-   "area": 20,
-   "category": "隨想",
-   "source": "庫",
-   "url": "",
-   "why": "庫"
-  },
-  {
-   "title": "娃睡著以後屋子安靜得發亮",
-   "area": 20,
-   "category": "隨想",
+   "category": "隨想-b",
    "source": "今日",
    "url": "",
    "why": "今日"
   },
   {
-   "title": "明天開始這四個字最好用了",
+   "title": "連著四天都有蔬菜這勢頭好",
+   "area": 21,
+   "category": "飲食",
+   "source": "日誌",
+   "url": "",
+   "why": "近四天每天都吃到蔬菜"
+  },
+  {
+   "title": "開放智能開口就能操作電腦",
+   "area": 1,
+   "category": "新功能",
+   "source": "愛范兒",
+   "url": "https://www.ifanr.com/1701326",
+   "why": "開放智能為蘋果電腦版推出語音操控電腦功能（愛范兒早報，12月15日）"
+  },
+  {
+   "title": "睡不夠的時候看誰都不順眼",
    "area": 20,
-   "category": "隨想",
+   "category": "隨想-d",
+   "source": "庫",
+   "url": "",
+   "why": "庫"
+  },
+  {
+   "title": "房間稍微涼一點反而更好睡",
+   "area": 20,
+   "category": "隨想-h",
+   "source": "庫",
+   "url": "",
+   "why": "庫"
+  },
+  {
+   "title": "呼吸慢下來以後睏意就來了",
+   "area": 20,
+   "category": "隨想-c",
    "source": "庫",
    "url": "",
    "why": "庫"
   }
  ],
- "text": "心率變異連漲三天身體回血\n手機今晚留客廳充電不進房\n這幾天香腸吃得多明天換魚\n深蹲時被娃當花澆了一回水\n熱水沖過肩膀的那一個瞬間\n放下手機連天花板也挺好看\n娃睡著以後屋子安靜得發亮\n明天開始這四個字最好用了"
+ "text": "娃一睡著就去洗漱刷牙牙線\n做夢睡眠一月最長照昨晚睡\n後院樹蔭是免月費的健身房\n連著四天都有蔬菜這勢頭好\n開放智能開口就能操作電腦\n睡不夠的時候看誰都不順眼\n房間稍微涼一點反而更好睡\n呼吸慢下來以後睏意就來了"
 }

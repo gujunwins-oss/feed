@@ -1,82 +1,5 @@
 [
  {
-  "area": 21,
-  "subtopic": "提示",
-  "title": "晚飯多夾兩口菜",
-  "url": "",
-  "shown": "2026-12-15T03:26:09Z"
- },
- {
-  "area": 21,
-  "subtopic": "提示",
-  "title": "下午咖啡先別碰",
-  "url": "",
-  "shown": "2026-12-15T03:26:09Z"
- },
- {
-  "area": 21,
-  "subtopic": "提示",
-  "title": "今晚九點就上床",
-  "url": "",
-  "shown": "2026-12-15T03:26:09Z"
- },
- {
-  "area": 21,
-  "subtopic": "提示",
-  "title": "帶娃累了鬆鬆肩",
-  "url": "",
-  "shown": "2026-12-15T03:26:09Z"
- },
- {
-  "area": 19,
-  "subtopic": "睡眠",
-  "title": "昨晚睡足近九個小時",
-  "url": "",
-  "shown": "2026-12-15T04:26:13Z"
- },
- {
-  "area": 19,
-  "subtopic": "睡眠",
-  "title": "深睡偏短但總量夠了",
-  "url": "",
-  "shown": "2026-12-15T04:26:13Z"
- },
- {
-  "area": 19,
-  "subtopic": "活動",
-  "title": "傍晚帶娃去公園跑跑",
-  "url": "",
-  "shown": "2026-12-15T04:26:13Z"
- },
- {
-  "area": 21,
-  "subtopic": "飲食",
-  "title": "晚飯補一大份青菜吧",
-  "url": "",
-  "shown": "2026-12-15T04:26:13Z"
- },
- {
-  "area": 21,
-  "subtopic": "睡眠",
-  "title": "今晚還是九點前熄燈",
-  "url": "",
-  "shown": "2026-12-15T04:26:13Z"
- },
- {
-  "area": 19,
-  "subtopic": "趨勢",
-  "title": "明天抽空快走半小時",
-  "url": "",
-  "shown": "2026-12-15T04:26:13Z"
- },
- {
-  "area": 2,
-  "subtopic": "大事",
-  "title": "伊朗降溫油價探新低",
-  "url": "https://www.xtb.com/int/market-analysis/news-and-research/daily-summary-tech-leads-wall-street-rebound-as-oil-and-gas-plunge",
-  "shown": "2026-12-15T04:26:13Z"
- },
- {
   "area": 5,
   "subtopic": "遊戲",
   "title": "神界新作水面能導電",
@@ -3498,5 +3421,82 @@
   "title": "聽靜慢呼",
   "url": "",
   "shown": "2026-12-17T08:26:26Z"
+ },
+ {
+  "area": 21,
+  "subtopic": "洗漱",
+  "title": "娃一睡著就去洗漱刷牙牙線",
+  "url": "",
+  "shown": "2026-12-17T09:26:45Z"
+ },
+ {
+  "area": 19,
+  "subtopic": "睡眠",
+  "title": "做夢睡眠一月最長照昨晚睡",
+  "url": "",
+  "shown": "2026-12-17T09:26:45Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-b",
+  "title": "後院樹蔭是免月費的健身房",
+  "url": "",
+  "shown": "2026-12-17T09:26:45Z"
+ },
+ {
+  "area": 21,
+  "subtopic": "飲食",
+  "title": "連著四天都有蔬菜這勢頭好",
+  "url": "",
+  "shown": "2026-12-17T09:26:45Z"
+ },
+ {
+  "area": 1,
+  "subtopic": "新功能",
+  "title": "開放智能開口就能操作電腦",
+  "url": "https://www.ifanr.com/1701326",
+  "shown": "2026-12-17T09:26:45Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-d",
+  "title": "睡不夠的時候看誰都不順眼",
+  "url": "",
+  "shown": "2026-12-17T09:26:45Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-h",
+  "title": "房間稍微涼一點反而更好睡",
+  "url": "",
+  "shown": "2026-12-17T09:26:45Z"
+ },
+ {
+  "area": 20,
+  "subtopic": "隨想-c",
+  "title": "呼吸慢下來以後睏意就來了",
+  "url": "",
+  "shown": "2026-12-17T09:26:45Z"
+ },
+ {
+  "area": 25,
+  "subtopic": "此刻",
+  "title": "刷牙牙線",
+  "url": "",
+  "shown": "2026-12-17T09:26:45Z"
+ },
+ {
+  "area": 25,
+  "subtopic": "此刻",
+  "title": "洗臉擦霜",
+  "url": "",
+  "shown": "2026-12-17T09:26:45Z"
+ },
+ {
+  "area": 25,
+  "subtopic": "此刻",
+  "title": "慢呼垂肩",
+  "url": "",
+  "shown": "2026-12-17T09:26:45Z"
  }
 ]

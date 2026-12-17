@@ -1,5 +1,182 @@
 [
  {
+  "time": "2026-12-17T09:26:45Z",
+  "day_type": "daycare (holiday; movement treated as home-type)",
+  "health": {
+   "facets": {
+    "rem_last_h": 2.47,
+    "rem_28d_mean_h": 1.52,
+    "rem_28d_max_before_h": 2.2,
+    "rem_share_latest": 0.277,
+    "rem_share_28d": 0.209,
+    "hrv_last3": [
+     25,
+     27,
+     28
+    ],
+    "sleeping_hr_latest": 59,
+    "strain_composite": -0.95,
+    "readiness_last5": [
+     80,
+     86,
+     86,
+     88,
+     89
+    ],
+    "steps_7d_mean": 5835,
+    "steps_28d_mean_approx": 8000,
+    "ctl": 6.57,
+    "workout_logged_today": true
+   },
+   "finding": "Bedtime run: line 1 is the wash-and-teeth cue (not health data). New health finding: last night's dreaming sleep was the longest in four weeks; advise repeating last night's routine. Low strain and HRV rise already shown today; no restatement. Workout logged today so no movement prompt. Food: vegetables on four straight days (praise; new angle vs processed-meat line last run)."
+  },
+  "weather": "tonight min about 15 (feels 12), gusts easing below 47 by 21:00, no rain; nothing new; BOM only marine wind warning summary",
+  "calendar": "no events in next 30 h",
+  "citations": "no scholar alert emails in last day",
+  "searches": [
+   {
+    "area": 2,
+    "query": "markets oil stocks news December 17 2026 + fetch thestreet IEA item",
+    "top_results": [
+     "Oil slides even as IEA cuts 2027 glut forecast (TheStreet, 11 Dec 2026)",
+     "Wall Street halts global sell-off (11 Dec 2026)"
+    ],
+    "used": null,
+    "rejected_because": "oil-down development already shown 15 Dec; nothing newer"
+   },
+   {
+    "area": 2,
+    "query": "Iran war OR RBA OR Bank of Japan rate decision December 18 2026",
+    "top_results": [
+     "RBA and Iran-war items (Mar-Apr 2026)"
+    ],
+    "used": null,
+    "rejected_because": "older than 7 days"
+   },
+   {
+    "area": 1,
+    "query": "Anthropic Claude new feature December 17 2026",
+    "top_results": [
+     "Claude release notes (undated)",
+     "Claude Explore coverage (9 Dec 2026)"
+    ],
+    "used": null,
+    "rejected_because": "nothing new within 7 days not already shown"
+   },
+   {
+    "area": 1,
+    "query": "新模型 发布 量子位 12月17日 2026 + fetch ifanr 1701326",
+    "top_results": [
+     "ifanr morning brief (15 Dec 2026): DeepSeek V4.1 Flash computer use; OpenAI Skydive voice control of Mac"
+    ],
+    "used": "開放智能開口就能操作電腦",
+    "rejected_because": "DeepSeek item too close to one shown 15 Dec"
+   },
+   {
+    "area": 5,
+    "query": "isometric CRPG announcement December 2026 Owlcat OR Obsidian OR Larian OR inXile",
+    "top_results": [
+     "Owlcat isometric sale (press release)",
+     "Larian Divinity reveal (Game Awards)"
+    ],
+    "used": null,
+    "rejected_because": "sale is a promotion; Divinity stories already shown"
+   },
+   {
+    "area": 5,
+    "query": "site:rpgwatch.com news December 2026 (site check)",
+    "top_results": [
+     "RPGamer round-up 6-13 Dec 2026",
+     "rpgsite news pages"
+    ],
+    "used": null,
+    "rejected_because": "no isometric CRPG item within 7 days not already shown"
+   },
+   {
+    "area": 11,
+    "query": "sleep exercise longevity study published December 2026 JAMA OR BMJ OR Lancet",
+    "top_results": [
+     "Small changes in sleep diet activity and lifespan (Jan 2026)"
+    ],
+    "used": null,
+    "rejected_because": "older than 7 days"
+   }
+  ],
+  "thoughts": {
+   "fresh": [
+    "後院樹蔭是免月費的健身房"
+   ],
+   "library": [
+    "睡不夠的時候看誰都不順眼",
+    "房間稍微涼一點反而更好睡",
+    "呼吸慢下來以後睏意就來了"
+   ],
+   "live_source_tried": "lemmy showerthoughts TopDay: only English wordplay and AI opinion, skipped"
+  },
+  "corner": {
+   "level": 2,
+   "reason": "bedtime wash window after kids asleep; moisturiser not logged; slow breathing to wind down"
+  },
+  "scores": [
+   {
+    "line": "娃一睡著就去洗漱刷牙牙線",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "line": "做夢睡眠一月最長照昨晚睡",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "line": "後院樹蔭是免月費的健身房",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "line": "連著四天都有蔬菜這勢頭好",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "line": "開放智能開口就能操作電腦",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "line": "睡不夠的時候看誰都不順眼",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "line": "房間稍微涼一點反而更好睡",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "line": "呼吸慢下來以後睏意就來了",
+    "score": 4,
+    "replaced": false
+   }
+  ],
+  "checks": {
+   "grid_12chars": true,
+   "corner_4chars": true,
+   "has_thought": true,
+   "no_repeat_24h": true,
+   "news_not_repeated_7d": true,
+   "line1_not_health": true,
+   "opencc_unchanged": true,
+   "required_searches": true,
+   "privacy_scan": true,
+   "read_all_health_files": true,
+   "health_computed_fresh": true,
+   "every_line_new_clear": true,
+   "corner_fits_now": true,
+   "nothing_private": true
+  }
+ },
+ {
   "time": "2026-12-17T08:26:26Z",
   "day_type": "daycare (holiday; movement treated as home-type)",
   "health": {
