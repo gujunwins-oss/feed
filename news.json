@@ -1,72 +1,72 @@
 {
- "updated": "2026-12-17T02:27:33Z",
+ "updated": "2026-12-17T03:27:12Z",
  "day_type": "daycare",
  "health_status": "ok",
  "items": [
   {
-   "title": "做夢睡眠多一小時腦子充飽",
-   "area": 19,
-   "category": "health",
-   "source": "intervals.icu",
+   "title": "四點陣風最猛推車別走樹下",
+   "area": 22,
+   "category": "weather",
+   "source": "Open-Meteo",
    "url": "",
-   "why": "昨晚做夢睡眠約兩個半小時，比自己四週平均多近一小時"
+   "why": "午後陣風最高約七十八公里，下午四點前後最強"
   },
   {
-   "title": "紫外線九級推車前擦好防曬",
+   "title": "最難的午飯這段今天守住了",
    "area": 21,
    "category": "personal",
    "source": "personal log trend",
    "url": "",
-   "why": "今天午後紫外線最高約九級，近幾天記錄裡沒有防曬"
+   "why": "平時最容易亂的午飯時段，今天一點多就吃上有肉有菜的一餐"
   },
   {
-   "title": "黃瓜加蒸菜兩天蔬菜沒斷檔",
-   "area": 21,
-   "category": "personal",
-   "source": "personal log trend",
-   "url": "",
-   "why": "昨天和今天都吃到了蔬菜，趨勢不錯"
-  },
-  {
-   "title": "作息亂又少動失智險近翻倍",
-   "area": 11,
-   "category": "health research",
-   "source": "ScienceAlert / JAMA Network Open",
-   "url": "https://www.sciencealert.com/scientists-identify-sleep-and-activity-patterns-linked-to-nearly-double-the-risk-of-dementia",
-   "why": "美國醫學會期刊子刊觀察研究，三千九百多名六十歲以上成人；作息規律又常動的人即使睡不好風險也不高（觀察性，不能證明因果）"
-  },
-  {
-   "title": "力量五分鐘是近一個月最多",
+   "title": "跳繩十分鐘抵快走二十分鐘",
    "area": 19,
    "category": "health",
    "source": "intervals.icu",
    "url": "",
-   "why": "今天力量訓練約五分鐘，是二十八天來最長的一次"
+   "why": "今天跳繩十分鐘約七分鐘心率過一百二，上週五十分鐘快走約十五分鐘"
   },
   {
-   "title": "風大到連海鷗都在原地踏步",
+   "title": "睡眠心率降到一個月最低了",
+   "area": 19,
+   "category": "health",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "昨晚睡眠平均心率五十九，四週平均約六十三"
+  },
+  {
+   "title": "下午兩點的眼皮比秤砣還沉",
    "area": 20,
-   "category": "shower thought",
+   "category": "thought",
    "source": "今日",
    "url": "",
    "why": "今日"
   },
   {
-   "title": "最好的運動是你真會去做的",
+   "title": "咖啡的香氣常常比咖啡好喝",
    "area": 20,
-   "category": "shower thought",
+   "category": "thought",
    "source": "庫",
    "url": "",
    "why": "庫"
   },
   {
-   "title": "開會一小時結論是下次再約",
+   "title": "小小的手緊緊抓著你的手指",
    "area": 20,
-   "category": "shower thought",
+   "category": "thought",
+   "source": "庫",
+   "url": "",
+   "why": "庫"
+  },
+  {
+   "title": "先想清楚自己不要什麼東西",
+   "area": 20,
+   "category": "thought",
    "source": "庫",
    "url": "",
    "why": "庫"
   }
  ],
- "text": "做夢睡眠多一小時腦子充飽\n紫外線九級推車前擦好防曬\n黃瓜加蒸菜兩天蔬菜沒斷檔\n作息亂又少動失智險近翻倍\n力量五分鐘是近一個月最多\n風大到連海鷗都在原地踏步\n最好的運動是你真會去做的\n開會一小時結論是下次再約"
+ "text": "四點陣風最猛推車別走樹下\n最難的午飯這段今天守住了\n跳繩十分鐘抵快走二十分鐘\n睡眠心率降到一個月最低了\n下午兩點的眼皮比秤砣還沉\n咖啡的香氣常常比咖啡好喝\n小小的手緊緊抓著你的手指\n先想清楚自己不要什麼東西"
 }

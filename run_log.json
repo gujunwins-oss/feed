@@ -1,5 +1,194 @@
 [
  {
+  "time": "2026-12-17T03:27:12Z",
+  "day_type": "daycare",
+  "health": {
+   "facets": {
+    "sleeping_hr_latest": 59,
+    "sleeping_hr_28d_mean": 62.9,
+    "sleeping_hr_28d_sd": 2.0,
+    "hrv_latest": 28,
+    "hrv_28d_mean": 25.6,
+    "resting_hr_yday": 63,
+    "resting_hr_28d_mean": 65.9,
+    "sleep_last_h": 8.93,
+    "respiration_latest": 14.9,
+    "stress_index_latest": 7.53,
+    "rope_min": 10.2,
+    "rope_min_at_or_above_120": 6.8,
+    "walk_12dec_min": 50,
+    "walk_12dec_min_at_or_above_120": 15.4,
+    "weekly_moving_min_last4": [
+     68,
+     0,
+     417,
+     353
+    ],
+    "ctl": 6.57,
+    "ctl_42d_peak": 8.6,
+    "workout_logged_today": true,
+    "new_activities_since_last_run": 0
+   },
+   "finding": "Movement: today's 10-min rope gave about as many minutes at or above 120 as 22 min of his brisk walking (new comparison). Body: sleeping HR 59 is the 28-day low (about 1.9 SD below mean), not shown as its own line before. Food: lunch with protein and vegetables eaten before 14:00, his weakest window (praise). Weekly movement drop since travelling not raised: holiday weeks are home-type days. Line 1 is weather (gusts near 78 km/h peaking 16:00), so subtopic rule not engaged.",
+   "line1_subtopic": "天氣"
+  },
+  "searches": [
+   {
+    "area": 2,
+    "query": "Fed rate decision December 2026",
+    "top_results": [
+     "Fed 25bp hike, FOMC 9-10 Dec 2026 (federalreserve.gov)",
+     "Truist: Fed hikes and sees more in 2027"
+    ],
+    "used": null,
+    "rejected_because": "Fed hike older than 7 days and already shown 15 Dec"
+   },
+   {
+    "area": 2,
+    "query": "Iran Israel US strikes escalation oil price December 17 2026",
+    "top_results": [
+     "Oil rebounds from 4-month lows on continued Middle East attacks (14 Dec 2026)",
+     "older 2026 strike stories (Mar, Jul, Sep)"
+    ],
+    "used": null,
+    "rejected_because": "routine price move; no new escalation within 7 days"
+   },
+   {
+    "area": 1,
+    "query": "new AI model launch this week Gemini OpenAI DeepSeek Qwen December 2026 + fetch thursdai.news/releases/2026-12",
+    "top_results": [
+     "Gemini 4 Live (2 Dec)",
+     "Qwen4-35B-A3B (4 Dec)",
+     "Nano Banana 3 (8 Dec)",
+     "latest item 10 Dec"
+    ],
+    "used": null,
+    "rejected_because": "no major model release dated 11-17 Dec; earlier ones outside 7 days or minor"
+   },
+   {
+    "area": 1,
+    "query": "Anthropic Claude new feature announcement December 16 2026 + fetch stocktwits Cowork merge article",
+    "top_results": [
+     "Anthropic merges Cowork into Claude chat, adds Docs and Slides (page date Sep 16 2026, body says Wednesday)"
+    ],
+    "used": null,
+    "rejected_because": "publication date unconfirmed (Sep vs Dec); not shown rather than risk stale news"
+   },
+   {
+    "area": 5,
+    "query": "CRPG news December 2026 Owlcat Larian inXile Obsidian isometric RPG announced + fetch turnbasedlovers 12 Dec, rpgfan 13-19 Dec",
+    "top_results": [
+     "Legends of the Round Table free DLC (10 Dec)",
+     "Silver Palace (14 Dec, action RPG)",
+     "Nioh 3 DLC (17 Dec)"
+    ],
+    "used": null,
+    "rejected_because": "none is an isometric story CRPG; Rogue Trader DLC outside 7 days"
+   },
+   {
+    "area": 5,
+    "query": "site:rpgwatch.com December 2026 (site check RPGWatch)",
+    "top_results": [
+     "RPGWatch front page (undated)",
+     "RPGamer round-up 6-13 Dec"
+    ],
+    "used": null,
+    "rejected_because": "no qualifying isometric CRPG item"
+   },
+   {
+    "area": 11,
+    "query": "exercise sleep longevity study published this week December 2026 BMJ JAMA Lancet",
+    "top_results": [
+     "Small changes in sleep, diet, exercise (Jan 2026)",
+     "Exercise variety and mortality (Harvard, older)"
+    ],
+    "used": null,
+    "rejected_because": "older than 7 days"
+   },
+   {
+    "area": 11,
+    "query": "randomized trial OR meta-analysis sleep exercise heart new study December 2026",
+    "top_results": [
+     "Extra 11 minutes of sleep, 5 minutes of exercise (ESC, older)",
+     "UK Biobank joint sleep-activity cohort (older)"
+    ],
+    "used": null,
+    "rejected_because": "older than 7 days or already covered"
+   }
+  ],
+  "thoughts": {
+   "fresh_written": [
+    "下午兩點的眼皮比秤砣還沉"
+   ],
+   "library_used": [
+    "咖啡的香氣常常比咖啡好喝",
+    "小小的手緊緊抓著你的手指",
+    "先想清楚自己不要什麼東西"
+   ],
+   "live_source_tried": "none this run (library and fresh sufficient)"
+  },
+  "corner": {
+   "level": 1,
+   "reason": "gusts 70-78 km/h within the next 75 minutes (weather trigger); one urgent line"
+  },
+  "scores": [
+   {
+    "line": "四點陣風最猛推車別走樹下",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "line": "最難的午飯這段今天守住了",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "line": "跳繩十分鐘抵快走二十分鐘",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "line": "睡眠心率降到一個月最低了",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "line": "下午兩點的眼皮比秤砣還沉",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "line": "咖啡的香氣常常比咖啡好喝",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "line": "小小的手緊緊抓著你的手指",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "line": "先想清楚自己不要什麼東西",
+    "score": 4,
+    "replaced": false
+   }
+  ],
+  "checks": {
+   "grid_4x2_12chars_cjk": true,
+   "corner_ok": true,
+   "no_repeat_24h": true,
+   "has_shower_thought": true,
+   "line1_subtopic_rule": true,
+   "required_searches": true,
+   "no_simplified": true,
+   "privacy_scan": true,
+   "read_all_health_files": true,
+   "health_computed_fresh": true,
+   "every_line_new_clear": true,
+   "corner_fits_now": true
+  }
+ },
+ {
   "time": "2026-12-17T02:27:33Z",
   "day_type": "daycare",
   "health": {
