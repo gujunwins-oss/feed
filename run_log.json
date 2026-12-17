@@ -1,5 +1,180 @@
 [
  {
+  "time": "2026-12-17T08:26:26Z",
+  "day_type": "daycare (holiday; movement treated as home-type)",
+  "health": {
+   "facets": {
+    "hrv_last5": [
+     23,
+     23,
+     25,
+     27,
+     28
+    ],
+    "hrv_28d_mean": 25.6,
+    "ln_hrv_7d_vs_band": "3.21 vs 3.315 +/- 0.17 (inside band)",
+    "resting_hr_yday": 63,
+    "sleeping_hr_latest": 59,
+    "sleep_7d_mean_h": 8.1,
+    "sleep_28d_mean_h": 7.14,
+    "readiness_last5": [
+     80,
+     86,
+     86,
+     88,
+     89
+    ],
+    "spo2_latest": 97.8,
+    "stress_index_latest": 7.53,
+    "steps_7d_mean": 5834,
+    "ctl_last3": [
+     6.61,
+     6.57,
+     6.57
+    ],
+    "workout_logged_today": true
+   },
+   "finding": "Evening verdict. New: heart rate variability has risen three days straight (23 to 28), above its 28-day mean; recovery is building. Line 1 subtopic 恢復 differs from last two (趨勢, 飲食). Sleep: new angle on the main weak point (phone in bed) rather than restating lie-down time. Food: processed meat at two of the last three days' meals (dinner today); suggest fish tomorrow; dinner vegetables were fine. Workout logged today so no movement prompt.",
+   "line1_subtopic": "恢復"
+  },
+  "weather": "tonight min about 15 (feels 12), gusts easing below 50 by 21:00, no rain; already shown last run; BOM only marine wind and fire weather warning summaries (no new item for this area); no line",
+  "calendar": "no events in next 30 h",
+  "citations": "no scholar alert emails in last day",
+  "searches": [
+   {
+    "area": 2,
+    "query": "Fed rate decision December 2026",
+    "top_results": [
+     "Fed delivers 25bp hike at final meeting of 2026 (centralbanking, 10 Dec 2026)",
+     "Fed statement (federalreserve.gov, 9 Dec 2026)"
+    ],
+    "used": null,
+    "rejected_because": "already shown 15 Dec"
+   },
+   {
+    "area": 2,
+    "query": "oil prices markets Iran war news December 17 2026 + fetch thenationalnews, virginiabusiness",
+    "top_results": [
+     "Oil falls below $85 as Israeli PM replaced and US House votes to curb Iran war (The National / Reuters, 11 Dec 2026)"
+    ],
+    "used": null,
+    "rejected_because": "same oil-down development already shown 15 Dec; nothing newer"
+   },
+   {
+    "area": 1,
+    "query": "Claude Code new feature December 2026 + fetch code.claude.com changelog",
+    "top_results": [
+     "2.1.349 (16 Dec 2026): MCP event subscriptions beta, built-in Claude Platform docs plugin",
+     "2.1.348 (15 Dec 2026): hook attachments, copy conversation button"
+    ],
+    "used": null,
+    "rejected_because": "developer plumbing, not a practical tip for him; backlog-worthy only weakly"
+   },
+   {
+    "area": 1,
+    "query": "Gemini OpenAI Qwen new model launch December 16 2026",
+    "top_results": [
+     "Model news as of 2026-12-09 (qcode.cc)",
+     "Qwen4 tag page (undated)"
+    ],
+    "used": null,
+    "rejected_because": "older than 7 days or already shown (GPT-6.3 Astra shown today)"
+   },
+   {
+    "area": 5,
+    "query": "isometric CRPG news December 2026 Owlcat Larian Obsidian (site check: Games Press / PC Gamer)",
+    "top_results": [
+     "Owlcat Isometric Sale (13 Aug 2026)",
+     "Divinity everything we know (PC Gamer, undated guide)"
+    ],
+    "used": null,
+    "rejected_because": "sale is old and promotional; Divinity items already shown"
+   },
+   {
+    "area": 11,
+    "query": "large study sleep exercise longevity JAMA BMJ December 2026",
+    "top_results": [
+     "Small changes in sleep, diet, exercise and lifespan (UK Biobank, Jan 2026)"
+    ],
+    "used": null,
+    "rejected_because": "older than 7 days"
+   }
+  ],
+  "thoughts": {
+   "fresh_written": [
+    "深蹲時被娃當花澆了一回水",
+    "娃睡著以後屋子安靜得發亮"
+   ],
+   "library_used": [
+    "熱水沖過肩膀的那一個瞬間",
+    "放下手機連天花板也挺好看",
+    "明天開始這四個字最好用了"
+   ],
+   "live_source_tried": "none this run (library and fresh sufficient)"
+  },
+  "corner": {
+   "level": 2,
+   "reason": "evening kids' bath and bedtime hour, wind easing; tips chosen to avoid any tip used in the last 3 hours"
+  },
+  "scores": [
+   {
+    "line": "心率變異連漲三天身體回血",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "line": "手機今晚留客廳充電不進房",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "line": "這幾天香腸吃得多明天換魚",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "line": "深蹲時被娃當花澆了一回水",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "line": "熱水沖過肩膀的那一個瞬間",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "line": "放下手機連天花板也挺好看",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "line": "娃睡著以後屋子安靜得發亮",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "line": "明天開始這四個字最好用了",
+    "score": 4,
+    "replaced": false
+   }
+  ],
+  "checks": {
+   "grid_12_chars_cjk": true,
+   "corner_4_chars_1to6": true,
+   "has_area20": true,
+   "no_repeat_24h": true,
+   "line1_subtopic_differs": true,
+   "required_searches": true,
+   "opencc_unchanged_new_text": true,
+   "read_all_health_files": true,
+   "health_computed_fresh": true,
+   "all_required_searches_logged": true,
+   "privacy_scan": true,
+   "lines_new_concrete_clear": true,
+   "corner_fits_now": true
+  }
+ },
+ {
   "time": "2026-12-17T07:27:35Z",
   "day_type": "daycare (holiday; movement treated as home-type)",
   "health": {
