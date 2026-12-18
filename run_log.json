@@ -1,5 +1,314 @@
 [
  {
+  "time": "2026-12-18T03:23:00Z",
+  "day_type": "holiday, kids home (home-type)",
+  "health": {
+   "facets": {
+    "sleep_last_h": 7.24,
+    "deep_share_last": 0.05,
+    "hrv_last": 28,
+    "hrv_28d_mean": 25.5,
+    "sleeping_hr_last": 59,
+    "sleeping_hr_28d": 62.6,
+    "stress_index_last": 5.42,
+    "stress_index_28d": 7.96,
+    "steps_7d_mean": 5947,
+    "steps_28d_mean": 7844,
+    "ctl": 6.42,
+    "workout_logged_today": true,
+    "new_activity_since_last_run": false,
+    "wellness_changed_since_last_run": false
+   },
+   "finding": "Wellness unchanged; strain composite low. Item 1 subtopic 饮食 (last two: 压力, 活动): lunch had no vegetables, so vegetables at dinner; salty lunch plus a thirsty morning, so plain water; praise a breakfast with vegetables and yogurt; afternoon outing walking counts as movement (workout already logged, no training prompt). Page B: rest after a demanding morning, early night, eat slowly.",
+   "line1_subtopic": "饮食"
+  },
+  "weather": "Open-Meteo: max 17, overcast, gusts to 50, rain 0 percent, UV 9.3 (already shown today); BOM fire weather warning not for this district; CFA Central no total fire ban, moderate; no weather item",
+  "calendar": "no events in next 30 h; no item",
+  "citations": "no scholar alert emails in the last day",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG announced December 2026",
+    "top_results": [
+     "Tainted Grail: A King Foretold announced (Dec 2026)",
+     "Wolcen II roadmap (7 Dec 2026)",
+     "Calame launches Feb 2027 (Nov 2026)",
+     "Esoteric Ebb launch window (Dec 2025)"
+    ],
+    "used": null,
+    "rejected_because": "action RPG, tactics, older than 7 days, or already covered"
+   },
+   {
+    "area": 5,
+    "query": "Shadowrun OR Pillars of Eternity OR Rogue Trader OR Underrail OR Baldur's Gate mod update December 2026",
+    "top_results": [
+     "BG3 free content patch (2026)",
+     "Pillars turn-based mode (2026)",
+     "PC Gamer December 2026 updates list"
+    ],
+    "used": null,
+    "rejected_because": "older than 7 days or already shown"
+   },
+   {
+    "area": 5,
+    "query": "site check RPG Codex: site:rpgcodex.net news December 2026",
+    "top_results": [
+     "RPGamer round-up 6-13 Dec 2026",
+     "RPG Site news index"
+    ],
+    "used": null,
+    "rejected_because": "no new isometric CRPG story within 7 days"
+   },
+   {
+    "area": 2,
+    "query": "RBA Fed rate oil markets Iran news December 18 2026",
+    "top_results": [
+     "RBA holds at 4.85 (8 Dec 2026)",
+     "older 2026 rate and oil items"
+    ],
+    "used": null,
+    "rejected_because": "no new rate move, war escalation or crash this week"
+   },
+   {
+    "area": 27,
+    "query": "生息之地 霍猛 柏林 豆瓣 (+ fetched kankanews, chinadigitaltimes)",
+    "top_results": [
+     "生息之地 wins Berlin 2025 best director Silver Bear (Feb 2025)"
+    ],
+    "used": "生息之地",
+    "rejected_because": null
+   },
+   {
+    "area": 27,
+    "query": "化猫阿园 动画电影 2024",
+    "top_results": [
+     "Ghost Cat Anzu, Annecy and Bangkok 2024"
+    ],
+    "used": null,
+    "rejected_because": "mainland Chinese title not confirmed"
+   },
+   {
+    "area": 27,
+    "query": "豆瓣2025年度读书榜单 外国文学 诗歌 (+ fetched yzwb 2025-12-18 article)",
+    "top_results": [
+     "云朵的道路 (essays, 2025)",
+     "白鹤亮翅 (translated novel, 2025)",
+     "手持一束光 (poetry, 2025)",
+     "白象 (stories, 2025)"
+    ],
+    "used": "云朵的道路; 白鹤亮翅; 手持一束光",
+    "rejected_because": null
+   }
+  ],
+  "thoughts": {
+   "fresh_written": [
+    "娃剩的那口甜",
+    "动物也在看你"
+   ],
+   "library_used": [],
+   "live_source_tried": "none this run (fresh lines from the day)"
+  },
+  "corner": {
+   "idiom_a": "物我两忘",
+   "idiom_b": "风清月白",
+   "explanations": {
+    "物我两忘": "外物自我皆忘",
+    "风清月白": "夜景幽美宜人"
+   }
+  },
+  "scores": [
+   {
+    "item": "晚饭来盘青菜",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "咸了多喝白水",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "看生息之地吧",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "拍动物的眼睛",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "早餐配得真好",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "逛园也算走路",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "读云朵的道路",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "教桂学动物叫",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "娃剩的那口甜",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "听沉没的教堂",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "拍云层的纹理",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "煮壶大麦茶喝",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "和桂画圣诞树",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "傍晚去看海浪",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "给林按按小脚",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "外物自我皆忘",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "累了就坐一会",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "读手持一束光",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "塔林老城散步",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "和桂玩动物园",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "今晚早点躺平",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "读白鹤亮翅吧",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "拍窗边的逆光",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "刷牙单脚站立",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "动物也在看你",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "舞伎家料理人",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "读两章陆小凤",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "写下三件好事",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "晚饭吃慢一点",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "睡前做婴儿式",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "傍晚听段爵士",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "夜景幽美宜人",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "看我的太阳吧",
+    "score": 3,
+    "replaced": "title not confirmed; replaced by 听沉没的教堂"
+   },
+   {
+    "item": "今天冲个快澡",
+    "score": 3,
+    "replaced": "repeat within 24 h"
+   }
+  ],
+  "checks": {
+   "read_health_folder_interests_roster_libraries": true,
+   "computed_health": true,
+   "searches_logged": true,
+   "simplified_mainland": true,
+   "one_thought_per_page": true,
+   "three_try_three_rec_per_page": true,
+   "rec_not_seen_not_30d": true,
+   "explore_on_page_b": true,
+   "dish_due": "not at 14:23",
+   "sequels_kin_considered": true,
+   "half_new_2024_2026": true,
+   "no_24h_repeat_itemwise": true,
+   "grid_format_12x8": true,
+   "corner_order_BBAAAB": true,
+   "opencc_t2s_unchanged": true,
+   "item1_subtopic_differs": true,
+   "privacy_scan": true
+  }
+ },
+ {
   "time": "2026-12-18T02:23:00Z",
   "day_type": "holiday, kids home (home-type)",
   "health": {

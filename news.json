@@ -1,264 +1,264 @@
 {
- "updated": "2026-12-18T02:23:00Z",
+ "updated": "2026-12-18T03:23:00Z",
  "day_type": "holiday, kids home (home-type)",
  "health_status": "ok",
  "items": [
   {
-   "title": "今天标准减半",
-   "area": 19,
-   "category": "压力",
-   "source": "intervals.icu + logs",
-   "url": "",
-   "why": "A demanding morning; lower the bar for the rest of the day."
-  },
-  {
-   "title": "加工肉连两天",
+   "title": "晚饭来盘青菜",
    "area": 19,
    "category": "饮食",
-   "source": "food log",
+   "source": "",
    "url": "",
-   "why": "Processed meat at dinner yesterday and at lunch today (food log trend)."
+   "why": "健康趋势判断（intervals.icu 与饮食趋势）"
   },
   {
-   "title": "今晚清淡些吧",
+   "title": "咸了多喝白水",
+   "area": 19,
+   "category": "照顾",
+   "source": "",
+   "url": "",
+   "why": "健康趋势判断（intervals.icu 与饮食趋势）"
+  },
+  {
+   "title": "看生息之地吧",
+   "area": 27,
+   "category": "a",
+   "source": "",
+   "url": "",
+   "why": "艺术片或小众作品推荐，二〇二四至二〇二六年新作优先"
+  },
+  {
+   "title": "拍动物的眼睛",
+   "area": 26,
+   "category": "",
+   "source": "",
+   "url": "",
+   "why": "今天可做的小事"
+  },
+  {
+   "title": "早餐配得真好",
    "area": 19,
    "category": "饮食",
-   "source": "food log",
+   "source": "",
    "url": "",
-   "why": "Balance the processed-meat streak with a light dinner."
+   "why": "健康趋势判断（intervals.icu 与饮食趋势）"
   },
   {
-   "title": "一周练了三天",
+   "title": "逛园也算走路",
    "area": 19,
    "category": "活动",
-   "source": "intervals.icu",
+   "source": "",
    "url": "",
-   "why": "Sessions on 3 of the last 7 days (walk, strength, core); today's core session done, no more training needed."
+   "why": "健康趋势判断（intervals.icu 与饮食趋势）"
   },
   {
-   "title": "呼气比吸气长",
+   "title": "读云朵的道路",
+   "area": 27,
+   "category": "c",
+   "source": "",
+   "url": "",
+   "why": "艺术片或小众作品推荐，二〇二四至二〇二六年新作优先"
+  },
+  {
+   "title": "教桂学动物叫",
+   "area": 26,
+   "category": "",
+   "source": "",
+   "url": "",
+   "why": "今天可做的小事"
+  },
+  {
+   "title": "娃剩的那口甜",
+   "area": 20,
+   "category": "今日",
+   "source": "",
+   "url": "",
+   "why": "今日"
+  },
+  {
+   "title": "听沉没的教堂",
+   "area": 27,
+   "category": "f",
+   "source": "",
+   "url": "",
+   "why": "艺术片或小众作品推荐，二〇二四至二〇二六年新作优先"
+  },
+  {
+   "title": "拍云层的纹理",
+   "area": 26,
+   "category": "",
+   "source": "",
+   "url": "",
+   "why": "今天可做的小事"
+  },
+  {
+   "title": "煮壶大麦茶喝",
+   "area": 26,
+   "category": "",
+   "source": "",
+   "url": "",
+   "why": "今天可做的小事"
+  },
+  {
+   "title": "和桂画圣诞树",
+   "area": 26,
+   "category": "",
+   "source": "",
+   "url": "",
+   "why": "今天可做的小事"
+  },
+  {
+   "title": "傍晚去看海浪",
+   "area": 26,
+   "category": "",
+   "source": "",
+   "url": "",
+   "why": "今天可做的小事"
+  },
+  {
+   "title": "给林按按小脚",
+   "area": 26,
+   "category": "",
+   "source": "",
+   "url": "",
+   "why": "今天可做的小事"
+  },
+  {
+   "title": "外物自我皆忘",
+   "area": 25,
+   "category": "物我两忘",
+   "source": "",
+   "url": "",
+   "why": "成语释义（chengyu.txt）"
+  },
+  {
+   "title": "累了就坐一会",
    "area": 19,
    "category": "压力",
-   "source": "今日",
+   "source": "",
    "url": "",
-   "why": "Simple stress relief: long exhale."
+   "why": "健康趋势判断（intervals.icu 与饮食趋势）"
   },
   {
-   "title": "看情感价值吧",
+   "title": "读手持一束光",
    "area": 27,
-   "category": "a 电影",
-   "source": "Cannes 2025",
+   "category": "d",
+   "source": "",
    "url": "",
-   "why": "Sentimental Value (2025), Cannes Grand Prix; memory, family, a house."
+   "why": "艺术片或小众作品推荐，二〇二四至二〇二六年新作优先"
   },
   {
-   "title": "和桂捡小贝壳",
+   "title": "塔林老城散步",
+   "area": 28,
+   "category": "远",
+   "source": "",
+   "url": "",
+   "why": "新体验库"
+  },
+  {
+   "title": "和桂玩动物园",
    "area": 26,
-   "category": "陪娃",
-   "source": "今日",
+   "category": "",
+   "source": "",
    "url": "",
-   "why": "Beach shell hunt with the toddler."
+   "why": "今天可做的小事"
   },
   {
-   "title": "看蓦然回首吧",
-   "area": 27,
-   "category": "e 动画",
-   "source": "2024",
-   "url": "",
-   "why": "Look Back (2024) anime film, from the creator of a series he loves."
-  },
-  {
-   "title": "蒸碗水蛋吃吧",
-   "area": 26,
-   "category": "做菜",
-   "source": "今日",
-   "url": "",
-   "why": "Light steamed egg for a lighter dinner."
-  },
-  {
-   "title": "看我的阿勒泰",
-   "area": 27,
-   "category": "b 剧集",
-   "source": "2024",
-   "url": "",
-   "why": "To the Wonder (2024), poetic literary series."
-  },
-  {
-   "title": "拍林林的小脚",
-   "area": 26,
-   "category": "摄影",
-   "source": "今日",
-   "url": "",
-   "why": "Photograph the baby's feet."
-  },
-  {
-   "title": "睡醒问题变小",
-   "area": 20,
-   "category": "随想-a",
-   "source": "库",
-   "url": "",
-   "why": "Library thought."
-  },
-  {
-   "title": "赤脚踩踩草地",
-   "area": 26,
-   "category": "身体",
-   "source": "今日",
-   "url": "",
-   "why": "Barefoot on the lawn."
-  },
-  {
-   "title": "重开足球经理",
-   "area": 26,
-   "category": "旧爱好",
-   "source": "今日",
-   "url": "",
-   "why": "Old hobby revisited."
-  },
-  {
-   "title": "给娃录段声音",
-   "area": 26,
-   "category": "陪娃",
-   "source": "今日",
-   "url": "",
-   "why": "Record the kids' voices now."
-  },
-  {
-   "title": "残存珍贵片段",
-   "area": 25,
-   "category": "成语解释",
-   "source": "chengyu.txt",
-   "url": "",
-   "why": "Explains 吉光片羽 in the corner."
-  },
-  {
-   "title": "睡前身体扫描",
+   "title": "今晚早点躺平",
    "area": 19,
    "category": "睡眠",
-   "source": "routine",
+   "source": "",
    "url": "",
-   "why": "Body scan in bed tonight, aiming to be asleep by 21:00."
+   "why": "健康趋势判断（intervals.icu 与饮食趋势）"
   },
   {
-   "title": "眼罩放在枕边",
-   "area": 21,
-   "category": "照顾",
-   "source": "routine",
-   "url": "",
-   "why": "Prepare eye mask for an early night."
-  },
-  {
-   "title": "饭后别马上躺",
-   "area": 21,
-   "category": "照顾",
-   "source": "今日",
-   "url": "",
-   "why": "Gentle after-dinner habit."
-  },
-  {
-   "title": "看电影粗野派",
+   "title": "读白鹤亮翅吧",
    "area": 27,
-   "category": "a 电影",
-   "source": "Venice 2024",
+   "category": "c",
+   "source": "",
    "url": "",
-   "why": "The Brutalist (2024), Venice Silver Lion; brutalist architecture."
+   "why": "艺术片或小众作品推荐，二〇二四至二〇二六年新作优先"
   },
   {
-   "title": "菲利普岛企鹅",
-   "area": 28,
-   "category": "近",
-   "source": "experiences library",
-   "url": "",
-   "why": "Little penguin parade, summer season."
-  },
-  {
-   "title": "看夏目第七季",
-   "area": 27,
-   "category": "e 动画",
-   "source": "2024",
-   "url": "",
-   "why": "Natsume's Book of Friends season 7 (2024), sequel to a series he loves."
-  },
-  {
-   "title": "和桂画粉笔画",
+   "title": "拍窗边的逆光",
    "area": 26,
-   "category": "陪娃",
-   "source": "今日",
+   "category": "",
+   "source": "",
    "url": "",
-   "why": "Chalk drawing with the toddler."
+   "why": "今天可做的小事"
   },
   {
-   "title": "看左撇子女孩",
-   "area": 27,
-   "category": "a 电影",
-   "source": "2025",
-   "url": "",
-   "why": "Left-Handed Girl (2025), Cannes Critics' Week, Golden Horse nominee."
-  },
-  {
-   "title": "树下读几页书",
+   "title": "刷牙单脚站立",
    "area": 26,
-   "category": "自然",
-   "source": "今日",
+   "category": "",
+   "source": "",
    "url": "",
-   "why": "Read under the shade tree."
+   "why": "今天可做的小事"
   },
   {
-   "title": "读不做告别吧",
-   "area": 27,
-   "category": "c 小说",
-   "source": "2024",
-   "url": "",
-   "why": "We Do Not Part, Chinese edition 2024; memory and snow."
-  },
-  {
-   "title": "拍一张对称照",
-   "area": 26,
-   "category": "摄影",
-   "source": "今日",
-   "url": "",
-   "why": "Symmetry photo."
-  },
-  {
-   "title": "锅里汤咕嘟响",
+   "title": "动物也在看你",
    "area": 20,
-   "category": "随想-c",
-   "source": "库",
+   "category": "今日",
+   "source": "",
    "url": "",
-   "why": "Library thought (compressed)."
+   "why": "今日"
   },
   {
-   "title": "给娃唱首老歌",
+   "title": "舞伎家料理人",
+   "area": 27,
+   "category": "b",
+   "source": "",
+   "url": "",
+   "why": "艺术片或小众作品推荐，二〇二四至二〇二六年新作优先"
+  },
+  {
+   "title": "读两章陆小凤",
    "area": 26,
-   "category": "陪娃",
-   "source": "今日",
+   "category": "",
+   "source": "",
    "url": "",
-   "why": "Sing an old song to the kids."
+   "why": "今天可做的小事"
   },
   {
-   "title": "折只纸船给桂",
+   "title": "写下三件好事",
    "area": 26,
-   "category": "陪娃",
-   "source": "今日",
+   "category": "",
+   "source": "",
    "url": "",
-   "why": "Fold a paper boat."
+   "why": "今天可做的小事"
   },
   {
-   "title": "睡前热水洗脸",
-   "area": 21,
-   "category": "照顾",
-   "source": "今日",
+   "title": "晚饭吃慢一点",
+   "area": 19,
+   "category": "饮食",
+   "source": "",
    "url": "",
-   "why": "Warm face wash before bed."
+   "why": "健康趋势判断（intervals.icu 与饮食趋势）"
   },
   {
-   "title": "残存珍贵片段",
+   "title": "睡前做婴儿式",
+   "area": 26,
+   "category": "",
+   "source": "",
+   "url": "",
+   "why": "今天可做的小事"
+  },
+  {
+   "title": "傍晚听段爵士",
+   "area": 26,
+   "category": "",
+   "source": "",
+   "url": "",
+   "why": "今天可做的小事"
+  },
+  {
+   "title": "夜景幽美宜人",
    "area": 25,
-   "category": "成语解释",
-   "source": "chengyu.txt",
+   "category": "风清月白",
+   "source": "",
    "url": "",
-   "why": "Explains 吉光片羽 in the corner."
+   "why": "成语释义（chengyu.txt）"
   }
  ],
- "text": "今天标准减半加工肉连两天\n今晚清淡些吧一周练了三天\n呼气比吸气长看情感价值吧\n和桂捡小贝壳看蓦然回首吧\n睡前身体扫描眼罩放在枕边\n饭后别马上躺看电影粗野派\n菲利普岛企鹅看夏目第七季\n和桂画粉笔画看左撇子女孩\n蒸碗水蛋吃吧看我的阿勒泰\n拍林林的小脚睡醒问题变小\n赤脚踩踩草地重开足球经理\n给娃录段声音残存珍贵片段\n树下读几页书读不做告别吧\n拍一张对称照锅里汤咕嘟响\n给娃唱首老歌折只纸船给桂\n睡前热水洗脸残存珍贵片段"
+ "text": "晚饭来盘青菜咸了多喝白水\n看生息之地吧拍动物的眼睛\n早餐配得真好逛园也算走路\n读云朵的道路教桂学动物叫\n累了就坐一会读手持一束光\n塔林老城散步和桂玩动物园\n今晚早点躺平读白鹤亮翅吧\n拍窗边的逆光刷牙单脚站立\n娃剩的那口甜听沉没的教堂\n拍云层的纹理煮壶大麦茶喝\n和桂画圣诞树傍晚去看海浪\n给林按按小脚外物自我皆忘\n动物也在看你舞伎家料理人\n读两章陆小凤写下三件好事\n晚饭吃慢一点睡前做婴儿式\n傍晚听段爵士夜景幽美宜人"
 }
