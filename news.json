@@ -1,194 +1,218 @@
 {
- "updated": "2026-12-18T08:23:00Z",
+ "updated": "2026-12-18T09:23:00Z",
  "day_type": "holiday, kids home (home-type)",
  "health_status": "ok",
  "items": [
   {
-   "title": "这顿蔬菜够了",
-   "area": 19,
-   "category": "饮食",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "晚饭有一大份炒蔬菜"
-  },
-  {
-   "title": "这周觉睡够了",
+   "title": "现在就去洗漱",
    "area": 19,
    "category": "睡眠",
    "source": "intervals.icu",
    "url": "",
-   "why": "七天平均睡眠七点八小时高于四周均值七点三"
+   "why": "睡前洗漱提示"
   },
   {
-   "title": "九点前关灯睡",
+   "title": "心率变异回升",
+   "area": 19,
+   "category": "恢复",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "近两晚心率变异二十八，高于四周均值约二十五"
+  },
+  {
+   "title": "手机留在客厅",
    "area": 19,
    "category": "睡眠",
    "source": "intervals.icu",
    "url": "",
-   "why": "夜奶前那段觉最要紧"
+   "why": "健康提示"
   },
   {
-   "title": "看父母姐弟吧",
-   "area": 27,
-   "category": "电影",
-   "source": "推荐",
+   "title": "明早拍逆光浪",
+   "area": 26,
+   "category": "摄影",
+   "source": "自选",
    "url": "",
-   "why": "二零二五年威尼斯金狮奖"
+   "why": "今晚或明天可做的小事"
   },
   {
-   "title": "给方案这招灵",
+   "title": "看普通事故吧",
+   "area": 27,
+   "category": "普通事故",
+   "source": "自选",
+   "url": "",
+   "why": "近年文艺作品推荐"
+  },
+  {
+   "title": "今晚记得牙线",
    "area": 19,
-   "category": "压力",
+   "category": "照顾",
    "source": "intervals.icu",
    "url": "",
-   "why": "直接给方案少内耗"
+   "why": "健康提示"
   },
   {
-   "title": "明天背娃散步",
-   "area": 19,
-   "category": "活动",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "明天在家带娃只做带娃能做的运动"
-  },
-  {
-   "title": "追剧借命而生",
+   "title": "读雪地里的橙",
    "area": 27,
-   "category": "剧集",
-   "source": "推荐",
+   "category": "雪地里的橙",
+   "source": "自选",
    "url": "",
-   "why": "二零二五年悬疑剧，粗粝的追逃"
+   "why": "近年文艺作品推荐"
   },
   {
-   "title": "有人做饭真香",
+   "title": "别人家灯也暖",
    "area": 20,
    "category": "今日",
-   "source": "今日",
+   "source": "自选",
    "url": "",
    "why": "今日"
   },
   {
-   "title": "给桂编个故事",
-   "area": 26,
-   "category": "陪娃",
-   "source": "今日",
+   "title": "夜奶后不看表",
+   "area": 19,
+   "category": "睡眠",
+   "source": "intervals.icu",
    "url": "",
-   "why": "睡前陪娃"
+   "why": "健康提示"
   },
   {
-   "title": "晚霞晾在绳上",
+   "title": "听献给阿丽娜",
+   "area": 27,
+   "category": "献给阿丽娜",
+   "source": "自选",
+   "url": "",
+   "why": "近年文艺作品推荐"
+  },
+  {
+   "title": "带桂赤脚踩沙",
+   "area": 26,
+   "category": "带娃",
+   "source": "自选",
+   "url": "",
+   "why": "今晚或明天可做的小事"
+  },
+  {
+   "title": "和桂揉面团吧",
+   "area": 26,
+   "category": "带娃",
+   "source": "自选",
+   "url": "",
+   "why": "今晚或明天可做的小事"
+  },
+  {
+   "title": "关灯静坐一会",
+   "area": 26,
+   "category": "身体",
+   "source": "自选",
+   "url": "",
+   "why": "今晚或明天可做的小事"
+  },
+  {
+   "title": "小手凉成贝壳",
    "area": 30,
    "category": "诗",
-   "source": "原创",
+   "source": "自选",
    "url": "",
-   "why": "原创"
+   "why": "原创短诗"
   },
   {
-   "title": "窗边坐五分钟",
+   "title": "明早煮碗燕麦",
    "area": 26,
-   "category": "身体",
-   "source": "今日",
+   "category": "做饭",
+   "source": "自选",
    "url": "",
-   "why": "饭后静坐"
+   "why": "今晚或明天可做的小事"
   },
   {
-   "title": "听西西里舞曲",
-   "area": 27,
-   "category": "音乐",
-   "source": "推荐",
-   "url": "",
-   "why": "古典小品"
-  },
-  {
-   "title": "睡前开开髋吧",
-   "area": 26,
-   "category": "身体",
-   "source": "今日",
-   "url": "",
-   "why": "不压手腕的拉伸"
-  },
-  {
-   "title": "和林林贴贴脸",
-   "area": 26,
-   "category": "陪娃",
-   "source": "今日",
-   "url": "",
-   "why": "陪娃"
-  },
-  {
-   "title": "夜里拍盏台灯",
-   "area": 26,
-   "category": "摄影",
-   "source": "今日",
-   "url": "",
-   "why": "夜景摄影"
-  },
-  {
-   "title": "亲友深夜聚谈",
+   "title": "如冬阳暖人心",
    "area": 25,
-   "category": "释义",
-   "source": "成语库",
+   "category": "冬日可爱",
+   "source": "自选",
    "url": "",
-   "why": "剪烛西窗释义"
+   "why": "成语释义"
   },
   {
-   "title": "早饭后再咖啡",
+   "title": "把今天放下吧",
    "area": 19,
-   "category": "饮食",
+   "category": "压力",
    "source": "intervals.icu",
    "url": "",
-   "why": "空腹咖啡会压住食欲"
+   "why": "健康提示"
   },
   {
-   "title": "明天水壶随身",
-   "area": 19,
-   "category": "照顾",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "今天补水跟不上"
-  },
-  {
-   "title": "明早顺手刮胡",
-   "area": 21,
-   "category": "照顾",
-   "source": "自我照顾记录",
-   "url": "",
-   "why": "上次刮胡子是三天前"
-  },
-  {
-   "title": "看寂静的朋友",
+   "title": "看望向太阳吧",
    "area": 27,
-   "category": "电影",
-   "source": "推荐",
+   "category": "望向太阳",
+   "source": "自选",
    "url": "",
-   "why": "二零二五年威尼斯竞赛片，关于一棵树"
+   "why": "近年文艺作品推荐"
   },
   {
-   "title": "剩饭留作午饭",
+   "title": "明早先晒晒光",
    "area": 19,
-   "category": "饮食",
+   "category": "睡眠",
    "source": "intervals.icu",
    "url": "",
-   "why": "晚饭剩的留作明天午饭"
+   "why": "健康提示"
   },
   {
-   "title": "少女峰看云海",
+   "title": "追剧沙尘暴吧",
+   "area": 27,
+   "category": "沙尘暴",
+   "source": "自选",
+   "url": "",
+   "why": "近年文艺作品推荐"
+  },
+  {
+   "title": "睡前不看新闻",
+   "area": 19,
+   "category": "睡眠",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "健康提示"
+  },
+  {
+   "title": "看奇诺之旅吧",
+   "area": 27,
+   "category": "奇诺之旅",
+   "source": "自选",
+   "url": "",
+   "why": "近年文艺作品推荐"
+  },
+  {
+   "title": "点一支线香吧",
    "area": 28,
-   "category": "远",
-   "source": "新体验库",
+   "category": "家",
+   "source": "自选",
    "url": "",
    "why": "新体验库"
   },
   {
-   "title": "追番怪化猫吧",
-   "area": 27,
-   "category": "动画",
-   "source": "推荐",
+   "title": "和桂听海螺声",
+   "area": 26,
+   "category": "带娃",
+   "source": "自选",
    "url": "",
-   "why": "物怪的前身，和风怪谈"
+   "why": "今晚或明天可做的小事"
   },
   {
-   "title": "风铃叮当作响",
+   "title": "躺着做蝴蝶式",
+   "area": 26,
+   "category": "身体",
+   "source": "自选",
+   "url": "",
+   "why": "今晚或明天可做的小事"
+  },
+  {
+   "title": "拍邻家圣诞灯",
+   "area": 26,
+   "category": "摄影",
+   "source": "自选",
+   "url": "",
+   "why": "今晚或明天可做的小事"
+  },
+  {
+   "title": "九点被窝最贵",
    "area": 20,
    "category": "库",
    "source": "库",
@@ -196,69 +220,45 @@
    "why": "库"
   },
   {
-   "title": "开窗听海浪声",
-   "area": 26,
-   "category": "自然",
-   "source": "今日",
-   "url": "",
-   "why": "海边夜晚"
-  },
-  {
-   "title": "月亮靠在窗框",
+   "title": "灯给夜打补丁",
    "area": 30,
    "category": "诗",
-   "source": "原创",
+   "source": "自选",
    "url": "",
-   "why": "原创"
+   "why": "原创短诗"
   },
   {
-   "title": "陪桂浇浇花吧",
+   "title": "明天陪娃午睡",
+   "area": 19,
+   "category": "照顾",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "健康提示"
+  },
+  {
+   "title": "和桂数海鸥吧",
    "area": 26,
-   "category": "陪娃",
-   "source": "今日",
+   "category": "带娃",
+   "source": "自选",
    "url": "",
-   "why": "明天在家带娃"
+   "why": "今晚或明天可做的小事"
   },
   {
-   "title": "听吉诺佩蒂吧",
-   "area": 27,
-   "category": "音乐",
-   "source": "推荐",
-   "url": "",
-   "why": "钢琴小品"
-  },
-  {
-   "title": "试做蒜蓉菠菜",
+   "title": "睡前写两行字",
    "area": 26,
-   "category": "做菜",
-   "source": "今日",
+   "category": "书写",
+   "source": "自选",
    "url": "",
-   "why": "健康家常菜"
+   "why": "今晚或明天可做的小事"
   },
   {
-   "title": "看港片文雀吧",
-   "area": 27,
-   "category": "电影",
-   "source": "推荐",
-   "url": "",
-   "why": "银河映像的冷门作品"
-  },
-  {
-   "title": "陪林看窗外树",
-   "area": 26,
-   "category": "陪娃",
-   "source": "今日",
-   "url": "",
-   "why": "看窗外"
-  },
-  {
-   "title": "晚年逗孙之乐",
+   "title": "纵情山水之间",
    "area": 25,
-   "category": "释义",
-   "source": "成语库",
+   "category": "放情丘壑",
+   "source": "自选",
    "url": "",
-   "why": "含饴弄孙释义"
+   "why": "成语释义"
   }
  ],
- "text": "这顿蔬菜够了这周觉睡够了\n九点前关灯睡看父母姐弟吧\n给方案这招灵明天背娃散步\n追剧借命而生有人做饭真香\n早饭后再咖啡明天水壶随身\n明早顺手刮胡看寂静的朋友\n剩饭留作午饭少女峰看云海\n追番怪化猫吧风铃叮当作响\n给桂编个故事晚霞晾在绳上\n窗边坐五分钟听西西里舞曲\n睡前开开髋吧和林林贴贴脸\n夜里拍盏台灯亲友深夜聚谈\n开窗听海浪声月亮靠在窗框\n陪桂浇浇花吧听吉诺佩蒂吧\n试做蒜蓉菠菜看港片文雀吧\n陪林看窗外树晚年逗孙之乐"
+ "text": "现在就去洗漱心率变异回升\n手机留在客厅明早拍逆光浪\n看普通事故吧今晚记得牙线\n读雪地里的橙别人家灯也暖\n把今天放下吧看望向太阳吧\n明早先晒晒光追剧沙尘暴吧\n睡前不看新闻看奇诺之旅吧\n点一支线香吧和桂听海螺声\n夜奶后不看表听献给阿丽娜\n带桂赤脚踩沙和桂揉面团吧\n关灯静坐一会小手凉成贝壳\n明早煮碗燕麦如冬阳暖人心\n躺着做蝴蝶式拍邻家圣诞灯\n九点被窝最贵灯给夜打补丁\n明天陪娃午睡和桂数海鸥吧\n睡前写两行字纵情山水之间"
 }
