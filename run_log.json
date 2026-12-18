@@ -1,5 +1,178 @@
 [
  {
+  "time": "2026-12-18T02:23:00Z",
+  "day_type": "holiday, kids home (home-type)",
+  "health": {
+   "facets": {
+    "sleep_last_h": 7.24,
+    "sleep_score_last": 68,
+    "deep_last_min": 22,
+    "hrv_last": 28,
+    "hrv_28d_mean": 25.5,
+    "stress_index_last": 5.42,
+    "ctl": 6.42,
+    "active_days_last7": 3,
+    "workout_logged_today": true,
+    "wellness_changed_since_last_run": false,
+    "new_activity_since_last_run": false
+   },
+   "finding": "Wellness and activities unchanged since 12:23. Item 1 subtopic 压力 (last two: 活动, 饮食): a demanding home morning, so lower the bar for the afternoon plus a long-exhale cue. Food trend: processed meat at dinner yesterday and lunch today, so a light dinner. Movement: sessions on 3 of the last 7 days (new conclusion), core done today so no further training prompt. Page B: sleep prep (body scan, eye mask by the pillow) for the 21:00 goal.",
+   "line1_subtopic": "压力"
+  },
+  "weather": "Open-Meteo: max 17, overcast, gusts to 50, rain under 3 percent, UV 9 (already shown today); BOM fire weather warning not for this district; CFA Central no total fire ban, moderate; no weather item",
+  "calendar": "no events in next 30 h; no item",
+  "citations": "no scholar alert emails in the last day",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news this week",
+    "top_results": [
+     "GOG weekly sale isometric RPGs (undated)",
+     "Owlcat 10 years interview (older)",
+     "Archaelund reveal (older)"
+    ],
+    "used": null,
+    "rejected_because": "nothing within 7 days not already covered"
+   },
+   {
+    "area": 5,
+    "query": "Baldur's Gate 3 OR Pathfinder OR Underrail OR Shadowrun mod patch December 2026",
+    "top_results": [
+     "BG3 free content patch 2026 (Feb 2026)",
+     "BG3 modders campaign-sized expansions (undated)"
+    ],
+    "used": null,
+    "rejected_because": "older than 7 days"
+   },
+   {
+    "area": 5,
+    "query": "site check PC Gamer: PC Gamer RPG news December 17 2026 (+ fetched PC Gamer December 2026 release calendar)",
+    "top_results": [
+     "Path of Exile 2 1.0 (11 Dec)",
+     "Frostpunk 2 DLC (14 Dec)",
+     "Nioh 3 DLC (17 Dec)",
+     "Rogue Trader expansion (8 Dec, already shown)"
+    ],
+    "used": null,
+    "rejected_because": "action RPGs or not CRPGs; Rogue Trader older and shown"
+   },
+   {
+    "area": 2,
+    "query": "RBA Fed oil price markets news December 18 2026",
+    "top_results": [
+     "RBA holds at 4.85 (8 Dec 2026)"
+    ],
+    "used": null,
+    "rejected_because": "no new rate move, war escalation or crash this week"
+   },
+   {
+    "area": 27,
+    "query": "情感价值 约阿希姆·提尔 戛纳评审团大奖 豆瓣",
+    "top_results": [
+     "Sentimental Value reviews (2025-2026)"
+    ],
+    "used": "情感价值",
+    "rejected_because": null
+   },
+   {
+    "area": 27,
+    "query": "蓦然回首 藤本树 剧场版 2024 豆瓣",
+    "top_results": [
+     "jiemian, gcores, bilibili pages for 蓦然回首"
+    ],
+    "used": "蓦然回首",
+    "rejected_because": null
+   },
+   {
+    "area": 27,
+    "query": "韩江 不做告别 中文版 出版 2024",
+    "top_results": [
+     "LTI Korea translated books",
+     "bjnews, yicai articles"
+    ],
+    "used": "不做告别",
+    "rejected_because": null
+   }
+  ],
+  "thoughts": {
+   "fresh_written": [],
+   "library_used": [
+    "睡醒问题变小了 -> 睡醒问题变小",
+    "汤在锅里咕嘟响 -> 锅里汤咕嘟响"
+   ],
+   "live_source_tried": "none this run (library sufficed)"
+  },
+  "corner": {
+   "lines": [
+    "闻香小口",
+    "看云慢呼",
+    "松肩放慢",
+    "遮阳擦霜",
+    "行住坐卧",
+    "吉光片羽"
+   ],
+   "kinds": [
+    "moment",
+    "moment",
+    "moment",
+    "tips2",
+    "zen4",
+    "chengyu"
+   ],
+   "urgent": false,
+   "reason": "no event within 75 min, no rain, no weather danger; quota used"
+  },
+  "scores": [
+   {
+    "item": "all 32 items",
+    "score": "4-5",
+    "replaced": [
+     "午后闭眼十分 (near-dup of 午后瞇十分钟)",
+     "晚饭换成鱼虾 (same idea as yesterday's 换鱼 cue)",
+     "下午喝杯温水 (restated hydration)",
+     "和桂桂躺看云 (near-dup of 数云朵)"
+    ]
+   }
+  ],
+  "checks": {
+   "grid_shape": true,
+   "corner_shape": true,
+   "opencc_stable": true,
+   "pageA_one_thought": true,
+   "pageA_try3": true,
+   "pageA_rec3": true,
+   "pageA_rec_kinds3": true,
+   "pageA_max1game": true,
+   "pageA_idiom_expl": true,
+   "pageB_one_thought": true,
+   "pageB_try3": true,
+   "pageB_rec3": true,
+   "pageB_rec_kinds3": true,
+   "pageB_max1game": true,
+   "pageB_idiom_expl": true,
+   "explore_one_on_B": true,
+   "no_cross_page_dup": true,
+   "no_24h_repeat": true,
+   "rec_not_30d": true,
+   "rec_not_in_interests": true,
+   "explore_30d": true,
+   "item1_subtopic": true,
+   "searches_ok": true,
+   "new_half_rule": true,
+   "read_health_folder": true,
+   "read_interests_and_roster": true,
+   "read_libraries": true,
+   "health_computed_fresh": true,
+   "required_searches_logged": true,
+   "simplified_mainland": true,
+   "thought_good_aftertaste": true,
+   "rec_artHouse_not_seen": true,
+   "looked_for_kin": true,
+   "dish_not_due": true,
+   "privacy": true
+  }
+ },
+ {
   "time": "2026-12-18T01:23:00Z",
   "day_type": "holiday, kids home (home-type)",
   "health": {

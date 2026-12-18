@@ -1,264 +1,264 @@
 {
- "updated": "2026-12-18T01:23:00Z",
+ "updated": "2026-12-18T02:23:00Z",
  "day_type": "holiday, kids home (home-type)",
  "health_status": "ok",
  "items": [
   {
-   "title": "平板撐一分多",
+   "title": "今天标准减半",
    "area": 19,
-   "category": "活動",
+   "category": "压力",
+   "source": "intervals.icu + logs",
+   "url": "",
+   "why": "A demanding morning; lower the bar for the rest of the day."
+  },
+  {
+   "title": "加工肉连两天",
+   "area": 19,
+   "category": "饮食",
+   "source": "food log",
+   "url": "",
+   "why": "Processed meat at dinner yesterday and at lunch today (food log trend)."
+  },
+  {
+   "title": "今晚清淡些吧",
+   "area": 19,
+   "category": "饮食",
+   "source": "food log",
+   "url": "",
+   "why": "Balance the processed-meat streak with a light dinner."
+  },
+  {
+   "title": "一周练了三天",
+   "area": 19,
+   "category": "活动",
    "source": "intervals.icu",
    "url": "",
-   "why": "Core session of about 1 min 17 s logged today."
+   "why": "Sessions on 3 of the last 7 days (walk, strength, core); today's core session done, no more training needed."
   },
   {
-   "title": "昨今兩天都練",
+   "title": "呼气比吸气长",
    "area": 19,
-   "category": "活動",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "Sessions logged yesterday and today."
-  },
-  {
-   "title": "累了先深呼吸",
-   "area": 19,
-   "category": "壓力",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "A demanding morning; a short breathing break."
-  },
-  {
-   "title": "上午真辛苦了",
-   "area": 19,
-   "category": "壓力",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "A demanding home morning; acknowledge it."
-  },
-  {
-   "title": "看電影大濛吧",
-   "area": 27,
-   "category": "a 電影",
-   "source": "推薦",
-   "url": "",
-   "why": "Art-house or niche pick, released 2024-2026 or a deep cut."
-  },
-  {
-   "title": "今晚涼拌豆腐",
-   "area": 26,
-   "category": "做菜",
-   "source": "試試",
-   "url": "",
-   "why": "Small pleasant thing for a home day."
-  },
-  {
-   "title": "看狂野時代吧",
-   "area": 27,
-   "category": "a 電影",
-   "source": "推薦",
-   "url": "",
-   "why": "Art-house or niche pick, released 2024-2026 or a deep cut."
-  },
-  {
-   "title": "和桂桂數雲朵",
-   "area": 26,
-   "category": "陪娃",
-   "source": "試試",
-   "url": "",
-   "why": "Small pleasant thing for a home day."
-  },
-  {
-   "title": "東京都同情塔",
-   "area": 27,
-   "category": "c 小說",
-   "source": "推薦",
-   "url": "",
-   "why": "Art-house or niche pick, released 2024-2026 or a deep cut."
-  },
-  {
-   "title": "拍風吹動的草",
-   "area": 26,
-   "category": "攝影",
-   "source": "試試",
-   "url": "",
-   "why": "Small pleasant thing for a home day."
-  },
-  {
-   "title": "玩公民沉睡者",
-   "area": 27,
-   "category": "g 遊戲",
-   "source": "推薦",
-   "url": "",
-   "why": "Art-house or niche pick, released 2024-2026 or a deep cut."
-  },
-  {
-   "title": "和桂拓印樹葉",
-   "area": 26,
-   "category": "陪娃",
-   "source": "試試",
-   "url": "",
-   "why": "Small pleasant thing for a home day."
-  },
-  {
-   "title": "聽一曲雨樹吧",
-   "area": 27,
-   "category": "f 音樂",
-   "source": "推薦",
-   "url": "",
-   "why": "Art-house or niche pick, released 2024-2026 or a deep cut."
-  },
-  {
-   "title": "坐門口聽風聲",
-   "area": 26,
-   "category": "自然",
-   "source": "試試",
-   "url": "",
-   "why": "Small pleasant thing for a home day."
-  },
-  {
-   "title": "翻書沙沙作響",
-   "area": 20,
-   "category": "隨想-c",
-   "source": "庫",
-   "url": "",
-   "why": "Shower thought."
-  },
-  {
-   "title": "品格清高脫俗",
-   "area": 25,
-   "category": "成語解釋",
-   "source": "角落成語",
-   "url": "",
-   "why": "Explains the corner idiom 松風水月."
-  },
-  {
-   "title": "今天不必再練",
-   "area": 19,
-   "category": "活動",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "Workout already logged today, so no more movement prompts."
-  },
-  {
-   "title": "出門先擦防曬",
-   "area": 21,
-   "category": "照顧",
-   "source": "自我照顧",
-   "url": "",
-   "why": "UV index up to 9 this afternoon."
-  },
-  {
-   "title": "肩頸熱敷一下",
-   "area": 21,
-   "category": "照顧",
-   "source": "自我照顧",
-   "url": "",
-   "why": "Carrying and rocking all morning; ease the shoulders."
-  },
-  {
-   "title": "抱娃時鬆鬆肩",
-   "area": 21,
-   "category": "照顧",
-   "source": "自我照顧",
-   "url": "",
-   "why": "Lots of carrying and rocking today."
-  },
-  {
-   "title": "看電影狗陣吧",
-   "area": 27,
-   "category": "a 電影",
-   "source": "推薦",
-   "url": "",
-   "why": "Art-house or niche pick, released 2024-2026 or a deep cut."
-  },
-  {
-   "title": "試做蔥花蛋餅",
-   "area": 26,
-   "category": "做菜",
-   "source": "試試",
-   "url": "",
-   "why": "Small pleasant thing for a home day."
-  },
-  {
-   "title": "追番百妖譜吧",
-   "area": 27,
-   "category": "e 動畫",
-   "source": "推薦",
-   "url": "",
-   "why": "Art-house or niche pick, released 2024-2026 or a deep cut."
-  },
-  {
-   "title": "帶娃聞迷迭香",
-   "area": 26,
-   "category": "自然",
-   "source": "試試",
-   "url": "",
-   "why": "Small pleasant thing for a home day."
-  },
-  {
-   "title": "聽寂靜的音樂",
-   "area": 27,
-   "category": "f 音樂",
-   "source": "推薦",
-   "url": "",
-   "why": "Art-house or niche pick, released 2024-2026 or a deep cut."
-  },
-  {
-   "title": "傍晚拍長影子",
-   "area": 26,
-   "category": "攝影",
-   "source": "試試",
-   "url": "",
-   "why": "Small pleasant thing for a home day."
-  },
-  {
-   "title": "動畫你的顏色",
-   "area": 27,
-   "category": "e 動畫",
-   "source": "推薦",
-   "url": "",
-   "why": "Art-house or niche pick, released 2024-2026 or a deep cut."
-  },
-  {
-   "title": "翻娃的舊照片",
-   "area": 26,
-   "category": "陪娃",
-   "source": "試試",
-   "url": "",
-   "why": "Small pleasant thing for a home day."
-  },
-  {
-   "title": "看紀錄片從來",
-   "area": 27,
-   "category": "a 紀錄片",
-   "source": "推薦",
-   "url": "",
-   "why": "Art-house or niche pick, released 2024-2026 or a deep cut."
-  },
-  {
-   "title": "睡前溫水泡腳",
-   "area": 26,
-   "category": "身體",
-   "source": "試試",
-   "url": "",
-   "why": "Small pleasant thing for a home day."
-  },
-  {
-   "title": "搖椅一搖就睏",
-   "area": 20,
-   "category": "隨想-c",
+   "category": "压力",
    "source": "今日",
    "url": "",
-   "why": "Shower thought."
+   "why": "Simple stress relief: long exhale."
   },
   {
-   "title": "品格清高脫俗",
-   "area": 25,
-   "category": "成語解釋",
-   "source": "角落成語",
+   "title": "看情感价值吧",
+   "area": 27,
+   "category": "a 电影",
+   "source": "Cannes 2025",
    "url": "",
-   "why": "Explains the corner idiom 松風水月."
+   "why": "Sentimental Value (2025), Cannes Grand Prix; memory, family, a house."
+  },
+  {
+   "title": "和桂捡小贝壳",
+   "area": 26,
+   "category": "陪娃",
+   "source": "今日",
+   "url": "",
+   "why": "Beach shell hunt with the toddler."
+  },
+  {
+   "title": "看蓦然回首吧",
+   "area": 27,
+   "category": "e 动画",
+   "source": "2024",
+   "url": "",
+   "why": "Look Back (2024) anime film, from the creator of a series he loves."
+  },
+  {
+   "title": "蒸碗水蛋吃吧",
+   "area": 26,
+   "category": "做菜",
+   "source": "今日",
+   "url": "",
+   "why": "Light steamed egg for a lighter dinner."
+  },
+  {
+   "title": "看我的阿勒泰",
+   "area": 27,
+   "category": "b 剧集",
+   "source": "2024",
+   "url": "",
+   "why": "To the Wonder (2024), poetic literary series."
+  },
+  {
+   "title": "拍林林的小脚",
+   "area": 26,
+   "category": "摄影",
+   "source": "今日",
+   "url": "",
+   "why": "Photograph the baby's feet."
+  },
+  {
+   "title": "睡醒问题变小",
+   "area": 20,
+   "category": "随想-a",
+   "source": "库",
+   "url": "",
+   "why": "Library thought."
+  },
+  {
+   "title": "赤脚踩踩草地",
+   "area": 26,
+   "category": "身体",
+   "source": "今日",
+   "url": "",
+   "why": "Barefoot on the lawn."
+  },
+  {
+   "title": "重开足球经理",
+   "area": 26,
+   "category": "旧爱好",
+   "source": "今日",
+   "url": "",
+   "why": "Old hobby revisited."
+  },
+  {
+   "title": "给娃录段声音",
+   "area": 26,
+   "category": "陪娃",
+   "source": "今日",
+   "url": "",
+   "why": "Record the kids' voices now."
+  },
+  {
+   "title": "残存珍贵片段",
+   "area": 25,
+   "category": "成语解释",
+   "source": "chengyu.txt",
+   "url": "",
+   "why": "Explains 吉光片羽 in the corner."
+  },
+  {
+   "title": "睡前身体扫描",
+   "area": 19,
+   "category": "睡眠",
+   "source": "routine",
+   "url": "",
+   "why": "Body scan in bed tonight, aiming to be asleep by 21:00."
+  },
+  {
+   "title": "眼罩放在枕边",
+   "area": 21,
+   "category": "照顾",
+   "source": "routine",
+   "url": "",
+   "why": "Prepare eye mask for an early night."
+  },
+  {
+   "title": "饭后别马上躺",
+   "area": 21,
+   "category": "照顾",
+   "source": "今日",
+   "url": "",
+   "why": "Gentle after-dinner habit."
+  },
+  {
+   "title": "看电影粗野派",
+   "area": 27,
+   "category": "a 电影",
+   "source": "Venice 2024",
+   "url": "",
+   "why": "The Brutalist (2024), Venice Silver Lion; brutalist architecture."
+  },
+  {
+   "title": "菲利普岛企鹅",
+   "area": 28,
+   "category": "近",
+   "source": "experiences library",
+   "url": "",
+   "why": "Little penguin parade, summer season."
+  },
+  {
+   "title": "看夏目第七季",
+   "area": 27,
+   "category": "e 动画",
+   "source": "2024",
+   "url": "",
+   "why": "Natsume's Book of Friends season 7 (2024), sequel to a series he loves."
+  },
+  {
+   "title": "和桂画粉笔画",
+   "area": 26,
+   "category": "陪娃",
+   "source": "今日",
+   "url": "",
+   "why": "Chalk drawing with the toddler."
+  },
+  {
+   "title": "看左撇子女孩",
+   "area": 27,
+   "category": "a 电影",
+   "source": "2025",
+   "url": "",
+   "why": "Left-Handed Girl (2025), Cannes Critics' Week, Golden Horse nominee."
+  },
+  {
+   "title": "树下读几页书",
+   "area": 26,
+   "category": "自然",
+   "source": "今日",
+   "url": "",
+   "why": "Read under the shade tree."
+  },
+  {
+   "title": "读不做告别吧",
+   "area": 27,
+   "category": "c 小说",
+   "source": "2024",
+   "url": "",
+   "why": "We Do Not Part, Chinese edition 2024; memory and snow."
+  },
+  {
+   "title": "拍一张对称照",
+   "area": 26,
+   "category": "摄影",
+   "source": "今日",
+   "url": "",
+   "why": "Symmetry photo."
+  },
+  {
+   "title": "锅里汤咕嘟响",
+   "area": 20,
+   "category": "随想-c",
+   "source": "库",
+   "url": "",
+   "why": "Library thought (compressed)."
+  },
+  {
+   "title": "给娃唱首老歌",
+   "area": 26,
+   "category": "陪娃",
+   "source": "今日",
+   "url": "",
+   "why": "Sing an old song to the kids."
+  },
+  {
+   "title": "折只纸船给桂",
+   "area": 26,
+   "category": "陪娃",
+   "source": "今日",
+   "url": "",
+   "why": "Fold a paper boat."
+  },
+  {
+   "title": "睡前热水洗脸",
+   "area": 21,
+   "category": "照顾",
+   "source": "今日",
+   "url": "",
+   "why": "Warm face wash before bed."
+  },
+  {
+   "title": "残存珍贵片段",
+   "area": 25,
+   "category": "成语解释",
+   "source": "chengyu.txt",
+   "url": "",
+   "why": "Explains 吉光片羽 in the corner."
   }
  ],
- "text": "平板撐一分多昨今兩天都練\n累了先深呼吸上午真辛苦了\n看電影大濛吧今晚涼拌豆腐\n看狂野時代吧和桂桂數雲朵\n今天不必再練出門先擦防曬\n肩頸熱敷一下抱娃時鬆鬆肩\n看電影狗陣吧試做蔥花蛋餅\n追番百妖譜吧帶娃聞迷迭香\n東京都同情塔拍風吹動的草\n玩公民沉睡者和桂拓印樹葉\n聽一曲雨樹吧坐門口聽風聲\n翻書沙沙作響品格清高脫俗\n聽寂靜的音樂傍晚拍長影子\n動畫你的顏色翻娃的舊照片\n看紀錄片從來睡前溫水泡腳\n搖椅一搖就睏品格清高脫俗"
+ "text": "今天标准减半加工肉连两天\n今晚清淡些吧一周练了三天\n呼气比吸气长看情感价值吧\n和桂捡小贝壳看蓦然回首吧\n睡前身体扫描眼罩放在枕边\n饭后别马上躺看电影粗野派\n菲利普岛企鹅看夏目第七季\n和桂画粉笔画看左撇子女孩\n蒸碗水蛋吃吧看我的阿勒泰\n拍林林的小脚睡醒问题变小\n赤脚踩踩草地重开足球经理\n给娃录段声音残存珍贵片段\n树下读几页书读不做告别吧\n拍一张对称照锅里汤咕嘟响\n给娃唱首老歌折只纸船给桂\n睡前热水洗脸残存珍贵片段"
 }
