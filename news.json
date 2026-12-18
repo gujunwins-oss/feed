@@ -1,264 +1,264 @@
 {
- "updated": "2026-12-18T10:23:00Z",
- "day_type": "holiday, kids home (home-type); tomorrow Saturday home day",
+ "updated": "2026-12-18T20:23:00Z",
+ "day_type": "Saturday home day (holiday, kids home)",
  "health_status": "ok",
  "items": [
   {
-   "title": "身体正在回血",
+   "title": "体能两周回落",
    "area": 19,
-   "category": "恢复",
+   "category": "趋势",
    "source": "intervals.icu",
    "url": "",
-   "why": "近三晚睡眠心率低于四周均值、压力指数偏低，恢复分八十七高于平均七十六"
+   "why": "体能值从两周前约八点一降到六点三，度假以来练得少"
   },
   {
-   "title": "放下手机闭眼",
+   "title": "让桂骑肩散步",
    "area": 19,
-   "category": "睡眠",
+   "category": "活动",
    "source": "intervals.icu",
    "url": "",
-   "why": "晚间九点后放下手机的提示"
+   "why": "带娃日不催练，扛娃散步就是负重走"
   },
   {
-   "title": "天空的另一面",
-   "area": 27,
-   "category": "电影",
-   "source": "",
+   "title": "最高才十八度",
+   "area": 22,
+   "category": "早报",
+   "source": "Open-Meteo",
    "url": "",
-   "why": "二〇二五柏林电影节评审团大奖片"
+   "why": "今天最高约十八度，晴"
   },
   {
-   "title": "现在睡也不晚",
-   "area": 19,
-   "category": "睡眠",
-   "source": "intervals.icu",
+   "title": "午后紫外线强",
+   "area": 22,
+   "category": "紫外线",
+   "source": "Open-Meteo",
    "url": "",
-   "why": "睡眠目标九点，现在入睡仍能在夜奶前睡足一段"
+   "why": "中午到下午紫外线指数约九"
   },
   {
-   "title": "抱膝滚一滚背",
+   "title": "海边戴上墨镜",
    "area": 19,
    "category": "照顾",
-   "source": "intervals.icu",
+   "source": "Open-Meteo",
    "url": "",
-   "why": "睡前放松下背，不用手腕"
+   "why": "紫外线高又有风，护眼"
   },
   {
-   "title": "追剧编舟记吧",
+   "title": "今天日程全空",
+   "area": 23,
+   "category": "早览",
+   "source": "calendar",
+   "url": "",
+   "why": "日历今天没有安排"
+  },
+  {
+   "title": "看可能的爱吧",
    "area": 27,
-   "category": "剧集",
-   "source": "",
+   "category": "电影",
+   "source": "威尼斯电影节",
    "url": "",
-   "why": "二〇二四年日剧版编舟记，安静的编辞典故事"
+   "why": "二〇二六威尼斯评审团大奖"
   },
   {
-   "title": "明早院里伸展",
+   "title": "和桂看云赛跑",
    "area": 26,
-   "category": "身体",
-   "source": "",
+   "category": "陪娃",
+   "source": "今日",
    "url": "",
-   "why": "当下可做的小事"
+   "why": "风大云跑得快，适合带娃看"
   },
   {
-   "title": "听雨中花园吧",
+   "title": "天天吃水果好",
+   "area": 19,
+   "category": "饮食",
+   "source": "饮食趋势",
+   "url": "",
+   "why": "近六天每天都有水果"
+  },
+  {
+   "title": "看沧海琴声吧",
+   "area": 27,
+   "category": "动画",
+   "source": "金马奖",
+   "url": "",
+   "why": "二〇二六金马最佳动画长片"
+  },
+  {
+   "title": "爬坡俯拍海湾",
+   "area": 26,
+   "category": "摄影",
+   "source": "今日",
+   "url": "",
+   "why": "晴天从高处俯拍海面"
+  },
+  {
+   "title": "风大衣服速干",
+   "area": 20,
+   "category": "新角度",
+   "source": "今日",
+   "url": "",
+   "why": "大风天晾衣的小好处"
+  },
+  {
+   "title": "听库普兰之墓",
    "area": 27,
    "category": "音乐",
-   "source": "",
+   "source": "音乐",
    "url": "",
-   "why": "德彪西钢琴曲《版画》之三，写雨"
+   "why": "古典钢琴组曲，安静怀旧"
   },
   {
-   "title": "闹钟前自然醒",
+   "title": "清蒸巴沙鱼片",
+   "area": 26,
+   "category": "做菜",
+   "source": "今日",
+   "url": "",
+   "why": "少油的鱼，适合晚饭"
+  },
+  {
+   "title": "风把海揉皱了",
+   "area": 30,
+   "category": "诗",
+   "source": "原创",
+   "url": "",
+   "why": "今天大风吹过海面"
+  },
+  {
+   "title": "善赏自然景色",
+   "area": 25,
+   "category": "成语释义",
+   "source": "chengyu.txt",
+   "url": "",
+   "why": "听风听水：善于赏玩自然景色"
+  },
+  {
+   "title": "娃闹先慢三秒",
+   "area": 19,
+   "category": "压力",
+   "source": "今日",
+   "url": "",
+   "why": "带娃日一整天紧绷，回应前停一停"
+  },
+  {
+   "title": "午饭别拖太晚",
+   "area": 19,
+   "category": "饮食",
+   "source": "饮食趋势",
+   "url": "",
+   "why": "带娃日午饭常拖到下午才吃"
+  },
+  {
+   "title": "看完绝美之城",
+   "area": 27,
+   "category": "电影",
+   "source": "兴趣",
+   "url": "",
+   "why": "只看过一点的意大利片，值得看完"
+  },
+  {
+   "title": "大风天去看海",
+   "area": 28,
+   "category": "近",
+   "source": "体验库",
+   "url": "",
+   "why": "新体验库：大风天去海角看浪"
+  },
+  {
+   "title": "推林走个长坡",
+   "area": 19,
+   "category": "活动",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "推车上坡是不伤手腕的心率活"
+  },
+  {
+   "title": "看风起之家吧",
+   "area": 27,
+   "category": "电影",
+   "source": "威尼斯电影节",
+   "url": "",
+   "why": "二〇二六威尼斯地平线单元评审团特别奖"
+  },
+  {
+   "title": "沙上画个大鱼",
+   "area": 26,
+   "category": "陪娃",
+   "source": "今日",
+   "url": "",
+   "why": "海滩上和娃画画"
+  },
+  {
+   "title": "读散文冬牧场",
+   "area": 27,
+   "category": "书",
+   "source": "书",
+   "url": "",
+   "why": "牧区冬天的散文，安静辽阔"
+  },
+  {
+   "title": "风大护好嘴唇",
+   "area": 19,
+   "category": "照顾",
+   "source": "Open-Meteo",
+   "url": "",
+   "why": "大风天皮肤嘴唇易干"
+  },
+  {
+   "title": "看女人未知吧",
+   "area": 27,
+   "category": "电影",
+   "source": "威尼斯电影节",
+   "url": "",
+   "why": "二〇二六威尼斯金狮奖"
+  },
+  {
+   "title": "用野花编花环",
+   "area": 26,
+   "category": "陪娃",
+   "source": "今日",
+   "url": "",
+   "why": "院子里的小花编给娃"
+  },
+  {
+   "title": "听组曲在雾中",
+   "area": 27,
+   "category": "音乐",
+   "source": "音乐",
+   "url": "",
+   "why": "钢琴组曲，雾一样的情绪"
+  },
+  {
+   "title": "冰葡萄一颗颗",
    "area": 20,
-   "category": "库",
-   "source": "",
+   "category": "感官",
+   "source": "库",
    "url": "",
    "why": "库"
   },
   {
-   "title": "用慢门拍海浪",
+   "title": "试做凉拌木耳",
    "area": 26,
-   "category": "摄影",
-   "source": "",
+   "category": "做菜",
+   "source": "今日",
    "url": "",
-   "why": "当下可做的小事"
+   "why": "清爽少油的凉菜"
   },
   {
-   "title": "看猫猫漂流吧",
-   "area": 27,
-   "category": "动画",
-   "source": "",
-   "url": "",
-   "why": "二〇二四年拉脱维亚无对白动画，二〇二五奥斯卡最佳动画"
-  },
-  {
-   "title": "和桂捏橡皮泥",
-   "area": 26,
-   "category": "娃",
-   "source": "",
-   "url": "",
-   "why": "当下可做的小事"
-  },
-  {
-   "title": "抱林看看大海",
-   "area": 26,
-   "category": "娃",
-   "source": "",
-   "url": "",
-   "why": "当下可做的小事"
-  },
-  {
-   "title": "试做醋溜土豆",
-   "area": 26,
-   "category": "做饭",
-   "source": "",
-   "url": "",
-   "why": "当下可做的小事"
-  },
-  {
-   "title": "灯在邻院呼吸",
+   "title": "橘子攥着太阳",
    "area": 30,
    "category": "诗",
-   "source": "",
+   "source": "原创",
    "url": "",
-   "why": "原创"
+   "why": "院里橘子树在太阳下"
   },
   {
-   "title": "满屋欢乐融融",
+   "title": "水面金光跳跃",
    "area": 25,
    "category": "成语释义",
-   "source": "库",
+   "source": "chengyu.txt",
    "url": "",
-   "why": "成语一室生春释义"
-  },
-  {
-   "title": "侧睡膝间夹枕",
-   "area": 19,
-   "category": "照顾",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "侧睡减轻下背负担"
-  },
-  {
-   "title": "看植物学家吧",
-   "area": 27,
-   "category": "电影",
-   "source": "",
-   "url": "",
-   "why": "二〇二五柏林电影节新生代单元国际评审团大奖"
-  },
-  {
-   "title": "明天随娃节奏",
-   "area": 19,
-   "category": "照顾",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "明天在家带娃，不安排练习"
-  },
-  {
-   "title": "做个薰衣草包",
-   "area": 28,
-   "category": "家",
-   "source": "库",
-   "url": "",
-   "why": "新体验库·家"
-  },
-  {
-   "title": "睡不着就数息",
-   "area": 19,
-   "category": "睡眠",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "入睡辅助"
-  },
-  {
-   "title": "米兰雾的风景",
-   "area": 27,
-   "category": "书",
-   "source": "",
-   "url": "",
-   "why": "须贺敦子写意大利生活的散文集，雾与城市"
-  },
-  {
-   "title": "炖一锅杂豆汤",
-   "area": 26,
-   "category": "做饭",
-   "source": "",
-   "url": "",
-   "why": "当下可做的小事"
-  },
-  {
-   "title": "娃看灯比灯亮",
-   "area": 20,
-   "category": "今日",
-   "source": "",
-   "url": "",
-   "why": "今日"
-  },
-  {
-   "title": "听彻夜晚祷吧",
-   "area": 27,
-   "category": "音乐",
-   "source": "",
-   "url": "",
-   "why": "拉赫玛尼诺夫无伴奏合唱"
-  },
-  {
-   "title": "和桂玩纸飞机",
-   "area": 26,
-   "category": "娃",
-   "source": "",
-   "url": "",
-   "why": "当下可做的小事"
-  },
-  {
-   "title": "整理一张歌单",
-   "area": 26,
-   "category": "音乐",
-   "source": "",
-   "url": "",
-   "why": "当下可做的小事"
-  },
-  {
-   "title": "带桂找松果吧",
-   "area": 26,
-   "category": "娃",
-   "source": "",
-   "url": "",
-   "why": "当下可做的小事"
-  },
-  {
-   "title": "拍沙滩上脚印",
-   "area": 26,
-   "category": "摄影",
-   "source": "",
-   "url": "",
-   "why": "当下可做的小事"
-  },
-  {
-   "title": "试做蒜醋黄瓜",
-   "area": 26,
-   "category": "做饭",
-   "source": "",
-   "url": "",
-   "why": "当下可做的小事"
-  },
-  {
-   "title": "潮声替我数羊",
-   "area": 30,
-   "category": "诗",
-   "source": "",
-   "url": "",
-   "why": "原创"
-  },
-  {
-   "title": "景物灿烂绚丽",
-   "area": 25,
-   "category": "成语释义",
-   "source": "库",
-   "url": "",
-   "why": "成语云兴霞蔚释义"
+   "why": "浮光跃金：月光照在浮动的水面上金光跳跃"
   }
  ],
- "text": "身体正在回血放下手机闭眼\n天空的另一面现在睡也不晚\n抱膝滚一滚背追剧编舟记吧\n明早院里伸展听雨中花园吧\n侧睡膝间夹枕看植物学家吧\n明天随娃节奏做个薰衣草包\n睡不着就数息米兰雾的风景\n炖一锅杂豆汤娃看灯比灯亮\n闹钟前自然醒用慢门拍海浪\n看猫猫漂流吧和桂捏橡皮泥\n抱林看看大海试做醋溜土豆\n灯在邻院呼吸满屋欢乐融融\n听彻夜晚祷吧和桂玩纸飞机\n整理一张歌单带桂找松果吧\n拍沙滩上脚印试做蒜醋黄瓜\n潮声替我数羊景物灿烂绚丽"
+ "text": "体能两周回落让桂骑肩散步\n最高才十八度午后紫外线强\n海边戴上墨镜今天日程全空\n看可能的爱吧和桂看云赛跑\n娃闹先慢三秒午饭别拖太晚\n看完绝美之城大风天去看海\n推林走个长坡看风起之家吧\n沙上画个大鱼读散文冬牧场\n天天吃水果好看沧海琴声吧\n爬坡俯拍海湾风大衣服速干\n听库普兰之墓清蒸巴沙鱼片\n风把海揉皱了善赏自然景色\n风大护好嘴唇看女人未知吧\n用野花编花环听组曲在雾中\n冰葡萄一颗颗试做凉拌木耳\n橘子攥着太阳水面金光跳跃"
 }

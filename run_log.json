@@ -1,5 +1,408 @@
 [
  {
+  "time": "2026-12-18T20:23:00Z",
+  "day_type": "Saturday home day (holiday, kids home)",
+  "health": {
+   "facets": {
+    "sleep_last_night": "not yet synced (19 Dec record empty)",
+    "sleep_7d_mean_h": 7.84,
+    "sleep_28d_mean_h": 7.29,
+    "deep_7d_min": 30,
+    "deep_28d_min": 42,
+    "hrv_7d": 25.6,
+    "hrv_28d": 25.5,
+    "sleeping_hr_7d": 60.4,
+    "sleeping_hr_28d": 62.4,
+    "readiness_7d": 84.9,
+    "readiness_28d": 76.5,
+    "steps_7d": 5882,
+    "steps_28d": 7867,
+    "ctl": 6.27,
+    "ctl_14d_ago": 8.14,
+    "ctl_42d_peak": 8.6,
+    "min_ge_120_last7d": 9.2,
+    "wellness_changed_since_last_run": false
+   },
+   "finding": "Item 1 subtopic 趋势 (last two 恢复, 睡眠): fitness down about a quarter in two weeks since the trip; home day so only child-friendly moves (shoulder-carry walk, pram up a slope), no nagging. Sleep not yet synced, recovery verdict already shown, so not restated. UV 9 and wind: sunglasses, lips. Food: fruit every day (praise); home-day lunch tends to slip late. Stress: pause before reacting.",
+   "line1_subtopic": "趋势"
+  },
+  "weather": {
+   "max": 18.1,
+   "min": 13.7,
+   "uv_max": 9.0,
+   "gusts_max": 51.5,
+   "rain_prob": 0,
+   "bom_warning_area": false,
+   "fire_danger_central": "no total fire ban",
+   "thunderstorm_asthma": "forecast page not reachable (fetch permission timed out); no storms forecast",
+   "items": [
+    "最高才十八度",
+    "午后紫外线强"
+   ]
+  },
+  "calendar": "07:23 overview: no events today",
+  "citations": "no new scholar alert emails",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news December 2026",
+    "top_results": [
+     "Wolcen II 2027 roadmap (2026-12-07)",
+     "Swordhaven roadmap (2025)",
+     "December 2026's biggest turn-based RPG releases (2026-12-02)",
+     "RPGamer round-up Dec 6-13 (2026-12)"
+    ],
+    "used": null,
+    "rejected_because": "nothing new within 7 days; action RPG or older items already reviewed"
+   },
+   {
+    "area": 5,
+    "query": "Pillars of Eternity OR Pathfinder OR Rogue Trader OR Baldur's Gate mod patch update December 2026",
+    "top_results": [
+     "Pillars of Eternity patches and turn-based mode (2025-Jul 2026)",
+     "Beamdog BG1/BG2 patch (2026-02)",
+     "BG3 2026 hotfixes (undated)"
+    ],
+    "used": null,
+    "rejected_because": "older than 7 days"
+   },
+   {
+    "area": 5,
+    "query": "site check RPGWatch: RPGWatch news December 2026 RPG",
+    "top_results": [
+     "RPGamer round-ups Nov 29-Dec 13",
+     "RPGFan RPGs coming this week Dec 13-19 (2026-12-13)",
+     "New Turn-Based RPGs to Play (2026-12-12)"
+    ],
+    "used": null,
+    "rejected_because": "no isometric story CRPG news this week"
+   },
+   {
+    "area": 2,
+    "query": "RBA Fed rate oil price markets news December 19 2026",
+    "top_results": [
+     "RBA holds at 4.85% (2026-12-08)",
+     "AMP: rate cuts expected around Aug 2027"
+    ],
+    "used": null,
+    "rejected_because": "no rate change, war escalation, oil shock or crash this week"
+   },
+   {
+    "area": 27,
+    "query": "第63届金马奖 获奖名单 最佳剧情片 2026",
+    "top_results": [
+     "HK01 2026-11-22: 善男信女 best feature; 沧海琴声 best animated feature; 双囍 director; 离开即景 documentary"
+    ],
+    "used": "沧海琴声",
+    "rejected_because": "善男信女, 双囍, 离开即景 already shown"
+   },
+   {
+    "area": 27,
+    "query": "2026 威尼斯电影节 金狮奖 获奖名单 中文片名",
+    "top_results": [
+     "Douban Venice 83: 女人，未知 Golden Lion; 可能的爱 Grand Jury; 风起之家 Orizzonti special jury and Lion of the Future"
+    ],
+    "used": "女人，未知; 可能的爱; 风起之家",
+    "rejected_because": null
+   },
+   {
+    "area": 27,
+    "query": "索伦蒂诺 帕尔特诺佩 恩典 豆瓣 中文片名",
+    "top_results": [
+     "English reviews of La Grazia (2026)",
+     "IMDb page"
+    ],
+    "used": null,
+    "rejected_because": "mainland Chinese title not confirmed; recommended 绝美之城 (interests file asks to finish it) instead"
+   }
+  ],
+  "thoughts": {
+   "fresh_written": "风大衣服速干 (windy day)",
+   "library_used": "冰葡萄一颗颗 (from 冰镇葡萄一颗颗)",
+   "live_source_tried": null
+  },
+  "poems": [
+   "风把海揉皱了",
+   "橘子攥着太阳"
+  ],
+  "recommend_kinds": {
+   "A": [
+    "film 可能的爱 2026",
+    "anime 沧海琴声 2026",
+    "music 库普兰之墓"
+   ],
+   "B": [
+    "film 绝美之城 (asked to finish)",
+    "film 风起之家 2026",
+    "book 冬牧场",
+    "film 女人，未知 2026",
+    "music 在雾中"
+   ]
+  },
+  "explore": "近 大风天去看海",
+  "dish": null,
+  "corner": {
+   "idiom_a": "听风听水",
+   "idiom_b": "浮光跃金",
+   "explanations": {
+    "听风听水": "善赏自然景色",
+    "浮光跃金": "水面金光跳跃"
+   }
+  },
+  "scores": [
+   {
+    "item": "体能两周回落",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "让桂骑肩散步",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "最高才十八度",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "午后紫外线强",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "海边戴上墨镜",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "今天日程全空",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "看可能的爱吧",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "和桂看云赛跑",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "天天吃水果好",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "看沧海琴声吧",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "爬坡俯拍海湾",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "风大衣服速干",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "听库普兰之墓",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "清蒸巴沙鱼片",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "风把海揉皱了",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "善赏自然景色",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "娃闹先慢三秒",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "午饭别拖太晚",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "看完绝美之城",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "大风天去看海",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "推林走个长坡",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "看风起之家吧",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "沙上画个大鱼",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "读散文冬牧场",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "风大护好嘴唇",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "看女人未知吧",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "用野花编花环",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "听组曲在雾中",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "冰葡萄一颗颗",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "试做凉拌木耳",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "橘子攥着太阳",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "水面金光跳跃",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "顺风吹泡泡吧",
+    "score": 3,
+    "replaced": true
+   },
+   {
+    "item": "拍桂桂的影子",
+    "score": 3,
+    "replaced": true
+   },
+   {
+    "item": "抱娃深蹲十下",
+    "score": 3,
+    "replaced": true
+   },
+   {
+    "item": "加工肉歇一天",
+    "score": 3,
+    "replaced": true
+   },
+   {
+    "item": "陪娃跑也算练",
+    "score": 3,
+    "replaced": true
+   },
+   {
+    "item": "中午车里补觉",
+    "score": 3,
+    "replaced": true
+   },
+   {
+    "item": "抽空冲个快澡",
+    "score": 3,
+    "replaced": true
+   },
+   {
+    "item": "给桂编个花环",
+    "score": 3,
+    "replaced": true
+   },
+   {
+    "item": "陪林看树影动",
+    "score": 3,
+    "replaced": true
+   },
+   {
+    "item": "听蓝色笔记本",
+    "score": 3,
+    "replaced": true
+   }
+  ],
+  "checks": {
+   "len12_cjk": true,
+   "t2s_unchanged": true,
+   "no_dup_across_pages": true,
+   "A_one_thought": true,
+   "A_one_poem": true,
+   "A_try3": true,
+   "A_rec3": true,
+   "A_rec_kinds3": true,
+   "A_health4_5": true,
+   "B_one_thought": true,
+   "B_one_poem": true,
+   "B_try3": true,
+   "B_rec3": true,
+   "B_rec_kinds3": true,
+   "B_health4_5": true,
+   "B_one_explore": true,
+   "idioms_in_lib": true,
+   "idioms_not_30d": true,
+   "A_last_is_expl": true,
+   "B_last_is_expl": true,
+   "corner_order_BBAAAB": true,
+   "no_dup_24h": true,
+   "rec_not_30d": true,
+   "poems_new": true,
+   "explore_new": true,
+   "thought_not_14d": true,
+   "item1_subtopic_differs_last2": true,
+   "read_health_folder_interests_roster_libraries": true,
+   "health_computed_fresh": true,
+   "required_searches_area5_2_area2_1": true,
+   "simplified_mainland": true,
+   "one_thought_per_page_good_aftertaste": true,
+   "one_original_poem_per_page": true,
+   "no_reread_rewatch": true,
+   "rec_not_in_interests_or_roster": true,
+   "half_new_2024_2026": true,
+   "max_one_game_per_page": true,
+   "privacy_scan": true
+  }
+ },
+ {
   "time": "2026-12-18T10:23:00Z",
   "day_type": "holiday, kids home (home-type); tomorrow Saturday home day",
   "health": {
