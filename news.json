@@ -1,264 +1,264 @@
 {
- "updated": "2026-12-17T23:29:29Z",
- "day_type": "daycare weekday (holiday; kids home; treated as home-type)",
+ "updated": "2026-12-18T00:28:13Z",
+ "day_type": "holiday weekday, kids home (home-type)",
  "health_status": "ok",
  "items": [
   {
-   "title": "三晚十點前睡",
+   "title": "午飯多加主食",
    "area": 19,
-   "category": "睡眠",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "睡眠記錄顯示最近三晚都在晚上十點前睡著，目標九點，方向對了"
-  },
-  {
-   "title": "前臂平板三組",
-   "area": 19,
-   "category": "活動",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "心率變異連三天二十八、準備度八十七，恢復好；核心昨天沒練，前臂撐不壓手腕"
-  },
-  {
-   "title": "早餐也有青菜",
-   "area": 21,
    "category": "飲食",
-   "source": "今日",
-   "url": "",
-   "why": "今天早餐有黃瓜和番茄，蔬菜連續不斷"
-  },
-  {
-   "title": "勞逸交替才久",
-   "area": 25,
-   "category": "成語解釋",
-   "source": "chengyu",
-   "url": "",
-   "why": "角落成語一張一弛：有緊有鬆勞逸結合"
-  },
-  {
-   "title": "上午先喝夠水",
-   "area": 21,
-   "category": "照顧",
-   "source": "今日",
-   "url": "",
-   "why": "上午容易口渴，先把水補上"
-  },
-  {
-   "title": "傍晚海邊走走",
-   "area": 26,
-   "category": "海邊",
-   "source": "今日",
-   "url": "",
-   "why": "下午四點後轉晴，風漸小，適合帶娃去海邊"
-  },
-  {
-   "title": "看芙莉蓮二季",
-   "area": 27,
-   "category": "動畫",
-   "source": "nerdsnack.com",
-   "url": "",
-   "why": "葬送的芙莉蓮第二季，二零二六年口碑最穩的番之一"
-  },
-  {
-   "title": "今晚蒸盲曹魚",
-   "area": 26,
-   "category": "做菜",
-   "source": "今日",
-   "url": "",
-   "why": "愛吃的魚，清蒸少油吃完不難受"
-  },
-  {
-   "title": "重溫博德之門",
-   "area": 27,
-   "category": "遊戲",
-   "source": "庫",
-   "url": "",
-   "why": "經典等角角色扮演，適合碎片時間慢慢玩"
-  },
-  {
-   "title": "拍桂澆花背影",
-   "area": 26,
-   "category": "攝影",
-   "source": "今日",
-   "url": "",
-   "why": "娃拿灑水壺在院子裡找花澆，拍個背影"
-  },
-  {
-   "title": "聽郭德堡變奏",
-   "area": 27,
-   "category": "音樂",
-   "source": "庫",
-   "url": "",
-   "why": "巴赫的鍵盤變奏曲，適合帶娃時做背景"
-  },
-  {
-   "title": "和桂桂吹泡泡",
-   "area": 26,
-   "category": "陪娃",
-   "source": "今日",
-   "url": "",
-   "why": "有風的日子泡泡飛得遠"
-  },
-  {
-   "title": "讀詭秘之主吧",
-   "area": 27,
-   "category": "網文",
-   "source": "庫",
-   "url": "",
-   "why": "長篇網文名作，世界觀紮實"
-  },
-  {
-   "title": "拍黃瓜拌蒜醋",
-   "area": 26,
-   "category": "做菜",
-   "source": "今日",
-   "url": "",
-   "why": "愛吃黃瓜，蒜和醋涼拌不油不辣"
-  },
-  {
-   "title": "看地球脈動三",
-   "area": 27,
-   "category": "紀錄片",
-   "source": "庫",
-   "url": "",
-   "why": "自然紀錄片，全家能一起看"
-  },
-  {
-   "title": "新本子第一頁",
-   "area": 20,
-   "category": "隨想-c",
-   "source": "庫",
-   "url": "",
-   "why": "小小的感官樂趣：新本子第一頁"
-  },
-  {
-   "title": "再早半小時睡",
-   "area": 19,
-   "category": "睡眠",
    "source": "intervals.icu",
    "url": "",
-   "why": "入睡已穩在九點半到十點，再提早半小時就到九點目標"
+   "why": "前兩天下午都餓，午飯偏少；午飯前提醒"
   },
   {
-   "title": "靠牆坐一分鐘",
+   "title": "高抬腿做三組",
    "area": 19,
    "category": "活動",
    "source": "intervals.icu",
    "url": "",
-   "why": "不壓手腕的腿部練習，帶娃間隙就能做"
+   "why": "恢復指標好（心率變異二十八），昨天後院練了十六分鐘，今天加點跳"
   },
   {
-   "title": "抱林踮腳三十",
-   "area": 19,
-   "category": "活動",
-   "source": "今日",
-   "url": "",
-   "why": "抱著娃也能做的小腿練習"
-  },
-  {
-   "title": "勞逸交替才久",
-   "area": 25,
-   "category": "成語解釋",
-   "source": "chengyu",
-   "url": "",
-   "why": "角落成語一張一弛：有緊有鬆勞逸結合"
-  },
-  {
-   "title": "睡前拉伸髖部",
+   "title": "三天恢復都好",
    "area": 19,
    "category": "恢復",
-   "source": "今日",
+   "source": "intervals.icu",
    "url": "",
-   "why": "久坐和抱娃後髖部緊，睡前拉一拉好入睡"
+   "why": "近三天恢復分八十七到八十九，心率變異穩在高位"
   },
   {
-   "title": "帶娃堆座沙堡",
+   "title": "中午紫外線強",
+   "area": 22,
+   "category": "紫外線",
+   "source": "Open-Meteo",
+   "url": "",
+   "why": "午間紫外線指數約九"
+  },
+  {
+   "title": "桂桂愛得很重",
+   "area": 20,
+   "category": "隨想-d",
+   "source": "",
+   "url": "",
+   "why": "今日"
+  },
+  {
+   "title": "看電影幻之光",
+   "area": 27,
+   "category": "a 電影",
+   "source": "",
+   "url": "",
+   "why": "藝術片推薦"
+  },
+  {
+   "title": "餵完奶擴擴胸",
+   "area": 19,
+   "category": "照顧",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "抱娃餵奶久坐含胸，擴胸放鬆"
+  },
+  {
+   "title": "和桂桂畫粉筆",
    "area": 26,
    "category": "陪娃",
-   "source": "今日",
+   "source": "",
    "url": "",
-   "why": "海邊和娃一起玩沙"
+   "why": "在家帶娃的小事"
   },
   {
-   "title": "看藥屋少女吧",
+   "title": "讀單車失竊記",
    "area": 27,
-   "category": "動畫",
-   "source": "fandomwire.com",
+   "category": "c 小說",
+   "source": "",
    "url": "",
-   "why": "藥屋少女的呢喃第三季，二零二六秋季榜前列"
+   "why": "文學小說推薦"
   },
   {
-   "title": "微波玉米直啃",
-   "area": 26,
-   "category": "做菜",
-   "source": "今日",
-   "url": "",
-   "why": "愛吃的嫩玉米，微波兩分鐘直接啃"
-  },
-  {
-   "title": "重看真愛至上",
-   "area": 27,
-   "category": "電影",
-   "source": "庫",
-   "url": "",
-   "why": "聖誕節前的老電影"
-  },
-  {
-   "title": "退潮去看潮池",
-   "area": 26,
-   "category": "海邊",
-   "source": "今日",
-   "url": "",
-   "why": "退潮時礁石間的小水池有小生物"
-  },
-  {
-   "title": "玩永恆之柱吧",
-   "area": 27,
-   "category": "遊戲",
-   "source": "庫",
-   "url": "",
-   "why": "等角角色扮演，已有回合制模式"
-  },
-  {
-   "title": "拍張逆光剪影",
+   "title": "拍雲縫漏的光",
    "area": 26,
    "category": "攝影",
-   "source": "今日",
+   "source": "",
    "url": "",
-   "why": "傍晚轉晴，逆光拍剪影"
+   "why": "陰天多雲，適合拍光"
   },
   {
-   "title": "看小鬼當家吧",
+   "title": "聽一曲鏡中鏡",
    "area": 27,
-   "category": "電影",
-   "source": "庫",
+   "category": "f 音樂",
+   "source": "",
    "url": "",
-   "why": "全家能看的聖誕老片"
+   "why": "古典小品推薦"
   },
   {
-   "title": "摘顆院裡橘子",
+   "title": "煮鍋番茄蛋湯",
+   "area": 26,
+   "category": "做菜",
+   "source": "",
+   "url": "",
+   "why": "簡單清淡的家常湯"
+  },
+  {
+   "title": "玩無光之海吧",
+   "area": 27,
+   "category": "g 遊戲",
+   "source": "",
+   "url": "",
+   "why": "劇情選擇遊戲推薦"
+  },
+  {
+   "title": "樹蔭下讀十頁",
    "area": 26,
    "category": "自然",
-   "source": "今日",
+   "source": "",
    "url": "",
-   "why": "院子裡的橘子樹結了果"
+   "why": "後院樹蔭"
   },
   {
-   "title": "讀瓦爾登湖吧",
+   "title": "睡前做嬰兒式",
+   "area": 26,
+   "category": "身體",
+   "source": "",
+   "url": "",
+   "why": "睡前五分鐘放鬆"
+  },
+  {
+   "title": "往事留下淡痕",
+   "area": 25,
+   "category": "成語解釋",
+   "source": "",
+   "url": "",
+   "why": "雪泥鴻爪"
+  },
+  {
+   "title": "側撐各三十秒",
+   "area": 19,
+   "category": "活動",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "護腕的核心動作"
+  },
+  {
+   "title": "看蟲師一集吧",
    "area": 27,
-   "category": "書",
-   "source": "庫",
+   "category": "e 動畫",
+   "source": "",
    "url": "",
-   "why": "慢節奏的散文經典"
+   "why": "藝術動畫推薦"
   },
   {
-   "title": "娃說謝謝真甜",
+   "title": "抱娃左右換手",
+   "area": 19,
+   "category": "照顧",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "護腕護腰"
+  },
+  {
+   "title": "帶桂海邊撿殼",
+   "area": 26,
+   "category": "陪娃",
+   "source": "",
+   "url": "",
+   "why": "和娃一起的小事"
+  },
+  {
+   "title": "撿到圓圓石頭",
    "area": 20,
    "category": "隨想-c",
-   "source": "庫",
+   "source": "",
    "url": "",
-   "why": "小小的溫暖：娃開口說謝謝"
+   "why": "庫"
+  },
+  {
+   "title": "讀孤獨國詩集",
+   "area": 27,
+   "category": "d 詩",
+   "source": "",
+   "url": "",
+   "why": "現代詩集推薦"
+  },
+  {
+   "title": "拍林林的小腳",
+   "area": 26,
+   "category": "攝影",
+   "source": "",
+   "url": "",
+   "why": "拍娃"
+  },
+  {
+   "title": "追昨日的美食",
+   "area": 27,
+   "category": "b 劇集",
+   "source": "",
+   "url": "",
+   "why": "療癒日劇推薦"
+  },
+  {
+   "title": "晚飯煎巴沙魚",
+   "area": 26,
+   "category": "做菜",
+   "source": "",
+   "url": "",
+   "why": "清淡的魚"
+  },
+  {
+   "title": "眼罩先放枕邊",
+   "area": 19,
+   "category": "睡眠",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "為九點前睡著做準備"
+  },
+  {
+   "title": "赤腳踩後院草",
+   "area": 26,
+   "category": "身體",
+   "source": "",
+   "url": "",
+   "why": "後院草地"
+  },
+  {
+   "title": "看戀戀風塵吧",
+   "area": 27,
+   "category": "a 電影",
+   "source": "",
+   "url": "",
+   "why": "藝術片推薦"
+  },
+  {
+   "title": "開足球經理吧",
+   "area": 26,
+   "category": "舊愛好",
+   "source": "",
+   "url": "",
+   "why": "老愛好"
+  },
+  {
+   "title": "拳撐多做兩個",
+   "area": 19,
+   "category": "活動",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "昨天拳撐每組十五個，慢慢加"
+  },
+  {
+   "title": "做碗嫩蒸水蛋",
+   "area": 26,
+   "category": "做菜",
+   "source": "",
+   "url": "",
+   "why": "簡單家常"
+  },
+  {
+   "title": "往事留下淡痕",
+   "area": 25,
+   "category": "成語解釋",
+   "source": "",
+   "url": "",
+   "why": "雪泥鴻爪"
   }
  ],
- "text": "三晚十點前睡前臂平板三組\n早餐也有青菜勞逸交替才久\n上午先喝夠水傍晚海邊走走\n看芙莉蓮二季今晚蒸盲曹魚\n再早半小時睡靠牆坐一分鐘\n抱林踮腳三十勞逸交替才久\n睡前拉伸髖部帶娃堆座沙堡\n看藥屋少女吧微波玉米直啃\n重溫博德之門拍桂澆花背影\n聽郭德堡變奏和桂桂吹泡泡\n讀詭秘之主吧拍黃瓜拌蒜醋\n看地球脈動三新本子第一頁\n重看真愛至上退潮去看潮池\n玩永恆之柱吧拍張逆光剪影\n看小鬼當家吧摘顆院裡橘子\n讀瓦爾登湖吧娃說謝謝真甜"
+ "text": "午飯多加主食高抬腿做三組\n三天恢復都好中午紫外線強\n桂桂愛得很重看電影幻之光\n餵完奶擴擴胸和桂桂畫粉筆\n側撐各三十秒看蟲師一集吧\n抱娃左右換手帶桂海邊撿殼\n撿到圓圓石頭讀孤獨國詩集\n拍林林的小腳追昨日的美食\n讀單車失竊記拍雲縫漏的光\n聽一曲鏡中鏡煮鍋番茄蛋湯\n玩無光之海吧樹蔭下讀十頁\n睡前做嬰兒式往事留下淡痕\n晚飯煎巴沙魚眼罩先放枕邊\n赤腳踩後院草看戀戀風塵吧\n開足球經理吧拳撐多做兩個\n做碗嫩蒸水蛋往事留下淡痕"
 }
