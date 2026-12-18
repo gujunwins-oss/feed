@@ -1,264 +1,264 @@
 {
- "updated": "2026-12-18T09:23:00Z",
- "day_type": "holiday, kids home (home-type)",
+ "updated": "2026-12-18T10:23:00Z",
+ "day_type": "holiday, kids home (home-type); tomorrow Saturday home day",
  "health_status": "ok",
  "items": [
   {
-   "title": "现在就去洗漱",
-   "area": 19,
-   "category": "睡眠",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "睡前洗漱提示"
-  },
-  {
-   "title": "心率变异回升",
+   "title": "身体正在回血",
    "area": 19,
    "category": "恢复",
    "source": "intervals.icu",
    "url": "",
-   "why": "近两晚心率变异二十八，高于四周均值约二十五"
+   "why": "近三晚睡眠心率低于四周均值、压力指数偏低，恢复分八十七高于平均七十六"
   },
   {
-   "title": "手机留在客厅",
+   "title": "放下手机闭眼",
    "area": 19,
    "category": "睡眠",
    "source": "intervals.icu",
    "url": "",
-   "why": "健康提示"
+   "why": "晚间九点后放下手机的提示"
   },
   {
-   "title": "明早拍逆光浪",
-   "area": 26,
-   "category": "摄影",
-   "source": "自选",
-   "url": "",
-   "why": "今晚或明天可做的小事"
-  },
-  {
-   "title": "看普通事故吧",
+   "title": "天空的另一面",
    "area": 27,
-   "category": "普通事故",
-   "source": "自选",
+   "category": "电影",
+   "source": "",
    "url": "",
-   "why": "近年文艺作品推荐"
+   "why": "二〇二五柏林电影节评审团大奖片"
   },
   {
-   "title": "今晚记得牙线",
+   "title": "现在睡也不晚",
+   "area": 19,
+   "category": "睡眠",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "睡眠目标九点，现在入睡仍能在夜奶前睡足一段"
+  },
+  {
+   "title": "抱膝滚一滚背",
    "area": 19,
    "category": "照顾",
    "source": "intervals.icu",
    "url": "",
-   "why": "健康提示"
+   "why": "睡前放松下背，不用手腕"
   },
   {
-   "title": "读雪地里的橙",
+   "title": "追剧编舟记吧",
    "area": 27,
-   "category": "雪地里的橙",
-   "source": "自选",
+   "category": "剧集",
+   "source": "",
    "url": "",
-   "why": "近年文艺作品推荐"
+   "why": "二〇二四年日剧版编舟记，安静的编辞典故事"
   },
   {
-   "title": "别人家灯也暖",
-   "area": 20,
-   "category": "今日",
-   "source": "自选",
-   "url": "",
-   "why": "今日"
-  },
-  {
-   "title": "夜奶后不看表",
-   "area": 19,
-   "category": "睡眠",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "健康提示"
-  },
-  {
-   "title": "听献给阿丽娜",
-   "area": 27,
-   "category": "献给阿丽娜",
-   "source": "自选",
-   "url": "",
-   "why": "近年文艺作品推荐"
-  },
-  {
-   "title": "带桂赤脚踩沙",
-   "area": 26,
-   "category": "带娃",
-   "source": "自选",
-   "url": "",
-   "why": "今晚或明天可做的小事"
-  },
-  {
-   "title": "和桂揉面团吧",
-   "area": 26,
-   "category": "带娃",
-   "source": "自选",
-   "url": "",
-   "why": "今晚或明天可做的小事"
-  },
-  {
-   "title": "关灯静坐一会",
+   "title": "明早院里伸展",
    "area": 26,
    "category": "身体",
-   "source": "自选",
+   "source": "",
    "url": "",
-   "why": "今晚或明天可做的小事"
+   "why": "当下可做的小事"
   },
   {
-   "title": "小手凉成贝壳",
-   "area": 30,
-   "category": "诗",
-   "source": "自选",
-   "url": "",
-   "why": "原创短诗"
-  },
-  {
-   "title": "明早煮碗燕麦",
-   "area": 26,
-   "category": "做饭",
-   "source": "自选",
-   "url": "",
-   "why": "今晚或明天可做的小事"
-  },
-  {
-   "title": "如冬阳暖人心",
-   "area": 25,
-   "category": "冬日可爱",
-   "source": "自选",
-   "url": "",
-   "why": "成语释义"
-  },
-  {
-   "title": "把今天放下吧",
-   "area": 19,
-   "category": "压力",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "健康提示"
-  },
-  {
-   "title": "看望向太阳吧",
+   "title": "听雨中花园吧",
    "area": 27,
-   "category": "望向太阳",
-   "source": "自选",
+   "category": "音乐",
+   "source": "",
    "url": "",
-   "why": "近年文艺作品推荐"
+   "why": "德彪西钢琴曲《版画》之三，写雨"
   },
   {
-   "title": "明早先晒晒光",
-   "area": 19,
-   "category": "睡眠",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "健康提示"
-  },
-  {
-   "title": "追剧沙尘暴吧",
-   "area": 27,
-   "category": "沙尘暴",
-   "source": "自选",
-   "url": "",
-   "why": "近年文艺作品推荐"
-  },
-  {
-   "title": "睡前不看新闻",
-   "area": 19,
-   "category": "睡眠",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "健康提示"
-  },
-  {
-   "title": "看奇诺之旅吧",
-   "area": 27,
-   "category": "奇诺之旅",
-   "source": "自选",
-   "url": "",
-   "why": "近年文艺作品推荐"
-  },
-  {
-   "title": "点一支线香吧",
-   "area": 28,
-   "category": "家",
-   "source": "自选",
-   "url": "",
-   "why": "新体验库"
-  },
-  {
-   "title": "和桂听海螺声",
-   "area": 26,
-   "category": "带娃",
-   "source": "自选",
-   "url": "",
-   "why": "今晚或明天可做的小事"
-  },
-  {
-   "title": "躺着做蝴蝶式",
-   "area": 26,
-   "category": "身体",
-   "source": "自选",
-   "url": "",
-   "why": "今晚或明天可做的小事"
-  },
-  {
-   "title": "拍邻家圣诞灯",
-   "area": 26,
-   "category": "摄影",
-   "source": "自选",
-   "url": "",
-   "why": "今晚或明天可做的小事"
-  },
-  {
-   "title": "九点被窝最贵",
+   "title": "闹钟前自然醒",
    "area": 20,
    "category": "库",
-   "source": "库",
+   "source": "",
    "url": "",
    "why": "库"
   },
   {
-   "title": "灯给夜打补丁",
-   "area": 30,
-   "category": "诗",
-   "source": "自选",
+   "title": "用慢门拍海浪",
+   "area": 26,
+   "category": "摄影",
+   "source": "",
    "url": "",
-   "why": "原创短诗"
+   "why": "当下可做的小事"
   },
   {
-   "title": "明天陪娃午睡",
+   "title": "看猫猫漂流吧",
+   "area": 27,
+   "category": "动画",
+   "source": "",
+   "url": "",
+   "why": "二〇二四年拉脱维亚无对白动画，二〇二五奥斯卡最佳动画"
+  },
+  {
+   "title": "和桂捏橡皮泥",
+   "area": 26,
+   "category": "娃",
+   "source": "",
+   "url": "",
+   "why": "当下可做的小事"
+  },
+  {
+   "title": "抱林看看大海",
+   "area": 26,
+   "category": "娃",
+   "source": "",
+   "url": "",
+   "why": "当下可做的小事"
+  },
+  {
+   "title": "试做醋溜土豆",
+   "area": 26,
+   "category": "做饭",
+   "source": "",
+   "url": "",
+   "why": "当下可做的小事"
+  },
+  {
+   "title": "灯在邻院呼吸",
+   "area": 30,
+   "category": "诗",
+   "source": "",
+   "url": "",
+   "why": "原创"
+  },
+  {
+   "title": "满屋欢乐融融",
+   "area": 25,
+   "category": "成语释义",
+   "source": "库",
+   "url": "",
+   "why": "成语一室生春释义"
+  },
+  {
+   "title": "侧睡膝间夹枕",
    "area": 19,
    "category": "照顾",
    "source": "intervals.icu",
    "url": "",
-   "why": "健康提示"
+   "why": "侧睡减轻下背负担"
   },
   {
-   "title": "和桂数海鸥吧",
-   "area": 26,
-   "category": "带娃",
-   "source": "自选",
+   "title": "看植物学家吧",
+   "area": 27,
+   "category": "电影",
+   "source": "",
    "url": "",
-   "why": "今晚或明天可做的小事"
+   "why": "二〇二五柏林电影节新生代单元国际评审团大奖"
   },
   {
-   "title": "睡前写两行字",
-   "area": 26,
-   "category": "书写",
-   "source": "自选",
+   "title": "明天随娃节奏",
+   "area": 19,
+   "category": "照顾",
+   "source": "intervals.icu",
    "url": "",
-   "why": "今晚或明天可做的小事"
+   "why": "明天在家带娃，不安排练习"
   },
   {
-   "title": "纵情山水之间",
+   "title": "做个薰衣草包",
+   "area": 28,
+   "category": "家",
+   "source": "库",
+   "url": "",
+   "why": "新体验库·家"
+  },
+  {
+   "title": "睡不着就数息",
+   "area": 19,
+   "category": "睡眠",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "入睡辅助"
+  },
+  {
+   "title": "米兰雾的风景",
+   "area": 27,
+   "category": "书",
+   "source": "",
+   "url": "",
+   "why": "须贺敦子写意大利生活的散文集，雾与城市"
+  },
+  {
+   "title": "炖一锅杂豆汤",
+   "area": 26,
+   "category": "做饭",
+   "source": "",
+   "url": "",
+   "why": "当下可做的小事"
+  },
+  {
+   "title": "娃看灯比灯亮",
+   "area": 20,
+   "category": "今日",
+   "source": "",
+   "url": "",
+   "why": "今日"
+  },
+  {
+   "title": "听彻夜晚祷吧",
+   "area": 27,
+   "category": "音乐",
+   "source": "",
+   "url": "",
+   "why": "拉赫玛尼诺夫无伴奏合唱"
+  },
+  {
+   "title": "和桂玩纸飞机",
+   "area": 26,
+   "category": "娃",
+   "source": "",
+   "url": "",
+   "why": "当下可做的小事"
+  },
+  {
+   "title": "整理一张歌单",
+   "area": 26,
+   "category": "音乐",
+   "source": "",
+   "url": "",
+   "why": "当下可做的小事"
+  },
+  {
+   "title": "带桂找松果吧",
+   "area": 26,
+   "category": "娃",
+   "source": "",
+   "url": "",
+   "why": "当下可做的小事"
+  },
+  {
+   "title": "拍沙滩上脚印",
+   "area": 26,
+   "category": "摄影",
+   "source": "",
+   "url": "",
+   "why": "当下可做的小事"
+  },
+  {
+   "title": "试做蒜醋黄瓜",
+   "area": 26,
+   "category": "做饭",
+   "source": "",
+   "url": "",
+   "why": "当下可做的小事"
+  },
+  {
+   "title": "潮声替我数羊",
+   "area": 30,
+   "category": "诗",
+   "source": "",
+   "url": "",
+   "why": "原创"
+  },
+  {
+   "title": "景物灿烂绚丽",
    "area": 25,
-   "category": "放情丘壑",
-   "source": "自选",
+   "category": "成语释义",
+   "source": "库",
    "url": "",
-   "why": "成语释义"
+   "why": "成语云兴霞蔚释义"
   }
  ],
- "text": "现在就去洗漱心率变异回升\n手机留在客厅明早拍逆光浪\n看普通事故吧今晚记得牙线\n读雪地里的橙别人家灯也暖\n把今天放下吧看望向太阳吧\n明早先晒晒光追剧沙尘暴吧\n睡前不看新闻看奇诺之旅吧\n点一支线香吧和桂听海螺声\n夜奶后不看表听献给阿丽娜\n带桂赤脚踩沙和桂揉面团吧\n关灯静坐一会小手凉成贝壳\n明早煮碗燕麦如冬阳暖人心\n躺着做蝴蝶式拍邻家圣诞灯\n九点被窝最贵灯给夜打补丁\n明天陪娃午睡和桂数海鸥吧\n睡前写两行字纵情山水之间"
+ "text": "身体正在回血放下手机闭眼\n天空的另一面现在睡也不晚\n抱膝滚一滚背追剧编舟记吧\n明早院里伸展听雨中花园吧\n侧睡膝间夹枕看植物学家吧\n明天随娃节奏做个薰衣草包\n睡不着就数息米兰雾的风景\n炖一锅杂豆汤娃看灯比灯亮\n闹钟前自然醒用慢门拍海浪\n看猫猫漂流吧和桂捏橡皮泥\n抱林看看大海试做醋溜土豆\n灯在邻院呼吸满屋欢乐融融\n听彻夜晚祷吧和桂玩纸飞机\n整理一张歌单带桂找松果吧\n拍沙滩上脚印试做蒜醋黄瓜\n潮声替我数羊景物灿烂绚丽"
 }

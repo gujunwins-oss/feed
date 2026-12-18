@@ -1,5 +1,391 @@
 [
  {
+  "time": "2026-12-18T10:23:00Z",
+  "day_type": "holiday, kids home (home-type); tomorrow Saturday home day",
+  "health": {
+   "facets": {
+    "sleep_last_h": 7.24,
+    "sleep_7d_mean_h": 7.84,
+    "sleep_28d_mean_h": 7.26,
+    "deep_last_min": 22,
+    "deep_28d_mean_min": 42,
+    "hrv_last": 28,
+    "hrv_28d_mean": 25.5,
+    "sleeping_hr_last": 59,
+    "sleeping_hr_28d": 62.6,
+    "stress_index_last": 5.42,
+    "stress_index_28d": 7.96,
+    "readiness_last": 87,
+    "readiness_28d": 76.2,
+    "steps_7d_mean": 5947,
+    "steps_28d_mean": 7922,
+    "ctl": 6.42,
+    "ctl_14d_ago": 8.34,
+    "ctl_42d_peak": 8.6,
+    "min_ge_120_last7d": 9.2,
+    "workout_logged_today": true,
+    "wellness_changed_since_last_run": false
+   },
+   "finding": "Item 1 subtopic 恢复 (last two 睡眠, 饮食): new composite verdict from readiness 87 vs 28-day 76 plus low sleeping HR and stress (individual metrics already shown today, so stated as one verdict). 21:23 phone-down cue plus reassurance that sleeping now is still early enough before the night feed. Lower-back relief (knees-to-chest, pillow between knees), wrist-free. Tomorrow home day: no exercise prompts. Processed-meat and baby-warmth findings already shown in last 24 h, so not repeated.",
+   "line1_subtopic": "恢复"
+  },
+  "weather": {
+   "tonight_min": 14.0,
+   "gusts_max_tomorrow": 51.1,
+   "rain_prob": 0,
+   "uv_max_tomorrow": 9.3,
+   "bom_warning_area": false,
+   "fire_danger_central": "not extreme, no total fire ban",
+   "item": "none due at 21:23"
+  },
+  "calendar": "no events in next 90 minutes",
+  "citations": "no new scholar alert emails",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG announcement update December 18 2026",
+    "top_results": [
+     "Wolcen II roadmap (2026-12-07)",
+     "Calame launches Feb 2027 (2026-11)",
+     "Tainted Grail: A King Foretold spring 2027 (older)"
+    ],
+    "used": null,
+    "rejected_because": "nothing isometric story CRPG within 7 days not already covered; Wolcen is action RPG"
+   },
+   {
+    "area": 5,
+    "query": "Shadowrun OR Pillars of Eternity OR Rogue Trader OR Underrail OR SpellForce news mod patch this week December 2026",
+    "top_results": [
+     "PC Gamer December 2026 updates list",
+     "New Turn-Based RPGs to Play (2026-12-12)"
+    ],
+    "used": null,
+    "rejected_because": "no dated item within 7 days"
+   },
+   {
+    "area": 5,
+    "query": "site check RPGWatch / RPGFan: RPGs coming this week December 13-19 2026",
+    "top_results": [
+     "RPGFan weekly list (2026-12-13): Silver Palace (action), Nioh 3 DLC (action)"
+    ],
+    "used": null,
+    "rejected_because": "fetched: no isometric or party-based CRPG releasing on PC this week"
+   },
+   {
+    "area": 2,
+    "query": "RBA Fed oil price stock market news December 19 2026",
+    "top_results": [
+     "RBA holds at 4.85% (2026-12-08)"
+    ],
+    "used": null,
+    "rejected_because": "no rate change, war escalation, oil shock or crash this week"
+   },
+   {
+    "area": 27,
+    "query": "2025 柏林电影节 获奖名单 中文片名 金熊奖 银熊 豆瓣",
+    "top_results": [
+     "环球网/新浪 2025-02-24: 金熊《梦》, 评审团大奖《天空的另一面》, 新生代单元《植物学家》"
+    ],
+    "used": "天空的另一面; 植物学家",
+    "rejected_because": "生息之地 already shown"
+   },
+   {
+    "area": 27,
+    "query": "2025 洛迦诺电影节 金豹奖 获奖 中文片名",
+    "top_results": [
+     "Locarno 2025 Golden Leopard: Two Seasons, Two Strangers (Sho Miyake)"
+    ],
+    "used": null,
+    "rejected_because": "mainland Chinese title not confirmed"
+   },
+   {
+    "area": 27,
+    "query": "三宅唱 旅与日 金豹奖 豆瓣",
+    "top_results": [
+     "天下杂志 《旅與日子》(Taiwan title)",
+     "Hollywood Reporter Japan"
+    ],
+    "used": null,
+    "rejected_because": "only Taiwan title found; skipped per mainland rule"
+   }
+  ],
+  "thoughts": {
+   "fresh_written": "娃看灯比灯亮 (toddler out seeing neighbour lights tonight)",
+   "library_used": "闹钟前自然醒 (from 闹钟前一分钟醒)",
+   "live_source_tried": null
+  },
+  "poems": [
+   "灯在邻院呼吸",
+   "潮声替我数羊"
+  ],
+  "recommend_kinds": {
+   "A": [
+    "film 天空的另一面 2025",
+    "tv 编舟记 2024",
+    "music 雨中花园",
+    "anime 猫猫的奇幻漂流 2024"
+   ],
+   "B": [
+    "film 植物学家 2025",
+    "book 米兰，雾的风景 (essays, deep cut)",
+    "music 彻夜晚祷"
+   ]
+  },
+  "explore": "家 做个薰衣草包",
+  "dish": null,
+  "corner": {
+   "idiom_a": "一室生春",
+   "idiom_b": "云兴霞蔚",
+   "explanations": {
+    "一室生春": "满屋欢乐融融",
+    "云兴霞蔚": "景物灿烂绚丽"
+   }
+  },
+  "scores": [
+   {
+    "item": "身体正在回血",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "放下手机闭眼",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "天空的另一面",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "现在睡也不晚",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "抱膝滚一滚背",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "追剧编舟记吧",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "明早院里伸展",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "听雨中花园吧",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "闹钟前自然醒",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "用慢门拍海浪",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "看猫猫漂流吧",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "和桂捏橡皮泥",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "抱林看看大海",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "试做醋溜土豆",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "灯在邻院呼吸",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "满屋欢乐融融",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "侧睡膝间夹枕",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "看植物学家吧",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "明天随娃节奏",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "做个薰衣草包",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "睡不着就数息",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "米兰雾的风景",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "炖一锅杂豆汤",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "娃看灯比灯亮",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "听彻夜晚祷吧",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "和桂玩纸飞机",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "整理一张歌单",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "带桂找松果吧",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "拍沙滩上脚印",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "试做蒜醋黄瓜",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "潮声替我数羊",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "景物灿烂绚丽",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "睡着心跳更稳",
+    "score": 2,
+    "replaced": true
+   },
+   {
+    "item": "连练两天真棒",
+    "score": 2,
+    "replaced": true
+   },
+   {
+    "item": "加工肉歇一天",
+    "score": 2,
+    "replaced": true
+   },
+   {
+    "item": "林林夜里加衣",
+    "score": 2,
+    "replaced": true
+   },
+   {
+    "item": "今天辛苦你了",
+    "score": 2,
+    "replaced": true
+   },
+   {
+    "item": "躺下扫描全身",
+    "score": 2,
+    "replaced": true
+   },
+   {
+    "item": "床边放杯温水",
+    "score": 2,
+    "replaced": true
+   },
+   {
+    "item": "录下娃的声音",
+    "score": 2,
+    "replaced": true
+   },
+   {
+    "item": "读我们所有人",
+    "score": 2,
+    "replaced": true
+   }
+  ],
+  "checks": {
+   "len6_cjk": true,
+   "t2s_unchanged": true,
+   "no_dup_across_pages": true,
+   "A_one_thought": true,
+   "A_one_poem": true,
+   "A_try3": true,
+   "A_rec3": true,
+   "A_rec_kinds3": true,
+   "B_one_thought": true,
+   "B_one_poem": true,
+   "B_try3": true,
+   "B_rec3": true,
+   "B_rec_kinds3": true,
+   "B_one_explore": true,
+   "A_last_is_expl": true,
+   "B_last_is_expl": true,
+   "no_dup_24h": true,
+   "rec_not_30d": true,
+   "poems_new": true,
+   "explore_new": true,
+   "idioms_ok": true,
+   "thought_not_14d": true,
+   "read_health_folder_interests_roster_libraries": true,
+   "health_computed_fresh": true,
+   "required_searches_area5_2_area2_1": true,
+   "simplified_mainland": true,
+   "one_thought_per_page_good_aftertaste": true,
+   "one_original_poem_per_page": true,
+   "no_reread_rewatch": true,
+   "rec_not_in_interests_or_roster": true,
+   "half_new_2024_2026": true,
+   "item1_subtopic_differs_last2": true,
+   "corner_order_BBAAAB": true,
+   "privacy_scan": true
+  }
+ },
+ {
   "time": "2026-12-18T09:23:00Z",
   "day_type": "holiday, kids home (home-type); tomorrow Saturday home day",
   "health": {
