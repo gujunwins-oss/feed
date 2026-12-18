@@ -1,5 +1,362 @@
 [
  {
+  "time": "2026-12-18T21:23:00Z",
+  "day_type": "Saturday home day (holiday, kids home)",
+  "health": {
+   "facets": {
+    "sleep_last_h": 8.54,
+    "sleep_7d_mean_h": 7.93,
+    "sleep_28d_mean_h": 7.33,
+    "deep_last_min": 23,
+    "deep_7d_min": 29,
+    "deep_28d_min": 41,
+    "hrv_last": 25,
+    "hrv_28d": 25.5,
+    "sleeping_hr_7d": 60.3,
+    "sleeping_hr_28d": 62.3,
+    "resting_hr_last": 60,
+    "resting_hr_28d": 65.3,
+    "readiness_last": 88,
+    "readiness_28d": 76.9,
+    "strain_today": -0.36,
+    "steps_7d": 5706,
+    "steps_28d": 7752,
+    "ctl": 6.27,
+    "ctl_42d_peak": 8.6,
+    "min_ge_120_last7d": 9.2,
+    "workout_logged_today": false
+   },
+   "finding": "Item 1 subtopic 睡眠 (last two 趋势, 恢复): morning sleep verdict, long sleep despite the night feed; deep sleep share down this week, so protect the midday car nap. Home day: only child-compatible, wrist-free moves (glute bridges, wall sit). Recovery verdict on page B; hydration after yesterday's thirst. Food: no new trend not shown in 24 h.",
+   "line1_subtopic": "睡眠"
+  },
+  "weather": {
+   "max": 18.1,
+   "min": 13.7,
+   "uv_max": 9.0,
+   "gusts_max": 51.5,
+   "rain_prob": 0,
+   "bom_warning_area": false,
+   "fire_danger_central": "moderate today, no total fire ban",
+   "thunderstorm_asthma": "no storms forecast, skipped",
+   "item": "none due at 08:23 (UV line from 09:23; max shown at 07:23)"
+  },
+  "calendar": "no events in next 90 minutes",
+  "citations": "no new scholar alert emails",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG announced release update news this week December 2026",
+    "top_results": [
+     "Wolcen II roadmap (2026-12-07)",
+     "December 2026 biggest turn-based RPG releases (2026-12-02)",
+     "New Turn-Based RPGs to Play (2026-12-12)",
+     "RPGamer round-up Dec 6-13"
+    ],
+    "used": null,
+    "rejected_because": "fetched Dec 12 list: Rogue Trader final DLC (Dec 8) and others older than 7 days; nothing new"
+   },
+   {
+    "area": 5,
+    "query": "Owlcat Rogue Trader Pathfinder OR Shadowrun OR Wasteland OR Divinity news December 2026",
+    "top_results": [
+     "Dark Heresy launches Jan 28 (PC Gamer, 2026-11-09)",
+     "Rogue Trader final DLC (Dec 2026)",
+     "Owlcat 10 years (2026-08)"
+    ],
+    "used": null,
+    "rejected_because": "fetched: Dark Heresy article dated 2026-11-09; DLC released 2026-12-08; both outside 7 days"
+   },
+   {
+    "area": 5,
+    "query": "site check Rock Paper Shotgun: RPG news December 18 2026",
+    "top_results": [
+     "RPS Steam news feed",
+     "PC Gamer December 2026 archive"
+    ],
+    "used": null,
+    "rejected_because": "no isometric story CRPG item within 7 days"
+   },
+   {
+    "area": 2,
+    "query": "markets oil price Fed RBA news December 19 2026",
+    "top_results": [
+     "RBA holds at 4.85% (2026-12-08)",
+     "Oil tumbles, ASX to rise (market wrap)"
+    ],
+    "used": null,
+    "rejected_because": "no rate change, war escalation, oil shock or crash this week"
+   },
+   {
+    "area": 27,
+    "query": "2025 鹿特丹电影节 金虎奖 获奖影片 中文片名",
+    "top_results": [
+     "IFFR 2025 Tiger Award: Fiume o morte!"
+    ],
+    "used": null,
+    "rejected_because": "mainland Chinese title not confirmed"
+   },
+   {
+    "area": 27,
+    "query": "2025 豆瓣 年度 外国诗集 新译 诗集 推荐",
+    "top_results": [
+     "Douban doulists of 2024 poetry books"
+    ],
+    "used": null,
+    "rejected_because": "lists only, no single title confirmed for 6 characters"
+   },
+   {
+    "area": 27,
+    "query": "毕赣 狂野时代 豆瓣 左撇子女孩 豆瓣 2025",
+    "top_results": [
+     "ifeng: 属于毕赣的狂野时代来了",
+     "thepaper 2025 Cannes coverage"
+    ],
+    "used": null,
+    "rejected_because": "both titles confirmed but already shown on 18 Dec; picks this run from known 2023-2025 art-house works"
+   }
+  ],
+  "thoughts": {
+   "fresh_written": "周六早饭不赶 (Saturday, no rush)",
+   "library_used": "茶叶杯中舒展 (from 茶叶在杯里舒展)",
+   "live_source_tried": null
+  },
+  "corner": {
+   "idiom_a": "美意延年",
+   "idiom_b": "青鸟殷勤",
+   "explanations": {
+    "美意延年": "心情好能长寿",
+    "青鸟殷勤": "常常互通音信"
+   }
+  },
+  "scores": [
+   {
+    "item": "夜奶后也睡足",
+    "score": 5,
+    "replaced": null
+   },
+   {
+    "item": "深睡这周偏少",
+    "score": 5,
+    "replaced": null
+   },
+   {
+    "item": "中午车里眯会",
+    "score": 5,
+    "replaced": null
+   },
+   {
+    "item": "桂玩时做臀桥",
+    "score": 5,
+    "replaced": null
+   },
+   {
+    "item": "看蓝色小径吧",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "拍树影落墙上",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "和桂跳格子吧",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "读不确定的墙",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "生菜包剩羊肉",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "看时光代理人",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "和桂找瓢虫吧",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "微波转根玉米",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "拍早餐桌一角",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "茶叶杯中舒展",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "鸟比天先醒来",
+    "score": 5,
+    "replaced": null
+   },
+   {
+    "item": "心情好能长寿",
+    "score": 5,
+    "replaced": null
+   },
+   {
+    "item": "今天电量很足",
+    "score": 5,
+    "replaced": null
+   },
+   {
+    "item": "先喝满一大杯",
+    "score": 5,
+    "replaced": null
+   },
+   {
+    "item": "歌舞伎片国宝",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "和桂堆积木塔",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "靠墙静蹲一分",
+    "score": 5,
+    "replaced": null
+   },
+   {
+    "item": "读黄色之家吧",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "躺看树叶晃动",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "听黛比华尔兹",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "画奇幻大地图",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "看窗边小豆豆",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "做个对称摆盘",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "玩零号公路吧",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "睡前仰卧扭转",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "周六早饭不赶",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "圣诞老人午睡",
+    "score": 5,
+    "replaced": null
+   },
+   {
+    "item": "常常互通音信",
+    "score": 5,
+    "replaced": null
+   },
+   {
+    "item": "赤脚踩踩草地",
+    "score": 3,
+    "replaced": "后院树荫拉伸 (near 带桂赤脚踩沙)"
+   },
+   {
+    "item": "睡饱脾气变好",
+    "score": 3,
+    "replaced": "周六早饭不赶 (too close to 睡醒问题变小)"
+   },
+   {
+    "item": "绷紧时松松肩",
+    "score": 3,
+    "replaced": "dropped (near 抱娃时松松肩)"
+   },
+   {
+    "item": "出门先抹防晒",
+    "score": 3,
+    "replaced": "dropped (shown in last 24 h)"
+   },
+   {
+    "item": "看狂野时代吧 and six other titles",
+    "score": 1,
+    "replaced": "new titles (already shown on 18 Dec)"
+   }
+  ],
+  "checks": {
+   "len12_cjk": true,
+   "t2s_unchanged": true,
+   "no_dup_across_pages": true,
+   "A_one_thought": true,
+   "A_one_poem": true,
+   "A_try3": true,
+   "A_rec3": true,
+   "A_rec_kinds3": true,
+   "A_max1_game": true,
+   "B_one_thought": true,
+   "B_one_poem": true,
+   "B_try3": true,
+   "B_rec3": true,
+   "B_rec_kinds3": true,
+   "B_max1_game": true,
+   "B_one_explore": true,
+   "idioms_in_lib": true,
+   "idioms_not_30d": true,
+   "A_last_is_expl": true,
+   "B_last_is_expl": true,
+   "corner_order_BBAAAB": true,
+   "no_dup_24h": true,
+   "rec_not_30d": true,
+   "explore_new": true,
+   "poems_new": true,
+   "thought_not_14d": true,
+   "rec_not_in_interests_or_roster": true,
+   "item1_subtopic_differs_last2": true,
+   "privacy_scan": true,
+   "read_health_folder_interests_roster_libraries": true,
+   "health_computed_fresh": true,
+   "required_searches_area5_2_area2_1": true,
+   "simplified_mainland": true,
+   "one_thought_per_page_good_aftertaste": true,
+   "one_original_poem_per_page": true,
+   "no_reread_rewatch": true,
+   "half_new_2024_2026": true,
+   "sequels_kin_considered": true
+  }
+ },
+ {
   "time": "2026-12-18T20:23:00Z",
   "day_type": "Saturday home day (holiday, kids home)",
   "health": {
