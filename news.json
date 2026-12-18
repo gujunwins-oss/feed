@@ -1,264 +1,264 @@
 {
- "updated": "2026-12-18T03:23:00Z",
+ "updated": "2026-12-18T04:23:00Z",
  "day_type": "holiday, kids home (home-type)",
  "health_status": "ok",
  "items": [
   {
-   "title": "晚饭来盘青菜",
+   "title": "跳绳效率最高",
    "area": 19,
-   "category": "饮食",
-   "source": "",
+   "category": "活动",
+   "source": "intervals.icu",
    "url": "",
-   "why": "健康趋势判断（intervals.icu 与饮食趋势）"
+   "why": "昨天十分钟跳绳有约七分钟心率一二〇以上，五十分钟散步约十五分钟"
   },
   {
-   "title": "咸了多喝白水",
+   "title": "水壶放在手边",
    "area": 19,
    "category": "照顾",
-   "source": "",
+   "source": "intervals.icu",
    "url": "",
-   "why": "健康趋势判断（intervals.icu 与饮食趋势）"
+   "why": "上午口渴，随手有水更容易喝够"
   },
   {
-   "title": "看生息之地吧",
+   "title": "看善男信女吧",
    "area": 27,
    "category": "a",
    "source": "",
    "url": "",
-   "why": "艺术片或小众作品推荐，二〇二四至二〇二六年新作优先"
+   "why": "二〇二六年金马奖最佳剧情片"
   },
   {
-   "title": "拍动物的眼睛",
+   "title": "和桂摘小橘子",
    "area": 26,
-   "category": "",
+   "category": "陪娃",
    "source": "",
    "url": "",
    "why": "今天可做的小事"
   },
   {
-   "title": "早餐配得真好",
+   "title": "今天甜的够了",
    "area": 19,
    "category": "饮食",
-   "source": "",
+   "source": "intervals.icu",
    "url": "",
-   "why": "健康趋势判断（intervals.icu 与饮食趋势）"
+   "why": "今天已有两次甜食（饮食趋势）"
   },
   {
-   "title": "逛园也算走路",
-   "area": 19,
-   "category": "活动",
-   "source": "",
-   "url": "",
-   "why": "健康趋势判断（intervals.icu 与饮食趋势）"
-  },
-  {
-   "title": "读云朵的道路",
+   "title": "看物怪剧场版",
    "area": 27,
-   "category": "c",
+   "category": "e",
    "source": "",
    "url": "",
-   "why": "艺术片或小众作品推荐，二〇二四至二〇二六年新作优先"
+   "why": "二〇二四年动画电影，民俗怪谈气质近虫师"
   },
   {
-   "title": "教桂学动物叫",
+   "title": "试四七八呼吸",
    "area": 26,
-   "category": "",
+   "category": "身体",
    "source": "",
    "url": "",
-   "why": "今天可做的小事"
+   "why": "今天可做的小事：放松呼吸"
   },
   {
-   "title": "娃剩的那口甜",
-   "area": 20,
-   "category": "今日",
-   "source": "",
-   "url": "",
-   "why": "今日"
-  },
-  {
-   "title": "听沉没的教堂",
+   "title": "听一曲秋庭歌",
    "area": 27,
    "category": "f",
    "source": "",
    "url": "",
-   "why": "艺术片或小众作品推荐，二〇二四至二〇二六年新作优先"
+   "why": "武满彻的雅乐作品，冷门古典"
   },
   {
-   "title": "拍云层的纹理",
-   "area": 26,
-   "category": "",
-   "source": "",
-   "url": "",
-   "why": "今天可做的小事"
-  },
-  {
-   "title": "煮壶大麦茶喝",
-   "area": 26,
-   "category": "",
-   "source": "",
-   "url": "",
-   "why": "今天可做的小事"
-  },
-  {
-   "title": "和桂画圣诞树",
-   "area": 26,
-   "category": "",
-   "source": "",
-   "url": "",
-   "why": "今天可做的小事"
-  },
-  {
-   "title": "傍晚去看海浪",
-   "area": 26,
-   "category": "",
-   "source": "",
-   "url": "",
-   "why": "今天可做的小事"
-  },
-  {
-   "title": "给林按按小脚",
-   "area": 26,
-   "category": "",
-   "source": "",
-   "url": "",
-   "why": "今天可做的小事"
-  },
-  {
-   "title": "外物自我皆忘",
-   "area": 25,
-   "category": "物我两忘",
-   "source": "",
-   "url": "",
-   "why": "成语释义（chengyu.txt）"
-  },
-  {
-   "title": "累了就坐一会",
+   "title": "抱娃多用腿劲",
    "area": 19,
-   "category": "压力",
-   "source": "",
+   "category": "照顾",
+   "source": "intervals.icu",
    "url": "",
-   "why": "健康趋势判断（intervals.icu 与饮食趋势）"
+   "why": "抱娃多的日子护腰护腕"
   },
   {
-   "title": "读手持一束光",
-   "area": 27,
-   "category": "d",
-   "source": "",
-   "url": "",
-   "why": "艺术片或小众作品推荐，二〇二四至二〇二六年新作优先"
-  },
-  {
-   "title": "塔林老城散步",
-   "area": 28,
-   "category": "远",
-   "source": "",
-   "url": "",
-   "why": "新体验库"
-  },
-  {
-   "title": "和桂玩动物园",
+   "title": "和桂吹泡泡吧",
    "area": 26,
-   "category": "",
+   "category": "陪娃",
    "source": "",
    "url": "",
-   "why": "今天可做的小事"
+   "why": "今天风大，泡泡飞得远"
   },
   {
-   "title": "今晚早点躺平",
-   "area": 19,
-   "category": "睡眠",
-   "source": "",
-   "url": "",
-   "why": "健康趋势判断（intervals.icu 与饮食趋势）"
-  },
-  {
-   "title": "读白鹤亮翅吧",
+   "title": "读血与蜜之地",
    "area": 27,
    "category": "c",
    "source": "",
    "url": "",
-   "why": "艺术片或小众作品推荐，二〇二四至二〇二六年新作优先"
+   "why": "二〇二三年巴尔干旅行文学"
   },
   {
-   "title": "拍窗边的逆光",
+   "title": "泡杯菊花茶喝",
    "area": 26,
-   "category": "",
+   "category": "自然",
    "source": "",
    "url": "",
    "why": "今天可做的小事"
   },
   {
-   "title": "刷牙单脚站立",
+   "title": "看双囍这部片",
+   "area": 27,
+   "category": "a",
+   "source": "",
+   "url": "",
+   "why": "二〇二六年金马奖最佳导演作品"
+  },
+  {
+   "title": "拍林林的睡相",
    "area": 26,
-   "category": "",
+   "category": "摄影",
    "source": "",
    "url": "",
    "why": "今天可做的小事"
   },
   {
-   "title": "动物也在看你",
+   "title": "冰块杯里叮当",
    "area": 20,
-   "category": "今日",
+   "category": "随想-c",
    "source": "",
    "url": "",
-   "why": "今日"
+   "why": "库"
   },
   {
-   "title": "舞伎家料理人",
+   "title": "坏运尽好运来",
+   "area": 25,
+   "category": "否极泰来",
+   "source": "",
+   "url": "",
+   "why": "成语释义"
+  },
+  {
+   "title": "娃剩的不用吃",
+   "area": 19,
+   "category": "饮食",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "饮食趋势：今天吃了孩子剩的甜食"
+  },
+  {
+   "title": "看离开即景吧",
+   "area": 27,
+   "category": "a",
+   "source": "",
+   "url": "",
+   "why": "二〇二六年金马奖最佳纪录片"
+  },
+  {
+   "title": "晚饭后调暗灯",
+   "area": 19,
+   "category": "睡眠",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "为九点前入睡做准备"
+  },
+  {
+   "title": "和桂躲猫猫吧",
+   "area": 26,
+   "category": "陪娃",
+   "source": "",
+   "url": "",
+   "why": "今天可做的小事"
+  },
+  {
+   "title": "美食家剧场版",
+   "area": 27,
+   "category": "a",
+   "source": "",
+   "url": "",
+   "why": "二〇二五年，孤独的美食家的电影版（续作）"
+  },
+  {
+   "title": "和娃做只风筝",
+   "area": 28,
+   "category": "家",
+   "source": "",
+   "url": "",
+   "why": "新体验库（家）；今天风大"
+  },
+  {
+   "title": "看远处二十秒",
+   "area": 19,
+   "category": "照顾",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "看屏幕久了让眼睛歇一下"
+  },
+  {
+   "title": "我的出走日记",
    "area": 27,
    "category": "b",
    "source": "",
    "url": "",
-   "why": "艺术片或小众作品推荐，二〇二四至二〇二六年新作优先"
+   "why": "二〇二二年慢节奏韩剧"
   },
   {
-   "title": "读两章陆小凤",
+   "title": "看晚霞慢慢退",
    "area": 26,
-   "category": "",
+   "category": "自然",
    "source": "",
    "url": "",
-   "why": "今天可做的小事"
+   "why": "傍晚转晴"
   },
   {
-   "title": "写下三件好事",
-   "area": 26,
-   "category": "",
+   "title": "读小说冬泳吧",
+   "area": 27,
+   "category": "c",
    "source": "",
    "url": "",
-   "why": "今天可做的小事"
+   "why": "东北短篇小说集，粗粝而温暖"
   },
   {
-   "title": "晚饭吃慢一点",
+   "title": "七分饱就停筷",
    "area": 19,
    "category": "饮食",
-   "source": "",
+   "source": "intervals.icu",
    "url": "",
-   "why": "健康趋势判断（intervals.icu 与饮食趋势）"
+   "why": "吃不下就停，不硬吃"
   },
   {
-   "title": "睡前做婴儿式",
+   "title": "给桂读本绘本",
    "area": 26,
-   "category": "",
+   "category": "陪娃",
    "source": "",
    "url": "",
    "why": "今天可做的小事"
   },
   {
-   "title": "傍晚听段爵士",
+   "title": "看隔壁房间吧",
+   "area": 27,
+   "category": "a",
+   "source": "",
+   "url": "",
+   "why": "二〇二四年威尼斯金狮奖"
+  },
+  {
+   "title": "睡前放段雨声",
    "area": 26,
-   "category": "",
+   "category": "身体",
    "source": "",
    "url": "",
    "why": "今天可做的小事"
   },
   {
-   "title": "夜景幽美宜人",
+   "title": "海鸥顶风踏步",
+   "area": 20,
+   "category": "今日",
+   "source": "",
+   "url": "",
+   "why": "今日：阵风近五十公里"
+  },
+  {
+   "title": "心中恬淡知足",
    "area": 25,
-   "category": "风清月白",
+   "category": "恬然自足",
    "source": "",
    "url": "",
-   "why": "成语释义（chengyu.txt）"
+   "why": "成语释义"
   }
  ],
- "text": "晚饭来盘青菜咸了多喝白水\n看生息之地吧拍动物的眼睛\n早餐配得真好逛园也算走路\n读云朵的道路教桂学动物叫\n累了就坐一会读手持一束光\n塔林老城散步和桂玩动物园\n今晚早点躺平读白鹤亮翅吧\n拍窗边的逆光刷牙单脚站立\n娃剩的那口甜听沉没的教堂\n拍云层的纹理煮壶大麦茶喝\n和桂画圣诞树傍晚去看海浪\n给林按按小脚外物自我皆忘\n动物也在看你舞伎家料理人\n读两章陆小凤写下三件好事\n晚饭吃慢一点睡前做婴儿式\n傍晚听段爵士夜景幽美宜人"
+ "text": "跳绳效率最高水壶放在手边\n看善男信女吧和桂摘小橘子\n今天甜的够了看物怪剧场版\n试四七八呼吸听一曲秋庭歌\n娃剩的不用吃看离开即景吧\n晚饭后调暗灯和桂躲猫猫吧\n美食家剧场版和娃做只风筝\n看远处二十秒我的出走日记\n抱娃多用腿劲和桂吹泡泡吧\n读血与蜜之地泡杯菊花茶喝\n看双囍这部片拍林林的睡相\n冰块杯里叮当坏运尽好运来\n看晚霞慢慢退读小说冬泳吧\n七分饱就停筷给桂读本绘本\n看隔壁房间吧睡前放段雨声\n海鸥顶风踏步心中恬淡知足"
 }
