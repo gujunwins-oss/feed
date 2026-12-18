@@ -1,264 +1,264 @@
 {
- "updated": "2026-12-18T05:23:00Z",
+ "updated": "2026-12-18T06:23:00Z",
  "day_type": "holiday, kids home (home-type)",
  "health_status": "ok",
  "items": [
   {
-   "title": "抽十分钟独处",
-   "area": 19,
-   "category": "照顾",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "今天上午格外忙乱，傍晚给自己留一点安静时间"
-  },
-  {
-   "title": "静息心率变好",
+   "title": "睡眠心率在降",
    "area": 19,
    "category": "恢复",
    "source": "intervals.icu",
    "url": "",
-   "why": "静息心率近两天六十三，低于二十八天均值约六十六"
+   "why": "睡眠心率近三晚59到61，低于28天均值62.6"
   },
   {
-   "title": "剁椒蒸尖吻鲈",
-   "area": 29,
-   "category": "菜",
-   "source": "库",
-   "url": "",
-   "why": "库"
-  },
-  {
-   "title": "看风流一代吧",
-   "area": 27,
-   "category": "a",
-   "source": "推荐",
-   "url": "",
-   "why": "2024 戛纳主竞赛"
-  },
-  {
-   "title": "开始练力量了",
+   "title": "今天已经够累",
    "area": 19,
-   "category": "活动",
+   "category": "压力",
    "source": "intervals.icu",
    "url": "",
-   "why": "此前四周只有散步，这两天有了深蹲、俯卧撑和平板撑"
+   "why": "intervals.icu 与日志的趋势"
   },
   {
-   "title": "和桂吹蒲公英",
-   "area": 26,
-   "category": "陪娃",
-   "source": "今日",
-   "url": "",
-   "why": "夏天草地"
-  },
-  {
-   "title": "傍晚的风变软",
-   "area": 20,
-   "category": "今日",
-   "source": "今日",
-   "url": "",
-   "why": "今日"
-  },
-  {
-   "title": "看黎明的一切",
-   "area": 27,
-   "category": "a",
-   "source": "推荐",
-   "url": "",
-   "why": "2024 柏林论坛单元"
-  },
-  {
-   "title": "酸奶加餐对了",
-   "area": 19,
-   "category": "饮食",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "下午饿时选了酸奶、坚果和番茄，比甜食好"
-  },
-  {
-   "title": "读拒绝天堂吧",
-   "area": 27,
-   "category": "d",
-   "source": "推荐",
-   "url": "",
-   "why": "诗集"
-  },
-  {
-   "title": "拍晾衣绳飘动",
-   "area": 26,
-   "category": "摄影",
-   "source": "今日",
-   "url": "",
-   "why": "今天有风"
-  },
-  {
-   "title": "玩浮世奇画吧",
-   "area": 27,
-   "category": "g",
-   "source": "推荐",
-   "url": "",
-   "why": "叙事选择游戏"
-  },
-  {
-   "title": "背靠树干拉伸",
-   "area": 26,
-   "category": "身体",
-   "source": "今日",
-   "url": "",
-   "why": "不压手腕的拉伸"
-  },
-  {
-   "title": "看落语心中吧",
-   "area": 27,
-   "category": "e",
-   "source": "推荐",
-   "url": "",
-   "why": "艺术向动画"
-  },
-  {
-   "title": "听段大提琴吧",
-   "area": 26,
-   "category": "音乐",
-   "source": "今日",
-   "url": "",
-   "why": "傍晚放松"
-  },
-  {
-   "title": "晴天耕雨天读",
-   "area": 25,
-   "category": "成语解释",
-   "source": "chengyu.txt",
-   "url": "",
-   "why": "晴耕雨读"
-  },
-  {
-   "title": "早睡补回深睡",
+   "title": "八点半就上床",
    "area": 19,
    "category": "睡眠",
    "source": "intervals.icu",
    "url": "",
-   "why": "昨晚深睡约二十二分钟，约为平时一半"
+   "why": "intervals.icu 与日志的趋势"
   },
   {
-   "title": "春行值得一看",
-   "area": 27,
-   "category": "a",
-   "source": "推荐",
-   "url": "",
-   "why": "2024 金马最佳剧情片"
-  },
-  {
-   "title": "今晚不吃零食",
+   "title": "明天抱娃深蹲",
    "area": 19,
-   "category": "饮食",
+   "category": "活动",
    "source": "intervals.icu",
    "url": "",
-   "why": "最近几个晚上睡前都有咸零食"
+   "why": "intervals.icu 与日志的趋势"
   },
   {
-   "title": "和桂踩影子玩",
-   "area": 26,
-   "category": "陪娃",
-   "source": "今日",
+   "title": "看日挂中天吧",
+   "area": 27,
+   "category": "a",
+   "source": "curated",
    "url": "",
-   "why": "傍晚影子长"
+   "why": "冷门佳作推荐"
   },
   {
-   "title": "礁石潮池探险",
-   "area": 28,
-   "category": "近",
-   "source": "库",
+   "title": "陪桂玩手影戏",
+   "area": 26,
+   "category": "",
+   "source": "curated",
+   "url": "",
+   "why": "今日可做的小事"
+  },
+  {
+   "title": "九龙大众浪漫",
+   "area": 27,
+   "category": "e",
+   "source": "curated",
+   "url": "",
+   "why": "冷门佳作推荐"
+  },
+  {
+   "title": "俯拍一桌晚饭",
+   "area": 26,
+   "category": "",
+   "source": "curated",
+   "url": "",
+   "why": "今日可做的小事"
+  },
+  {
+   "title": "读台湾漫游录",
+   "area": 27,
+   "category": "c",
+   "source": "curated",
+   "url": "",
+   "why": "冷门佳作推荐"
+  },
+  {
+   "title": "陪林趴着玩吧",
+   "area": 26,
+   "category": "",
+   "source": "curated",
+   "url": "",
+   "why": "今日可做的小事"
+  },
+  {
+   "title": "邻居家饭菜香",
+   "area": 20,
+   "category": "库",
+   "source": "library",
    "url": "",
    "why": "库"
   },
   {
-   "title": "读小说晨与夜",
+   "title": "听九张明信片",
    "area": 27,
-   "category": "c",
-   "source": "推荐",
+   "category": "f",
+   "source": "curated",
    "url": "",
-   "why": "译本小说"
+   "why": "冷门佳作推荐"
   },
   {
-   "title": "给林唱摇篮曲",
+   "title": "睡前靠墙抬腿",
    "area": 26,
-   "category": "陪娃",
-   "source": "今日",
+   "category": "",
+   "source": "curated",
    "url": "",
-   "why": "睡前"
+   "why": "今日可做的小事"
   },
   {
-   "title": "追番宝石之国",
+   "title": "玩行商浪人吧",
    "area": 27,
-   "category": "e",
-   "source": "推荐",
+   "category": "g",
+   "source": "curated",
    "url": "",
-   "why": "艺术向动画"
+   "why": "冷门佳作推荐"
   },
   {
-   "title": "床边备杯温水",
+   "title": "读两章新网文",
+   "area": 26,
+   "category": "",
+   "source": "curated",
+   "url": "",
+   "why": "今日可做的小事"
+  },
+  {
+   "title": "父母疼娃情深",
+   "area": 25,
+   "category": "舐犊情深",
+   "source": "library",
+   "url": "",
+   "why": "成语释义"
+  },
+  {
+   "title": "洗澡顺便刮胡",
    "area": 19,
    "category": "照顾",
    "source": "intervals.icu",
    "url": "",
-   "why": "白天口渴，夜里床边有水更安稳"
+   "why": "intervals.icu 与日志的趋势"
   },
   {
-   "title": "看日本片箱男",
+   "title": "看黑白片壮游",
    "area": 27,
    "category": "a",
-   "source": "推荐",
+   "source": "curated",
    "url": "",
-   "why": "2024 新片"
+   "why": "冷门佳作推荐"
   },
   {
-   "title": "给桂写张贺卡",
-   "area": 26,
-   "category": "陪娃",
-   "source": "今日",
+   "title": "写一首俳句吧",
+   "area": 28,
+   "category": "家",
+   "source": "library",
    "url": "",
-   "why": "圣诞将近"
+   "why": "新体验库"
   },
   {
-   "title": "听专辑睡眠吧",
+   "title": "追番索玛丽吧",
    "area": 27,
-   "category": "f",
-   "source": "推荐",
+   "category": "e",
+   "source": "curated",
    "url": "",
-   "why": "古典新作专辑"
+   "why": "冷门佳作推荐"
   },
   {
-   "title": "新换床单好睡",
+   "title": "手机调成黑白",
+   "area": 19,
+   "category": "睡眠",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "intervals.icu 与日志的趋势"
+  },
+  {
+   "title": "和桂堆个沙堡",
+   "area": 26,
+   "category": "",
+   "source": "curated",
+   "url": "",
+   "why": "今日可做的小事"
+  },
+  {
+   "title": "看剧雷普利吧",
+   "area": 27,
+   "category": "b",
+   "source": "curated",
+   "url": "",
+   "why": "冷门佳作推荐"
+  },
+  {
+   "title": "睡前抹点面霜",
+   "area": 19,
+   "category": "照顾",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "intervals.icu 与日志的趋势"
+  },
+  {
+   "title": "读春秋来信吧",
+   "area": 27,
+   "category": "d",
+   "source": "curated",
+   "url": "",
+   "why": "冷门佳作推荐"
+  },
+  {
+   "title": "和桂看蚂蚁吧",
+   "area": 26,
+   "category": "",
+   "source": "curated",
+   "url": "",
+   "why": "今日可做的小事"
+  },
+  {
+   "title": "日落前金色光",
    "area": 20,
-   "category": "随想-c",
-   "source": "库",
+   "category": "库",
+   "source": "library",
    "url": "",
    "why": "库"
   },
   {
-   "title": "和娃分个油桃",
+   "title": "拍娃的背影吧",
    "area": 26,
-   "category": "陪娃",
-   "source": "今日",
+   "category": "",
+   "source": "curated",
    "url": "",
-   "why": "当季水果"
+   "why": "今日可做的小事"
   },
   {
-   "title": "睡前读首短诗",
-   "area": 26,
-   "category": "身体",
-   "source": "今日",
+   "title": "听鹅妈妈组曲",
+   "area": 27,
+   "category": "f",
+   "source": "curated",
    "url": "",
-   "why": "睡前放松"
+   "why": "冷门佳作推荐"
   },
   {
-   "title": "林茂竹长清幽",
+   "title": "喂完奶不刷机",
+   "area": 19,
+   "category": "睡眠",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "intervals.icu 与日志的趋势"
+  },
+  {
+   "title": "煮番茄豆腐汤",
+   "area": 26,
+   "category": "",
+   "source": "curated",
+   "url": "",
+   "why": "今日可做的小事"
+  },
+  {
+   "title": "最美之音无声",
    "area": 25,
-   "category": "成语解释",
-   "source": "chengyu.txt",
+   "category": "大音希声",
+   "source": "library",
    "url": "",
-   "why": "茂林修竹"
+   "why": "成语释义"
   }
  ],
- "text": "抽十分钟独处静息心率变好\n剁椒蒸尖吻鲈看风流一代吧\n开始练力量了和桂吹蒲公英\n傍晚的风变软看黎明的一切\n早睡补回深睡春行值得一看\n今晚不吃零食和桂踩影子玩\n礁石潮池探险读小说晨与夜\n给林唱摇篮曲追番宝石之国\n酸奶加餐对了读拒绝天堂吧\n拍晾衣绳飘动玩浮世奇画吧\n背靠树干拉伸看落语心中吧\n听段大提琴吧晴天耕雨天读\n床边备杯温水看日本片箱男\n给桂写张贺卡听专辑睡眠吧\n新换床单好睡和娃分个油桃\n睡前读首短诗林茂竹长清幽"
+ "text": "睡眠心率在降今天已经够累\n八点半就上床明天抱娃深蹲\n看日挂中天吧陪桂玩手影戏\n九龙大众浪漫俯拍一桌晚饭\n洗澡顺便刮胡看黑白片壮游\n写一首俳句吧追番索玛丽吧\n手机调成黑白和桂堆个沙堡\n看剧雷普利吧睡前抹点面霜\n读台湾漫游录陪林趴着玩吧\n邻居家饭菜香听九张明信片\n睡前靠墙抬腿玩行商浪人吧\n读两章新网文父母疼娃情深\n读春秋来信吧和桂看蚂蚁吧\n日落前金色光拍娃的背影吧\n听鹅妈妈组曲喂完奶不刷机\n煮番茄豆腐汤最美之音无声"
 }
