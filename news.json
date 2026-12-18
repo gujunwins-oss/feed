@@ -1,264 +1,264 @@
 {
- "updated": "2026-12-18T22:23:00Z",
- "day_type": "Saturday home day (holiday, kids home)",
+ "updated": "2026-12-18T23:23:00Z",
+ "day_type": "home",
  "health_status": "ok",
  "items": [
   {
-   "title": "后院那组别断",
+   "title": "状态好陪桂跑",
    "area": 19,
-   "category": "健康",
+   "category": "强度",
    "source": "intervals.icu",
    "url": "",
-   "why": "本周有过后院小力量训练和一次五十分钟步行，带娃日只建议能和孩子一起做的"
+   "why": "readiness 88, strain below baseline; home day so play, not training"
   },
   {
-   "title": "做梦睡眠变多",
+   "title": "夜醒没伤元气",
    "area": 19,
-   "category": "健康",
+   "category": "恢复",
    "source": "intervals.icu",
    "url": "",
-   "why": "近七天做梦睡眠均值约一百零七分钟，高于四周均值约九十三分钟"
+   "why": "long night wake for the feed, but sleeping HR 59 and HRV in his normal band"
   },
   {
-   "title": "戛纳远山淡影",
-   "area": 27,
-   "category": "推荐",
-   "source": "WebSearch",
+   "title": "抱娃记得换边",
+   "area": 19,
+   "category": "照顾",
+   "source": "intervals.icu",
    "url": "",
-   "why": "2025年戛纳一种关注单元入选，石黑一雄小说改编，记忆与战后长崎"
+   "why": "carrying a toddler and a baby all day; avoid one-sided load"
   },
   {
-   "title": "尾道坡道散步",
-   "area": 28,
-   "category": "新体验",
-   "source": "库",
+   "title": "虾仁炒西兰花",
+   "area": 29,
+   "category": "菜",
+   "source": "library",
    "url": "",
-   "why": "体验库：坡道、寺庙与猫的海边小城"
+   "why": "lunch dish from the healthy-dish library"
   },
   {
-   "title": "风弹着晾衣绳",
+   "title": "午饭这顿吃饱",
+   "area": 19,
+   "category": "饮食",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "food log: hungry by mid-afternoon on four days after small lunches"
+  },
+  {
+   "title": "桂给影子浇水",
    "area": 30,
    "category": "诗",
-   "source": "原创",
+   "source": "今日",
    "url": "",
-   "why": "今日有风，原创一句"
+   "why": "今日: the garden and the spray bottle"
   },
   {
-   "title": "和桂草地打滚",
+   "title": "和桂找四叶草",
    "area": 26,
-   "category": "试试",
-   "source": "今日",
-   "url": "",
-   "why": "带娃日，后院草地"
-  },
-  {
-   "title": "抱娃时收小腹",
-   "area": 19,
-   "category": "健康",
-   "source": "今日",
-   "url": "",
-   "why": "抱娃时收紧核心护腰"
-  },
-  {
-   "title": "灯塔下看日落",
-   "area": 28,
-   "category": "新体验",
-   "source": "库",
-   "url": "",
-   "why": "体验库：海角灯塔看日落，夏天傍晚合适"
-  },
-  {
-   "title": "小手抓住光斑",
-   "area": 30,
-   "category": "诗",
-   "source": "原创",
-   "url": "",
-   "why": "晴天，孩子与光，原创一句"
-  },
-  {
-   "title": "反派视角暴君",
-   "area": 27,
-   "category": "推荐",
+   "category": "陪娃",
    "source": "WebSearch",
    "url": "",
-   "why": "黑曜石的等距叙事角色扮演游戏，玩家替征服者效力，选择分量重"
+   "why": "home day, lawn play"
   },
   {
-   "title": "三天青菜没断",
-   "area": 19,
-   "category": "健康",
+   "title": "沙滩捡玻璃石",
+   "area": 28,
+   "category": "近",
+   "source": "library",
+   "url": "",
+   "why": "experience library, summer beach"
+  },
+  {
+   "title": "短篇小说白象",
+   "area": 27,
+   "category": "书",
+   "source": "WebSearch",
+   "url": "",
+   "why": "2025 story collection, Chinese year-end reading list"
+  },
+  {
+   "title": "番茄咬破夏天",
+   "area": 30,
+   "category": "诗",
    "source": "今日",
    "url": "",
-   "why": "近三天每天都有蔬菜，肯定这个势头"
+   "why": "今日: breakfast tomatoes"
   },
   {
-   "title": "和娃种向日葵",
+   "title": "躺在后院看云",
    "area": 28,
-   "category": "新体验",
-   "source": "库",
+   "category": "家",
+   "source": "library",
    "url": "",
-   "why": "体验库：夏天和孩子在家种花"
+   "why": "experience library, home day"
   },
   {
-   "title": "顺风像有人推",
+   "title": "续作无光之空",
+   "area": 27,
+   "category": "游戏",
+   "source": "WebSearch",
+   "url": "",
+   "why": "Sunless Skies, sequel to Sunless Sea, narrative choice game"
+  },
+  {
+   "title": "去冰岛看极光",
+   "area": 28,
+   "category": "远",
+   "source": "library",
+   "url": "",
+   "why": "experience library, northern winter is aurora season"
+  },
+  {
+   "title": "蝉把午后拉长",
+   "area": 30,
+   "category": "诗",
+   "source": "今日",
+   "url": "",
+   "why": "今日: summer afternoon sound"
+  },
+  {
+   "title": "叶缝漏下的光",
    "area": 20,
-   "category": "念头",
-   "source": "今日",
+   "category": "库",
+   "source": "库",
    "url": "",
-   "why": "今天风大，顺风走路的小快乐"
+   "why": "库"
   },
   {
-   "title": "拍桂喷水那刻",
-   "area": 26,
-   "category": "试试",
-   "source": "今日",
-   "url": "",
-   "why": "抓拍孩子玩水的瞬间"
-  },
-  {
-   "title": "云在屋顶散步",
-   "area": 30,
-   "category": "诗",
-   "source": "原创",
-   "url": "",
-   "why": "晴空有云，原创一句"
-  },
-  {
-   "title": "夫妻感情很好",
+   "title": "友情深如潭水",
    "area": 25,
-   "category": "成语释义",
+   "category": "释义",
    "source": "chengyu.txt",
    "url": "",
-   "why": "张敞画眉：旧时比喻夫妻感情好"
+   "why": "gloss of 桃花潭水"
   },
   {
-   "title": "喂奶时靠稳背",
+   "title": "跟桂比单脚站",
    "area": 19,
-   "category": "健康",
-   "source": "今日",
-   "url": "",
-   "why": "床上用奶瓶喂奶时背后垫稳，护腰"
-  },
-  {
-   "title": "金熊奖达荷美",
-   "area": 27,
-   "category": "推荐",
-   "source": "WebSearch",
-   "url": "",
-   "why": "2024年柏林金熊奖纪录片"
-  },
-  {
-   "title": "走槟城乔治市",
-   "area": 28,
-   "category": "新体验",
-   "source": "库",
-   "url": "",
-   "why": "体验库：殖民老街与小贩中心"
-  },
-  {
-   "title": "浪把礁石洗亮",
-   "area": 30,
-   "category": "诗",
-   "source": "原创",
-   "url": "",
-   "why": "海边，原创一句"
-  },
-  {
-   "title": "紧绷就松下巴",
-   "area": 19,
-   "category": "健康",
+   "category": "活动",
    "source": "intervals.icu",
    "url": "",
-   "why": "今早压力指数略高于四周均值，早上忙乱"
+   "why": "home day: wrist-free balance play instead of training"
   },
   {
-   "title": "放段肖邦夜曲",
-   "area": 26,
-   "category": "试试",
-   "source": "今日",
-   "url": "",
-   "why": "在家放点音乐"
-  },
-  {
-   "title": "坐渡轮看海豚",
-   "area": 28,
-   "category": "新体验",
-   "source": "库",
-   "url": "",
-   "why": "体验库：坐渡轮过海湾，夏天常有海豚跟船"
-  },
-  {
-   "title": "陪桂学青蛙跳",
+   "title": "追娃前喝口水",
    "area": 19,
-   "category": "健康",
-   "source": "今日",
+   "category": "照顾",
+   "source": "intervals.icu",
    "url": "",
-   "why": "带娃日能和孩子一起做的跳跃，不压手腕"
+   "why": "thirst noted yesterday; windy day"
   },
   {
-   "title": "水壶低声哼歌",
+   "title": "绷紧就看看天",
+   "area": 19,
+   "category": "压力",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "stress index a little above his 4-week mean this morning"
+  },
+  {
+   "title": "奶瓶盛着月光",
    "area": 30,
    "category": "诗",
-   "source": "原创",
+   "source": "今日",
    "url": "",
-   "why": "厨房一角，原创一句"
+   "why": "今日: the night feed"
   },
   {
-   "title": "唱片俄耳甫斯",
+   "title": "喂奶时转转颈",
+   "area": 19,
+   "category": "照顾",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "several bottle feeds a day; neck relief"
+  },
+  {
+   "title": "站高俯拍后院",
+   "area": 26,
+   "category": "摄影",
+   "source": "WebSearch",
+   "url": "",
+   "why": "he likes views from above"
+  },
+  {
+   "title": "去湿地看候鸟",
+   "area": 28,
+   "category": "近",
+   "source": "library",
+   "url": "",
+   "why": "experience library, summer shorebirds"
+  },
+  {
+   "title": "诗集乘一根刺",
    "area": 27,
-   "category": "推荐",
-   "source": "库",
+   "category": "诗集",
+   "source": "WebSearch",
    "url": "",
-   "why": "冰岛作曲家的后古典唱片，安静适合独处"
+   "why": "乘一根刺穿越大海, poetry 2024"
   },
   {
-   "title": "林睡你也躺会",
-   "area": 19,
-   "category": "健康",
-   "source": "今日",
-   "url": "",
-   "why": "宝宝小睡时大人也补一会"
-  },
-  {
-   "title": "做一张全家福",
+   "title": "和娃揉小面包",
    "area": 28,
-   "category": "新体验",
-   "source": "库",
+   "category": "家",
+   "source": "library",
    "url": "",
-   "why": "体验库：节日和家人在一起时合影"
+   "why": "experience library, home day"
   },
   {
-   "title": "被真心夸一句",
-   "area": 20,
-   "category": "念头",
-   "source": "库",
-   "url": "",
-   "why": "库：被人真心夸一句"
-  },
-  {
-   "title": "和桂洗小番茄",
-   "area": 26,
-   "category": "试试",
-   "source": "今日",
-   "url": "",
-   "why": "让孩子帮忙洗菜"
-  },
-  {
-   "title": "树荫铺成小岛",
+   "title": "海把蓝洗旧了",
    "area": 30,
    "category": "诗",
-   "source": "原创",
+   "source": "今日",
    "url": "",
-   "why": "后院树荫，原创一句"
+   "why": "今日: the sea"
   },
   {
-   "title": "行装简少清廉",
+   "title": "轻井泽四重奏",
+   "area": 27,
+   "category": "剧集",
+   "source": "WebSearch",
+   "url": "",
+   "why": "四重奏 (2017), set in Karuizawa"
+  },
+  {
+   "title": "和桂叶子拼画",
+   "area": 26,
+   "category": "陪娃",
+   "source": "WebSearch",
+   "url": "",
+   "why": "home day craft"
+  },
+  {
+   "title": "走清迈古城吧",
+   "area": 28,
+   "category": "远",
+   "source": "library",
+   "url": "",
+   "why": "experience library, December is the cool dry season"
+  },
+  {
+   "title": "风把天擦干净",
+   "area": 30,
+   "category": "诗",
+   "source": "今日",
+   "url": "",
+   "why": "今日: clear windy sky"
+  },
+  {
+   "title": "烦恼多半没来",
+   "area": 20,
+   "category": "库",
+   "source": "库",
+   "url": "",
+   "why": "库, compressed from 烦恼一半没发生"
+  },
+  {
+   "title": "心胸开朗如月",
    "area": 25,
-   "category": "成语释义",
+   "category": "释义",
    "source": "chengyu.txt",
    "url": "",
-   "why": "一琴一鹤：形容行装简少，也比喻为官清廉"
+   "why": "gloss of 明月入怀"
   }
  ],
- "text": "后院那组别断做梦睡眠变多\n戛纳远山淡影尾道坡道散步\n风弹着晾衣绳和桂草地打滚\n抱娃时收小腹灯塔下看日落\n喂奶时靠稳背金熊奖达荷美\n走槟城乔治市浪把礁石洗亮\n紧绷就松下巴放段肖邦夜曲\n坐渡轮看海豚陪桂学青蛙跳\n小手抓住光斑反派视角暴君\n三天青菜没断和娃种向日葵\n顺风像有人推拍桂喷水那刻\n云在屋顶散步夫妻感情很好\n水壶低声哼歌唱片俄耳甫斯\n林睡你也躺会做一张全家福\n被真心夸一句和桂洗小番茄\n树荫铺成小岛行装简少清廉"
+ "text": "状态好陪桂跑夜醒没伤元气\n抱娃记得换边虾仁炒西兰花\n午饭这顿吃饱桂给影子浇水\n和桂找四叶草沙滩捡玻璃石\n跟桂比单脚站追娃前喝口水\n绷紧就看看天奶瓶盛着月光\n喂奶时转转颈站高俯拍后院\n去湿地看候鸟诗集乘一根刺\n短篇小说白象番茄咬破夏天\n躺在后院看云续作无光之空\n去冰岛看极光蝉把午后拉长\n叶缝漏下的光友情深如潭水\n和娃揉小面包海把蓝洗旧了\n轻井泽四重奏和桂叶子拼画\n走清迈古城吧风把天擦干净\n烦恼多半没来心胸开朗如月"
 }
