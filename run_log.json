@@ -1,5 +1,331 @@
 [
  {
+  "time": "2026-12-18T07:23:00Z",
+  "day_type": "holiday, kids home (home-type)",
+  "health": {
+   "facets": {
+    "sleep_last_h": 7.24,
+    "deep_last_min": 22,
+    "deep_28d_mean_min": 42,
+    "hrv_last": 28,
+    "hrv_28d_mean": 25.5,
+    "sleeping_hr_last": 59,
+    "sleeping_hr_28d": 62.6,
+    "stress_index_last": 5.42,
+    "stress_index_28d": 8.0,
+    "stress_index_sd": 1.4,
+    "steps_7d_mean": 5947,
+    "steps_28d_mean": 7844,
+    "ctl": 6.42,
+    "ctl_42d_peak": 8.6,
+    "workout_logged_today": true,
+    "wellness_changed_since_last_run": false
+   },
+   "finding": "Item 1 subtopic 压力 (last two 恢复, 照顾): stress index about 1.8 SD below its 28-day mean after a demanding day, not yet shown. Evening verdict: acknowledge the day, dinner being bought now so add vegetables and swap sour cream for salsa (processed meat and cheese on recent days); protect the sleep block before the night feed (deep sleep low last night); tomorrow a home day, so only child-friendly movement; no movement prompts tonight (workout logged); short shower due (last logged three days ago).",
+   "line1_subtopic": "压力"
+  },
+  "weather": {
+   "tonight_min": 14.0,
+   "gusts_max": 49.7,
+   "rain_prob": 0,
+   "bom_warning_area": false,
+   "fire_ban_central": false
+  },
+  "calendar": "no events in next 90 minutes",
+  "citations": "no new scholar alert emails",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news December 2026",
+    "top_results": [
+     "December 2026 biggest turn-based RPG releases (2026-12-02)",
+     "Swordhaven Iron Conspiracy roadmap (2025-06-12)",
+     "Owlcat Isometric Sale 2026 (undated)"
+    ],
+    "used": null,
+    "rejected_because": "fetched: latest isometric CRPG event Rogue Trader expansion 2026-12-08, older than 7 days and already covered window; nothing 11-18 Dec"
+   },
+   {
+    "area": 5,
+    "query": "Pathfinder Owlcat OR Pillars of Eternity OR Underrail OR Wasteland update mod December 17 2026",
+    "top_results": [
+     "Pillars of Eternity turn-based mode (2025)",
+     "Underrail dev log 1.3 (older)"
+    ],
+    "used": null,
+    "rejected_because": "nothing within 7 days"
+   },
+   {
+    "area": 5,
+    "query": "site check Rock Paper Shotgun CRPG news this week",
+    "top_results": [
+     "RPS feed pages (undated)"
+    ],
+    "used": null,
+    "rejected_because": "no dated CRPG story this week"
+   },
+   {
+    "area": 2,
+    "query": "RBA Fed rate oil price markets news December 18 2026",
+    "top_results": [
+     "RBA holds at 4.85% (2026-12-08)"
+    ],
+    "used": null,
+    "rejected_because": "no rate change, war escalation, oil shock or crash this week"
+   },
+   {
+    "area": 27,
+    "query": "豆瓣 火车梦 Train Dreams 2025 电影",
+    "top_results": [
+     "Train Dreams IMDb, NPR review (2025-11-07)"
+    ],
+    "used": "火车梦",
+    "rejected_because": null
+   },
+   {
+    "area": 27,
+    "query": "秘密特工 戛纳 2025 最佳导演 巴西 豆瓣",
+    "top_results": [
+     "Cannes: O Agente Secreto best director 2025"
+    ],
+    "used": "秘密特工",
+    "rejected_because": null
+   },
+   {
+    "area": 27,
+    "query": "2025 金马奖 得奖名单 最佳剧情片 最佳纪录片 最佳动画",
+    "top_results": [
+     "金马奖2025完整得奖名单 张震幸福之路最佳男主角",
+     "世外夺最佳动画"
+    ],
+    "used": "幸福之路; 世外",
+    "rejected_because": "大蒙 already shown"
+   }
+  ],
+  "thoughts": {
+   "fresh_written": "饿过的饭最香",
+   "library_used": "剥橘满手清香 (from 剥橘子满手清香)",
+   "live_source_tried": null
+  },
+  "poems": [
+   "长颈鹿嚼着云",
+   "海在窗外翻身"
+  ],
+  "corner": {
+   "idiom_a": "绿树成荫",
+   "idiom_b": "言简意赅",
+   "explanations": {
+    "绿树成荫": "树茂遮出浓荫",
+    "言简意赅": "话短意思完备"
+   }
+  },
+  "scores": [
+   {
+    "item": "身体压力偏低",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "碗里多加青菜",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "夜凉娃加睡袋",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "你撑住了全家",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "酸奶油换莎莎",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "看幸福之路吧",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "试拍黑白人像",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "看动画世外吧",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "饿过的饭最香",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "和桂学猫走路",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "缓步这本好读",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "教桂叠小毛巾",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "长颈鹿嚼着云",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "听一首玄秘曲",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "听窗外的鸟叫",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "树茂遮出浓荫",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "夜奶前先睡饱",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "先拍板不内耗",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "明天盯娃踮脚",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "看电影火车梦",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "和桂比赛刷牙",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "看秘密特工吧",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "今晚冲个短澡",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "追番小市民吧",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "后院露天电影",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "剥橘满手清香",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "玩正义之怒吧",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "给林做个鬼脸",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "海在窗外翻身",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "手抄一句好诗",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "热毛巾敷敷眼",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "话短意思完备",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "读小说缓步吧",
+    "score": 2,
+    "replaced": "缓步这本好读 (near-repeat of 读小说冬泳吧)"
+   }
+  ],
+  "checks": {
+   "grid_shape": true,
+   "simplified": true,
+   "corner_in_lib": true,
+   "corner_expl_pos": true,
+   "corner_fresh_15d": true,
+   "no_24h_repeat": true,
+   "no_dup_pages": true,
+   "one_thought_A": true,
+   "one_poem_A": true,
+   "try3_A": true,
+   "rec3_A": true,
+   "rec_kinds3_A": true,
+   "max1game_A": true,
+   "one_thought_B": true,
+   "one_poem_B": true,
+   "try3_B": true,
+   "rec3_B": true,
+   "rec_kinds3_B": true,
+   "max1game_B": true,
+   "explore_one_B": true,
+   "rec_30d": true,
+   "explore_30d": true,
+   "poem_30d": true,
+   "rec_not_seen": true,
+   "item1_subtopic": true,
+   "privacy": true,
+   "searches_logged": true,
+   "read_health_folder": true,
+   "read_interests_roster_libraries": true,
+   "computed_health": true,
+   "mainland_simplified": true,
+   "thought_good_aftertaste": true,
+   "sequels_kin_considered": true,
+   "no_reread": true,
+   "half_new_A": true,
+   "half_new_B": true
+  }
+ },
+ {
   "time": "2026-12-18T06:23:00Z",
   "day_type": "holiday, kids home (home-type)",
   "health": {
