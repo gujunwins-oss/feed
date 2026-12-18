@@ -1,5 +1,185 @@
 [
  {
+  "time": "2026-12-18T01:23:00Z",
+  "day_type": "holiday, kids home (home-type)",
+  "health": {
+   "facets": {
+    "sleep_last_h": 7.24,
+    "sleep_score_last": 68,
+    "sleep_7d_mean_h": 7.84,
+    "deep_last_min": 22,
+    "hrv_last": 28,
+    "hrv_28d_mean": 25.5,
+    "lnhrv7_in_band": true,
+    "sleeping_hr_last": 59,
+    "sleeping_hr_28d": 62.6,
+    "stress_index_last": 5.42,
+    "stress_index_28d": 8.0,
+    "ctl": 6.42,
+    "ctl_42d_peak": 8.6,
+    "ctl_change_7d": -0.64,
+    "min_ge120_today": 0,
+    "min_ge120_yesterday_total": 9.2,
+    "workout_logged_today": true,
+    "today_session": "core training about 78 s"
+   },
+   "finding": "Item 1 subtopic 活動 (last two: 飲食, 睡眠): a core session logged today right after yesterday's backyard sets, so praise the two-day streak and stop movement prompts for the day (page B says no more training needed). Body-and-mind: recovery, sleep, stress-index findings all shown in the last 3 runs and the data are unchanged, so instead a stress-relief cue and acknowledgment of a demanding home morning; shoulder care after a morning of carrying and rocking; sunscreen (UV 9).",
+   "line1_subtopic": "活動"
+  },
+  "weather": "Open-Meteo: max 17, overcast, gusts to 50, rain under 3 percent, UV up to 9.3 (UV item already shown today); BOM fire weather warning not for this district; CFA Central no total fire ban; no weather item",
+  "calendar": "no events in next 40 h; no item",
+  "citations": "no scholar alert emails in the last day",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news December 2026",
+    "top_results": [
+     "December 2026 biggest turn-based RPG releases (Dec 2026)",
+     "RPGamer round-up 6-13 Dec 2026",
+     "Wolcen II 2027 roadmap (7 Dec 2026)",
+     "Owlcat isometric sale 2026 (earlier in 2026)"
+    ],
+    "used": null,
+    "rejected_because": "older than 7 days, already covered, or action RPG"
+   },
+   {
+    "area": 5,
+    "query": "Pathfinder OR Rogue Trader OR Underrail OR Pillars of Eternity OR Wasteland patch mod December 2026",
+    "top_results": [
+     "Pillars of Eternity patch and turn-based mode (Jul 2026)",
+     "Underrail changelog (undated)"
+    ],
+    "used": null,
+    "rejected_because": "older than 7 days"
+   },
+   {
+    "area": 5,
+    "query": "site check RPGWatch: site:rpgwatch.com December 2026",
+    "top_results": [
+     "RPGs coming this week 13-19 Dec 2026 (RPGFan)",
+     "RPGamer round-ups Nov 29 - Dec 13"
+    ],
+    "used": null,
+    "rejected_because": "no new isometric CRPG story within 7 days not already covered"
+   },
+   {
+    "area": 2,
+    "query": "RBA Fed oil Iran markets news December 18 2026",
+    "top_results": [
+     "RBA holds at 4.85 (8 Dec 2026)",
+     "older 2026 RBA and oil items"
+    ],
+    "used": null,
+    "rejected_because": "no new rate move, war escalation or crash this week"
+   },
+   {
+    "area": 27,
+    "query": "金馬獎 2025 最佳劇情片 入圍 名單 第62屆 (+ fetched hk01 nominee list)",
+    "top_results": [
+     "Golden Horse 62 nominees: 大濛, 人生海海, 左撇子女孩, 地母; documentary 從來"
+    ],
+    "used": "大濛; 從來",
+    "rejected_because": null
+   },
+   {
+    "area": 27,
+    "query": "2026 Cannes Un Certain Regard winners Asian film",
+    "top_results": [
+     "Everytime wins UCR 2026",
+     "Elephants in the Fog jury prize 2026"
+    ],
+    "used": null,
+    "rejected_because": "no confirmed Chinese release title"
+   },
+   {
+    "area": 27,
+    "query": "公民沉睡者2 Citizen Sleeper 2 中文 東京都同情塔 中文版",
+    "top_results": [
+     "Steam Traditional Chinese store page for Citizen Sleeper 2",
+     "Epic zh-Hant store page"
+    ],
+    "used": "公民沉睡者2",
+    "rejected_because": null
+   }
+  ],
+  "thoughts": {
+   "fresh_written": [
+    "搖椅一搖就睏"
+   ],
+   "library_used": [
+    "翻書的沙沙聲響 -> 翻書沙沙作響"
+   ],
+   "live_source_tried": "none this run (library and fresh sufficed)"
+  },
+  "corner": {
+   "lines": [
+    "輕搖慢呼",
+    "抬眼望遠",
+    "揉頸伸腰",
+    "聽葉甩手",
+    "八風不動",
+    "松風水月"
+   ],
+   "kinds": [
+    "moment",
+    "moment",
+    "moment",
+    "tips2",
+    "zen4",
+    "chengyu"
+   ],
+   "urgent": false,
+   "reason": "no event within 75 min, no rain, no weather danger; quota used"
+  },
+  "scores": [
+   {
+    "item": "all 32 items",
+    "score": "4-5",
+    "replaced": [
+     "睡眠心率很穩 (restated)",
+     "手機留在客廳 (restated)",
+     "今天練夠歇吧 (near-dup)",
+     "連兩天都有練 (near-dup wording)",
+     "午後多喝溫水 (restated hydration)"
+    ]
+   }
+  ],
+  "checks": {
+   "grid_shape": true,
+   "corner_shape": true,
+   "all_items_have_meta": true,
+   "pageA_one_thought": true,
+   "pageA_try3": true,
+   "pageA_rec3": true,
+   "pageA_rec_kinds3": true,
+   "pageA_max1game": true,
+   "pageA_idiom_expl": true,
+   "pageB_one_thought": true,
+   "pageB_try3": true,
+   "pageB_rec3": true,
+   "pageB_rec_kinds3": true,
+   "pageB_max1game": true,
+   "pageB_idiom_expl": true,
+   "no_cross_page_dup": true,
+   "no_24h_repeat": true,
+   "rec_never_repeated": true,
+   "try_14d": true,
+   "item1_subtopic": true,
+   "opencc_stable": true,
+   "searches_ok": true,
+   "privacy": true,
+   "new_half_rule": true,
+   "read_health_folder": true,
+   "read_interests_and_roster": true,
+   "health_computed_fresh": true,
+   "required_searches_logged": true,
+   "thought_good_aftertaste": true,
+   "rec_artHouse_not_seen": true,
+   "looked_for_kin": true,
+   "nothing_private": true
+  }
+ },
+ {
   "time": "2026-12-18T00:28:13Z",
   "day_type": "holiday weekday, kids home (home-type)",
   "health": {

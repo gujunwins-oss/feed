@@ -1,264 +1,264 @@
 {
- "updated": "2026-12-18T00:28:13Z",
- "day_type": "holiday weekday, kids home (home-type)",
+ "updated": "2026-12-18T01:23:00Z",
+ "day_type": "holiday, kids home (home-type)",
  "health_status": "ok",
  "items": [
   {
-   "title": "午飯多加主食",
-   "area": 19,
-   "category": "飲食",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "前兩天下午都餓，午飯偏少；午飯前提醒"
-  },
-  {
-   "title": "高抬腿做三組",
+   "title": "平板撐一分多",
    "area": 19,
    "category": "活動",
    "source": "intervals.icu",
    "url": "",
-   "why": "恢復指標好（心率變異二十八），昨天後院練了十六分鐘，今天加點跳"
+   "why": "Core session of about 1 min 17 s logged today."
   },
   {
-   "title": "三天恢復都好",
+   "title": "昨今兩天都練",
    "area": 19,
-   "category": "恢復",
+   "category": "活動",
    "source": "intervals.icu",
    "url": "",
-   "why": "近三天恢復分八十七到八十九，心率變異穩在高位"
+   "why": "Sessions logged yesterday and today."
   },
   {
-   "title": "中午紫外線強",
-   "area": 22,
-   "category": "紫外線",
-   "source": "Open-Meteo",
+   "title": "累了先深呼吸",
+   "area": 19,
+   "category": "壓力",
+   "source": "intervals.icu",
    "url": "",
-   "why": "午間紫外線指數約九"
+   "why": "A demanding morning; a short breathing break."
   },
   {
-   "title": "桂桂愛得很重",
-   "area": 20,
-   "category": "隨想-d",
-   "source": "",
+   "title": "上午真辛苦了",
+   "area": 19,
+   "category": "壓力",
+   "source": "intervals.icu",
    "url": "",
-   "why": "今日"
+   "why": "A demanding home morning; acknowledge it."
   },
   {
-   "title": "看電影幻之光",
+   "title": "看電影大濛吧",
    "area": 27,
    "category": "a 電影",
-   "source": "",
+   "source": "推薦",
    "url": "",
-   "why": "藝術片推薦"
+   "why": "Art-house or niche pick, released 2024-2026 or a deep cut."
   },
   {
-   "title": "餵完奶擴擴胸",
-   "area": 19,
-   "category": "照顧",
-   "source": "intervals.icu",
+   "title": "今晚涼拌豆腐",
+   "area": 26,
+   "category": "做菜",
+   "source": "試試",
    "url": "",
-   "why": "抱娃餵奶久坐含胸，擴胸放鬆"
+   "why": "Small pleasant thing for a home day."
   },
   {
-   "title": "和桂桂畫粉筆",
+   "title": "看狂野時代吧",
+   "area": 27,
+   "category": "a 電影",
+   "source": "推薦",
+   "url": "",
+   "why": "Art-house or niche pick, released 2024-2026 or a deep cut."
+  },
+  {
+   "title": "和桂桂數雲朵",
    "area": 26,
    "category": "陪娃",
-   "source": "",
+   "source": "試試",
    "url": "",
-   "why": "在家帶娃的小事"
+   "why": "Small pleasant thing for a home day."
   },
   {
-   "title": "讀單車失竊記",
+   "title": "東京都同情塔",
    "area": 27,
    "category": "c 小說",
-   "source": "",
+   "source": "推薦",
    "url": "",
-   "why": "文學小說推薦"
+   "why": "Art-house or niche pick, released 2024-2026 or a deep cut."
   },
   {
-   "title": "拍雲縫漏的光",
+   "title": "拍風吹動的草",
    "area": 26,
    "category": "攝影",
-   "source": "",
+   "source": "試試",
    "url": "",
-   "why": "陰天多雲，適合拍光"
+   "why": "Small pleasant thing for a home day."
   },
   {
-   "title": "聽一曲鏡中鏡",
-   "area": 27,
-   "category": "f 音樂",
-   "source": "",
-   "url": "",
-   "why": "古典小品推薦"
-  },
-  {
-   "title": "煮鍋番茄蛋湯",
-   "area": 26,
-   "category": "做菜",
-   "source": "",
-   "url": "",
-   "why": "簡單清淡的家常湯"
-  },
-  {
-   "title": "玩無光之海吧",
+   "title": "玩公民沉睡者",
    "area": 27,
    "category": "g 遊戲",
-   "source": "",
+   "source": "推薦",
    "url": "",
-   "why": "劇情選擇遊戲推薦"
+   "why": "Art-house or niche pick, released 2024-2026 or a deep cut."
   },
   {
-   "title": "樹蔭下讀十頁",
-   "area": 26,
-   "category": "自然",
-   "source": "",
-   "url": "",
-   "why": "後院樹蔭"
-  },
-  {
-   "title": "睡前做嬰兒式",
-   "area": 26,
-   "category": "身體",
-   "source": "",
-   "url": "",
-   "why": "睡前五分鐘放鬆"
-  },
-  {
-   "title": "往事留下淡痕",
-   "area": 25,
-   "category": "成語解釋",
-   "source": "",
-   "url": "",
-   "why": "雪泥鴻爪"
-  },
-  {
-   "title": "側撐各三十秒",
-   "area": 19,
-   "category": "活動",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "護腕的核心動作"
-  },
-  {
-   "title": "看蟲師一集吧",
-   "area": 27,
-   "category": "e 動畫",
-   "source": "",
-   "url": "",
-   "why": "藝術動畫推薦"
-  },
-  {
-   "title": "抱娃左右換手",
-   "area": 19,
-   "category": "照顧",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "護腕護腰"
-  },
-  {
-   "title": "帶桂海邊撿殼",
+   "title": "和桂拓印樹葉",
    "area": 26,
    "category": "陪娃",
-   "source": "",
+   "source": "試試",
    "url": "",
-   "why": "和娃一起的小事"
+   "why": "Small pleasant thing for a home day."
   },
   {
-   "title": "撿到圓圓石頭",
+   "title": "聽一曲雨樹吧",
+   "area": 27,
+   "category": "f 音樂",
+   "source": "推薦",
+   "url": "",
+   "why": "Art-house or niche pick, released 2024-2026 or a deep cut."
+  },
+  {
+   "title": "坐門口聽風聲",
+   "area": 26,
+   "category": "自然",
+   "source": "試試",
+   "url": "",
+   "why": "Small pleasant thing for a home day."
+  },
+  {
+   "title": "翻書沙沙作響",
    "area": 20,
    "category": "隨想-c",
-   "source": "",
+   "source": "庫",
    "url": "",
-   "why": "庫"
+   "why": "Shower thought."
   },
   {
-   "title": "讀孤獨國詩集",
-   "area": 27,
-   "category": "d 詩",
-   "source": "",
+   "title": "品格清高脫俗",
+   "area": 25,
+   "category": "成語解釋",
+   "source": "角落成語",
    "url": "",
-   "why": "現代詩集推薦"
+   "why": "Explains the corner idiom 松風水月."
   },
   {
-   "title": "拍林林的小腳",
-   "area": 26,
-   "category": "攝影",
-   "source": "",
-   "url": "",
-   "why": "拍娃"
-  },
-  {
-   "title": "追昨日的美食",
-   "area": 27,
-   "category": "b 劇集",
-   "source": "",
-   "url": "",
-   "why": "療癒日劇推薦"
-  },
-  {
-   "title": "晚飯煎巴沙魚",
-   "area": 26,
-   "category": "做菜",
-   "source": "",
-   "url": "",
-   "why": "清淡的魚"
-  },
-  {
-   "title": "眼罩先放枕邊",
-   "area": 19,
-   "category": "睡眠",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "為九點前睡著做準備"
-  },
-  {
-   "title": "赤腳踩後院草",
-   "area": 26,
-   "category": "身體",
-   "source": "",
-   "url": "",
-   "why": "後院草地"
-  },
-  {
-   "title": "看戀戀風塵吧",
-   "area": 27,
-   "category": "a 電影",
-   "source": "",
-   "url": "",
-   "why": "藝術片推薦"
-  },
-  {
-   "title": "開足球經理吧",
-   "area": 26,
-   "category": "舊愛好",
-   "source": "",
-   "url": "",
-   "why": "老愛好"
-  },
-  {
-   "title": "拳撐多做兩個",
+   "title": "今天不必再練",
    "area": 19,
    "category": "活動",
    "source": "intervals.icu",
    "url": "",
-   "why": "昨天拳撐每組十五個，慢慢加"
+   "why": "Workout already logged today, so no more movement prompts."
   },
   {
-   "title": "做碗嫩蒸水蛋",
+   "title": "出門先擦防曬",
+   "area": 21,
+   "category": "照顧",
+   "source": "自我照顧",
+   "url": "",
+   "why": "UV index up to 9 this afternoon."
+  },
+  {
+   "title": "肩頸熱敷一下",
+   "area": 21,
+   "category": "照顧",
+   "source": "自我照顧",
+   "url": "",
+   "why": "Carrying and rocking all morning; ease the shoulders."
+  },
+  {
+   "title": "抱娃時鬆鬆肩",
+   "area": 21,
+   "category": "照顧",
+   "source": "自我照顧",
+   "url": "",
+   "why": "Lots of carrying and rocking today."
+  },
+  {
+   "title": "看電影狗陣吧",
+   "area": 27,
+   "category": "a 電影",
+   "source": "推薦",
+   "url": "",
+   "why": "Art-house or niche pick, released 2024-2026 or a deep cut."
+  },
+  {
+   "title": "試做蔥花蛋餅",
    "area": 26,
    "category": "做菜",
-   "source": "",
+   "source": "試試",
    "url": "",
-   "why": "簡單家常"
+   "why": "Small pleasant thing for a home day."
   },
   {
-   "title": "往事留下淡痕",
+   "title": "追番百妖譜吧",
+   "area": 27,
+   "category": "e 動畫",
+   "source": "推薦",
+   "url": "",
+   "why": "Art-house or niche pick, released 2024-2026 or a deep cut."
+  },
+  {
+   "title": "帶娃聞迷迭香",
+   "area": 26,
+   "category": "自然",
+   "source": "試試",
+   "url": "",
+   "why": "Small pleasant thing for a home day."
+  },
+  {
+   "title": "聽寂靜的音樂",
+   "area": 27,
+   "category": "f 音樂",
+   "source": "推薦",
+   "url": "",
+   "why": "Art-house or niche pick, released 2024-2026 or a deep cut."
+  },
+  {
+   "title": "傍晚拍長影子",
+   "area": 26,
+   "category": "攝影",
+   "source": "試試",
+   "url": "",
+   "why": "Small pleasant thing for a home day."
+  },
+  {
+   "title": "動畫你的顏色",
+   "area": 27,
+   "category": "e 動畫",
+   "source": "推薦",
+   "url": "",
+   "why": "Art-house or niche pick, released 2024-2026 or a deep cut."
+  },
+  {
+   "title": "翻娃的舊照片",
+   "area": 26,
+   "category": "陪娃",
+   "source": "試試",
+   "url": "",
+   "why": "Small pleasant thing for a home day."
+  },
+  {
+   "title": "看紀錄片從來",
+   "area": 27,
+   "category": "a 紀錄片",
+   "source": "推薦",
+   "url": "",
+   "why": "Art-house or niche pick, released 2024-2026 or a deep cut."
+  },
+  {
+   "title": "睡前溫水泡腳",
+   "area": 26,
+   "category": "身體",
+   "source": "試試",
+   "url": "",
+   "why": "Small pleasant thing for a home day."
+  },
+  {
+   "title": "搖椅一搖就睏",
+   "area": 20,
+   "category": "隨想-c",
+   "source": "今日",
+   "url": "",
+   "why": "Shower thought."
+  },
+  {
+   "title": "品格清高脫俗",
    "area": 25,
    "category": "成語解釋",
-   "source": "",
+   "source": "角落成語",
    "url": "",
-   "why": "雪泥鴻爪"
+   "why": "Explains the corner idiom 松風水月."
   }
  ],
- "text": "午飯多加主食高抬腿做三組\n三天恢復都好中午紫外線強\n桂桂愛得很重看電影幻之光\n餵完奶擴擴胸和桂桂畫粉筆\n側撐各三十秒看蟲師一集吧\n抱娃左右換手帶桂海邊撿殼\n撿到圓圓石頭讀孤獨國詩集\n拍林林的小腳追昨日的美食\n讀單車失竊記拍雲縫漏的光\n聽一曲鏡中鏡煮鍋番茄蛋湯\n玩無光之海吧樹蔭下讀十頁\n睡前做嬰兒式往事留下淡痕\n晚飯煎巴沙魚眼罩先放枕邊\n赤腳踩後院草看戀戀風塵吧\n開足球經理吧拳撐多做兩個\n做碗嫩蒸水蛋往事留下淡痕"
+ "text": "平板撐一分多昨今兩天都練\n累了先深呼吸上午真辛苦了\n看電影大濛吧今晚涼拌豆腐\n看狂野時代吧和桂桂數雲朵\n今天不必再練出門先擦防曬\n肩頸熱敷一下抱娃時鬆鬆肩\n看電影狗陣吧試做蔥花蛋餅\n追番百妖譜吧帶娃聞迷迭香\n東京都同情塔拍風吹動的草\n玩公民沉睡者和桂拓印樹葉\n聽一曲雨樹吧坐門口聽風聲\n翻書沙沙作響品格清高脫俗\n聽寂靜的音樂傍晚拍長影子\n動畫你的顏色翻娃的舊照片\n看紀錄片從來睡前溫水泡腳\n搖椅一搖就睏品格清高脫俗"
 }
