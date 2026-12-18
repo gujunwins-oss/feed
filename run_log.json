@@ -1,5 +1,371 @@
 [
  {
+  "time": "2026-12-18T22:23:00Z",
+  "day_type": "Saturday home day (holiday, kids home)",
+  "health": {
+   "facets": {
+    "sleep_last_h": 8.54,
+    "sleep_7d_mean_h": 8.0,
+    "sleep_28d_mean_h": 7.29,
+    "deep_7d_min": 27,
+    "deep_28d_min": 42,
+    "rem_7d_min": 107,
+    "rem_28d_min": 93,
+    "hrv_last": 25,
+    "hrv_7d": 25.6,
+    "hrv_28d": 25.5,
+    "lnhrv_7d_in_band": true,
+    "sleeping_hr_7d": 60.1,
+    "sleeping_hr_28d": 62.4,
+    "resting_hr_last": 60,
+    "stress_index_last": 8.48,
+    "stress_index_28d": 7.77,
+    "readiness_last": 88,
+    "readiness_28d": 76.5,
+    "strain_today": -0.36,
+    "steps_7d": 5706,
+    "steps_28d": 7844,
+    "ctl": 6.27,
+    "ctl_42d_peak": 8.6,
+    "min_ge_120_last7d": 24.6,
+    "min_ge_130_last7d": 1.8,
+    "days_since_last_session": 1,
+    "workout_logged_today": false,
+    "wellness_changed_since_last_run": false
+   },
+   "finding": "Item 1 subtopic 活动 (last two 睡眠, 趋势): keep the backyard routine he enjoyed, framed for a home day; new body finding: dream sleep up this week vs 4-week mean. Recovery verdict and sleeping-HR already shown in last 3 runs and data unchanged, so not restated. Page B: stress index slightly above baseline after a busy morning (jaw release), child-compatible jump play, back support while bottle-feeding, rest while the baby naps. Food: vegetables each of the last three days (praise).",
+   "line1_subtopic": "活动"
+  },
+  "weather": {
+   "max": 18.1,
+   "min": 13.7,
+   "uv_max": 9.0,
+   "gusts_max": 51.5,
+   "rain_prob": 0,
+   "bom_warning_area": false,
+   "fire_danger_central": "no total fire ban",
+   "thunderstorm_asthma": "forecast page could not be fetched, skipped",
+   "item": "none due (UV already shown at 07:23, gusts under 60, no rain)"
+  },
+  "calendar": "no events today",
+  "citations": "no new scholar alert emails",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news December 2026",
+    "top_results": [
+     "Wolcen II roadmap (2026-12-07)",
+     "Owlcat Isometric Sale 2026 (2026-08)",
+     "December 2026 biggest turn-based RPG releases",
+     "RPGamer round-up Dec 6-13"
+    ],
+    "used": null,
+    "rejected_because": "nothing new within 7 days; sale article dated Aug 2026; Wolcen is action RPG"
+   },
+   {
+    "area": 5,
+    "query": "Owlcat OR Larian OR Obsidian OR inXile OR Harebrained RPG announcement patch mod December 18 2026",
+    "top_results": [
+     "BG3 2026 hotfixes (older)",
+     "Larian new Divinity reactive world (older)",
+     "Owlcat 10 years interview (2026-08)"
+    ],
+    "used": null,
+    "rejected_because": "all older than 7 days or already covered"
+   },
+   {
+    "area": 5,
+    "query": "site check Steam news: isometric RPG update December 2026 (+ PC Gamer December 2026 calendar fetched)",
+    "top_results": [
+     "PC Gamer Dec 2026 calendar: Rogue Trader final DLC Dec 8; no CRPG release Dec 12-26"
+    ],
+    "used": null,
+    "rejected_because": "Rogue Trader DLC 11 days old; nothing new for an isometric story CRPG"
+   },
+   {
+    "area": 2,
+    "query": "RBA Fed rate decision oil price war markets December 19 2026",
+    "top_results": [
+     "RBA holds at 4.85% (2026-12-08)",
+     "AMP: expect cuts from around Aug 2027"
+    ],
+    "used": null,
+    "rejected_because": "no rate change, war escalation, oil shock or crash this week"
+   },
+   {
+    "area": 27,
+    "query": "朴赞郁 别无选择 威尼斯 2025 豆瓣",
+    "top_results": [
+     "La Biennale 2025: No Other Choice",
+     "TVBS: 《選擇有罪》"
+    ],
+    "used": null,
+    "rejected_because": "only the Taiwan title found; mainland title not confirmed"
+   },
+   {
+    "area": 27,
+    "query": "Broken Roads 破碎之路 澳大利亚 等距 CRPG 中文",
+    "top_results": [
+     "GOG/Epic zh pages list it as Broken Roads"
+    ],
+    "used": null,
+    "rejected_because": "no official Chinese title"
+   },
+   {
+    "area": 27,
+    "query": "拉撒路 渡边信一郎 2025 动画 豆瓣",
+    "top_results": [
+     "moegirl: 《LAZARUS》 MAPPA"
+    ],
+    "used": null,
+    "rejected_because": "Chinese title is the Latin LAZARUS, cannot go on the watch"
+   }
+  ],
+  "recommend_picks": {
+   "远山淡影": "2025 Cannes Un Certain Regard (A Pale View of Hills)",
+   "暴君": "Tyranny, Obsidian 2016 isometric CRPG, not in interests",
+   "达荷美": "Dahomey, Berlin Golden Bear 2024 documentary",
+   "俄耳甫斯": "Orphée, Jóhann Jóhannsson album 2016"
+  },
+  "thoughts": {
+   "fresh_written": "顺风像有人推 (windy day)",
+   "library_used": "被真心夸一句 (from 被人真心夸一句)",
+   "live_source_tried": null
+  },
+  "corner": {
+   "idiom_a": "张敞画眉",
+   "idiom_b": "一琴一鹤",
+   "explanations": {
+    "张敞画眉": "夫妻感情很好",
+    "一琴一鹤": "行装简少清廉"
+   }
+  },
+  "scores": [
+   {
+    "item": "后院那组别断",
+    "score": 5,
+    "replaced": null
+   },
+   {
+    "item": "做梦睡眠变多",
+    "score": 5,
+    "replaced": null
+   },
+   {
+    "item": "戛纳远山淡影",
+    "score": 5,
+    "replaced": null
+   },
+   {
+    "item": "尾道坡道散步",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "风弹着晾衣绳",
+    "score": 5,
+    "replaced": null
+   },
+   {
+    "item": "和桂草地打滚",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "抱娃时收小腹",
+    "score": 5,
+    "replaced": null
+   },
+   {
+    "item": "灯塔下看日落",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "小手抓住光斑",
+    "score": 5,
+    "replaced": null
+   },
+   {
+    "item": "反派视角暴君",
+    "score": 5,
+    "replaced": null
+   },
+   {
+    "item": "三天青菜没断",
+    "score": 5,
+    "replaced": null
+   },
+   {
+    "item": "和娃种向日葵",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "顺风像有人推",
+    "score": 5,
+    "replaced": null
+   },
+   {
+    "item": "拍桂喷水那刻",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "云在屋顶散步",
+    "score": 5,
+    "replaced": null
+   },
+   {
+    "item": "夫妻感情很好",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "喂奶时靠稳背",
+    "score": 5,
+    "replaced": null
+   },
+   {
+    "item": "金熊奖达荷美",
+    "score": 5,
+    "replaced": null
+   },
+   {
+    "item": "走槟城乔治市",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "浪把礁石洗亮",
+    "score": 5,
+    "replaced": null
+   },
+   {
+    "item": "紧绷就松下巴",
+    "score": 5,
+    "replaced": null
+   },
+   {
+    "item": "放段肖邦夜曲",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "坐渡轮看海豚",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "陪桂学青蛙跳",
+    "score": 5,
+    "replaced": null
+   },
+   {
+    "item": "水壶低声哼歌",
+    "score": 5,
+    "replaced": null
+   },
+   {
+    "item": "唱片俄耳甫斯",
+    "score": 5,
+    "replaced": null
+   },
+   {
+    "item": "林睡你也躺会",
+    "score": 5,
+    "replaced": null
+   },
+   {
+    "item": "做一张全家福",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "被真心夸一句",
+    "score": 5,
+    "replaced": null
+   },
+   {
+    "item": "和桂洗小番茄",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "树荫铺成小岛",
+    "score": 5,
+    "replaced": null
+   },
+   {
+    "item": "行装简少清廉",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "心率变异很稳",
+    "score": 2,
+    "replaced": "喂奶时靠稳背 (near-duplicate of 心率变异回升, data unchanged)"
+   },
+   {
+    "item": "和桂吹肥皂泡",
+    "score": 2,
+    "replaced": "和桂草地打滚 (repeat of 和桂吹泡泡吧)"
+   },
+   {
+    "item": "海鸥悬在风里",
+    "score": 2,
+    "replaced": "浪把礁石洗亮 (repeat of 海鸥顶风踏步)"
+   }
+  ],
+  "checks": {
+   "len12_cjk": true,
+   "t2s_unchanged": true,
+   "six_each": true,
+   "no_dup_across_pages": true,
+   "A_one_thought": true,
+   "A_three_poems": true,
+   "A_three_explore": true,
+   "A_two_try": true,
+   "A_two_rec": true,
+   "A_health4": true,
+   "A_last_is_expl": true,
+   "A_no_ba_rec": true,
+   "B_one_thought": true,
+   "B_three_poems": true,
+   "B_three_explore": true,
+   "B_two_try": true,
+   "B_two_rec": true,
+   "B_health4": true,
+   "B_last_is_expl": true,
+   "B_no_ba_rec": true,
+   "idioms_in_lib": true,
+   "idioms_not_30d": true,
+   "corner_order_BBAAAB": true,
+   "explA_pos": true,
+   "explB_pos": true,
+   "no_dup_24h": true,
+   "rec_not_30d": true,
+   "explore_not_4d": true,
+   "poems_not_30d": true,
+   "poems_not_samples": true,
+   "thought_not_14d": true,
+   "rec_not_in_interests_or_roster": true,
+   "privacy_scan": true,
+   "required_searches_area5_2_area2_1": true,
+   "read_health_folder_interests_roster_libraries": true,
+   "health_computed_fresh": true,
+   "simplified_mainland": true,
+   "one_thought_per_page_good_aftertaste": true,
+   "three_original_poems_per_page": true,
+   "no_reread_rewatch": true,
+   "half_new_2024_2026": true,
+   "rec_tag_directions_distinct_per_page": true,
+   "sequels_kin_considered": true,
+   "explore_season_mix": true,
+   "dish_not_due": true
+  }
+ },
+ {
   "time": "2026-12-18T21:23:00Z",
   "day_type": "Saturday home day (holiday, kids home)",
   "health": {
