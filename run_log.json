@@ -1,5 +1,335 @@
 [
 {
+"time": "2026-12-18T05:23:00Z",
+"day_type": "holiday, kids home (home-type)",
+"health": {
+"facets": {
+"sleep_last_h": 7.24,
+"deep_last_min": 22,
+"deep_28d_mean_min": 42,
+"hrv_last": 28,
+"hrv_28d_mean": 25.5,
+"resting_hr_last": 63,
+"resting_hr_28d": 65.7,
+"sleeping_hr_last": 59,
+"stress_index_last": 5.42,
+"stress_index_28d": 7.96,
+"steps_7d_mean": 5947,
+"steps_28d_mean": 7922,
+"ctl": 6.42,
+"ctl_42d_peak": 8.6,
+"min_ge120_last7d": 24.6,
+"strength_sessions_last28d": "2 days (17, 18 Dec), none before",
+"workout_logged_today": true
+},
+"finding": "Wellness unchanged since earlier runs; item 1 subtopic 照顾 (last two 活动, 饮食): after a demanding home morning, ten quiet minutes for himself. New conclusions: resting HR two days below its 28-day mean (good), strength work has started after four weeks of walking only (praise, not a prompt), last night deep sleep about half usual so an early night. Food: praise the yogurt-nut-tomato snack, evening salty snacks most recent nights so none tonight; dinner DISH is a chilli-steamed fish after three days of processed meat. No movement prompts (workout logged, home-type day).",
+"line1_subtopic": "照顾"
+},
+"weather": "Open-Meteo: max 17, min 14 tonight, rain 0 percent, gusts 48 easing to 39 by 21:00, UV peaked earlier (shown); BOM fire weather warnings not for this district; CFA Central no total fire ban, moderate; no weather item at 16:23",
+"calendar": "no events in next 30 h; no item",
+"citations": "not checked for new alerts beyond earlier runs today; no item",
+"searches": [
+{
+"area": 5,
+"query": "isometric CRPG news December 17 2026",
+"top_results": [
+"Wolcen II 2027 roadmap (2026-12-07)",
+"Owlcat 10 years interview (older)",
+"Swordhaven roadmap (2025)",
+"New Turn-Based RPGs to Play (2026-12-12)"
+],
+"used": null,
+"rejected_because": "action RPG, older than 7 days, or already covered"
+},
+{
+"area": 5,
+"query": "Underrail OR Encased OR Tides of Numenera OR Wasteland OR Pillars of Eternity mod update December 2026",
+"top_results": [
+"Underrail Dev Log #75 custom difficulty (undated)",
+"Underrail final patch (older)",
+"GOG update thread"
+],
+"used": null,
+"rejected_because": "no item dated within 7 days"
+},
+{
+"area": 5,
+"query": "site check Rock Paper Shotgun: RPG news this week December 2026",
+"top_results": [
+"RPGamer round-up 6-13 Dec 2026",
+"PC Gamer news archive Dec 2026",
+"RPS Steam feed"
+],
+"used": null,
+"rejected_because": "no new isometric CRPG story within 7 days"
+},
+{
+"area": 2,
+"query": "RBA Fed oil price stock market news December 18 2026",
+"top_results": [
+"RBA holds at 4.85 (2026-12-08)"
+],
+"used": null,
+"rejected_because": "no new rate move, war escalation or crash this week"
+},
+{
+"area": 27,
+"query": "Venice 2026 Orizzonti and Cannes 2026 Un Certain Regard winners",
+"top_results": [
+"Everytime wins Un Certain Regard 2026",
+"Venice 2026 official awards"
+],
+"used": null,
+"rejected_because": "mainland Chinese titles of 2026 winners not confirmed; used 2024 winners with known mainland titles (春行 Golden Horse 2024 best feature; 风流一代 Cannes 2024 competition; 黎明的一切 Berlin 2024 Forum; 箱男 2024)"
+},
+{
+"area": 27,
+"query": "2026 豆瓣 年度 诗集 新书 外国文学 推荐",
+"top_results": [
+"Douban doulists 2026",
+"jiemian 2026 new books"
+],
+"used": null,
+"rejected_because": "lists not specific enough; used 拒绝天堂 and 晨与夜 (translated, older deep cuts)"
+},
+{
+"area": 27,
+"query": "2026 annecy cristal feature film winner animated",
+"top_results": [
+"The Violinist wins Annecy Cristal 2026",
+"Iron Boy three awards"
+],
+"used": null,
+"rejected_because": "no confirmed mainland Chinese title yet"
+}
+],
+"thoughts": {
+"fresh_written": [
+"傍晚的风变软 (today: wind easing toward evening)"
+],
+"library_used": [
+"新换床单最好睡 -> 新换床单好睡"
+],
+"live_source_tried": "none this run (library and fresh sufficed)"
+},
+"corner": {
+"idiom_a": "晴耕雨读",
+"idiom_b": "茂林修竹",
+"explanations": {
+"晴耕雨读": "晴天耕雨天读",
+"茂林修竹": "林茂竹长清幽"
+}
+},
+"scores": [
+{
+"item": "抽十分钟独处",
+"score": 5,
+"replaced": false
+},
+{
+"item": "静息心率变好",
+"score": 5,
+"replaced": false
+},
+{
+"item": "剁椒蒸尖吻鲈",
+"score": 5,
+"replaced": false
+},
+{
+"item": "看风流一代吧",
+"score": 5,
+"replaced": false
+},
+{
+"item": "开始练力量了",
+"score": 5,
+"replaced": false
+},
+{
+"item": "和桂吹蒲公英",
+"score": 4,
+"replaced": false
+},
+{
+"item": "傍晚的风变软",
+"score": 5,
+"replaced": false
+},
+{
+"item": "看黎明的一切",
+"score": 5,
+"replaced": false
+},
+{
+"item": "酸奶加餐对了",
+"score": 5,
+"replaced": false
+},
+{
+"item": "读拒绝天堂吧",
+"score": 5,
+"replaced": false
+},
+{
+"item": "拍晾衣绳飘动",
+"score": 4,
+"replaced": false
+},
+{
+"item": "玩浮世奇画吧",
+"score": 5,
+"replaced": false
+},
+{
+"item": "背靠树干拉伸",
+"score": 4,
+"replaced": false
+},
+{
+"item": "看落语心中吧",
+"score": 5,
+"replaced": false
+},
+{
+"item": "听段大提琴吧",
+"score": 4,
+"replaced": false
+},
+{
+"item": "晴天耕雨天读",
+"score": 5,
+"replaced": false
+},
+{
+"item": "早睡补回深睡",
+"score": 5,
+"replaced": false
+},
+{
+"item": "春行值得一看",
+"score": 5,
+"replaced": false
+},
+{
+"item": "今晚不吃零食",
+"score": 5,
+"replaced": false
+},
+{
+"item": "和桂踩影子玩",
+"score": 4,
+"replaced": false
+},
+{
+"item": "礁石潮池探险",
+"score": 5,
+"replaced": false
+},
+{
+"item": "读小说晨与夜",
+"score": 5,
+"replaced": false
+},
+{
+"item": "给林唱摇篮曲",
+"score": 4,
+"replaced": false
+},
+{
+"item": "追番宝石之国",
+"score": 5,
+"replaced": false
+},
+{
+"item": "床边备杯温水",
+"score": 5,
+"replaced": false
+},
+{
+"item": "看日本片箱男",
+"score": 5,
+"replaced": false
+},
+{
+"item": "给桂写张贺卡",
+"score": 4,
+"replaced": false
+},
+{
+"item": "听专辑睡眠吧",
+"score": 5,
+"replaced": false
+},
+{
+"item": "新换床单好睡",
+"score": 5,
+"replaced": false
+},
+{
+"item": "和娃分个油桃",
+"score": 4,
+"replaced": false
+},
+{
+"item": "睡前读首短诗",
+"score": 4,
+"replaced": false
+},
+{
+"item": "林茂竹长清幽",
+"score": 5,
+"replaced": false
+},
+{
+"item": "晚饭蔬菜占半",
+"score": 2,
+"replaced": true
+},
+{
+"item": "和桂一起浇花",
+"score": 3,
+"replaced": true
+},
+{
+"item": "傍晚伸个懒腰",
+"score": 3,
+"replaced": true
+}
+],
+"checks": {
+"line_len_cjk": true,
+"t2s_unchanged": true,
+"all_items_meta": true,
+"no_cross_page_dup": true,
+"one_thought_per_page": true,
+"try_ge3": true,
+"rec_ge3": true,
+"explore_one_pageB": true,
+"dish_pageA_1623": true,
+"rec_kinds_ge3_A": true,
+"rec_kinds_ge3_B": true,
+"idiom_expl_pos": true,
+"idioms_in_lib": true,
+"idioms_new_15d": true,
+"rec_not_30d": true,
+"explore_dish_not_30d": true,
+"rec_not_in_interests_roster": true,
+"no_24h_dup": true,
+"item1_subtopic_new": true,
+"searches_logged": true,
+"privacy": true,
+"read_health_folder": true,
+"read_interests_roster_libraries": true,
+"computed_health": true,
+"simplified_mainland": true,
+"no_reread": true,
+"sequel_kin_considered": true,
+"new_half": true,
+"privacy_public": true
+}
+},
+{
 "time": "2026-12-18T04:23:00Z",
 "day_type": "holiday, kids home (home-type)",
 "health": {
