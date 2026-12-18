@@ -1,5 +1,355 @@
 [
  {
+  "time": "2026-12-18T08:23:00Z",
+  "day_type": "holiday, kids home (home-type)",
+  "health": {
+   "facets": {
+    "sleep_7d_mean_h": 7.84,
+    "sleep_28d_mean_h": 7.26,
+    "nights_under_6h_7d": 0,
+    "sleep_last_h": 7.24,
+    "hrv_last": 28,
+    "hrv_28d_mean": 25.5,
+    "stress_index_last": 5.42,
+    "ctl": 6.42,
+    "ctl_14d_ago": 8.34,
+    "ctl_42d_peak": 8.6,
+    "last_walk": "2026-12-12 50 min",
+    "strength_17_18_dec": true,
+    "workout_logged_today": true,
+    "wellness_changed_since_last_run": false
+   },
+   "finding": "Item 1 subtopic 饮食 (last two 压力, 恢复): dinner logged with a large serving of cooked vegetables after the 18:23 prompt, so praise it. New: 7-day sleep average above its 28-day mean, no short nights, so sleep is banked; protect the block before the night feed. Tomorrow a home-type day: only carrier walk with the child. Fitness has slipped since the trip but no nagging on home days. Page B: coffee after breakfast (appetite), carry the water bottle (thirsty today), leftovers as tomorrow lunch, shave due.",
+   "line1_subtopic": "饮食"
+  },
+  "weather": {
+   "tonight_min": 14.0,
+   "gusts_max_tonight": 46.8,
+   "rain_prob": 0,
+   "bom_warning_area": false,
+   "fire_ban_central": false,
+   "item": "none due at 19:23"
+  },
+  "calendar": "no events in next 90 minutes",
+  "citations": "no new scholar alert emails",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news this week December 2026",
+    "top_results": [
+     "New Turn-Based RPGs to Play – December 12, 2026 (2026-12-12)",
+     "RPGamer Round-Up December 6-13 (2026-12)",
+     "Revenge of the Firstborn announcement (2025-02-03)"
+    ],
+    "used": null,
+    "rejected_because": "fetched: no isometric story CRPG release or news within 7 days not already covered; Revenge of the Firstborn article is from 2025"
+   },
+   {
+    "area": 5,
+    "query": "Baldur's Gate OR Pillars of Eternity OR Rogue Trader OR Wasteland mod patch December 18 2026",
+    "top_results": [
+     "Beamdog patches BG1/BG2 Enhanced (2026-02-26)",
+     "BG3 patch 7 (2024)",
+     "Pillars of Eternity turn-based patch (2025)"
+    ],
+    "used": null,
+    "rejected_because": "older than 7 days"
+   },
+   {
+    "area": 5,
+    "query": "site check PC Gamer: RPG news December 18 2026",
+    "top_results": [
+     "PC Gamer December 2026 archive",
+     "December 2026 updates and expansions (2026-12)"
+    ],
+    "used": null,
+    "rejected_because": "no dated isometric CRPG story this week"
+   },
+   {
+    "area": 2,
+    "query": "RBA Fed interest rate oil price market news December 18 2026",
+    "top_results": [
+     "RBA holds at 4.85% (2026-12-08)",
+     "Westpac cliff notes (2026-12-11)"
+    ],
+    "used": null,
+    "rejected_because": "no rate change, war escalation, oil shock or crash this week"
+   },
+   {
+    "area": 27,
+    "query": "2025 威尼斯 金狮奖 贾木许 父亲母亲姐妹兄弟 豆瓣",
+    "top_results": [
+     "新华网 第82届威尼斯电影节闭幕 (2025-09-08): 金狮《父母姐弟》, 最佳新演员《寂静的朋友》"
+    ],
+    "used": "父母姐弟; 寂静的朋友",
+    "rejected_because": null
+   },
+   {
+    "area": 27,
+    "query": "豆瓣 2025 年度 诗集 新书 现代诗 推荐",
+    "top_results": [
+     "豆瓣书单 2024年诗歌类图书存目",
+     "新书过眼录 2025"
+    ],
+    "used": null,
+    "rejected_because": "no collection title confirmed from snippets; used music instead for the third kind"
+   },
+   {
+    "area": 27,
+    "query": "借命而生 2024 剧集 豆瓣 评分 文雀 杜琪峰",
+    "top_results": [
+     "澎湃 对话《借命而生》原著作者石一枫 (2025-05-12)"
+    ],
+    "used": "借命而生",
+    "rejected_because": null
+   }
+  ],
+  "thoughts": {
+   "fresh_written": "有人做饭真香",
+   "library_used": "风铃叮当作响 (from 风铃叮叮当当响)",
+   "live_source_tried": null
+  },
+  "poems": [
+   "晚霞晾在绳上",
+   "月亮靠在窗框"
+  ],
+  "corner": {
+   "idiom_a": "剪烛西窗",
+   "idiom_b": "含饴弄孙",
+   "explanations": {
+    "剪烛西窗": "亲友深夜聚谈",
+    "含饴弄孙": "晚年逗孙之乐"
+   },
+   "glosses": [
+    "亲友深夜聚谈",
+    "含著糖逗孙子的晚年之乐"
+   ]
+  },
+  "scores": [
+   {
+    "item": "这顿蔬菜够了",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "这周觉睡够了",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "九点前关灯睡",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "看父母姐弟吧",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "给方案这招灵",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "明天背娃散步",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "追剧借命而生",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "有人做饭真香",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "给桂编个故事",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "晚霞晾在绳上",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "窗边坐五分钟",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "听西西里舞曲",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "睡前开开髋吧",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "和林林贴贴脸",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "夜里拍盏台灯",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "亲友深夜聚谈",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "早饭后再咖啡",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "明天水壶随身",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "明早顺手刮胡",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "看寂静的朋友",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "剩饭留作午饭",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "少女峰看云海",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "追番怪化猫吧",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "风铃叮当作响",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "开窗听海浪声",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "月亮靠在窗框",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "陪桂浇浇花吧",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "听吉诺佩蒂吧",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "试做蒜蓉菠菜",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "看港片文雀吧",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "陪林看窗外树",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "晚年逗孙之乐",
+    "score": 4,
+    "replaced": null
+   },
+   {
+    "item": "睡前抹点面霜",
+    "score": 2,
+    "replaced": "明早顺手刮胡 (shown in last 24h)"
+   },
+   {
+    "item": "带桂吹泡泡吧",
+    "score": 2,
+    "replaced": "陪桂浇浇花吧 (near-repeat)"
+   },
+   {
+    "item": "试做番茄豆汤",
+    "score": 2,
+    "replaced": "试做蒜蓉菠菜 (near-repeat)"
+   },
+   {
+    "item": "泡杯洋甘菊茶",
+    "score": 3,
+    "replaced": "窗边坐五分钟 (needs shopping)"
+   }
+  ],
+  "checks": {
+   "grid_shape": true,
+   "simplified": true,
+   "corner_in_lib": true,
+   "corner_expl_pos": true,
+   "corner_fresh_15d": true,
+   "no_24h_repeat": true,
+   "no_dup_pages": true,
+   "try_14d": true,
+   "one_thought_A": true,
+   "one_poem_A": true,
+   "try3_A": true,
+   "rec3_A": true,
+   "rec_kinds3_A": true,
+   "max1game_A": true,
+   "half_new_A": true,
+   "one_thought_B": true,
+   "one_poem_B": true,
+   "try3_B": true,
+   "rec3_B": true,
+   "rec_kinds3_B": true,
+   "max1game_B": true,
+   "half_new_B": true,
+   "explore_one_B": true,
+   "rec_30d": true,
+   "explore_30d": true,
+   "poem_30d": true,
+   "rec_not_seen": true,
+   "item1_subtopic": true,
+   "thought_14d": true,
+   "privacy": true,
+   "searches_logged": true,
+   "read_health_folder": true,
+   "read_interests_roster_libraries": true,
+   "computed_health": true,
+   "mainland_simplified": true,
+   "thought_good_aftertaste": true,
+   "sequels_kin_considered": true,
+   "no_reread": true,
+   "dish_not_due": true
+  }
+ },
+ {
   "time": "2026-12-18T07:23:00Z",
   "day_type": "holiday, kids home (home-type)",
   "health": {

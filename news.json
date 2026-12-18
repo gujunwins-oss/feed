@@ -1,264 +1,264 @@
 {
- "updated": "2026-12-18T07:23:00Z",
+ "updated": "2026-12-18T08:23:00Z",
  "day_type": "holiday, kids home (home-type)",
  "health_status": "ok",
  "items": [
   {
-   "title": "身体压力偏低",
-   "area": 19,
-   "category": "压力",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "压力指数五点四远低于四周均值八"
-  },
-  {
-   "title": "碗里多加青菜",
+   "title": "这顿蔬菜够了",
    "area": 19,
    "category": "饮食",
    "source": "intervals.icu",
    "url": "",
-   "why": "近三天加工肉偏多"
+   "why": "晚饭有一大份炒蔬菜"
   },
   {
-   "title": "夜凉娃加睡袋",
-   "area": 22,
-   "category": "晚报",
-   "source": "Open-Meteo",
-   "url": "",
-   "why": "今夜最低约十四度"
-  },
-  {
-   "title": "你撑住了全家",
-   "area": 19,
-   "category": "照顾",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "今天带娃事多"
-  },
-  {
-   "title": "酸奶油换莎莎",
-   "area": 19,
-   "category": "饮食",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "近几天芝士和加工肉偏多"
-  },
-  {
-   "title": "看幸福之路吧",
-   "area": 27,
-   "category": "a",
-   "source": "",
-   "url": "",
-   "why": "金马奖二〇二五最佳男主角片"
-  },
-  {
-   "title": "试拍黑白人像",
-   "area": 26,
-   "category": "摄影",
-   "source": "",
-   "url": "",
-   "why": "傍晚光线"
-  },
-  {
-   "title": "看动画世外吧",
-   "area": 27,
-   "category": "e",
-   "source": "",
-   "url": "",
-   "why": "金马奖二〇二五最佳动画"
-  },
-  {
-   "title": "饿过的饭最香",
-   "area": 20,
-   "category": "隨想-c",
-   "source": "",
-   "url": "",
-   "why": "今日"
-  },
-  {
-   "title": "和桂学猫走路",
-   "area": 26,
-   "category": "娃",
-   "source": "",
-   "url": "",
-   "why": "带娃"
-  },
-  {
-   "title": "缓步这本好读",
-   "area": 27,
-   "category": "c",
-   "source": "",
-   "url": "",
-   "why": "二〇二四短篇集"
-  },
-  {
-   "title": "教桂叠小毛巾",
-   "area": 26,
-   "category": "娃",
-   "source": "",
-   "url": "",
-   "why": "带娃"
-  },
-  {
-   "title": "长颈鹿嚼着云",
-   "area": 30,
-   "category": "诗",
-   "source": "",
-   "url": "",
-   "why": "原创"
-  },
-  {
-   "title": "听一首玄秘曲",
-   "area": 27,
-   "category": "f",
-   "source": "",
-   "url": "",
-   "why": "萨蒂钢琴曲"
-  },
-  {
-   "title": "听窗外的鸟叫",
-   "area": 26,
-   "category": "感官",
-   "source": "",
-   "url": "",
-   "why": "傍晚"
-  },
-  {
-   "title": "树茂遮出浓荫",
-   "area": 25,
-   "category": "释义",
-   "source": "",
-   "url": "",
-   "why": "绿树成荫"
-  },
-  {
-   "title": "夜奶前先睡饱",
+   "title": "这周觉睡够了",
    "area": 19,
    "category": "睡眠",
    "source": "intervals.icu",
    "url": "",
-   "why": "昨晚深睡约二十二分钟偏少"
+   "why": "七天平均睡眠七点八小时高于四周均值七点三"
   },
   {
-   "title": "先拍板不内耗",
+   "title": "九点前关灯睡",
+   "area": 19,
+   "category": "睡眠",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "夜奶前那段觉最要紧"
+  },
+  {
+   "title": "看父母姐弟吧",
+   "area": 27,
+   "category": "电影",
+   "source": "推荐",
+   "url": "",
+   "why": "二零二五年威尼斯金狮奖"
+  },
+  {
+   "title": "给方案这招灵",
    "area": 19,
    "category": "压力",
    "source": "intervals.icu",
    "url": "",
-   "why": "情绪照顾"
+   "why": "直接给方案少内耗"
   },
   {
-   "title": "明天盯娃踮脚",
+   "title": "明天背娃散步",
    "area": 19,
    "category": "活动",
    "source": "intervals.icu",
    "url": "",
-   "why": "明天在家带娃"
+   "why": "明天在家带娃只做带娃能做的运动"
   },
   {
-   "title": "看电影火车梦",
+   "title": "追剧借命而生",
    "area": 27,
-   "category": "a",
-   "source": "",
+   "category": "剧集",
+   "source": "推荐",
    "url": "",
-   "why": "二〇二五"
+   "why": "二零二五年悬疑剧，粗粝的追逃"
   },
   {
-   "title": "和桂比赛刷牙",
-   "area": 26,
-   "category": "娃",
-   "source": "",
-   "url": "",
-   "why": "睡前"
-  },
-  {
-   "title": "看秘密特工吧",
-   "area": 27,
-   "category": "a",
-   "source": "",
-   "url": "",
-   "why": "戛纳二〇二五最佳导演"
-  },
-  {
-   "title": "今晚冲个短澡",
-   "area": 21,
-   "category": "照顾",
-   "source": "",
-   "url": "",
-   "why": "自我照顾"
-  },
-  {
-   "title": "追番小市民吧",
-   "area": 27,
-   "category": "e",
-   "source": "",
-   "url": "",
-   "why": "二〇二四动画"
-  },
-  {
-   "title": "后院露天电影",
-   "area": 28,
-   "category": "家",
-   "source": "",
-   "url": "",
-   "why": "体验库"
-  },
-  {
-   "title": "剥橘满手清香",
+   "title": "有人做饭真香",
    "area": 20,
-   "category": "隨想-c",
-   "source": "",
+   "category": "今日",
+   "source": "今日",
    "url": "",
-   "why": "库"
+   "why": "今日"
   },
   {
-   "title": "玩正义之怒吧",
-   "area": 27,
-   "category": "g",
-   "source": "",
-   "url": "",
-   "why": "开拓者正义之怒"
-  },
-  {
-   "title": "给林做个鬼脸",
+   "title": "给桂编个故事",
    "area": 26,
-   "category": "娃",
-   "source": "",
+   "category": "陪娃",
+   "source": "今日",
    "url": "",
-   "why": "带娃"
+   "why": "睡前陪娃"
   },
   {
-   "title": "海在窗外翻身",
+   "title": "晚霞晾在绳上",
    "area": 30,
    "category": "诗",
-   "source": "",
+   "source": "原创",
    "url": "",
    "why": "原创"
   },
   {
-   "title": "手抄一句好诗",
+   "title": "窗边坐五分钟",
    "area": 26,
-   "category": "书写",
-   "source": "",
+   "category": "身体",
+   "source": "今日",
    "url": "",
-   "why": "睡前"
+   "why": "饭后静坐"
   },
   {
-   "title": "热毛巾敷敷眼",
-   "area": 26,
-   "category": "放松",
-   "source": "",
+   "title": "听西西里舞曲",
+   "area": 27,
+   "category": "音乐",
+   "source": "推荐",
    "url": "",
-   "why": "睡前"
+   "why": "古典小品"
   },
   {
-   "title": "话短意思完备",
+   "title": "睡前开开髋吧",
+   "area": 26,
+   "category": "身体",
+   "source": "今日",
+   "url": "",
+   "why": "不压手腕的拉伸"
+  },
+  {
+   "title": "和林林贴贴脸",
+   "area": 26,
+   "category": "陪娃",
+   "source": "今日",
+   "url": "",
+   "why": "陪娃"
+  },
+  {
+   "title": "夜里拍盏台灯",
+   "area": 26,
+   "category": "摄影",
+   "source": "今日",
+   "url": "",
+   "why": "夜景摄影"
+  },
+  {
+   "title": "亲友深夜聚谈",
    "area": 25,
    "category": "释义",
-   "source": "",
+   "source": "成语库",
    "url": "",
-   "why": "言简意赅"
+   "why": "剪烛西窗释义"
+  },
+  {
+   "title": "早饭后再咖啡",
+   "area": 19,
+   "category": "饮食",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "空腹咖啡会压住食欲"
+  },
+  {
+   "title": "明天水壶随身",
+   "area": 19,
+   "category": "照顾",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "今天补水跟不上"
+  },
+  {
+   "title": "明早顺手刮胡",
+   "area": 21,
+   "category": "照顾",
+   "source": "自我照顾记录",
+   "url": "",
+   "why": "上次刮胡子是三天前"
+  },
+  {
+   "title": "看寂静的朋友",
+   "area": 27,
+   "category": "电影",
+   "source": "推荐",
+   "url": "",
+   "why": "二零二五年威尼斯竞赛片，关于一棵树"
+  },
+  {
+   "title": "剩饭留作午饭",
+   "area": 19,
+   "category": "饮食",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "晚饭剩的留作明天午饭"
+  },
+  {
+   "title": "少女峰看云海",
+   "area": 28,
+   "category": "远",
+   "source": "新体验库",
+   "url": "",
+   "why": "新体验库"
+  },
+  {
+   "title": "追番怪化猫吧",
+   "area": 27,
+   "category": "动画",
+   "source": "推荐",
+   "url": "",
+   "why": "物怪的前身，和风怪谈"
+  },
+  {
+   "title": "风铃叮当作响",
+   "area": 20,
+   "category": "库",
+   "source": "库",
+   "url": "",
+   "why": "库"
+  },
+  {
+   "title": "开窗听海浪声",
+   "area": 26,
+   "category": "自然",
+   "source": "今日",
+   "url": "",
+   "why": "海边夜晚"
+  },
+  {
+   "title": "月亮靠在窗框",
+   "area": 30,
+   "category": "诗",
+   "source": "原创",
+   "url": "",
+   "why": "原创"
+  },
+  {
+   "title": "陪桂浇浇花吧",
+   "area": 26,
+   "category": "陪娃",
+   "source": "今日",
+   "url": "",
+   "why": "明天在家带娃"
+  },
+  {
+   "title": "听吉诺佩蒂吧",
+   "area": 27,
+   "category": "音乐",
+   "source": "推荐",
+   "url": "",
+   "why": "钢琴小品"
+  },
+  {
+   "title": "试做蒜蓉菠菜",
+   "area": 26,
+   "category": "做菜",
+   "source": "今日",
+   "url": "",
+   "why": "健康家常菜"
+  },
+  {
+   "title": "看港片文雀吧",
+   "area": 27,
+   "category": "电影",
+   "source": "推荐",
+   "url": "",
+   "why": "银河映像的冷门作品"
+  },
+  {
+   "title": "陪林看窗外树",
+   "area": 26,
+   "category": "陪娃",
+   "source": "今日",
+   "url": "",
+   "why": "看窗外"
+  },
+  {
+   "title": "晚年逗孙之乐",
+   "area": 25,
+   "category": "释义",
+   "source": "成语库",
+   "url": "",
+   "why": "含饴弄孙释义"
   }
  ],
- "text": "身体压力偏低碗里多加青菜\n夜凉娃加睡袋你撑住了全家\n酸奶油换莎莎看幸福之路吧\n试拍黑白人像看动画世外吧\n夜奶前先睡饱先拍板不内耗\n明天盯娃踮脚看电影火车梦\n和桂比赛刷牙看秘密特工吧\n今晚冲个短澡追番小市民吧\n饿过的饭最香和桂学猫走路\n缓步这本好读教桂叠小毛巾\n长颈鹿嚼着云听一首玄秘曲\n听窗外的鸟叫树茂遮出浓荫\n后院露天电影剥橘满手清香\n玩正义之怒吧给林做个鬼脸\n海在窗外翻身手抄一句好诗\n热毛巾敷敷眼话短意思完备"
+ "text": "这顿蔬菜够了这周觉睡够了\n九点前关灯睡看父母姐弟吧\n给方案这招灵明天背娃散步\n追剧借命而生有人做饭真香\n早饭后再咖啡明天水壶随身\n明早顺手刮胡看寂静的朋友\n剩饭留作午饭少女峰看云海\n追番怪化猫吧风铃叮当作响\n给桂编个故事晚霞晾在绳上\n窗边坐五分钟听西西里舞曲\n睡前开开髋吧和林林贴贴脸\n夜里拍盏台灯亲友深夜聚谈\n开窗听海浪声月亮靠在窗框\n陪桂浇浇花吧听吉诺佩蒂吧\n试做蒜蓉菠菜看港片文雀吧\n陪林看窗外树晚年逗孙之乐"
 }
