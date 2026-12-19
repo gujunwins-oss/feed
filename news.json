@@ -1,264 +1,264 @@
 {
- "updated": "2026-12-19T09:23:00Z",
+ "updated": "2026-12-19T10:23:00Z",
  "day_type": "Saturday home day",
  "health_status": "ok",
  "items": [
   {
-   "title": "娃睡下就刷牙",
-   "area": 21,
-   "category": "照顾",
-   "source": "今日",
-   "url": "",
-   "why": "二十点二十三分的洗漱刷牙提示"
-  },
-  {
-   "title": "压力偏高早躺",
-   "area": 19,
-   "category": "压力",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "昨夜压力指数略高于四周均值"
-  },
-  {
-   "title": "牙膏挤出月牙",
-   "area": 30,
-   "category": "诗",
-   "source": "原创",
-   "url": "",
-   "why": "原创现代诗句"
-  },
-  {
-   "title": "泡澡不带手机",
-   "area": 28,
-   "category": "家",
-   "source": "库",
-   "url": "",
-   "why": "新体验库：家"
-  },
-  {
-   "title": "饭后蔬果加分",
-   "area": 21,
-   "category": "饮食",
-   "source": "今日",
-   "url": "",
-   "why": "晚饭后吃了黄瓜番茄和樱桃，值得夸"
-  },
-  {
-   "title": "抱桂蹲时挺背",
-   "area": 19,
-   "category": "活动",
-   "source": "今日",
-   "url": "",
-   "why": "明天计划抱孩子深蹲，护住后背"
-  },
-  {
-   "title": "樱桃拌进酸奶",
-   "area": 26,
-   "category": "厨房",
-   "source": "今日",
-   "url": "",
-   "why": "明早早餐的小尝试"
-  },
-  {
-   "title": "动画海兽之子",
-   "area": 27,
-   "category": "动画",
-   "source": "推荐",
-   "url": "",
-   "why": "二零一九年艺术动画电影，海洋意象"
-  },
-  {
-   "title": "水槽泡着晚霞",
-   "area": 30,
-   "category": "诗",
-   "source": "原创",
-   "url": "",
-   "why": "原创现代诗句"
-  },
-  {
-   "title": "格拉纳达夕照",
-   "area": 28,
-   "category": "远",
-   "source": "库",
-   "url": "",
-   "why": "新体验库：远"
-  },
-  {
-   "title": "抓头皮真舒服",
-   "area": 20,
-   "category": "感官",
-   "source": "库",
-   "url": "",
-   "why": "小小的感官享受"
-  },
-  {
-   "title": "听巴赫大提琴",
-   "area": 26,
-   "category": "音乐",
-   "source": "今日",
-   "url": "",
-   "why": "睡前放松"
-  },
-  {
-   "title": "丹德农山晨雾",
-   "area": 28,
-   "category": "近",
-   "source": "库",
-   "url": "",
-   "why": "新体验库：近"
-  },
-  {
-   "title": "午后森林情景",
-   "area": 27,
-   "category": "音乐",
-   "source": "推荐",
-   "url": "",
-   "why": "舒曼钢琴组曲"
-  },
-  {
-   "title": "圣诞树值夜班",
-   "area": 30,
-   "category": "诗",
-   "source": "原创",
-   "url": "",
-   "why": "原创现代诗句"
-  },
-  {
-   "title": "以游戏心处世",
-   "area": 25,
-   "category": "释义",
-   "source": "成语库",
-   "url": "",
-   "why": "游戏三昧：以游戏的态度对待一切"
-  },
-  {
-   "title": "九点前就关灯",
+   "title": "熄屏戴好眼罩",
    "area": 19,
    "category": "睡眠",
-   "source": "今日",
+   "source": "intervals.icu",
    "url": "",
-   "why": "目标九点前睡着"
+   "why": "Phone-down cue at 21:23; screen limit now starts 21:00"
   },
   {
-   "title": "追娃一天辛苦",
-   "area": 21,
-   "category": "照顾",
-   "source": "今日",
+   "title": "一点前睡最值",
+   "area": 19,
+   "category": "睡眠",
+   "source": "intervals.icu",
    "url": "",
-   "why": "带娃日的晚间肯定"
+   "why": "Night feed usually 1-3am, so the sleep before it counts most"
   },
   {
-   "title": "枕头收下叹息",
+   "title": "本周强度够了",
+   "area": 19,
+   "category": "强度",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "16.5 min at or above 120 bpm in 7 days, about one brisk 50-min walk"
+  },
+  {
+   "title": "云把月亮藏好",
    "area": 30,
    "category": "诗",
-   "source": "原创",
+   "source": "",
    "url": "",
-   "why": "原创现代诗句"
+   "why": "Original line: overcast night"
   },
   {
-   "title": "琅勃拉邦托钵",
-   "area": 28,
-   "category": "远",
-   "source": "库",
-   "url": "",
-   "why": "新体验库：远"
-  },
-  {
-   "title": "明早状态在线",
+   "title": "心率变异平稳",
    "area": 19,
    "category": "恢复",
    "source": "intervals.icu",
    "url": "",
-   "why": "准备度八十八，高于四周均值约七十六"
+   "why": "HRV 25 vs 28-day mean 25.5; no strain (composite below 0)"
   },
   {
-   "title": "腰酸平躺屈膝",
-   "area": 19,
-   "category": "照顾",
-   "source": "今日",
-   "url": "",
-   "why": "抱娃后护腰的小动作"
-  },
-  {
-   "title": "明早和桂浇花",
-   "area": 26,
-   "category": "孩子",
-   "source": "今日",
-   "url": "",
-   "why": "带娃日能做的小事"
-  },
-  {
-   "title": "新上战争传说",
+   "title": "旅行者的需求",
    "area": 27,
-   "category": "游戏",
-   "source": "推荐",
+   "category": "电影",
+   "source": "",
    "url": "",
-   "why": "佣兵小队角色扮演，十二月新资料片"
+   "why": "2024 Berlinale Silver Bear Grand Jury Prize"
   },
   {
-   "title": "海风把门关小",
-   "area": 30,
-   "category": "诗",
-   "source": "原创",
-   "url": "",
-   "why": "原创现代诗句"
-  },
-  {
-   "title": "吃一顿好早茶",
+   "title": "巴拉望岛跳岛",
    "area": 28,
-   "category": "近",
-   "source": "库",
-   "url": "",
-   "why": "新体验库：近"
-  },
-  {
-   "title": "咸过才知淡好",
-   "area": 20,
-   "category": "反转",
+   "category": "远",
    "source": "库",
    "url": "",
    "why": "库"
   },
   {
-   "title": "给林唱首老歌",
+   "title": "和桂玩手影戏",
    "area": 26,
-   "category": "孩子",
-   "source": "今日",
+   "category": "陪娃",
+   "source": "",
    "url": "",
-   "why": "带娃日能做的小事"
+   "why": "Home-day evening play with a torch"
   },
   {
-   "title": "全家睡个午觉",
+   "title": "拖鞋找到彼此",
+   "area": 30,
+   "category": "诗",
+   "source": "",
+   "url": "",
+   "why": "Original line: end of day at home"
+  },
+  {
+   "title": "码头钓一下午",
+   "area": 28,
+   "category": "近",
+   "source": "库",
+   "url": "",
+   "why": "库"
+  },
+  {
+   "title": "嘴馋等等就走",
+   "area": 20,
+   "category": "今日",
+   "source": "",
+   "url": "",
+   "why": "今日"
+  },
+  {
+   "title": "电锯人蕾塞篇",
+   "area": 27,
+   "category": "动画",
+   "source": "",
+   "url": "",
+   "why": "2025 film continuing a series he loves"
+  },
+  {
+   "title": "拍草叶上露珠",
+   "area": 26,
+   "category": "摄影",
+   "source": "",
+   "url": "",
+   "why": "Morning macro photo, cool still dawn tomorrow"
+  },
+  {
+   "title": "亲手调张色环",
    "area": 28,
    "category": "家",
    "source": "库",
    "url": "",
-   "why": "新体验库：家"
+   "why": "库"
   },
   {
-   "title": "钢琴巡礼之年",
-   "area": 27,
-   "category": "音乐",
-   "source": "推荐",
-   "url": "",
-   "why": "李斯特钢琴组曲"
-  },
-  {
-   "title": "小床泊进夜里",
+   "title": "热浪在路上走",
    "area": 30,
    "category": "诗",
-   "source": "原创",
+   "source": "",
    "url": "",
-   "why": "原创现代诗句"
+   "why": "Original line: heatwave forecast next week"
   },
   {
-   "title": "别看我快去睡",
-   "area": 31,
-   "category": "莱蒂哈特",
-   "source": "宠物",
+   "title": "纸短写不尽情",
+   "area": 25,
+   "category": "释义",
+   "source": "",
    "url": "",
-   "why": "本小时宠物的台词"
+   "why": "Gloss of 情长纸短: 形容情意深长"
+  },
+  {
+   "title": "明早冲澡刮胡",
+   "area": 21,
+   "category": "照顾",
+   "source": "",
+   "url": "",
+   "why": "Shave not logged for several days; do it in the shower"
+  },
+  {
+   "title": "黄瓜咬出脆响",
+   "area": 30,
+   "category": "诗",
+   "source": "",
+   "url": "",
+   "why": "Original line: evening snack sound"
+  },
+  {
+   "title": "加工肉歇一天",
+   "area": 21,
+   "category": "饮食",
+   "source": "",
+   "url": "",
+   "why": "Processed meat at dinner or lunch three days running"
+  },
+  {
+   "title": "钢琴夜之幽灵",
+   "area": 27,
+   "category": "音乐",
+   "source": "",
+   "url": "",
+   "why": "Piano suite, night imagery"
+  },
+  {
+   "title": "塞维亚老巷子",
+   "area": 28,
+   "category": "远",
+   "source": "库",
+   "url": "",
+   "why": "库"
+  },
+  {
+   "title": "让桂多走几步",
+   "area": 21,
+   "category": "照顾",
+   "source": "",
+   "url": "",
+   "why": "Carrying the toddler strains his back; let her walk more"
+  },
+  {
+   "title": "奶粉罐数着夜",
+   "area": 30,
+   "category": "诗",
+   "source": "",
+   "url": "",
+   "why": "Original line: night feed"
+  },
+  {
+   "title": "试做番茄豆腐",
+   "area": 26,
+   "category": "做菜",
+   "source": "",
+   "url": "",
+   "why": "Simple light dish for tomorrow"
+  },
+  {
+   "title": "明早拉拉髋部",
+   "area": 19,
+   "category": "活动",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "Wrist-free mobility after stair sprints and held squats"
+  },
+  {
+   "title": "塔斯马尼亚游",
+   "area": 28,
+   "category": "近",
+   "source": "库",
+   "url": "",
+   "why": "库"
+  },
+  {
+   "title": "热油滋啦一声",
+   "area": 20,
+   "category": "库",
+   "source": "库",
+   "url": "",
+   "why": "库"
+  },
+  {
+   "title": "新季一拳超人",
+   "area": 27,
+   "category": "动画",
+   "source": "",
+   "url": "",
+   "why": "2025 season three of a series he loves"
+  },
+  {
+   "title": "鼻息轻过羽毛",
+   "area": 30,
+   "category": "诗",
+   "source": "",
+   "url": "",
+   "why": "Original line: sleeping children"
+  },
+  {
+   "title": "写下三件好事",
+   "area": 26,
+   "category": "身体",
+   "source": "",
+   "url": "",
+   "why": "Two-minute wind-down before bed"
+  },
+  {
+   "title": "用无人机俯瞰",
+   "area": 28,
+   "category": "家",
+   "source": "库",
+   "url": "",
+   "why": "库"
+  },
+  {
+   "title": "高跟踩碎手机",
+   "area": 31,
+   "category": "贝优妮塔",
+   "source": "",
+   "url": "",
+   "why": "Pet line: phone-down cue in character"
   }
  ],
- "text": "娃睡下就刷牙压力偏高早躺\n牙膏挤出月牙泡澡不带手机\n饭后蔬果加分抱桂蹲时挺背\n樱桃拌进酸奶动画海兽之子\n九点前就关灯追娃一天辛苦\n枕头收下叹息琅勃拉邦托钵\n明早状态在线腰酸平躺屈膝\n明早和桂浇花新上战争传说\n水槽泡着晚霞格拉纳达夕照\n抓头皮真舒服听巴赫大提琴\n丹德农山晨雾午后森林情景\n圣诞树值夜班以游戏心处世\n海风把门关小吃一顿好早茶\n咸过才知淡好给林唱首老歌\n全家睡个午觉钢琴巡礼之年\n小床泊进夜里别看我快去睡"
+ "text": "熄屏戴好眼罩一点前睡最值\n本周强度够了云把月亮藏好\n心率变异平稳旅行者的需求\n巴拉望岛跳岛和桂玩手影戏\n明早冲澡刮胡黄瓜咬出脆响\n加工肉歇一天钢琴夜之幽灵\n塞维亚老巷子让桂多走几步\n奶粉罐数着夜试做番茄豆腐\n拖鞋找到彼此码头钓一下午\n嘴馋等等就走电锯人蕾塞篇\n拍草叶上露珠亲手调张色环\n热浪在路上走纸短写不尽情\n明早拉拉髋部塔斯马尼亚游\n热油滋啦一声新季一拳超人\n鼻息轻过羽毛写下三件好事\n用无人机俯瞰高跟踩碎手机"
 }

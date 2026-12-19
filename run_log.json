@@ -1,5 +1,186 @@
 [
  {
+  "time": "2026-12-19T10:23:00Z",
+  "day_type": "Saturday home day",
+  "health": {
+   "facets": {
+    "sleep_last_h": 8.54,
+    "sleep_7d_mean_h": 8.0,
+    "sleep_28d_mean_h": 7.33,
+    "hrv_last": 25,
+    "hrv_28d": 25.5,
+    "resting_hr_yesterday": 60,
+    "resting_hr_28d": 65.6,
+    "sleeping_hr_7d": 60.1,
+    "sleeping_hr_28d": 62.4,
+    "stress_index_last": 8.48,
+    "stress_index_28d": 7.77,
+    "readiness": 88,
+    "steps_7d": 5706,
+    "steps_28d": 7844,
+    "ctl_last8": [
+     7.27,
+     7.1,
+     6.93,
+     6.77,
+     6.61,
+     6.57,
+     6.42,
+     6.43
+    ],
+    "min_ge_100_110_120_130_last7d": [
+     25.8,
+     23.4,
+     16.5,
+     7.8
+    ],
+    "strain_score": -0.36,
+    "new_activity_since_last_run": false
+   },
+   "finding": "21:23 phone-down cue as item 1 (subtopic 睡眠; last two item 1: 照顾, 活动). Sleep before the night feed matters most. Effort this week about one brisk walk's worth: enough for a returning base. HRV steady, no strain. Page B: shave due, processed meat three days running so a day off, let the toddler walk to spare his back, wrist-free hip mobility tomorrow. Home day: no movement nag.",
+   "line1_subtopic": "睡眠"
+  },
+  "weather": {
+   "min_tonight": 12.8,
+   "max_tomorrow": 19.5,
+   "rain_prob": 0,
+   "gusts_next_hours_kmh": 31,
+   "bom": "Heatwave and fire weather warnings unchanged (shown earlier)",
+   "fire_danger_central": "moderate, no total fire ban",
+   "item": "none due this hour"
+  },
+  "calendar": "no events in the next 16 hours",
+  "citations": "no new scholar alert emails",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news announcement December 18 2026",
+    "top_results": [
+     "Wolcen II 2027 roadmap (2026-12-07)",
+     "Swordhaven: Iron Conspiracy full launch in December (undated)",
+     "Calame launches February 2027 (2026-11)"
+    ],
+    "used": null,
+    "rejected_because": "nothing new within 7 days for a game he would like; Wolcen action RPG; Calame console tactics"
+   },
+   {
+    "area": 5,
+    "query": "Shadowrun OR Wasteland OR Encased OR Expeditions OR SpellForce mod update December 2026",
+    "top_results": [
+     "SpellForce: Conquest of Eo Update 15 (older)",
+     "Shadowrun Returns mods of the month (undated)"
+    ],
+    "used": null,
+    "rejected_because": "no dated item within 7 days"
+   },
+   {
+    "area": 5,
+    "query": "site check Rock Paper Shotgun: site:rockpapershotgun.com RPG December 2026",
+    "top_results": [
+     "RPS Steam news feed",
+     "PC Gamer December 2026 archive",
+     "RPGamer Round-Up Dec 6-13"
+    ],
+    "used": null,
+    "rejected_because": "no isometric CRPG item new this week"
+   },
+   {
+    "area": 2,
+    "query": "RBA Fed rate oil price markets news December 19 2026",
+    "top_results": [
+     "RBA holds at 4.85% (8 Dec 2026)",
+     "AMP: rate cuts from around August 2027"
+    ],
+    "used": null,
+    "rejected_because": "no rate change, war escalation, oil shock or crash this week"
+   },
+   {
+    "area": 27,
+    "query": "洪常秀 旅行者的需求 柏林 评审团大奖 2024 豆瓣",
+    "top_results": [
+     "Rolling Stone India: A Traveler's Needs wins Silver Bear Grand Jury Prize (2024)",
+     "Minerva Pictures film page"
+    ],
+    "used": "旅行者的需求",
+    "rejected_because": null
+   },
+   {
+    "area": 27,
+    "query": "电锯人 蕾塞篇 剧场版 豆瓣 评分 2025",
+    "top_results": [
+     "Bilibili reviews of 电锯人 蕾塞篇 (2025)",
+     "simkl: Gekijouban Chainsaw Man: Reze Hen"
+    ],
+    "used": "电锯人：蕾塞篇",
+    "rejected_because": null
+   },
+   {
+    "area": 27,
+    "query": "2025 芥川奖 获奖作品 中文版 出版 小说",
+    "top_results": [
+     "nippon.com: Japan's prizewinning books of 2025",
+     "Bunshun Akutagawa list"
+    ],
+    "used": null,
+    "rejected_because": "no confirmed mainland Chinese title"
+   }
+  ],
+  "thoughts": {
+   "fresh_written": [
+    "嘴馋等等就走"
+   ],
+   "library_used": [
+    "热油下锅那一声滋啦真好听 → 热油滋啦一声"
+   ],
+   "live_source_tried": "none this run"
+  },
+  "corner": {
+   "idiom": "情长纸短",
+   "explanation": "纸短写不尽情",
+   "pet": "贝优妮塔",
+   "pet_line": "高跟踩碎手机"
+  },
+  "scores": [
+   {
+    "item": "all 32 items",
+    "score": "4-5",
+    "replaced": [
+     "放下手机 wording (repeat within 24h) → 熄屏戴好眼罩",
+     "夜奶前先睡足 (near-repeat of 夜奶后也睡足) → 一点前睡最值",
+     "早上五点起床 (night feeder) → 用无人机俯瞰",
+     "北海道看云海 (out of season) → 巴拉望岛跳岛"
+    ]
+   }
+  ],
+  "checks": {
+   "grid_8_lines_12_chars_cjk": true,
+   "simplified_t2s_unchanged": true,
+   "no_filler_or_ba": true,
+   "no_pointing_words": true,
+   "pageA_mix": true,
+   "pageB_mix": true,
+   "g2_line4_B_is_gloss": true,
+   "g2_line8_B_is_pet": true,
+   "corner_BBAAAB": true,
+   "pet_in_table_and_new_in_round": true,
+   "idiom_in_library": true,
+   "idiom_new_30d": true,
+   "no_24h_near_duplicates": true,
+   "no_cross_page_repeat": true,
+   "poems_new_30d": true,
+   "recommend_not_in_30d": true,
+   "explore_not_in_4d": true,
+   "pet_line_new": true,
+   "privacy_scan": true,
+   "required_searches_logged": true,
+   "read_all_required_files": true,
+   "health_recomputed": true,
+   "item1_subtopic_differs": true,
+   "no_rewatch_suggestion": true,
+   "recommend_tag_directions_distinct_per_page": true
+  }
+ },
+ {
   "time": "2026-12-19T09:23:00Z",
   "day_type": "Saturday home day",
   "health": {
