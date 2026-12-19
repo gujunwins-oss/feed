@@ -1,5 +1,183 @@
 [
  {
+  "time": "2026-12-19T23:23:00Z",
+  "day_type": "Sunday home day",
+  "wake_gate": "up (logs show him up since about 05:00; morning items shown at 7:23)",
+  "health": {
+   "facets": {
+    "sleep_last_h": 5.99,
+    "sleep_7d": 7.82,
+    "sleep_28d": 7.27,
+    "nights_u6_7d": 1,
+    "sleep_debt_7d_vs_7h": -5.8,
+    "deep_share": 0.092,
+    "rem_share": 0.217,
+    "hrv_last": 33.0,
+    "hrv_28d": 23.5,
+    "hrv_7d": 27.0,
+    "lnhrv_7d_vs_band": 0.173,
+    "band_halfSD": 0.07,
+    "rhr_y": 58,
+    "rhr_28d": 65.3,
+    "rhr_7d": 63.3,
+    "steps_y": 7225,
+    "steps_7d": 5602,
+    "steps_28d": 7422,
+    "ctl": 6.28,
+    "ctl_peak42": 8.6,
+    "atl": 3.35,
+    "si_last": 7.5,
+    "si_28d": 7.88,
+    "strain": 0.01,
+    "min_ge_100_110_120_130_7d": [
+     25.8,
+     23.4,
+     16.5,
+     7.8
+    ],
+    "last_session": "2026-12-19",
+    "active_days_7d": 3
+   },
+   "finding": "Data unchanged since 8:23 (no new activity). Item 1 subtopic 饮食 (last two: 睡眠, 照顾): lunch DISH at 10:23 on a hot day after processed meat and cheese earlier in the week. Movement: slight hamstring soreness after sprints means the work landed; home day so only floor or child-compatible moves (glute bridges, squat game, slow walk holding the baby). Body: early start after a night feed, so a short eyes-closed rest; back care when lifting; hydration and cooling for the heatwave.",
+   "line1_subtopic": "饮食"
+  },
+  "weather": {
+   "source": "Open-Meteo daily limit exceeded; AccuWeather hourly fallback",
+   "max_today": 24,
+   "uv_peak": 11,
+   "rain_prob": 0,
+   "gusts_kmh": 37,
+   "bom": "Heatwave Warning (VIC) unchanged, shown earlier",
+   "fire_danger_central": "moderate, no total fire ban",
+   "item": "none due (UV shown earlier today)"
+  },
+  "calendar": "no events in the next 14 hours",
+  "citations": "no new scholar alert emails",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news this week December 2026",
+    "top_results": [
+     "RPGamer Round-Up Dec 6-13 (2026-12)",
+     "New Turn-Based RPGs to Play Dec 12 2026 (TBL)",
+     "Revenge of the Firstborn announcement (undated)"
+    ],
+    "used": null,
+    "rejected_because": "nothing new within 7 days for a game he would like; already checked in earlier runs"
+   },
+   {
+    "area": 5,
+    "query": "Pillars of Eternity OR Baldur's Gate 3 OR Rogue Trader OR Shadowrun patch mod update December 2026",
+    "top_results": [
+     "Pillars of Eternity turn-based patch (2026-07)",
+     "BG3 2026 hotfixes (older)"
+    ],
+    "used": null,
+    "rejected_because": "older than 7 days"
+   },
+   {
+    "area": 5,
+    "query": "site check Rock Paper Shotgun: site:rockpapershotgun.com CRPG December 2026",
+    "top_results": [
+     "RPS Steam news feed",
+     "GamesRadar: new CRPG from the Disco Elysium dev (older)"
+    ],
+    "used": null,
+    "rejected_because": "no new isometric CRPG item this week"
+   },
+   {
+    "area": 2,
+    "query": "RBA Fed rate oil price market news December 20 2026",
+    "top_results": [
+     "RBA holds at 4.85% (8 Dec 2026)",
+     "AMP: cuts from around August 2027"
+    ],
+    "used": null,
+    "rejected_because": "no rate change, war escalation, oil shock or crash this week"
+   },
+   {
+    "area": 27,
+    "query": "2025 年度诗集 推荐 新出版 现代诗 豆瓣",
+    "top_results": [
+     "豆瓣 2024年诗歌类图书存目",
+     "豆瓣 新书过眼录 2025(续) (fetched: no poetry collection among visible entries)"
+    ],
+    "used": null,
+    "rejected_because": "no verifiable new poetry title"
+   },
+   {
+    "area": 27,
+    "query": "2025 国际布克奖 心灯 中文版",
+    "top_results": [
+     "界面: 国际布克奖《心灯》",
+     "澎湃: 国际布克奖首次颁给短篇小说"
+    ],
+    "used": null,
+    "rejected_because": "subject matter falls under the blacklist"
+   },
+   {
+    "area": 27,
+    "query": "《情感价值》 约阿希姆·提尔 戛纳评审团大奖 2025",
+    "top_results": [
+     "Filmmaker: Cannes 2025 awards",
+     "sortiraparis Cannes list (fetched: 2026 winners only)"
+    ],
+    "used": null,
+    "rejected_because": "情感价值 shown 2026-12-18 (30-day rule); used 陌生女人 (Venice 2026 Golden Lion, confirmed in the logged 新华网 2026-09-14 result) and 克莱斯勒偶记 (Schumann, established) instead"
+   }
+  ],
+  "thoughts": {
+   "fresh_written": [
+    "抢来的黄瓜香",
+    "西瓜最会谈判"
+   ],
+   "library_used": [],
+   "live_source_tried": "none this run"
+  },
+  "corner": {
+   "idiom": "火伞高张",
+   "explanation": "烈日当空炎热",
+   "pet": "坂本太郎",
+   "pet_line": "带娃比暗杀累"
+  },
+  "scores": [
+   {
+    "item": "all 32 items",
+    "score": "4-5",
+    "replaced": [
+     "西瓜解暑补水 (same image as the watermelon thought)",
+     "冰棍化在指尖 (ice image already on page A)",
+     "闭目养神十分 (十分 reads as very)",
+     "刚躺下娃一笑 (second kid image)",
+     "电解质水 wording checked against 24h items"
+    ]
+   }
+  ],
+  "checks": {
+   "grid_format": true,
+   "t2s_unchanged": true,
+   "per_page_mix_7_4_1_1_1_1_1": true,
+   "bottom_right": true,
+   "no_banned_fillers_or_pointing": true,
+   "no_24h_repeat": true,
+   "no_dup_within_run": true,
+   "poems_30d": true,
+   "recommend_30d": true,
+   "explore_10d": true,
+   "dish_30d_and_present_1023": true,
+   "pet_line_new": true,
+   "pet_new_in_round": true,
+   "pet_not_prev_work": true,
+   "idiom_new_30d": true,
+   "idiom_in_library": true,
+   "corner_order": true,
+   "privacy_scan": true,
+   "item1_subtopic_rotates": true,
+   "searches_logged": true,
+   "read_all_files": true
+  }
+ },
+ {
   "time": "2026-12-19T22:23:00Z",
   "day_type": "Sunday home day",
   "wake_gate": "up (logs show him up since about 05:00; morning items already shown at 7:23)",
