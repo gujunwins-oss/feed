@@ -1,66 +1,50 @@
 {
- "updated": "2026-12-19T07:23:00Z",
+ "updated": "2026-12-19T08:23:00Z",
  "day_type": "Saturday home day",
  "health_status": "ok",
  "items": [
   {
-   "title": "体能止跌回稳",
-   "area": 19,
-   "category": "趋势",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "体能指标连跌两周后今天首次回升"
-  },
-  {
-   "title": "今夜仅十三度",
-   "area": 22,
-   "category": "晚报",
-   "source": "",
-   "url": "",
-   "why": "今夜最低约十三度"
-  },
-  {
-   "title": "娃穿厚款睡袋",
-   "area": 22,
-   "category": "晚报",
-   "source": "",
-   "url": "",
-   "why": "夜里转凉，小的手容易凉"
-  },
-  {
-   "title": "抱桂先蹲五个",
+   "title": "今天练了两场",
    "area": 19,
    "category": "活动",
    "source": "intervals.icu",
    "url": "",
-   "why": "明天想抱老大深蹲，她会乱动，先少量试"
+   "why": "中午抱娃深蹲三组，傍晚海滩木梯冲刺六趟"
   },
   {
-   "title": "明天少吃芝士",
-   "area": 21,
-   "category": "饮食",
-   "source": "",
+   "title": "睡眠债快还清",
+   "area": 19,
+   "category": "睡眠",
+   "source": "intervals.icu",
    "url": "",
-   "why": "这两天芝士和加工肉偏多"
+   "why": "近七天平均睡约八小时，高于四周均值约七点三小时"
   },
   {
-   "title": "睡时心率更低",
+   "title": "身体扛得住练",
    "area": 19,
    "category": "恢复",
    "source": "intervals.icu",
    "url": "",
-   "why": "睡眠平均心率七天均值约六十，低于四周均值约六十二"
+   "why": "心率变异回到常态约二十五，睡眠心率低于四周均值"
   },
   {
-   "title": "戛纳想象之光",
-   "area": 27,
-   "category": "film",
+   "title": "甜点换樱桃好",
+   "area": 21,
+   "category": "饮食",
    "source": "",
    "url": "",
-   "why": "2024戛纳评审团大奖"
+   "why": "晚饭后吃的是水果，好过昨天下午的雪糕"
   },
   {
-   "title": "东京谷中散步",
+   "title": "犯罪边水往事",
+   "area": 27,
+   "category": "b",
+   "source": "",
+   "url": "",
+   "why": "2024年犯罪剧集，粗粝，重兄弟情"
+  },
+  {
+   "title": "布拉格清晨走",
    "area": 28,
    "category": "远",
    "source": "库",
@@ -68,15 +52,15 @@
    "why": "库"
   },
   {
-   "title": "牛油果树打盹",
+   "title": "迷迭香守着门",
    "area": 30,
-   "category": "",
+   "category": "诗",
    "source": "",
    "url": "",
    "why": "今日"
   },
   {
-   "title": "去海边看日出",
+   "title": "卡斯尔梅恩镇",
    "area": 28,
    "category": "近",
    "source": "库",
@@ -84,31 +68,39 @@
    "why": "库"
   },
   {
-   "title": "洗完澡娃最香",
-   "area": 20,
-   "category": "",
-   "source": "",
-   "url": "",
-   "why": "今日"
-  },
-  {
-   "title": "动画灰羽联盟",
-   "area": 27,
-   "category": "anime",
-   "source": "",
-   "url": "",
-   "why": "安倍吉俊原案的静谧动画，同《玲音》创作者"
-  },
-  {
-   "title": "烤盘还留余温",
+   "title": "天光赖着不走",
    "area": 30,
-   "category": "",
+   "category": "诗",
    "source": "",
    "url": "",
    "why": "今日"
   },
   {
-   "title": "在家手做豆腐",
+   "title": "陪桂读本绘本",
+   "area": 26,
+   "category": "陪娃",
+   "source": "",
+   "url": "",
+   "why": "睡前安静的亲子时间"
+  },
+  {
+   "title": "钢琴童年情景",
+   "area": 27,
+   "category": "f",
+   "source": "",
+   "url": "",
+   "why": "舒曼钢琴套曲"
+  },
+  {
+   "title": "黄瓜是绿冰棍",
+   "area": 20,
+   "category": "今日",
+   "source": "",
+   "url": "",
+   "why": "今日"
+  },
+  {
+   "title": "无酒精鸡尾酒",
    "area": 28,
    "category": "家",
    "source": "库",
@@ -116,63 +108,71 @@
    "why": "库"
   },
   {
-   "title": "窗玻璃凉下来",
+   "title": "灯在树上排队",
    "area": 30,
-   "category": "",
+   "category": "诗",
    "source": "",
    "url": "",
    "why": "今日"
   },
   {
-   "title": "不热衷于名利",
+   "title": "酸奶撒把燕麦",
+   "area": 26,
+   "category": "吃",
+   "source": "",
+   "url": "",
+   "why": "今早的酸奶缺了主食"
+  },
+  {
+   "title": "穿布衣吃素食",
    "area": 25,
    "category": "释义",
    "source": "",
    "url": "",
-   "why": "晚食当肉释义"
+   "why": "成语释义"
   },
   {
-   "title": "冲刺后回得快",
-   "area": 19,
-   "category": "恢复",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "冲刺停下后心率约九十秒回落近三十"
-  },
-  {
-   "title": "先等饱感再加",
-   "area": 21,
-   "category": "饮食",
-   "source": "",
-   "url": "",
-   "why": "晚饭吃完先等一会再决定加不加，做得对"
-  },
-  {
-   "title": "睡前抹点面霜",
+   "title": "今晚冲个快澡",
    "area": 21,
    "category": "照顾",
    "source": "",
    "url": "",
-   "why": "夜间保湿未见记录"
+   "why": "记录里几天没记洗澡"
   },
   {
-   "title": "躺下先松肩膀",
+   "title": "眼罩放到枕边",
    "area": 19,
-   "category": "压力",
+   "category": "睡眠",
    "source": "intervals.icu",
    "url": "",
-   "why": "晚间放松"
+   "why": "戴眼罩时睡得更好"
   },
   {
-   "title": "金马由岛至岛",
-   "area": 27,
-   "category": "doc",
+   "title": "起床冲电解质",
+   "area": 21,
+   "category": "照顾",
    "source": "",
    "url": "",
-   "why": "2024金马奖最佳纪录片"
+   "why": "今天上午忘了冲，口一直渴"
   },
   {
-   "title": "塞舌尔看巨龟",
+   "title": "睡前做婴儿式",
+   "area": 19,
+   "category": "恢复",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "今天腿练了两场，睡前放松髋背，不压手腕"
+  },
+  {
+   "title": "新加坡默视录",
+   "area": 27,
+   "category": "a",
+   "source": "",
+   "url": "",
+   "why": "2024威尼斯主竞赛，监控与孤独的冷峻城市片"
+  },
+  {
+   "title": "开普敦桌山顶",
    "area": 28,
    "category": "远",
    "source": "库",
@@ -180,31 +180,15 @@
    "why": "库"
   },
   {
-   "title": "拉链合上夜色",
+   "title": "樱桃藏着夜色",
    "area": 30,
-   "category": "",
+   "category": "诗",
    "source": "",
    "url": "",
    "why": "今日"
   },
   {
-   "title": "和桂搭枕头堡",
-   "area": 26,
-   "category": "",
-   "source": "",
-   "url": "",
-   "why": "今日"
-  },
-  {
-   "title": "笑声在走廊跑",
-   "area": 30,
-   "category": "",
-   "source": "",
-   "url": "",
-   "why": "今日"
-  },
-  {
-   "title": "地下爵士酒吧",
+   "title": "清晨坐热气球",
    "area": 28,
    "category": "近",
    "source": "库",
@@ -212,31 +196,39 @@
    "why": "库"
   },
   {
-   "title": "热水冲过肩头",
-   "area": 20,
-   "category": "",
-   "source": "库",
-   "url": "",
-   "why": "库"
-  },
-  {
-   "title": "钢琴悲伤的鸟",
-   "area": 27,
-   "category": "music",
+   "title": "热毛巾敷眼睛",
+   "area": 26,
+   "category": "身体",
    "source": "",
    "url": "",
-   "why": "拉威尔《镜子》第二首"
+   "why": "睡前两分钟放松"
   },
   {
-   "title": "第一颗星迟到",
+   "title": "睡前抒情小品",
+   "area": 27,
+   "category": "f",
+   "source": "",
+   "url": "",
+   "why": "格里格钢琴抒情小品"
+  },
+  {
+   "title": "衣上星星打盹",
    "area": 30,
-   "category": "",
+   "category": "诗",
    "source": "",
    "url": "",
    "why": "今日"
   },
   {
-   "title": "连续七天冥想",
+   "title": "被子有太阳味",
+   "area": 20,
+   "category": "库",
+   "source": "库",
+   "url": "",
+   "why": "库"
+  },
+  {
+   "title": "一棵树的四季",
    "area": 28,
    "category": "家",
    "source": "库",
@@ -244,21 +236,29 @@
    "why": "库"
   },
   {
-   "title": "和桂数晚霞色",
+   "title": "给林按按小脚",
    "area": 26,
-   "category": "",
+   "category": "陪娃",
+   "source": "",
+   "url": "",
+   "why": "睡前给小的做抚触"
+  },
+  {
+   "title": "空碗盛满晚风",
+   "area": 30,
+   "category": "诗",
    "source": "",
    "url": "",
    "why": "今日"
   },
   {
-   "title": "今夜梦借我读",
+   "title": "娃比鬣狗还野",
    "area": 31,
-   "category": "艾姬多娜",
+   "category": "哈莉奎茵",
    "source": "",
    "url": "",
-   "why": "强欲魔女什么都想知道"
+   "why": "哈莉奎茵说的"
   }
  ],
- "text": "体能止跌回稳今夜仅十三度\n娃穿厚款睡袋抱桂先蹲五个\n明天少吃芝士睡时心率更低\n戛纳想象之光东京谷中散步\n冲刺后回得快先等饱感再加\n睡前抹点面霜躺下先松肩膀\n金马由岛至岛塞舌尔看巨龟\n拉链合上夜色和桂搭枕头堡\n牛油果树打盹去海边看日出\n洗完澡娃最香动画灰羽联盟\n烤盘还留余温在家手做豆腐\n窗玻璃凉下来不热衷于名利\n笑声在走廊跑地下爵士酒吧\n热水冲过肩头钢琴悲伤的鸟\n第一颗星迟到连续七天冥想\n和桂数晚霞色今夜梦借我读"
+ "text": "今天练了两场睡眠债快还清\n身体扛得住练甜点换樱桃好\n犯罪边水往事布拉格清晨走\n迷迭香守着门卡斯尔梅恩镇\n今晚冲个快澡眼罩放到枕边\n起床冲电解质睡前做婴儿式\n新加坡默视录开普敦桌山顶\n樱桃藏着夜色清晨坐热气球\n天光赖着不走陪桂读本绘本\n钢琴童年情景黄瓜是绿冰棍\n无酒精鸡尾酒灯在树上排队\n酸奶撒把燕麦穿布衣吃素食\n热毛巾敷眼睛睡前抒情小品\n衣上星星打盹被子有太阳味\n一棵树的四季给林按按小脚\n空碗盛满晚风娃比鬣狗还野"
 }
