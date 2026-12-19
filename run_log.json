@@ -1,5 +1,346 @@
 [
  {
+  "time": "2026-12-19T07:23:00Z",
+  "day_type": "Saturday home day",
+  "health": {
+   "facets": {
+    "sleep_last_h": 8.54,
+    "sleep_7d_mean_h": 8.0,
+    "sleep_28d_mean_h": 7.33,
+    "sleep_7d_surplus_vs_7h": 7.0,
+    "deep_7d_min": 27,
+    "deep_28d_min": 42,
+    "hrv_last": 25,
+    "hrv_28d": 25.0,
+    "resting_hr_yesterday": 60,
+    "resting_hr_28d": 65.6,
+    "sleeping_hr_7d": 60.1,
+    "sleeping_hr_28d": 62.3,
+    "stress_index_last": 8.48,
+    "stress_index_28d": 7.79,
+    "readiness": 88,
+    "steps_7d": 5332,
+    "steps_28d": 7430,
+    "ctl_last8": [
+     7.27,
+     7.1,
+     6.93,
+     6.77,
+     6.61,
+     6.57,
+     6.42,
+     6.43
+    ],
+    "ctl_42d_peak": 8.6,
+    "form": 2.56,
+    "min_ge_120_last7d": 16.5,
+    "min_ge_130_last7d": 7.8,
+    "active_days_in_row": 3,
+    "new_activity_since_last_run": false
+   },
+   "finding": "Evening facet: verdict and tomorrow. Item 1 subtopic 趋势 (last two: 强度, 饮食): fitness stopped falling, first uptick after two weeks of decline. Sleeping HR 7-day mean below 28-day. Tomorrow (home day) he plans held squats with the toddler: start with five. Food trend: cheese and processed meat several meals in two days, so less cheese tomorrow; praise waiting before adding more pizza. Page B: fast HR drop after the stair sprints, moisturiser not logged, relax shoulders. No movement nag: workout logged, home day.",
+   "line1_subtopic": "趋势"
+  },
+  "weather": {
+   "min_tonight": 12.8,
+   "max_tomorrow": 19.5,
+   "uv_tomorrow": 9.3,
+   "gusts_tomorrow": 38.5,
+   "rain_prob": 0,
+   "bom": "Heatwave Warning unchanged (shown 15:23)",
+   "fire_danger_central": "no total fire ban",
+   "item": "18:23 tonight's min plus dressing the baby"
+  },
+  "calendar": "no events in the next 16 hours",
+  "citations": "no new scholar alert emails",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news December 2026 announcement",
+    "top_results": [
+     "Wolcen II 2027 roadmap (2026-12-07)",
+     "Calame launches February 2027 (2026-11)",
+     "RPGamer Round-Up Dec 6-13 (2026)"
+    ],
+    "used": null,
+    "rejected_because": "nothing new within 7 days for a game he would like; Wolcen action RPG; Calame console tactics"
+   },
+   {
+    "area": 5,
+    "query": "Owlcat OR Larian OR inXile OR Obsidian OR Disco Elysium RPG news this week December 2026",
+    "top_results": [
+     "PC Gamer December 2026 news archive",
+     "Owlcat 10 years interview (older)",
+     "Larian Divinity reactive world (older)"
+    ],
+    "used": null,
+    "rejected_because": "no dated item within 7 days"
+   },
+   {
+    "area": 5,
+    "query": "site check 游民星空: site:gamersky.com CRPG 2026年12月",
+    "top_results": [
+     "游民星空 2026回合制RPG盘点 (2026-07)",
+     "17173 CRPG tag"
+    ],
+    "used": null,
+    "rejected_because": "guides only, nothing new"
+   },
+   {
+    "area": 2,
+    "query": "RBA Fed oil price stock market news December 19 2026",
+    "top_results": [
+     "RBA holds at 4.85% (8 Dec 2026)",
+     "Westpac IQ: RBA decision 8 Dec 2026"
+    ],
+    "used": null,
+    "rejected_because": "no rate change, war escalation, oil shock or crash this week"
+   },
+   {
+    "area": 27,
+    "query": "我们想象中的光 戛纳 评审团大奖 帕亚尔·卡帕迪亚 豆瓣",
+    "top_results": [
+     "zhwiki mirror: 想象之光 (mainland title; 2024 Cannes Grand Prix)",
+     "BFI review",
+     "Cannes page"
+    ],
+    "used": "想象之光",
+    "rejected_because": null
+   },
+   {
+    "area": 27,
+    "query": "2025 安纳西动画节 获奖 长片 中文片名 水晶奖",
+    "top_results": [
+     "AWN: Arco wins Annecy 2025",
+     "光明网: 中国动画闪耀阿讷西 (2025-06-20)"
+    ],
+    "used": null,
+    "rejected_because": "no mainland Chinese title for Arco or Little Amélie confirmed"
+   },
+   {
+    "area": 27,
+    "query": "2025年 新出版 现代诗集 豆瓣 年度诗集",
+    "top_results": [
+     "扬子晚报: 豆瓣2025年度读书榜 (2025-12-18)",
+     "豆瓣 2024年诗歌类图书存目"
+    ],
+    "used": null,
+    "rejected_because": "九诗心, 手持一束光 already shown; 我们所有人 does not fit six characters with a tag"
+   }
+  ],
+  "recommend_note": "由岛至岛 (2024 Golden Horse best documentary), 灰羽联盟 (deep-cut anime by the creator behind Lain, a roster source; kin pick) and 悲伤的鸟 (Ravel, Miroirs no. 2) taken from established knowledge after the three searches",
+  "thoughts": {
+   "fresh": "洗完澡娃最香 (evening bath time)",
+   "library": "热水冲过肩膀上 compressed to 热水冲过肩头",
+   "live_source_tried": "none this run (library and fresh sufficed)"
+  },
+  "corner": {
+   "idiom": "晚食当肉",
+   "explanation": "不热衷于名利",
+   "pet": "艾姬多娜",
+   "pet_line": "今夜梦借我读"
+  },
+  "scores": [
+   {
+    "item": "体能止跌回稳",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "今夜仅十三度",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "娃穿厚款睡袋",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "抱桂先蹲五个",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "明天少吃芝士",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "睡时心率更低",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "戛纳想象之光",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "东京谷中散步",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "牛油果树打盹",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "去海边看日出",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "洗完澡娃最香",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "动画灰羽联盟",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "烤盘还留余温",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "在家手做豆腐",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "窗玻璃凉下来",
+    "score": 4,
+    "replaced": true
+   },
+   {
+    "item": "不热衷于名利",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "冲刺后回得快",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "先等饱感再加",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "睡前抹点面霜",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "躺下先松肩膀",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "金马由岛至岛",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "塞舌尔看巨龟",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "拉链合上夜色",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "和桂搭枕头堡",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "笑声在走廊跑",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "地下爵士酒吧",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "热水冲过肩头",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "钢琴悲伤的鸟",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "第一颗星迟到",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "连续七天冥想",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "和桂数晚霞色",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "今夜梦借我读",
+    "score": 5,
+    "replaced": false
+   }
+  ],
+  "checks": {
+   "grid_8_lines": true,
+   "line_12_cjk": true,
+   "t2s_unchanged": true,
+   "corner_BBAAAB": true,
+   "idiom_in_lib": true,
+   "idiom_new_30d": true,
+   "idiom_expl_pos": true,
+   "pet_line_pos": true,
+   "pet_in_table": true,
+   "pet_not_in_round": true,
+   "pet_line_new": true,
+   "A_one_thought": true,
+   "A_three_poems": true,
+   "A_three_explore": true,
+   "A_two_rec": true,
+   "A_try_ok": true,
+   "B_one_thought": true,
+   "B_three_poems": true,
+   "B_three_explore": true,
+   "B_two_rec": true,
+   "B_try_ok": true,
+   "all_items_6": true,
+   "no_fillers_pointers": true,
+   "no_dup_within_run": true,
+   "poems_not_samples": true,
+   "poems_new_30d": true,
+   "explore_new_4d": true,
+   "rec_new_30d": true,
+   "rec_not_in_interests": true,
+   "rec_no_verb_lead": true,
+   "no_24h_dup": true,
+   "try_new_14d": true,
+   "item1_subtopic_differs": true,
+   "required_searches": true,
+   "privacy_scan": true
+  }
+ },
+ {
   "time": "2026-12-19T06:23:00Z",
   "day_type": "Saturday home day",
   "health": {

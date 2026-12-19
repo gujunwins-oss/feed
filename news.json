@@ -1,264 +1,264 @@
 {
- "updated": "2026-12-19T06:23:00Z",
+ "updated": "2026-12-19T07:23:00Z",
  "day_type": "Saturday home day",
  "health_status": "ok",
  "items": [
   {
-   "title": "爬梯冲刺够狠",
+   "title": "体能止跌回稳",
    "area": 19,
-   "category": "强度",
-   "source": "",
+   "category": "趋势",
+   "source": "intervals.icu",
    "url": "",
-   "why": "傍晚海滩木梯冲刺约六分钟，几乎全程心率一百四以上，是几周来最高强度"
+   "why": "体能指标连跌两周后今天首次回升"
   },
   {
-   "title": "冲完梯揉小腿",
-   "area": 19,
-   "category": "恢复",
+   "title": "今夜仅十三度",
+   "area": 22,
+   "category": "晚报",
    "source": "",
    "url": "",
-   "why": "冲坡上台阶主要累小腿，揉开明天少酸"
+   "why": "今夜最低约十三度"
   },
   {
-   "title": "晚饭加份糙米",
+   "title": "娃穿厚款睡袋",
+   "area": 22,
+   "category": "晚报",
+   "source": "",
+   "url": "",
+   "why": "夜里转凉，小的手容易凉"
+  },
+  {
+   "title": "抱桂先蹲五个",
+   "area": 19,
+   "category": "活动",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "明天想抱老大深蹲，她会乱动，先少量试"
+  },
+  {
+   "title": "明天少吃芝士",
    "area": 21,
    "category": "饮食",
    "source": "",
    "url": "",
-   "why": "今天早饭没有碳水，冲刺后需要补充"
+   "why": "这两天芝士和加工肉偏多"
   },
   {
-   "title": "腿酸就隔天练",
+   "title": "睡时心率更低",
    "area": 19,
-   "category": "强度",
-   "source": "",
+   "category": "恢复",
+   "source": "intervals.icu",
    "url": "",
-   "why": "腿酸时隔一天再练力量，别连着硬上"
+   "why": "睡眠平均心率七天均值约六十，低于四周均值约六十二"
   },
   {
-   "title": "台阶数着心跳",
-   "area": 30,
-   "category": "诗",
-   "source": "今日",
-   "url": "",
-   "why": "今日"
-  },
-  {
-   "title": "续作物怪火鼠",
+   "title": "戛纳想象之光",
    "area": 27,
-   "category": "推荐",
+   "category": "film",
    "source": "",
    "url": "",
-   "why": "剧场版物怪第二章（2025），志怪动画续作"
+   "why": "2024戛纳评审团大奖"
   },
   {
-   "title": "试做蒜泥茄子",
-   "area": 26,
-   "category": "尝试",
-   "source": "",
-   "url": "",
-   "why": "蒸茄子加蒜泥和醋，少油"
-  },
-  {
-   "title": "马泰拉石头城",
+   "title": "东京谷中散步",
    "area": 28,
    "category": "远",
-   "source": "",
-   "url": "",
-   "why": "新体验库"
-  },
-  {
-   "title": "急件从来不急",
-   "area": 20,
-   "category": "想法",
    "source": "库",
    "url": "",
    "why": "库"
   },
   {
-   "title": "鸟把黄昏叼走",
+   "title": "牛油果树打盹",
    "area": 30,
-   "category": "诗",
-   "source": "今日",
+   "category": "",
+   "source": "",
    "url": "",
    "why": "今日"
   },
   {
-   "title": "摇篮山住木屋",
+   "title": "去海边看日出",
    "area": 28,
    "category": "近",
-   "source": "",
+   "source": "库",
    "url": "",
-   "why": "新体验库"
+   "why": "库"
   },
   {
-   "title": "钢琴水之嬉戏",
-   "area": 27,
-   "category": "推荐",
+   "title": "洗完澡娃最香",
+   "area": 20,
+   "category": "",
    "source": "",
-   "url": "",
-   "why": "法国印象派钢琴独奏曲"
-  },
-  {
-   "title": "拍木梯延伸线",
-   "area": 26,
-   "category": "尝试",
-   "source": "",
-   "url": "",
-   "why": "海滩木梯的引导线和对称构图"
-  },
-  {
-   "title": "路灯一盏盏醒",
-   "area": 30,
-   "category": "诗",
-   "source": "今日",
    "url": "",
    "why": "今日"
   },
   {
-   "title": "学一点水彩画",
+   "title": "动画灰羽联盟",
+   "area": 27,
+   "category": "anime",
+   "source": "",
+   "url": "",
+   "why": "安倍吉俊原案的静谧动画，同《玲音》创作者"
+  },
+  {
+   "title": "烤盘还留余温",
+   "area": 30,
+   "category": "",
+   "source": "",
+   "url": "",
+   "why": "今日"
+  },
+  {
+   "title": "在家手做豆腐",
    "area": 28,
    "category": "家",
-   "source": "",
+   "source": "库",
    "url": "",
-   "why": "新体验库"
+   "why": "库"
   },
   {
-   "title": "情人黄昏相约",
-   "area": 25,
-   "category": "成语释义",
-   "source": "",
-   "url": "",
-   "why": "人约黄昏"
-  },
-  {
-   "title": "今晚深睡有戏",
-   "area": 19,
-   "category": "睡眠",
-   "source": "",
-   "url": "",
-   "why": "这周深睡偏少，今天练得狠，今晚有望睡深"
-  },
-  {
-   "title": "冲梯每周两次",
-   "area": 19,
-   "category": "强度",
-   "source": "",
-   "url": "",
-   "why": "高强度冲刺一周两次就够，其余天散步"
-  },
-  {
-   "title": "甜食明天歇歇",
-   "area": 21,
-   "category": "饮食",
-   "source": "",
-   "url": "",
-   "why": "两天各吃了一次雪糕"
-  },
-  {
-   "title": "晚饭六点前吃",
-   "area": 21,
-   "category": "饮食",
-   "source": "",
-   "url": "",
-   "why": "早吃晚饭，九点入睡更容易"
-  },
-  {
-   "title": "沙粒跟我回家",
+   "title": "窗玻璃凉下来",
    "area": 30,
-   "category": "诗",
-   "source": "今日",
+   "category": "",
+   "source": "",
    "url": "",
    "why": "今日"
   },
   {
-   "title": "日剧致光之君",
+   "title": "不热衷于名利",
+   "area": 25,
+   "category": "释义",
+   "source": "",
+   "url": "",
+   "why": "晚食当肉释义"
+  },
+  {
+   "title": "冲刺后回得快",
+   "area": 19,
+   "category": "恢复",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "冲刺停下后心率约九十秒回落近三十"
+  },
+  {
+   "title": "先等饱感再加",
+   "area": 21,
+   "category": "饮食",
+   "source": "",
+   "url": "",
+   "why": "晚饭吃完先等一会再决定加不加，做得对"
+  },
+  {
+   "title": "睡前抹点面霜",
+   "area": 21,
+   "category": "照顾",
+   "source": "",
+   "url": "",
+   "why": "夜间保湿未见记录"
+  },
+  {
+   "title": "躺下先松肩膀",
+   "area": 19,
+   "category": "压力",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "晚间放松"
+  },
+  {
+   "title": "金马由岛至岛",
    "area": 27,
-   "category": "推荐",
+   "category": "doc",
    "source": "",
    "url": "",
-   "why": "二零二四年日本大河剧"
+   "why": "2024金马奖最佳纪录片"
   },
   {
-   "title": "和桂玩捉迷藏",
-   "area": 26,
-   "category": "尝试",
-   "source": "",
-   "url": "",
-   "why": "在家陪娃"
-  },
-  {
-   "title": "金泽东茶屋街",
+   "title": "塞舌尔看巨龟",
    "area": 28,
    "category": "远",
+   "source": "库",
+   "url": "",
+   "why": "库"
+  },
+  {
+   "title": "拉链合上夜色",
+   "area": 30,
+   "category": "",
    "source": "",
    "url": "",
-   "why": "新体验库"
+   "why": "今日"
   },
   {
-   "title": "海风替你擦汗",
-   "area": 20,
-   "category": "想法",
-   "source": "今日",
+   "title": "和桂搭枕头堡",
+   "area": 26,
+   "category": "",
+   "source": "",
    "url": "",
    "why": "今日"
   },
   {
-   "title": "蒜香爬上窗台",
+   "title": "笑声在走廊跑",
    "area": 30,
-   "category": "诗",
-   "source": "今日",
+   "category": "",
+   "source": "",
    "url": "",
    "why": "今日"
   },
   {
-   "title": "伊丘卡蒸汽船",
+   "title": "地下爵士酒吧",
    "area": 28,
    "category": "近",
-   "source": "",
+   "source": "库",
    "url": "",
-   "why": "新体验库"
+   "why": "库"
   },
   {
-   "title": "治愈蜗牛食堂",
+   "title": "热水冲过肩头",
+   "area": 20,
+   "category": "",
+   "source": "库",
+   "url": "",
+   "why": "库"
+  },
+  {
+   "title": "钢琴悲伤的鸟",
    "area": 27,
-   "category": "推荐",
+   "category": "music",
    "source": "",
    "url": "",
-   "why": "日本治愈系小说，一家只接待一桌客人的小食堂"
+   "why": "拉威尔《镜子》第二首"
   },
   {
-   "title": "聆听竖琴小品",
-   "area": 26,
-   "category": "尝试",
-   "source": "",
-   "url": "",
-   "why": "睡前放松"
-  },
-  {
-   "title": "小鞋并排睡觉",
+   "title": "第一颗星迟到",
    "area": 30,
-   "category": "诗",
-   "source": "今日",
+   "category": "",
+   "source": "",
    "url": "",
    "why": "今日"
   },
   {
-   "title": "连拍一周天空",
+   "title": "连续七天冥想",
    "area": 28,
    "category": "家",
-   "source": "",
+   "source": "库",
    "url": "",
-   "why": "新体验库"
+   "why": "库"
   },
   {
-   "title": "爬不动就埋了",
-   "area": 31,
-   "category": "宠物",
+   "title": "和桂数晚霞色",
+   "area": 26,
+   "category": "",
    "source": "",
    "url": "",
-   "why": "冯宝宝宝"
+   "why": "今日"
+  },
+  {
+   "title": "今夜梦借我读",
+   "area": 31,
+   "category": "艾姬多娜",
+   "source": "",
+   "url": "",
+   "why": "强欲魔女什么都想知道"
   }
  ],
- "text": "爬梯冲刺够狠冲完梯揉小腿\n晚饭加份糙米腿酸就隔天练\n台阶数着心跳续作物怪火鼠\n试做蒜泥茄子马泰拉石头城\n今晚深睡有戏冲梯每周两次\n甜食明天歇歇晚饭六点前吃\n沙粒跟我回家日剧致光之君\n和桂玩捉迷藏金泽东茶屋街\n急件从来不急鸟把黄昏叼走\n摇篮山住木屋钢琴水之嬉戏\n拍木梯延伸线路灯一盏盏醒\n学一点水彩画情人黄昏相约\n海风替你擦汗蒜香爬上窗台\n伊丘卡蒸汽船治愈蜗牛食堂\n聆听竖琴小品小鞋并排睡觉\n连拍一周天空爬不动就埋了"
+ "text": "体能止跌回稳今夜仅十三度\n娃穿厚款睡袋抱桂先蹲五个\n明天少吃芝士睡时心率更低\n戛纳想象之光东京谷中散步\n冲刺后回得快先等饱感再加\n睡前抹点面霜躺下先松肩膀\n金马由岛至岛塞舌尔看巨龟\n拉链合上夜色和桂搭枕头堡\n牛油果树打盹去海边看日出\n洗完澡娃最香动画灰羽联盟\n烤盘还留余温在家手做豆腐\n窗玻璃凉下来不热衷于名利\n笑声在走廊跑地下爵士酒吧\n热水冲过肩头钢琴悲伤的鸟\n第一颗星迟到连续七天冥想\n和桂数晚霞色今夜梦借我读"
 }
