@@ -1,5 +1,355 @@
 [
  {
+  "time": "2026-12-19T06:23:00Z",
+  "day_type": "Saturday home day",
+  "health": {
+   "facets": {
+    "sleep_last_h": 8.54,
+    "sleep_28d_mean_h": 7.29,
+    "deep_last_min": 23,
+    "deep_7d_min": 27,
+    "deep_28d_min": 42,
+    "hrv_last": 25,
+    "hrv_28d": 25.5,
+    "resting_hr_yesterday": 60,
+    "resting_hr_28d": 65.3,
+    "sleeping_hr_7d": 60.1,
+    "sleeping_hr_28d": 62.4,
+    "stress_index_last": 8.48,
+    "stress_index_28d": 7.77,
+    "readiness": 88,
+    "readiness_28d": 76.5,
+    "steps_7d": 5332,
+    "steps_28d": 7752,
+    "ctl": 6.43,
+    "ctl_42d_peak": 8.6,
+    "ramp": -0.84,
+    "new_session": "beach stair intervals 16:38, about 6 min, avg HR 154, max 164, 6.0 min at or above 120, 5.7 min at or above 140",
+    "workout_logged_today": true
+   },
+   "finding": "New data since last run: beach-stair sprint session, the hardest effort in weeks. Item 1 subtopic 强度 (last two: 饮食, 预警). Moves: rub calves, whole-grain carbs at dinner (no carbs at breakfast), sore legs mean rest a day before more strength. Page B: hard day may help this week's low deep sleep, keep sprints to twice a week, sweets two days running so skip tomorrow, eat dinner before six. No further movement prompts: workout logged, home day.",
+   "line1_subtopic": "强度"
+  },
+  "weather": {
+   "max": 18.6,
+   "min_tonight": 13.1,
+   "gusts_max": 51.5,
+   "rain_prob": 0,
+   "uv_now": 6.05,
+   "bom": "Heatwave Warning (issued 14:33, unchanged, shown 15:23)",
+   "fire_danger_central": "no total fire ban",
+   "thunderstorm_asthma": "not fetched: no thunderstorm in forecast",
+   "item": "none due"
+  },
+  "calendar": "no events in the next 6 hours",
+  "citations": "no new scholar alert emails",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news December 19 2026",
+    "top_results": [
+     "Wolcen II 2027 roadmap (2026-12-07)",
+     "Swordhaven: Iron Conspiracy roadmap (older)",
+     "Owlcat Isometric Sale 2026 (Aug 2026)"
+    ],
+    "used": null,
+    "rejected_because": "nothing new within 7 days for a game he would like"
+   },
+   {
+    "area": 5,
+    "query": "Pathfinder OR Rogue Trader OR Baldur's Gate OR Underrail OR Pillars of Eternity mod patch update this week December 2026",
+    "top_results": [
+     "Pillars of Eternity patch (2026, older)",
+     "BG3 2026 hotfixes (Feb 2026)",
+     "PC Gamer December 2026 updates roundup"
+    ],
+    "used": null,
+    "rejected_because": "older than 7 days or already covered"
+   },
+   {
+    "area": 5,
+    "query": "site check Rock Paper Shotgun: site:rockpapershotgun.com RPG December 2026",
+    "top_results": [
+     "RPS Steam feed index",
+     "RPGamer Round-Up Dec 6-13 (2026)"
+    ],
+    "used": null,
+    "rejected_because": "no dated item within 7 days"
+   },
+   {
+    "area": 2,
+    "query": "RBA Fed rate oil price markets news December 19 2026",
+    "top_results": [
+     "RBA holds at 4.85% (8 Dec 2026)",
+     "AMP: RBA hold, cuts from Aug 2027"
+    ],
+    "used": null,
+    "rejected_because": "no rate change, war escalation, oil shock or crash this week"
+   },
+   {
+    "area": 27,
+    "query": "东京都同情塔 九段理江 中文版 出版 芥川奖",
+    "top_results": [
+     "新潮社 東京都同情塔",
+     "诚品 中文版"
+    ],
+    "used": null,
+    "rejected_because": "already shown 2026-12-18"
+   },
+   {
+    "area": 27,
+    "query": "2025 金马奖 获奖名单 最佳剧情片 最佳动画长片 最佳纪录片",
+    "top_results": [
+     "星岛: 金马奖2025完整得奖名单",
+     "HK01: 金马奖2026《善男信女》夺剧情片"
+    ],
+    "used": null,
+    "rejected_because": "大濛, 世外, 善男信女 all shown within 30 days"
+   },
+   {
+    "area": 27,
+    "query": "隔壁房间 阿莫多瓦 威尼斯 金狮奖 豆瓣",
+    "top_results": [
+     "Criterion: Almodóvar wins the Golden Lion",
+     "Biennale 2024: The Room Next Door"
+    ],
+    "used": null,
+    "rejected_because": "shown 2026-12-18; picks taken instead from known titles: 剧场版物怪第二章火鼠 (2025), 水之嬉戏, 致光之君 (2024), 蜗牛食堂"
+   }
+  ],
+  "thoughts": {
+   "fresh": "海风替你擦汗 (sea wind after the stair sprints)",
+   "library": "急件从来不急",
+   "live_source_tried": "none this run (library and fresh sufficed)"
+  },
+  "corner": {
+   "idiom": "人约黄昏",
+   "explanation": "情人黄昏相约",
+   "pet": "冯宝宝宝",
+   "pet_line": "爬不动就埋了"
+  },
+  "scores": [
+   {
+    "item": "爬梯冲刺够狠",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "冲完梯揉小腿",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "晚饭加份糙米",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "腿酸就隔天练",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "台阶数着心跳",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "续作物怪火鼠",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "试做蒜泥茄子",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "马泰拉石头城",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "急件从来不急",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "鸟把黄昏叼走",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "摇篮山住木屋",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "钢琴水之嬉戏",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "拍木梯延伸线",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "路灯一盏盏醒",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "学一点水彩画",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "情人黄昏相约",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "今晚深睡有戏",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "冲梯每周两次",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "甜食明天歇歇",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "晚饭六点前吃",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "沙粒跟我回家",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "日剧致光之君",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "和桂玩捉迷藏",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "金泽东茶屋街",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "海风替你擦汗",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "蒜香爬上窗台",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "伊丘卡蒸汽船",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "治愈蜗牛食堂",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "聆听竖琴小品",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "小鞋并排睡觉",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "连拍一周天空",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "爬不动就埋了",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "明天深蹲减半",
+    "score": 2,
+    "replaced": "near-duplicate of 明天抱娃深蹲 shown in 24h; now 腿酸就隔天练"
+   },
+   {
+    "item": "汗湿衣服快换",
+    "score": 3,
+    "replaced": "likely stale by page time"
+   },
+   {
+    "item": "热浪还在路上",
+    "score": 3,
+    "replaced": "read as a weather restatement; now 路灯一盏盏醒"
+   }
+  ],
+  "checks": {
+   "grid_8_lines": true,
+   "line_12_cjk": true,
+   "t2s_unchanged": true,
+   "corner_BBAAAB": true,
+   "idiom_in_lib": true,
+   "idiom_new_30d": true,
+   "idiom_expl_pos": true,
+   "pet_line_pos": true,
+   "pet_in_table": true,
+   "pet_not_in_round": true,
+   "pet_line_new": true,
+   "A_one_thought": true,
+   "A_three_poems": true,
+   "A_three_explore": true,
+   "A_two_try": true,
+   "A_two_rec": true,
+   "B_one_thought": true,
+   "B_three_poems": true,
+   "B_three_explore": true,
+   "B_two_try": true,
+   "B_two_rec": true,
+   "grid_matches_items": true,
+   "no_fillers_pointers": true,
+   "no_dup_within_run": true,
+   "poems_not_samples": true,
+   "no_24h_dup": true,
+   "poems_new_30d": true,
+   "explore_new_4d": true,
+   "rec_new_30d": true,
+   "rec_not_in_interests": true,
+   "rec_no_verb_lead": true,
+   "item1_subtopic_differs": true,
+   "required_searches": true,
+   "privacy_scan": true,
+   "read_all_health_files": true,
+   "read_interests_roster_pettable_profile_libraries": true,
+   "health_computed_fresh": true,
+   "simplified_mainland": true,
+   "rec_half_new_per_page": true,
+   "no_reread_suggestions": true,
+   "nothing_private_in_public_files": true
+  }
+ },
+ {
   "time": "2026-12-19T05:23:00Z",
   "day_type": "Saturday home day",
   "health": {

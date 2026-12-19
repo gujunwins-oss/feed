@@ -1,264 +1,264 @@
 {
- "updated": "2026-12-19T05:23:00Z",
- "day_type": "周六 在家带娃日",
+ "updated": "2026-12-19T06:23:00Z",
+ "day_type": "Saturday home day",
  "health_status": "ok",
  "items": [
   {
-   "title": "晚饭清淡少油",
-   "area": 21,
-   "category": "饮食",
-   "source": "",
-   "url": "",
-   "why": "今天午饭有芝士，下午吃了雪糕"
-  },
-  {
-   "title": "睡前早放手机",
+   "title": "爬梯冲刺够狠",
    "area": 19,
-   "category": "睡眠",
+   "category": "强度",
    "source": "",
    "url": "",
-   "why": "近七天深睡约三十分钟，低于四周平均约四十二分钟"
+   "why": "傍晚海滩木梯冲刺约六分钟，几乎全程心率一百四以上，是几周来最高强度"
   },
   {
-   "title": "蒜蓉粉丝蒸虾",
-   "area": 29,
-   "category": "晚饭",
-   "source": "",
-   "url": "",
-   "why": "菜谱库"
-  },
-  {
-   "title": "八点半调暗灯",
-   "area": 19,
-   "category": "睡眠",
-   "source": "",
-   "url": "",
-   "why": "深睡偏少，提早调暗灯光帮助入睡"
-  },
-  {
-   "title": "韩影无可奈何",
-   "area": 27,
-   "category": "a",
-   "source": "",
-   "url": "",
-   "why": "二〇二五年威尼斯主竞赛韩国片"
-  },
-  {
-   "title": "姜茶冒着小云",
-   "area": 30,
-   "category": "",
-   "source": "",
-   "url": "",
-   "why": "今日"
-  },
-  {
-   "title": "走熊野古道吧",
-   "area": 28,
-   "category": "远",
-   "source": "",
-   "url": "",
-   "why": "体验库"
-  },
-  {
-   "title": "静息心率回落",
+   "title": "冲完梯揉小腿",
    "area": 19,
    "category": "恢复",
    "source": "",
    "url": "",
-   "why": "昨天静息心率六十，四周平均约六十五"
+   "why": "冲坡上台阶主要累小腿，揉开明天少酸"
   },
   {
-   "title": "日落带娃看海",
-   "area": 26,
-   "category": "",
-   "source": "",
-   "url": "",
-   "why": "晴天傍晚"
-  },
-  {
-   "title": "夕光爬上砖墙",
-   "area": 30,
-   "category": "",
-   "source": "",
-   "url": "",
-   "why": "今日"
-  },
-  {
-   "title": "拍城市蓝调吧",
-   "area": 28,
-   "category": "近",
-   "source": "",
-   "url": "",
-   "why": "体验库"
-  },
-  {
-   "title": "动画夏日口袋",
-   "area": 27,
-   "category": "e",
-   "source": "",
-   "url": "",
-   "why": "二〇二五年日本动画"
-  },
-  {
-   "title": "冷气不如海风",
-   "area": 20,
-   "category": "",
-   "source": "",
-   "url": "",
-   "why": "库"
-  },
-  {
-   "title": "印一本家相册",
-   "area": 28,
-   "category": "家",
-   "source": "",
-   "url": "",
-   "why": "体验库"
-  },
-  {
-   "title": "海在远处打鼾",
-   "area": 30,
-   "category": "",
-   "source": "",
-   "url": "",
-   "why": "今日"
-  },
-  {
-   "title": "捂着嘴偷偷笑",
-   "area": 25,
-   "category": "成语释义",
-   "source": "",
-   "url": "",
-   "why": "掩口胡卢"
-  },
-  {
-   "title": "看远处歇歇眼",
+   "title": "晚饭加份糙米",
    "area": 21,
-   "category": "照顾",
+   "category": "饮食",
    "source": "",
    "url": "",
-   "why": "久看屏幕后歇眼"
+   "why": "今天早饭没有碳水，冲刺后需要补充"
   },
   {
-   "title": "慢呼吸做十次",
+   "title": "腿酸就隔天练",
    "area": 19,
-   "category": "压力",
+   "category": "强度",
    "source": "",
    "url": "",
-   "why": "今天压力指数略高于平均"
+   "why": "腿酸时隔一天再练力量，别连着硬上"
   },
   {
-   "title": "傍晚多喝点水",
-   "area": 21,
-   "category": "照顾",
-   "source": "",
-   "url": "",
-   "why": "今天口渴"
-  },
-  {
-   "title": "睡前用下牙线",
-   "area": 21,
-   "category": "照顾",
-   "source": "",
-   "url": "",
-   "why": "牙线到期"
-  },
-  {
-   "title": "日剧海的开始",
-   "area": 27,
-   "category": "b",
-   "source": "",
-   "url": "",
-   "why": "二〇二四年日剧"
-  },
-  {
-   "title": "背上站着春天",
+   "title": "台阶数着心跳",
    "area": 30,
-   "category": "",
-   "source": "",
+   "category": "诗",
+   "source": "今日",
    "url": "",
    "why": "今日"
   },
   {
-   "title": "走台北大稻埕",
+   "title": "续作物怪火鼠",
+   "area": 27,
+   "category": "推荐",
+   "source": "",
+   "url": "",
+   "why": "剧场版物怪第二章（2025），志怪动画续作"
+  },
+  {
+   "title": "试做蒜泥茄子",
+   "area": 26,
+   "category": "尝试",
+   "source": "",
+   "url": "",
+   "why": "蒸茄子加蒜泥和醋，少油"
+  },
+  {
+   "title": "马泰拉石头城",
    "area": 28,
    "category": "远",
    "source": "",
    "url": "",
-   "why": "体验库"
+   "why": "新体验库"
   },
   {
-   "title": "傍晚赤脚踩草",
-   "area": 26,
-   "category": "",
-   "source": "",
+   "title": "急件从来不急",
+   "area": 20,
+   "category": "想法",
+   "source": "库",
    "url": "",
-   "why": "在家日傍晚"
+   "why": "库"
   },
   {
-   "title": "雪糕记错了年",
+   "title": "鸟把黄昏叼走",
    "area": 30,
-   "category": "",
-   "source": "",
+   "category": "诗",
+   "source": "今日",
    "url": "",
    "why": "今日"
   },
   {
-   "title": "坐缆车看海湾",
+   "title": "摇篮山住木屋",
    "area": 28,
    "category": "近",
    "source": "",
    "url": "",
-   "why": "体验库"
+   "why": "新体验库"
   },
   {
-   "title": "初次尝到寂寞",
+   "title": "钢琴水之嬉戏",
    "area": 27,
-   "category": "a",
+   "category": "推荐",
    "source": "",
    "url": "",
-   "why": "二〇二六年釜山电影节竞赛片，周迅获最佳女演员"
+   "why": "法国印象派钢琴独奏曲"
   },
   {
-   "title": "和桂桂吹泡泡",
+   "title": "拍木梯延伸线",
    "area": 26,
-   "category": "",
+   "category": "尝试",
    "source": "",
    "url": "",
-   "why": "在家日陪娃"
+   "why": "海滩木梯的引导线和对称构图"
   },
   {
-   "title": "敢倒是因有你",
-   "area": 20,
-   "category": "",
-   "source": "",
+   "title": "路灯一盏盏醒",
+   "area": 30,
+   "category": "诗",
+   "source": "今日",
    "url": "",
    "why": "今日"
   },
   {
-   "title": "做全家手印模",
+   "title": "学一点水彩画",
    "area": 28,
    "category": "家",
    "source": "",
    "url": "",
-   "why": "体验库"
+   "why": "新体验库"
   },
   {
-   "title": "风累了趴下来",
-   "area": 30,
-   "category": "",
+   "title": "情人黄昏相约",
+   "area": 25,
+   "category": "成语释义",
    "source": "",
+   "url": "",
+   "why": "人约黄昏"
+  },
+  {
+   "title": "今晚深睡有戏",
+   "area": 19,
+   "category": "睡眠",
+   "source": "",
+   "url": "",
+   "why": "这周深睡偏少，今天练得狠，今晚有望睡深"
+  },
+  {
+   "title": "冲梯每周两次",
+   "area": 19,
+   "category": "强度",
+   "source": "",
+   "url": "",
+   "why": "高强度冲刺一周两次就够，其余天散步"
+  },
+  {
+   "title": "甜食明天歇歇",
+   "area": 21,
+   "category": "饮食",
+   "source": "",
+   "url": "",
+   "why": "两天各吃了一次雪糕"
+  },
+  {
+   "title": "晚饭六点前吃",
+   "area": 21,
+   "category": "饮食",
+   "source": "",
+   "url": "",
+   "why": "早吃晚饭，九点入睡更容易"
+  },
+  {
+   "title": "沙粒跟我回家",
+   "area": 30,
+   "category": "诗",
+   "source": "今日",
    "url": "",
    "why": "今日"
   },
   {
-   "title": "娃算啥我扛山",
-   "area": 31,
-   "category": "嘴辣小妖",
+   "title": "日剧致光之君",
+   "area": 27,
+   "category": "推荐",
    "source": "",
    "url": "",
-   "why": "宠物"
+   "why": "二零二四年日本大河剧"
+  },
+  {
+   "title": "和桂玩捉迷藏",
+   "area": 26,
+   "category": "尝试",
+   "source": "",
+   "url": "",
+   "why": "在家陪娃"
+  },
+  {
+   "title": "金泽东茶屋街",
+   "area": 28,
+   "category": "远",
+   "source": "",
+   "url": "",
+   "why": "新体验库"
+  },
+  {
+   "title": "海风替你擦汗",
+   "area": 20,
+   "category": "想法",
+   "source": "今日",
+   "url": "",
+   "why": "今日"
+  },
+  {
+   "title": "蒜香爬上窗台",
+   "area": 30,
+   "category": "诗",
+   "source": "今日",
+   "url": "",
+   "why": "今日"
+  },
+  {
+   "title": "伊丘卡蒸汽船",
+   "area": 28,
+   "category": "近",
+   "source": "",
+   "url": "",
+   "why": "新体验库"
+  },
+  {
+   "title": "治愈蜗牛食堂",
+   "area": 27,
+   "category": "推荐",
+   "source": "",
+   "url": "",
+   "why": "日本治愈系小说，一家只接待一桌客人的小食堂"
+  },
+  {
+   "title": "聆听竖琴小品",
+   "area": 26,
+   "category": "尝试",
+   "source": "",
+   "url": "",
+   "why": "睡前放松"
+  },
+  {
+   "title": "小鞋并排睡觉",
+   "area": 30,
+   "category": "诗",
+   "source": "今日",
+   "url": "",
+   "why": "今日"
+  },
+  {
+   "title": "连拍一周天空",
+   "area": 28,
+   "category": "家",
+   "source": "",
+   "url": "",
+   "why": "新体验库"
+  },
+  {
+   "title": "爬不动就埋了",
+   "area": 31,
+   "category": "宠物",
+   "source": "",
+   "url": "",
+   "why": "冯宝宝宝"
   }
  ],
- "text": "晚饭清淡少油睡前早放手机\n蒜蓉粉丝蒸虾八点半调暗灯\n韩影无可奈何姜茶冒着小云\n走熊野古道吧静息心率回落\n看远处歇歇眼慢呼吸做十次\n傍晚多喝点水睡前用下牙线\n日剧海的开始背上站着春天\n走台北大稻埕傍晚赤脚踩草\n日落带娃看海夕光爬上砖墙\n拍城市蓝调吧动画夏日口袋\n冷气不如海风印一本家相册\n海在远处打鼾捂着嘴偷偷笑\n雪糕记错了年坐缆车看海湾\n初次尝到寂寞和桂桂吹泡泡\n敢倒是因有你做全家手印模\n风累了趴下来娃算啥我扛山"
+ "text": "爬梯冲刺够狠冲完梯揉小腿\n晚饭加份糙米腿酸就隔天练\n台阶数着心跳续作物怪火鼠\n试做蒜泥茄子马泰拉石头城\n今晚深睡有戏冲梯每周两次\n甜食明天歇歇晚饭六点前吃\n沙粒跟我回家日剧致光之君\n和桂玩捉迷藏金泽东茶屋街\n急件从来不急鸟把黄昏叼走\n摇篮山住木屋钢琴水之嬉戏\n拍木梯延伸线路灯一盏盏醒\n学一点水彩画情人黄昏相约\n海风替你擦汗蒜香爬上窗台\n伊丘卡蒸汽船治愈蜗牛食堂\n聆听竖琴小品小鞋并排睡觉\n连拍一周天空爬不动就埋了"
 }
