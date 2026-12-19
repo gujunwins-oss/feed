@@ -1,264 +1,264 @@
 {
- "updated": "2026-12-19T21:23:00Z",
+ "updated": "2026-12-19T22:23:00Z",
  "day_type": "Sunday home day",
  "health_status": "ok",
  "items": [
   {
-   "title": "先把自己顾好",
+   "title": "一周觉没欠账",
    "area": 19,
-   "category": "照顾",
+   "category": "睡眠",
    "source": "intervals.icu / own logs",
    "url": "",
-   "why": "Night feed plus a 5 am start; home day ahead, so self-care first"
+   "why": "Last night was short (about 6 h) but the 7-day average is about 8 h, so no sleep debt"
   },
   {
-   "title": "今早吃得均衡",
+   "title": "体能底子还在",
    "area": 19,
-   "category": "饮食",
+   "category": "强度",
    "source": "intervals.icu / own logs",
    "url": "",
-   "why": "Breakfast today had wholegrain toast, nuts, fruit and yoghurt"
+   "why": "Six beach-stair sprints yesterday left only slight hamstring soreness"
   },
   {
-   "title": "水壶放在手边",
+   "title": "心脏比上月稳",
    "area": 19,
-   "category": "饮食",
+   "category": "恢复",
    "source": "intervals.icu / own logs",
    "url": "",
-   "why": "Yesterday the bottle went missing and he was thirsty all morning"
+   "why": "Resting HR 58 vs 28-day mean about 65"
   },
   {
-   "title": "维多利亚夜市",
-   "area": 28,
-   "category": "近",
-   "source": "experiences library",
+   "title": "欣赏金马大蒙",
+   "area": 27,
+   "category": "a",
+   "source": "WebSearch",
    "url": "",
-   "why": "new experience"
+   "why": "大濛 (Taiwan, 2025): Golden Horse 2025 best feature film"
   },
   {
-   "title": "风摇醒小橘子",
+   "title": "蜜蜂撞响纱窗",
    "area": 30,
    "category": "诗",
-   "source": "original",
+   "source": "Claude",
    "url": "",
-   "why": "original poem line"
+   "why": "今日"
   },
   {
-   "title": "盯娃时靠墙蹲",
+   "title": "抱林踮脚十次",
    "area": 19,
    "category": "活动",
    "source": "intervals.icu / own logs",
    "url": "",
-   "why": "Home day: a wrist-free move he can do while minding the toddler; fitness drifting down slowly (CTL 6.3, peak 8.6)"
+   "why": "Home day: a child-compatible, wrist-free move"
   },
   {
-   "title": "俄语片米诺陶",
-   "area": 27,
-   "category": "电影",
-   "source": "RECOMMEND",
-   "url": "",
-   "why": "2026 Cannes Grand Jury Prize (Minotaur)"
-  },
-  {
-   "title": "午饭别拖太晚",
-   "area": 19,
-   "category": "饮食",
-   "source": "intervals.icu / own logs",
-   "url": "",
-   "why": "Lunch often slips to 14:00 on home days; eat before the car nap"
-  },
-  {
-   "title": "海把浪叠整齐",
+   "title": "洗奶瓶听水声",
    "area": 30,
    "category": "诗",
-   "source": "original",
+   "source": "Claude",
    "url": "",
-   "why": "original poem line"
+   "why": "今日"
   },
   {
-   "title": "和桂画粉笔画",
+   "title": "柠檬水小口喝",
+   "area": 19,
+   "category": "饮品",
+   "source": "intervals.icu / own logs",
+   "url": "",
+   "why": "Healthy drink; thirst on days without the electrolyte drink"
+  },
+  {
+   "title": "和娃学折纸鹤",
+   "area": 28,
+   "category": "家",
+   "source": "library",
+   "url": "",
+   "why": "library"
+  },
+  {
+   "title": "拉拉大腿后侧",
+   "area": 19,
+   "category": "活动",
+   "source": "intervals.icu / own logs",
+   "url": "",
+   "why": "Slight hamstring soreness after yesterday's sprints"
+  },
+  {
+   "title": "海风里剥荔枝",
+   "area": 30,
+   "category": "诗",
+   "source": "Claude",
+   "url": "",
+   "why": "今日"
+  },
+  {
+   "title": "一颗糖甜半天",
+   "area": 20,
+   "category": "库",
+   "source": "library",
+   "url": "",
+   "why": "库"
+  },
+  {
+   "title": "正憋屈浪拍岸",
+   "area": 30,
+   "category": "诗",
+   "source": "Claude",
+   "url": "",
+   "why": "今日"
+  },
+  {
+   "title": "聆听古琴流水",
    "area": 26,
-   "category": "陪娃",
-   "source": "TRY",
+   "category": "音乐",
+   "source": "Claude",
    "url": "",
-   "why": "small pleasant thing for today"
+   "why": "music, non-health"
   },
   {
-   "title": "墨镜戴上护眼",
+   "title": "先补觉再家务",
    "area": 19,
    "category": "照顾",
    "source": "intervals.icu / own logs",
    "url": "",
-   "why": "UV reaches 11 around 13:00 today"
+   "why": "Very early start after the night feed; rest before chores"
   },
   {
-   "title": "早起白赚日出",
-   "area": 20,
-   "category": "今日",
-   "source": "今日",
-   "url": "",
-   "why": "shower thought"
-  },
-  {
-   "title": "蝉声煮沸正午",
-   "area": 30,
-   "category": "诗",
-   "source": "original",
-   "url": "",
-   "why": "original poem line"
-  },
-  {
-   "title": "呼气比吸气长",
-   "area": 19,
-   "category": "压力",
-   "source": "intervals.icu / own logs",
-   "url": "",
-   "why": "Early, short night; a calming breath pattern"
-  },
-  {
-   "title": "奶香停在袖口",
-   "area": 30,
-   "category": "诗",
-   "source": "original",
-   "url": "",
-   "why": "original poem line"
-  },
-  {
-   "title": "酒量不看身材",
+   "title": "所献并不珍贵",
    "area": 25,
    "category": "成语释义",
    "source": "chengyu.txt",
    "url": "",
-   "why": "酒有别肠: 酒量大小与身材高矮无关"
+   "why": "chengyu.txt gloss of 野人献曝"
   },
   {
-   "title": "累了就说出来",
+   "title": "累了就喊换班",
    "area": 19,
    "category": "压力",
    "source": "intervals.icu / own logs",
    "url": "",
-   "why": "Long run of early starts; ask for a break when tired"
+   "why": "Two broken nights; ask for a handover rather than push through"
   },
   {
-   "title": "睡醒问题变小",
+   "title": "住宅区的两人",
+   "area": 27,
+   "category": "b",
+   "source": "WebSearch",
+   "url": "",
+   "why": "NHK drama 2024 (団地のふたり): quiet, healing friendship of two middle-aged women"
+  },
+  {
+   "title": "蹦床上一只鞋",
+   "area": 30,
+   "category": "诗",
+   "source": "Claude",
+   "url": "",
+   "why": "今日"
+  },
+  {
+   "title": "午后别碰咖啡",
+   "area": 19,
+   "category": "睡眠",
+   "source": "intervals.icu / own logs",
+   "url": "",
+   "why": "Protect tonight's sleep before the night feed"
+  },
+  {
+   "title": "看远处二十秒",
+   "area": 19,
+   "category": "护眼",
+   "source": "intervals.icu / own logs",
+   "url": "",
+   "why": "Small eye-rest habit"
+  },
+  {
+   "title": "泡泡碰篱笆碎",
+   "area": 30,
+   "category": "诗",
+   "source": "Claude",
+   "url": "",
+   "why": "今日"
+  },
+  {
+   "title": "绿豆汤解暑气",
+   "area": 19,
+   "category": "饮品",
+   "source": "intervals.icu / own logs",
+   "url": "",
+   "why": "Hot days ahead this week"
+  },
+  {
+   "title": "和桂学青蛙跳",
+   "area": 26,
+   "category": "娃",
+   "source": "Claude",
+   "url": "",
+   "why": "home day game with the toddler"
+  },
+  {
+   "title": "肩上娃眼前海",
+   "area": 30,
+   "category": "诗",
+   "source": "Claude",
+   "url": "",
+   "why": "今日"
+  },
+  {
+   "title": "逛周日跳蚤市",
+   "area": 28,
+   "category": "近",
+   "source": "library",
+   "url": "",
+   "why": "library; it is Sunday"
+  },
+  {
+   "title": "剪剪手脚指甲",
+   "area": 19,
+   "category": "照顾",
+   "source": "intervals.icu / own logs",
+   "url": "",
+   "why": "Small self-care task"
+  },
+  {
+   "title": "脚踩湿沙微凉",
    "area": 20,
    "category": "库",
-   "source": "库",
+   "source": "library",
    "url": "",
-   "why": "shower thought"
+   "why": "库"
   },
   {
-   "title": "晨光数着玩具",
-   "area": 30,
-   "category": "诗",
-   "source": "original",
-   "url": "",
-   "why": "original poem line"
-  },
-  {
-   "title": "樱桃别再囤着",
-   "area": 19,
-   "category": "饮食",
-   "source": "intervals.icu / own logs",
-   "url": "",
-   "why": "Fruit as the afternoon snack instead of sweets"
-  },
-  {
-   "title": "钢琴曲无词歌",
-   "area": 27,
-   "category": "音乐",
-   "source": "RECOMMEND",
-   "url": "",
-   "why": "Mendelssohn, Songs without Words"
-  },
-  {
-   "title": "踮脚尖三十下",
+   "title": "傍晚带娃散步",
    "area": 19,
    "category": "活动",
    "source": "intervals.icu / own logs",
    "url": "",
-   "why": "Home-day move while minding a child"
+   "why": "Home day: movement he can do with the kids"
   },
   {
-   "title": "学认三种鸟叫",
-   "area": 28,
-   "category": "家",
-   "source": "experiences library",
-   "url": "",
-   "why": "new experience"
-  },
-  {
-   "title": "熟果敲响草地",
+   "title": "风铃响一下静",
    "area": 30,
    "category": "诗",
-   "source": "original",
+   "source": "Claude",
    "url": "",
-   "why": "original poem line"
+   "why": "今日"
   },
   {
-   "title": "晚上热敷肩颈",
+   "title": "肩背贴墙站立",
    "area": 19,
-   "category": "照顾",
+   "category": "姿势",
    "source": "intervals.icu / own logs",
    "url": "",
-   "why": "Carrying the toddler loads the back and neck"
+   "why": "Back sore from carrying the toddler"
   },
   {
-   "title": "桉树抖落清香",
-   "area": 30,
-   "category": "诗",
-   "source": "original",
-   "url": "",
-   "why": "original poem line"
-  },
-  {
-   "title": "拍桂的小脚丫",
-   "area": 26,
-   "category": "摄影",
-   "source": "TRY",
-   "url": "",
-   "why": "small pleasant thing for today"
-  },
-  {
-   "title": "牙线今晚补上",
-   "area": 19,
-   "category": "照顾",
-   "source": "intervals.icu / own logs",
-   "url": "",
-   "why": "Floss missed last night"
-  },
-  {
-   "title": "小手攥紧衣角",
-   "area": 30,
-   "category": "诗",
-   "source": "original",
-   "url": "",
-   "why": "original poem line"
-  },
-  {
-   "title": "明天推车快走",
-   "area": 19,
-   "category": "活动",
-   "source": "intervals.icu / own logs",
-   "url": "",
-   "why": "Weekday plan: pram walk is his reliable exercise; steps 7-day 5,600 vs 7,400"
-  },
-  {
-   "title": "黄瓜泡水解渴",
-   "area": 19,
-   "category": "饮食",
-   "source": "intervals.icu / own logs",
-   "url": "",
-   "why": "Healthy drink idea; he likes cucumbers"
-  },
-  {
-   "title": "没掌声也照弹",
+   "title": "拔掉网线抱娃",
    "area": 31,
-   "category": "强尼银手",
-   "source": "pet",
+   "category": "宠物话",
+   "source": "Claude",
    "url": "",
-   "why": "Johnny Silverhand: keep playing without applause"
+   "why": "岩仓玲音 (Serial Experiments Lain): the wired girl telling him to unplug and hold the kid"
   }
  ],
- "text": "先把自己顾好今早吃得均衡\n水壶放在手边维多利亚夜市\n风摇醒小橘子盯娃时靠墙蹲\n俄语片米诺陶午饭别拖太晚\n累了就说出来睡醒问题变小\n晨光数着玩具樱桃别再囤着\n钢琴曲无词歌踮脚尖三十下\n学认三种鸟叫熟果敲响草地\n海把浪叠整齐和桂画粉笔画\n墨镜戴上护眼早起白赚日出\n蝉声煮沸正午呼气比吸气长\n奶香停在袖口酒量不看身材\n晚上热敷肩颈桉树抖落清香\n拍桂的小脚丫牙线今晚补上\n小手攥紧衣角明天推车快走\n黄瓜泡水解渴没掌声也照弹"
+ "text": "一周觉没欠账体能底子还在\n心脏比上月稳欣赏金马大蒙\n蜜蜂撞响纱窗抱林踮脚十次\n洗奶瓶听水声柠檬水小口喝\n累了就喊换班住宅区的两人\n蹦床上一只鞋午后别碰咖啡\n看远处二十秒泡泡碰篱笆碎\n绿豆汤解暑气和桂学青蛙跳\n和娃学折纸鹤拉拉大腿后侧\n海风里剥荔枝一颗糖甜半天\n正憋屈浪拍岸聆听古琴流水\n先补觉再家务所献并不珍贵\n肩上娃眼前海逛周日跳蚤市\n剪剪手脚指甲脚踩湿沙微凉\n傍晚带娃散步风铃响一下静\n肩背贴墙站立拔掉网线抱娃"
 }

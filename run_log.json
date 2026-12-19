@@ -1,5 +1,178 @@
 [
  {
+  "time": "2026-12-19T22:23:00Z",
+  "day_type": "Sunday home day",
+  "wake_gate": "up (logs show him up since about 05:00; morning items already shown at 7:23)",
+  "health": {
+   "facets": {
+    "sleep_last_h": 5.99,
+    "sleep_7d_mean_h": 8.05,
+    "sleep_28d_mean_h": 7.33,
+    "sleep_debt_7d_vs_7h": -5.8,
+    "hrv_last": 33,
+    "hrv_28d": 25.0,
+    "resting_hr_yesterday": 58,
+    "resting_hr_28d": 65.3,
+    "sleeping_hr_last": 62,
+    "stress_index_last": 7.5,
+    "stress_index_28d": 7.79,
+    "respiration_last": 15.2,
+    "steps_7d": 5602,
+    "steps_28d": 7752,
+    "ctl_last": 6.28,
+    "ctl_42d_peak": 8.6,
+    "min_ge_100_110_120_130_last7d": [
+     25.8,
+     23.4,
+     16.5,
+     7.8
+    ],
+    "new_activity_since_last_run": false
+   },
+   "finding": "Data unchanged since 8:23. Item 1 subtopic 睡眠 (last two: 照顾, 恢复): one short night but no weekly sleep debt. Movement: little soreness after yesterday's stair sprints, base holding; resting HR well below baseline. Home day: only child-compatible moves (calf raises holding the baby), hamstring stretch, rest before chores; page B: handover when tired, no afternoon coffee, hot week drinks, posture for a sore back.",
+   "line1_subtopic": "睡眠"
+  },
+  "weather": {
+   "source": "Open-Meteo daily limit exceeded; AccuWeather hourly fallback",
+   "max_today": 24,
+   "uv_peak": 11,
+   "rain_prob": 0,
+   "gusts_kmh": 37,
+   "bom": "Heatwave Warning (VIC) unchanged, shown earlier",
+   "fire_danger_central": "no total fire ban",
+   "item": "none due (UV already shown today)"
+  },
+  "calendar": "no events in the next 16 hours",
+  "citations": "no new scholar alert emails",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news December 2026 announcement",
+    "top_results": [
+     "Wolcen II 2027 roadmap (2026-12-07)",
+     "Swordhaven full launch in December (undated)",
+     "Calame launches February 2027 (2026-11)",
+     "Tainted Grail: A King Foretold spring 2027"
+    ],
+    "used": null,
+    "rejected_because": "nothing new within 7 days for a game he would like; already checked"
+   },
+   {
+    "area": 5,
+    "query": "Underrail 2 OR Encased OR ATOM RPG OR Expeditions OR Tides of Numenera update December 2026",
+    "top_results": [
+     "UnderRail 2 Steam page (2025-11)",
+     "ATOM RPG 2 announced (2026-02)",
+     "Underrail Dev Log #74 (older)"
+    ],
+    "used": null,
+    "rejected_because": "older than 7 days"
+   },
+   {
+    "area": 5,
+    "query": "site check RPG Codex: site:rpgcodex.net December 2026",
+    "top_results": [
+     "RPG Codex: news system being updated",
+     "December 2026's Biggest Turn-Based RPG Releases (TurnBasedLovers)"
+    ],
+    "used": null,
+    "rejected_because": "no isometric CRPG item new this week"
+   },
+   {
+    "area": 2,
+    "query": "RBA Fed interest rate oil price market news December 20 2026",
+    "top_results": [
+     "RBA holds at 4.85% (8 Dec 2026)",
+     "AMP: cuts from around August 2027"
+    ],
+    "used": null,
+    "rejected_because": "no rate change, war escalation, oil shock or crash this week"
+   },
+   {
+    "area": 27,
+    "query": "2025 金马奖 最佳剧情长片 最佳纪录片 获奖名单",
+    "top_results": [
+     "HK01: 金马奖2025 柯炜林主演《大蒙》夺最佳电影",
+     "HK01: 金马奖2026《善男信女》夺剧情片"
+    ],
+    "used": "大濛",
+    "rejected_because": "善男信女 shown within 30 days"
+   },
+   {
+    "area": 27,
+    "query": "2025 日剧 文艺 冷门 高分 豆瓣 年度 治愈",
+    "top_results": [
+     "163.com: 口碑不错的日剧《住宅区的两人》",
+     "AV Club best anime of 2025"
+    ],
+    "used": "住宅区的两人",
+    "rejected_because": null
+   },
+   {
+    "area": 27,
+    "query": "金马奖2026 得奖名单 最佳动画长片 最佳纪录片 最佳导演",
+    "top_results": [
+     "HK01 金马奖2026得奖名单"
+    ],
+    "used": null,
+    "rejected_because": "no other 6-character-fitting title confirmed"
+   }
+  ],
+  "thoughts": {
+   "fresh_written": [],
+   "library_used": [
+    "一颗糖甜一下午 → 一颗糖甜半天",
+    "脚踩在湿沙滩上 → 脚踩湿沙微凉"
+   ],
+   "live_source_tried": "none this run"
+  },
+  "corner": {
+   "idiom": "野人献曝",
+   "explanation": "所献并不珍贵",
+   "pet": "岩仓玲音",
+   "pet_line": "拔掉网线抱娃"
+  },
+  "scores": [
+   {
+    "item": "all 32 items",
+    "score": "4-5",
+    "replaced": [
+     "冲好电解质水 (24h near-dup)",
+     "抱桂深蹲五个 (24h near-dup)",
+     "睡前抹点面霜 (shown within 24h)",
+     "和桂玩捉迷藏 (TRY within 14 days)",
+     "静息心率在降 (24h near-dup)",
+     "晾衣夹咬着风 (near a recent poem)",
+     "冲刺后恢复快 (24h near-dup)",
+     "和桂搭积木塔 (TRY within 14 days)",
+     "委屈多半是累 (could read as dismissive)"
+    ]
+   }
+  ],
+  "checks": {
+   "grid_format": true,
+   "t2s_unchanged": true,
+   "corner_order": true,
+   "idiom_new_30d": true,
+   "pet_new_in_round": true,
+   "pet_not_prev_work": true,
+   "pet_line_new": true,
+   "per_page_mix_7_4_1_1_1_1_1": true,
+   "no_24h_repeat": true,
+   "try_14d": true,
+   "recommend_30d": true,
+   "recommend_format": true,
+   "explore_10d": true,
+   "poems_30d": true,
+   "no_banned_fillers": true,
+   "no_pointing_words": true,
+   "item1_subtopic_rotates": true,
+   "searches_logged": true,
+   "privacy_scan": true,
+   "read_all_files": true
+  }
+ },
+ {
   "time": "2026-12-19T21:23:00Z",
   "day_type": "Sunday home day",
   "wake_gate": "up (8:23 run onward; logs show him up since about 05:00)",
