@@ -1,5 +1,193 @@
 [
  {
+  "time": "2026-12-19T00:23:00Z",
+  "day_type": "Saturday home day (holiday, kids home)",
+  "health": {
+   "facets": {
+    "sleep_last_h": 8.54,
+    "sleep_7d_mean_h": 7.84,
+    "sleep_28d_mean_h": 7.29,
+    "deep_last_min": 23,
+    "deep_28d_min": 42,
+    "hrv_last": 25,
+    "hrv_28d": 25.5,
+    "sleeping_hr_last": 59,
+    "sleeping_hr_28d": 62.4,
+    "stress_index_last": 8.48,
+    "stress_index_28d": 7.8,
+    "readiness_7d": 84.9,
+    "readiness_28d": 76.5,
+    "steps_7d": 5706,
+    "steps_28d": 7752,
+    "ctl": 6.27,
+    "ctl_42d_peak": 8.6,
+    "min_ge_120_last7d": 9.2,
+    "min_ge_130_last7d": 1.8,
+    "workout_logged_today": false,
+    "wellness_changed_since_last_run": false
+   },
+   "finding": "Item 1 subtopic 恢复 (last two 强度, 活动): weekly recovery verdict (readiness week mean well above 4-week mean). Movement: effort minutes this week fell to about 9 because the long walk aged out of the window; home day, so only play-based moves (chasing waves, kicking a ball). Page A: protect the car nap from the phone; hat for UV near 9. Page B: afternoon snack (hungry mid-afternoon on several days), evening family walk, warm foot soak. Many self-care items (floss, shave, moisturiser, sunscreen) already shown within 24 h, so skipped.",
+   "line1_subtopic": "恢复"
+  },
+  "weather": "max 18, UV peak about 9 (UV item already shown at 07:23), gusts about 51 km/h, no rain; no BOM warning; Central fire danger moderate, no ban; thunderstorm asthma page gave no readable rating (skipped)",
+  "calendar": "no events in the next 14 hours",
+  "citations": "no new scholar alert emails since last run",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news December 2025 2026 patch release",
+    "top_results": [
+     "PC Gamer: December is a surprisingly good month for updates (Dec 2026)",
+     "Endless Legend 2 roadmap (Jul 2026)",
+     "Titan Quest 2 last update (Dec 2025)"
+    ],
+    "used": null,
+    "rejected_because": "no isometric story CRPG news within 7 days; others are strategy or action RPGs"
+   },
+   {
+    "area": 5,
+    "query": "Pillars of Eternity OR Rogue Trader OR Shadowrun mod update this week December 2026",
+    "top_results": [
+     "Turn Based Lovers: new turn-based RPGs Dec 12 2026",
+     "Rogue Trader expansion patch (PC Gamer)",
+     "Pillars of Eternity turn-based mode articles"
+    ],
+    "used": null,
+    "rejected_because": "older than 7 days or already reviewed in earlier runs"
+   },
+   {
+    "area": 5,
+    "query": "site check RPGWatch: site:rpgwatch.com December 2026",
+    "top_results": [
+     "RPGFan: RPGs coming this week Dec 13-19 2026",
+     "RPGamer round-up Dec 6-13"
+    ],
+    "used": null,
+    "rejected_because": "no new item for a game he would like within 7 days"
+   },
+   {
+    "area": 2,
+    "query": "RBA OR oil price OR market crash news December 19 2026",
+    "top_results": [
+     "RBA holds at 4.85% (Dec 8)",
+     "SBS: Dow wipes out 2026 gains (16 Dec; ASX down 1.3% that day)"
+    ],
+    "used": null,
+    "rejected_because": "no rate change, war escalation, oil shock or crash-sized fall this week"
+   },
+   {
+    "area": 27,
+    "query": "2026 戛纳 一种关注 获奖 影片 中文片名 豆瓣",
+    "top_results": [
+     "douban doulist: 第79届戛纳电影节主竞赛单元片单"
+    ],
+    "used": "突如其来 (confirmed via the doulist fetch: 滨口龙介, Best Actress)",
+    "rejected_because": null
+   },
+   {
+    "area": 27,
+    "query": "2026 釜山电影节 新浪潮奖 获奖 片名",
+    "top_results": [
+     "Busan 2025: Shu Qi Girl, Zhang Lu Gloaming in Luomu"
+    ],
+    "used": null,
+    "rejected_because": "titles too short or mainland title unconfirmed for a 6-character tag line"
+   },
+   {
+    "area": 27,
+    "query": "第79届戛纳电影节 获奖名单 金棕榈 评审团大奖 2026",
+    "top_results": [
+     "Daily Star: Fjord wins the Palme d'Or (24 May 2026)"
+    ],
+    "used": null,
+    "rejected_because": "峡湾, 故土, 向往的冒险 do not fit a 6-character tag plus title; 峡湾 centres on a child-abuse suspicion"
+   }
+  ],
+  "recommend_note": "Page A: 戛纳突如其来 (film 2026, award tag), 日剧和歌子酒 (TV 2015 deep cut, region tag) -> half new. Page B: 开拓者拥王者 (game, standalone 6-char title), 钢琴雪上足迹 (music, medium tag): no film/TV/book/poetry on B.",
+  "thoughts": {
+   "fresh_written": "树荫下风最甜 (shade of the backyard tree on a windy sunny day)",
+   "library_used": "收衣服满手阳光 -> 收衣满手阳光",
+   "live_source_tried": "none this run"
+  },
+  "corner": {
+   "idiom_a": "秉烛夜游",
+   "idiom_b": "千里鹅毛",
+   "explanations": {
+    "秉烛夜游": "及时把握欢乐",
+    "千里鹅毛": "礼轻情意深重"
+   }
+  },
+  "scores": [
+   {
+    "item": "加工肉歇一天",
+    "score": 2,
+    "replaced": "这周恢复满格 (processed-meat trend already shown in 24 h)"
+   },
+   {
+    "item": "一周睡得更足",
+    "score": 2,
+    "replaced": "moved out; same idea as 这周觉睡够了"
+   },
+   {
+    "item": "抱林深蹲十个",
+    "score": 2,
+    "replaced": "沙滩追浪跑跑 (same idea as 明天抱娃深蹲)"
+   },
+   {
+    "item": "拍桂的小脚印",
+    "score": 2,
+    "replaced": "逆光拍桂剪影"
+   },
+   {
+    "item": "self-care items (刮胡, 面霜, 防晒, 牙线)",
+    "score": 2,
+    "replaced": "all shown within 24 h; replaced by 出门戴顶帽子, 傍晚泡个热脚, 三点备好加餐"
+   },
+   {
+    "item": "陪桂踢球十分",
+    "score": 3,
+    "replaced": "陪桂踢会儿球 (十分 ambiguous)"
+   },
+   {
+    "item": "all other items",
+    "score": 4,
+    "replaced": null
+   }
+  ],
+  "checks": {
+   "lengths": true,
+   "cjk_only": true,
+   "simplified": true,
+   "idioms_in_library": true,
+   "idiom_expl_pos": true,
+   "mix_A": true,
+   "mix_B": true,
+   "no_dup_across_pages": true,
+   "no_repeat_24h": true,
+   "poems_new": true,
+   "recommend_new_30d": true,
+   "explore_4d": true,
+   "recommend_format": true,
+   "try_14d": true,
+   "idioms_30d": true,
+   "item1_subtopic": true,
+   "privacy": true,
+   "read_health_folder_interests_roster_libraries": true,
+   "health_computed_fresh": true,
+   "required_searches_logged": true,
+   "one_thought_per_page_good_aftertaste": true,
+   "three_original_poems_per_page": true,
+   "mix_3explore_2try_2recommend": true,
+   "no_reread_rewatch": true,
+   "recommend_arthouse_not_seen": true,
+   "recommend_tag_directions_differ": true,
+   "half_new_2024_2026": true,
+   "explore_season_mix": true,
+   "dish_due": false,
+   "corner_order_BBAAAB": true
+  }
+ },
+ {
   "time": "2026-12-18T23:23:00Z",
   "day_type": "Saturday home day (holiday, kids home)",
   "health": {

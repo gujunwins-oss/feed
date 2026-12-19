@@ -1,264 +1,264 @@
 {
- "updated": "2026-12-18T23:23:00Z",
+ "updated": "2026-12-19T00:23:00Z",
  "day_type": "home",
  "health_status": "ok",
  "items": [
   {
-   "title": "状态好陪桂跑",
-   "area": 19,
-   "category": "强度",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "readiness 88, strain below baseline; home day so play, not training"
-  },
-  {
-   "title": "夜醒没伤元气",
+   "title": "这周恢复满格",
    "area": 19,
    "category": "恢复",
    "source": "intervals.icu",
    "url": "",
-   "why": "long night wake for the feed, but sleeping HR 59 and HRV in his normal band"
+   "why": "7-day readiness mean 85 vs 28-day 76.5; HRV in his band, sleeping HR below baseline"
   },
   {
-   "title": "抱娃记得换边",
-   "area": 19,
-   "category": "照顾",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "carrying a toddler and a baby all day; avoid one-sided load"
-  },
-  {
-   "title": "虾仁炒西兰花",
-   "area": 29,
-   "category": "菜",
-   "source": "library",
-   "url": "",
-   "why": "lunch dish from the healthy-dish library"
-  },
-  {
-   "title": "午饭这顿吃饱",
-   "area": 19,
-   "category": "饮食",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "food log: hungry by mid-afternoon on four days after small lunches"
-  },
-  {
-   "title": "桂给影子浇水",
-   "area": 30,
-   "category": "诗",
-   "source": "今日",
-   "url": "",
-   "why": "今日: the garden and the spray bottle"
-  },
-  {
-   "title": "和桂找四叶草",
-   "area": 26,
-   "category": "陪娃",
-   "source": "WebSearch",
-   "url": "",
-   "why": "home day, lawn play"
-  },
-  {
-   "title": "沙滩捡玻璃石",
-   "area": 28,
-   "category": "近",
-   "source": "library",
-   "url": "",
-   "why": "experience library, summer beach"
-  },
-  {
-   "title": "短篇小说白象",
-   "area": 27,
-   "category": "书",
-   "source": "WebSearch",
-   "url": "",
-   "why": "2025 story collection, Chinese year-end reading list"
-  },
-  {
-   "title": "番茄咬破夏天",
-   "area": 30,
-   "category": "诗",
-   "source": "今日",
-   "url": "",
-   "why": "今日: breakfast tomatoes"
-  },
-  {
-   "title": "躺在后院看云",
-   "area": 28,
-   "category": "家",
-   "source": "library",
-   "url": "",
-   "why": "experience library, home day"
-  },
-  {
-   "title": "续作无光之空",
-   "area": 27,
-   "category": "游戏",
-   "source": "WebSearch",
-   "url": "",
-   "why": "Sunless Skies, sequel to Sunless Sea, narrative choice game"
-  },
-  {
-   "title": "去冰岛看极光",
-   "area": 28,
-   "category": "远",
-   "source": "library",
-   "url": "",
-   "why": "experience library, northern winter is aurora season"
-  },
-  {
-   "title": "蝉把午后拉长",
-   "area": 30,
-   "category": "诗",
-   "source": "今日",
-   "url": "",
-   "why": "今日: summer afternoon sound"
-  },
-  {
-   "title": "叶缝漏下的光",
-   "area": 20,
-   "category": "库",
-   "source": "库",
-   "url": "",
-   "why": "库"
-  },
-  {
-   "title": "友情深如潭水",
-   "area": 25,
-   "category": "释义",
-   "source": "chengyu.txt",
-   "url": "",
-   "why": "gloss of 桃花潭水"
-  },
-  {
-   "title": "跟桂比单脚站",
+   "title": "沙滩追浪跑跑",
    "area": 19,
    "category": "活动",
    "source": "intervals.icu",
    "url": "",
-   "why": "home day: wrist-free balance play instead of training"
+   "why": "home day: effort via play with the toddler; minutes at or above 120 bpm this week down to about 9 after last week's long walk aged out"
   },
   {
-   "title": "追娃前喝口水",
+   "title": "午睡别刷手机",
+   "area": 19,
+   "category": "睡眠",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "protect the midday car nap; phone is the weak point"
+  },
+  {
+   "title": "出门戴顶帽子",
    "area": 19,
    "category": "照顾",
    "source": "intervals.icu",
    "url": "",
-   "why": "thirst noted yesterday; windy day"
+   "why": "UV index peaks near 9 this afternoon though only 18 degrees"
   },
   {
-   "title": "绷紧就看看天",
-   "area": 19,
-   "category": "压力",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "stress index a little above his 4-week mean this morning"
-  },
-  {
-   "title": "奶瓶盛着月光",
-   "area": 30,
-   "category": "诗",
+   "title": "大风里吹泡泡",
+   "area": 26,
+   "category": "陪娃",
    "source": "今日",
    "url": "",
-   "why": "今日: the night feed"
+   "why": "small pleasant thing for a home day"
   },
   {
-   "title": "喂奶时转转颈",
-   "area": 19,
-   "category": "照顾",
-   "source": "intervals.icu",
+   "title": "橘树挂满小灯",
+   "area": 30,
+   "category": "诗",
+   "source": "original",
    "url": "",
-   "why": "several bottle feeds a day; neck relief"
+   "why": "original line, image from today"
   },
   {
-   "title": "站高俯拍后院",
-   "area": 26,
-   "category": "摄影",
-   "source": "WebSearch",
-   "url": "",
-   "why": "he likes views from above"
-  },
-  {
-   "title": "去湿地看候鸟",
+   "title": "带娃去摘草莓",
    "area": 28,
    "category": "近",
    "source": "library",
    "url": "",
-   "why": "experience library, summer shorebirds"
+   "why": "experiences library"
   },
   {
-   "title": "诗集乘一根刺",
+   "title": "戛纳突如其来",
    "area": 27,
-   "category": "诗集",
-   "source": "WebSearch",
+   "category": "电影",
+   "source": "recommend",
    "url": "",
-   "why": "乘一根刺穿越大海, poetry 2024"
+   "why": "2026 Cannes competition (Best Actress); new film by the director of Drive My Car"
   },
   {
-   "title": "和娃揉小面包",
-   "area": 28,
-   "category": "家",
-   "source": "library",
-   "url": "",
-   "why": "experience library, home day"
-  },
-  {
-   "title": "海把蓝洗旧了",
-   "area": 30,
-   "category": "诗",
+   "title": "逆光拍桂剪影",
+   "area": 26,
+   "category": "摄影",
    "source": "今日",
    "url": "",
-   "why": "今日: the sea"
+   "why": "small pleasant thing for a home day"
   },
   {
-   "title": "轻井泽四重奏",
-   "area": 27,
-   "category": "剧集",
-   "source": "WebSearch",
+   "title": "奶嗝像个句号",
+   "area": 30,
+   "category": "诗",
+   "source": "original",
    "url": "",
-   "why": "四重奏 (2017), set in Karuizawa"
+   "why": "original line, image from today"
   },
   {
-   "title": "和桂叶子拼画",
-   "area": 26,
-   "category": "陪娃",
-   "source": "WebSearch",
-   "url": "",
-   "why": "home day craft"
-  },
-  {
-   "title": "走清迈古城吧",
+   "title": "走京都老巷子",
    "area": 28,
    "category": "远",
    "source": "library",
    "url": "",
-   "why": "experience library, December is the cool dry season"
+   "why": "experiences library"
   },
   {
-   "title": "风把天擦干净",
+   "title": "日剧和歌子酒",
+   "area": 27,
+   "category": "剧集",
+   "source": "recommend",
+   "url": "",
+   "why": "quiet Japanese food-and-drink drama, kin of 孤独的美食家 and 深夜食堂"
+  },
+  {
+   "title": "后院放鸟浴盆",
+   "area": 28,
+   "category": "家",
+   "source": "library",
+   "url": "",
+   "why": "experiences library"
+  },
+  {
+   "title": "冷饭梦见热锅",
    "area": 30,
    "category": "诗",
-   "source": "今日",
+   "source": "original",
    "url": "",
-   "why": "今日: clear windy sky"
+   "why": "original line, image from today"
   },
   {
-   "title": "烦恼多半没来",
+   "title": "收衣满手阳光",
    "area": 20,
    "category": "库",
-   "source": "库",
+   "source": "thoughts",
    "url": "",
-   "why": "库, compressed from 烦恼一半没发生"
+   "why": "库"
   },
   {
-   "title": "心胸开朗如月",
+   "title": "及时把握欢乐",
    "area": 25,
    "category": "释义",
    "source": "chengyu.txt",
    "url": "",
-   "why": "gloss of 明月入怀"
+   "why": "gloss of 秉烛夜游 from chengyu.txt"
+  },
+  {
+   "title": "陪桂踢会儿球",
+   "area": 19,
+   "category": "活动",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "wrist-free, child-compatible movement for a home day"
+  },
+  {
+   "title": "三点备好加餐",
+   "area": 19,
+   "category": "饮食",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "hungry by mid-afternoon on several recent days"
+  },
+  {
+   "title": "晚饭后走一圈",
+   "area": 19,
+   "category": "活动",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "gentle family walk, no pressure on a home day"
+  },
+  {
+   "title": "傍晚泡个热脚",
+   "area": 19,
+   "category": "照顾",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "cool evening; wind-down before the early-sleep goal"
+  },
+  {
+   "title": "做个凉拌黄瓜",
+   "area": 26,
+   "category": "做菜",
+   "source": "今日",
+   "url": "",
+   "why": "small pleasant thing for a home day"
+  },
+  {
+   "title": "正午收起影子",
+   "area": 30,
+   "category": "诗",
+   "source": "original",
+   "url": "",
+   "why": "original line, image from today"
+  },
+  {
+   "title": "走奥特韦树顶",
+   "area": 28,
+   "category": "近",
+   "source": "library",
+   "url": "",
+   "why": "experiences library"
+  },
+  {
+   "title": "开拓者拥王者",
+   "area": 27,
+   "category": "游戏",
+   "source": "recommend",
+   "url": "",
+   "why": "isometric story CRPG by Owlcat, kin of a game shown before"
+  },
+  {
+   "title": "躺草地伸个腰",
+   "area": 26,
+   "category": "身体",
+   "source": "今日",
+   "url": "",
+   "why": "small pleasant thing for a home day"
+  },
+  {
+   "title": "鸟鸣钉在篱笆",
+   "area": 30,
+   "category": "诗",
+   "source": "original",
+   "url": "",
+   "why": "original line, image from today"
+  },
+  {
+   "title": "看阿里山云海",
+   "area": 28,
+   "category": "远",
+   "source": "library",
+   "url": "",
+   "why": "experiences library"
+  },
+  {
+   "title": "钢琴雪上足迹",
+   "area": 27,
+   "category": "音乐",
+   "source": "recommend",
+   "url": "",
+   "why": "Debussy piano prelude, still and wintry"
+  },
+  {
+   "title": "连看一周日落",
+   "area": 28,
+   "category": "家",
+   "source": "library",
+   "url": "",
+   "why": "experiences library"
+  },
+  {
+   "title": "潮水退成蕾丝",
+   "area": 30,
+   "category": "诗",
+   "source": "original",
+   "url": "",
+   "why": "original line, image from today"
+  },
+  {
+   "title": "树荫下风最甜",
+   "area": 20,
+   "category": "今日",
+   "source": "thoughts",
+   "url": "",
+   "why": "今日"
+  },
+  {
+   "title": "礼轻情意深重",
+   "area": 25,
+   "category": "释义",
+   "source": "chengyu.txt",
+   "url": "",
+   "why": "gloss of 千里鹅毛 from chengyu.txt"
   }
  ],
- "text": "状态好陪桂跑夜醒没伤元气\n抱娃记得换边虾仁炒西兰花\n午饭这顿吃饱桂给影子浇水\n和桂找四叶草沙滩捡玻璃石\n跟桂比单脚站追娃前喝口水\n绷紧就看看天奶瓶盛着月光\n喂奶时转转颈站高俯拍后院\n去湿地看候鸟诗集乘一根刺\n短篇小说白象番茄咬破夏天\n躺在后院看云续作无光之空\n去冰岛看极光蝉把午后拉长\n叶缝漏下的光友情深如潭水\n和娃揉小面包海把蓝洗旧了\n轻井泽四重奏和桂叶子拼画\n走清迈古城吧风把天擦干净\n烦恼多半没来心胸开朗如月"
+ "text": "这周恢复满格沙滩追浪跑跑\n午睡别刷手机出门戴顶帽子\n大风里吹泡泡橘树挂满小灯\n带娃去摘草莓戛纳突如其来\n陪桂踢会儿球三点备好加餐\n晚饭后走一圈傍晚泡个热脚\n做个凉拌黄瓜正午收起影子\n走奥特韦树顶开拓者拥王者\n逆光拍桂剪影奶嗝像个句号\n走京都老巷子日剧和歌子酒\n后院放鸟浴盆冷饭梦见热锅\n收衣满手阳光及时把握欢乐\n躺草地伸个腰鸟鸣钉在篱笆\n看阿里山云海钢琴雪上足迹\n连看一周日落潮水退成蕾丝\n树荫下风最甜礼轻情意深重"
 }
