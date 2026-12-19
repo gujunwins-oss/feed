@@ -1,5 +1,187 @@
 [
  {
+  "time": "2026-12-19T20:23:00Z",
+  "day_type": "Sunday home day",
+  "health": {
+   "facets": {
+    "sleep_last_h": 5.99,
+    "sleep_7d_mean_h": 8.0,
+    "sleep_28d_mean_h": 7.33,
+    "sleep_score_last": 51,
+    "deep_last_min": 33,
+    "rem_last_min": 78,
+    "hrv_last": 33,
+    "hrv_28d": 25.0,
+    "hrv_28d_sd": 8.35,
+    "resting_hr_yesterday": 58,
+    "resting_hr_28d": 65.3,
+    "sleeping_hr_last": 62,
+    "sleeping_hr_7d": 60.1,
+    "respiration_last": 15.2,
+    "stress_index_last": 7.5,
+    "stress_index_28d": 7.79,
+    "readiness": 82,
+    "steps_yesterday": 7225,
+    "steps_7d": 5602,
+    "steps_28d": 7422,
+    "ctl_last": 6.28,
+    "ramp": -0.82,
+    "min_ge_100_110_120_130_last7d": [
+     25.8,
+     23.4,
+     16.5,
+     7.8
+    ],
+    "new_activity_since_last_run": false
+   },
+   "finding": "Morning sleep verdict (7:23). Item 1 subtopic 恢复 (last two item 1: 睡眠, 照顾): night broken twice, only 6.0 h, but HRV 33 well above baseline and stress index normal, so recovery holds. Moves: protect the home-day car nap, early night, lower the bar today. Home day: no exercise nag; back-friendly carrying. Food: grain at breakfast, vegetables after last night's processed-meat pizza.",
+   "line1_subtopic": "恢复"
+  },
+  "weather": {
+   "source": "Open-Meteo daily limit exceeded; AccuWeather fallback",
+   "max_today": 24,
+   "uv_max": 11,
+   "rain_prob": 0,
+   "gusts_kmh": 37,
+   "tomorrow_max": 35,
+   "tuesday_max": 41,
+   "bom": "Heatwave Warning (VIC) unchanged",
+   "fire_danger_central": "no total fire ban",
+   "asthma": "not fetched (routine skip)",
+   "item": "早报 and 紫外线"
+  },
+  "calendar": "no events today; overview shown",
+  "citations": "no new scholar alert emails",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news December 19 2026",
+    "top_results": [
+     "Wolcen II 2027 roadmap (2026-12-07)",
+     "Swordhaven full launch in December (undated)",
+     "Revenge of the Firstborn announcement (2025)",
+     "Owlcat Isometric Sale 2026 (Aug 2026)"
+    ],
+    "used": null,
+    "rejected_because": "nothing new within 7 days for a game he would like"
+   },
+   {
+    "area": 5,
+    "query": "Pathfinder Rogue Trader Owlcat OR Divinity Larian OR Baldur's Gate mod patch announcement December 2026",
+    "top_results": [
+     "Baldur's Gate 3 surprise patch (Feb 2026)",
+     "BG3 update March 2026"
+    ],
+    "used": null,
+    "rejected_because": "older than 7 days"
+   },
+   {
+    "area": 5,
+    "query": "site check PC Gamer: site:pcgamer.com RPG news December 2026",
+    "top_results": [
+     "PC Gamer news archive 2026/12",
+     "RPGamer Round-Up Dec 6-13"
+    ],
+    "used": null,
+    "rejected_because": "no isometric CRPG item new this week"
+   },
+   {
+    "area": 2,
+    "query": "RBA Fed oil price markets news December 20 2026",
+    "top_results": [
+     "RBA holds at 4.85% (8 Dec 2026)",
+     "Westpac IQ RBA decision 8 Dec 2026"
+    ],
+    "used": null,
+    "rejected_because": "no rate change, war escalation, oil shock or crash this week"
+   },
+   {
+    "area": 27,
+    "query": "2026 柏林电影节 金熊奖 获奖影片 中文片名",
+    "top_results": [
+     "虎嗅 2026-03-01: 金熊奖《告知信》",
+     "Dawn: Yellow Letters wins top prize"
+    ],
+    "used": "告知信",
+    "rejected_because": null
+   },
+   {
+    "area": 27,
+    "query": "2026 威尼斯电影节 金狮奖 获奖 影片 片名",
+    "top_results": [
+     "新华网 2026-09-14: 金狮《陌生女人》, 评审团大奖《可能的爱情》"
+    ],
+    "used": null,
+    "rejected_because": "可能的爱 already shown within 30 days; second pick needed a different kind, so anime 光死去的夏天 (2025) from established knowledge"
+   }
+  ],
+  "thoughts": {
+   "fresh_written": [],
+   "library_used": [
+    "留一盏灯也是爱 → 留灯也是种爱",
+    "地板拖完以后光脚踩上去爽 → 光脚踩净地板"
+   ],
+   "live_source_tried": "none this run"
+  },
+  "corner": {
+   "idiom": "另有洞天",
+   "explanation": "别有新鲜境界",
+   "pet": "绫里千寻",
+   "pet_line": "辛苦我来作证"
+  },
+  "scores": [
+   {
+    "item": "all 32 items",
+    "score": "4-5",
+    "replaced": [
+     "抱娃挺腰收腹 (24h near-dup)",
+     "树影在墙上游 (24h near-dup)",
+     "和桂玩踩影子 (24h near-dup)",
+     "树荫下风最甜 (shown within 24h)",
+     "清晨西瓜沁甜 (same image as a poem)",
+     "拍桂啃西瓜照 (same image as a poem)",
+     "你昨夜辛苦了 (echoed the pet line)"
+    ]
+   }
+  ],
+  "checks": {
+   "grid_8x12_simplified": true,
+   "corner_order": true,
+   "pageA_thought1": true,
+   "pageA_poem4": true,
+   "pageA_explore1": true,
+   "pageA_try1": true,
+   "pageA_rec1": true,
+   "pageA_health7": true,
+   "pageB_thought1": true,
+   "pageB_poem4": true,
+   "pageB_explore1": true,
+   "pageB_try1": true,
+   "pageB_rec1": true,
+   "pageB_health7": true,
+   "idiom_expl_pos": true,
+   "pet_line_pos": true,
+   "no_fillers_pointing": true,
+   "unique_items": true,
+   "no_24h_dups": true,
+   "poems_30d": true,
+   "explore_10d": true,
+   "rec_30d": true,
+   "pet_line_30d": true,
+   "try_14d": true,
+   "idiom_30d": true,
+   "idiom_in_lib": true,
+   "item1_subtopic": true,
+   "poem_not_sample": true,
+   "privacy": true,
+   "required_searches": true,
+   "read_all_files": true,
+   "health_computed": true,
+   "mainland_names": true,
+   "secrets_absent": true
+  }
+ },
+ {
   "time": "2026-12-19T10:23:00Z",
   "day_type": "Saturday home day",
   "health": {

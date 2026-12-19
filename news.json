@@ -1,264 +1,264 @@
 {
- "updated": "2026-12-19T10:23:00Z",
- "day_type": "Saturday home day",
+ "updated": "2026-12-19T20:23:00Z",
+ "day_type": "Sunday home day",
  "health_status": "ok",
  "items": [
   {
-   "title": "熄屏戴好眼罩",
-   "area": 19,
-   "category": "睡眠",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "Phone-down cue at 21:23; screen limit now starts 21:00"
-  },
-  {
-   "title": "一点前睡最值",
-   "area": 19,
-   "category": "睡眠",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "Night feed usually 1-3am, so the sleep before it counts most"
-  },
-  {
-   "title": "本周强度够了",
-   "area": 19,
-   "category": "强度",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "16.5 min at or above 120 bpm in 7 days, about one brisk 50-min walk"
-  },
-  {
-   "title": "云把月亮藏好",
-   "area": 30,
-   "category": "诗",
-   "source": "",
-   "url": "",
-   "why": "Original line: overcast night"
-  },
-  {
-   "title": "心率变异平稳",
+   "title": "睡短但恢复好",
    "area": 19,
    "category": "恢复",
    "source": "intervals.icu",
    "url": "",
-   "why": "HRV 25 vs 28-day mean 25.5; no strain (composite below 0)"
+   "why": "Sleep 6.0 h last night but HRV 33 vs 28-day mean 25"
   },
   {
-   "title": "旅行者的需求",
-   "area": 27,
-   "category": "电影",
-   "source": "",
-   "url": "",
-   "why": "2024 Berlinale Silver Bear Grand Jury Prize"
-  },
-  {
-   "title": "巴拉望岛跳岛",
-   "area": 28,
-   "category": "远",
-   "source": "库",
-   "url": "",
-   "why": "库"
-  },
-  {
-   "title": "和桂玩手影戏",
-   "area": 26,
-   "category": "陪娃",
-   "source": "",
-   "url": "",
-   "why": "Home-day evening play with a torch"
-  },
-  {
-   "title": "拖鞋找到彼此",
-   "area": 30,
-   "category": "诗",
-   "source": "",
-   "url": "",
-   "why": "Original line: end of day at home"
-  },
-  {
-   "title": "码头钓一下午",
-   "area": 28,
-   "category": "近",
-   "source": "库",
-   "url": "",
-   "why": "库"
-  },
-  {
-   "title": "嘴馋等等就走",
-   "area": 20,
-   "category": "今日",
-   "source": "",
-   "url": "",
-   "why": "今日"
-  },
-  {
-   "title": "电锯人蕾塞篇",
-   "area": 27,
-   "category": "动画",
-   "source": "",
-   "url": "",
-   "why": "2025 film continuing a series he loves"
-  },
-  {
-   "title": "拍草叶上露珠",
-   "area": 26,
-   "category": "摄影",
-   "source": "",
-   "url": "",
-   "why": "Morning macro photo, cool still dawn tomorrow"
-  },
-  {
-   "title": "亲手调张色环",
-   "area": 28,
-   "category": "家",
-   "source": "库",
-   "url": "",
-   "why": "库"
-  },
-  {
-   "title": "热浪在路上走",
-   "area": 30,
-   "category": "诗",
-   "source": "",
-   "url": "",
-   "why": "Original line: heatwave forecast next week"
-  },
-  {
-   "title": "纸短写不尽情",
-   "area": 25,
-   "category": "释义",
-   "source": "",
-   "url": "",
-   "why": "Gloss of 情长纸短: 形容情意深长"
-  },
-  {
-   "title": "明早冲澡刮胡",
-   "area": 21,
-   "category": "照顾",
-   "source": "",
-   "url": "",
-   "why": "Shave not logged for several days; do it in the shower"
-  },
-  {
-   "title": "黄瓜咬出脆响",
-   "area": 30,
-   "category": "诗",
-   "source": "",
-   "url": "",
-   "why": "Original line: evening snack sound"
-  },
-  {
-   "title": "加工肉歇一天",
-   "area": 21,
-   "category": "饮食",
-   "source": "",
-   "url": "",
-   "why": "Processed meat at dinner or lunch three days running"
-  },
-  {
-   "title": "钢琴夜之幽灵",
-   "area": 27,
-   "category": "音乐",
-   "source": "",
-   "url": "",
-   "why": "Piano suite, night imagery"
-  },
-  {
-   "title": "塞维亚老巷子",
-   "area": 28,
-   "category": "远",
-   "source": "库",
-   "url": "",
-   "why": "库"
-  },
-  {
-   "title": "让桂多走几步",
-   "area": 21,
-   "category": "照顾",
-   "source": "",
-   "url": "",
-   "why": "Carrying the toddler strains his back; let her walk more"
-  },
-  {
-   "title": "奶粉罐数着夜",
-   "area": 30,
-   "category": "诗",
-   "source": "",
-   "url": "",
-   "why": "Original line: night feed"
-  },
-  {
-   "title": "试做番茄豆腐",
-   "area": 26,
-   "category": "做菜",
-   "source": "",
-   "url": "",
-   "why": "Simple light dish for tomorrow"
-  },
-  {
-   "title": "明早拉拉髋部",
+   "title": "只睡了六小时",
    "area": 19,
-   "category": "活动",
+   "category": "睡眠",
    "source": "intervals.icu",
    "url": "",
-   "why": "Wrist-free mobility after stair sprints and held squats"
+   "why": "Sleep 6.0 h vs 7.3 h 28-day mean; sleep score low"
   },
   {
-   "title": "塔斯马尼亚游",
-   "area": 28,
-   "category": "近",
-   "source": "库",
+   "title": "今天二十四度",
+   "area": 22,
+   "category": "早报",
+   "source": "Open-Meteo unavailable; AccuWeather",
    "url": "",
-   "why": "库"
+   "why": "Max about 24, sunny, no rain"
   },
   {
-   "title": "热油滋啦一声",
+   "title": "正午防晒要足",
+   "area": 22,
+   "category": "紫外线",
+   "source": "AccuWeather",
+   "url": "",
+   "why": "UV index 11 around 13:00"
+  },
+  {
+   "title": "今天没有安排",
+   "area": 23,
+   "category": "早览",
+   "source": "calendar",
+   "url": "",
+   "why": "No events today"
+  },
+  {
+   "title": "午间车里补觉",
+   "area": 19,
+   "category": "睡眠",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "Short night; home-day car nap about 12:00 to 13:30"
+  },
+  {
+   "title": "西瓜切开黎明",
+   "area": 30,
+   "category": "诗",
+   "source": "原创",
+   "url": "",
+   "why": "Original poem"
+  },
+  {
+   "title": "早餐加份谷物",
+   "area": 21,
+   "category": "饮食",
+   "source": "food log",
+   "url": "",
+   "why": "Yesterday's breakfast had no grain; gentle nudge"
+  },
+  {
+   "title": "晴空没有褶皱",
+   "area": 30,
+   "category": "诗",
+   "source": "原创",
+   "url": "",
+   "why": "Original poem"
+  },
+  {
+   "title": "金熊奖告知信",
+   "area": 27,
+   "category": "电影",
+   "source": "WebSearch",
+   "url": "",
+   "why": "2026 Berlinale Golden Bear (Yellow Letters)"
+  },
+  {
+   "title": "画一张家地图",
+   "area": 28,
+   "category": "家",
+   "source": "experiences library",
+   "url": "",
+   "why": "Home-day experience with the toddler"
+  },
+  {
+   "title": "录桂唱首儿歌",
+   "area": 26,
+   "category": "陪娃",
+   "source": "今日",
+   "url": "",
+   "why": "Small home-day pleasure with the toddler"
+  },
+  {
+   "title": "海把早晨推来",
+   "area": 30,
+   "category": "诗",
+   "source": "原创",
+   "url": "",
+   "why": "Original poem"
+  },
+  {
+   "title": "留灯也是种爱",
    "area": 20,
    "category": "库",
    "source": "库",
    "url": "",
-   "why": "库"
+   "why": "Library line compressed"
   },
   {
-   "title": "新季一拳超人",
-   "area": 27,
-   "category": "动画",
-   "source": "",
-   "url": "",
-   "why": "2025 season three of a series he loves"
-  },
-  {
-   "title": "鼻息轻过羽毛",
+   "title": "麻雀啄亮屋檐",
    "area": 30,
    "category": "诗",
-   "source": "",
+   "source": "原创",
    "url": "",
-   "why": "Original line: sleeping children"
+   "why": "Original poem"
   },
   {
-   "title": "写下三件好事",
-   "area": 26,
+   "title": "别有新鲜境界",
+   "area": 25,
+   "category": "释义",
+   "source": "chengyu.txt",
+   "url": "",
+   "why": "Gloss of 另有洞天"
+  },
+  {
+   "title": "今天允许偷懒",
+   "area": 19,
+   "category": "照顾",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "Home day after a broken night: lower the bar"
+  },
+  {
+   "title": "八点半就上床",
+   "area": 19,
+   "category": "睡眠",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "Catch up tonight after a short night"
+  },
+  {
+   "title": "趁早晒会太阳",
+   "area": 21,
    "category": "身体",
-   "source": "",
+   "source": "AccuWeather",
    "url": "",
-   "why": "Two-minute wind-down before bed"
+   "why": "Morning sun before UV peaks at midday"
   },
   {
-   "title": "用无人机俯瞰",
+   "title": "抱娃用腿发力",
+   "area": 21,
+   "category": "照顾",
+   "source": "exercise log",
+   "url": "",
+   "why": "Carrying the toddler strains his back: lift with the legs"
+  },
+  {
+   "title": "午饭多点青菜",
+   "area": 21,
+   "category": "饮食",
+   "source": "food log",
+   "url": "",
+   "why": "Processed-meat pizza last night; add vegetables"
+  },
+  {
+   "title": "门铃还在打盹",
+   "area": 30,
+   "category": "诗",
+   "source": "原创",
+   "url": "",
+   "why": "Original poem"
+  },
+  {
+   "title": "转转肩颈十圈",
+   "area": 21,
+   "category": "身体",
+   "source": "general",
+   "url": "",
+   "why": "Two-minute mobility break"
+  },
+  {
+   "title": "下午一杯姜茶",
+   "area": 21,
+   "category": "饮品",
+   "source": "food log",
+   "url": "",
+   "why": "Caffeine-free ginger tea he started yesterday"
+  },
+  {
+   "title": "娃的笑掉满地",
+   "area": 30,
+   "category": "诗",
+   "source": "原创",
+   "url": "",
+   "why": "Original poem"
+  },
+  {
+   "title": "光死去的夏天",
+   "area": 27,
+   "category": "动画",
+   "source": "WebSearch",
+   "url": "",
+   "why": "2025 rural folk-horror anime, quiet summer mood"
+  },
+  {
+   "title": "直岛看美术馆",
    "area": 28,
-   "category": "家",
+   "category": "远",
+   "source": "experiences library",
+   "url": "",
+   "why": "Concrete art museums on a Japanese island"
+  },
+  {
+   "title": "和桂吹蒲公英",
+   "area": 26,
+   "category": "陪娃",
+   "source": "今日",
+   "url": "",
+   "why": "Sunny morning game with the toddler"
+  },
+  {
+   "title": "咖啡还没醒透",
+   "area": 30,
+   "category": "诗",
+   "source": "原创",
+   "url": "",
+   "why": "Original poem"
+  },
+  {
+   "title": "光脚踩净地板",
+   "area": 20,
+   "category": "库",
    "source": "库",
    "url": "",
-   "why": "库"
+   "why": "Library line compressed"
   },
   {
-   "title": "高跟踩碎手机",
-   "area": 31,
-   "category": "贝优妮塔",
-   "source": "",
+   "title": "沙发还留着梦",
+   "area": 30,
+   "category": "诗",
+   "source": "原创",
    "url": "",
-   "why": "Pet line: phone-down cue in character"
+   "why": "Original poem"
+  },
+  {
+   "title": "辛苦我来作证",
+   "area": 31,
+   "category": "绫里千寻",
+   "source": "宠物名表",
+   "url": "",
+   "why": "Pet line in character"
   }
  ],
- "text": "熄屏戴好眼罩一点前睡最值\n本周强度够了云把月亮藏好\n心率变异平稳旅行者的需求\n巴拉望岛跳岛和桂玩手影戏\n明早冲澡刮胡黄瓜咬出脆响\n加工肉歇一天钢琴夜之幽灵\n塞维亚老巷子让桂多走几步\n奶粉罐数着夜试做番茄豆腐\n拖鞋找到彼此码头钓一下午\n嘴馋等等就走电锯人蕾塞篇\n拍草叶上露珠亲手调张色环\n热浪在路上走纸短写不尽情\n明早拉拉髋部塔斯马尼亚游\n热油滋啦一声新季一拳超人\n鼻息轻过羽毛写下三件好事\n用无人机俯瞰高跟踩碎手机"
+ "text": "睡短但恢复好只睡了六小时\n今天二十四度正午防晒要足\n今天没有安排午间车里补觉\n西瓜切开黎明早餐加份谷物\n今天允许偷懒八点半就上床\n趁早晒会太阳抱娃用腿发力\n午饭多点青菜门铃还在打盹\n转转肩颈十圈下午一杯姜茶\n晴空没有褶皱金熊奖告知信\n画一张家地图录桂唱首儿歌\n海把早晨推来留灯也是种爱\n麻雀啄亮屋檐别有新鲜境界\n娃的笑掉满地光死去的夏天\n直岛看美术馆和桂吹蒲公英\n咖啡还没醒透光脚踩净地板\n沙发还留着梦辛苦我来作证"
 }
