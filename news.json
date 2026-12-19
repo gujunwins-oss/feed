@@ -1,186 +1,58 @@
 {
- "updated": "2026-12-19T04:23:00Z",
+ "updated": "2026-12-19T05:23:00Z",
  "day_type": "周六 在家带娃日",
  "health_status": "ok",
  "items": [
   {
-   "title": "下周一起热浪",
-   "area": 22,
-   "category": "预警",
-   "source": "",
-   "url": "",
-   "why": "气象局热浪预警，覆盖其所在大区，周一起南部升温"
-  },
-  {
-   "title": "零食先看日期",
+   "title": "晚饭清淡少油",
    "area": 21,
    "category": "饮食",
    "source": "",
    "url": "",
-   "why": "他的日志趋势"
+   "why": "今天午饭有芝士，下午吃了雪糕"
   },
   {
-   "title": "喝姜茶不伤睡",
+   "title": "睡前早放手机",
    "area": 19,
    "category": "睡眠",
    "source": "",
    "url": "",
-   "why": "intervals.icu 数据与他的日志"
+   "why": "近七天深睡约三十分钟，低于四周平均约四十二分钟"
   },
   {
-   "title": "力量连练三天",
+   "title": "蒜蓉粉丝蒸虾",
+   "area": 29,
+   "category": "晚饭",
+   "source": "",
+   "url": "",
+   "why": "菜谱库"
+  },
+  {
+   "title": "八点半调暗灯",
    "area": 19,
-   "category": "活动",
+   "category": "睡眠",
    "source": "",
    "url": "",
-   "why": "intervals.icu 数据与他的日志"
+   "why": "深睡偏少，提早调暗灯光帮助入睡"
   },
   {
-   "title": "晚饭配盘蔬菜",
-   "area": 21,
-   "category": "饮食",
-   "source": "",
-   "url": "",
-   "why": "他的日志趋势"
-  },
-  {
-   "title": "釜山有一场雪",
+   "title": "韩影无可奈何",
    "area": 27,
    "category": "a",
    "source": "",
-   "url": "https://finance.sina.cn/2026-10-17/detail-inivnzss1482723.d.html",
-   "why": "2026 釜山电影节展望亚洲单元获奖影片"
-  },
-  {
-   "title": "屋久岛苔藓林",
-   "area": 28,
-   "category": "远",
-   "source": "",
    "url": "",
-   "why": "体验库"
+   "why": "二〇二五年威尼斯主竞赛韩国片"
   },
   {
-   "title": "你比哑铃温热",
+   "title": "姜茶冒着小云",
    "area": 30,
    "category": "",
-   "source": "",
-   "url": "",
-   "why": "原创现代诗"
-  },
-  {
-   "title": "拍一朵花微距",
-   "area": 26,
-   "category": "",
-   "source": "",
-   "url": "",
-   "why": "库外原创小事"
-  },
-  {
-   "title": "看鸭嘴兽游泳",
-   "area": 28,
-   "category": "近",
-   "source": "",
-   "url": "",
-   "why": "体验库"
-  },
-  {
-   "title": "大风梳着桉树",
-   "area": 30,
-   "category": "",
-   "source": "",
-   "url": "",
-   "why": "原创现代诗"
-  },
-  {
-   "title": "格诺西安舞曲",
-   "area": 27,
-   "category": "f",
-   "source": "",
-   "url": "",
-   "why": "萨蒂吉诺佩蒂的姊妹钢琴组曲，安静助眠"
-  },
-  {
-   "title": "学一套八段锦",
-   "area": 28,
-   "category": "家",
-   "source": "",
-   "url": "",
-   "why": "体验库"
-  },
-  {
-   "title": "锅盖轻轻打嗝",
-   "area": 30,
-   "category": "",
-   "source": "",
-   "url": "",
-   "why": "原创现代诗"
-  },
-  {
-   "title": "睡醒还是周六",
-   "area": 20,
-   "category": "今日",
    "source": "",
    "url": "",
    "why": "今日"
   },
   {
-   "title": "幽香飘散空中",
-   "area": 25,
-   "category": "释义",
-   "source": "",
-   "url": "",
-   "why": "成语库释义"
-  },
-  {
-   "title": "热浪前存好觉",
-   "area": 19,
-   "category": "睡眠",
-   "source": "",
-   "url": "",
-   "why": "intervals.icu 数据与他的日志"
-  },
-  {
-   "title": "陪娃一天够累",
-   "area": 19,
-   "category": "照顾",
-   "source": "",
-   "url": "",
-   "why": "intervals.icu 数据与他的日志"
-  },
-  {
-   "title": "饭后别马上躺",
-   "area": 21,
-   "category": "饮食",
-   "source": "",
-   "url": "",
-   "why": "他的日志趋势"
-  },
-  {
-   "title": "抱娃后揉揉腰",
-   "area": 21,
-   "category": "照顾",
-   "source": "",
-   "url": "",
-   "why": "他的日志趋势"
-  },
-  {
-   "title": "纪录片阿嘎日",
-   "area": 27,
-   "category": "a",
-   "source": "",
-   "url": "https://www.screendaily.com/news/mongolian-satire-zogsool-leads-busan-vision-awards-with-four-prizes/5221459.article",
-   "why": "2026 釜山电影节获奖纪录片，鄂尔多斯草原"
-  },
-  {
-   "title": "阳光躺在沙发",
-   "area": 30,
-   "category": "",
-   "source": "",
-   "url": "",
-   "why": "原创现代诗"
-  },
-  {
-   "title": "桑给巴尔老城",
+   "title": "走熊野古道吧",
    "area": 28,
    "category": "远",
    "source": "",
@@ -188,23 +60,31 @@
    "why": "体验库"
   },
   {
-   "title": "蒸一碗鸡蛋羹",
+   "title": "静息心率回落",
+   "area": 19,
+   "category": "恢复",
+   "source": "",
+   "url": "",
+   "why": "昨天静息心率六十，四周平均约六十五"
+  },
+  {
+   "title": "日落带娃看海",
    "area": 26,
    "category": "",
    "source": "",
    "url": "",
-   "why": "库外原创小事"
+   "why": "晴天傍晚"
   },
   {
-   "title": "浪把正午翻面",
+   "title": "夕光爬上砖墙",
    "area": 30,
    "category": "",
    "source": "",
    "url": "",
-   "why": "原创现代诗"
+   "why": "今日"
   },
   {
-   "title": "海湾跟海豹游",
+   "title": "拍城市蓝调吧",
    "area": 28,
    "category": "近",
    "source": "",
@@ -212,31 +92,23 @@
    "why": "体验库"
   },
   {
-   "title": "和桂玩丢沙包",
-   "area": 26,
-   "category": "",
-   "source": "",
-   "url": "",
-   "why": "库外原创小事"
-  },
-  {
-   "title": "雨天雨树素描",
+   "title": "动画夏日口袋",
    "area": 27,
-   "category": "f",
+   "category": "e",
    "source": "",
    "url": "",
-   "why": "武满彻钢琴小品，雨与日式静气"
+   "why": "二〇二五年日本动画"
   },
   {
-   "title": "芒果流成夕阳",
-   "area": 30,
+   "title": "冷气不如海风",
+   "area": 20,
    "category": "",
    "source": "",
    "url": "",
-   "why": "原创现代诗"
+   "why": "库"
   },
   {
-   "title": "学弹卡林巴琴",
+   "title": "印一本家相册",
    "area": 28,
    "category": "家",
    "source": "",
@@ -244,21 +116,149 @@
    "why": "体验库"
   },
   {
-   "title": "枕头高度刚好",
-   "area": 20,
-   "category": "库",
+   "title": "海在远处打鼾",
+   "area": 30,
+   "category": "",
    "source": "",
    "url": "",
-   "why": "库"
+   "why": "今日"
   },
   {
-   "title": "再吃雪糕揍你",
-   "area": 31,
-   "category": "志村妙妙",
+   "title": "捂着嘴偷偷笑",
+   "area": 25,
+   "category": "成语释义",
    "source": "",
    "url": "",
-   "why": "宠物台词"
+   "why": "掩口胡卢"
+  },
+  {
+   "title": "看远处歇歇眼",
+   "area": 21,
+   "category": "照顾",
+   "source": "",
+   "url": "",
+   "why": "久看屏幕后歇眼"
+  },
+  {
+   "title": "慢呼吸做十次",
+   "area": 19,
+   "category": "压力",
+   "source": "",
+   "url": "",
+   "why": "今天压力指数略高于平均"
+  },
+  {
+   "title": "傍晚多喝点水",
+   "area": 21,
+   "category": "照顾",
+   "source": "",
+   "url": "",
+   "why": "今天口渴"
+  },
+  {
+   "title": "睡前用下牙线",
+   "area": 21,
+   "category": "照顾",
+   "source": "",
+   "url": "",
+   "why": "牙线到期"
+  },
+  {
+   "title": "日剧海的开始",
+   "area": 27,
+   "category": "b",
+   "source": "",
+   "url": "",
+   "why": "二〇二四年日剧"
+  },
+  {
+   "title": "背上站着春天",
+   "area": 30,
+   "category": "",
+   "source": "",
+   "url": "",
+   "why": "今日"
+  },
+  {
+   "title": "走台北大稻埕",
+   "area": 28,
+   "category": "远",
+   "source": "",
+   "url": "",
+   "why": "体验库"
+  },
+  {
+   "title": "傍晚赤脚踩草",
+   "area": 26,
+   "category": "",
+   "source": "",
+   "url": "",
+   "why": "在家日傍晚"
+  },
+  {
+   "title": "雪糕记错了年",
+   "area": 30,
+   "category": "",
+   "source": "",
+   "url": "",
+   "why": "今日"
+  },
+  {
+   "title": "坐缆车看海湾",
+   "area": 28,
+   "category": "近",
+   "source": "",
+   "url": "",
+   "why": "体验库"
+  },
+  {
+   "title": "初次尝到寂寞",
+   "area": 27,
+   "category": "a",
+   "source": "",
+   "url": "",
+   "why": "二〇二六年釜山电影节竞赛片，周迅获最佳女演员"
+  },
+  {
+   "title": "和桂桂吹泡泡",
+   "area": 26,
+   "category": "",
+   "source": "",
+   "url": "",
+   "why": "在家日陪娃"
+  },
+  {
+   "title": "敢倒是因有你",
+   "area": 20,
+   "category": "",
+   "source": "",
+   "url": "",
+   "why": "今日"
+  },
+  {
+   "title": "做全家手印模",
+   "area": 28,
+   "category": "家",
+   "source": "",
+   "url": "",
+   "why": "体验库"
+  },
+  {
+   "title": "风累了趴下来",
+   "area": 30,
+   "category": "",
+   "source": "",
+   "url": "",
+   "why": "今日"
+  },
+  {
+   "title": "娃算啥我扛山",
+   "area": 31,
+   "category": "嘴辣小妖",
+   "source": "",
+   "url": "",
+   "why": "宠物"
   }
  ],
- "text": "下周一起热浪零食先看日期\n喝姜茶不伤睡力量连练三天\n晚饭配盘蔬菜釜山有一场雪\n屋久岛苔藓林你比哑铃温热\n热浪前存好觉陪娃一天够累\n饭后别马上躺抱娃后揉揉腰\n纪录片阿嘎日阳光躺在沙发\n桑给巴尔老城蒸一碗鸡蛋羹\n拍一朵花微距看鸭嘴兽游泳\n大风梳着桉树格诺西安舞曲\n学一套八段锦锅盖轻轻打嗝\n睡醒还是周六幽香飘散空中\n浪把正午翻面海湾跟海豹游\n和桂玩丢沙包雨天雨树素描\n芒果流成夕阳学弹卡林巴琴\n枕头高度刚好再吃雪糕揍你"
+ "text": "晚饭清淡少油睡前早放手机\n蒜蓉粉丝蒸虾八点半调暗灯\n韩影无可奈何姜茶冒着小云\n走熊野古道吧静息心率回落\n看远处歇歇眼慢呼吸做十次\n傍晚多喝点水睡前用下牙线\n日剧海的开始背上站着春天\n走台北大稻埕傍晚赤脚踩草\n日落带娃看海夕光爬上砖墙\n拍城市蓝调吧动画夏日口袋\n冷气不如海风印一本家相册\n海在远处打鼾捂着嘴偷偷笑\n雪糕记错了年坐缆车看海湾\n初次尝到寂寞和桂桂吹泡泡\n敢倒是因有你做全家手印模\n风累了趴下来娃算啥我扛山"
 }
