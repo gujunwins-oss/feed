@@ -1,264 +1,264 @@
 {
- "updated": "2026-12-19T08:23:00Z",
+ "updated": "2026-12-19T09:23:00Z",
  "day_type": "Saturday home day",
  "health_status": "ok",
  "items": [
   {
-   "title": "今天练了两场",
-   "area": 19,
-   "category": "活动",
-   "source": "intervals.icu",
+   "title": "娃睡下就刷牙",
+   "area": 21,
+   "category": "照顾",
+   "source": "今日",
    "url": "",
-   "why": "中午抱娃深蹲三组，傍晚海滩木梯冲刺六趟"
+   "why": "二十点二十三分的洗漱刷牙提示"
   },
   {
-   "title": "睡眠债快还清",
+   "title": "压力偏高早躺",
    "area": 19,
-   "category": "睡眠",
+   "category": "压力",
    "source": "intervals.icu",
    "url": "",
-   "why": "近七天平均睡约八小时，高于四周均值约七点三小时"
+   "why": "昨夜压力指数略高于四周均值"
   },
   {
-   "title": "身体扛得住练",
-   "area": 19,
-   "category": "恢复",
-   "source": "intervals.icu",
+   "title": "牙膏挤出月牙",
+   "area": 30,
+   "category": "诗",
+   "source": "原创",
    "url": "",
-   "why": "心率变异回到常态约二十五，睡眠心率低于四周均值"
+   "why": "原创现代诗句"
   },
   {
-   "title": "甜点换樱桃好",
+   "title": "泡澡不带手机",
+   "area": 28,
+   "category": "家",
+   "source": "库",
+   "url": "",
+   "why": "新体验库：家"
+  },
+  {
+   "title": "饭后蔬果加分",
    "area": 21,
    "category": "饮食",
-   "source": "",
+   "source": "今日",
    "url": "",
-   "why": "晚饭后吃的是水果，好过昨天下午的雪糕"
+   "why": "晚饭后吃了黄瓜番茄和樱桃，值得夸"
   },
   {
-   "title": "犯罪边水往事",
+   "title": "抱桂蹲时挺背",
+   "area": 19,
+   "category": "活动",
+   "source": "今日",
+   "url": "",
+   "why": "明天计划抱孩子深蹲，护住后背"
+  },
+  {
+   "title": "樱桃拌进酸奶",
+   "area": 26,
+   "category": "厨房",
+   "source": "今日",
+   "url": "",
+   "why": "明早早餐的小尝试"
+  },
+  {
+   "title": "动画海兽之子",
    "area": 27,
-   "category": "b",
-   "source": "",
+   "category": "动画",
+   "source": "推荐",
    "url": "",
-   "why": "2024年犯罪剧集，粗粝，重兄弟情"
+   "why": "二零一九年艺术动画电影，海洋意象"
   },
   {
-   "title": "布拉格清晨走",
+   "title": "水槽泡着晚霞",
+   "area": 30,
+   "category": "诗",
+   "source": "原创",
+   "url": "",
+   "why": "原创现代诗句"
+  },
+  {
+   "title": "格拉纳达夕照",
    "area": 28,
    "category": "远",
    "source": "库",
    "url": "",
-   "why": "库"
+   "why": "新体验库：远"
   },
   {
-   "title": "迷迭香守着门",
-   "area": 30,
-   "category": "诗",
-   "source": "",
+   "title": "抓头皮真舒服",
+   "area": 20,
+   "category": "感官",
+   "source": "库",
    "url": "",
-   "why": "今日"
+   "why": "小小的感官享受"
   },
   {
-   "title": "卡斯尔梅恩镇",
+   "title": "听巴赫大提琴",
+   "area": 26,
+   "category": "音乐",
+   "source": "今日",
+   "url": "",
+   "why": "睡前放松"
+  },
+  {
+   "title": "丹德农山晨雾",
    "area": 28,
    "category": "近",
    "source": "库",
    "url": "",
-   "why": "库"
+   "why": "新体验库：近"
   },
   {
-   "title": "天光赖着不走",
-   "area": 30,
-   "category": "诗",
-   "source": "",
-   "url": "",
-   "why": "今日"
-  },
-  {
-   "title": "陪桂读本绘本",
-   "area": 26,
-   "category": "陪娃",
-   "source": "",
-   "url": "",
-   "why": "睡前安静的亲子时间"
-  },
-  {
-   "title": "钢琴童年情景",
+   "title": "午后森林情景",
    "area": 27,
-   "category": "f",
-   "source": "",
+   "category": "音乐",
+   "source": "推荐",
    "url": "",
-   "why": "舒曼钢琴套曲"
+   "why": "舒曼钢琴组曲"
   },
   {
-   "title": "黄瓜是绿冰棍",
-   "area": 20,
-   "category": "今日",
-   "source": "",
-   "url": "",
-   "why": "今日"
-  },
-  {
-   "title": "无酒精鸡尾酒",
-   "area": 28,
-   "category": "家",
-   "source": "库",
-   "url": "",
-   "why": "库"
-  },
-  {
-   "title": "灯在树上排队",
+   "title": "圣诞树值夜班",
    "area": 30,
    "category": "诗",
-   "source": "",
+   "source": "原创",
    "url": "",
-   "why": "今日"
+   "why": "原创现代诗句"
   },
   {
-   "title": "酸奶撒把燕麦",
-   "area": 26,
-   "category": "吃",
-   "source": "",
-   "url": "",
-   "why": "今早的酸奶缺了主食"
-  },
-  {
-   "title": "穿布衣吃素食",
+   "title": "以游戏心处世",
    "area": 25,
    "category": "释义",
-   "source": "",
+   "source": "成语库",
    "url": "",
-   "why": "成语释义"
+   "why": "游戏三昧：以游戏的态度对待一切"
   },
   {
-   "title": "今晚冲个快澡",
-   "area": 21,
-   "category": "照顾",
-   "source": "",
-   "url": "",
-   "why": "记录里几天没记洗澡"
-  },
-  {
-   "title": "眼罩放到枕边",
+   "title": "九点前就关灯",
    "area": 19,
    "category": "睡眠",
-   "source": "intervals.icu",
+   "source": "今日",
    "url": "",
-   "why": "戴眼罩时睡得更好"
+   "why": "目标九点前睡着"
   },
   {
-   "title": "起床冲电解质",
+   "title": "追娃一天辛苦",
    "area": 21,
    "category": "照顾",
-   "source": "",
+   "source": "今日",
    "url": "",
-   "why": "今天上午忘了冲，口一直渴"
+   "why": "带娃日的晚间肯定"
   },
   {
-   "title": "睡前做婴儿式",
+   "title": "枕头收下叹息",
+   "area": 30,
+   "category": "诗",
+   "source": "原创",
+   "url": "",
+   "why": "原创现代诗句"
+  },
+  {
+   "title": "琅勃拉邦托钵",
+   "area": 28,
+   "category": "远",
+   "source": "库",
+   "url": "",
+   "why": "新体验库：远"
+  },
+  {
+   "title": "明早状态在线",
    "area": 19,
    "category": "恢复",
    "source": "intervals.icu",
    "url": "",
-   "why": "今天腿练了两场，睡前放松髋背，不压手腕"
+   "why": "准备度八十八，高于四周均值约七十六"
   },
   {
-   "title": "新加坡默视录",
+   "title": "腰酸平躺屈膝",
+   "area": 19,
+   "category": "照顾",
+   "source": "今日",
+   "url": "",
+   "why": "抱娃后护腰的小动作"
+  },
+  {
+   "title": "明早和桂浇花",
+   "area": 26,
+   "category": "孩子",
+   "source": "今日",
+   "url": "",
+   "why": "带娃日能做的小事"
+  },
+  {
+   "title": "新上战争传说",
    "area": 27,
-   "category": "a",
-   "source": "",
+   "category": "游戏",
+   "source": "推荐",
    "url": "",
-   "why": "2024威尼斯主竞赛，监控与孤独的冷峻城市片"
+   "why": "佣兵小队角色扮演，十二月新资料片"
   },
   {
-   "title": "开普敦桌山顶",
-   "area": 28,
-   "category": "远",
-   "source": "库",
-   "url": "",
-   "why": "库"
-  },
-  {
-   "title": "樱桃藏着夜色",
+   "title": "海风把门关小",
    "area": 30,
    "category": "诗",
-   "source": "",
+   "source": "原创",
    "url": "",
-   "why": "今日"
+   "why": "原创现代诗句"
   },
   {
-   "title": "清晨坐热气球",
+   "title": "吃一顿好早茶",
    "area": 28,
    "category": "近",
    "source": "库",
    "url": "",
-   "why": "库"
+   "why": "新体验库：近"
   },
   {
-   "title": "热毛巾敷眼睛",
-   "area": 26,
-   "category": "身体",
-   "source": "",
-   "url": "",
-   "why": "睡前两分钟放松"
-  },
-  {
-   "title": "睡前抒情小品",
-   "area": 27,
-   "category": "f",
-   "source": "",
-   "url": "",
-   "why": "格里格钢琴抒情小品"
-  },
-  {
-   "title": "衣上星星打盹",
-   "area": 30,
-   "category": "诗",
-   "source": "",
-   "url": "",
-   "why": "今日"
-  },
-  {
-   "title": "被子有太阳味",
+   "title": "咸过才知淡好",
    "area": 20,
-   "category": "库",
+   "category": "反转",
    "source": "库",
    "url": "",
    "why": "库"
   },
   {
-   "title": "一棵树的四季",
+   "title": "给林唱首老歌",
+   "area": 26,
+   "category": "孩子",
+   "source": "今日",
+   "url": "",
+   "why": "带娃日能做的小事"
+  },
+  {
+   "title": "全家睡个午觉",
    "area": 28,
    "category": "家",
    "source": "库",
    "url": "",
-   "why": "库"
+   "why": "新体验库：家"
   },
   {
-   "title": "给林按按小脚",
-   "area": 26,
-   "category": "陪娃",
-   "source": "",
+   "title": "钢琴巡礼之年",
+   "area": 27,
+   "category": "音乐",
+   "source": "推荐",
    "url": "",
-   "why": "睡前给小的做抚触"
+   "why": "李斯特钢琴组曲"
   },
   {
-   "title": "空碗盛满晚风",
+   "title": "小床泊进夜里",
    "area": 30,
    "category": "诗",
-   "source": "",
+   "source": "原创",
    "url": "",
-   "why": "今日"
+   "why": "原创现代诗句"
   },
   {
-   "title": "娃比鬣狗还野",
+   "title": "别看我快去睡",
    "area": 31,
-   "category": "哈莉奎茵",
-   "source": "",
+   "category": "莱蒂哈特",
+   "source": "宠物",
    "url": "",
-   "why": "哈莉奎茵说的"
+   "why": "本小时宠物的台词"
   }
  ],
- "text": "今天练了两场睡眠债快还清\n身体扛得住练甜点换樱桃好\n犯罪边水往事布拉格清晨走\n迷迭香守着门卡斯尔梅恩镇\n今晚冲个快澡眼罩放到枕边\n起床冲电解质睡前做婴儿式\n新加坡默视录开普敦桌山顶\n樱桃藏着夜色清晨坐热气球\n天光赖着不走陪桂读本绘本\n钢琴童年情景黄瓜是绿冰棍\n无酒精鸡尾酒灯在树上排队\n酸奶撒把燕麦穿布衣吃素食\n热毛巾敷眼睛睡前抒情小品\n衣上星星打盹被子有太阳味\n一棵树的四季给林按按小脚\n空碗盛满晚风娃比鬣狗还野"
+ "text": "娃睡下就刷牙压力偏高早躺\n牙膏挤出月牙泡澡不带手机\n饭后蔬果加分抱桂蹲时挺背\n樱桃拌进酸奶动画海兽之子\n九点前就关灯追娃一天辛苦\n枕头收下叹息琅勃拉邦托钵\n明早状态在线腰酸平躺屈膝\n明早和桂浇花新上战争传说\n水槽泡着晚霞格拉纳达夕照\n抓头皮真舒服听巴赫大提琴\n丹德农山晨雾午后森林情景\n圣诞树值夜班以游戏心处世\n海风把门关小吃一顿好早茶\n咸过才知淡好给林唱首老歌\n全家睡个午觉钢琴巡礼之年\n小床泊进夜里别看我快去睡"
 }
