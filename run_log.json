@@ -1,5 +1,341 @@
 [
  {
+  "time": "2026-12-19T03:23:00Z",
+  "day_type": "Saturday home day (holiday, kids home)",
+  "health": {
+   "facets": {
+    "sleep_last_h": 8.54,
+    "sleep_7d_mean_h": 7.84,
+    "sleep_28d_mean_h": 7.29,
+    "hrv_last": 25,
+    "hrv_28d": 25.5,
+    "resting_hr_yesterday": 60,
+    "resting_hr_28d": 65.3,
+    "sleeping_hr_7d": 60.4,
+    "sleeping_hr_28d": 62.4,
+    "stress_index_last": 8.48,
+    "stress_index_28d": 7.77,
+    "steps_7d": 5706,
+    "steps_28d": 7752,
+    "ctl": 6.27,
+    "ctl_42d_peak": 8.6,
+    "ramp": -1.0,
+    "strength_days_in_row": 3,
+    "workout_logged_today": true,
+    "wellness_changed_since_last_run": false
+   },
+   "finding": "Wellness unchanged since 12:23 and most findings already shown in 24 h, so no restatement. Item 1 subtopic 强度 (last two 饮食, 恢复): safety cue for push-ups when the toddler climbs on his back (from his own account). Food: yoghurt tub finished this morning, restock; decide dinner by 4 pm after yesterday's late-dinner stress; UV still above 8, sunscreen. Page B: praise early sleep onset last night, take short breaks while extra family help is around, phone at eye level, earplugs by the bed. No movement prompts: workout logged today, home day.",
+   "line1_subtopic": "强度"
+  },
+  "weather": {
+   "max": 18.6,
+   "min": 13.7,
+   "uv_now": 8.95,
+   "gusts_max": 51.5,
+   "rain_prob": 0,
+   "bom_warning_area": false,
+   "fire_danger_central": "moderate, no total fire ban",
+   "item": "none due (UV shown at 9:23, gusts under 60, no rain)"
+  },
+  "calendar": "no events in the next 10 hours",
+  "citations": "no new scholar alert emails",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news this week December 2026",
+    "top_results": [
+     "December 2026's Biggest Turn-Based RPG Releases (2026-12-02)",
+     "New Turn-Based RPGs to Play - December 12, 2026",
+     "RPGamer Round-Up: December 6 - December 13 (2026)"
+    ],
+    "used": null,
+    "rejected_because": "no isometric story CRPG news within 7 days; Rogue Trader DLC released 8 Dec (older than 7 days)"
+   },
+   {
+    "area": 5,
+    "query": "Underrail OR Encased OR ATOM RPG OR Wasteland OR Tides of Numenera update December 2026",
+    "top_results": [
+     "Underrail Dev Log #74 (older)",
+     "ATOM RPG 2 announced (Feb 2026)"
+    ],
+    "used": null,
+    "rejected_because": "nothing new within 7 days"
+   },
+   {
+    "area": 5,
+    "query": "site check Steam news: site:store.steampowered.com news CRPG isometric December 2026",
+    "top_results": [
+     "Steam Isometric RPG Sale 2026 (Aug 14 2026, ended Aug 19)"
+    ],
+    "used": null,
+    "rejected_because": "sale ended in August"
+   },
+   {
+    "area": 2,
+    "query": "RBA Fed oil price stock market news December 19 2026",
+    "top_results": [
+     "RBA holds at 4.85% (8 Dec 2026)"
+    ],
+    "used": null,
+    "rejected_because": "no rate change or shock this week"
+   },
+   {
+    "area": 27,
+    "query": "2026 威尼斯电影节 金狮奖 获奖影片 中文片名",
+    "top_results": [
+     "澎湃: 第83届威尼斯获奖 (2026-09-13)",
+     "新华网 (2026-09-14)"
+    ],
+    "used": "优秀卒子 (Venice 2026 best screenplay)",
+    "rejected_because": "金狮 女人，未知 and 可能的爱 already shown; 列夫·朗道 too heavy"
+   },
+   {
+    "area": 27,
+    "query": "2025年度 诗集 推荐 豆瓣 年度图书 诗歌",
+    "top_results": [
+     "扬子晚报 豆瓣2025年度读书榜 (2025-12-18)",
+     "新湖南 (2026-01-14)"
+    ],
+    "used": "九诗心 (豆瓣2025年度图书第一)",
+    "rejected_because": "手持一束光 already shown"
+   }
+  ],
+  "recommend_note": "A: 法片优秀卒子 (film 2026, region tag), 动画平家物语 (anime 2022 deep cut, medium tag). B: 短片亨利休格 (2023 short, kin of a director he loves, medium tag), 新上架九诗心 (book 2025, freshness tag). New share: A 1/2, B 1/2.",
+  "thoughts": {
+   "fresh_written": "none (fresh ideas clashed with items in the last 24 h)",
+   "library_used": [
+    "存档那一刻安心 -> 存完档好安心",
+    "收到一封手写信 -> 收到手写的信"
+   ],
+   "live_source_tried": "none this run"
+  },
+  "corner": {
+   "idiom": "涎玉沫珠",
+   "explanation": "水花四溅很美",
+   "pet": "孤独五郎",
+   "pet_line": "肚子饿别硬扛"
+  },
+  "scores": [
+   {
+    "item": "娃爬上背就停",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "酸奶该补货了",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "四点先定晚饭",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "出门抹防晒霜",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "和桂玩木头人",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "法片优秀卒子",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "红球里住着家",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "会安古城灯夜",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "小脖子撑起天",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "坐老蒸汽火车",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "拍一段云延时",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "动画平家物语",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "布毛虫等翅膀",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "后院搭帐篷睡",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "存完档好安心",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "水花四溅很美",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "昨晚入睡挺早",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "有人帮就歇会",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "手机举到眼前",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "耳塞放在床边",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "烤一盘鹰嘴豆",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "短片亨利休格",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "冰块想起河流",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "中山道走宿场",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "砧板记着葱香",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "看一场板球赛",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "听段古典吉他",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "新上架九诗心",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "沙里藏着脚温",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "做一瓶苔藓景",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "收到手写的信",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "肚子饿别硬扛",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "娃爬背就停下",
+    "score": 3,
+    "replaced": true
+   },
+   {
+    "item": "录下娃的声音",
+    "score": 2,
+    "replaced": true
+   },
+   {
+    "item": "睡前读九诗心",
+    "score": 3,
+    "replaced": true
+   },
+   {
+    "item": "存档那刻安心",
+    "score": 3,
+    "replaced": true
+   }
+  ],
+  "checks": {
+   "lengths": true,
+   "cjk_only": true,
+   "simplified": true,
+   "idiom_expl_pos": true,
+   "pet_line_pos": true,
+   "mix_A": true,
+   "mix_B": true,
+   "no_dup_across_pages": true,
+   "no_repeat_24h": true,
+   "poems_new": true,
+   "recommend_new_30d": true,
+   "explore_4d": true,
+   "try_14d": true,
+   "idiom_30d": true,
+   "idiom_in_library": true,
+   "corner_order_BBAAAB": true,
+   "pet_line_new": true,
+   "pet_new_round_draw": true,
+   "item1_subtopic": true,
+   "no_pointing_words": true,
+   "privacy": true,
+   "read_health_folder_interests_roster_pettable_petcard_libraries": true,
+   "health_computed_fresh": true,
+   "required_searches_logged": true,
+   "simplified_mainland_names": true,
+   "one_thought_per_page_good_aftertaste": true,
+   "three_original_poems_per_page": true,
+   "mix_3explore_2try_2recommend": true,
+   "no_reread_rewatch": true,
+   "recommend_arthouse_not_seen": true,
+   "recommend_tag_directions_differ": true,
+   "half_new_2024_2026": true,
+   "explore_season_mix": true,
+   "dish_due": false,
+   "no_news_url_repeat": true
+  }
+ },
+ {
   "time": "2026-12-19T01:23:00Z",
   "day_type": "Saturday home day (holiday, kids home)",
   "health": {

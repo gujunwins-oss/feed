@@ -1,250 +1,250 @@
 {
- "updated": "2026-12-19T01:23:00Z",
+ "updated": "2026-12-19T03:23:00Z",
  "day_type": "Saturday home day",
  "health_status": "ok",
  "items": [
   {
-   "title": "午饭补点主食",
+   "title": "娃爬上背就停",
    "area": 19,
+   "category": "强度",
+   "source": "今日",
+   "url": "",
+   "why": "做俯卧撑时娃会爬上背跳，背和手腕受不住"
+  },
+  {
+   "title": "酸奶该补货了",
+   "area": 21,
    "category": "饮食",
    "source": "",
    "url": "",
-   "why": "早餐没有主食，午饭还没吃"
+   "why": "早餐把最后一盒希腊酸奶吃完了，加餐常靠它"
   },
   {
-   "title": "收着练是对的",
-   "area": 19,
-   "category": "活动",
+   "title": "四点先定晚饭",
+   "area": 21,
+   "category": "饮食",
    "source": "",
    "url": "",
-   "why": "连续三天各有一次小力量训练，今天抱娃深蹲三组后主动收住"
+   "why": "昨天快六点还没定晚饭很烦躁，早点拍板"
   },
   {
-   "title": "陪桂躺着算歇",
-   "area": 19,
-   "category": "恢复",
-   "source": "",
-   "url": "",
-   "why": "intervals.icu 与今日记录"
-  },
-  {
-   "title": "洛迦诺旅与日",
-   "area": 27,
-   "category": "电影",
-   "source": "",
-   "url": "",
-   "why": "推荐"
-  },
-  {
-   "title": "光斜靠在门边",
-   "area": 30,
-   "category": "诗",
-   "source": "",
-   "url": "",
-   "why": "原创诗"
-  },
-  {
-   "title": "高野山住寺院",
-   "area": 28,
-   "category": "远",
-   "source": "",
-   "url": "",
-   "why": "新体验库"
-  },
-  {
-   "title": "明天腿酸正常",
-   "area": 19,
-   "category": "强度",
-   "source": "",
-   "url": "",
-   "why": "intervals.icu 与今日记录"
-  },
-  {
-   "title": "给林拓个手印",
-   "area": 26,
-   "category": "陪娃",
-   "source": "",
-   "url": "",
-   "why": "今天可做"
-  },
-  {
-   "title": "去矿泉镇泡澡",
-   "area": 28,
-   "category": "近",
-   "source": "",
-   "url": "",
-   "why": "新体验库"
-  },
-  {
-   "title": "风翻海的书页",
-   "area": 30,
-   "category": "诗",
-   "source": "",
-   "url": "",
-   "why": "原创诗"
-  },
-  {
-   "title": "组曲儿童园地",
-   "area": 27,
-   "category": "音乐",
-   "source": "",
-   "url": "",
-   "why": "推荐"
-  },
-  {
-   "title": "一天一张照片",
-   "area": 28,
-   "category": "家",
-   "source": "",
-   "url": "",
-   "why": "新体验库"
-  },
-  {
-   "title": "烤一盘彩椒条",
-   "area": 26,
-   "category": "做菜",
-   "source": "",
-   "url": "",
-   "why": "今天可做"
-  },
-  {
-   "title": "空笼留着鸟鸣",
-   "area": 30,
-   "category": "诗",
-   "source": "",
-   "url": "",
-   "why": "原创诗"
-  },
-  {
-   "title": "旧兜摸出钞票",
-   "area": 20,
-   "category": "库",
-   "source": "",
-   "url": "",
-   "why": "库"
-  },
-  {
-   "title": "待人温和可亲",
-   "area": 25,
-   "category": "释义",
-   "source": "",
-   "url": "",
-   "why": "冬日夏云的释义"
-  },
-  {
-   "title": "这壶下午喝完",
-   "area": 19,
+   "title": "出门抹防晒霜",
+   "area": 21,
    "category": "照顾",
    "source": "",
    "url": "",
-   "why": "intervals.icu 与今日记录"
+   "why": "下午紫外线还在八以上"
   },
   {
-   "title": "两点犯困眯会",
-   "area": 19,
-   "category": "睡眠",
+   "title": "和桂玩木头人",
+   "area": 26,
+   "category": "娃",
    "source": "",
    "url": "",
-   "why": "intervals.icu 与今日记录"
+   "why": "在家带娃日，能一起动的小游戏"
   },
   {
-   "title": "放假步数随缘",
-   "area": 19,
-   "category": "活动",
+   "title": "法片优秀卒子",
+   "area": 27,
+   "category": "电影",
+   "source": "2026威尼斯获奖名单",
+   "url": "",
+   "why": "2026威尼斯最佳编剧奖，法国导演新片"
+  },
+  {
+   "title": "红球里住着家",
+   "area": 30,
+   "category": "圣诞",
    "source": "",
    "url": "",
-   "why": "intervals.icu 与今日记录"
+   "why": "圣诞树上的红球映出一家人"
   },
   {
-   "title": "近未来拉撒路",
+   "title": "会安古城灯夜",
+   "area": 28,
+   "category": "远",
+   "source": "库",
+   "url": "",
+   "why": "越南会安灯笼老街"
+  },
+  {
+   "title": "小脖子撑起天",
+   "area": 30,
+   "category": "娃",
+   "source": "",
+   "url": "",
+   "why": "林林趴着练抬头"
+  },
+  {
+   "title": "坐老蒸汽火车",
+   "area": 28,
+   "category": "近",
+   "source": "库",
+   "url": "",
+   "why": "周末开的老蒸汽火车，娃最爱"
+  },
+  {
+   "title": "拍一段云延时",
+   "area": 26,
+   "category": "摄影",
+   "source": "",
+   "url": "",
+   "why": "风大云走得快，适合拍延时"
+  },
+  {
+   "title": "动画平家物语",
    "area": 27,
    "category": "动画",
    "source": "",
    "url": "",
-   "why": "推荐"
+   "why": "2022年山田尚子执导的TV动画，诗意哀愁"
   },
   {
-   "title": "粉毯裹着小梦",
+   "title": "布毛虫等翅膀",
    "area": 30,
-   "category": "诗",
-   "source": "",
-   "url": "",
-   "why": "原创诗"
-  },
-  {
-   "title": "纳米比亚沙丘",
-   "area": 28,
-   "category": "远",
-   "source": "",
-   "url": "",
-   "why": "新体验库"
-  },
-  {
-   "title": "睡前拉伸大腿",
-   "area": 19,
-   "category": "恢复",
-   "source": "",
-   "url": "",
-   "why": "intervals.icu 与今日记录"
-  },
-  {
-   "title": "陪桂玩过家家",
-   "area": 26,
-   "category": "陪娃",
-   "source": "",
-   "url": "",
-   "why": "今天可做"
-  },
-  {
-   "title": "去看一次澳网",
-   "area": 28,
-   "category": "近",
-   "source": "",
-   "url": "",
-   "why": "新体验库"
-  },
-  {
-   "title": "抱你起落如潮",
-   "area": 30,
-   "category": "诗",
-   "source": "",
-   "url": "",
-   "why": "原创诗"
-  },
-  {
-   "title": "游记雨天炎天",
-   "area": 27,
-   "category": "书",
-   "source": "",
-   "url": "",
-   "why": "推荐"
-  },
-  {
-   "title": "后院学打太极",
-   "area": 28,
    "category": "家",
    "source": "",
    "url": "",
-   "why": "新体验库"
+   "why": "客厅里的毛毛虫布垫"
   },
   {
-   "title": "做个水果冰棍",
+   "title": "后院搭帐篷睡",
+   "area": 28,
+   "category": "家",
+   "source": "库",
+   "url": "",
+   "why": "夏夜和娃在后院搭帐篷睡"
+  },
+  {
+   "title": "存完档好安心",
+   "area": 20,
+   "category": "库",
+   "source": "",
+   "url": "",
+   "why": "库：存档那一刻安心"
+  },
+  {
+   "title": "水花四溅很美",
+   "area": 25,
+   "category": "释义",
+   "source": "chengyu.txt",
+   "url": "",
+   "why": "涎玉沫珠：比喻水花四溅的美丽景象"
+  },
+  {
+   "title": "昨晚入睡挺早",
+   "area": 19,
+   "category": "睡眠",
+   "source": "",
+   "url": "",
+   "why": "昨晚九点半多就睡着，睡了八个半小时"
+  },
+  {
+   "title": "有人帮就歇会",
+   "area": 21,
+   "category": "压力",
+   "source": "",
+   "url": "",
+   "why": "假期家里人手多，轮班歇十五分钟"
+  },
+  {
+   "title": "手机举到眼前",
+   "area": 21,
+   "category": "照顾",
+   "source": "",
+   "url": "",
+   "why": "低头看手机久了颈肩紧"
+  },
+  {
+   "title": "耳塞放在床边",
+   "area": 21,
+   "category": "睡眠",
+   "source": "",
+   "url": "",
+   "why": "夜里有噪音时用耳塞"
+  },
+  {
+   "title": "烤一盘鹰嘴豆",
    "area": 26,
-   "category": "陪娃",
+   "category": "厨房",
    "source": "",
    "url": "",
-   "why": "今天可做"
+   "why": "他爱吃豆，烤鹰嘴豆是健康零食"
   },
   {
-   "title": "盐粒落进黄昏",
+   "title": "短片亨利休格",
+   "area": 27,
+   "category": "短片",
+   "source": "",
+   "url": "",
+   "why": "2023年短片，获奥斯卡最佳真人短片，他喜欢的导演之作"
+  },
+  {
+   "title": "冰块想起河流",
    "area": 30,
-   "category": "诗",
+   "category": "夏",
    "source": "",
    "url": "",
-   "why": "原创诗"
+   "why": "夏日冰饮"
   },
   {
-   "title": "沙发陷下刚好",
+   "title": "中山道走宿场",
+   "area": 28,
+   "category": "远",
+   "source": "库",
+   "url": "",
+   "why": "日本中山道江户驿站小镇"
+  },
+  {
+   "title": "砧板记着葱香",
+   "area": 30,
+   "category": "厨房",
+   "source": "",
+   "url": "",
+   "why": "厨房"
+  },
+  {
+   "title": "看一场板球赛",
+   "area": 28,
+   "category": "近",
+   "source": "库",
+   "url": "",
+   "why": "夏天去看一场板球"
+  },
+  {
+   "title": "听段古典吉他",
+   "area": 26,
+   "category": "音乐",
+   "source": "",
+   "url": "",
+   "why": "下午放松"
+  },
+  {
+   "title": "新上架九诗心",
+   "area": 27,
+   "category": "书",
+   "source": "豆瓣2025年度读书榜",
+   "url": "",
+   "why": "豆瓣2025年度图书第一，讲九位古典诗人"
+  },
+  {
+   "title": "沙里藏着脚温",
+   "area": 30,
+   "category": "海边",
+   "source": "",
+   "url": "",
+   "why": "海边沙滩"
+  },
+  {
+   "title": "做一瓶苔藓景",
+   "area": 28,
+   "category": "家",
+   "source": "库",
+   "url": "",
+   "why": "书桌上的苔藓瓶"
+  },
+  {
+   "title": "收到手写的信",
    "area": 20,
    "category": "库",
    "source": "",
@@ -252,13 +252,13 @@
    "why": "库"
   },
   {
-   "title": "先吃饭再谈判",
+   "title": "肚子饿别硬扛",
    "area": 31,
-   "category": "伊丽斯旺",
+   "category": "孤独五郎",
    "source": "",
    "url": "",
-   "why": "本小时宠物"
+   "why": "井之头五郎提醒：饿了就好好吃一顿"
   }
  ],
- "text": "午饭补点主食收着练是对的\n陪桂躺着算歇洛迦诺旅与日\n光斜靠在门边高野山住寺院\n明天腿酸正常给林拓个手印\n这壶下午喝完两点犯困眯会\n放假步数随缘近未来拉撒路\n粉毯裹着小梦纳米比亚沙丘\n睡前拉伸大腿陪桂玩过家家\n去矿泉镇泡澡风翻海的书页\n组曲儿童园地一天一张照片\n烤一盘彩椒条空笼留着鸟鸣\n旧兜摸出钞票待人温和可亲\n去看一次澳网抱你起落如潮\n游记雨天炎天后院学打太极\n做个水果冰棍盐粒落进黄昏\n沙发陷下刚好先吃饭再谈判"
+ "text": "娃爬上背就停酸奶该补货了\n四点先定晚饭出门抹防晒霜\n和桂玩木头人法片优秀卒子\n红球里住着家会安古城灯夜\n昨晚入睡挺早有人帮就歇会\n手机举到眼前耳塞放在床边\n烤一盘鹰嘴豆短片亨利休格\n冰块想起河流中山道走宿场\n小脖子撑起天坐老蒸汽火车\n拍一段云延时动画平家物语\n布毛虫等翅膀后院搭帐篷睡\n存完档好安心水花四溅很美\n砧板记着葱香看一场板球赛\n听段古典吉他新上架九诗心\n沙里藏着脚温做一瓶苔藓景\n收到手写的信肚子饿别硬扛"
 }
