@@ -1,264 +1,264 @@
 {
- "updated": "2026-12-19T20:23:00Z",
+ "updated": "2026-12-19T21:23:00Z",
  "day_type": "Sunday home day",
  "health_status": "ok",
  "items": [
   {
-   "title": "睡短但恢复好",
+   "title": "先把自己顾好",
    "area": 19,
-   "category": "恢复",
-   "source": "intervals.icu",
+   "category": "照顾",
+   "source": "intervals.icu / own logs",
    "url": "",
-   "why": "Sleep 6.0 h last night but HRV 33 vs 28-day mean 25"
+   "why": "Night feed plus a 5 am start; home day ahead, so self-care first"
   },
   {
-   "title": "只睡了六小时",
+   "title": "今早吃得均衡",
    "area": 19,
-   "category": "睡眠",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "Sleep 6.0 h vs 7.3 h 28-day mean; sleep score low"
-  },
-  {
-   "title": "今天二十四度",
-   "area": 22,
-   "category": "早报",
-   "source": "Open-Meteo unavailable; AccuWeather",
-   "url": "",
-   "why": "Max about 24, sunny, no rain"
-  },
-  {
-   "title": "正午防晒要足",
-   "area": 22,
-   "category": "紫外线",
-   "source": "AccuWeather",
-   "url": "",
-   "why": "UV index 11 around 13:00"
-  },
-  {
-   "title": "今天没有安排",
-   "area": 23,
-   "category": "早览",
-   "source": "calendar",
-   "url": "",
-   "why": "No events today"
-  },
-  {
-   "title": "午间车里补觉",
-   "area": 19,
-   "category": "睡眠",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "Short night; home-day car nap about 12:00 to 13:30"
-  },
-  {
-   "title": "西瓜切开黎明",
-   "area": 30,
-   "category": "诗",
-   "source": "原创",
-   "url": "",
-   "why": "Original poem"
-  },
-  {
-   "title": "早餐加份谷物",
-   "area": 21,
    "category": "饮食",
-   "source": "food log",
+   "source": "intervals.icu / own logs",
    "url": "",
-   "why": "Yesterday's breakfast had no grain; gentle nudge"
+   "why": "Breakfast today had wholegrain toast, nuts, fruit and yoghurt"
   },
   {
-   "title": "晴空没有褶皱",
+   "title": "水壶放在手边",
+   "area": 19,
+   "category": "饮食",
+   "source": "intervals.icu / own logs",
+   "url": "",
+   "why": "Yesterday the bottle went missing and he was thirsty all morning"
+  },
+  {
+   "title": "维多利亚夜市",
+   "area": 28,
+   "category": "近",
+   "source": "experiences library",
+   "url": "",
+   "why": "new experience"
+  },
+  {
+   "title": "风摇醒小橘子",
    "area": 30,
    "category": "诗",
-   "source": "原创",
+   "source": "original",
    "url": "",
-   "why": "Original poem"
+   "why": "original poem line"
   },
   {
-   "title": "金熊奖告知信",
+   "title": "盯娃时靠墙蹲",
+   "area": 19,
+   "category": "活动",
+   "source": "intervals.icu / own logs",
+   "url": "",
+   "why": "Home day: a wrist-free move he can do while minding the toddler; fitness drifting down slowly (CTL 6.3, peak 8.6)"
+  },
+  {
+   "title": "俄语片米诺陶",
    "area": 27,
    "category": "电影",
-   "source": "WebSearch",
+   "source": "RECOMMEND",
    "url": "",
-   "why": "2026 Berlinale Golden Bear (Yellow Letters)"
+   "why": "2026 Cannes Grand Jury Prize (Minotaur)"
   },
   {
-   "title": "画一张家地图",
+   "title": "午饭别拖太晚",
+   "area": 19,
+   "category": "饮食",
+   "source": "intervals.icu / own logs",
+   "url": "",
+   "why": "Lunch often slips to 14:00 on home days; eat before the car nap"
+  },
+  {
+   "title": "海把浪叠整齐",
+   "area": 30,
+   "category": "诗",
+   "source": "original",
+   "url": "",
+   "why": "original poem line"
+  },
+  {
+   "title": "和桂画粉笔画",
+   "area": 26,
+   "category": "陪娃",
+   "source": "TRY",
+   "url": "",
+   "why": "small pleasant thing for today"
+  },
+  {
+   "title": "墨镜戴上护眼",
+   "area": 19,
+   "category": "照顾",
+   "source": "intervals.icu / own logs",
+   "url": "",
+   "why": "UV reaches 11 around 13:00 today"
+  },
+  {
+   "title": "早起白赚日出",
+   "area": 20,
+   "category": "今日",
+   "source": "今日",
+   "url": "",
+   "why": "shower thought"
+  },
+  {
+   "title": "蝉声煮沸正午",
+   "area": 30,
+   "category": "诗",
+   "source": "original",
+   "url": "",
+   "why": "original poem line"
+  },
+  {
+   "title": "呼气比吸气长",
+   "area": 19,
+   "category": "压力",
+   "source": "intervals.icu / own logs",
+   "url": "",
+   "why": "Early, short night; a calming breath pattern"
+  },
+  {
+   "title": "奶香停在袖口",
+   "area": 30,
+   "category": "诗",
+   "source": "original",
+   "url": "",
+   "why": "original poem line"
+  },
+  {
+   "title": "酒量不看身材",
+   "area": 25,
+   "category": "成语释义",
+   "source": "chengyu.txt",
+   "url": "",
+   "why": "酒有别肠: 酒量大小与身材高矮无关"
+  },
+  {
+   "title": "累了就说出来",
+   "area": 19,
+   "category": "压力",
+   "source": "intervals.icu / own logs",
+   "url": "",
+   "why": "Long run of early starts; ask for a break when tired"
+  },
+  {
+   "title": "睡醒问题变小",
+   "area": 20,
+   "category": "库",
+   "source": "库",
+   "url": "",
+   "why": "shower thought"
+  },
+  {
+   "title": "晨光数着玩具",
+   "area": 30,
+   "category": "诗",
+   "source": "original",
+   "url": "",
+   "why": "original poem line"
+  },
+  {
+   "title": "樱桃别再囤着",
+   "area": 19,
+   "category": "饮食",
+   "source": "intervals.icu / own logs",
+   "url": "",
+   "why": "Fruit as the afternoon snack instead of sweets"
+  },
+  {
+   "title": "钢琴曲无词歌",
+   "area": 27,
+   "category": "音乐",
+   "source": "RECOMMEND",
+   "url": "",
+   "why": "Mendelssohn, Songs without Words"
+  },
+  {
+   "title": "踮脚尖三十下",
+   "area": 19,
+   "category": "活动",
+   "source": "intervals.icu / own logs",
+   "url": "",
+   "why": "Home-day move while minding a child"
+  },
+  {
+   "title": "学认三种鸟叫",
    "area": 28,
    "category": "家",
    "source": "experiences library",
    "url": "",
-   "why": "Home-day experience with the toddler"
+   "why": "new experience"
   },
   {
-   "title": "录桂唱首儿歌",
+   "title": "熟果敲响草地",
+   "area": 30,
+   "category": "诗",
+   "source": "original",
+   "url": "",
+   "why": "original poem line"
+  },
+  {
+   "title": "晚上热敷肩颈",
+   "area": 19,
+   "category": "照顾",
+   "source": "intervals.icu / own logs",
+   "url": "",
+   "why": "Carrying the toddler loads the back and neck"
+  },
+  {
+   "title": "桉树抖落清香",
+   "area": 30,
+   "category": "诗",
+   "source": "original",
+   "url": "",
+   "why": "original poem line"
+  },
+  {
+   "title": "拍桂的小脚丫",
    "area": 26,
-   "category": "陪娃",
-   "source": "今日",
+   "category": "摄影",
+   "source": "TRY",
    "url": "",
-   "why": "Small home-day pleasure with the toddler"
+   "why": "small pleasant thing for today"
   },
   {
-   "title": "海把早晨推来",
-   "area": 30,
-   "category": "诗",
-   "source": "原创",
-   "url": "",
-   "why": "Original poem"
-  },
-  {
-   "title": "留灯也是种爱",
-   "area": 20,
-   "category": "库",
-   "source": "库",
-   "url": "",
-   "why": "Library line compressed"
-  },
-  {
-   "title": "麻雀啄亮屋檐",
-   "area": 30,
-   "category": "诗",
-   "source": "原创",
-   "url": "",
-   "why": "Original poem"
-  },
-  {
-   "title": "别有新鲜境界",
-   "area": 25,
-   "category": "释义",
-   "source": "chengyu.txt",
-   "url": "",
-   "why": "Gloss of 另有洞天"
-  },
-  {
-   "title": "今天允许偷懒",
+   "title": "牙线今晚补上",
    "area": 19,
    "category": "照顾",
-   "source": "intervals.icu",
+   "source": "intervals.icu / own logs",
    "url": "",
-   "why": "Home day after a broken night: lower the bar"
+   "why": "Floss missed last night"
   },
   {
-   "title": "八点半就上床",
+   "title": "小手攥紧衣角",
+   "area": 30,
+   "category": "诗",
+   "source": "original",
+   "url": "",
+   "why": "original poem line"
+  },
+  {
+   "title": "明天推车快走",
    "area": 19,
-   "category": "睡眠",
-   "source": "intervals.icu",
+   "category": "活动",
+   "source": "intervals.icu / own logs",
    "url": "",
-   "why": "Catch up tonight after a short night"
+   "why": "Weekday plan: pram walk is his reliable exercise; steps 7-day 5,600 vs 7,400"
   },
   {
-   "title": "趁早晒会太阳",
-   "area": 21,
-   "category": "身体",
-   "source": "AccuWeather",
-   "url": "",
-   "why": "Morning sun before UV peaks at midday"
-  },
-  {
-   "title": "抱娃用腿发力",
-   "area": 21,
-   "category": "照顾",
-   "source": "exercise log",
-   "url": "",
-   "why": "Carrying the toddler strains his back: lift with the legs"
-  },
-  {
-   "title": "午饭多点青菜",
-   "area": 21,
+   "title": "黄瓜泡水解渴",
+   "area": 19,
    "category": "饮食",
-   "source": "food log",
+   "source": "intervals.icu / own logs",
    "url": "",
-   "why": "Processed-meat pizza last night; add vegetables"
+   "why": "Healthy drink idea; he likes cucumbers"
   },
   {
-   "title": "门铃还在打盹",
-   "area": 30,
-   "category": "诗",
-   "source": "原创",
-   "url": "",
-   "why": "Original poem"
-  },
-  {
-   "title": "转转肩颈十圈",
-   "area": 21,
-   "category": "身体",
-   "source": "general",
-   "url": "",
-   "why": "Two-minute mobility break"
-  },
-  {
-   "title": "下午一杯姜茶",
-   "area": 21,
-   "category": "饮品",
-   "source": "food log",
-   "url": "",
-   "why": "Caffeine-free ginger tea he started yesterday"
-  },
-  {
-   "title": "娃的笑掉满地",
-   "area": 30,
-   "category": "诗",
-   "source": "原创",
-   "url": "",
-   "why": "Original poem"
-  },
-  {
-   "title": "光死去的夏天",
-   "area": 27,
-   "category": "动画",
-   "source": "WebSearch",
-   "url": "",
-   "why": "2025 rural folk-horror anime, quiet summer mood"
-  },
-  {
-   "title": "直岛看美术馆",
-   "area": 28,
-   "category": "远",
-   "source": "experiences library",
-   "url": "",
-   "why": "Concrete art museums on a Japanese island"
-  },
-  {
-   "title": "和桂吹蒲公英",
-   "area": 26,
-   "category": "陪娃",
-   "source": "今日",
-   "url": "",
-   "why": "Sunny morning game with the toddler"
-  },
-  {
-   "title": "咖啡还没醒透",
-   "area": 30,
-   "category": "诗",
-   "source": "原创",
-   "url": "",
-   "why": "Original poem"
-  },
-  {
-   "title": "光脚踩净地板",
-   "area": 20,
-   "category": "库",
-   "source": "库",
-   "url": "",
-   "why": "Library line compressed"
-  },
-  {
-   "title": "沙发还留着梦",
-   "area": 30,
-   "category": "诗",
-   "source": "原创",
-   "url": "",
-   "why": "Original poem"
-  },
-  {
-   "title": "辛苦我来作证",
+   "title": "没掌声也照弹",
    "area": 31,
-   "category": "绫里千寻",
-   "source": "宠物名表",
+   "category": "强尼银手",
+   "source": "pet",
    "url": "",
-   "why": "Pet line in character"
+   "why": "Johnny Silverhand: keep playing without applause"
   }
  ],
- "text": "睡短但恢复好只睡了六小时\n今天二十四度正午防晒要足\n今天没有安排午间车里补觉\n西瓜切开黎明早餐加份谷物\n今天允许偷懒八点半就上床\n趁早晒会太阳抱娃用腿发力\n午饭多点青菜门铃还在打盹\n转转肩颈十圈下午一杯姜茶\n晴空没有褶皱金熊奖告知信\n画一张家地图录桂唱首儿歌\n海把早晨推来留灯也是种爱\n麻雀啄亮屋檐别有新鲜境界\n娃的笑掉满地光死去的夏天\n直岛看美术馆和桂吹蒲公英\n咖啡还没醒透光脚踩净地板\n沙发还留着梦辛苦我来作证"
+ "text": "先把自己顾好今早吃得均衡\n水壶放在手边维多利亚夜市\n风摇醒小橘子盯娃时靠墙蹲\n俄语片米诺陶午饭别拖太晚\n累了就说出来睡醒问题变小\n晨光数着玩具樱桃别再囤着\n钢琴曲无词歌踮脚尖三十下\n学认三种鸟叫熟果敲响草地\n海把浪叠整齐和桂画粉笔画\n墨镜戴上护眼早起白赚日出\n蝉声煮沸正午呼气比吸气长\n奶香停在袖口酒量不看身材\n晚上热敷肩颈桉树抖落清香\n拍桂的小脚丫牙线今晚补上\n小手攥紧衣角明天推车快走\n黄瓜泡水解渴没掌声也照弹"
 }
