@@ -1,5 +1,231 @@
 [
  {
+  "time": "2026-12-19T01:23:00Z",
+  "day_type": "Saturday home day (holiday, kids home)",
+  "health": {
+   "facets": {
+    "sleep_last_h": 8.54,
+    "sleep_7d_mean_h": 8.0,
+    "sleep_28d_mean_h": 7.29,
+    "deep_7d_min": 27,
+    "deep_28d_min": 42,
+    "hrv_last": 25,
+    "hrv_7d": 25.6,
+    "hrv_28d": 25.5,
+    "sleeping_hr_last": 59,
+    "sleeping_hr_28d": 62.4,
+    "stress_index_last": 8.48,
+    "stress_index_28d": 7.77,
+    "readiness_7d": 86.3,
+    "strain_today": -0.36,
+    "steps_7d": 5332,
+    "steps_28d": 7752,
+    "ctl": 6.27,
+    "ctl_42d_peak": 8.6,
+    "strength_sessions_consecutive_days": 3,
+    "today_session_min_ge_120": 1.4,
+    "workout_logged_today": true,
+    "wellness_changed_since_last_run": false
+   },
+   "finding": "Item 1 subtopic 饮食 (last two 恢复, 强度): breakfast had no carbohydrate and lunch not yet eaten, so add a staple at lunch. Movement: a small strength session logged today (third day running); he stopped early to avoid soreness, affirmed; no movement prompts after a logged workout. Body: resting alongside the napping toddler counts as recovery; mild leg soreness tomorrow is normal. Page B: finish the electrolyte drink over the afternoon, short nap if drowsy around 2 pm (pattern seen before), holiday step count is fine, stretch thighs before bed. Shower/shave/floss/processed-meat items already shown within 24 h, so skipped.",
+   "line1_subtopic": "饮食"
+  },
+  "weather": {
+   "max": 18.1,
+   "min": 13.7,
+   "uv_max": 9.0,
+   "gusts_max": 51.5,
+   "rain_prob": 0,
+   "bom_warning_area": false,
+   "fire_danger_central": "moderate, no total fire ban",
+   "thunderstorm_asthma": "no storms forecast, skipped",
+   "item": "none due (UV already shown today, gusts under 60, no rain)"
+  },
+  "calendar": "no events in the next 10 hours",
+  "citations": "no new scholar alert emails",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news December 19 2026",
+    "top_results": [
+     "Wolcen II 2027 roadmap (2026-12-07)",
+     "Owlcat Isometric Sale 2026 (Aug 2026)",
+     "Swordhaven: Iron Conspiracy full launch roadmap (older)",
+     "Top 10 upcoming isometric RPGs 2027 (list)"
+    ],
+    "used": null,
+    "rejected_because": "nothing new within 7 days; Wolcen is an action RPG; Swordhaven already reviewed earlier"
+   },
+   {
+    "area": 5,
+    "query": "Owlcat OR Larian OR inXile OR Obsidian RPG patch mod announcement December 2026",
+    "top_results": [
+     "BG3 2026 hotfixes (Feb 2026)",
+     "Avowed anniversary update delay (older)",
+     "Larian 28th hotfix (older)"
+    ],
+    "used": null,
+    "rejected_because": "all older than 7 days"
+   },
+   {
+    "area": 5,
+    "query": "site check Rock Paper Shotgun: site:rockpapershotgun.com RPG December 2026",
+    "top_results": [
+     "RPS feed on Steam",
+     "RPGamer round-up Dec 6-13 (2026)",
+     "PC Gamer December 2026 archive"
+    ],
+    "used": null,
+    "rejected_because": "no new item for a game he would like within 7 days"
+   },
+   {
+    "area": 2,
+    "query": "RBA interest rate oil price market news this week December 19 2026",
+    "top_results": [
+     "RBA holds at 4.85% (8 Dec 2026)",
+     "AMP Oliver's Insights Dec 2026",
+     "Westpac: RBA last hold of the year"
+    ],
+    "used": null,
+    "rejected_because": "rate decision was 11 days ago and unchanged; no shock this week"
+   },
+   {
+    "area": 27,
+    "query": "豆瓣2025年度读书榜单 诗歌 年度诗集",
+    "top_results": [
+     "豆瓣 doulists of 2024-2025 poetry books",
+     "理想国2025年书单"
+    ],
+    "used": null,
+    "rejected_because": "no single verifiable new poetry collection title in results"
+   },
+   {
+    "area": 27,
+    "query": "剧场版 孤独的美食家 2025 上映 松重丰 豆瓣",
+    "top_results": [
+     "The Paper interview (2025)",
+     "eiga.com 劇映画 孤独のグルメ (released 2025-01-10)"
+    ],
+    "used": null,
+    "rejected_because": "confirmed, but the title was already shown on 2026-12-18 (recommended.txt)"
+   },
+   {
+    "area": 27,
+    "query": "葬送的芙莉莲 第二季 2026年1月 播出",
+    "top_results": [
+     "anihk: season 2 from January 2026",
+     "hypebeast: S2 release date"
+    ],
+    "used": null,
+    "rejected_because": "confirmed, but already shown on 2026-12-18"
+   }
+  ],
+  "recommend_note": "Page A: 洛迦诺旅与日 (film 2025, Locarno Golden Leopard, award tag), 组曲儿童园地 (piano suite, medium tag). Page B: 近未来拉撒路 (anime 2025, by the director of a roster-source series; era tag), 游记雨天炎天 (travel essays, older deep cut; medium tag). New-work share: A 1/1, B 1/2.",
+  "thoughts": {
+   "fresh_written": "none (fresh ideas clashed with items shown in the last 24 h)",
+   "library_used": [
+    "旧衣兜里摸到钱 -> 旧兜摸出钞票",
+    "沙发陷下去刚好 -> 沙发陷下刚好"
+   ],
+   "live_source_tried": "none this run"
+  },
+  "corner": {
+   "idiom": "冬日夏云",
+   "explanation": "待人温和可亲",
+   "pet": "伊丽斯旺",
+   "pet_line": "先吃饭再谈判"
+  },
+  "scores": [
+   {
+    "item": "三天连练没断",
+    "score": 3,
+    "replaced": true
+   },
+   {
+    "item": "美食家剧场版",
+    "score": 2,
+    "replaced": true
+   },
+   {
+    "item": "今晚冲个快澡",
+    "score": 3,
+    "replaced": true
+   },
+   {
+    "item": "加工肉歇一天",
+    "score": 3,
+    "replaced": true
+   },
+   {
+    "item": "心率变异很稳",
+    "score": 3,
+    "replaced": true
+   },
+   {
+    "item": "睡醒问题变小",
+    "score": 2,
+    "replaced": true
+   },
+   {
+    "item": "午饭补点主食",
+    "score": 5,
+    "replaced": false
+   },
+   {
+    "item": "收着练是对的",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "陪桂躺着算歇",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "先吃饭再谈判",
+    "score": 4,
+    "replaced": false
+   }
+  ],
+  "checks": {
+   "lengths": true,
+   "cjk_only": true,
+   "simplified": true,
+   "idiom_expl_pos": true,
+   "pet_line_pos": true,
+   "mix_A": true,
+   "mix_B": true,
+   "no_dup_across_pages": true,
+   "no_repeat_24h": true,
+   "poems_new": true,
+   "recommend_new_30d": true,
+   "explore_4d": true,
+   "try_14d": true,
+   "idiom_30d": true,
+   "idiom_in_library": true,
+   "pet_in_table": true,
+   "corner_order_BBAAAB": true,
+   "item1_subtopic": true,
+   "recommend_format": true,
+   "read_health_folder_interests_roster_pettable_petcard_libraries": true,
+   "health_computed_fresh": true,
+   "required_searches_logged": true,
+   "simplified_mainland_names": true,
+   "one_thought_per_page_good_aftertaste": true,
+   "three_original_poems_per_page": true,
+   "mix_3explore_2try_2recommend": true,
+   "no_reread_rewatch": true,
+   "recommend_arthouse_not_seen": true,
+   "recommend_tag_directions_differ": true,
+   "half_new_2024_2026": true,
+   "explore_season_mix": true,
+   "dish_due": false,
+   "pet_new_round_draw": true,
+   "pet_line_new": true,
+   "privacy": true
+  }
+ },
+ {
   "time": "2026-12-19T00:23:00Z",
   "day_type": "Saturday home day (holiday, kids home)",
   "health": {

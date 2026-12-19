@@ -1,264 +1,264 @@
 {
- "updated": "2026-12-19T00:23:00Z",
- "day_type": "home",
+ "updated": "2026-12-19T01:23:00Z",
+ "day_type": "Saturday home day",
  "health_status": "ok",
  "items": [
   {
-   "title": "这周恢复满格",
+   "title": "午饭补点主食",
    "area": 19,
-   "category": "恢复",
-   "source": "intervals.icu",
+   "category": "饮食",
+   "source": "",
    "url": "",
-   "why": "7-day readiness mean 85 vs 28-day 76.5; HRV in his band, sleeping HR below baseline"
+   "why": "早餐没有主食，午饭还没吃"
   },
   {
-   "title": "沙滩追浪跑跑",
+   "title": "收着练是对的",
    "area": 19,
    "category": "活动",
-   "source": "intervals.icu",
+   "source": "",
    "url": "",
-   "why": "home day: effort via play with the toddler; minutes at or above 120 bpm this week down to about 9 after last week's long walk aged out"
+   "why": "连续三天各有一次小力量训练，今天抱娃深蹲三组后主动收住"
   },
   {
-   "title": "午睡别刷手机",
+   "title": "陪桂躺着算歇",
    "area": 19,
-   "category": "睡眠",
-   "source": "intervals.icu",
+   "category": "恢复",
+   "source": "",
    "url": "",
-   "why": "protect the midday car nap; phone is the weak point"
+   "why": "intervals.icu 与今日记录"
   },
   {
-   "title": "出门戴顶帽子",
-   "area": 19,
-   "category": "照顾",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "UV index peaks near 9 this afternoon though only 18 degrees"
-  },
-  {
-   "title": "大风里吹泡泡",
-   "area": 26,
-   "category": "陪娃",
-   "source": "今日",
-   "url": "",
-   "why": "small pleasant thing for a home day"
-  },
-  {
-   "title": "橘树挂满小灯",
-   "area": 30,
-   "category": "诗",
-   "source": "original",
-   "url": "",
-   "why": "original line, image from today"
-  },
-  {
-   "title": "带娃去摘草莓",
-   "area": 28,
-   "category": "近",
-   "source": "library",
-   "url": "",
-   "why": "experiences library"
-  },
-  {
-   "title": "戛纳突如其来",
+   "title": "洛迦诺旅与日",
    "area": 27,
    "category": "电影",
-   "source": "recommend",
+   "source": "",
    "url": "",
-   "why": "2026 Cannes competition (Best Actress); new film by the director of Drive My Car"
+   "why": "推荐"
   },
   {
-   "title": "逆光拍桂剪影",
-   "area": 26,
-   "category": "摄影",
-   "source": "今日",
-   "url": "",
-   "why": "small pleasant thing for a home day"
-  },
-  {
-   "title": "奶嗝像个句号",
+   "title": "光斜靠在门边",
    "area": 30,
    "category": "诗",
-   "source": "original",
+   "source": "",
    "url": "",
-   "why": "original line, image from today"
+   "why": "原创诗"
   },
   {
-   "title": "走京都老巷子",
+   "title": "高野山住寺院",
    "area": 28,
    "category": "远",
-   "source": "library",
+   "source": "",
    "url": "",
-   "why": "experiences library"
+   "why": "新体验库"
   },
   {
-   "title": "日剧和歌子酒",
-   "area": 27,
-   "category": "剧集",
-   "source": "recommend",
+   "title": "明天腿酸正常",
+   "area": 19,
+   "category": "强度",
+   "source": "",
    "url": "",
-   "why": "quiet Japanese food-and-drink drama, kin of 孤独的美食家 and 深夜食堂"
+   "why": "intervals.icu 与今日记录"
   },
   {
-   "title": "后院放鸟浴盆",
+   "title": "给林拓个手印",
+   "area": 26,
+   "category": "陪娃",
+   "source": "",
+   "url": "",
+   "why": "今天可做"
+  },
+  {
+   "title": "去矿泉镇泡澡",
    "area": 28,
-   "category": "家",
-   "source": "library",
+   "category": "近",
+   "source": "",
    "url": "",
-   "why": "experiences library"
+   "why": "新体验库"
   },
   {
-   "title": "冷饭梦见热锅",
+   "title": "风翻海的书页",
    "area": 30,
    "category": "诗",
-   "source": "original",
+   "source": "",
    "url": "",
-   "why": "original line, image from today"
+   "why": "原创诗"
   },
   {
-   "title": "收衣满手阳光",
+   "title": "组曲儿童园地",
+   "area": 27,
+   "category": "音乐",
+   "source": "",
+   "url": "",
+   "why": "推荐"
+  },
+  {
+   "title": "一天一张照片",
+   "area": 28,
+   "category": "家",
+   "source": "",
+   "url": "",
+   "why": "新体验库"
+  },
+  {
+   "title": "烤一盘彩椒条",
+   "area": 26,
+   "category": "做菜",
+   "source": "",
+   "url": "",
+   "why": "今天可做"
+  },
+  {
+   "title": "空笼留着鸟鸣",
+   "area": 30,
+   "category": "诗",
+   "source": "",
+   "url": "",
+   "why": "原创诗"
+  },
+  {
+   "title": "旧兜摸出钞票",
    "area": 20,
    "category": "库",
-   "source": "thoughts",
+   "source": "",
    "url": "",
    "why": "库"
   },
   {
-   "title": "及时把握欢乐",
+   "title": "待人温和可亲",
    "area": 25,
    "category": "释义",
-   "source": "chengyu.txt",
+   "source": "",
    "url": "",
-   "why": "gloss of 秉烛夜游 from chengyu.txt"
+   "why": "冬日夏云的释义"
   },
   {
-   "title": "陪桂踢会儿球",
-   "area": 19,
-   "category": "活动",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "wrist-free, child-compatible movement for a home day"
-  },
-  {
-   "title": "三点备好加餐",
-   "area": 19,
-   "category": "饮食",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "hungry by mid-afternoon on several recent days"
-  },
-  {
-   "title": "晚饭后走一圈",
-   "area": 19,
-   "category": "活动",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "gentle family walk, no pressure on a home day"
-  },
-  {
-   "title": "傍晚泡个热脚",
+   "title": "这壶下午喝完",
    "area": 19,
    "category": "照顾",
-   "source": "intervals.icu",
+   "source": "",
    "url": "",
-   "why": "cool evening; wind-down before the early-sleep goal"
+   "why": "intervals.icu 与今日记录"
   },
   {
-   "title": "做个凉拌黄瓜",
-   "area": 26,
-   "category": "做菜",
-   "source": "今日",
+   "title": "两点犯困眯会",
+   "area": 19,
+   "category": "睡眠",
+   "source": "",
    "url": "",
-   "why": "small pleasant thing for a home day"
+   "why": "intervals.icu 与今日记录"
   },
   {
-   "title": "正午收起影子",
-   "area": 30,
-   "category": "诗",
-   "source": "original",
+   "title": "放假步数随缘",
+   "area": 19,
+   "category": "活动",
+   "source": "",
    "url": "",
-   "why": "original line, image from today"
+   "why": "intervals.icu 与今日记录"
   },
   {
-   "title": "走奥特韦树顶",
-   "area": 28,
-   "category": "近",
-   "source": "library",
-   "url": "",
-   "why": "experiences library"
-  },
-  {
-   "title": "开拓者拥王者",
+   "title": "近未来拉撒路",
    "area": 27,
-   "category": "游戏",
-   "source": "recommend",
+   "category": "动画",
+   "source": "",
    "url": "",
-   "why": "isometric story CRPG by Owlcat, kin of a game shown before"
+   "why": "推荐"
   },
   {
-   "title": "躺草地伸个腰",
-   "area": 26,
-   "category": "身体",
-   "source": "今日",
-   "url": "",
-   "why": "small pleasant thing for a home day"
-  },
-  {
-   "title": "鸟鸣钉在篱笆",
+   "title": "粉毯裹着小梦",
    "area": 30,
    "category": "诗",
-   "source": "original",
+   "source": "",
    "url": "",
-   "why": "original line, image from today"
+   "why": "原创诗"
   },
   {
-   "title": "看阿里山云海",
+   "title": "纳米比亚沙丘",
    "area": 28,
    "category": "远",
-   "source": "library",
+   "source": "",
    "url": "",
-   "why": "experiences library"
+   "why": "新体验库"
   },
   {
-   "title": "钢琴雪上足迹",
-   "area": 27,
-   "category": "音乐",
-   "source": "recommend",
+   "title": "睡前拉伸大腿",
+   "area": 19,
+   "category": "恢复",
+   "source": "",
    "url": "",
-   "why": "Debussy piano prelude, still and wintry"
+   "why": "intervals.icu 与今日记录"
   },
   {
-   "title": "连看一周日落",
+   "title": "陪桂玩过家家",
+   "area": 26,
+   "category": "陪娃",
+   "source": "",
+   "url": "",
+   "why": "今天可做"
+  },
+  {
+   "title": "去看一次澳网",
    "area": 28,
-   "category": "家",
-   "source": "library",
+   "category": "近",
+   "source": "",
    "url": "",
-   "why": "experiences library"
+   "why": "新体验库"
   },
   {
-   "title": "潮水退成蕾丝",
+   "title": "抱你起落如潮",
    "area": 30,
    "category": "诗",
-   "source": "original",
+   "source": "",
    "url": "",
-   "why": "original line, image from today"
+   "why": "原创诗"
   },
   {
-   "title": "树荫下风最甜",
+   "title": "游记雨天炎天",
+   "area": 27,
+   "category": "书",
+   "source": "",
+   "url": "",
+   "why": "推荐"
+  },
+  {
+   "title": "后院学打太极",
+   "area": 28,
+   "category": "家",
+   "source": "",
+   "url": "",
+   "why": "新体验库"
+  },
+  {
+   "title": "做个水果冰棍",
+   "area": 26,
+   "category": "陪娃",
+   "source": "",
+   "url": "",
+   "why": "今天可做"
+  },
+  {
+   "title": "盐粒落进黄昏",
+   "area": 30,
+   "category": "诗",
+   "source": "",
+   "url": "",
+   "why": "原创诗"
+  },
+  {
+   "title": "沙发陷下刚好",
    "area": 20,
-   "category": "今日",
-   "source": "thoughts",
+   "category": "库",
+   "source": "",
    "url": "",
-   "why": "今日"
+   "why": "库"
   },
   {
-   "title": "礼轻情意深重",
-   "area": 25,
-   "category": "释义",
-   "source": "chengyu.txt",
+   "title": "先吃饭再谈判",
+   "area": 31,
+   "category": "伊丽斯旺",
+   "source": "",
    "url": "",
-   "why": "gloss of 千里鹅毛 from chengyu.txt"
+   "why": "本小时宠物"
   }
  ],
- "text": "这周恢复满格沙滩追浪跑跑\n午睡别刷手机出门戴顶帽子\n大风里吹泡泡橘树挂满小灯\n带娃去摘草莓戛纳突如其来\n陪桂踢会儿球三点备好加餐\n晚饭后走一圈傍晚泡个热脚\n做个凉拌黄瓜正午收起影子\n走奥特韦树顶开拓者拥王者\n逆光拍桂剪影奶嗝像个句号\n走京都老巷子日剧和歌子酒\n后院放鸟浴盆冷饭梦见热锅\n收衣满手阳光及时把握欢乐\n躺草地伸个腰鸟鸣钉在篱笆\n看阿里山云海钢琴雪上足迹\n连看一周日落潮水退成蕾丝\n树荫下风最甜礼轻情意深重"
+ "text": "午饭补点主食收着练是对的\n陪桂躺着算歇洛迦诺旅与日\n光斜靠在门边高野山住寺院\n明天腿酸正常给林拓个手印\n这壶下午喝完两点犯困眯会\n放假步数随缘近未来拉撒路\n粉毯裹着小梦纳米比亚沙丘\n睡前拉伸大腿陪桂玩过家家\n去矿泉镇泡澡风翻海的书页\n组曲儿童园地一天一张照片\n烤一盘彩椒条空笼留着鸟鸣\n旧兜摸出钞票待人温和可亲\n去看一次澳网抱你起落如潮\n游记雨天炎天后院学打太极\n做个水果冰棍盐粒落进黄昏\n沙发陷下刚好先吃饭再谈判"
 }
