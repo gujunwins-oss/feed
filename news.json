@@ -1,16 +1,8 @@
 {
- "updated": "2026-12-20T02:23:00Z",
+ "updated": "2026-12-20T03:23:00Z",
  "day_type": "Sunday home day",
  "health_status": "ok",
  "items": [
-  {
-   "title": "午饭油晚饭素",
-   "area": 19,
-   "category": "饮食",
-   "source": "intervals.icu / own logs",
-   "url": "",
-   "why": "Lunch was a fried-chicken ramen and few vegetables so far today (food log); balance with a vegetable dinner"
-  },
   {
    "title": "明晚波斯长夜",
    "area": 21,
@@ -20,245 +12,253 @@
    "why": "festivals.md eve line for 2026-12-21"
   },
   {
-   "title": "握方向盘松肩",
-   "area": 21,
+   "title": "抱娃也算锻炼",
+   "area": 19,
+   "category": "活动",
+   "source": "intervals.icu / own logs",
+   "url": "",
+   "why": "Steps are below his 28-day average this week, but carrying the toddler all day is real effort the step count misses"
+  },
+  {
+   "title": "久坐后起身走",
+   "area": 19,
    "category": "照顾",
    "source": "intervals.icu / own logs",
    "url": "",
-   "why": "Driving at midday; relax the shoulders"
+   "why": "Long stretch sitting in the car today; a short walk resets the back"
   },
   {
-   "title": "山楂泡水解腻",
-   "area": 21,
+   "title": "午后温柠檬水",
+   "area": 19,
    "category": "饮品",
    "source": "intervals.icu / own logs",
    "url": "",
-   "why": "Caffeine-free drink after an oily lunch"
+   "why": "Afternoon caffeine-free drink"
   },
   {
-   "title": "后座传来鼾声",
+   "title": "抱娃前先收腹",
+   "area": 19,
+   "category": "照顾",
+   "source": "intervals.icu / own logs",
+   "url": "",
+   "why": "Carrying the toddler has strained his back; brace before lifting"
+  },
+  {
+   "title": "晚饭拍盘黄瓜",
+   "area": 19,
+   "category": "饮食",
+   "source": "intervals.icu / own logs",
+   "url": "",
+   "why": "Few vegetables logged today; an easy vegetable side at dinner"
+  },
+  {
+   "title": "冻瓶水备明天",
+   "area": 19,
+   "category": "饮品",
+   "source": "intervals.icu / own logs",
+   "url": "",
+   "why": "Tomorrow is forecast above thirty degrees"
+  },
+  {
+   "title": "等人时踮踮脚",
+   "area": 19,
+   "category": "活动",
+   "source": "intervals.icu / own logs",
+   "url": "",
+   "why": "Home day: movement he can do while waiting or minding the kids"
+  },
+  {
+   "title": "明早凉时出门",
+   "area": 19,
+   "category": "天气",
+   "source": "intervals.icu / own logs",
+   "url": "",
+   "why": "Hot day tomorrow: go out in the cooler morning hours"
+  },
+  {
+   "title": "单脚刷牙练稳",
+   "area": 19,
+   "category": "照顾",
+   "source": "intervals.icu / own logs",
+   "url": "",
+   "why": "Balance practice folded into brushing teeth"
+  },
+  {
+   "title": "薄荷茶助消化",
+   "area": 19,
+   "category": "饮品",
+   "source": "intervals.icu / own logs",
+   "url": "",
+   "why": "Caffeine-free after-dinner drink"
+  },
+  {
+   "title": "热水冲背解乏",
+   "area": 19,
+   "category": "照顾",
+   "source": "intervals.icu / own logs",
+   "url": "",
+   "why": "Warm shower on the back after a day of carrying the kids"
+  },
+  {
+   "title": "睡前抱膝滚背",
+   "area": 19,
+   "category": "照顾",
+   "source": "intervals.icu / own logs",
+   "url": "",
+   "why": "Gentle back release before bed"
+  },
+  {
+   "title": "屏幕调暖护眼",
+   "area": 19,
+   "category": "照顾",
+   "source": "intervals.icu / own logs",
+   "url": "",
+   "why": "Warmer screen in the evening for the eyes and sleep"
+  },
+  {
+   "title": "洗澡顺便刮胡",
+   "area": 19,
+   "category": "照顾",
+   "source": "intervals.icu / own logs",
+   "url": "",
+   "why": "Self-care: last shave logged several days ago"
+  },
+  {
+   "title": "零食换成苹果",
+   "area": 19,
+   "category": "饮食",
+   "source": "intervals.icu / own logs",
+   "url": "",
+   "why": "Swap the afternoon snack for fruit"
+  },
+  {
+   "title": "引擎熄了蝉响",
    "area": 30,
    "category": "诗",
-   "source": "own",
+   "source": "今日",
    "url": "",
-   "why": "original line"
+   "why": "original line written this run"
   },
   {
-   "title": "等人也算放假",
+   "title": "冰西瓜冒着汗",
+   "area": 30,
+   "category": "诗",
+   "source": "今日",
+   "url": "",
+   "why": "original line written this run"
+  },
+  {
+   "title": "窗台番茄转红",
+   "area": 30,
+   "category": "诗",
+   "source": "今日",
+   "url": "",
+   "why": "original line written this run"
+  },
+  {
+   "title": "正着急娃笑了",
+   "area": 30,
+   "category": "诗",
+   "source": "今日",
+   "url": "",
+   "why": "original line written this run"
+  },
+  {
+   "title": "沙堡等着涨潮",
+   "area": 30,
+   "category": "诗",
+   "source": "今日",
+   "url": "",
+   "why": "original line written this run"
+  },
+  {
+   "title": "车里娃窗外麦",
+   "area": 30,
+   "category": "诗",
+   "source": "今日",
+   "url": "",
+   "why": "original line written this run"
+  },
+  {
+   "title": "北海道看云海",
+   "area": 28,
+   "category": "远",
+   "source": "库",
+   "url": "",
+   "why": "experiences library"
+  },
+  {
+   "title": "十二门徒俯瞰",
+   "area": 28,
+   "category": "近",
+   "source": "库",
+   "url": "",
+   "why": "experiences library"
+  },
+  {
+   "title": "拍后视镜里娃",
+   "area": 26,
+   "category": "摄影",
+   "source": "今日",
+   "url": "",
+   "why": "photography with the kids in the car"
+  },
+  {
+   "title": "和桂叠纸飞机",
+   "area": 26,
+   "category": "手工",
+   "source": "今日",
+   "url": "",
+   "why": "a craft game with the toddler at home"
+  },
+  {
+   "title": "港片风林火山",
+   "area": 27,
+   "category": "电影",
+   "source": "web search",
+   "url": "",
+   "why": "Hong Kong crime film (2025), Cannes Midnight Screening 2025, 风林火山"
+  },
+  {
+   "title": "唱片天鹅之歌",
+   "area": 27,
+   "category": "音乐",
+   "source": "established work",
+   "url": "",
+   "why": "Schubert song collection Schwanengesang (天鹅之歌)"
+  },
+  {
+   "title": "旧爱好还在等",
    "area": 20,
-   "category": "思",
-   "source": "library",
+   "category": "想法",
+   "source": "今日",
    "url": "",
    "why": "今日"
   },
   {
-   "title": "四拍吸四拍呼",
-   "area": 21,
-   "category": "压力",
-   "source": "intervals.icu / own logs",
-   "url": "",
-   "why": "Rough early start; a simple breathing reset"
-  },
-  {
-   "title": "等红灯一只鸥",
-   "area": 30,
-   "category": "诗",
-   "source": "own",
-   "url": "",
-   "why": "original line"
-  },
-  {
-   "title": "车上听段爵士",
-   "area": 26,
-   "category": "音乐",
-   "source": "own",
-   "url": "",
-   "why": "TRY: music in the car"
-  },
-  {
-   "title": "釜山罗目黄昏",
-   "area": 27,
-   "category": "电影",
-   "source": "WebSearch",
-   "url": "",
-   "why": "罗目的黄昏 (Gloaming in Luomu), Busan 2025 Best Film; mainland title per Wikipedia copy"
-  },
-  {
-   "title": "明早去海里泡",
-   "area": 21,
-   "category": "活动",
-   "source": "intervals.icu / own logs",
-   "url": "",
-   "why": "Tomorrow about 32 degrees; an early sea dip before the UV peaks"
-  },
-  {
-   "title": "面汤热气正散",
-   "area": 30,
-   "category": "诗",
-   "source": "own",
-   "url": "",
-   "why": "original line"
-  },
-  {
-   "title": "看奥特韦灯塔",
-   "area": 28,
-   "category": "近",
-   "source": "library",
-   "url": "",
-   "why": "experiences library (近)"
-  },
-  {
-   "title": "收音机沙沙响",
-   "area": 30,
-   "category": "诗",
-   "source": "own",
-   "url": "",
-   "why": "original line"
-  },
-  {
-   "title": "下午切盘西瓜",
-   "area": 21,
-   "category": "饮食",
-   "source": "intervals.icu / own logs",
-   "url": "",
-   "why": "Fruit and fluid in a dry afternoon"
-  },
-  {
-   "title": "以简单驭复杂",
-   "area": 25,
-   "category": "成语释义",
-   "source": "library",
-   "url": "",
-   "why": "gloss of 执简驭繁 (chengyu.txt)"
-  },
-  {
-   "title": "欠的觉今晚还",
-   "area": 19,
-   "category": "睡眠",
-   "source": "intervals.icu / own logs",
-   "url": "",
-   "why": "About 6 h asleep last night (intervals.icu sleepSecs 21571 s vs 28-day mean about 7.3 h)"
-  },
-  {
-   "title": "防晒用喷的快",
-   "area": 21,
-   "category": "照顾",
-   "source": "intervals.icu / own logs",
-   "url": "",
-   "why": "Spray sunscreen removes the hassle before beach time"
-  },
-  {
-   "title": "红球里有窗子",
-   "area": 30,
-   "category": "诗",
-   "source": "own",
-   "url": "",
-   "why": "original line"
-  },
-  {
-   "title": "陪桂学鸭子走",
-   "area": 21,
-   "category": "活动",
-   "source": "intervals.icu / own logs",
-   "url": "",
-   "why": "Home day: movement he can do with the toddler"
-  },
-  {
-   "title": "南风吹来海味",
+   "title": "娃冲来抱住腿",
    "area": 20,
-   "category": "思",
-   "source": "library",
+   "category": "想法",
+   "source": "库",
    "url": "",
    "why": "库"
   },
   {
-   "title": "仰卧抱膝松腰",
-   "area": 21,
-   "category": "照顾",
-   "source": "intervals.icu / own logs",
+   "title": "想把时光留住",
+   "area": 25,
+   "category": "成语",
+   "source": "chengyu.txt",
    "url": "",
-   "why": "Back strain from carrying a toddler"
+   "why": "长绳系日: 比喻想留住时光"
   },
   {
-   "title": "手背试奶温度",
-   "area": 30,
-   "category": "诗",
-   "source": "own",
-   "url": "",
-   "why": "original line"
-  },
-  {
-   "title": "和桂拼树叶画",
-   "area": 26,
-   "category": "手工",
-   "source": "own",
-   "url": "",
-   "why": "TRY: craft with the toddler"
-  },
-  {
-   "title": "玄米茶配晚饭",
-   "area": 21,
-   "category": "饮品",
-   "source": "intervals.icu / own logs",
-   "url": "",
-   "why": "Light, low-caffeine drink with dinner"
-  },
-  {
-   "title": "钢琴曲版画集",
-   "area": 27,
-   "category": "音乐",
-   "source": "WebSearch",
-   "url": "",
-   "why": "Debussy piano suite Estampes (版画集), a deep cut beside his famous works"
-  },
-  {
-   "title": "左边娃右边海",
-   "area": 30,
-   "category": "诗",
-   "source": "own",
-   "url": "",
-   "why": "original line"
-  },
-  {
-   "title": "晚饭加块豆腐",
-   "area": 21,
-   "category": "饮食",
-   "source": "intervals.icu / own logs",
-   "url": "",
-   "why": "Plant protein for a light dinner"
-  },
-  {
-   "title": "录下娃的声音",
-   "area": 28,
-   "category": "家",
-   "source": "library",
-   "url": "",
-   "why": "experiences library (家)"
-  },
-  {
-   "title": "蝉声一停天凉",
-   "area": 30,
-   "category": "诗",
-   "source": "own",
-   "url": "",
-   "why": "original line"
-  },
-  {
-   "title": "听海浪声入睡",
-   "area": 21,
-   "category": "睡眠",
-   "source": "intervals.icu / own logs",
-   "url": "",
-   "why": "Sleep aid that matches his love of the sea"
-  },
-  {
-   "title": "厨房归诅咒王",
+   "title": "汝扔面麦在哭",
    "area": 31,
    "category": "宠物",
-   "source": "own",
+   "source": "pet table",
    "url": "",
-   "why": "pet line: 两面宿傩, his domain is a kitchen shrine"
+   "why": "贤狼赫萝, the harvest wolf god, minds wasted wheat"
   }
  ],
- "text": "午饭油晚饭素明晚波斯长夜\n握方向盘松肩山楂泡水解腻\n后座传来鼾声等人也算放假\n四拍吸四拍呼等红灯一只鸥\n欠的觉今晚还防晒用喷的快\n红球里有窗子陪桂学鸭子走\n南风吹来海味仰卧抱膝松腰\n手背试奶温度和桂拼树叶画\n车上听段爵士釜山罗目黄昏\n明早去海里泡面汤热气正散\n看奥特韦灯塔收音机沙沙响\n下午切盘西瓜以简单驭复杂\n玄米茶配晚饭钢琴曲版画集\n左边娃右边海晚饭加块豆腐\n录下娃的声音蝉声一停天凉\n听海浪声入睡厨房归诅咒王"
+ "text": "明晚波斯长夜抱娃也算锻炼\n久坐后起身走午后温柠檬水\n抱娃前先收腹晚饭拍盘黄瓜\n冻瓶水备明天等人时踮踮脚\n明早凉时出门单脚刷牙练稳\n薄荷茶助消化热水冲背解乏\n睡前抱膝滚背屏幕调暖护眼\n洗澡顺便刮胡零食换成苹果\n引擎熄了蝉响北海道看云海\n冰西瓜冒着汗拍后视镜里娃\n窗台番茄转红港片风林火山\n旧爱好还在等想把时光留住\n正着急娃笑了十二门徒俯瞰\n沙堡等着涨潮和桂叠纸飞机\n车里娃窗外麦唱片天鹅之歌\n娃冲来抱住腿汝扔面麦在哭"
 }
