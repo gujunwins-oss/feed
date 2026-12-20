@@ -1,5 +1,336 @@
 [
  {
+  "time": "2026-12-20T04:23:00Z",
+  "day_type": "Sunday home day",
+  "wake_gate": "up (logs show him up since about 05:00)",
+  "health": {
+   "facets": {
+    "sleep_last_h": 5.99,
+    "sleep_28d_h": 7.33,
+    "sleep_7d_h": 7.82,
+    "hrv_last": 33,
+    "hrv_28d": 25.0,
+    "rhr_y": 58,
+    "rhr_28d": 65.3,
+    "steps_y": 7225,
+    "steps_7d": 5602,
+    "ctl": 6.4,
+    "ctl_peak42": 8.6,
+    "min_ge_100_110_120_130_7d": [
+     31.6,
+     23.4,
+     16.5,
+     7.8
+    ],
+    "new_activity": "none since the 10:32 beach walk"
+   },
+   "finding": "Data unchanged since the morning. First HEALTH subtopic 恢复 (last two: 活动, 饮食): recovery markers good despite the short night. Walk already logged today, so no movement prompts for today; hill repeats proposed for tomorrow morning (cool before a 31-degree afternoon). Fried lunch → light dinner, vegetables; heatwave prep; home-day acknowledgment.",
+   "line1_subtopic": "恢复"
+  },
+  "weather": {
+   "source": "Open-Meteo",
+   "max_today": 19.9,
+   "tomorrow_max": 31.7,
+   "uv_now": 8.85,
+   "rain_prob": 0,
+   "gusts_kmh": 38.9,
+   "bom": "Heatwave Warning (VIC) reissued 14:44",
+   "fire_danger_central": "MODERATE, no total fire ban",
+   "item": "明午热浪宅家"
+  },
+  "calendar": "no events in the next four days; no 带娃 events",
+  "citations": "no new scholar alert emails",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news December 20 2026",
+    "top_results": [
+     "Wolcen II 2027 roadmap (2026-12-07)",
+     "Owlcat Isometric Sale 2026",
+     "December 2026 turn-based RPG releases"
+    ],
+    "used": null,
+    "rejected_because": "nothing new within 7 days; Wolcen is action RPG"
+   },
+   {
+    "area": 5,
+    "query": "Pillars of Eternity OR Baldur's Gate 3 OR Rogue Trader OR Disco Elysium mod patch news this week December 2026",
+    "top_results": [
+     "Pillars of Eternity surprise update (older)",
+     "BG3 2026 patch narrows mod gap (undated, earlier in 2026)"
+    ],
+    "used": null,
+    "rejected_because": "older than 7 days"
+   },
+   {
+    "area": 5,
+    "query": "site:pcgamer.com CRPG December 2026 (site check: PC Gamer)",
+    "top_results": [
+     "PC Gamer archive December 2026",
+     "best RPGs list"
+    ],
+    "used": null,
+    "rejected_because": "no dated qualifying item"
+   },
+   {
+    "area": 2,
+    "query": "RBA Fed rate oil price market crash war news December 20 2026",
+    "top_results": [
+     "RBA holds at 4.85% (8 Dec 2026)",
+     "AMP weekly 11 Dec 2026"
+    ],
+    "used": null,
+    "rejected_because": "no rate change, war escalation, oil shock or crash this week"
+   },
+   {
+    "area": 27,
+    "query": "第62届金马奖 2025 得奖名单 (+ fetch stheadline)",
+    "top_results": [
+     "大濛 best film",
+     "地母 best actress",
+     "众生相 best director"
+    ],
+    "used": null,
+    "rejected_because": "大濛 shown; 地母 title too short for any tag; 众生相 is a gay-themed film he avoids"
+   },
+   {
+    "area": 27,
+    "query": "2025 日剧 豆瓣 高分 冷门 (+ fetch beauty321 2025 top mainland dramas)",
+    "top_results": [
+     "异人之下之决战！碧游村 8.4",
+     "反人类暴行 8.7"
+    ],
+    "used": "异人之下之决战！碧游村",
+    "rejected_because": null
+   },
+   {
+    "area": 27,
+    "query": "2026 威尼斯电影节 金狮奖 获奖名单 (+ fetch Xinhua 2026-09-14)",
+    "top_results": [
+     "陌生女人 Golden Lion",
+     "可能的爱情 Grand Jury",
+     "野马九号 best actor"
+    ],
+    "used": "野马九号",
+    "rejected_because": "陌生女人 and 可能的爱 already shown"
+   }
+  ],
+  "thoughts": {
+   "fresh_written": [
+    "娃替你戒了甜"
+   ],
+   "library_used": [
+    "外套口袋有糖果 → 旧外套里有糖"
+   ],
+   "live_source_tried": "none this run"
+  },
+  "corner": {
+   "idiom": "推诚接物",
+   "explanation": "拿出真心待人",
+   "pet": "龙王良马",
+   "pet_line": "铠甲借你抱娃"
+  },
+  "scores": [
+   {
+    "item": "明晚波斯长夜",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "身体回血很快",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "晚饭清蒸条鱼",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "明早断崖冲坡",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "明午热浪宅家",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "冲凉洗掉沙盐",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "冰酸梅汤消暑",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "站姿前屈松背",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "今天你最辛苦",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "吹会海风放空",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "饿了抓把坚果",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "蒜蓉炒油麦菜",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "冷水冲脚降温",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "按揉足底解乏",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "娃剩的不接盘",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "细嚼慢咽护胃",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "甜筒化在指缝",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "在家学工夫茶",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "冲浪板倚着墙",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "拍桂长长影子",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "树影挪过地毯",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "新片野马九号",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "拿出真心待人",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "娃替你戒了甜",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "远处有人收伞",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "上一次陶艺课",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "海风舔着手臂",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "重开足球经理",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "纱门被风推开",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "剧集异人之下",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "铠甲借你抱娃",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "旧外套里有糖",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "晚饭清淡少油",
+    "score": 2,
+    "replaced": true
+   },
+   {
+    "item": "金马片地母",
+    "score": 2,
+    "replaced": true
+   }
+  ],
+  "checks": {
+   "len_and_cjk": true,
+   "t2s_unchanged": true,
+   "unique_items": true,
+   "no_fillers_pointers": true,
+   "no_24h_repeat": true,
+   "poems_new": true,
+   "explore_10d": true,
+   "recommend_30d": true,
+   "try_14d": true,
+   "idiom_ok": true,
+   "pet_new_this_round": true,
+   "pet_other_work": true,
+   "pet_line_new": true,
+   "fixed_layout_A": true,
+   "fixed_layout_B": true,
+   "item1_subtopic_diff": true,
+   "privacy_items": true,
+   "read_all_files": true,
+   "health_computed": true,
+   "searches_logged": true,
+   "simplified": true,
+   "festival_eve_line": true,
+   "recommend_tags_kinds": true,
+   "half_new_picks": true,
+   "no_private": true
+  }
+ },
+ {
   "time": "2026-12-20T03:23:00Z",
   "day_type": "Sunday home day",
   "wake_gate": "up (logs show him up since about 05:00)",
@@ -12308,198 +12639,6 @@
    "every_line_new_concrete_clear": true,
    "corner_fits_now": true,
    "no_private_in_public": true
-  }
- },
- {
-  "time": "2026-12-17T00:49:46Z",
-  "day_type": "daycare",
-  "health": {
-   "facets": {
-    "sleep_7night_mean_h": 8.0,
-    "sleep_28d_mean_h": 7.2,
-    "nights_under_6h_7d": 0,
-    "hrv_latest": 28,
-    "hrv_28d_mean": 25.6,
-    "ln_hrv_7d_in_band": true,
-    "sleeping_hr_latest": 59,
-    "sleeping_hr_28d_mean": 62.9,
-    "strain_score": -0.95,
-    "ctl": 6.45,
-    "ctl_42d_peak": 8.6,
-    "min_at_or_above_120_last7d": 15.7,
-    "workout_logged_today": true
-   },
-   "finding": "Short fist-based strength session logged today, so movement prompts stop for the day; week of sleep all above 7 h (new weekly finding). Recovery/relaxed and CTL decline were shown in the last 3 runs, not repeated.",
-   "line1_subtopic": "活動"
-  },
-  "searches": [
-   {
-    "area": 2,
-    "query": "RBA Fed interest rate decision December 2026",
-    "top_results": [
-     "RBA holds at 4.85% (8 Dec 2026)",
-     "Westpac: RBA's last hold of the year (Dec 2026)"
-    ],
-    "used": null,
-    "rejected_because": "RBA hold on 8 Dec is older than 7 days and routine; Fed hike already shown 15 Dec"
-   },
-   {
-    "area": 2,
-    "query": "oil prices markets war escalation news this week December 2026",
-    "top_results": [
-     "Oil rebounds from 4-month lows on Middle East attacks (14 Dec 2026)",
-     "The Week in Oil (4 Dec 2026)"
-    ],
-    "used": null,
-    "rejected_because": "routine price moves; Iran de-escalation already shown"
-   },
-   {
-    "area": 2,
-    "query": "stocks oil markets December 17 2026",
-    "top_results": [
-     "Wall Street halts global sell-off as oil drops (11 Dec 2026)",
-     "Stock Market Live December 17: Venezuela Blockaded (year unverified)"
-    ],
-    "used": null,
-    "rejected_because": "routine market commentary; Venezuela item date could not be confirmed as 2026"
-   },
-   {
-    "area": 1,
-    "query": "new AI model release December 2026 Claude OpenAI Gemini DeepSeek Qwen",
-    "top_results": [
-     "qcode.cc model news as of 9-14 Dec 2026 (GPT-6.3 Astra 11 Dec, third-party)"
-    ],
-    "used": null,
-    "rejected_because": "third-party reseller page; model release unverified at source"
-   },
-   {
-    "area": 1,
-    "query": "Claude Code new feature tips Simon Willison December 2026 + fetch claude.com/changelog",
-    "top_results": [
-     "Voice conversations in Claude Code (15 Dec 2026)",
-     "Claude for PowerPoint builds slides in parallel (16 Dec 2026)",
-     "MCP events beta in Claude Code (15 Dec 2026)"
-    ],
-    "used": "Voice conversations in Claude Code",
-    "rejected_because": null
-   },
-   {
-    "area": 5,
-    "query": "isometric CRPG news December 2026 patch release Owlcat Pillars Baldur's Gate",
-    "top_results": [
-     "Pillars of Eternity turn-based mode (older)",
-     "Owlcat isometric sale press release"
-    ],
-    "used": null,
-    "rejected_because": "older than 7 days or sales promotion"
-   },
-   {
-    "area": 5,
-    "query": "RPG Codex news December 2026 (site check)",
-    "top_results": [
-     "rpgcodex user pages only"
-    ],
-    "used": null,
-    "rejected_because": "no dated news surfaced"
-   },
-   {
-    "area": 5,
-    "query": "PC Gamer CRPG isometric RPG news December 2026 (site check)",
-    "top_results": [
-     "PC Gamer news archive Dec 2026",
-     "RPGamer round-up 6-13 Dec"
-    ],
-    "used": null,
-    "rejected_because": "no qualifying CRPG item found in results"
-   },
-   {
-    "area": 11,
-    "query": "meta-analysis trial sleep exercise longevity study December 2026 BMJ Lancet JAMA",
-    "top_results": [
-     "Small changes in sleep, diet, exercise (Jan 2026)"
-    ],
-    "used": null,
-    "rejected_because": "older than 7 days"
-   },
-   {
-    "area": 11,
-    "query": "new study December 2026 exercise sleep heart health large trial findings",
-    "top_results": [
-     "Sleep regularity vs duration and heart risk, 10,362 adults (Parade 14 Dec 2026)",
-     "Exercise cut AF burden 45% (Dec 2026)"
-    ],
-    "used": "Sleep regularity tied to heart risk more than duration (observational)",
-    "rejected_because": null
-   }
-  ],
-  "thoughts": {
-   "fresh_written": [
-    "做俯臥撐桂桂在旁邊當裁判"
-   ],
-   "library_used": [
-    "第一口冰水下肚整個人醒了"
-   ],
-   "live_source_tried": "Lemmy showerthoughts TopDay: 3 posts, top one too thin to retell"
-  },
-  "corner": {
-   "level": 2,
-   "reason": "No event or rain; sunny, gusty, UV high around noon, outdoors on grass just after a short session: grass, wind, water, shade"
-  },
-  "scores": [
-   {
-    "line": "拳頭撐地開了張今天算動了",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "line": "一週夜夜過七小時覺債還清",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "line": "下午找空檔沖五分鐘熱水澡",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "line": "三天沒碰炸的清淡繼續保持",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "line": "觀察發現按時睡比睡長護心",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "line": "克勞德寫程式能語音對話了",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "line": "做俯臥撐桂桂在旁邊當裁判",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "line": "第一口冰水下肚整個人醒了",
-    "score": 4,
-    "replaced": false
-   }
-  ],
-  "checks": {
-   "grid_4x12_cjk": true,
-   "corner_1to6x4": true,
-   "has_area20": true,
-   "no_24h_repeat": true,
-   "no_news_repeat_7d": true,
-   "line1_subtopic_differs": true,
-   "required_searches": true,
-   "opencc_clean": true,
-   "read_all_health_files": true,
-   "computed_health_fresh": true,
-   "every_line_new_concrete_clear": true,
-   "corner_fits_now": true
   }
  }
 ]
