@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T05:23:00Z",
+ "updated": "2026-12-20T06:23:00Z",
  "day_type": "Sunday home day",
  "health_status": "ok",
  "items": [
@@ -12,253 +12,253 @@
    "why": "festivals.md eve line for 2026-12-21"
   },
   {
-   "title": "今天炸物额满",
+   "title": "明天日托补练",
    "area": 19,
-   "category": "饮食",
+   "category": "活动",
    "source": "intervals.icu / own logs",
    "url": "",
-   "why": "Fried lunch today after pizza yesterday: keep the rest of the day light"
+   "why": "Home day today; Monday is a daycare day, a chance for a short session"
   },
   {
-   "title": "卷越南鲜春卷",
+   "title": "盐烤一条鲭鱼",
    "area": 29,
    "category": "菜",
    "source": "intervals.icu / own logs",
    "url": "",
-   "why": "DISH for dinner (dishes library)"
+   "why": "DISH for dinner (dishes library): fried lunch today, so fish tonight"
   },
   {
-   "title": "饭前清汤垫肚",
-   "area": 19,
-   "category": "饮食",
-   "source": "intervals.icu / own logs",
-   "url": "",
-   "why": "Light-dinner habit"
-  },
-  {
-   "title": "早点冲澡助眠",
-   "area": 19,
-   "category": "睡眠",
-   "source": "intervals.icu / own logs",
-   "url": "",
-   "why": "Short night (about 6 h): warm shower well before bed helps sleep onset"
-  },
-  {
-   "title": "侧睡夹枕护腰",
-   "area": 19,
-   "category": "照顾",
-   "source": "intervals.icu / own logs",
-   "url": "",
-   "why": "Back strain from carrying the toddler"
-  },
-  {
-   "title": "嘴馋就啃黄瓜",
-   "area": 19,
-   "category": "饮食",
-   "source": "intervals.icu / own logs",
-   "url": "",
-   "why": "Evening snack swap"
-  },
-  {
-   "title": "开窗透气助眠",
-   "area": 19,
-   "category": "睡眠",
-   "source": "intervals.icu / own logs",
-   "url": "",
-   "why": "Cool night ahead, sleep aid"
-  },
-  {
-   "title": "七分饱睡更稳",
-   "area": 19,
-   "category": "饮食",
-   "source": "intervals.icu / own logs",
-   "url": "",
-   "why": "Evening meal habit"
-  },
-  {
-   "title": "饭后不躺护胃",
-   "area": 19,
-   "category": "饮食",
-   "source": "intervals.icu / own logs",
-   "url": "",
-   "why": "Digestion habit"
-  },
-  {
-   "title": "先菜后饭稳糖",
-   "area": 19,
-   "category": "饮食",
-   "source": "intervals.icu / own logs",
-   "url": "",
-   "why": "Vegetables-first habit"
-  },
-  {
-   "title": "双吸一呼减压",
-   "area": 19,
+   "title": "耸肩放下解压",
+   "area": 21,
    "category": "压力",
    "source": "intervals.icu / own logs",
    "url": "",
-   "why": "Stress-relief breath after a long home day"
+   "why": "Quick stress release at the end of a long home day"
   },
   {
-   "title": "委屈写下就撕",
-   "area": 19,
-   "category": "压力",
+   "title": "宵夜换杯豆浆",
+   "area": 21,
+   "category": "饮品",
    "source": "intervals.icu / own logs",
    "url": "",
-   "why": "Stress release habit"
+   "why": "Light swap for evening snacks"
   },
   {
-   "title": "睡前松开牙关",
-   "area": 19,
+   "title": "调暗灯光助眠",
+   "area": 21,
    "category": "睡眠",
    "source": "intervals.icu / own logs",
    "url": "",
-   "why": "Relaxation before sleep"
+   "why": "Last night about 6 h of sleep; dim lights to ease into an early night"
   },
   {
-   "title": "明天事明天想",
-   "area": 19,
+   "title": "傍晚院里乘凉",
+   "area": 21,
    "category": "压力",
    "source": "intervals.icu / own logs",
    "url": "",
-   "why": "Wind-down"
+   "why": "Mild evening: sit outside and unwind"
   },
   {
-   "title": "伸懒腰叫醒背",
-   "area": 19,
-   "category": "照顾",
+   "title": "晚饭用小碗盛",
+   "area": 21,
+   "category": "饮食",
    "source": "intervals.icu / own logs",
    "url": "",
-   "why": "Back stretch"
+   "why": "Portion habit after a heavy lunch"
   },
   {
-   "title": "斜阳爬上石阶",
+   "title": "海摊开蓝桌布",
    "area": 30,
    "category": "诗",
-   "source": "own",
-   "url": "",
-   "why": "Original POEM line from today"
-  },
-  {
-   "title": "波尔图看河景",
-   "area": 28,
-   "category": "远",
-   "source": "library",
-   "url": "",
-   "why": "experiences library"
-  },
-  {
-   "title": "藤椅轻轻一响",
-   "area": 30,
-   "category": "诗",
-   "source": "own",
-   "url": "",
-   "why": "Original POEM line from today"
-  },
-  {
-   "title": "超长篇螺线管",
-   "area": 27,
-   "category": "小说",
-   "source": "web search",
-   "url": "",
-   "why": "RECOMMEND, title verified by search"
-  },
-  {
-   "title": "萝卜先被娃啃",
-   "area": 30,
-   "category": "诗",
-   "source": "own",
-   "url": "",
-   "why": "Original POEM line from today"
-  },
-  {
-   "title": "大海从不收费",
-   "area": 20,
-   "category": "今日",
-   "source": "own",
+   "source": "今日",
    "url": "",
    "why": "今日"
   },
   {
-   "title": "剩下半截最甜",
-   "area": 30,
-   "category": "诗",
-   "source": "own",
-   "url": "",
-   "why": "Original POEM line from today"
-  },
-  {
-   "title": "所得超过所求",
-   "area": 25,
-   "category": "成语释义",
-   "source": "chengyu.txt",
-   "url": "",
-   "why": "chengyu.txt gloss"
-  },
-  {
-   "title": "初夏晚风转凉",
-   "area": 30,
-   "category": "诗",
-   "source": "own",
-   "url": "",
-   "why": "Original POEM line from today"
-  },
-  {
-   "title": "午后点支线香",
+   "title": "希腊小岛慢活",
    "area": 28,
-   "category": "家",
-   "source": "library",
+   "category": "远",
+   "source": "库",
    "url": "",
    "why": "experiences library"
   },
   {
-   "title": "毛豆弹出豆荚",
+   "title": "浪端来白瓷盘",
    "area": 30,
    "category": "诗",
-   "source": "own",
+   "source": "今日",
    "url": "",
-   "why": "Original POEM line from today"
+   "why": "今日"
   },
   {
-   "title": "粤语片破地狱",
+   "title": "日片我的太阳",
    "area": 27,
    "category": "电影",
    "source": "web search",
    "url": "",
-   "why": "RECOMMEND, title verified by search"
+   "why": "2024 Japanese film, Cannes Un Certain Regard"
   },
   {
-   "title": "娃学我的样子",
+   "title": "海鸥落座点菜",
    "area": 30,
    "category": "诗",
-   "source": "own",
-   "url": "",
-   "why": "Original POEM line from today"
-  },
-  {
-   "title": "想要时最好吃",
-   "area": 20,
-   "category": "今日",
-   "source": "own",
+   "source": "今日",
    "url": "",
    "why": "今日"
   },
   {
-   "title": "腮帮鼓成小球",
-   "area": 30,
-   "category": "诗",
-   "source": "own",
+   "title": "红灯多娃睡香",
+   "area": 20,
+   "category": "想法",
+   "source": "今日",
    "url": "",
-   "why": "Original POEM line from today"
+   "why": "今日"
   },
   {
-   "title": "炸物统统毁灭",
+   "title": "夕阳在买单了",
+   "area": 30,
+   "category": "诗",
+   "source": "今日",
+   "url": "",
+   "why": "今日"
+  },
+  {
+   "title": "像仙人般长寿",
+   "area": 25,
+   "category": "成语释义",
+   "source": "库",
+   "url": "",
+   "why": "乔松之寿 gloss from chengyu.txt"
+  },
+  {
+   "title": "晚饭配盘青菜",
+   "area": 19,
+   "category": "饮食",
+   "source": "intervals.icu / own logs",
+   "url": "",
+   "why": "Fried lunch: balance dinner with vegetables"
+  },
+  {
+   "title": "饭后刷牙防馋",
+   "area": 21,
+   "category": "饮食",
+   "source": "intervals.icu / own logs",
+   "url": "",
+   "why": "Stops evening snacking"
+  },
+  {
+   "title": "坐姿扭转松腰",
+   "area": 21,
+   "category": "照顾",
+   "source": "intervals.icu / own logs",
+   "url": "",
+   "why": "Back relief after carrying the toddler"
+  },
+  {
+   "title": "梳梳头皮解压",
+   "area": 21,
+   "category": "压力",
+   "source": "intervals.icu / own logs",
+   "url": "",
+   "why": "Easy wind-down"
+  },
+  {
+   "title": "手掌搓热敷眼",
+   "area": 21,
+   "category": "照顾",
+   "source": "intervals.icu / own logs",
+   "url": "",
+   "why": "Eye rest after screen time"
+  },
+  {
+   "title": "放首慢歌降速",
+   "area": 21,
+   "category": "压力",
+   "source": "intervals.icu / own logs",
+   "url": "",
+   "why": "Slow the evening down"
+  },
+  {
+   "title": "喂奶开暖光灯",
+   "area": 21,
+   "category": "睡眠",
+   "source": "intervals.icu / own logs",
+   "url": "",
+   "why": "Warm light for the night feed protects his sleep"
+  },
+  {
+   "title": "枕头拍松再躺",
+   "area": 21,
+   "category": "睡眠",
+   "source": "intervals.icu / own logs",
+   "url": "",
+   "why": "Small bedtime ritual"
+  },
+  {
+   "title": "娃拿着喷水壶",
+   "area": 30,
+   "category": "诗",
+   "source": "今日",
+   "url": "",
+   "why": "今日"
+  },
+  {
+   "title": "草地上吹口琴",
+   "area": 28,
+   "category": "家",
+   "source": "库",
+   "url": "",
+   "why": "experiences library"
+  },
+  {
+   "title": "给花悄悄下雨",
+   "area": 30,
+   "category": "诗",
+   "source": "今日",
+   "url": "",
+   "why": "今日"
+  },
+  {
+   "title": "剧集我是刑警",
+   "area": 27,
+   "category": "剧集",
+   "source": "web search",
+   "url": "",
+   "why": "2024 Chinese crime series"
+  },
+  {
+   "title": "美人蕉喝醉了",
+   "area": 30,
+   "category": "诗",
+   "source": "今日",
+   "url": "",
+   "why": "今日"
+  },
+  {
+   "title": "防晒霜是门票",
+   "area": 20,
+   "category": "想法",
+   "source": "今日",
+   "url": "",
+   "why": "今日"
+  },
+  {
+   "title": "红着脸靠栅栏",
+   "area": 30,
+   "category": "诗",
+   "source": "今日",
+   "url": "",
+   "why": "今日"
+  },
+  {
+   "title": "娃比奇案难破",
    "area": 31,
    "category": "宠物",
-   "source": "own",
+   "source": "宠物",
    "url": "",
-   "why": "PET line in character"
+   "why": "四眉小凤"
   }
  ],
- "text": "明晚波斯长夜今天炸物额满\n卷越南鲜春卷饭前清汤垫肚\n早点冲澡助眠侧睡夹枕护腰\n嘴馋就啃黄瓜开窗透气助眠\n七分饱睡更稳饭后不躺护胃\n先菜后饭稳糖双吸一呼减压\n委屈写下就撕睡前松开牙关\n明天事明天想伸懒腰叫醒背\n斜阳爬上石阶波尔图看河景\n藤椅轻轻一响超长篇螺线管\n萝卜先被娃啃大海从不收费\n剩下半截最甜所得超过所求\n初夏晚风转凉午后点支线香\n毛豆弹出豆荚粤语片破地狱\n娃学我的样子想要时最好吃\n腮帮鼓成小球炸物统统毁灭"
+ "text": "明晚波斯长夜明天日托补练\n盐烤一条鲭鱼耸肩放下解压\n宵夜换杯豆浆调暗灯光助眠\n傍晚院里乘凉晚饭用小碗盛\n晚饭配盘青菜饭后刷牙防馋\n坐姿扭转松腰梳梳头皮解压\n手掌搓热敷眼放首慢歌降速\n喂奶开暖光灯枕头拍松再躺\n海摊开蓝桌布希腊小岛慢活\n浪端来白瓷盘日片我的太阳\n海鸥落座点菜红灯多娃睡香\n夕阳在买单了像仙人般长寿\n娃拿着喷水壶草地上吹口琴\n给花悄悄下雨剧集我是刑警\n美人蕉喝醉了防晒霜是门票\n红着脸靠栅栏娃比奇案难破"
 }

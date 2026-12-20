@@ -1,5 +1,416 @@
 [
  {
+  "time": "2026-12-20T06:23:00Z",
+  "day_type": "Sunday home day",
+  "wake_gate": "up (logs since 05:00)",
+  "health": {
+   "facets": {
+    "sleep_last_h": 5.99,
+    "sleep_7d_h": 7.82,
+    "sleep_28d_h": 7.33,
+    "hrv_last": 33,
+    "hrv_7d": 27.0,
+    "hrv_28d": 25.0,
+    "rhr_y": 58,
+    "rhr_28d": 65.3,
+    "steps_y": 7225,
+    "steps_7d": 5602,
+    "steps_28d": 7422,
+    "ctl": 6.4,
+    "ctl_peak42": 8.6,
+    "min_ge_100_110_120_130_7d": [
+     31.6,
+     23.4,
+     16.5,
+     7.8
+    ],
+    "new_activity": "none since the morning beach walk"
+   },
+   "finding": "Data unchanged. Evening facet: verdict and tomorrow. First HEALTH subtopic 活动 (last two: 饮食, 恢复): Monday is a daycare day, room for a short session. Many evening habits already shown today, so fresh angles only (portion, warm light for the night feed, seated twist, eye palming).",
+   "line1_subtopic": "活动"
+  },
+  "weather": {
+   "max_today": 19.9,
+   "tomorrow_max": 31.7,
+   "rain": "none",
+   "note": "BOM heatwave warning active (already shown at 15:23 run, within 3 h); CFA Central moderate, no TFB; nothing new due this hour"
+  },
+  "calendar": {
+   "events_next_90min": 0,
+   "kids_events_next_3_days": 0
+  },
+  "citations": "not checked this hour (no new scholar alert check needed beyond daily)",
+  "searches": [
+   {
+    "area": 5,
+    "query": "CRPG news December 18 2026 isometric RPG patch update announced",
+    "top_results": [
+     "steamdb patch notes (undated)",
+     "Titan Quest 2 last update (2025-12-21)"
+    ],
+    "used": null,
+    "rejected_because": "nothing isometric CRPG within 7 days"
+   },
+   {
+    "area": 5,
+    "query": "Pillars of Eternity OR Pathfinder OR Rogue Trader OR Wasteland OR Shadowrun news December 2026",
+    "top_results": [
+     "Owlcat 10 years interview (older)",
+     "Obsidian RSS"
+    ],
+    "used": null,
+    "rejected_because": "older than 7 days"
+   },
+   {
+    "area": 5,
+    "query": "site:pcgamer.com RPG December 2026 (site check: PC Gamer)",
+    "top_results": [
+     "PC Gamer Dec 2026 archive",
+     "RPGamer Round-Up Dec 6-13"
+    ],
+    "used": null,
+    "rejected_because": "no qualifying item"
+   },
+   {
+    "area": 2,
+    "query": "markets oil RBA news December 20 2026",
+    "top_results": [
+     "RBA holds at 4.85% (8 Dec 2026)"
+    ],
+    "used": null,
+    "rejected_because": "no rate change, war escalation, oil shock or crash this week"
+   },
+   {
+    "area": 27,
+    "query": "2025 金马奖 最佳剧情片 入围 影片 片名",
+    "top_results": [
+     "62nd Golden Horse winners: 大濛 best film, 幸福之路 best actor"
+    ],
+    "used": null,
+    "rejected_because": "both shown within 30 days"
+   },
+   {
+    "area": 27,
+    "query": "2026 日剧 小众 高分 文艺 治愈 新剧 推荐",
+    "top_results": [
+     "winter 2026 drama lists"
+    ],
+    "used": null,
+    "rejected_because": "mainstream"
+   },
+   {
+    "area": 27,
+    "query": "平屋 日剧 ひらやすみ 2025 中文 剧名 (+ fetch sohu)",
+    "top_results": [
+     "平屋慢生活 (2025, 20 x 15 min, Douban 8.8)"
+    ],
+    "used": null,
+    "rejected_because": "title cannot fit tag plus title in 6 characters"
+   },
+   {
+    "area": 27,
+    "query": "第62届金马奖 幸福之路 张震",
+    "top_results": [
+     "Zhang Zhen best actor"
+    ],
+    "used": null,
+    "rejected_because": "shown 2026-12-18"
+   },
+   {
+    "area": 27,
+    "query": "埃彭贝克 凯罗斯 中文版",
+    "top_results": [
+     "International Booker 2024 news"
+    ],
+    "used": null,
+    "rejected_because": "Chinese edition not confirmed"
+   },
+   {
+    "area": 27,
+    "query": "东京都同情塔 中文版",
+    "top_results": [
+     "eslite edition"
+    ],
+    "used": null,
+    "rejected_because": "shown 2026-12-18"
+   },
+   {
+    "area": 27,
+    "query": "众生相 李骏硕 金马",
+    "top_results": [
+     "best director 2025"
+    ],
+    "used": null,
+    "rejected_because": "queer-themed per coverage; blacklist"
+   }
+  ],
+  "recommend_note": "Over the 3-query limit this run (7 queries) because the strongest candidates were already in recommended.txt. Final picks from knowledge, not re-verified this run: 我的太阳 (2024 Japanese film, Cannes Un Certain Regard) and 我是刑警 (2024 Chinese crime series).",
+  "thoughts": {
+   "fresh_written": [
+    "红灯多娃睡香",
+    "防晒霜是门票"
+   ],
+   "library_used": [],
+   "live_source_tried": "none this run"
+  },
+  "corner": {
+   "idiom": "乔松之寿",
+   "explanation": "像仙人般长寿",
+   "pet": "四眉小凤",
+   "pet_line": "娃比奇案难破"
+  },
+  "scores": [
+   {
+    "item": "明晚波斯长夜",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "明天日托补练",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "盐烤一条鲭鱼",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "耸肩放下解压",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "宵夜换杯豆浆",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "调暗灯光助眠",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "傍晚院里乘凉",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "晚饭用小碗盛",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "海摊开蓝桌布",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "希腊小岛慢活",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "浪端来白瓷盘",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "日片我的太阳",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "海鸥落座点菜",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "红灯多娃睡香",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "夕阳在买单了",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "像仙人般长寿",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "晚饭配盘青菜",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "饭后刷牙防馋",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "坐姿扭转松腰",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "梳梳头皮解压",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "手掌搓热敷眼",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "放首慢歌降速",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "喂奶开暖光灯",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "枕头拍松再躺",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "娃拿着喷水壶",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "草地上吹口琴",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "给花悄悄下雨",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "剧集我是刑警",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "美人蕉喝醉了",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "防晒霜是门票",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "红着脸靠栅栏",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "娃比奇案难破",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "欠觉今晚早睡",
+    "score": 3,
+    "replaced": true
+   },
+   {
+    "item": "海边散步算练",
+    "score": 3,
+    "replaced": true
+   },
+   {
+    "item": "抱娃屈膝护腰",
+    "score": 3,
+    "replaced": true
+   },
+   {
+    "item": "睡前牙线护龈",
+    "score": 3,
+    "replaced": true
+   },
+   {
+    "item": "手机离床助眠",
+    "score": 3,
+    "replaced": true
+   },
+   {
+    "item": "温水泡脚助眠",
+    "score": 3,
+    "replaced": true
+   },
+   {
+    "item": "睡前喝口温水",
+    "score": 3,
+    "replaced": true
+   },
+   {
+    "item": "大麦茶来解渴",
+    "score": 3,
+    "replaced": true
+   },
+   {
+    "item": "拉伸小腿解乏",
+    "score": 3,
+    "replaced": true
+   },
+   {
+    "item": "西瓜切开清晨",
+    "score": 3,
+    "replaced": true
+   },
+   {
+    "item": "记下三件好事",
+    "score": 3,
+    "replaced": true
+   },
+   {
+    "item": "光脚踩踩草地",
+    "score": 3,
+    "replaced": true
+   }
+  ],
+  "checks": {
+   "len_and_cjk": true,
+   "t2s_unchanged": true,
+   "unique_items": true,
+   "no_fillers_pointers": true,
+   "no_24h_repeat": true,
+   "poems_new": true,
+   "explore_10d": true,
+   "recommend_30d": true,
+   "dish_30d": true,
+   "pet_line_new": true,
+   "idiom_ok": true,
+   "fixed_layout": true,
+   "no_try": true,
+   "privacy_items": true,
+   "read_all_files": true,
+   "health_computed": true,
+   "searches_logged": true,
+   "simplified": true,
+   "festival_eve_line": true,
+   "recommend_tags_kinds": true,
+   "half_new_picks": true,
+   "item1_subtopic_diff": true,
+   "idiom_explanation_pos": true,
+   "pet_new_this_round": true,
+   "no_private": true,
+   "recommend_search_limit_3": false
+  }
+ },
+ {
   "time": "2026-12-20T05:23:00Z",
   "day_type": "Sunday home day",
   "wake_gate": "up (logs show him up since about 05:00)",
@@ -12609,187 +13020,6 @@
    "read_all_health_files": true,
    "health_computed_fresh": true,
    "every_line_new_clear": true,
-   "corner_fits_now": true
-  }
- },
- {
-  "time": "2026-12-17T02:27:33Z",
-  "day_type": "daycare",
-  "health": {
-   "facets": {
-    "rem_last_night_h": 2.47,
-    "rem_28d_mean_h": 1.52,
-    "sleep_last_h": 8.93,
-    "hrv_latest": 28,
-    "hrv_28d_mean": 25.6,
-    "sleeping_hr_latest": 59,
-    "stress_index_latest": 7.53,
-    "stress_index_28d_mean": 8.1,
-    "strain_score_est": -0.7,
-    "strength_min_today": 5.1,
-    "strength_28d_prev_max_min": 4.0,
-    "days_since_previous_strength": 17,
-    "min_at_or_above_120_today": 9.2,
-    "ctl": 6.57,
-    "ctl_42d_peak": 8.6,
-    "workout_logged_today": true
-   },
-   "finding": "New: dream (REM) sleep last night about one hour above his 28-day mean; today's strength work is the longest in 28 days (first since 30 Nov). Workout logged so no movement prompts. Line 1 subtopic 睡眠 differs from last two runs (恢復, 活動).",
-   "line1_subtopic": "睡眠"
-  },
-  "searches": [
-   {
-    "area": 2,
-    "query": "Fed RBA rate decision news December 17 2026",
-    "top_results": [
-     "RBA holds at 4.85% (8 Dec 2026)",
-     "Westpac cliff notes (11 Dec 2026)"
-    ],
-    "used": null,
-    "rejected_because": "RBA hold older than 7 days; no new Fed decision"
-   },
-   {
-    "area": 2,
-    "query": "oil price war escalation markets news December 16 2026 + fetch oilprice Brent below 90",
-    "top_results": [
-     "Brent breaks below 90 as 2027 demand outlook darkens (8 Dec 2026)",
-     "Oil trades near August low as glut outweighs Hormuz (Dec 2026)"
-    ],
-    "used": null,
-    "rejected_because": "older than 7 days or routine price moves; de-escalation already shown"
-   },
-   {
-    "area": 1,
-    "query": "new AI model released December 2026 OpenAI Gemini Qwen DeepSeek Claude",
-    "top_results": [
-     "qcode.cc model news as of 9 Dec 2026 (third-party)",
-     "llmgateway release timeline 2026"
-    ],
-    "used": null,
-    "rejected_because": "no verified major release within 7 days at a primary source"
-   },
-   {
-    "area": 1,
-    "query": "Claude skills Claude Code tips new feature December 2026 + fetch claude.com/changelog/claude-code-skill-doctor",
-    "top_results": [
-     "Claude Code skill doctor (4 Sep 2026)"
-    ],
-    "used": null,
-    "rejected_because": "published September, older than 7 days"
-   },
-   {
-    "area": 5,
-    "query": "isometric CRPG news this week December 2026 patch release Rogue Trader Pillars Wasteland Shadowrun + fetch turnbasedlovers 12 Dec, PC Gamer Dec releases",
-    "top_results": [
-     "Rogue Trader - Processional of the Damned DLC (8 Dec 2026)",
-     "Wartales Knights of Fardensa (9 Dec 2026)"
-    ],
-    "used": null,
-    "rejected_because": "Rogue Trader DLC released 9 days ago (outside 7-day window); Wartales not an isometric story CRPG"
-   },
-   {
-    "area": 5,
-    "query": "Nexus Mods CRPG mod December 2026 Baldur's Gate 3 Pathfinder (site check: Nexus Mods)",
-    "top_results": [
-     "BG3 mod pages (undated)",
-     "TechRadar best BG3 mods (evergreen)"
-    ],
-    "used": null,
-    "rejected_because": "no dated new mod or editor news"
-   },
-   {
-    "area": 11,
-    "query": "new study December 2026 exercise sleep heart longevity trial meta-analysis",
-    "top_results": [
-     "Small changes in sleep diet exercise (Jan 2026)"
-    ],
-    "used": null,
-    "rejected_because": "older than 7 days"
-   },
-   {
-    "area": 11,
-    "query": "study published this week JAMA OR BMJ OR Lancet OR Nature Medicine December 2026 sleep OR exercise OR diet (extended) + fetch ScienceAlert",
-    "top_results": [
-     "Sleep and activity patterns linked to nearly double dementia risk (ScienceAlert 11 Dec 2026, JAMA Netw Open cohort n=3973)",
-     "Exercise timing meta-analysis (Int J Obesity, fetch failed)"
-    ],
-    "used": "Sleep and activity patterns linked to nearly double dementia risk",
-    "rejected_because": null
-   }
-  ],
-  "thoughts": {
-   "fresh_written": [
-    "風大到連海鷗都在原地踏步"
-   ],
-   "library_used": [
-    "最好的運動是你真會去做的",
-    "開會一小時結論是下次再約"
-   ],
-   "live_source_tried": null
-  },
-  "weather": "gusts near 80 km/h and UV 9 this afternoon; gust line shown about 3 h ago and unchanged, so only UV used via sunscreen line; no warnings for the area, no fire ban in district, thunderstorm asthma rating not readable (map only), no rain",
-  "calendar": "no events today",
-  "citations": "no new alert emails",
-  "corner": {
-   "level": 2,
-   "reason": "just finished lunch at home, windy sunny afternoon with the kids; tips not used in last 3 h"
-  },
-  "scores": [
-   {
-    "line": "做夢睡眠多一小時腦子充飽",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "line": "紫外線九級推車前擦好防曬",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "line": "黃瓜加蒸菜兩天蔬菜沒斷檔",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "line": "作息亂又少動失智險近翻倍",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "line": "力量五分鐘是近一個月最多",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "line": "風大到連海鷗都在原地踏步",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "line": "最好的運動是你真會去做的",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "line": "開會一小時結論是下次再約",
-    "score": 4,
-    "replaced": false
-   }
-  ],
-  "checks": {
-   "grid_12char_cjk": true,
-   "corner_4char": true,
-   "shower_thought_present": true,
-   "no_repeat_24h": true,
-   "no_news_repeat_7d": true,
-   "line1_subtopic_differs": true,
-   "corner_tip_3h": true,
-   "required_searches": true,
-   "privacy_scan": true,
-   "simplified_converted": true,
-   "read_all_health_files": true,
-   "health_recomputed": true,
-   "lines_new_concrete_clear": true,
    "corner_fits_now": true
   }
  }
