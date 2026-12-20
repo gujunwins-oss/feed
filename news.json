@@ -1,280 +1,264 @@
 {
- "updated": "2026-12-20T09:23:00Z",
- "day_type": "Sunday home day",
+ "updated": "2026-12-20T18:23:00Z",
+ "day_type": "Monday (holiday at family)",
  "health_status": "ok",
  "items": [
   {
-   "title": "明晚波斯长夜",
+   "title": "伊朗雅尔达夜",
+   "area": 22,
+   "category": "节日",
+   "source": "",
+   "url": "",
+   "why": "节日表"
+  },
+  {
+   "title": "波兰浴缸养鱼",
+   "area": 32,
+   "category": "世界生活",
+   "source": "",
+   "url": "https://en.wikipedia.org/wiki/Christmas_carp",
+   "why": "已查证的各地生活习俗"
+  },
+  {
+   "title": "饺子馅今晚剁",
    "area": 22,
    "category": "节日预告",
-   "source": "今日",
+   "source": "",
    "url": "",
-   "why": "Festival table: Yalda tomorrow."
+   "why": "节日表"
   },
   {
-   "title": "德国周日歇业",
-   "area": 32,
-   "category": "世界生活",
-   "source": "Wikipedia: Ladenschlussgesetz",
-   "url": "https://en.wikipedia.org/wiki/Ladenschlussgesetz",
-   "why": "Germany keeps most shops closed on Sundays by law (quiet day)."
-  },
-  {
-   "title": "连练四天没断",
-   "area": 19,
-   "category": "活动",
-   "source": "今日",
-   "url": "",
-   "why": "Health check from intervals.icu (7-day activity days, sleep timing)."
-  },
-  {
-   "title": "九点睡五点醒",
-   "area": 19,
-   "category": "睡眠",
-   "source": "今日",
-   "url": "",
-   "why": "Health check from intervals.icu (7-day activity days, sleep timing)."
-  },
-  {
-   "title": "刷完牙就上床",
-   "area": 21,
-   "category": "照顾",
-   "source": "今日",
-   "url": "",
-   "why": "Small evening habit for sleep, back or the night feed."
-  },
-  {
-   "title": "婴儿式松下背",
-   "area": 21,
-   "category": "照顾",
-   "source": "今日",
-   "url": "",
-   "why": "Small evening habit for sleep, back or the night feed."
-  },
-  {
-   "title": "娃早就睡熟了",
-   "area": 33,
-   "category": "故事",
-   "source": "今日",
-   "url": "",
-   "why": "Original two-sentence story."
-  },
-  {
-   "title": "监视器在哼歌",
-   "area": 33,
-   "category": "故事",
-   "source": "今日",
-   "url": "",
-   "why": "Original two-sentence story."
-  },
-  {
-   "title": "明日全天空闲",
-   "area": 23,
-   "category": "早览",
-   "source": "今日",
-   "url": "",
-   "why": "Both calendars empty tomorrow."
-  },
-  {
-   "title": "韩冬至红豆粥",
-   "area": 32,
-   "category": "世界生活",
-   "source": "Wikipedia: Patjuk",
-   "url": "https://en.wikipedia.org/wiki/Patjuk",
-   "why": "Koreans eat red bean porridge (dongji patjuk) at the winter solstice, two days from now."
-  },
-  {
-   "title": "夜奶不刷手机",
-   "area": 21,
-   "category": "睡眠",
-   "source": "今日",
-   "url": "",
-   "why": "Small evening habit for sleep, back or the night feed."
-  },
-  {
-   "title": "明天抱桂深蹲",
-   "area": 19,
-   "category": "活动",
-   "source": "今日",
-   "url": "",
-   "why": "Health check from intervals.icu (7-day activity days, sleep timing)."
-  },
-  {
-   "title": "起床温水醒胃",
-   "area": 21,
-   "category": "饮食",
-   "source": "今日",
-   "url": "",
-   "why": "Small evening habit for sleep, back or the night feed."
-  },
-  {
-   "title": "戴眼罩数呼吸",
-   "area": 21,
-   "category": "睡眠",
-   "source": "今日",
-   "url": "",
-   "why": "Small evening habit for sleep, back or the night feed."
-  },
-  {
-   "title": "我关掉了闹钟",
-   "area": 33,
-   "category": "故事",
-   "source": "今日",
-   "url": "",
-   "why": "Original two-sentence story."
-  },
-  {
-   "title": "娃五点替它响",
-   "area": 33,
-   "category": "故事",
-   "source": "今日",
-   "url": "",
-   "why": "Original two-sentence story."
-  },
-  {
-   "title": "路灯一盏盏醒",
+   "title": "窗帘先醒一角",
    "area": 30,
    "category": "诗",
-   "source": "今日",
+   "source": "",
    "url": "",
-   "why": "Original couplet written for tonight."
+   "why": "原创现代诗，今日"
   },
   {
-   "title": "做一本云图鉴",
-   "area": 28,
-   "category": "家",
-   "source": "今日",
-   "url": "",
-   "why": "From the experiences library."
-  },
-  {
-   "title": "接过太阳的班",
+   "title": "海在远处翻身",
    "area": 30,
    "category": "诗",
-   "source": "今日",
+   "source": "",
    "url": "",
-   "why": "Original couplet written for tonight."
+   "why": "原创现代诗，今日"
   },
   {
-   "title": "真探夜之国度",
-   "area": 27,
-   "category": "剧集",
-   "source": "maigoo",
-   "url": "",
-   "why": "True Detective season 4, Night Country (2024): a new season of a series he likes."
-  },
-  {
-   "title": "编辑部在过节",
-   "area": 34,
-   "category": "工作",
-   "source": "今日",
-   "url": "",
-   "why": "No important mail and no work events."
-  },
-  {
-   "title": "夜奶独占月亮",
-   "area": 20,
-   "category": "今日",
-   "source": "今日",
-   "url": "",
-   "why": "Shower thought."
-  },
-  {
-   "title": "类极乐年度作",
-   "area": 5,
-   "category": "游戏",
-   "source": "PC Gamer review",
-   "url": "https://www.pcgamer.com/au/games/rpg/esoteric-ebb-review/",
-   "why": "Esoteric Ebb, a Disco Elysium-like cleric CRPG, launched in 2026 to strong reviews."
-  },
-  {
-   "title": "高处看山如米",
-   "area": 25,
-   "category": "成语释义",
-   "source": "今日",
-   "url": "",
-   "why": "Idiom gloss."
-  },
-  {
-   "title": "娃蜷成小逗号",
+   "title": "把夜轻轻抖落",
    "area": 30,
    "category": "诗",
-   "source": "今日",
+   "source": "",
    "url": "",
-   "why": "Original couplet written for tonight."
+   "why": "原创现代诗，今日"
   },
   {
-   "title": "三角洲看象群",
+   "title": "数羊数到十只",
+   "area": 33,
+   "category": "故事",
+   "source": "",
+   "url": "",
+   "why": "原创两句故事"
+  },
+  {
+   "title": "羊开始数我了",
+   "area": 33,
+   "category": "故事",
+   "source": "",
+   "url": "",
+   "why": "原创两句故事"
+  },
+  {
+   "title": "蝉还没有开嗓",
+   "area": 30,
+   "category": "诗",
+   "source": "",
+   "url": "",
+   "why": "原创现代诗，今日"
+  },
+  {
+   "title": "第比利斯老城",
    "area": 28,
    "category": "远",
-   "source": "今日",
+   "source": "",
    "url": "",
-   "why": "From the experiences library."
+   "why": "体验库"
   },
   {
-   "title": "等明天的句子",
+   "title": "鸟先叫亮天边",
    "area": 30,
    "category": "诗",
-   "source": "今日",
+   "source": "",
    "url": "",
-   "why": "Original couplet written for tonight."
+   "why": "原创现代诗，今日"
   },
   {
-   "title": "金马片第四幕",
+   "title": "布克小说轨道",
    "area": 27,
-   "category": "电影",
-   "source": "HK01",
-   "url": "",
-   "why": "第四幕 won Best Actress at the 2026 Golden Horse Awards."
+   "category": "小说",
+   "source": "",
+   "url": "https://www.chinawriter.com.cn/n1/2025/0305/c405068-40431730.html",
+   "why": "艺术片/小说推荐，已查证"
   },
   {
-   "title": "院长也在度假",
+   "title": "主编在烤火鸡",
    "area": 34,
    "category": "工作",
-   "source": "今日",
+   "source": "",
    "url": "",
-   "why": "No important mail and no work events."
+   "why": "邮箱无重要来信，日历无工作安排"
   },
   {
-   "title": "后院即健身房",
-   "area": 20,
-   "category": "库",
-   "source": "库",
+   "title": "四二四全攻阵",
+   "area": 35,
+   "category": "足球经理",
+   "source": "",
    "url": "",
-   "why": "Shower thought."
+   "why": "足球经理对称阵型"
   },
   {
-   "title": "二月起义战棋",
+   "title": "战国远征新作",
    "area": 5,
    "category": "游戏",
-   "source": "RPG Codex",
-   "url": "https://rpgcodex.net/article.php?id=13001",
-   "why": "Calame, a turn-based tactical RPG where choices shape a rebellion, releases February 2027."
+   "source": "",
+   "url": "https://www.rpgsite.net/news/20527-expeditions-samurai-release-date-steam-early-access",
+   "why": "等距角色扮演游戏"
   },
   {
-   "title": "醒着才是噩梦",
+   "title": "写诗才思敏捷",
+   "area": 25,
+   "category": "成语释义",
+   "source": "",
+   "url": "",
+   "why": "成语库释义"
+  },
+  {
+   "title": "北边最长一夜",
+   "area": 22,
+   "category": "节日",
+   "source": "",
+   "url": "",
+   "why": "节日表"
+  },
+  {
+   "title": "芬兰圣诞桑拿",
+   "area": 32,
+   "category": "世界生活",
+   "source": "",
+   "url": "https://finland.fi/christmas/calm-and-harmony-a-relaxing-sauna-continues-to-be-a-finnish-christmas-tradition",
+   "why": "已查证的各地生活习俗"
+  },
+  {
+   "title": "冰箱低声哼着",
+   "area": 30,
+   "category": "诗",
+   "source": "",
+   "url": "",
+   "why": "原创现代诗，今日"
+  },
+  {
+   "title": "守着一碗西瓜",
+   "area": 30,
+   "category": "诗",
+   "source": "",
+   "url": "",
+   "why": "原创现代诗，今日"
+  },
+  {
+   "title": "橘子树挂灯笼",
+   "area": 30,
+   "category": "诗",
+   "source": "",
+   "url": "",
+   "why": "原创现代诗，今日"
+  },
+  {
+   "title": "等风来点亮它",
+   "area": 30,
+   "category": "诗",
+   "source": "",
+   "url": "",
+   "why": "原创现代诗，今日"
+  },
+  {
+   "title": "楼上没有住户",
+   "area": 33,
+   "category": "故事",
+   "source": "",
+   "url": "",
+   "why": "原创两句故事"
+  },
+  {
+   "title": "每晚有人拖地",
+   "area": 33,
+   "category": "故事",
+   "source": "",
+   "url": "",
+   "why": "原创两句故事"
+  },
+  {
+   "title": "娃把被子踢开",
+   "area": 30,
+   "category": "诗",
+   "source": "",
+   "url": "",
+   "why": "原创现代诗，今日"
+  },
+  {
+   "title": "学一次水墨画",
+   "area": 28,
+   "category": "家",
+   "source": "",
+   "url": "",
+   "why": "体验库"
+  },
+  {
+   "title": "踢出一片月光",
+   "area": 30,
+   "category": "诗",
+   "source": "",
+   "url": "",
+   "why": "原创现代诗，今日"
+  },
+  {
+   "title": "大马电影地母",
+   "area": 27,
+   "category": "电影",
+   "source": "",
+   "url": "https://www.stheadline.com/zh-hans/film-drama/3520303/",
+   "why": "艺术片/小说推荐，已查证"
+  },
+  {
+   "title": "博士生在晒背",
+   "area": 34,
+   "category": "工作",
+   "source": "",
+   "url": "",
+   "why": "邮箱无重要来信，日历无工作安排"
+  },
+  {
+   "title": "对称三四三阵",
+   "area": 35,
+   "category": "足球经理",
+   "source": "",
+   "url": "",
+   "why": "足球经理对称阵型"
+  },
+  {
+   "title": "老派战棋试玩",
+   "area": 5,
+   "category": "游戏",
+   "source": "",
+   "url": "https://turnbasedlovers.com/news/revenge-of-the-firstborn-brings-old-school-isometric-crpg-combat-back-with-a-free-demo/",
+   "why": "等距角色扮演游戏"
+  },
+  {
+   "title": "你的觉我不偷",
    "area": 31,
    "category": "宠物",
-   "source": "今日",
+   "source": "",
    "url": "",
-   "why": "This hour's pet line."
-  },
-  {
-   "title": "山川米聚",
-   "area": 25,
-   "category": "corner",
-   "source": "今日",
-   "url": "",
-   "why": "Idiom gloss."
-  },
-  {
-   "title": "拉斯科尔",
-   "area": 31,
-   "category": "corner",
-   "source": "今日",
-   "url": "",
-   "why": "This hour's pet line."
+   "why": "本小时宠物"
   }
  ],
- "text": "明晚波斯长夜德国周日歇业\n连练四天没断九点睡五点醒\n刷完牙就上床婴儿式松下背\n娃早就睡熟了监视器在哼歌\n明日全天空闲韩冬至红豆粥\n夜奶不刷手机明天抱桂深蹲\n起床温水醒胃戴眼罩数呼吸\n我关掉了闹钟娃五点替它响\n路灯一盏盏醒做一本云图鉴\n接过太阳的班真探夜之国度\n编辑部在过节夜奶独占月亮\n类极乐年度作高处看山如米\n娃蜷成小逗号三角洲看象群\n等明天的句子金马片第四幕\n院长也在度假后院即健身房\n二月起义战棋醒着才是噩梦"
+ "text": "伊朗雅尔达夜波兰浴缸养鱼\n饺子馅今晚剁窗帘先醒一角\n海在远处翻身把夜轻轻抖落\n数羊数到十只羊开始数我了\n北边最长一夜芬兰圣诞桑拿\n冰箱低声哼着守着一碗西瓜\n橘子树挂灯笼等风来点亮它\n楼上没有住户每晚有人拖地\n蝉还没有开嗓第比利斯老城\n鸟先叫亮天边布克小说轨道\n主编在烤火鸡四二四全攻阵\n战国远征新作写诗才思敏捷\n娃把被子踢开学一次水墨画\n踢出一片月光大马电影地母\n博士生在晒背对称三四三阵\n老派战棋试玩你的觉我不偷"
 }

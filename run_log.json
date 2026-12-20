@@ -1,5 +1,352 @@
 [
  {
+  "time": "2026-12-20T18:23:00Z",
+  "day_type": "Monday, holiday at family",
+  "wake_gate": "not up (no log entry dated today) -> quiet page: HEALTH positions are poems",
+  "health": {
+   "facets": {
+    "sleep_last_night": "not yet synced",
+    "sleep_prev_h": 5.99,
+    "sleep_28d_h": 7.27,
+    "hrv_last": 33,
+    "hrv_28d": 23.9,
+    "rhr_7d": 62.3,
+    "rhr_28d": 65.5,
+    "steps_7d": 5585,
+    "steps_28d": 7455,
+    "ctl": 6.2
+   },
+   "finding": "recovery fine (HRV above own mean, resting HR trending down); not shown before he is up",
+   "line1_subtopic": null
+  },
+  "weather": {
+   "open_meteo": "daily limit exceeded, skipped",
+   "bom": "Heatwave Warning (VIC) 20/14:44 unchanged; not shown on quiet page",
+   "item": null
+  },
+  "calendar": {
+   "personal": "kids outing Tue 09:00 (preview already shown Sunday; not due today)",
+   "work": "no events"
+  },
+  "work": {
+   "gmail_48h": "notifications only; nothing important",
+   "citations": "no new scholar alerts"
+  },
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news December 2026",
+    "top_results": [
+     "Owlcat Isometric Sale 2026",
+     "December 2026 Biggest Turn-Based RPG Releases",
+     "Revenge of the Firstborn announced"
+    ],
+    "used": "Revenge of the Firstborn (demo)",
+    "rejected_because": null
+   },
+   {
+    "area": 5,
+    "query": "upcoming CRPG 2027 release date party-based RPG announced",
+    "top_results": [
+     "Calame Feb 2027 (shown)",
+     "The Backworld Q2 2027",
+     "Expeditions: Samurai announced (Jun 2026)"
+    ],
+    "used": "Expeditions: Samurai",
+    "rejected_because": null
+   },
+   {
+    "area": 5,
+    "query": "site:rockpapershotgun.com RPG December 2026 (site check: RPS)",
+    "top_results": [
+     "RPS Steam news feed",
+     "RPGamer round-up Dec 6-13"
+    ],
+    "used": null,
+    "rejected_because": "nothing new"
+   },
+   {
+    "area": 5,
+    "query": "Expeditions Samurai PC release date Logic Artists",
+    "top_results": [
+     "RPG Site: early access Aug 7 2026",
+     "THQ Nordic: launches into early access"
+    ],
+    "used": "confirmed 2026 early access",
+    "rejected_because": null
+   },
+   {
+    "area": 5,
+    "query": "Revenge of the Firstborn isometric RPG release date Steam",
+    "top_results": [
+     "Turn Based Lovers: free demo",
+     "RPGamer Mar 2026 demo"
+    ],
+    "used": "free demo",
+    "rejected_because": null
+   },
+   {
+    "area": 2,
+    "query": "RBA Fed oil price markets news December 21 2026",
+    "top_results": [
+     "RBA holds 4.85% (8 Dec 2026)"
+    ],
+    "used": null,
+    "rejected_because": "no shock this week"
+   },
+   {
+    "area": 27,
+    "query": "2026 金马奖 最佳剧情片 得主",
+    "top_results": [
+     "hk01: 善男信女 wins"
+    ],
+    "used": null,
+    "rejected_because": "善男信女 shown 2026-12-18"
+   },
+   {
+    "area": 27,
+    "query": "轨道 萨曼莎·哈维 中文版 出版 布克奖",
+    "top_results": [
+     "chinawriter 2025-03-05: 轨道, 中译出版社 2025-01"
+    ],
+    "used": "轨道",
+    "rejected_because": null
+   },
+   {
+    "area": 27,
+    "query": "2026 戛纳 金棕榈 得主 影片 中文片名",
+    "top_results": [
+     "sina (unreachable)",
+     "douban Cannes 78"
+    ],
+    "used": null,
+    "rejected_because": "could not confirm title; used 地母 (Golden Horse 2025 best actress, per stheadline) instead"
+   },
+   {
+    "area": 32,
+    "query": "Poland Christmas carp kept in bathtub tradition",
+    "top_results": [
+     "Wikipedia Christmas carp",
+     "Notes from Poland 2024"
+    ],
+    "used": "波兰浴缸养鱼",
+    "rejected_because": null
+   },
+   {
+    "area": 32,
+    "query": "Finnish Christmas Eve sauna tradition joulusauna",
+    "top_results": [
+     "finland.fi",
+     "visitjyvaskyla.fi"
+    ],
+    "used": "芬兰圣诞桑拿",
+    "rejected_because": null
+   },
+   {
+    "area": 35,
+    "query": "Football Manager 26 patch update December 2026",
+    "top_results": [
+     "FM26 updates 26.1.x (dates unclear)"
+    ],
+    "used": null,
+    "rejected_because": "edition/date uncertain; used symmetrical formation items"
+   }
+  ],
+  "thoughts": {
+   "note": "shower thought no longer shown (FM slot)"
+  },
+  "corner": {
+   "idiom": "击钵催诗",
+   "explanation": "写诗才思敏捷",
+   "pet": "静库洛洛",
+   "pet_line": "你的觉我不偷"
+  },
+  "scores": [
+   {
+    "item": "伊朗雅尔达夜",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "波兰浴缸养鱼",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "饺子馅今晚剁",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "窗帘先醒一角",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "海在远处翻身",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "把夜轻轻抖落",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "数羊数到十只",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "羊开始数我了",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "蝉还没有开嗓",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "第比利斯老城",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "鸟先叫亮天边",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "布克小说轨道",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "主编在烤火鸡",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "四二四全攻阵",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "战国远征新作",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "写诗才思敏捷",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "北边最长一夜",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "芬兰圣诞桑拿",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "冰箱低声哼着",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "守着一碗西瓜",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "橘子树挂灯笼",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "等风来点亮它",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "楼上没有住户",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "每晚有人拖地",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "娃把被子踢开",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "学一次水墨画",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "踢出一片月光",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "大马电影地母",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "博士生在晒背",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "对称三四三阵",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "老派战棋试玩",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "你的觉我不偷",
+    "score": 4,
+    "replaced": false
+   }
+  ],
+  "checks": {
+   "lines_12_cjk": true,
+   "t2s_unchanged": true,
+   "no_ba_fillers": true,
+   "no_pointing": true,
+   "no_24h_repeat": true,
+   "poems_new_30d": true,
+   "no_dup_within_run": true,
+   "corner_BBAAAB": true,
+   "idiom_new_30d": true,
+   "pet_new_in_round_and_diff_source": true,
+   "pet_line_new_30d": true,
+   "fixed_layout": true,
+   "wake_gate_quiet_page": true,
+   "festival_lines_exact": true,
+   "recommend_not_in_interests_or_30d": true,
+   "explore_not_in_10d": true,
+   "fm_new_60d": true,
+   "required_searches_logged": true,
+   "privacy_scan": true,
+   "final_checklist": "answered yes; health computed but not shown (before he is up)"
+  }
+ },
+ {
   "time": "2026-12-20T09:23:00Z",
   "day_type": "Sunday home day",
   "wake_gate": "up (logs since 05:00)",
@@ -13366,179 +13713,6 @@
    "privacy_scan": true,
    "all_lines_new_clear": true,
    "corner_fits_now": true
-  }
- },
- {
-  "time": "2026-12-17T06:31:28Z",
-  "day_type": "daycare (holiday; movement treated as home-type)",
-  "health": {
-   "facets": {
-    "sleep_7d_mean_h": 8.11,
-    "sleep_28d_mean_h": 7.17,
-    "sleep_7d_vs_7h_target_h": 7.1,
-    "hrv_7d_mean": 24.1,
-    "hrv_28d_mean": 25.6,
-    "hrv_latest": 28,
-    "sleeping_hr_7d_mean": 61.3,
-    "sleeping_hr_28d_mean": 62.9,
-    "resting_hr_28d_mean": 65.7,
-    "steps_7d_mean": 5834,
-    "steps_28d_mean": 7922,
-    "ctl": 6.57,
-    "ctl_42d_peak": 8.6,
-    "activities_today": 4,
-    "last_strength_before_today": "2026-11-19",
-    "workout_logged_today": true
-   },
-   "finding": "Evening verdict and tomorrow plan. Food trend: hungry in the late afternoon three days running after light lunches (new; line 1, subtopic 飲食 differs from last two 睡眠, 壓力). Movement: first strength sets in about four weeks today; suggest repeating the same backyard circuit tomorrow (holiday treated as home-type, offered not nagged). Day verdict: movement, vegetables and long sleep all present. No new sleep or recovery change beyond lines already shown in last 3 runs.",
-   "line1_subtopic": "飲食"
-  },
-  "weather": "gusts easing from about 70 km/h at 18:00 to under 50 by 21:00; same wind event already shown, no rain, UV past peak, tomorrow max 17; CFA Central no total fire ban (moderate); BOM fire weather warning not for this district; thunderstorm asthma page shows ratings only as images, none readable",
-  "calendar": "no events in next 30 h",
-  "citations": "no scholar alert emails in last day",
-  "searches": [
-   {
-    "area": 2,
-    "query": "RBA OR Fed OR oil OR Iran news December 17 2026",
-    "top_results": [
-     "RBA holds at 4.85% (TMGM, 8 Dec 2026)",
-     "older 2026 Iran war and RBA items"
-    ],
-    "used": null,
-    "rejected_because": "older than 7 days or already shown; no new top-tier event"
-   },
-   {
-    "area": 2,
-    "query": "stock market sell-off OR war escalation December 18 2026",
-    "top_results": [
-     "Iran war market stories (Mar 2026)",
-     "Goldman clients brace for rout (undated)"
-    ],
-    "used": null,
-    "rejected_because": "older than 7 days; commentary"
-   },
-   {
-    "area": 1,
-    "query": "Anthropic Claude announcement December 17 2026 + fetch anthropic.com/news",
-    "top_results": [
-     "Disrupting deceptive recruitment operation (15 Dec 2026)",
-     "Policy principles for embedded evaluators (15 Dec 2026)",
-     "Risk report updates (10 Dec 2026)"
-    ],
-    "used": null,
-    "rejected_because": "policy and security posts, not a model release, practical tip or earning idea"
-   },
-   {
-    "area": 1,
-    "query": "new AI model release this week Gemini DeepSeek Qwen OpenAI December 2026 + fetch thursdai.news/releases/2026-12",
-    "top_results": [
-     "latest entry 10 Dec 2026 (acquisition)",
-     "FLUX 3.1 Video (9 Dec)",
-     "Muse Ember 1.1 (8 Dec)"
-    ],
-    "used": null,
-    "rejected_because": "nothing dated 11 to 17 Dec; GPT-6.3 Astra already shown"
-   },
-   {
-    "area": 5,
-    "query": "isometric CRPG news December 2026 RPGWatch + site check RPGWatch, fetch turnbasedlovers December 2026 releases",
-    "top_results": [
-     "Rogue Trader expansion Processional of the Damned (8 Dec 2026)",
-     "Echoes of Aincrad DLC (10 Dec, JRPG)",
-     "Demeo campaign editor beta (10 Dec)"
-    ],
-    "used": null,
-    "rejected_because": "Rogue Trader expansion is 9 days old; others not isometric CRPGs"
-   },
-   {
-    "area": 11,
-    "query": "December 2026 study sleep OR exercise OR diet trial meta-analysis published JAMA BMJ Lancet",
-    "top_results": [
-     "Small changes in sleep, diet, activity and lifespan (Jan 2026)"
-    ],
-    "used": null,
-    "rejected_because": "older than 7 days"
-   }
-  ],
-  "thoughts": {
-   "fresh_written": [
-    "九點的被窩比十點的更值錢"
-   ],
-   "library_used": [
-    "洗完熱水澡鑽進被窩那一下",
-    "回覆全部是辦公室最危險鍵",
-    "想不累先想想怎樣最容易累",
-    "進門脫鞋的那一刻全身放鬆"
-   ],
-   "live_source_tried": "none (library and fresh sufficient)"
-  },
-  "corner": {
-   "level": 2,
-   "reason": "no event, rain or danger within 75 min; dinner time at home with the kids, wind easing at dusk; tips not used in last 3 h"
-  },
-  "scores": [
-   {
-    "line": "下午總餓是午飯少明天加肉",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "line": "明天樹蔭下照今天再來三組",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "line": "今天有練有菜覺也夠算滿分",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "line": "九點的被窩比十點的更值錢",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "line": "洗完熱水澡鑽進被窩那一下",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "line": "回覆全部是辦公室最危險鍵",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "line": "想不累先想想怎樣最容易累",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "line": "進門脫鞋的那一刻全身放鬆",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "line": "九點前的被窩比十點的更值錢",
-    "score": 0,
-    "replaced": true,
-    "why": "13 characters"
-   }
-  ],
-  "checks": {
-   "grid_4x2_12chars_cjk": true,
-   "corner_ok": true,
-   "has_shower_thought": true,
-   "no_repeat_24h": true,
-   "news_url_not_in_history": true,
-   "line1_subtopic_rule": true,
-   "no_simplified": true,
-   "required_searches": true,
-   "privacy_scan": true,
-   "read_all_health_files": true,
-   "health_computed_fresh": true,
-   "every_line_new_clear": true,
-   "corner_fits_now": true,
-   "nothing_private_public": true
   }
  }
 ]
