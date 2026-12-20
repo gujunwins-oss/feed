@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T06:23:00Z",
+ "updated": "2026-12-20T07:23:00Z",
  "day_type": "Sunday home day",
  "health_status": "ok",
  "items": [
@@ -7,196 +7,132 @@
    "title": "明晚波斯长夜",
    "area": 21,
    "category": "节日",
-   "source": "intervals.icu / own logs",
+   "source": "",
    "url": "",
    "why": "festivals.md eve line for 2026-12-21"
   },
   {
-   "title": "明天日托补练",
+   "title": "日本荞麦辞岁",
+   "area": 32,
+   "category": "世界生活",
+   "source": "",
+   "url": "https://en.wikipedia.org/wiki/Toshikoshi_soba",
+   "why": "Japanese eat toshikoshi soba on New Year's Eve (Wikipedia, Tokyo Weekender)"
+  },
+  {
+   "title": "手机静音助眠",
+   "area": 19,
+   "category": "睡眠",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "Last night about 6 h of sleep; a quieter phone helps tonight"
+  },
+  {
+   "title": "明早凉快可练",
    "area": 19,
    "category": "活动",
-   "source": "intervals.icu / own logs",
+   "source": "intervals.icu",
    "url": "",
-   "why": "Home day today; Monday is a daycare day, a chance for a short session"
+   "why": "HRV 33 vs 28-day mean 25; tomorrow cool early, hot afternoon"
   },
   {
-   "title": "盐烤一条鲭鱼",
-   "area": 29,
-   "category": "菜",
-   "source": "intervals.icu / own logs",
-   "url": "",
-   "why": "DISH for dinner (dishes library): fried lunch today, so fish tonight"
-  },
-  {
-   "title": "耸肩放下解压",
-   "area": 21,
-   "category": "压力",
-   "source": "intervals.icu / own logs",
-   "url": "",
-   "why": "Quick stress release at the end of a long home day"
-  },
-  {
-   "title": "宵夜换杯豆浆",
-   "area": 21,
-   "category": "饮品",
-   "source": "intervals.icu / own logs",
-   "url": "",
-   "why": "Light swap for evening snacks"
-  },
-  {
-   "title": "调暗灯光助眠",
-   "area": 21,
-   "category": "睡眠",
-   "source": "intervals.icu / own logs",
-   "url": "",
-   "why": "Last night about 6 h of sleep; dim lights to ease into an early night"
-  },
-  {
-   "title": "傍晚院里乘凉",
-   "area": 21,
-   "category": "压力",
-   "source": "intervals.icu / own logs",
-   "url": "",
-   "why": "Mild evening: sit outside and unwind"
-  },
-  {
-   "title": "晚饭用小碗盛",
-   "area": 21,
-   "category": "饮食",
-   "source": "intervals.icu / own logs",
-   "url": "",
-   "why": "Portion habit after a heavy lunch"
-  },
-  {
-   "title": "海摊开蓝桌布",
-   "area": 30,
-   "category": "诗",
-   "source": "今日",
-   "url": "",
-   "why": "今日"
-  },
-  {
-   "title": "希腊小岛慢活",
-   "area": 28,
-   "category": "远",
-   "source": "库",
-   "url": "",
-   "why": "experiences library"
-  },
-  {
-   "title": "浪端来白瓷盘",
-   "area": 30,
-   "category": "诗",
-   "source": "今日",
-   "url": "",
-   "why": "今日"
-  },
-  {
-   "title": "日片我的太阳",
-   "area": 27,
-   "category": "电影",
-   "source": "web search",
-   "url": "",
-   "why": "2024 Japanese film, Cannes Un Certain Regard"
-  },
-  {
-   "title": "海鸥落座点菜",
-   "area": 30,
-   "category": "诗",
-   "source": "今日",
-   "url": "",
-   "why": "今日"
-  },
-  {
-   "title": "红灯多娃睡香",
-   "area": 20,
-   "category": "想法",
-   "source": "今日",
-   "url": "",
-   "why": "今日"
-  },
-  {
-   "title": "夕阳在买单了",
-   "area": 30,
-   "category": "诗",
-   "source": "今日",
-   "url": "",
-   "why": "今日"
-  },
-  {
-   "title": "像仙人般长寿",
-   "area": 25,
-   "category": "成语释义",
-   "source": "库",
-   "url": "",
-   "why": "乔松之寿 gloss from chengyu.txt"
-  },
-  {
-   "title": "晚饭配盘青菜",
+   "title": "晚餐豆菜齐全",
    "area": 19,
    "category": "饮食",
-   "source": "intervals.icu / own logs",
+   "source": "intervals.icu",
    "url": "",
-   "why": "Fried lunch: balance dinner with vegetables"
+   "why": "Dinner bowl had beans and vegetables plus steamed veg: praise"
   },
   {
-   "title": "饭后刷牙防馋",
+   "title": "饭后散步消食",
+   "area": 21,
+   "category": "照顾",
+   "source": "",
+   "url": "",
+   "why": "Mild evening, after-dinner walk"
+  },
+  {
+   "title": "我数楼梯十级",
+   "area": 33,
+   "category": "故事",
+   "source": "",
+   "url": "",
+   "why": "two-sentence story, eerie (setup)"
+  },
+  {
+   "title": "下楼时十一级",
+   "area": 33,
+   "category": "故事",
+   "source": "",
+   "url": "",
+   "why": "two-sentence story, eerie (twist)"
+  },
+  {
+   "title": "夜凉娃盖薄被",
+   "area": 22,
+   "category": "晚报",
+   "source": "",
+   "url": "",
+   "why": "Tonight min about 15 degrees"
+  },
+  {
+   "title": "北欧娃露天睡",
+   "area": 32,
+   "category": "世界生活",
+   "source": "",
+   "url": "https://thelocal.dk/20261209/why-do-danes-let-their-babies-sleep-outside-in-strollers",
+   "why": "Nordic parents let babies nap outdoors in prams (BBC, The Local)"
+  },
+  {
+   "title": "陪看电视松髋",
+   "area": 21,
+   "category": "照顾",
+   "source": "",
+   "url": "",
+   "why": "Home day; stretch while the toddler winds down"
+  },
+  {
+   "title": "夜奶时不看钟",
+   "area": 21,
+   "category": "睡眠",
+   "source": "",
+   "url": "",
+   "why": "Night feed habit to fall back asleep"
+  },
+  {
+   "title": "明天水杯随身",
    "area": 21,
    "category": "饮食",
-   "source": "intervals.icu / own logs",
+   "source": "",
    "url": "",
-   "why": "Stops evening snacking"
+   "why": "Tomorrow max about 32 degrees, heatwave warning"
   },
   {
-   "title": "坐姿扭转松腰",
+   "title": "远眺海面护眼",
    "area": 21,
    "category": "照顾",
-   "source": "intervals.icu / own logs",
+   "source": "",
    "url": "",
-   "why": "Back relief after carrying the toddler"
+   "why": "Eye break"
   },
   {
-   "title": "梳梳头皮解压",
-   "area": 21,
-   "category": "压力",
-   "source": "intervals.icu / own logs",
+   "title": "猫打翻了花瓶",
+   "area": 33,
+   "category": "故事",
+   "source": "",
    "url": "",
-   "why": "Easy wind-down"
+   "why": "two-sentence story, funny (setup)"
   },
   {
-   "title": "手掌搓热敷眼",
-   "area": 21,
-   "category": "照顾",
-   "source": "intervals.icu / own logs",
+   "title": "还写了检讨书",
+   "area": 33,
+   "category": "故事",
+   "source": "",
    "url": "",
-   "why": "Eye rest after screen time"
+   "why": "two-sentence story, funny (twist)"
   },
   {
-   "title": "放首慢歌降速",
-   "area": 21,
-   "category": "压力",
-   "source": "intervals.icu / own logs",
-   "url": "",
-   "why": "Slow the evening down"
-  },
-  {
-   "title": "喂奶开暖光灯",
-   "area": 21,
-   "category": "睡眠",
-   "source": "intervals.icu / own logs",
-   "url": "",
-   "why": "Warm light for the night feed protects his sleep"
-  },
-  {
-   "title": "枕头拍松再躺",
-   "area": 21,
-   "category": "睡眠",
-   "source": "intervals.icu / own logs",
-   "url": "",
-   "why": "Small bedtime ritual"
-  },
-  {
-   "title": "娃拿着喷水壶",
+   "title": "晚霞赖在海上",
    "area": 30,
    "category": "诗",
    "source": "今日",
@@ -204,15 +140,15 @@
    "why": "今日"
   },
   {
-   "title": "草地上吹口琴",
+   "title": "住一晚灯塔屋",
    "area": 28,
-   "category": "家",
-   "source": "库",
+   "category": "近",
+   "source": "",
    "url": "",
    "why": "experiences library"
   },
   {
-   "title": "给花悄悄下雨",
+   "title": "等娃说声晚安",
    "area": 30,
    "category": "诗",
    "source": "今日",
@@ -220,45 +156,109 @@
    "why": "今日"
   },
   {
-   "title": "剧集我是刑警",
+   "title": "美食番迷宫饭",
+   "area": 27,
+   "category": "动画",
+   "source": "",
+   "url": "",
+   "why": "Delicious in Dungeon, 2024 anime"
+  },
+  {
+   "title": "邮箱今天放假",
+   "area": 34,
+   "category": "工作",
+   "source": "",
+   "url": "",
+   "why": "No important unanswered mail in 48 h"
+  },
+  {
+   "title": "计划外最难忘",
+   "area": 20,
+   "category": "库",
+   "source": "库",
+   "url": "",
+   "why": "库"
+  },
+  {
+   "title": "一月战锤异端",
+   "area": 5,
+   "category": "游戏",
+   "source": "",
+   "url": "https://gematsu.com/2026/11/warhammer-40000-dark-heresy-launches-january-28-2027-for-ps5-xbox-series-and-pc-later-for-switch-2",
+   "why": "Owlcat Warhammer 40,000: Dark Heresy, 28 Jan 2027 (RPG Site, Gematsu)"
+  },
+  {
+   "title": "儿孙个个出息",
+   "area": 25,
+   "category": "成语解释",
+   "source": "",
+   "url": "",
+   "why": "兰桂齐芳"
+  },
+  {
+   "title": "油桃被咬一口",
+   "area": 30,
+   "category": "诗",
+   "source": "今日",
+   "url": "",
+   "why": "今日"
+  },
+  {
+   "title": "慢慢抄一遍经",
+   "area": 28,
+   "category": "家",
+   "source": "",
+   "url": "",
+   "why": "experiences library"
+  },
+  {
+   "title": "夏天就缺了角",
+   "area": 30,
+   "category": "诗",
+   "source": "今日",
+   "url": "",
+   "why": "今日"
+  },
+  {
+   "title": "冷峻剧集漂白",
    "area": 27,
    "category": "剧集",
-   "source": "web search",
+   "source": "",
    "url": "",
-   "why": "2024 Chinese crime series"
+   "why": "Bleached, 2025 crime series"
   },
   {
-   "title": "美人蕉喝醉了",
-   "area": 30,
-   "category": "诗",
-   "source": "今日",
+   "title": "审稿人在冲浪",
+   "area": 34,
+   "category": "工作",
+   "source": "",
    "url": "",
-   "why": "今日"
+   "why": "No important unanswered mail in 48 h"
   },
   {
-   "title": "防晒霜是门票",
+   "title": "家里不必道谢",
    "area": 20,
-   "category": "想法",
-   "source": "今日",
+   "category": "库",
+   "source": "库",
    "url": "",
-   "why": "今日"
+   "why": "库"
   },
   {
-   "title": "红着脸靠栅栏",
-   "area": 30,
-   "category": "诗",
-   "source": "今日",
-   "url": "",
-   "why": "今日"
+   "title": "行商浪人新篇",
+   "area": 5,
+   "category": "游戏",
+   "source": "",
+   "url": "https://turnbasedlovers.com/news/new-turn-based-rpgs-to-play-december-12-2026/",
+   "why": "Rogue Trader DLC Processional of the Damned, 8 Dec 2026 (Turn Based Lovers)"
   },
   {
-   "title": "娃比奇案难破",
+   "title": "娃抢食有前途",
    "area": 31,
-   "category": "宠物",
-   "source": "宠物",
+   "category": "宠物台词",
+   "source": "",
    "url": "",
-   "why": "四眉小凤"
+   "why": "吃货神乐"
   }
  ],
- "text": "明晚波斯长夜明天日托补练\n盐烤一条鲭鱼耸肩放下解压\n宵夜换杯豆浆调暗灯光助眠\n傍晚院里乘凉晚饭用小碗盛\n晚饭配盘青菜饭后刷牙防馋\n坐姿扭转松腰梳梳头皮解压\n手掌搓热敷眼放首慢歌降速\n喂奶开暖光灯枕头拍松再躺\n海摊开蓝桌布希腊小岛慢活\n浪端来白瓷盘日片我的太阳\n海鸥落座点菜红灯多娃睡香\n夕阳在买单了像仙人般长寿\n娃拿着喷水壶草地上吹口琴\n给花悄悄下雨剧集我是刑警\n美人蕉喝醉了防晒霜是门票\n红着脸靠栅栏娃比奇案难破"
+ "text": "明晚波斯长夜日本荞麦辞岁\n手机静音助眠明早凉快可练\n晚餐豆菜齐全饭后散步消食\n我数楼梯十级下楼时十一级\n夜凉娃盖薄被北欧娃露天睡\n陪看电视松髋夜奶时不看钟\n明天水杯随身远眺海面护眼\n猫打翻了花瓶还写了检讨书\n晚霞赖在海上住一晚灯塔屋\n等娃说声晚安美食番迷宫饭\n邮箱今天放假计划外最难忘\n一月战锤异端儿孙个个出息\n油桃被咬一口慢慢抄一遍经\n夏天就缺了角冷峻剧集漂白\n审稿人在冲浪家里不必道谢\n行商浪人新篇娃抢食有前途"
 }
