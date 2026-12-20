@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T08:23:00Z",
+ "updated": "2026-12-20T09:23:00Z",
  "day_type": "Sunday home day",
  "health_status": "ok",
  "items": [
@@ -7,258 +7,274 @@
    "title": "明晚波斯长夜",
    "area": 22,
    "category": "节日预告",
-   "source": "",
+   "source": "今日",
    "url": "",
-   "why": "节日表：明天伊朗雅尔达之夜（前一天预告）"
+   "why": "Festival table: Yalda tomorrow."
   },
   {
-   "title": "日本圣诞炸鸡",
+   "title": "德国周日歇业",
    "area": 32,
    "category": "世界生活",
-   "source": "",
-   "url": "https://www.smithsonianmag.com/arts-culture/why-japan-celebrates-christmas-with-kfc-1-161666960/",
-   "why": "日本很多家庭圣诞节吃炸鸡，源于七十年代的广告"
+   "source": "Wikipedia: Ladenschlussgesetz",
+   "url": "https://en.wikipedia.org/wiki/Ladenschlussgesetz",
+   "why": "Germany keeps most shops closed on Sundays by law (quiet day)."
   },
   {
-   "title": "周二旋转木马",
-   "area": 23,
-   "category": "带娃预告",
-   "source": "",
-   "url": "",
-   "why": "日历：周二上午带娃活动预告（需提前订票）"
-  },
-  {
-   "title": "静息心率回落",
+   "title": "连练四天没断",
    "area": 19,
-   "category": "恢复",
-   "source": "",
+   "category": "活动",
+   "source": "今日",
    "url": "",
-   "why": "静息心率从二十八天均值约六十五降到五十八"
+   "why": "Health check from intervals.icu (7-day activity days, sleep timing)."
   },
   {
-   "title": "睡前备好耳塞",
+   "title": "九点睡五点醒",
    "area": 19,
    "category": "睡眠",
-   "source": "",
+   "source": "今日",
    "url": "",
-   "why": "睡前常规"
+   "why": "Health check from intervals.icu (7-day activity days, sleep timing)."
   },
   {
-   "title": "蒜酱下回减半",
-   "area": 19,
-   "category": "饮食",
-   "source": "",
-   "url": "",
-   "why": "晚饭酱汁偏多"
-  },
-  {
-   "title": "海鸥偷走薯条",
-   "area": 33,
-   "category": "故事",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "还留下了小费",
-   "area": 33,
-   "category": "故事",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "西瓜剖开早晨",
-   "area": 30,
-   "category": "诗",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "那不勒斯窄巷",
-   "area": 28,
-   "category": "远",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "籽里睡着星星",
-   "area": 30,
-   "category": "诗",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "戛纳秘密特工",
-   "area": 27,
-   "category": "电影",
-   "source": "",
-   "url": "https://www.festival-cannes.com/en/o-agente-secreto/",
-   "why": "2025戛纳最佳导演、最佳男演员"
-  },
-  {
-   "title": "邮箱今晚打烊",
+   "title": "刷完牙就上床",
    "area": 21,
-   "category": "工作",
-   "source": "",
+   "category": "照顾",
+   "source": "今日",
    "url": "",
-   "why": ""
+   "why": "Small evening habit for sleep, back or the night feed."
   },
   {
-   "title": "烦恼保质期短",
-   "area": 20,
-   "category": "今日",
-   "source": "",
+   "title": "婴儿式松下背",
+   "area": 21,
+   "category": "照顾",
+   "source": "今日",
    "url": "",
-   "why": "库"
+   "why": "Small evening habit for sleep, back or the night feed."
   },
   {
-   "title": "三月幕末浪人",
-   "area": 5,
-   "category": "游戏",
-   "source": "",
-   "url": "https://turnbasedlovers.com/lists/top-10-upcoming-isometric-turn-based-rpgs-to-watch-in-2027/",
-   "why": "Shadow of the Road，2027年3月10日发售（Turn Based Lovers）"
-  },
-  {
-   "title": "道路曲折蜿蜒",
-   "area": 25,
-   "category": "成语释义",
-   "source": "",
+   "title": "娃早就睡熟了",
+   "area": 33,
+   "category": "故事",
+   "source": "今日",
    "url": "",
-   "why": ""
+   "why": "Original two-sentence story."
   },
   {
-   "title": "明天热浪来袭",
-   "area": 22,
-   "category": "预警",
-   "source": "",
+   "title": "监视器在哼歌",
+   "area": 33,
+   "category": "故事",
+   "source": "今日",
    "url": "",
-   "why": "气象局热浪预警，明天最高约三十二度"
+   "why": "Original two-sentence story."
   },
   {
-   "title": "墨西哥雕萝卜",
+   "title": "明日全天空闲",
+   "area": 23,
+   "category": "早览",
+   "source": "今日",
+   "url": "",
+   "why": "Both calendars empty tomorrow."
+  },
+  {
+   "title": "韩冬至红豆粥",
    "area": 32,
    "category": "世界生活",
-   "source": "",
-   "url": "https://en.wikipedia.org/wiki/Night_of_the_Radishes",
-   "why": "墨西哥瓦哈卡每年十二月二十三日萝卜雕刻夜"
+   "source": "Wikipedia: Patjuk",
+   "url": "https://en.wikipedia.org/wiki/Patjuk",
+   "why": "Koreans eat red bean porridge (dongji patjuk) at the winter solstice, two days from now."
   },
   {
-   "title": "今天带娃满分",
-   "area": 19,
-   "category": "照顾",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "热水泡脚助眠",
-   "area": 19,
+   "title": "夜奶不刷手机",
+   "area": 21,
    "category": "睡眠",
-   "source": "",
+   "source": "今日",
    "url": "",
-   "why": ""
+   "why": "Small evening habit for sleep, back or the night feed."
   },
   {
-   "title": "睡前靠墙抬腿",
+   "title": "明天抱桂深蹲",
    "area": 19,
-   "category": "放松",
-   "source": "",
+   "category": "活动",
+   "source": "今日",
    "url": "",
-   "why": ""
+   "why": "Health check from intervals.icu (7-day activity days, sleep timing)."
   },
   {
-   "title": "夜奶后喝温水",
-   "area": 19,
-   "category": "饮水",
-   "source": "",
+   "title": "起床温水醒胃",
+   "area": 21,
+   "category": "饮食",
+   "source": "今日",
    "url": "",
-   "why": ""
+   "why": "Small evening habit for sleep, back or the night feed."
   },
   {
-   "title": "垃圾桶推出门",
+   "title": "戴眼罩数呼吸",
+   "area": 21,
+   "category": "睡眠",
+   "source": "今日",
+   "url": "",
+   "why": "Small evening habit for sleep, back or the night feed."
+  },
+  {
+   "title": "我关掉了闹钟",
    "area": 33,
    "category": "故事",
-   "source": "",
+   "source": "今日",
    "url": "",
-   "why": ""
+   "why": "Original two-sentence story."
   },
   {
-   "title": "半夜自己回来",
+   "title": "娃五点替它响",
    "area": 33,
    "category": "故事",
-   "source": "",
+   "source": "今日",
    "url": "",
-   "why": ""
+   "why": "Original two-sentence story."
   },
   {
-   "title": "浪花卷着白边",
+   "title": "路灯一盏盏醒",
    "area": 30,
    "category": "诗",
-   "source": "",
+   "source": "今日",
    "url": "",
-   "why": ""
+   "why": "Original couplet written for tonight."
   },
   {
-   "title": "动笔写首俳句",
+   "title": "做一本云图鉴",
    "area": 28,
    "category": "家",
-   "source": "",
+   "source": "今日",
    "url": "",
-   "why": ""
+   "why": "From the experiences library."
   },
   {
-   "title": "一针针缝沙滩",
+   "title": "接过太阳的班",
    "area": 30,
    "category": "诗",
-   "source": "",
+   "source": "今日",
    "url": "",
-   "why": ""
+   "why": "Original couplet written for tonight."
   },
   {
-   "title": "动画九龙浪漫",
+   "title": "真探夜之国度",
    "area": 27,
-   "category": "动画",
-   "source": "",
+   "category": "剧集",
+   "source": "maigoo",
    "url": "",
-   "why": "2025年动画，赛博与记忆"
+   "why": "True Detective season 4, Night Country (2024): a new season of a series he likes."
   },
   {
-   "title": "系里集体潜水",
-   "area": 21,
+   "title": "编辑部在过节",
+   "area": 34,
    "category": "工作",
-   "source": "",
+   "source": "今日",
    "url": "",
-   "why": ""
+   "why": "No important mail and no work events."
   },
   {
-   "title": "早睡等于预存",
+   "title": "夜奶独占月亮",
    "area": 20,
    "category": "今日",
-   "source": "",
+   "source": "今日",
    "url": "",
-   "why": "今日"
+   "why": "Shower thought."
   },
   {
-   "title": "索拉斯塔续作",
+   "title": "类极乐年度作",
    "area": 5,
    "category": "游戏",
-   "source": "",
-   "url": "https://turnbasedlovers.com/lists/top-10-upcoming-isometric-turn-based-rpgs-to-watch-in-2027/",
-   "why": "Solasta II 正式版计划2027年"
+   "source": "PC Gamer review",
+   "url": "https://www.pcgamer.com/au/games/rpg/esoteric-ebb-review/",
+   "why": "Esoteric Ebb, a Disco Elysium-like cleric CRPG, launched in 2026 to strong reviews."
   },
   {
-   "title": "垃圾袋我来埋",
-   "area": 31,
-   "category": "宠物台词",
-   "source": "",
+   "title": "高处看山如米",
+   "area": 25,
+   "category": "成语释义",
+   "source": "今日",
    "url": "",
-   "why": ""
+   "why": "Idiom gloss."
+  },
+  {
+   "title": "娃蜷成小逗号",
+   "area": 30,
+   "category": "诗",
+   "source": "今日",
+   "url": "",
+   "why": "Original couplet written for tonight."
+  },
+  {
+   "title": "三角洲看象群",
+   "area": 28,
+   "category": "远",
+   "source": "今日",
+   "url": "",
+   "why": "From the experiences library."
+  },
+  {
+   "title": "等明天的句子",
+   "area": 30,
+   "category": "诗",
+   "source": "今日",
+   "url": "",
+   "why": "Original couplet written for tonight."
+  },
+  {
+   "title": "金马片第四幕",
+   "area": 27,
+   "category": "电影",
+   "source": "HK01",
+   "url": "",
+   "why": "第四幕 won Best Actress at the 2026 Golden Horse Awards."
+  },
+  {
+   "title": "院长也在度假",
+   "area": 34,
+   "category": "工作",
+   "source": "今日",
+   "url": "",
+   "why": "No important mail and no work events."
+  },
+  {
+   "title": "后院即健身房",
+   "area": 20,
+   "category": "库",
+   "source": "库",
+   "url": "",
+   "why": "Shower thought."
+  },
+  {
+   "title": "二月起义战棋",
+   "area": 5,
+   "category": "游戏",
+   "source": "RPG Codex",
+   "url": "https://rpgcodex.net/article.php?id=13001",
+   "why": "Calame, a turn-based tactical RPG where choices shape a rebellion, releases February 2027."
+  },
+  {
+   "title": "醒着才是噩梦",
+   "area": 31,
+   "category": "宠物",
+   "source": "今日",
+   "url": "",
+   "why": "This hour's pet line."
+  },
+  {
+   "title": "山川米聚",
+   "area": 25,
+   "category": "corner",
+   "source": "今日",
+   "url": "",
+   "why": "Idiom gloss."
+  },
+  {
+   "title": "拉斯科尔",
+   "area": 31,
+   "category": "corner",
+   "source": "今日",
+   "url": "",
+   "why": "This hour's pet line."
   }
  ],
- "text": "明晚波斯长夜日本圣诞炸鸡\n周二旋转木马静息心率回落\n睡前备好耳塞蒜酱下回减半\n海鸥偷走薯条还留下了小费\n明天热浪来袭墨西哥雕萝卜\n今天带娃满分热水泡脚助眠\n睡前靠墙抬腿夜奶后喝温水\n垃圾桶推出门半夜自己回来\n西瓜剖开早晨那不勒斯窄巷\n籽里睡着星星戛纳秘密特工\n邮箱今晚打烊烦恼保质期短\n三月幕末浪人道路曲折蜿蜒\n浪花卷着白边动笔写首俳句\n一针针缝沙滩动画九龙浪漫\n系里集体潜水早睡等于预存\n索拉斯塔续作垃圾袋我来埋"
+ "text": "明晚波斯长夜德国周日歇业\n连练四天没断九点睡五点醒\n刷完牙就上床婴儿式松下背\n娃早就睡熟了监视器在哼歌\n明日全天空闲韩冬至红豆粥\n夜奶不刷手机明天抱桂深蹲\n起床温水醒胃戴眼罩数呼吸\n我关掉了闹钟娃五点替它响\n路灯一盏盏醒做一本云图鉴\n接过太阳的班真探夜之国度\n编辑部在过节夜奶独占月亮\n类极乐年度作高处看山如米\n娃蜷成小逗号三角洲看象群\n等明天的句子金马片第四幕\n院长也在度假后院即健身房\n二月起义战棋醒着才是噩梦"
 }

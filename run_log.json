@@ -1,5 +1,389 @@
 [
  {
+  "time": "2026-12-20T09:23:00Z",
+  "day_type": "Sunday home day",
+  "wake_gate": "up (logs since 05:00)",
+  "health": {
+   "facets": {
+    "sleep_last_h": 5.99,
+    "sleep_7d_h": 7.82,
+    "hrv_last": 33,
+    "hrv_28d": 25.0,
+    "rhr_y": 58,
+    "rhr_28d": 65.3,
+    "steps_y": 7225,
+    "steps_28d": 7422,
+    "ctl": 6.4,
+    "ctl_42d_peak": 8.6,
+    "strain_score": 0.01,
+    "min_ge_100_110_120_130_7d": [
+     31.6,
+     23.4,
+     16.5,
+     7.8
+    ],
+    "active_days_last_4": 4
+   },
+   "finding": "Evening verdict: four days in a row with a session (positive); short sleep last night and toddler likely awake at 5-6, so aim for 21:00 to 05:00; teeth already done at 20:18 so cue goes straight to bed; wrist-free back release; tomorrow a holding-toddler squat session (home with kids). No food prompt (dinner had beans and vegetables, already praised).",
+   "line1_subtopic": "活动"
+  },
+  "weather": {
+   "open_meteo": "daily limit exceeded, skipped",
+   "bom": "Heatwave Warning (VIC) 14:44 unchanged, last shown 19:23, not due",
+   "cfa_central": "MODERATE today and tomorrow, no TFB",
+   "item": null
+  },
+  "calendar": {
+   "personal": "kids outing Tue 09:00 (preview already shown today at 18:23/19:23, not due); nothing tomorrow",
+   "work": "no events",
+   "today_slot": {
+    "page_A": "festival eve line",
+    "page_B": "tomorrow free (local-food item skipped: at 20:53 no cafe is open today)"
+   }
+  },
+  "work": {
+   "gmail_48h": "notifications and receipts only; nothing important",
+   "citations": "no new scholar alerts"
+  },
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news December 2026 announcement",
+    "top_results": [
+     "Calame launches in February 2027 (Gematsu, Nov 2026)",
+     "Tainted Grail: A King Foretold spring 2027",
+     "Esoteric Ebb launch"
+    ],
+    "used": "Esoteric Ebb (2026 standout)",
+    "rejected_because": null
+   },
+   {
+    "area": 5,
+    "query": "upcoming CRPG 2027 release date turn-based party RPG announced",
+    "top_results": [
+     "The Backworld Q2 2027",
+     "Beaten Path 2027",
+     "Calame Feb 2027"
+    ],
+    "used": "Calame Feb 2027",
+    "rejected_because": null
+   },
+   {
+    "area": 5,
+    "query": "site:rpgwatch.com December 2026 (site check: RPGWatch)",
+    "top_results": [
+     "RPGamer New Release Round-Up Dec 17 2026",
+     "Turn Based Lovers December 2026 releases"
+    ],
+    "used": null,
+    "rejected_because": "nothing new beyond the above"
+   },
+   {
+    "area": 5,
+    "query": "Swordhaven Iron Conspiracy full release December 2026",
+    "top_results": [
+     "RPG Codex: Swordhaven released (16 Dec 2025)"
+    ],
+    "used": null,
+    "rejected_because": "1.0 was December 2025, not new"
+   },
+   {
+    "area": 5,
+    "query": "Esoteric Ebb release review score 2026",
+    "top_results": [
+     "PC Gamer review",
+     "OpenCritic page"
+    ],
+    "used": "confirmed 2026 launch",
+    "rejected_because": null
+   },
+   {
+    "area": 5,
+    "query": "Calame turn-based tactical RPG February 2027 story",
+    "top_results": [
+     "RPG Codex: Calame releasing in February",
+     "player.one: choices change the rebellion's future"
+    ],
+    "used": "Calame",
+    "rejected_because": null
+   },
+   {
+    "area": 2,
+    "query": "RBA Fed oil price war markets news December 20 2026",
+    "top_results": [
+     "RBA holds 4.85% (8 Dec 2026)",
+     "oil price dip (11 Dec)"
+    ],
+    "used": null,
+    "rejected_because": "no shock this week"
+   },
+   {
+    "area": 27,
+    "query": "真探 第四季 夜之国度 豆瓣 2024",
+    "top_results": [
+     "maigoo: 真探：夜之国度 (2024)"
+    ],
+    "used": "真探：夜之国度",
+    "rejected_because": null
+   },
+   {
+    "area": 27,
+    "query": "金马奖2026 完整得奖名单 最佳剧情片",
+    "top_results": [
+     "HK01: 善男信女 best feature; 袁澧林 best actress for 第四幕"
+    ],
+    "used": "第四幕",
+    "rejected_because": null
+   },
+   {
+    "area": 27,
+    "query": "日剧 狮子的藏身处 豆瓣 评分 2024",
+    "top_results": [
+     "JustWatch, MyDramaList"
+    ],
+    "used": null,
+    "rejected_because": "title does not show its kind in 6 characters"
+   },
+   {
+    "area": 32,
+    "query": "Germany shops closed on Sundays law Ladenschlussgesetz quiet day",
+    "top_results": [
+     "Wikipedia: Ladenschlussgesetz",
+     "Library of Congress blog 2025"
+    ],
+    "used": "德国周日歇业",
+    "rejected_because": null
+   },
+   {
+    "area": 32,
+    "query": "Korean winter solstice Dongji patjuk red bean porridge tradition",
+    "top_results": [
+     "Wikipedia: Patjuk",
+     "korea.net"
+    ],
+    "used": "韩冬至红豆粥",
+    "rejected_because": null
+   },
+   {
+    "area": 35,
+    "query": "local cafe breakfast kids friendly open Monday (town omitted)",
+    "top_results": [
+     "OpenTable lists",
+     "AGFG: Hello Birdie Cafe"
+    ],
+    "used": null,
+    "rejected_because": "evening run, nothing open today; hours for tomorrow unverified"
+   }
+  ],
+  "thoughts": {
+   "fresh_written": [
+    "夜奶独占月亮"
+   ],
+   "library_used": [
+    "后院树荫才是最近的健身房 → 后院即健身房"
+   ],
+   "live_source_tried": "none this run"
+  },
+  "corner": {
+   "idiom": "山川米聚",
+   "explanation": "高处看山如米",
+   "pet": "拉斯科尔",
+   "pet_line": "醒着才是噩梦"
+  },
+  "scores": [
+   {
+    "item": "明晚波斯长夜",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "德国周日歇业",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "连练四天没断",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "九点睡五点醒",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "刷完牙就上床",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "婴儿式松下背",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "娃早就睡熟了",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "监视器在哼歌",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "明日全天空闲",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "韩冬至红豆粥",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "夜奶不刷手机",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "明天抱桂深蹲",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "起床温水醒胃",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "戴眼罩数呼吸",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "我关掉了闹钟",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "娃五点替它响",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "路灯一盏盏醒",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "做一本云图鉴",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "接过太阳的班",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "真探夜之国度",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "编辑部在过节",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "夜奶独占月亮",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "类极乐年度作",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "高处看山如米",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "娃蜷成小逗号",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "三角洲看象群",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "等明天的句子",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "金马片第四幕",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "院长也在度假",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "后院即健身房",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "二月起义战棋",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "醒着才是噩梦",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "油桃缺了两口",
+    "score": 3,
+    "replaced": true
+   },
+   {
+    "item": "小行星城 pick (2023, page needs a new work)",
+    "score": 3,
+    "replaced": true
+   }
+  ],
+  "checks": {
+   "len_and_cjk": true,
+   "t2s_unchanged": true,
+   "unique_items": true,
+   "no_filler_or_pointing": true,
+   "no_24h_repeat_except_required_festival_eve": true,
+   "fixed_layout": true,
+   "corner_BBAAAB": true,
+   "pet_new_in_round_and_other_work": true,
+   "idiom_new_30d": true,
+   "recommend_not_in_30d": true,
+   "recommend_new_2024_2026": true,
+   "explore_not_in_10d": true,
+   "poems_new": true,
+   "searches_area5_2_area2_1": true,
+   "privacy_scan": true,
+   "read_all_files": true,
+   "health_recomputed": true,
+   "festival_eve_line": true
+  }
+ },
+ {
   "time": "2026-12-20T08:23:00Z",
   "day_type": "Sunday home day",
   "wake_gate": "up (logs since 05:00)",
@@ -13150,178 +13534,6 @@
    "no_simplified": true,
    "required_searches": true,
    "privacy_scan": true,
-   "read_all_health_files": true,
-   "health_computed_fresh": true,
-   "every_line_new_clear": true,
-   "corner_fits_now": true,
-   "nothing_private_public": true
-  }
- },
- {
-  "time": "2026-12-17T05:26:47Z",
-  "day_type": "daycare (holiday; movement treated as home-type)",
-  "health": {
-   "facets": {
-    "sleep_h_last4": [
-     7.63,
-     8.89,
-     7.54,
-     8.93
-    ],
-    "sleep_28d_mean_h": 7.17,
-    "hrv_latest": 28,
-    "readiness_last5": [
-     80,
-     86,
-     86,
-     88,
-     89
-    ],
-    "resting_hr_yday": 63,
-    "steps_7d_mean": 5834,
-    "steps_28d_mean": 7922,
-    "ctl": 6.57,
-    "new_activities_since_last_run": 0,
-    "workout_logged_today": true
-   },
-   "finding": "Sleep length now above his baseline (two of last three nights near 9 h); the remaining gap is the time of falling asleep versus his 21:00 goal. New angle, evening is near. Line 1 subtopic 睡眠 differs from last two runs (天氣, 壓力). Steps below baseline but holiday days are treated as home-type and a workout is logged, so no movement prompt. Food: afternoon snack was a raw vegetable (praise).",
-   "line1_subtopic": "睡眠"
-  },
-  "weather": "wind easing (gusts 75 now, near 50 by 20:00), no rain, tomorrow cooler; nothing meeting thresholds not already shown; no total fire ban in Central; BOM fire weather warning not for this district; thunderstorm asthma page fetched but today rating not in stored copy",
-  "calendar": "no events in next 30 h",
-  "citations": "no new scholar alert emails",
-  "searches": [
-   {
-    "area": 2,
-    "query": "markets oil Iran news December 17 2026 + fetch shipandbunker, newsquawk",
-    "top_results": [
-     "Oil rangebound as US sanctions Iran shadow oil network (shipandbunker, mid-Dec 2026, exact date unconfirmed)",
-     "Crude extends lower on US-Iran deal optimism (newsquawk, 10 Nov 2026)"
-    ],
-    "used": null,
-    "rejected_because": "sanctions are routine, date unconfirmed; other item older than 7 days"
-   },
-   {
-    "area": 2,
-    "query": "Australia housing investors superannuation policy news this week December 2026",
-    "top_results": [
-     "Housing missing from mid-year budget update (API Magazine)",
-     "Property Council MYEFO response"
-    ],
-    "used": null,
-    "rejected_because": "commentary only, no new policy"
-   },
-   {
-    "area": 1,
-    "query": "Claude Anthropic new feature announced December 2026 + fetch neowin",
-    "top_results": [
-     "Claude visuals pane (neowin, 12 Mar 2026)",
-     "Claude Duet (9to5mac, 21 Oct 2026)"
-    ],
-    "used": null,
-    "rejected_because": "older than 7 days"
-   },
-   {
-    "area": 1,
-    "query": "DeepSeek OR Qwen OR Gemini new model release December 16 2026",
-    "top_results": [
-     "DeepSeek V4 (Apr 2026)",
-     "Interconnects open artifacts (undated)"
-    ],
-    "used": null,
-    "rejected_because": "older than 7 days; GPT-6.3 Astra already shown"
-   },
-   {
-    "area": 5,
-    "query": "Rock Paper Shotgun CRPG isometric RPG news December 2026 (site check: Rock Paper Shotgun) + fetch turnbasedlovers",
-    "top_results": [
-     "Revenge of the Firstborn announcement (3 Feb 2025)",
-     "New turn-based RPGs 12 Dec 2026",
-     "Owlcat 10-year interview (undated)"
-    ],
-    "used": null,
-    "rejected_because": "no qualifying isometric CRPG item within 7 days"
-   },
-   {
-    "area": 11,
-    "query": "new study published December 2026 walking OR sleep OR diet mortality cohort trial",
-    "top_results": [
-     "Small changes in sleep, activity, diet linked to longer life (Jan 2026)",
-     "5 extra minutes walking or sleep (Jan 2026)"
-    ],
-    "used": null,
-    "rejected_because": "older than 7 days"
-   }
-  ],
-  "thoughts": {
-   "fresh_written": [
-    "風一停院子裡的鳥就開口了"
-   ],
-   "library_used": [
-    "收衣服時滿手都是太陽味道",
-    "找東西總是在最後一個地方",
-    "給晚歸的人留一盞燈也是愛",
-    "洗完碗擦乾手那一刻最輕鬆",
-    "累了先去睡覺問題明天再說"
-   ],
-   "live_source_tried": "none (library and fresh sufficient)"
-  },
-  "corner": {
-   "level": 2,
-   "reason": "no event, rain or danger within 75 min; late sunny afternoon with easing wind, at home with the kids before dinner"
-  },
-  "scores": [
-   {
-    "line": "覺已睡夠只差九點前就睡著",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "line": "下午加餐啃生胡蘿蔔這招好",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "line": "風一停院子裡的鳥就開口了",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "line": "收衣服時滿手都是太陽味道",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "line": "找東西總是在最後一個地方",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "line": "給晚歸的人留一盞燈也是愛",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "line": "洗完碗擦乾手那一刻最輕鬆",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "line": "累了先去睡覺問題明天再說",
-    "score": 4,
-    "replaced": false
-   }
-  ],
-  "checks": {
-   "grid_4x2_12chars_cjk": true,
-   "corner_ok": true,
-   "has_shower_thought": true,
-   "no_repeat_24h": true,
-   "news_url_not_in_history": true,
-   "line1_subtopic_rule": true,
-   "no_simplified": true,
-   "privacy_scan": true,
-   "required_searches": true,
    "read_all_health_files": true,
    "health_computed_fresh": true,
    "every_line_new_clear": true,
