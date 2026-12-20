@@ -1,5 +1,320 @@
 [
  {
+  "time": "2026-12-20T02:23:00Z",
+  "day_type": "Sunday home day",
+  "wake_gate": "up (logs show him up since about 05:00)",
+  "health": {
+   "facets": {
+    "sleep_last_h": 5.99,
+    "sleep_28d_h": 7.33,
+    "hrv_last": 33,
+    "hrv_28d": 25.0,
+    "rhr_y": 58,
+    "rhr_28d": 65.3,
+    "steps_y": 7225,
+    "steps_7d": 5602,
+    "ctl": 6.4,
+    "ctl_peak42": 8.6,
+    "min_ge_100_110_120_130_7d": [
+     31.6,
+     23.4,
+     16.5,
+     7.8
+    ],
+    "new_activity": "none since the 10:32 beach walk"
+   },
+   "finding": "Data unchanged since the morning. Item 1 subtopic 饮食 (last two: 睡眠, 活动): oily fried-chicken ramen lunch and little vegetables today, so a vegetable dinner. Home day, car nap time: no exercise prompts beyond toddler play; driving shoulders, breathing reset after a rough early start, early sea dip before tomorrow's heat; page B: repay sleep tonight, easy sunscreen, back release, light dinner and sea-sound sleep aid.",
+   "line1_subtopic": "饮食"
+  },
+  "weather": {
+   "source": "Open-Meteo",
+   "max_today": 19.9,
+   "uv_peak": 9.3,
+   "rain_prob": 0,
+   "gusts_kmh": 39,
+   "tomorrow_max": 31.7,
+   "bom": "Heatwave Warning (VIC) unchanged, shown earlier",
+   "fire_danger_central": "no total fire ban",
+   "item": "none due"
+  },
+  "calendar": "no events in the next 10 hours",
+  "citations": "no new scholar alert emails",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news December 19 2026",
+    "top_results": [
+     "Wolcen II 2027 roadmap (2026-12-07)",
+     "Owlcat Isometric Sale 2026",
+     "Swordhaven: Iron Conspiracy roadmap (older)"
+    ],
+    "used": null,
+    "rejected_because": "nothing new within 7 days; sale and roadmap already older or action RPG"
+   },
+   {
+    "area": 5,
+    "query": "Shadowrun OR Wasteland OR Underrail OR Pillars of Eternity mod patch announcement this week",
+    "top_results": [
+     "Pillars of Eternity patch 1.3.9.4 (Obsidian, 2026-05-20)",
+     "PoE turn-based mode (2025)"
+    ],
+    "used": null,
+    "rejected_because": "older than 7 days"
+   },
+   {
+    "area": 5,
+    "query": "site:nexusmods.com Baldur's Gate 3 OR Pathfinder mod news December 2026 (site check: Nexus Mods)",
+    "top_results": [
+     "Nexus BG3 news: Crossing the Chionthar",
+     "Skyrim Modathon 2026"
+    ],
+    "used": null,
+    "rejected_because": "no dated qualifying isometric CRPG item this week"
+   },
+   {
+    "area": 2,
+    "query": "RBA Fed oil price market shock news December 20 2026",
+    "top_results": [
+     "RBA holds at 4.85% (8 Dec 2026)",
+     "AMP weekly update 11 Dec 2026"
+    ],
+    "used": null,
+    "rejected_because": "no rate change, war escalation, oil shock or crash this week"
+   },
+   {
+    "area": 27,
+    "query": "2025 Locarno OR Rotterdam OR Busan award winning film 中文片名 豆瓣",
+    "top_results": [
+     "Busan 2025 awards: Gloaming in Luomu best film",
+     "Locarno 2025: Two Seasons, Two Strangers (旅与日, shown 12-19)"
+    ],
+    "used": "罗目的黄昏",
+    "rejected_because": null
+   },
+   {
+    "area": 27,
+    "query": "张律 釜山 2025 最佳影片 罗目 黄昏 片名 (+ fetch of Wikipedia copy)",
+    "top_results": [
+     "Gloaming in Luomu: 罗目的黄昏, 2025, Busan Award Best Film, Mount Emei"
+    ],
+    "used": "罗目的黄昏",
+    "rejected_because": null
+   }
+  ],
+  "thoughts": {
+   "fresh_written": [
+    "等人也算放假"
+   ],
+   "library_used": [
+    "南风吹来海味"
+   ],
+   "live_source_tried": "none this run"
+  },
+  "corner": {
+   "idiom": "执简驭繁",
+   "explanation": "以简单驭复杂",
+   "pet": "两面宿傩",
+   "pet_line": "厨房归诅咒王"
+  },
+  "scores": [
+   {
+    "item": "午饭油晚饭素",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "明晚波斯长夜",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "握方向盘松肩",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "山楂泡水解腻",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "后座传来鼾声",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "等人也算放假",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "四拍吸四拍呼",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "等红灯一只鸥",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "车上听段爵士",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "釜山罗目黄昏",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "明早去海里泡",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "面汤热气正散",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "看奥特韦灯塔",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "收音机沙沙响",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "下午切盘西瓜",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "以简单驭复杂",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "欠的觉今晚还",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "防晒用喷的快",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "红球里有窗子",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "陪桂学鸭子走",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "南风吹来海味",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "仰卧抱膝松腰",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "手背试奶温度",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "和桂拼树叶画",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "玄米茶配晚饭",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "钢琴曲版画集",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "左边娃右边海",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "晚饭加块豆腐",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "录下娃的声音",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "蝉声一停天凉",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "听海浪声入睡",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "厨房归诅咒王",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "抱桂深蹲十个",
+    "score": 2,
+    "replaced": true
+   },
+   {
+    "item": "明早下海跳浪",
+    "score": 3,
+    "replaced": true
+   }
+  ],
+  "checks": {
+   "len_and_cjk": true,
+   "t2s_unchanged": true,
+   "unique_items": true,
+   "mix_A": true,
+   "mix_B": true,
+   "corner_slots": true,
+   "no_fillers_pointers": true,
+   "no_24h_repeat": true,
+   "poems_new": true,
+   "explore_10d": true,
+   "recommend_30d": true,
+   "try_14d": true,
+   "idiom_ok": true,
+   "pet_new_this_round": true,
+   "pet_line_new": true,
+   "item1_subtopic_diff": true,
+   "privacy_items": true,
+   "read_all_files": true,
+   "health_computed": true,
+   "searches_logged": true,
+   "simplified": true,
+   "festival_eve_line": true,
+   "no_private": true
+  }
+ },
+ {
   "time": "2026-12-20T01:23:00Z",
   "day_type": "Sunday home day",
   "health": {

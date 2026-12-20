@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-20T01:23:00Z",
+ "updated": "2026-12-20T02:23:00Z",
  "day_type": "Sunday home day",
  "health_status": "ok",
  "items": [
   {
-   "title": "眯半小时回血",
+   "title": "午饭油晚饭素",
    "area": 19,
-   "category": "睡眠",
+   "category": "饮食",
    "source": "intervals.icu / own logs",
    "url": "",
-   "why": "Only about 6 h asleep after a 5 am start (intervals.icu sleepSecs); a short nap during the toddler car nap repays some of it"
+   "why": "Lunch was a fried-chicken ramen and few vegetables so far today (food log); balance with a vegetable dinner"
   },
   {
    "title": "明晚波斯长夜",
@@ -20,245 +20,245 @@
    "why": "festivals.md eve line for 2026-12-21"
   },
   {
-   "title": "明天热过三十",
-   "area": 22,
-   "category": "预警",
-   "source": "Open-Meteo / BOM",
-   "url": "",
-   "why": "Open-Meteo max 32 tomorrow; BOM heatwave warning current"
-  },
-  {
-   "title": "车里戴上眼罩",
+   "title": "握方向盘松肩",
    "area": 21,
-   "category": "睡眠",
+   "category": "照顾",
    "source": "intervals.icu / own logs",
    "url": "",
-   "why": "Eye mask helps a daytime nap in a bright car"
+   "why": "Driving at midday; relax the shoulders"
   },
   {
-   "title": "午饭配份沙拉",
-   "area": 19,
-   "category": "饮食",
-   "source": "intervals.icu / own logs",
-   "url": "",
-   "why": "Food log: little vegetable over the last three days, pizza and takeaway"
-  },
-  {
-   "title": "动画化猫阿杏",
-   "area": 27,
-   "category": "动画",
-   "source": "",
-   "url": "",
-   "why": "Ghost Cat Anzu (2024), Cannes Directors' Fortnight 2024 selection"
-  },
-  {
-   "title": "蓝花楹铺满路",
-   "area": 30,
-   "category": "诗",
-   "source": "",
-   "url": "",
-   "why": "今日"
-  },
-  {
-   "title": "下午喝椰子水",
+   "title": "山楂泡水解腻",
    "area": 21,
    "category": "饮品",
    "source": "intervals.icu / own logs",
    "url": "",
-   "why": "Hot week; a caffeine-free drink with potassium"
+   "why": "Caffeine-free drink after an oily lunch"
   },
   {
-   "title": "住巴厘岛乌布",
-   "area": 28,
-   "category": "远",
-   "source": "experiences library",
-   "url": "",
-   "why": "experiences library"
-  },
-  {
-   "title": "风扇摇头数人",
+   "title": "后座传来鼾声",
    "area": 30,
    "category": "诗",
-   "source": "",
+   "source": "own",
    "url": "",
-   "why": "今日"
+   "why": "original line"
   },
   {
-   "title": "从高处拍海滩",
-   "area": 26,
-   "category": "摄影",
-   "source": "",
-   "url": "",
-   "why": "He loves views from above and walked the beach today"
-  },
-  {
-   "title": "冻葡萄当甜点",
-   "area": 21,
-   "category": "饮食",
-   "source": "intervals.icu / own logs",
-   "url": "",
-   "why": "Sweets on recent days; frozen grapes as a lighter treat"
-  },
-  {
-   "title": "地上粉笔画淡",
-   "area": 30,
-   "category": "诗",
-   "source": "",
-   "url": "",
-   "why": "今日"
-  },
-  {
-   "title": "车是会走的床",
+   "title": "等人也算放假",
    "area": 20,
    "category": "思",
-   "source": "",
+   "source": "library",
    "url": "",
    "why": "今日"
   },
   {
-   "title": "头上叶脚下草",
+   "title": "四拍吸四拍呼",
+   "area": 21,
+   "category": "压力",
+   "source": "intervals.icu / own logs",
+   "url": "",
+   "why": "Rough early start; a simple breathing reset"
+  },
+  {
+   "title": "等红灯一只鸥",
    "area": 30,
    "category": "诗",
-   "source": "",
+   "source": "own",
    "url": "",
-   "why": "今日"
+   "why": "original line"
   },
   {
-   "title": "常常互通音信",
+   "title": "车上听段爵士",
+   "area": 26,
+   "category": "音乐",
+   "source": "own",
+   "url": "",
+   "why": "TRY: music in the car"
+  },
+  {
+   "title": "釜山罗目黄昏",
+   "area": 27,
+   "category": "电影",
+   "source": "WebSearch",
+   "url": "",
+   "why": "罗目的黄昏 (Gloaming in Luomu), Busan 2025 Best Film; mainland title per Wikipedia copy"
+  },
+  {
+   "title": "明早去海里泡",
+   "area": 21,
+   "category": "活动",
+   "source": "intervals.icu / own logs",
+   "url": "",
+   "why": "Tomorrow about 32 degrees; an early sea dip before the UV peaks"
+  },
+  {
+   "title": "面汤热气正散",
+   "area": 30,
+   "category": "诗",
+   "source": "own",
+   "url": "",
+   "why": "original line"
+  },
+  {
+   "title": "看奥特韦灯塔",
+   "area": 28,
+   "category": "近",
+   "source": "library",
+   "url": "",
+   "why": "experiences library (近)"
+  },
+  {
+   "title": "收音机沙沙响",
+   "area": 30,
+   "category": "诗",
+   "source": "own",
+   "url": "",
+   "why": "original line"
+  },
+  {
+   "title": "下午切盘西瓜",
+   "area": 21,
+   "category": "饮食",
+   "source": "intervals.icu / own logs",
+   "url": "",
+   "why": "Fruit and fluid in a dry afternoon"
+  },
+  {
+   "title": "以简单驭复杂",
    "area": 25,
    "category": "成语释义",
-   "source": "",
+   "source": "library",
    "url": "",
-   "why": "青鸟殷勤 gloss"
+   "why": "gloss of 执简驭繁 (chengyu.txt)"
   },
   {
-   "title": "手机留在客厅",
+   "title": "欠的觉今晚还",
    "area": 19,
    "category": "睡眠",
    "source": "intervals.icu / own logs",
    "url": "",
-   "why": "Bed by nine goal; phone in bed is the weak point"
+   "why": "About 6 h asleep last night (intervals.icu sleepSecs 21571 s vs 28-day mean about 7.3 h)"
   },
   {
-   "title": "金马狂忘警探",
-   "area": 27,
-   "category": "电影",
-   "source": "",
+   "title": "防晒用喷的快",
+   "area": 21,
+   "category": "照顾",
+   "source": "intervals.icu / own logs",
    "url": "",
-   "why": "Arrested Memory (2026), 11 Golden Horse nominations, won sound and art direction"
+   "why": "Spray sunscreen removes the hassle before beach time"
   },
   {
-   "title": "冷气吹动睫毛",
+   "title": "红球里有窗子",
    "area": 30,
    "category": "诗",
-   "source": "",
+   "source": "own",
    "url": "",
-   "why": "今日"
+   "why": "original line"
   },
   {
-   "title": "冰毛巾敷后颈",
+   "title": "陪桂学鸭子走",
    "area": 21,
-   "category": "习惯",
+   "category": "活动",
    "source": "intervals.icu / own logs",
    "url": "",
-   "why": "Heat from tomorrow; simple cooling"
+   "why": "Home day: movement he can do with the toddler"
   },
   {
-   "title": "晚饭少放酱汁",
-   "area": 19,
-   "category": "饮食",
-   "source": "intervals.icu / own logs",
-   "url": "",
-   "why": "Food log: creamy and garlic sauces on recent takeaway dinners"
-  },
-  {
-   "title": "和桂种牛油果",
-   "area": 26,
-   "category": "陪娃",
-   "source": "",
-   "url": "",
-   "why": "Garden avocado tree; a seed in water with the toddler"
-  },
-  {
-   "title": "红袜子晒太阳",
-   "area": 30,
-   "category": "诗",
-   "source": "",
-   "url": "",
-   "why": "今日"
-  },
-  {
-   "title": "午觉醒来喝水",
-   "area": 21,
-   "category": "饮品",
-   "source": "intervals.icu / own logs",
-   "url": "",
-   "why": "Hot day hydration after the car nap"
-  },
-  {
-   "title": "长曝光夜摄影",
-   "area": 28,
-   "category": "家",
-   "source": "experiences library",
-   "url": "",
-   "why": "experiences library"
-  },
-  {
-   "title": "菊花枸杞泡茶",
-   "area": 21,
-   "category": "饮品",
-   "source": "intervals.icu / own logs",
-   "url": "",
-   "why": "Caffeine-free evening drink"
-  },
-  {
-   "title": "迷路撞见好店",
+   "title": "南风吹来海味",
    "area": 20,
-   "category": "库",
-   "source": "",
+   "category": "思",
+   "source": "library",
    "url": "",
    "why": "库"
   },
   {
-   "title": "远处割草机响",
-   "area": 30,
-   "category": "诗",
-   "source": "",
-   "url": "",
-   "why": "今日"
-  },
-  {
-   "title": "双腿靠墙躺会",
+   "title": "仰卧抱膝松腰",
    "area": 21,
-   "category": "习惯",
+   "category": "照顾",
    "source": "intervals.icu / own logs",
    "url": "",
-   "why": "Restorative pose after a day of carrying the toddler"
+   "why": "Back strain from carrying a toddler"
   },
   {
-   "title": "云影滑过屋顶",
+   "title": "手背试奶温度",
    "area": 30,
    "category": "诗",
-   "source": "",
+   "source": "own",
    "url": "",
-   "why": "今日"
+   "why": "original line"
   },
   {
-   "title": "躺下从头放松",
-   "area": 19,
+   "title": "和桂拼树叶画",
+   "area": 26,
+   "category": "手工",
+   "source": "own",
+   "url": "",
+   "why": "TRY: craft with the toddler"
+  },
+  {
+   "title": "玄米茶配晚饭",
+   "area": 21,
+   "category": "饮品",
+   "source": "intervals.icu / own logs",
+   "url": "",
+   "why": "Light, low-caffeine drink with dinner"
+  },
+  {
+   "title": "钢琴曲版画集",
+   "area": 27,
+   "category": "音乐",
+   "source": "WebSearch",
+   "url": "",
+   "why": "Debussy piano suite Estampes (版画集), a deep cut beside his famous works"
+  },
+  {
+   "title": "左边娃右边海",
+   "area": 30,
+   "category": "诗",
+   "source": "own",
+   "url": "",
+   "why": "original line"
+  },
+  {
+   "title": "晚饭加块豆腐",
+   "area": 21,
+   "category": "饮食",
+   "source": "intervals.icu / own logs",
+   "url": "",
+   "why": "Plant protein for a light dinner"
+  },
+  {
+   "title": "录下娃的声音",
+   "area": 28,
+   "category": "家",
+   "source": "library",
+   "url": "",
+   "why": "experiences library (家)"
+  },
+  {
+   "title": "蝉声一停天凉",
+   "area": 30,
+   "category": "诗",
+   "source": "own",
+   "url": "",
+   "why": "original line"
+  },
+  {
+   "title": "听海浪声入睡",
+   "area": 21,
    "category": "睡眠",
    "source": "intervals.icu / own logs",
    "url": "",
-   "why": "Body scan to fall asleep without the phone"
+   "why": "Sleep aid that matches his love of the sea"
   },
   {
-   "title": "克格勃准午睡",
+   "title": "厨房归诅咒王",
    "area": 31,
-   "category": "宠物台词",
-   "source": "",
+   "category": "宠物",
+   "source": "own",
    "url": "",
-   "why": "卡佳诺娃 (Archer)"
+   "why": "pet line: 两面宿傩, his domain is a kitchen shrine"
   }
  ],
- "text": "眯半小时回血明晚波斯长夜\n明天热过三十车里戴上眼罩\n午饭配份沙拉动画化猫阿杏\n蓝花楹铺满路下午喝椰子水\n手机留在客厅金马狂忘警探\n冷气吹动睫毛冰毛巾敷后颈\n晚饭少放酱汁和桂种牛油果\n红袜子晒太阳午觉醒来喝水\n住巴厘岛乌布风扇摇头数人\n从高处拍海滩冻葡萄当甜点\n地上粉笔画淡车是会走的床\n头上叶脚下草常常互通音信\n长曝光夜摄影菊花枸杞泡茶\n迷路撞见好店远处割草机响\n双腿靠墙躺会云影滑过屋顶\n躺下从头放松克格勃准午睡"
+ "text": "午饭油晚饭素明晚波斯长夜\n握方向盘松肩山楂泡水解腻\n后座传来鼾声等人也算放假\n四拍吸四拍呼等红灯一只鸥\n欠的觉今晚还防晒用喷的快\n红球里有窗子陪桂学鸭子走\n南风吹来海味仰卧抱膝松腰\n手背试奶温度和桂拼树叶画\n车上听段爵士釜山罗目黄昏\n明早去海里泡面汤热气正散\n看奥特韦灯塔收音机沙沙响\n下午切盘西瓜以简单驭复杂\n玄米茶配晚饭钢琴曲版画集\n左边娃右边海晚饭加块豆腐\n录下娃的声音蝉声一停天凉\n听海浪声入睡厨房归诅咒王"
 }
