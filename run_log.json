@@ -1,5 +1,304 @@
 [
  {
+  "time": "2026-12-20T20:23:00Z",
+  "day_type": "Monday, holiday at family",
+  "wake_gate": "not up (no log entry dated today) -> quiet page: HEALTH positions are couplets",
+  "health": {
+   "facets": {
+    "sleep_last_night_h": 6.43,
+    "sleep_28d_h": 7.27,
+    "hrv_last": 31,
+    "hrv_28d": 23.9,
+    "rhr_7d": 61.9,
+    "rhr_28d": 65.3,
+    "steps_last": 6404,
+    "steps_28d": 7417,
+    "ctl": 6.25,
+    "ctl_28d": 7.5
+   },
+   "finding": "recovery good (HRV above own mean, resting HR down); sleep a bit short; not shown before he is up",
+   "line1_subtopic": null
+  },
+  "weather": {
+   "open_meteo": "daily limit exceeded, skipped",
+   "bom": "Heatwave Warning (VIC) 20/14:44 unchanged; marine wind warning only",
+   "cfa_central": "MODERATE, no TFB",
+   "item": null
+  },
+  "calendar": {
+   "personal": "kids outing Tue 09:00 (preview was Sunday; not due today)",
+   "work": "no events"
+  },
+  "work": {
+   "gmail_48h": "notifications and statements only; nothing important",
+   "citations": "no new scholar alerts"
+  },
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news this week December 2026",
+    "top_results": [
+     "New Turn-Based RPGs to Play – December 12, 2026",
+     "December 2026’s Biggest Turn-Based RPG Releases",
+     "RPGamer Round-Up Dec 6–13"
+    ],
+    "used": "Wartales Knights of Fardensa; Legends of the Round Table For Olwen's Hand",
+    "rejected_because": null
+   },
+   {
+    "area": 5,
+    "query": "Pillars of Eternity OR Pathfinder OR Rogue Trader OR Wasteland patch update December 2026",
+    "top_results": [
+     "Rogue Trader expansion + patch (PC Gamer)",
+     "Pillars of Eternity turn-based patch (older)"
+    ],
+    "used": null,
+    "rejected_because": "Rogue Trader final expansion already shown; Pillars patch not new"
+   },
+   {
+    "area": 5,
+    "query": "RPGWatch news December 2026 (site check: RPGWatch)",
+    "top_results": [
+     "RPGamer round-ups",
+     "rpgsite news"
+    ],
+    "used": null,
+    "rejected_because": "nothing new for him"
+   },
+   {
+    "area": 2,
+    "query": "RBA interest rate oil price market news December 21 2026",
+    "top_results": [
+     "RBA holds 4.85% (8 Dec 2026)"
+    ],
+    "used": null,
+    "rejected_because": "no shock this week"
+   },
+   {
+    "area": 27,
+    "query": "2026 第63届金马奖 获奖名单 最佳剧情片 最佳动画",
+    "top_results": [
+     "HK01 金马奖2026得奖名单"
+    ],
+    "used": "女孩; 夜行",
+    "rejected_because": "善男信女, 沧海琴声, 双囍, 离开即景 shown within 30 days"
+   },
+   {
+    "area": 27,
+    "query": "芥川奖 2026 获奖作品 中文版",
+    "top_results": [
+     "CNA 2026-01-14",
+     "bunshun"
+    ],
+    "used": null,
+    "rejected_because": "no established mainland Chinese titles"
+   },
+   {
+    "area": 32,
+    "query": "Iceland Jólabókaflóð; Ukrainian Christmas spider web ornament",
+    "top_results": [
+     "In Your Pocket: Weird Christmas Traditions in Europe",
+     "V&A Christmas traditions around the world"
+    ],
+    "used": "冰岛圣诞送书, 乌克兰挂蛛网",
+    "rejected_because": null
+   }
+  ],
+  "thoughts": {
+   "note": "shower thought no longer shown (FM slot)"
+  },
+  "corner": {
+   "idiom": "投刃皆虚",
+   "explanation": "处事得心应手",
+   "pet": "老练雷利",
+   "pet_line": "带娃胜过出海"
+  },
+  "scores": [
+   {
+    "item": "伊朗雅尔达夜",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "冰岛圣诞送书",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "太阳起得最早",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "傍晚赖着不走",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "喜鹊踱过草坪",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "脚印叮当作响",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "门铃响了三下",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "猫眼里是自己",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "北边最长一夜",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "乌克兰挂蛛网",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "监视器亮绿灯",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "像萤火守着门",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "风扇慢慢转头",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "把凉分给全家",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "圣诞老人来了",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "先问厕所在哪",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "光在砖墙上爬",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "里加看新艺术",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "爬到娃的鼻尖",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "威尼斯片女孩",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "同事都去烧烤",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "四一四一控球",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "战争传说新篇",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "处事得心应手",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "垃圾车哼着歌",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "读完一本诗集",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "把整条街叫醒",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "纪录短片夜行",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "催稿人睡懒觉",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "三五二双前锋",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "亚瑟战棋新篇",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "带娃胜过出海",
+    "score": 4,
+    "replaced": false
+   }
+  ],
+  "checks": {
+   "lines_12_cjk": true,
+   "t2s_unchanged": true,
+   "no_ba_fillers": true,
+   "no_pointing": true,
+   "no_dup_within_run": true,
+   "no_24h_repeat": true,
+   "poems_new_30d": true,
+   "idiom_new_30d": true,
+   "corner_BBAAAB": true,
+   "pet_line_new_30d": true,
+   "pet_new_in_round_and_diff_source": true,
+   "recommend_not_in_interests_or_30d": true,
+   "explore_not_in_10d": true,
+   "fm_new_60d": true,
+   "festival_lines_exact": true,
+   "fixed_layout": true,
+   "wake_gate_quiet_page": true,
+   "required_searches_logged": true,
+   "privacy_scan": true,
+   "final_checklist": "answered yes; eve line for 冬至 dropped because today has its own festival row; replaced three fruit poems that repeated recent images"
+  }
+ },
+ {
   "time": "2026-12-20T19:23:00Z",
   "day_type": "Monday, holiday at family",
   "wake_gate": "not up (no log entry dated today) -> quiet page: HEALTH positions are couplets",
@@ -13646,181 +13945,6 @@
    "every_line_new_clear": true,
    "corner_fits_now": true,
    "nothing_private": true
-  }
- },
- {
-  "time": "2026-12-17T08:26:26Z",
-  "day_type": "daycare (holiday; movement treated as home-type)",
-  "health": {
-   "facets": {
-    "hrv_last5": [
-     23,
-     23,
-     25,
-     27,
-     28
-    ],
-    "hrv_28d_mean": 25.6,
-    "ln_hrv_7d_vs_band": "3.21 vs 3.315 +/- 0.17 (inside band)",
-    "resting_hr_yday": 63,
-    "sleeping_hr_latest": 59,
-    "sleep_7d_mean_h": 8.1,
-    "sleep_28d_mean_h": 7.14,
-    "readiness_last5": [
-     80,
-     86,
-     86,
-     88,
-     89
-    ],
-    "spo2_latest": 97.8,
-    "stress_index_latest": 7.53,
-    "steps_7d_mean": 5834,
-    "ctl_last3": [
-     6.61,
-     6.57,
-     6.57
-    ],
-    "workout_logged_today": true
-   },
-   "finding": "Evening verdict. New: heart rate variability has risen three days straight (23 to 28), above its 28-day mean; recovery is building. Line 1 subtopic 恢復 differs from last two (趨勢, 飲食). Sleep: new angle on the main weak point (phone in bed) rather than restating lie-down time. Food: processed meat at two of the last three days' meals (dinner today); suggest fish tomorrow; dinner vegetables were fine. Workout logged today so no movement prompt.",
-   "line1_subtopic": "恢復"
-  },
-  "weather": "tonight min about 15 (feels 12), gusts easing below 50 by 21:00, no rain; already shown last run; BOM only marine wind and fire weather warning summaries (no new item for this area); no line",
-  "calendar": "no events in next 30 h",
-  "citations": "no scholar alert emails in last day",
-  "searches": [
-   {
-    "area": 2,
-    "query": "Fed rate decision December 2026",
-    "top_results": [
-     "Fed delivers 25bp hike at final meeting of 2026 (centralbanking, 10 Dec 2026)",
-     "Fed statement (federalreserve.gov, 9 Dec 2026)"
-    ],
-    "used": null,
-    "rejected_because": "already shown 15 Dec"
-   },
-   {
-    "area": 2,
-    "query": "oil prices markets Iran war news December 17 2026 + fetch thenationalnews, virginiabusiness",
-    "top_results": [
-     "Oil falls below $85 as Israeli PM replaced and US House votes to curb Iran war (The National / Reuters, 11 Dec 2026)"
-    ],
-    "used": null,
-    "rejected_because": "same oil-down development already shown 15 Dec; nothing newer"
-   },
-   {
-    "area": 1,
-    "query": "Claude Code new feature December 2026 + fetch code.claude.com changelog",
-    "top_results": [
-     "2.1.349 (16 Dec 2026): MCP event subscriptions beta, built-in Claude Platform docs plugin",
-     "2.1.348 (15 Dec 2026): hook attachments, copy conversation button"
-    ],
-    "used": null,
-    "rejected_because": "developer plumbing, not a practical tip for him; backlog-worthy only weakly"
-   },
-   {
-    "area": 1,
-    "query": "Gemini OpenAI Qwen new model launch December 16 2026",
-    "top_results": [
-     "Model news as of 2026-12-09 (qcode.cc)",
-     "Qwen4 tag page (undated)"
-    ],
-    "used": null,
-    "rejected_because": "older than 7 days or already shown (GPT-6.3 Astra shown today)"
-   },
-   {
-    "area": 5,
-    "query": "isometric CRPG news December 2026 Owlcat Larian Obsidian (site check: Games Press / PC Gamer)",
-    "top_results": [
-     "Owlcat Isometric Sale (13 Aug 2026)",
-     "Divinity everything we know (PC Gamer, undated guide)"
-    ],
-    "used": null,
-    "rejected_because": "sale is old and promotional; Divinity items already shown"
-   },
-   {
-    "area": 11,
-    "query": "large study sleep exercise longevity JAMA BMJ December 2026",
-    "top_results": [
-     "Small changes in sleep, diet, exercise and lifespan (UK Biobank, Jan 2026)"
-    ],
-    "used": null,
-    "rejected_because": "older than 7 days"
-   }
-  ],
-  "thoughts": {
-   "fresh_written": [
-    "深蹲時被娃當花澆了一回水",
-    "娃睡著以後屋子安靜得發亮"
-   ],
-   "library_used": [
-    "熱水沖過肩膀的那一個瞬間",
-    "放下手機連天花板也挺好看",
-    "明天開始這四個字最好用了"
-   ],
-   "live_source_tried": "none this run (library and fresh sufficient)"
-  },
-  "corner": {
-   "level": 2,
-   "reason": "evening kids' bath and bedtime hour, wind easing; tips chosen to avoid any tip used in the last 3 hours"
-  },
-  "scores": [
-   {
-    "line": "心率變異連漲三天身體回血",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "line": "手機今晚留客廳充電不進房",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "line": "這幾天香腸吃得多明天換魚",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "line": "深蹲時被娃當花澆了一回水",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "line": "熱水沖過肩膀的那一個瞬間",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "line": "放下手機連天花板也挺好看",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "line": "娃睡著以後屋子安靜得發亮",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "line": "明天開始這四個字最好用了",
-    "score": 4,
-    "replaced": false
-   }
-  ],
-  "checks": {
-   "grid_12_chars_cjk": true,
-   "corner_4_chars_1to6": true,
-   "has_area20": true,
-   "no_repeat_24h": true,
-   "line1_subtopic_differs": true,
-   "required_searches": true,
-   "opencc_unchanged_new_text": true,
-   "read_all_health_files": true,
-   "health_computed_fresh": true,
-   "all_required_searches_logged": true,
-   "privacy_scan": true,
-   "lines_new_concrete_clear": true,
-   "corner_fits_now": true
   }
  }
 ]
