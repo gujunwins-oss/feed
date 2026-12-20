@@ -1,5 +1,294 @@
 [
  {
+  "time": "2026-12-20T01:23:00Z",
+  "day_type": "Sunday home day",
+  "health": {
+   "facets": {
+    "sleep_last_h": 5.99,
+    "hrv_last": 33,
+    "hrv_28d": 23.9,
+    "rhr_y": 58,
+    "rhr_28d": 65.3,
+    "steps_7d": 5602,
+    "ctl": 6.4,
+    "new_activity": "none since 11:23 (beach walk already logged)"
+   },
+   "finding": "Data unchanged since the 11:23 run. Item 1 subtopic 睡眠 (last two: 活动, 饮食): short night after a 5 am start, so protect the car nap. No movement prompts (walk logged; home day; nap time). Body: lunch with salad, coconut water and frozen grapes for the hot week, eye mask for the nap; page B: phone out of the bedroom, cooling towel, less sauce at dinner, caffeine-free tea, legs-up-the-wall, body scan.",
+   "line1_subtopic": "睡眠"
+  },
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news December 2026",
+    "top_results": [
+     "Owlcat isometric sale 2026",
+     "December 2026 turn-based RPG releases (2026-12-02)",
+     "RPGamer round-up Dec 6-13"
+    ],
+    "used": null,
+    "rejected_because": "nothing new within 7 days for his series"
+   },
+   {
+    "area": 5,
+    "query": "Owlcat Pathfinder Rogue Trader Pillars of Eternity update patch December 2026",
+    "top_results": [
+     "Rogue Trader final DLC Processional of the Damned (released 2026-12-08)",
+     "Rogue Trader hotfix 1.7.1.1 (iXBT, 2026-12-12)"
+    ],
+    "used": null,
+    "rejected_because": "both older than 7 days"
+   },
+   {
+    "area": 5,
+    "query": "site:rpgwatch.com December 2026 (site check: RPGWatch)",
+    "top_results": [
+     "RPGFan RPGs coming Dec 13-19",
+     "RPGamer round-ups"
+    ],
+    "used": null,
+    "rejected_because": "no qualifying isometric CRPG item"
+   },
+   {
+    "area": 2,
+    "query": "RBA interest rate oil price market news this week December 2026",
+    "top_results": [
+     "RBA holds at 4.85% (8 Dec 2026)"
+    ],
+    "used": null,
+    "rejected_because": "no change; no shock this week"
+   },
+   {
+    "area": 27,
+    "query": "2025 Golden Horse Awards winners; 63rd Golden Horse results (Focus Taiwan 2026-11-22)",
+    "top_results": [
+     "善男信女",
+     "双囍",
+     "狂忘警探 (11 noms; sound, art direction)"
+    ],
+    "used": "狂忘警探",
+    "rejected_because": null
+   },
+   {
+    "area": 27,
+    "query": "化猫阿杏 戛纳导演双周 2024",
+    "top_results": [
+     "Ghost Cat Anzu, Cannes Directors Fortnight 2024 (natalie.mu, cineuropa)"
+    ],
+    "used": "化猫阿杏",
+    "rejected_because": null
+   },
+   {
+    "area": 27,
+    "query": "2026 Cannes Un Certain Regard winners Chinese titles",
+    "top_results": [
+     "峡湾",
+     "米诺陶",
+     "突如其来"
+    ],
+    "used": null,
+    "rejected_because": "shown within 30 days or title too short for the 6-character format"
+   }
+  ],
+  "thoughts": {
+   "fresh_written": [
+    "车是会走的床"
+   ],
+   "library_used": [
+    "迷路才找到好店 → 迷路撞见好店"
+   ],
+   "live_source_tried": "none this run"
+  },
+  "corner": {
+   "idiom": "青鸟殷勤",
+   "explanation": "常常互通音信",
+   "pet": "卡佳诺娃",
+   "pet_line": "克格勃准午睡"
+  },
+  "scores": [
+   {
+    "item": "眯半小时回血",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "明晚波斯长夜",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "明天热过三十",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "车里戴上眼罩",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "午饭配份沙拉",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "动画化猫阿杏",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "蓝花楹铺满路",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "下午喝椰子水",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "住巴厘岛乌布",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "风扇摇头数人",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "从高处拍海滩",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "冻葡萄当甜点",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "地上粉笔画淡",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "车是会走的床",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "头上叶脚下草",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "常常互通音信",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "手机留在客厅",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "金马狂忘警探",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "冷气吹动睫毛",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "冰毛巾敷后颈",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "晚饭少放酱汁",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "和桂种牛油果",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "红袜子晒太阳",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "午觉醒来喝水",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "长曝光夜摄影",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "菊花枸杞泡茶",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "迷路撞见好店",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "远处割草机响",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "双腿靠墙躺会",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "云影滑过屋顶",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "躺下从头放松",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "克格勃准午睡",
+    "score": 4,
+    "replaced": false
+   }
+  ],
+  "checks": {
+   "grid_format": true,
+   "t2s_unchanged": true,
+   "no_fillers": true,
+   "no_pointing": true,
+   "no_dup_within_run": true,
+   "no_24h_repeat": true,
+   "pageA_mix": true,
+   "pageB_mix": true,
+   "health7_each": true,
+   "poems_new": true,
+   "recommend_new": true,
+   "explore_new": true,
+   "idiom_new": true,
+   "pet_new_in_round": true,
+   "pet_line_new": true,
+   "corner_order": true,
+   "item1_subtopic_differs": true,
+   "searches_logged": true,
+   "privacy": true
+  }
+ },
+ {
   "time": "2026-12-20T00:23:00Z",
   "day_type": "Sunday home day",
   "wake_gate": "up (logs show him up since about 05:00)",
