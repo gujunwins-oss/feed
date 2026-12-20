@@ -1,5 +1,345 @@
 [
  {
+  "time": "2026-12-20T08:23:00Z",
+  "day_type": "Sunday home day",
+  "wake_gate": "up (logs since 05:00)",
+  "health": {
+   "facets": {
+    "sleep_last_h": 5.99,
+    "sleep_7d_h": 7.82,
+    "sleep_28d_h": 7.33,
+    "hrv_last": 33,
+    "hrv_28d": 25.0,
+    "rhr_y": 58,
+    "rhr_28d": 65.3,
+    "rhr_7d": 62.3,
+    "steps_y": 7225,
+    "steps_7d": 5585,
+    "ctl": 6.4,
+    "strain_score": -0.32,
+    "min_ge_100_110_120_130_7d": [
+     31.6,
+     23.4,
+     16.5,
+     7.8
+    ]
+   },
+   "finding": "Strain score negative (recovered) despite a short night; resting HR trending down. Evening: sleep-onset habits (earplugs by bed, foot soak, legs up), light note on creamy sauce at dinner, acknowledge long home day. No movement prompts (home day, walk logged).",
+   "line1_subtopic": "恢复"
+  },
+  "weather": {
+   "tonight_min": 14.9,
+   "tomorrow_max": 31.7,
+   "uv_tomorrow": 9.35,
+   "rain": "none",
+   "bom": "Heatwave Warning (VIC) 14:44 unchanged, last shown 15:23 (over 3 h ago)",
+   "cfa_central": "MODERATE, no TFB",
+   "item": "明天热浪来袭 (page B TODAY)"
+  },
+  "calendar": {
+   "personal": "kids outing Tue 09:00 (首选); preview had not been shown today, so shown in first HEALTH position of page A after the festival eve line",
+   "work": "no work events in next 3 h"
+  },
+  "work": {
+   "gmail_48h": "notifications and statements only; nothing important",
+   "citations": "no new scholar alerts"
+  },
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news December 2026",
+    "top_results": [
+     "December 2026's Biggest Turn-Based RPG Releases (Dec 2)",
+     "Top 10 Upcoming Isometric Turn-Based RPGs 2027 (Nov 5)"
+    ],
+    "used": "Shadow of the Road Mar 10 2027; Solasta II 1.0 in 2027",
+    "rejected_because": null
+   },
+   {
+    "area": 5,
+    "query": "upcoming RPG 2027 release date Pillars Pathfinder Wasteland Underrail",
+    "top_results": [
+     "RPG Site: RPGs of 2027",
+     "Turn Based Lovers top 10 2027"
+    ],
+    "used": null,
+    "rejected_because": "UnderRail 2 has no date"
+   },
+   {
+    "area": 5,
+    "query": "site:pcgamer.com RPG December 2026 (site check: PC Gamer)",
+    "top_results": [
+     "PC Gamer Dec 2026 archive"
+    ],
+    "used": null,
+    "rejected_because": "nothing new"
+   },
+   {
+    "area": 2,
+    "query": "RBA Fed oil price markets news December 20 2026",
+    "top_results": [
+     "RBA holds 4.85% (8 Dec 2026)"
+    ],
+    "used": null,
+    "rejected_because": "no shock this week"
+   },
+   {
+    "area": 27,
+    "query": "秘密特工 戛纳 2025 最佳导演",
+    "top_results": [
+     "Cannes: O Agente Secreto",
+     "BFI review"
+    ],
+    "used": "秘密特工",
+    "rejected_because": null
+   },
+   {
+    "area": 27,
+    "query": "2025 日剧 豆瓣高分 冷门 治愈",
+    "top_results": [
+     "generic lists"
+    ],
+    "used": null,
+    "rejected_because": "mainstream"
+   },
+   {
+    "area": 27,
+    "query": "九龙大众浪漫 动画 2025",
+    "top_results": [
+     "MyAnimeList: Kowloon Generic Romance (Summer 2025)"
+    ],
+    "used": "九龙大众浪漫",
+    "rejected_because": null
+   },
+   {
+    "area": 32,
+    "query": "Night of the Radishes Oaxaca December 23 carving",
+    "top_results": [
+     "Wikipedia",
+     "Smithsonian"
+    ],
+    "used": "墨西哥雕萝卜",
+    "rejected_because": null
+   },
+   {
+    "area": 32,
+    "query": "Japan KFC Christmas tradition why",
+    "top_results": [
+     "Smithsonian",
+     "Cathay Pacific"
+    ],
+    "used": "日本圣诞炸鸡",
+    "rejected_because": null
+   }
+  ],
+  "thoughts": {
+   "fresh_written": [
+    "早睡等于预存"
+   ],
+   "library_used": [
+    "今天的烦恼十年后多半忘了 → 烦恼保质期短"
+   ],
+   "live_source_tried": "none this run"
+  },
+  "corner": {
+   "idiom": "斗折蛇行",
+   "explanation": "道路曲折蜿蜒",
+   "pet": "佐藤明明",
+   "pet_line": "垃圾袋我来埋"
+  },
+  "scores": [
+   {
+    "item": "明晚波斯长夜",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "日本圣诞炸鸡",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "周二旋转木马",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "静息心率回落",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "睡前备好耳塞",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "蒜酱下回减半",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "海鸥偷走薯条",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "还留下了小费",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "西瓜剖开早晨",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "那不勒斯窄巷",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "籽里睡着星星",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "戛纳秘密特工",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "邮箱今晚打烊",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "烦恼保质期短",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "三月幕末浪人",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "道路曲折蜿蜒",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "明天热浪来袭",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "墨西哥雕萝卜",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "今天带娃满分",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "热水泡脚助眠",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "睡前靠墙抬腿",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "夜奶后喝温水",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "垃圾桶推出门",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "半夜自己回来",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "浪花卷着白边",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "动笔写首俳句",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "一针针缝沙滩",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "动画九龙浪漫",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "系里集体潜水",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "早睡等于预存",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "索拉斯塔续作",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "垃圾袋我来埋",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "木栈道弯着腰",
+    "score": 3,
+    "replaced": true
+   },
+   {
+    "item": "审稿人在烤肉",
+    "score": 3,
+    "replaced": true
+   }
+  ],
+  "checks": {
+   "len_and_cjk": true,
+   "t2s_unchanged": true,
+   "unique_items": true,
+   "no_filler_or_pointing": true,
+   "no_24h_repeat_except_required_festival_eve": true,
+   "fixed_layout": true,
+   "corner_BBAAAB": true,
+   "pet_new_in_round_and_other_work": true,
+   "idiom_new_30d": true,
+   "recommend_not_in_30d": true,
+   "explore_not_in_10d": true,
+   "poems_new": true,
+   "searches_area5_2_area2_1": true,
+   "privacy_scan": true,
+   "read_all_files": true,
+   "health_recomputed": true,
+   "festival_eve_line": true
+  }
+ },
+ {
   "time": "2026-12-20T07:23:00Z",
   "day_type": "Sunday home day",
   "wake_gate": "up (logs since 05:00)",
@@ -12982,204 +13322,6 @@
    "no_simplified": true,
    "privacy_scan": true,
    "required_searches": true,
-   "read_all_health_files": true,
-   "health_computed_fresh": true,
-   "every_line_new_clear": true,
-   "corner_fits_now": true,
-   "nothing_private_public": true
-  }
- },
- {
-  "time": "2026-12-17T04:27:53Z",
-  "day_type": "daycare (holiday; movement treated as home-type)",
-  "health": {
-   "facets": {
-    "strain_score_daily_last5": [
-     0.19,
-     -0.38,
-     -0.09,
-     -0.53,
-     -0.95
-    ],
-    "hrv_latest": 28,
-    "hrv_28d_mean": 25.6,
-    "sleeping_hr_latest": 59,
-    "respiration_last2": [
-     14.9,
-     14.9
-    ],
-    "respiration_28d_mean": 15.2,
-    "readiness_last5": [
-     80,
-     86,
-     86,
-     88,
-     89
-    ],
-    "ctl": 6.57,
-    "ctl_42d_peak": 8.6,
-    "new_activities_since_last_run": 0,
-    "workout_logged_today": true
-   },
-   "finding": "Private strain composite fell to -0.95 today, lowest of the last 10 days (new; previous runs showed HRV rise and sleeping HR low separately). Shown as a plain conclusion. Line 1 subtopic 壓力 differs from last two (天氣, 睡眠). No new activity since last run; workout logged so no movement prompts; no new movement finding, so movement facet omitted. Food: veg already praised in last 24h, nothing new.",
-   "line1_subtopic": "壓力"
-  },
-  "weather": "gusts up to ~78 km/h around 16:00 already shown at previous run (within 3 h, unchanged); no rain; UV already shown; BOM fire weather warning is for other districts; CFA no total fire ban; thunderstorm asthma not checked (no moderate/high flagged in feeds used)",
-  "calendar": "no events in next 30 h",
-  "citations": "no new scholar alert emails",
-  "searches": [
-   {
-    "area": 2,
-    "query": "markets news December 17 2026 oil stocks rates",
-    "top_results": [
-     "Oil slides even as IEA cuts 2027 glut forecast (TheStreet, undated)",
-     "Wall Street halts global sell-off as oil drops (11 Dec 2026)",
-     "Oil rebounds after attacks in the Gulf (14 Dec 2026)"
-    ],
-    "used": null,
-    "rejected_because": "routine price moves; no new top-tier escalation or rate decision"
-   },
-   {
-    "area": 2,
-    "query": "Australia superannuation property investors policy announcement December 2026 MYEFO",
-    "top_results": [
-     "Housing missing from mid-year budget update (API Magazine)",
-     "Property Council MYEFO response"
-    ],
-    "used": null,
-    "rejected_because": "no new policy hitting investors or super; commentary only"
-   },
-   {
-    "area": 1,
-    "query": "OpenAI OR Anthropic OR Google new model announced December 16 2026 + fetch buildfastwithai Dec 13 recap",
-    "top_results": [
-     "GPT-6.3 Astra (11 Dec 2026)",
-     "Claude Duet out of preview (10 Dec, already shown)",
-     "Gemini Transcribe 1 (10 Dec)"
-    ],
-    "used": "GPT-6.3 Astra",
-    "rejected_because": null
-   },
-   {
-    "area": 1,
-    "query": "GPT-6.3 Astra OpenAI release (verification)",
-    "top_results": [
-     "openai.com Introducing GPT-6.3 Astra",
-     "9to5mac 11 Dec 2026",
-     "VentureBeat: native audio/video and 24-hour persistent mode"
-    ],
-    "used": "GPT-6.3 Astra",
-    "rejected_because": null
-   },
-   {
-    "area": 1,
-    "query": "Simon Willison blog December 2026 Claude",
-    "top_results": [
-     "simonwillison.net tag pages (undated)"
-    ],
-    "used": null,
-    "rejected_because": "no dated new tip found"
-   },
-   {
-    "area": 5,
-    "query": "Pillars of Eternity OR Pathfinder OR Wasteland OR Baldur's Gate mod patch news December 2026",
-    "top_results": [
-     "Pillars of Eternity turn-based update (Nov 2026)",
-     "Obsidian PoE patch notes (May, Jul 2026)"
-    ],
-    "used": null,
-    "rejected_because": "older than 7 days"
-   },
-   {
-    "area": 5,
-    "query": "site:pcgamer.com CRPG December 2026 (site check PC Gamer)",
-    "top_results": [
-     "PC Gamer Dec 2026 archive (undated list)",
-     "Owlcat ten-year interview (GamesRadar, undated)"
-    ],
-    "used": null,
-    "rejected_because": "no dated qualifying CRPG item within 7 days"
-   },
-   {
-    "area": 11,
-    "query": "new study December 2026 strength training mortality meta-analysis + fetch ScienceAlert, Harvard Health",
-    "top_results": [
-     "BJSM 30-year cohort, 147,374 adults: 90-119 min/week strength linked to 13% lower mortality (9 Jun 2026)",
-     "Harvard Health brief (16 Jul 2026)"
-    ],
-    "used": null,
-    "rejected_because": "published June/July 2026, older than 7 days"
-   }
-  ],
-  "thoughts": {
-   "fresh_written": [
-    "大風替你把頭髮梳了一下午",
-    "放假第一課是忘了今天週幾"
-   ],
-   "library_used": [
-    "傍晚斜光照進來灰塵都好看",
-    "堵車時你也正是別人的堵車",
-    "每一步其實都在為身體存錢",
-    "越是著急出門越找不到鑰匙"
-   ],
-   "live_source_tried": "none (library and fresh sufficient)"
-  },
-  "corner": {
-   "level": 2,
-   "reason": "no event or rain within 75 min; gust alert already in corner last run (same tip not within 3 h); afternoon at home with the kids on a windy sunny day: wind, water, kids, eyes"
-  },
-  "scores": [
-   {
-    "line": "身體壓力十天最低照這樣過",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "line": "開放智能新模型自己幹一天",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "line": "大風替你把頭髮梳了一下午",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "line": "傍晚斜光照進來灰塵都好看",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "line": "放假第一課是忘了今天週幾",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "line": "堵車時你也正是別人的堵車",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "line": "每一步其實都在為身體存錢",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "line": "越是著急出門越找不到鑰匙",
-    "score": 4,
-    "replaced": false
-   }
-  ],
-  "checks": {
-   "grid_4x2_12chars_cjk": true,
-   "corner_ok": true,
-   "has_shower_thought": true,
-   "no_repeat_24h": true,
-   "news_url_not_in_history": true,
-   "line1_subtopic_rule": true,
-   "no_simplified": true,
-   "required_searches": true,
-   "privacy_scan": true,
    "read_all_health_files": true,
    "health_computed_fresh": true,
    "every_line_new_clear": true,

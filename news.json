@@ -1,264 +1,264 @@
 {
- "updated": "2026-12-20T07:23:00Z",
+ "updated": "2026-12-20T08:23:00Z",
  "day_type": "Sunday home day",
  "health_status": "ok",
  "items": [
   {
    "title": "明晚波斯长夜",
-   "area": 21,
-   "category": "节日",
-   "source": "",
-   "url": "",
-   "why": "festivals.md eve line for 2026-12-21"
-  },
-  {
-   "title": "日本荞麦辞岁",
-   "area": 32,
-   "category": "世界生活",
-   "source": "",
-   "url": "https://en.wikipedia.org/wiki/Toshikoshi_soba",
-   "why": "Japanese eat toshikoshi soba on New Year's Eve (Wikipedia, Tokyo Weekender)"
-  },
-  {
-   "title": "手机静音助眠",
-   "area": 19,
-   "category": "睡眠",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "Last night about 6 h of sleep; a quieter phone helps tonight"
-  },
-  {
-   "title": "明早凉快可练",
-   "area": 19,
-   "category": "活动",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "HRV 33 vs 28-day mean 25; tomorrow cool early, hot afternoon"
-  },
-  {
-   "title": "晚餐豆菜齐全",
-   "area": 19,
-   "category": "饮食",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "Dinner bowl had beans and vegetables plus steamed veg: praise"
-  },
-  {
-   "title": "饭后散步消食",
-   "area": 21,
-   "category": "照顾",
-   "source": "",
-   "url": "",
-   "why": "Mild evening, after-dinner walk"
-  },
-  {
-   "title": "我数楼梯十级",
-   "area": 33,
-   "category": "故事",
-   "source": "",
-   "url": "",
-   "why": "two-sentence story, eerie (setup)"
-  },
-  {
-   "title": "下楼时十一级",
-   "area": 33,
-   "category": "故事",
-   "source": "",
-   "url": "",
-   "why": "two-sentence story, eerie (twist)"
-  },
-  {
-   "title": "夜凉娃盖薄被",
    "area": 22,
-   "category": "晚报",
+   "category": "节日预告",
    "source": "",
    "url": "",
-   "why": "Tonight min about 15 degrees"
+   "why": "节日表：明天伊朗雅尔达之夜（前一天预告）"
   },
   {
-   "title": "北欧娃露天睡",
+   "title": "日本圣诞炸鸡",
    "area": 32,
    "category": "世界生活",
    "source": "",
-   "url": "https://thelocal.dk/20261209/why-do-danes-let-their-babies-sleep-outside-in-strollers",
-   "why": "Nordic parents let babies nap outdoors in prams (BBC, The Local)"
+   "url": "https://www.smithsonianmag.com/arts-culture/why-japan-celebrates-christmas-with-kfc-1-161666960/",
+   "why": "日本很多家庭圣诞节吃炸鸡，源于七十年代的广告"
   },
   {
-   "title": "陪看电视松髋",
-   "area": 21,
-   "category": "照顾",
+   "title": "周二旋转木马",
+   "area": 23,
+   "category": "带娃预告",
    "source": "",
    "url": "",
-   "why": "Home day; stretch while the toddler winds down"
+   "why": "日历：周二上午带娃活动预告（需提前订票）"
   },
   {
-   "title": "夜奶时不看钟",
-   "area": 21,
+   "title": "静息心率回落",
+   "area": 19,
+   "category": "恢复",
+   "source": "",
+   "url": "",
+   "why": "静息心率从二十八天均值约六十五降到五十八"
+  },
+  {
+   "title": "睡前备好耳塞",
+   "area": 19,
    "category": "睡眠",
    "source": "",
    "url": "",
-   "why": "Night feed habit to fall back asleep"
+   "why": "睡前常规"
   },
   {
-   "title": "明天水杯随身",
-   "area": 21,
+   "title": "蒜酱下回减半",
+   "area": 19,
    "category": "饮食",
    "source": "",
    "url": "",
-   "why": "Tomorrow max about 32 degrees, heatwave warning"
+   "why": "晚饭酱汁偏多"
   },
   {
-   "title": "远眺海面护眼",
-   "area": 21,
-   "category": "照顾",
-   "source": "",
-   "url": "",
-   "why": "Eye break"
-  },
-  {
-   "title": "猫打翻了花瓶",
+   "title": "海鸥偷走薯条",
    "area": 33,
    "category": "故事",
    "source": "",
    "url": "",
-   "why": "two-sentence story, funny (setup)"
+   "why": ""
   },
   {
-   "title": "还写了检讨书",
+   "title": "还留下了小费",
    "area": 33,
    "category": "故事",
    "source": "",
    "url": "",
-   "why": "two-sentence story, funny (twist)"
+   "why": ""
   },
   {
-   "title": "晚霞赖在海上",
+   "title": "西瓜剖开早晨",
    "area": 30,
    "category": "诗",
-   "source": "今日",
+   "source": "",
    "url": "",
-   "why": "今日"
+   "why": ""
   },
   {
-   "title": "住一晚灯塔屋",
+   "title": "那不勒斯窄巷",
    "area": 28,
-   "category": "近",
+   "category": "远",
    "source": "",
    "url": "",
-   "why": "experiences library"
+   "why": ""
   },
   {
-   "title": "等娃说声晚安",
+   "title": "籽里睡着星星",
    "area": 30,
    "category": "诗",
-   "source": "今日",
-   "url": "",
-   "why": "今日"
-  },
-  {
-   "title": "美食番迷宫饭",
-   "area": 27,
-   "category": "动画",
    "source": "",
    "url": "",
-   "why": "Delicious in Dungeon, 2024 anime"
+   "why": ""
   },
   {
-   "title": "邮箱今天放假",
-   "area": 34,
+   "title": "戛纳秘密特工",
+   "area": 27,
+   "category": "电影",
+   "source": "",
+   "url": "https://www.festival-cannes.com/en/o-agente-secreto/",
+   "why": "2025戛纳最佳导演、最佳男演员"
+  },
+  {
+   "title": "邮箱今晚打烊",
+   "area": 21,
    "category": "工作",
    "source": "",
    "url": "",
-   "why": "No important unanswered mail in 48 h"
+   "why": ""
   },
   {
-   "title": "计划外最难忘",
+   "title": "烦恼保质期短",
    "area": 20,
-   "category": "库",
-   "source": "库",
+   "category": "今日",
+   "source": "",
    "url": "",
    "why": "库"
   },
   {
-   "title": "一月战锤异端",
+   "title": "三月幕末浪人",
    "area": 5,
    "category": "游戏",
    "source": "",
-   "url": "https://gematsu.com/2026/11/warhammer-40000-dark-heresy-launches-january-28-2027-for-ps5-xbox-series-and-pc-later-for-switch-2",
-   "why": "Owlcat Warhammer 40,000: Dark Heresy, 28 Jan 2027 (RPG Site, Gematsu)"
+   "url": "https://turnbasedlovers.com/lists/top-10-upcoming-isometric-turn-based-rpgs-to-watch-in-2027/",
+   "why": "Shadow of the Road，2027年3月10日发售（Turn Based Lovers）"
   },
   {
-   "title": "儿孙个个出息",
+   "title": "道路曲折蜿蜒",
    "area": 25,
-   "category": "成语解释",
+   "category": "成语释义",
    "source": "",
    "url": "",
-   "why": "兰桂齐芳"
+   "why": ""
   },
   {
-   "title": "油桃被咬一口",
+   "title": "明天热浪来袭",
+   "area": 22,
+   "category": "预警",
+   "source": "",
+   "url": "",
+   "why": "气象局热浪预警，明天最高约三十二度"
+  },
+  {
+   "title": "墨西哥雕萝卜",
+   "area": 32,
+   "category": "世界生活",
+   "source": "",
+   "url": "https://en.wikipedia.org/wiki/Night_of_the_Radishes",
+   "why": "墨西哥瓦哈卡每年十二月二十三日萝卜雕刻夜"
+  },
+  {
+   "title": "今天带娃满分",
+   "area": 19,
+   "category": "照顾",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "热水泡脚助眠",
+   "area": 19,
+   "category": "睡眠",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "睡前靠墙抬腿",
+   "area": 19,
+   "category": "放松",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "夜奶后喝温水",
+   "area": 19,
+   "category": "饮水",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "垃圾桶推出门",
+   "area": 33,
+   "category": "故事",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "半夜自己回来",
+   "area": 33,
+   "category": "故事",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "浪花卷着白边",
    "area": 30,
    "category": "诗",
-   "source": "今日",
+   "source": "",
    "url": "",
-   "why": "今日"
+   "why": ""
   },
   {
-   "title": "慢慢抄一遍经",
+   "title": "动笔写首俳句",
    "area": 28,
    "category": "家",
    "source": "",
    "url": "",
-   "why": "experiences library"
+   "why": ""
   },
   {
-   "title": "夏天就缺了角",
+   "title": "一针针缝沙滩",
    "area": 30,
    "category": "诗",
-   "source": "今日",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "动画九龙浪漫",
+   "area": 27,
+   "category": "动画",
+   "source": "",
+   "url": "",
+   "why": "2025年动画，赛博与记忆"
+  },
+  {
+   "title": "系里集体潜水",
+   "area": 21,
+   "category": "工作",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "早睡等于预存",
+   "area": 20,
+   "category": "今日",
+   "source": "",
    "url": "",
    "why": "今日"
   },
   {
-   "title": "冷峻剧集漂白",
-   "area": 27,
-   "category": "剧集",
-   "source": "",
-   "url": "",
-   "why": "Bleached, 2025 crime series"
-  },
-  {
-   "title": "审稿人在冲浪",
-   "area": 34,
-   "category": "工作",
-   "source": "",
-   "url": "",
-   "why": "No important unanswered mail in 48 h"
-  },
-  {
-   "title": "家里不必道谢",
-   "area": 20,
-   "category": "库",
-   "source": "库",
-   "url": "",
-   "why": "库"
-  },
-  {
-   "title": "行商浪人新篇",
+   "title": "索拉斯塔续作",
    "area": 5,
    "category": "游戏",
    "source": "",
-   "url": "https://turnbasedlovers.com/news/new-turn-based-rpgs-to-play-december-12-2026/",
-   "why": "Rogue Trader DLC Processional of the Damned, 8 Dec 2026 (Turn Based Lovers)"
+   "url": "https://turnbasedlovers.com/lists/top-10-upcoming-isometric-turn-based-rpgs-to-watch-in-2027/",
+   "why": "Solasta II 正式版计划2027年"
   },
   {
-   "title": "娃抢食有前途",
+   "title": "垃圾袋我来埋",
    "area": 31,
    "category": "宠物台词",
    "source": "",
    "url": "",
-   "why": "吃货神乐"
+   "why": ""
   }
  ],
- "text": "明晚波斯长夜日本荞麦辞岁\n手机静音助眠明早凉快可练\n晚餐豆菜齐全饭后散步消食\n我数楼梯十级下楼时十一级\n夜凉娃盖薄被北欧娃露天睡\n陪看电视松髋夜奶时不看钟\n明天水杯随身远眺海面护眼\n猫打翻了花瓶还写了检讨书\n晚霞赖在海上住一晚灯塔屋\n等娃说声晚安美食番迷宫饭\n邮箱今天放假计划外最难忘\n一月战锤异端儿孙个个出息\n油桃被咬一口慢慢抄一遍经\n夏天就缺了角冷峻剧集漂白\n审稿人在冲浪家里不必道谢\n行商浪人新篇娃抢食有前途"
+ "text": "明晚波斯长夜日本圣诞炸鸡\n周二旋转木马静息心率回落\n睡前备好耳塞蒜酱下回减半\n海鸥偷走薯条还留下了小费\n明天热浪来袭墨西哥雕萝卜\n今天带娃满分热水泡脚助眠\n睡前靠墙抬腿夜奶后喝温水\n垃圾桶推出门半夜自己回来\n西瓜剖开早晨那不勒斯窄巷\n籽里睡着星星戛纳秘密特工\n邮箱今晚打烊烦恼保质期短\n三月幕末浪人道路曲折蜿蜒\n浪花卷着白边动笔写首俳句\n一针针缝沙滩动画九龙浪漫\n系里集体潜水早睡等于预存\n索拉斯塔续作垃圾袋我来埋"
 }
