@@ -1,264 +1,264 @@
 {
- "updated": "2026-12-20T22:23:00Z",
+ "updated": "2026-12-20T23:23:00Z",
  "day_type": "Monday (holiday at family; toddler home, no daycare)",
  "health_status": "ok",
  "items": [
   {
-   "title": "正午紫外线强",
-   "area": 22,
-   "category": "紫外线",
-   "source": "AccuWeather",
-   "url": "",
-   "why": "今天正午前后紫外线指数约十一，极端级"
-  },
-  {
-   "title": "挪威人藏扫帚",
-   "area": 32,
-   "category": "世界生活",
-   "source": "Business Insider",
-   "url": "https://businessinsider.in/thelife/culture/15-unusual-christmas-rituals-from-around-the-world/in-norway-families-hide-all-of-the-brooms-on-christmas-eve-to-stop-the-witches-from-playing-mischievous-tricks/slidelist/27863395.cms",
-   "why": "挪威人平安夜把家里扫帚藏起来，传说防女巫偷骑"
-  },
-  {
    "title": "伊朗雅尔达夜",
    "area": 22,
    "category": "节日",
-   "source": "节日表",
+   "source": "festivals.md",
    "url": "",
-   "why": "今天的节日表行（A 页）"
+   "why": "节日表：今天是伊朗雅尔达之夜"
   },
   {
-   "title": "恢复好加一组",
+   "title": "冰岛泡池聊天",
+   "area": 32,
+   "category": "世界生活",
+   "source": "web",
+   "url": "https://ich.unesco.org/en/RL/swimming-pool-culture-in-iceland-02249",
+   "why": "冰岛公共泳池文化二零二五年列入联合国非遗，大家泡热池聊天"
+  },
+  {
+   "title": "盯娃靠墙静蹲",
    "area": 19,
-   "category": "恢复",
-   "source": "intervals.icu",
+   "category": "活动",
+   "source": "intervals.icu/logs",
    "url": "",
-   "why": "心率变异三十一，高于自己四周均值约二十四，静息心率在降：恢复好"
+   "why": "今天带娃在家，护腕的小动作"
   },
   {
-   "title": "高温前喝足水",
+   "title": "日式冷荞麦面",
+   "area": 29,
+   "category": "菜",
+   "source": "dishes-library",
+   "url": "",
+   "why": "十点半午饭菜单；今天午后约三十五度，清淡凉面"
+  },
+  {
+   "title": "洗脸冲掉花粉",
    "area": 19,
    "category": "照顾",
-   "source": "今日",
+   "source": "intervals.icu/logs",
    "url": "",
-   "why": "今天午后约三十五度，热前先补水"
+   "why": "花粉季出门回来的小习惯"
   },
   {
-   "title": "早餐蔬果齐了",
+   "title": "八分饱活得久",
    "area": 19,
    "category": "饮食",
-   "source": "饮食记录",
+   "source": "intervals.icu/logs",
    "url": "",
-   "why": "早餐有酸奶、坚果和蔬果，值得表扬"
+   "why": "健康知识库强证据条目：吃到八分饱"
   },
   {
-   "title": "雪人发来求救",
+   "title": "气象员报四十",
    "area": 33,
    "category": "故事",
-   "source": "原创",
+   "source": "今日",
    "url": "",
-   "why": "两句故事上半"
+   "why": "今日原创"
   },
   {
-   "title": "说南半球太热",
+   "title": "说完就请了假",
    "area": 33,
    "category": "故事",
-   "source": "原创",
+   "source": "今日",
    "url": "",
-   "why": "两句故事下半"
+   "why": "今日原创"
   },
   {
    "title": "北边最长一夜",
    "area": 22,
    "category": "节日",
-   "source": "节日表",
+   "source": "festivals.md",
    "url": "",
-   "why": "今天的节日表行（B 页）"
+   "why": "节日表：北半球一年最长的夜"
   },
   {
-   "title": "巴西人勤冲凉",
+   "title": "丹麦人爱点烛",
    "area": 32,
    "category": "世界生活",
-   "source": "The World",
-   "url": "https://theworld.org/stories/2015-03-13/drought-forces-brazilians-curb-their-addiction-multiple-daily-showers",
-   "why": "巴西人平均每周冲澡约十二次，几乎一天两次"
+   "source": "web",
+   "url": "https://www.statista.com/chart/amp/12694/candles-in-the-tailwind",
+   "why": "丹麦人均蜡烛消耗欧盟最高"
   },
   {
-   "title": "盯娃踮脚三十",
-   "area": 19,
-   "category": "活动",
-   "source": "今日",
-   "url": "",
-   "why": "带娃日也能顺手动一动"
-  },
-  {
-   "title": "午前拉帘挡热",
+   "title": "冲凉顺手刮胡",
    "area": 19,
    "category": "照顾",
-   "source": "今日",
+   "source": "intervals.icu/logs",
    "url": "",
-   "why": "午后高温，提前拉窗帘留住凉"
+   "why": "刮胡子该做了，淋浴时顺手"
   },
   {
-   "title": "午饭吃清淡些",
+   "title": "绿豆汤解暑热",
    "area": 19,
    "category": "饮食",
-   "source": "饮食记录",
+   "source": "intervals.icu/logs",
    "url": "",
-   "why": "前两天披萨和炸鸡拉面偏油，今天清淡"
+   "why": "今天午后约三十五度"
   },
   {
-   "title": "今晚九点熄灯",
+   "title": "全家同桌吃饭",
    "area": 19,
-   "category": "睡眠",
-   "source": "intervals.icu",
+   "category": "照顾",
+   "source": "intervals.icu/logs",
    "url": "",
-   "why": "连续两晚睡不到六个半小时"
+   "why": "健康知识库强证据条目：关系与一起吃饭"
   },
   {
-   "title": "沙滩脚印一行",
+   "title": "早晚凉时刷坡",
+   "area": 19,
+   "category": "活动",
+   "source": "intervals.icu/logs",
+   "url": "",
+   "why": "台阶冲坡是他的核心训练；午后三十度以上"
+  },
+  {
+   "title": "监视器里传来",
    "area": 33,
    "category": "故事",
-   "source": "原创",
+   "source": "今日",
    "url": "",
-   "why": "两句故事上半"
+   "why": "今日原创"
   },
   {
-   "title": "全是倒着走的",
+   "title": "两个人的呼吸",
    "area": 33,
    "category": "故事",
-   "source": "原创",
+   "source": "今日",
    "url": "",
-   "why": "两句故事下半"
+   "why": "今日原创"
   },
   {
-   "title": "蝉在树上烧水",
+   "title": "海鸥站上灯柱",
    "area": 30,
    "category": "诗",
-   "source": "原创",
+   "source": "今日",
    "url": "",
-   "why": "A 页诗上句"
+   "why": "今日原创"
   },
   {
-   "title": "把正午煮沸了",
-   "area": 30,
-   "category": "诗",
-   "source": "原创",
-   "url": "",
-   "why": "A 页诗下句"
-  },
-  {
-   "title": "熊野古道徒步",
+   "title": "上黄山看云海",
    "area": 28,
    "category": "远",
-   "source": "体验库",
+   "source": "experiences-library",
    "url": "",
-   "why": "远：日本熊野古道，温泉旅馆间徒步"
+   "why": "库"
   },
   {
-   "title": "公路片西拉特",
+   "title": "替路灯守白天",
+   "area": 30,
+   "category": "诗",
+   "source": "今日",
+   "url": "",
+   "why": "今日原创"
+  },
+  {
+   "title": "金棕榈片峡湾",
    "area": 27,
    "category": "电影",
-   "source": "Sortir à Paris",
-   "url": "https://www.sortiraparis.com/en/what-to-do-in-paris/cinema-series/articles/326951-sirat-film-set-for-2025-release",
-   "why": "二〇二五戛纳评审团奖，沙漠公路片"
+   "source": "web",
+   "url": "https://www.thepaper.cn/newsDetail_forward_33234097",
+   "why": "二零二六戛纳金棕榈，蒙吉新作"
   },
   {
-   "title": "会议室落了灰",
+   "title": "院长去冲浪了",
    "area": 34,
    "category": "工作",
-   "source": "Gmail",
+   "source": "Gmail/日历",
    "url": "",
-   "why": "四十八小时内无需他回复的重要邮件，日历无工作事项"
+   "why": "四十八小时内没有要回的重要邮件，日历无工作会"
   },
   {
-   "title": "四二三一压迫",
+   "title": "摆个圣诞树阵",
    "area": 35,
    "category": "足球经理",
-   "source": "战术",
+   "source": "web",
    "url": "",
-   "why": "对称的四二三一高位逼抢"
+   "why": "四三二一圣诞树阵型，对称"
   },
   {
-   "title": "赛博警局新作",
+   "title": "三月妖精新作",
    "area": 5,
    "category": "游戏",
-   "source": "Turn Based Lovers",
-   "url": "https://turnbasedlovers.com/lists/top-10-turn-based-rpgs-expected-for-2027/",
-   "why": "Precinct IX，二〇二七年 PC，赛博朋克警局经营加回合制战斗"
+   "source": "web",
+   "url": "https://rpgamer.com/2026/12/forge-of-the-fae-new-demo-released/",
+   "why": "今日原创"
   },
   {
-   "title": "性子孤僻高傲",
+   "title": "待人宽厚大度",
    "area": 25,
    "category": "成语释义",
    "source": "chengyu.txt",
    "url": "",
-   "why": "不因人热：比喻为人孤僻高傲"
+   "why": "醉吐相茵：比喻宽以待人"
   },
   {
-   "title": "桂桂提着水壶",
+   "title": "葡萄泡在冰水",
    "area": 30,
    "category": "诗",
-   "source": "原创",
+   "source": "今日",
    "url": "",
-   "why": "B 页诗上句"
+   "why": "今日原创"
   },
   {
-   "title": "给影子浇了水",
-   "area": 30,
-   "category": "诗",
-   "source": "原创",
-   "url": "",
-   "why": "B 页诗下句"
-  },
-  {
-   "title": "坐蒸汽小火车",
+   "title": "给娃写一封信",
    "area": 28,
-   "category": "近",
-   "source": "体验库",
+   "category": "家",
+   "source": "experiences-library",
    "url": "",
-   "why": "近：丹德农山蒸汽小火车"
+   "why": "库"
   },
   {
-   "title": "英剧黑帮领地",
+   "title": "一颗颗醒过来",
+   "area": 30,
+   "category": "诗",
+   "source": "今日",
+   "url": "",
+   "why": "今日原创"
+  },
+  {
+   "title": "黑执事绿魔女",
    "area": 27,
-   "category": "剧集",
-   "source": "Plex",
-   "url": "https://watch.plex.tv/zh/show/mobland",
-   "why": "二〇二五英国黑帮剧，盖·里奇参与"
+   "category": "动画",
+   "source": "web",
+   "url": "",
+   "why": "黑执事新篇，二零二五年动画"
   },
   {
-   "title": "日程表一片白",
+   "title": "财务处去度假",
    "area": 34,
    "category": "工作",
-   "source": "日历",
+   "source": "Gmail/日历",
    "url": "",
-   "why": "工作日历今天没有事项"
+   "why": "同上"
   },
   {
-   "title": "平行四四二阵",
+   "title": "四三三伪九号",
    "area": 35,
    "category": "足球经理",
-   "source": "战术",
+   "source": "web",
    "url": "",
-   "why": "对称的平行四四二"
+   "why": "足球经理里有伪九号角色"
   },
   {
-   "title": "类铁血联盟作",
+   "title": "博德模组新区",
    "area": 5,
    "category": "游戏",
-   "source": "Turn Based Lovers",
-   "url": "https://turnbasedlovers.com/lists/top-10-turn-based-rpgs-expected-for-2027/",
-   "why": "Ghost Justice，二〇二七年一季度，铁血联盟风格的战术角色扮演"
+   "source": "web",
+   "url": "https://www.pcgamer.com/games/baldurs-gate/an-ambitious-fanmade-expansion-for-baldurs-gate-3-is-out-after-almost-two-years-in-development/",
+   "why": "今日原创"
   },
   {
-   "title": "披萨我替你吃",
+   "title": "天热杀手加价",
    "area": 31,
    "category": "宠物",
-   "source": "宠物",
+   "source": "宠物档案",
    "url": "",
-   "why": "慵懒西西（C.C.）的一句话"
+   "why": "欧阳锋在沙漠开客栈替人买凶，今天高温"
   }
  ],
- "text": "正午紫外线强挪威人藏扫帚\n伊朗雅尔达夜恢复好加一组\n高温前喝足水早餐蔬果齐了\n雪人发来求救说南半球太热\n北边最长一夜巴西人勤冲凉\n盯娃踮脚三十午前拉帘挡热\n午饭吃清淡些今晚九点熄灯\n沙滩脚印一行全是倒着走的\n蝉在树上烧水熊野古道徒步\n把正午煮沸了公路片西拉特\n会议室落了灰四二三一压迫\n赛博警局新作性子孤僻高傲\n桂桂提着水壶坐蒸汽小火车\n给影子浇了水英剧黑帮领地\n日程表一片白平行四四二阵\n类铁血联盟作披萨我替你吃"
+ "text": "伊朗雅尔达夜冰岛泡池聊天\n盯娃靠墙静蹲日式冷荞麦面\n洗脸冲掉花粉八分饱活得久\n气象员报四十说完就请了假\n北边最长一夜丹麦人爱点烛\n冲凉顺手刮胡绿豆汤解暑热\n全家同桌吃饭早晚凉时刷坡\n监视器里传来两个人的呼吸\n海鸥站上灯柱上黄山看云海\n替路灯守白天金棕榈片峡湾\n院长去冲浪了摆个圣诞树阵\n三月妖精新作待人宽厚大度\n葡萄泡在冰水给娃写一封信\n一颗颗醒过来黑执事绿魔女\n财务处去度假四三三伪九号\n博德模组新区天热杀手加价"
 }
