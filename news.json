@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T04:23:00Z",
+ "updated": "2026-12-20T05:23:00Z",
  "day_type": "Sunday home day",
  "health_status": "ok",
  "items": [
@@ -12,135 +12,199 @@
    "why": "festivals.md eve line for 2026-12-21"
   },
   {
-   "title": "身体回血很快",
+   "title": "今天炸物额满",
    "area": 19,
-   "category": "恢复",
-   "source": "intervals.icu / own logs",
-   "url": "",
-   "why": "Heart-rate variability above his 28-day average and resting HR low despite a short night"
-  },
-  {
-   "title": "晚饭清蒸条鱼",
-   "area": 21,
    "category": "饮食",
    "source": "intervals.icu / own logs",
    "url": "",
-   "why": "Fried lunch today, so a light steamed dinner"
+   "why": "Fried lunch today after pizza yesterday: keep the rest of the day light"
   },
   {
-   "title": "明早断崖冲坡",
+   "title": "卷越南鲜春卷",
+   "area": 29,
+   "category": "菜",
+   "source": "intervals.icu / own logs",
+   "url": "",
+   "why": "DISH for dinner (dishes library)"
+  },
+  {
+   "title": "饭前清汤垫肚",
    "area": 19,
-   "category": "活动",
-   "source": "intervals.icu / own logs",
-   "url": "",
-   "why": "Hill repeats tomorrow morning while it is cool; the afternoon tops thirty"
-  },
-  {
-   "title": "明午热浪宅家",
-   "area": 22,
-   "category": "酷热",
-   "source": "Open-Meteo / BOM",
-   "url": "",
-   "why": "BOM heatwave warning; tomorrow above thirty in the afternoon"
-  },
-  {
-   "title": "冲凉洗掉沙盐",
-   "area": 21,
-   "category": "照顾",
-   "source": "intervals.icu / own logs",
-   "url": "",
-   "why": "After the morning beach walk"
-  },
-  {
-   "title": "冰酸梅汤消暑",
-   "area": 21,
    "category": "饮食",
    "source": "intervals.icu / own logs",
    "url": "",
-   "why": "A cooling drink before the hot day"
+   "why": "Light-dinner habit"
   },
   {
-   "title": "站姿前屈松背",
-   "area": 21,
-   "category": "照顾",
+   "title": "早点冲澡助眠",
+   "area": 19,
+   "category": "睡眠",
    "source": "intervals.icu / own logs",
    "url": "",
-   "why": "Back eases after carrying the toddler; no wrist load"
+   "why": "Short night (about 6 h): warm shower well before bed helps sleep onset"
   },
   {
-   "title": "今天你最辛苦",
+   "title": "侧睡夹枕护腰",
    "area": 19,
    "category": "照顾",
    "source": "intervals.icu / own logs",
    "url": "",
-   "why": "Home day with an early start; acknowledgment"
+   "why": "Back strain from carrying the toddler"
   },
   {
-   "title": "吹会海风放空",
-   "area": 21,
+   "title": "嘴馋就啃黄瓜",
+   "area": 19,
+   "category": "饮食",
+   "source": "intervals.icu / own logs",
+   "url": "",
+   "why": "Evening snack swap"
+  },
+  {
+   "title": "开窗透气助眠",
+   "area": 19,
+   "category": "睡眠",
+   "source": "intervals.icu / own logs",
+   "url": "",
+   "why": "Cool night ahead, sleep aid"
+  },
+  {
+   "title": "七分饱睡更稳",
+   "area": 19,
+   "category": "饮食",
+   "source": "intervals.icu / own logs",
+   "url": "",
+   "why": "Evening meal habit"
+  },
+  {
+   "title": "饭后不躺护胃",
+   "area": 19,
+   "category": "饮食",
+   "source": "intervals.icu / own logs",
+   "url": "",
+   "why": "Digestion habit"
+  },
+  {
+   "title": "先菜后饭稳糖",
+   "area": 19,
+   "category": "饮食",
+   "source": "intervals.icu / own logs",
+   "url": "",
+   "why": "Vegetables-first habit"
+  },
+  {
+   "title": "双吸一呼减压",
+   "area": 19,
    "category": "压力",
    "source": "intervals.icu / own logs",
    "url": "",
-   "why": "A few minutes of sea air to unwind"
+   "why": "Stress-relief breath after a long home day"
   },
   {
-   "title": "饿了抓把坚果",
-   "area": 21,
-   "category": "饮食",
+   "title": "委屈写下就撕",
+   "area": 19,
+   "category": "压力",
    "source": "intervals.icu / own logs",
    "url": "",
-   "why": "Small snack before dinner"
+   "why": "Stress release habit"
   },
   {
-   "title": "蒜蓉炒油麦菜",
-   "area": 21,
-   "category": "饮食",
+   "title": "睡前松开牙关",
+   "area": 19,
+   "category": "睡眠",
    "source": "intervals.icu / own logs",
    "url": "",
-   "why": "Vegetables at dinner after a fried lunch"
+   "why": "Relaxation before sleep"
   },
   {
-   "title": "冷水冲脚降温",
-   "area": 21,
+   "title": "明天事明天想",
+   "area": 19,
+   "category": "压力",
+   "source": "intervals.icu / own logs",
+   "url": "",
+   "why": "Wind-down"
+  },
+  {
+   "title": "伸懒腰叫醒背",
+   "area": 19,
    "category": "照顾",
    "source": "intervals.icu / own logs",
    "url": "",
-   "why": "Cooling before the heatwave"
+   "why": "Back stretch"
   },
   {
-   "title": "按揉足底解乏",
-   "area": 21,
-   "category": "照顾",
-   "source": "intervals.icu / own logs",
-   "url": "",
-   "why": "Foot massage after a long day on his feet"
-  },
-  {
-   "title": "娃剩的不接盘",
-   "area": 21,
-   "category": "饮食",
-   "source": "intervals.icu / own logs",
-   "url": "",
-   "why": "No finishing the toddler leftovers"
-  },
-  {
-   "title": "细嚼慢咽护胃",
-   "area": 21,
-   "category": "饮食",
-   "source": "intervals.icu / own logs",
-   "url": "",
-   "why": "Slow eating at dinner"
-  },
-  {
-   "title": "甜筒化在指缝",
+   "title": "斜阳爬上石阶",
    "area": 30,
-   "category": "",
+   "category": "诗",
+   "source": "own",
+   "url": "",
+   "why": "Original POEM line from today"
+  },
+  {
+   "title": "波尔图看河景",
+   "area": 28,
+   "category": "远",
+   "source": "library",
+   "url": "",
+   "why": "experiences library"
+  },
+  {
+   "title": "藤椅轻轻一响",
+   "area": 30,
+   "category": "诗",
+   "source": "own",
+   "url": "",
+   "why": "Original POEM line from today"
+  },
+  {
+   "title": "超长篇螺线管",
+   "area": 27,
+   "category": "小说",
+   "source": "web search",
+   "url": "",
+   "why": "RECOMMEND, title verified by search"
+  },
+  {
+   "title": "萝卜先被娃啃",
+   "area": 30,
+   "category": "诗",
+   "source": "own",
+   "url": "",
+   "why": "Original POEM line from today"
+  },
+  {
+   "title": "大海从不收费",
+   "area": 20,
+   "category": "今日",
    "source": "own",
    "url": "",
    "why": "今日"
   },
   {
-   "title": "在家学工夫茶",
+   "title": "剩下半截最甜",
+   "area": 30,
+   "category": "诗",
+   "source": "own",
+   "url": "",
+   "why": "Original POEM line from today"
+  },
+  {
+   "title": "所得超过所求",
+   "area": 25,
+   "category": "成语释义",
+   "source": "chengyu.txt",
+   "url": "",
+   "why": "chengyu.txt gloss"
+  },
+  {
+   "title": "初夏晚风转凉",
+   "area": 30,
+   "category": "诗",
+   "source": "own",
+   "url": "",
+   "why": "Original POEM line from today"
+  },
+  {
+   "title": "午后点支线香",
    "area": 28,
    "category": "家",
    "source": "library",
@@ -148,117 +212,53 @@
    "why": "experiences library"
   },
   {
-   "title": "冲浪板倚着墙",
+   "title": "毛豆弹出豆荚",
    "area": 30,
-   "category": "",
+   "category": "诗",
    "source": "own",
    "url": "",
-   "why": "今日"
+   "why": "Original POEM line from today"
   },
   {
-   "title": "拍桂长长影子",
-   "area": 26,
-   "category": "摄影",
-   "source": "library",
-   "url": "",
-   "why": "late-afternoon long shadows"
-  },
-  {
-   "title": "树影挪过地毯",
-   "area": 30,
-   "category": "",
-   "source": "own",
-   "url": "",
-   "why": "今日"
-  },
-  {
-   "title": "新片野马九号",
+   "title": "粤语片破地狱",
    "area": 27,
    "category": "电影",
    "source": "web search",
    "url": "",
-   "why": "Venice 2026 competition film; John Malkovich won best actor (Xinhua, 2026-09-14)"
+   "why": "RECOMMEND, title verified by search"
   },
   {
-   "title": "拿出真心待人",
-   "area": 25,
-   "category": "成语释义",
+   "title": "娃学我的样子",
+   "area": 30,
+   "category": "诗",
    "source": "own",
    "url": "",
-   "why": "推诚接物 gloss"
+   "why": "Original POEM line from today"
   },
   {
-   "title": "娃替你戒了甜",
+   "title": "想要时最好吃",
    "area": 20,
-   "category": "",
-   "source": "今日",
-   "url": "",
-   "why": "今日"
-  },
-  {
-   "title": "远处有人收伞",
-   "area": 30,
-   "category": "",
+   "category": "今日",
    "source": "own",
    "url": "",
    "why": "今日"
   },
   {
-   "title": "上一次陶艺课",
-   "area": 28,
-   "category": "近",
-   "source": "library",
-   "url": "",
-   "why": "experiences library"
-  },
-  {
-   "title": "海风舔着手臂",
+   "title": "腮帮鼓成小球",
    "area": 30,
-   "category": "",
+   "category": "诗",
    "source": "own",
    "url": "",
-   "why": "今日"
+   "why": "Original POEM line from today"
   },
   {
-   "title": "重开足球经理",
-   "area": 26,
-   "category": "旧爱好",
-   "source": "library",
-   "url": "",
-   "why": "old hobby"
-  },
-  {
-   "title": "纱门被风推开",
-   "area": 30,
-   "category": "",
-   "source": "own",
-   "url": "",
-   "why": "今日"
-  },
-  {
-   "title": "剧集异人之下",
-   "area": 27,
-   "category": "剧集",
-   "source": "web search",
-   "url": "",
-   "why": "Live-action series of 一人之下; season 2 aired 2025, Douban 8.4 (beauty321)"
-  },
-  {
-   "title": "铠甲借你抱娃",
+   "title": "炸物统统毁灭",
    "area": 31,
    "category": "宠物",
    "source": "own",
    "url": "",
-   "why": "龙王良马 (天空战记): the strongman offers his armour for carrying the toddler"
-  },
-  {
-   "title": "旧外套里有糖",
-   "area": 20,
-   "category": "",
-   "source": "库",
-   "url": "",
-   "why": "库"
+   "why": "PET line in character"
   }
  ],
- "text": "明晚波斯长夜身体回血很快\n晚饭清蒸条鱼明早断崖冲坡\n明午热浪宅家冲凉洗掉沙盐\n冰酸梅汤消暑站姿前屈松背\n今天你最辛苦吹会海风放空\n饿了抓把坚果蒜蓉炒油麦菜\n冷水冲脚降温按揉足底解乏\n娃剩的不接盘细嚼慢咽护胃\n甜筒化在指缝在家学工夫茶\n冲浪板倚着墙拍桂长长影子\n树影挪过地毯新片野马九号\n拿出真心待人娃替你戒了甜\n远处有人收伞上一次陶艺课\n海风舔着手臂重开足球经理\n纱门被风推开剧集异人之下\n铠甲借你抱娃旧外套里有糖"
+ "text": "明晚波斯长夜今天炸物额满\n卷越南鲜春卷饭前清汤垫肚\n早点冲澡助眠侧睡夹枕护腰\n嘴馋就啃黄瓜开窗透气助眠\n七分饱睡更稳饭后不躺护胃\n先菜后饭稳糖双吸一呼减压\n委屈写下就撕睡前松开牙关\n明天事明天想伸懒腰叫醒背\n斜阳爬上石阶波尔图看河景\n藤椅轻轻一响超长篇螺线管\n萝卜先被娃啃大海从不收费\n剩下半截最甜所得超过所求\n初夏晚风转凉午后点支线香\n毛豆弹出豆荚粤语片破地狱\n娃学我的样子想要时最好吃\n腮帮鼓成小球炸物统统毁灭"
 }

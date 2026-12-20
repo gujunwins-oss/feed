@@ -1,5 +1,333 @@
 [
  {
+  "time": "2026-12-20T05:23:00Z",
+  "day_type": "Sunday home day",
+  "wake_gate": "up (logs show him up since about 05:00)",
+  "health": {
+   "facets": {
+    "sleep_last_h": 5.99,
+    "sleep_28d_h": 7.33,
+    "sleep_7d_h": 8.0,
+    "hrv_last": 33,
+    "hrv_28d": 25.0,
+    "rhr_y": 58,
+    "rhr_28d": 65.3,
+    "steps_y": 7225,
+    "steps_7d": 5602,
+    "ctl": 6.4,
+    "ctl_peak42": 8.6,
+    "min_ge_100_110_120_130_7d": [
+     31.6,
+     23.4,
+     16.5,
+     7.8
+    ],
+    "new_activity": "none since the 10:32 beach walk"
+   },
+   "finding": "Data unchanged. First HEALTH subtopic 饮食 (last two: 恢复, 活动): fried lunch today after pizza yesterday, so light evening; DISH for dinner; walk already logged and home day, so no movement prompts; short night so sleep-onset habits; stress relief after a long home day.",
+   "line1_subtopic": "饮食"
+  },
+  "weather": {
+   "source": "Open-Meteo",
+   "now": 19.7,
+   "tonight_min": 14.9,
+   "tomorrow_max": 31.7,
+   "rain_prob": 0,
+   "gusts_kmh": 38.5,
+   "bom": "Heatwave Warning (VIC) 14:44 unchanged, shown within 3 h",
+   "fire_danger_central": "MODERATE, no total fire ban",
+   "thunderstorm_asthma": "forecast is image-only, not readable",
+   "item": "none due"
+  },
+  "calendar": "no events in the next four days; no 带娃 events",
+  "citations": "no new scholar alert emails",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news this week December 2026",
+    "top_results": [
+     "RPGamer Round-Up Dec 6-13 (2026-12-13)",
+     "New Turn-Based RPGs to Play Dec 12 2026",
+     "Revenge of the Firstborn announcement (2025-02-03)"
+    ],
+    "used": null,
+    "rejected_because": "nothing new within 7 days; Revenge of the Firstborn article is from 2025"
+   },
+   {
+    "area": 5,
+    "query": "Owlcat OR Obsidian OR inXile OR Larian OR Harebrained new RPG announcement December 2026",
+    "top_results": [
+     "Larian Divinity PAX East 2027 gameplay reveal (press release, undated)",
+     "Owlcat 10 years (2026-08)"
+    ],
+    "used": null,
+    "rejected_because": "older than 7 days or undated"
+   },
+   {
+    "area": 5,
+    "query": "site:rpgwatch.com December 2026 (site check: RPGWatch)",
+    "top_results": [
+     "RPGFan RPGs coming Dec 13-19 2026",
+     "RPGamer round-ups"
+    ],
+    "used": null,
+    "rejected_because": "no qualifying isometric CRPG item this week"
+   },
+   {
+    "area": 2,
+    "query": "RBA Fed rate decision oil price shock war escalation market crash December 20 2026",
+    "top_results": [
+     "RBA holds at 4.85% (8 Dec 2026)",
+     "AMP weekly 11 Dec 2026"
+    ],
+    "used": null,
+    "rejected_because": "no rate change, war escalation, oil shock or crash this week"
+   },
+   {
+    "area": 27,
+    "query": "2026 柏林电影节 遭遇单元 获奖 影片 中文片名",
+    "top_results": [
+     "Yellow Letters Golden Bear 2026 (already shown as 告知信)"
+    ],
+    "used": null,
+    "rejected_because": "page fetch failed; Golden Bear already shown"
+   },
+   {
+    "area": 27,
+    "query": "2026 豆瓣 高分 小众 文学 新书 译本 推荐 年度 (+ fetch jiemian 2026 new books)",
+    "top_results": [
+     "螺线管 (Cărtărescu, new Chinese translation 2026)",
+     "纪念日 (青山七惠)",
+     "另一个国度 (杨潇)"
+    ],
+    "used": "螺线管",
+    "rejected_because": null
+   },
+   {
+    "area": 27,
+    "query": "柏林电影节 2026 金熊奖 Yellow Letters 中文片名",
+    "top_results": [
+     "Golden Bear Yellow Letters"
+    ],
+    "used": null,
+    "rejected_because": "already shown; second pick 破·地狱 (2024 Hong Kong Cantonese film) chosen instead"
+   }
+  ],
+  "thoughts": {
+   "fresh_written": [
+    "大海从不收费",
+    "想要时最好吃"
+   ],
+   "library_used": [],
+   "live_source_tried": "none this run"
+  },
+  "corner": {
+   "idiom": "乞浆得酒",
+   "explanation": "所得超过所求",
+   "pet": "残虐巴尔",
+   "pet_line": "炸物统统毁灭"
+  },
+  "scores": [
+   {
+    "item": "明晚波斯长夜",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "今天炸物额满",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "卷越南鲜春卷",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "饭前清汤垫肚",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "早点冲澡助眠",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "侧睡夹枕护腰",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "嘴馋就啃黄瓜",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "开窗透气助眠",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "七分饱睡更稳",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "饭后不躺护胃",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "先菜后饭稳糖",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "双吸一呼减压",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "委屈写下就撕",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "睡前松开牙关",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "明天事明天想",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "伸懒腰叫醒背",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "斜阳爬上石阶",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "波尔图看河景",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "藤椅轻轻一响",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "超长篇螺线管",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "萝卜先被娃啃",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "大海从不收费",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "剩下半截最甜",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "所得超过所求",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "初夏晚风转凉",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "午后点支线香",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "毛豆弹出豆荚",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "粤语片破地狱",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "娃学我的样子",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "想要时最好吃",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "腮帮鼓成小球",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "炸物统统毁灭",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "一人散步解压",
+    "score": 3,
+    "replaced": true
+   },
+   {
+    "item": "闭眼十息回神",
+    "score": 3,
+    "replaced": true
+   }
+  ],
+  "checks": {
+   "len_and_cjk": true,
+   "t2s_unchanged": true,
+   "unique_items": true,
+   "no_fillers_pointers": true,
+   "no_24h_repeat": true,
+   "poems_new": true,
+   "explore_10d": true,
+   "recommend_30d": true,
+   "dish_30d": true,
+   "idiom_ok": true,
+   "pet_new_this_round": true,
+   "pet_line_new": true,
+   "fixed_layout": true,
+   "privacy_items": true,
+   "read_all_files": true,
+   "health_computed": true,
+   "searches_logged": true,
+   "simplified": true,
+   "festival_eve_line": true,
+   "recommend_tags_kinds": true,
+   "half_new_picks": true,
+   "no_try": true,
+   "item1_subtopic_diff": true,
+   "dish_on_page_A_1623": true,
+   "no_private": true
+  }
+ },
+ {
   "time": "2026-12-20T04:23:00Z",
   "day_type": "Sunday home day",
   "wake_gate": "up (logs show him up since about 05:00)",
@@ -12463,182 +12791,6 @@
    "health_recomputed": true,
    "lines_new_concrete_clear": true,
    "corner_fits_now": true
-  }
- },
- {
-  "time": "2026-12-17T01:26:55Z",
-  "day_type": "daycare",
-  "health": {
-   "facets": {
-    "hrv_last4": [
-     23,
-     25,
-     27,
-     28
-    ],
-    "hrv_28d_mean": 25.6,
-    "sleeping_hr_latest": 59,
-    "sleeping_hr_28d_mean": 62.9,
-    "sleep_7night_mean_h": 8.1,
-    "deep_7d_min": 32,
-    "deep_28d_min": 42,
-    "steps_7d_mean": 5834,
-    "steps_28d_mean": 7922,
-    "ctl": 6.57,
-    "ctl_42d_peak": 8.6,
-    "today_min_at_or_above_120": 9.2,
-    "workout_logged_today": true
-   },
-   "finding": "HRV has risen three days running and sleeping HR is at its 28-day low: recovery trending up (new). Today's short sets plus walk gave about nine minutes at or above 120 (new effort finding). Workout logged so no movement prompts; lower weekly steps not raised because the holiday weeks are home-type days.",
-   "line1_subtopic": "恢復"
-  },
-  "searches": [
-   {
-    "area": 2,
-    "query": "Fed RBA interest rate decision December 2026",
-    "top_results": [
-     "RBA holds at 4.85% (8 Dec 2026)",
-     "Westpac: RBA's last hold of the year (Dec 2026)"
-    ],
-    "used": null,
-    "rejected_because": "RBA hold older than 7 days and routine; no new Fed decision found"
-   },
-   {
-    "area": 2,
-    "query": "oil prices war markets news December 17 2026",
-    "top_results": [
-     "Oil: escalation in the Middle East moving further away (11 Dec 2026)",
-     "Oil prices drop to lowest level in months (Dec 2026)"
-    ],
-    "used": null,
-    "rejected_because": "routine price moves, de-escalation already shown"
-   },
-   {
-    "area": 1,
-    "query": "new AI model release this week December 2026 OpenAI Gemini DeepSeek Qwen Claude + fetch thursdai.news/releases/2026-12",
-    "top_results": [
-     "ThursdAI Dec 2026 list: only Black Forest Labs robotics acquisition (10 Dec) in window"
-    ],
-    "used": null,
-    "rejected_because": "no major model release 10-17 Dec in fetched list; acquisitions are business news"
-   },
-   {
-    "area": 1,
-    "query": "Simon Willison Claude tips December 2026",
-    "top_results": [
-     "simonwillison.net tag pages (undated)"
-    ],
-    "used": null,
-    "rejected_because": "no dated new tip surfaced; Claude Code voice already shown"
-   },
-   {
-    "area": 5,
-    "query": "isometric CRPG news December 2026 Pathfinder Pillars Wasteland Underrail release patch + fetch RPGWatch Underrail Final Patch",
-    "top_results": [
-     "Underrail - Final Patch (RPGWatch, 1 Feb 2022)",
-     "Owlcat isometric sale press release"
-    ],
-    "used": null,
-    "rejected_because": "Underrail patch dates from 2022; sale is a promotion"
-   },
-   {
-    "area": 5,
-    "query": "Rock Paper Shotgun RPG news December 2026 (site check)",
-    "top_results": [
-     "RPS Steam news feed (undated)",
-     "RPGamer round-up 6-13 Dec 2026"
-    ],
-    "used": null,
-    "rejected_because": "no qualifying isometric CRPG item"
-   },
-   {
-    "area": 11,
-    "query": "study December 2026 exercise muscle ageing trial JAMA BMJ Lancet findings + fetch lifespan.io",
-    "top_results": [
-     "Regular training erases parts of muscle aging signature (Nature Aging, 21 Jul 2026, n=47)",
-     "Resistance training preserves lean mass on weight-loss drug (Healio 4 Dec 2026)"
-    ],
-    "used": null,
-    "rejected_because": "Nature Aging piece is from July and small; Healio item older than 7 days and drug-related"
-   }
-  ],
-  "thoughts": {
-   "fresh_written": [
-    "桂桂把深蹲的爸爸當花來澆",
-    "後院樹蔭才是最近的健身房",
-    "孩子記不住的快樂照樣算數"
-   ],
-   "library_used": [
-    "冰箱打開三次裡面也不會變",
-    "一排隊旁邊就開了新的窗口"
-   ],
-   "live_source_tried": "Lemmy showerthoughts TopDay: 3 posts; top one (sidewalks have no speed limit) too thin to retell"
-  },
-  "corner": {
-   "level": 2,
-   "reason": "No event or rain within 75 min; sunny, windy, lunchtime at home with the kids after a short session"
-  },
-  "scores": [
-   {
-    "line": "心率變異三連升身體在回血",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "line": "又曬又起風下午水杯別離手",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "line": "短短三組心跳也上了一百二",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "line": "桂桂把深蹲的爸爸當花來澆",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "line": "後院樹蔭才是最近的健身房",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "line": "孩子記不住的快樂照樣算數",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "line": "冰箱打開三次裡面也不會變",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "line": "一排隊旁邊就開了新的窗口",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "line": "臉吹了一天風睡前擦點乳液",
-    "score": 3,
-    "replaced": true
-   }
-  ],
-  "checks": {
-   "grid_4x12_cjk": true,
-   "corner_1to6x4": true,
-   "has_area20": true,
-   "no_24h_repeat": true,
-   "no_news_repeat_7d": true,
-   "line1_subtopic_differs": true,
-   "opencc_clean": true,
-   "required_searches": true,
-   "read_all_health_files": true,
-   "computed_health_fresh": true,
-   "every_line_new_concrete_clear": true,
-   "corner_fits_now": true,
-   "no_private_in_public": true
   }
  }
 ]
