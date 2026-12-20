@@ -1,5 +1,178 @@
 [
  {
+  "time": "2026-12-20T00:23:00Z",
+  "day_type": "Sunday home day",
+  "wake_gate": "up (logs show him up since about 05:00)",
+  "health": {
+   "facets": {
+    "sleep_last_h": 5.99,
+    "sleep_7d_h": 7.82,
+    "sleep_28d_h": 7.27,
+    "hrv_last": 33,
+    "hrv_28d": 23.9,
+    "hrv_7d": 27.0,
+    "rhr_y": 58,
+    "rhr_28d": 65.3,
+    "sleeping_hr_last": 62,
+    "si_last": 7.5,
+    "si_28d": 7.87,
+    "steps_y": 7225,
+    "steps_7d": 5602,
+    "steps_28d": 7422,
+    "ctl": 6.4,
+    "ctl_peak42": 8.6,
+    "min_ge_100_110_120_130_7d": [
+     31.6,
+     23.4,
+     16.5,
+     7.8
+    ],
+    "new_activity": "Walk 37 min today, avg HR 92 (slow pace with the toddler)"
+   },
+   "finding": "New: beach walk logged today, so no more movement prompts. Item 1 subtopic 活动 (last two: 饮食, 睡眠): soft-sand walking costs more effort. Recovery unchanged (shown earlier). Body: rehydrate (electrolyte drink shared), lunch with fish or prawns, calf stretch, sea swim early or late for lower UV, slow breathing; page B: early night after a 6 h night, afternoon fruit and caffeine-free drink, moisturiser, back care.",
+   "line1_subtopic": "活动"
+  },
+  "weather": {
+   "source": "Open-Meteo",
+   "max_today": 19.9,
+   "uv_peak": 9.3,
+   "rain_prob": 0,
+   "gusts_kmh": 40,
+   "tomorrow_max": 32.4,
+   "bom": "Heatwave Warning (VIC) unchanged, shown earlier",
+   "fire_danger_central": "moderate, no total fire ban",
+   "item": "none due (UV shown earlier today)"
+  },
+  "calendar": "no events in the next 14 hours",
+  "citations": "no new scholar alert emails",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG announcement December 2026",
+    "top_results": [
+     "Wolcen II 2027 roadmap (2026-12-07)",
+     "Revenge of the Firstborn (undated)",
+     "Calame launches February 2027 (2026-11)",
+     "Tainted Grail: A King Foretold spring 2027"
+    ],
+    "used": null,
+    "rejected_because": "nothing new within 7 days for a game he would like; action RPGs excluded"
+   },
+   {
+    "area": 5,
+    "query": "Owlcat OR Larian OR inXile OR Obsidian CRPG news this week December 2026",
+    "top_results": [
+     "Owlcat ten years interview (GamesRadar, older)",
+     "Larian Divinity reactive world (older)"
+    ],
+    "used": null,
+    "rejected_because": "older than 7 days"
+   },
+   {
+    "area": 5,
+    "query": "site check PC Gamer: site:pcgamer.com CRPG December 2026",
+    "top_results": [
+     "PC Gamer December 2026 archive"
+    ],
+    "used": null,
+    "rejected_because": "no isometric CRPG item new this week"
+   },
+   {
+    "area": 2,
+    "query": "RBA Fed rate decision oil price market news December 2026",
+    "top_results": [
+     "RBA holds at 4.85% (8 Dec 2026)"
+    ],
+    "used": null,
+    "rejected_because": "no rate change, war escalation, oil shock or crash this week"
+   },
+   {
+    "area": 27,
+    "query": "2025 Berlinale Encounters OR Venice Orizzonti winner film 中文片名",
+    "top_results": [
+     "Biennale 2025 official awards",
+     "BFI: 6 discoveries Venice 2025"
+    ],
+    "used": null,
+    "rejected_because": "no clear mainland title confirmed; candidates already shown within 30 days"
+   },
+   {
+    "area": 27,
+    "query": "2025 新出版 散文集 OR 游记 豆瓣 年度 冷门 好书",
+    "top_results": [
+     "豆瓣 新书过眼录 2025(续)",
+     "理想国2025年书单"
+    ],
+    "used": null,
+    "rejected_because": "no verified new title fitting 6 characters"
+   },
+   {
+    "area": 27,
+    "query": "王牌酒保 神之杯 2024 动画 豆瓣",
+    "top_results": [
+     "BARTENDER Glass of God (2024 anime)",
+     "anibase 王牌酒保"
+    ],
+    "used": "王牌酒保 神之杯",
+    "rejected_because": null
+   },
+   {
+    "area": 27,
+    "query": "德彪西 水中倒影 意象集 钢琴",
+    "top_results": [
+     "Images (Debussy), Reflets dans l'eau"
+    ],
+    "used": "水中倒影",
+    "rejected_because": null
+   }
+  ],
+  "thoughts": {
+   "fresh": [
+    "一大一小脚印",
+    "水下没有消息"
+   ],
+   "library": [],
+   "live_source_tried": "none this run (fresh from today's beach walk and his sea memories)"
+  },
+  "corner": {
+   "idiom": "日饮亡何",
+   "explanation": "天天只顾喝酒",
+   "pet": "薇尔莉特",
+   "pet_line": "说不出我代写"
+  },
+  "scores": [
+   {
+    "item": "(32 items scored 4-5; replaced 您的辛苦我代笔 (7 chars) and 抱累了就换肩 (near 累了就喊换班))",
+    "score": 4,
+    "replaced": false
+   }
+  ],
+  "checks": {
+   "grid_format": true,
+   "t2s_unchanged": true,
+   "per_page_mix_7_4_1_1_1_1_1": true,
+   "bottom_right": true,
+   "no_banned_fillers_or_pointing": true,
+   "no_24h_repeat": true,
+   "no_dup_within_run": true,
+   "poems_30d": true,
+   "recommend_30d": true,
+   "explore_10d": true,
+   "pet_line_new": true,
+   "pet_new_in_round": true,
+   "pet_not_prev_work": true,
+   "idiom_new_30d": true,
+   "idiom_in_library": true,
+   "corner_order": true,
+   "privacy_scan": true,
+   "item1_subtopic_rotates": true,
+   "searches_logged": true,
+   "read_all_files": true,
+   "no_festival_due": true,
+   "dish_not_due_1123": true
+  }
+ },
+ {
   "time": "2026-12-19T23:23:00Z",
   "day_type": "Sunday home day",
   "wake_gate": "up (logs show him up since about 05:00; morning items shown at 7:23)",
