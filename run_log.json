@@ -1,5 +1,352 @@
 [
  {
+  "time": "2026-12-20T21:23:00Z",
+  "day_type": "Monday, holiday at family (toddler home, no daycare)",
+  "wake_gate": "up: life-log 07:03 and today's sleep synced -> first run after up, morning items shown",
+  "health": {
+   "facets": {
+    "sleep_last_night_h": 6.43,
+    "sleep_prev_h": 5.99,
+    "sleep_28d_h": 7.27,
+    "rem_last_min": 31,
+    "hrv_last": 31,
+    "hrv_28d": 23.9,
+    "hrv_sd": 3.7,
+    "rhr_7d": 61.9,
+    "rhr_28d": 65.3,
+    "steps_7d": 5702,
+    "steps_28d": 7417,
+    "ctl": 6.25,
+    "ctl_28d": 7.5,
+    "active_days_7d": 4,
+    "min_ge_100_110_120_130_7d": [
+     31.6,
+     23.4,
+     16.5,
+     7.8
+    ],
+    "strain": "below 0 (HRV high, RHR low)"
+   },
+   "finding": "two short nights but recovery strong; four active days this week; waist down vs last week",
+   "line1_subtopic": "睡眠"
+  },
+  "weather": {
+   "open_meteo": "daily limit exceeded; AccuWeather used",
+   "bom": "Severe Heatwave Warning incl. Central district, valid to Wed 23 Dec",
+   "today": "max ~35, UV 11, no rain",
+   "tomorrow": "max ~41",
+   "cfa_central": "MODERATE today, HIGH tomorrow, no TFB",
+   "item": "高温三十五度 / 明天四十一度"
+  },
+  "calendar": {
+   "personal": "nothing today; kids outing Tue 09:00 (preview was Sunday; shown on the day)",
+   "work": "no events"
+  },
+  "work": {
+   "gmail_48h": "one cc'd thread to a colleague (not a question to him), statements and notifications; nothing important",
+   "citations": "no new scholar alerts"
+  },
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news December 2026",
+    "top_results": [
+     "December 2026's Biggest Turn-Based RPG Releases (Dec 2)",
+     "New Turn-Based RPGs to Play – Dec 12, 2026",
+     "Owlcat Isometric Sale 2026"
+    ],
+    "used": null,
+    "rejected_because": "Rogue Trader DLC, Wartales and Round Table DLC already shown"
+   },
+   {
+    "area": 5,
+    "query": "upcoming CRPG 2027 release date turn-based party RPG announced December 2026",
+    "top_results": [
+     "Top 10 Upcoming Isometric Turn-Based RPGs 2027 (Nov 5 2026)",
+     "Calame Feb 2027",
+     "Beaten Path 2027"
+    ],
+    "used": "UnderRail 2: Infusion",
+    "rejected_because": "most others shown already"
+   },
+   {
+    "area": 5,
+    "query": "3DM 游民星空 CRPG 新作 2026年12月 (site check: 3DM/游民星空)",
+    "top_results": [
+     "gamersky topic pages",
+     "dtf.ru December 2026 releases"
+    ],
+    "used": null,
+    "rejected_because": "nothing CRPG-specific"
+   },
+   {
+    "area": 5,
+    "query": "best CRPGs of 2026 indie isometric RPG of the year",
+    "top_results": [
+     "But Why Tho best RPGs of 2026 (Dec 17)",
+     "Kotaku best RPGs 2026",
+     "TBL 5 you missed 2026"
+    ],
+    "used": "Trails in the Sky 2nd Chapter remake",
+    "rejected_because": "Esoteric Ebb already shown"
+   },
+   {
+    "area": 5,
+    "query": "Underrail 2 Infusion early access date 2026 Stygian",
+    "top_results": [
+     "TBL game page: TBA",
+     "RPG Codex dev log #15"
+    ],
+    "used": "status TBA",
+    "rejected_because": null
+   },
+   {
+    "area": 2,
+    "query": "RBA Fed oil price stock market news December 21 2026",
+    "top_results": [
+     "RBA holds 4.85% (8 Dec 2026)"
+    ],
+    "used": null,
+    "rejected_because": "no shock this week"
+   },
+   {
+    "area": 27,
+    "query": "2025 鹿特丹 OR 柏林 遭遇单元 获奖 电影 中文片名 豆瓣",
+    "top_results": [
+     "huxiu 2026 Berlinale review (Mar 1 2026)"
+    ],
+    "used": "尼娜与萝扎",
+    "rejected_because": "告知信 shown"
+   },
+   {
+    "area": 27,
+    "query": "2025 布克奖 大卫·萨洛伊 Flesh 中文版 书名",
+    "top_results": [
+     "界面新闻: 大卫·绍洛伊凭《肉身》获2025布克奖"
+    ],
+    "used": "肉身",
+    "rejected_because": null
+   },
+   {
+    "area": 35,
+    "query": "Football Manager 26 update patch December 2026",
+    "top_results": [
+     "FM Scout 26.1.0 (Dec 4 2025)",
+     "26.1.1 (Dec 10 2025)"
+    ],
+    "used": null,
+    "rejected_because": "patch news a year old; evergreen tips used instead"
+   },
+   {
+    "area": 32,
+    "query": "Sweden Christmas Eve Donald Duck; Philippines parol",
+    "top_results": [
+     "Atlas Obscura: In Sweden, There Is No Christmas Without Donald Duck",
+     "Inquirer"
+    ],
+    "used": "瑞典看唐老鸭, 菲律宾挂星灯",
+    "rejected_because": null
+   }
+  ],
+  "thoughts": {
+   "note": "shower thought no longer shown (FM slot)"
+  },
+  "corner": {
+   "idiom": "牵羊担酒",
+   "explanation": "带着礼物道贺",
+   "pet": "德克斯特",
+   "pet_line": "哈里说先防晒"
+  },
+  "scores": [
+   {
+    "item": "高温三十五度",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "瑞典看唐老鸭",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "伊朗雅尔达夜",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "今天没有安排",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "觉短午后补觉",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "这周动了四天",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "空调遥控丢了",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "温度自己在降",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "林林闭眼吸奶",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "克里特学做菜",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "把早晨喝慢了",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "银熊尼娜萝扎",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "合作者都失联",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "热身赛攒体能",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "地下铁路续作",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "带着礼物道贺",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "明天四十一度",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "菲律宾挂星灯",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "北边最长一夜",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "腰围比上周小",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "车里全程冷气",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "午后待在屋里",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "温度计到四十",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "自己跳进海里",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "海风翻过沙丘",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "拼一千片拼图",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "给热天扇扇子",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "布克小说肉身",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "评审意见冬眠",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "老将退役执教",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "空轨二章重制",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "哈里说先防晒",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "季前热身攒体能",
+    "score": 2,
+    "replaced": true
+   }
+  ],
+  "checks": {
+   "lines_12_cjk": true,
+   "t2s_unchanged": true,
+   "no_ba_fillers": true,
+   "no_pointing": true,
+   "no_dup_within_run": true,
+   "no_24h_repeat": "true (festival lines repeat by rule)",
+   "poems_new_30d": true,
+   "idiom_new_30d": true,
+   "corner_BBAAAB": true,
+   "pet_line_new_30d": true,
+   "pet_new_in_round_and_diff_source": true,
+   "recommend_not_in_interests_or_30d": true,
+   "explore_not_in_10d": true,
+   "fm_new_60d": true,
+   "festival_lines_exact": true,
+   "fixed_layout": "true (TODAY=heat; festival and calendar overview in HEALTH positions per rule)",
+   "required_searches_logged": true,
+   "privacy_scan": true,
+   "final_checklist": "answered yes; eve line for 冬至 dropped (today has its own row); festival table runs to 2027-12-31, no message needed"
+  }
+ },
+ {
   "time": "2026-12-20T20:23:00Z",
   "day_type": "Monday, holiday at family",
   "wake_gate": "not up (no log entry dated today) -> quiet page: HEALTH positions are couplets",
@@ -13767,183 +14114,6 @@
    "read_all_health_files": true,
    "health_computed_fresh": true,
    "every_item_new_clear": true,
-   "nothing_private": true
-  }
- },
- {
-  "time": "2026-12-17T09:26:45Z",
-  "day_type": "daycare (holiday; movement treated as home-type)",
-  "health": {
-   "facets": {
-    "rem_last_h": 2.47,
-    "rem_28d_mean_h": 1.52,
-    "rem_28d_max_before_h": 2.2,
-    "rem_share_latest": 0.277,
-    "rem_share_28d": 0.209,
-    "hrv_last3": [
-     25,
-     27,
-     28
-    ],
-    "sleeping_hr_latest": 59,
-    "strain_composite": -0.95,
-    "readiness_last5": [
-     80,
-     86,
-     86,
-     88,
-     89
-    ],
-    "steps_7d_mean": 5835,
-    "steps_28d_mean_approx": 8000,
-    "ctl": 6.57,
-    "workout_logged_today": true
-   },
-   "finding": "Bedtime run: line 1 is the wash-and-teeth cue (not health data). New health finding: last night's dreaming sleep was the longest in four weeks; advise repeating last night's routine. Low strain and HRV rise already shown today; no restatement. Workout logged today so no movement prompt. Food: vegetables on four straight days (praise; new angle vs processed-meat line last run)."
-  },
-  "weather": "tonight min about 15 (feels 12), gusts easing below 47 by 21:00, no rain; nothing new; BOM only marine wind warning summary",
-  "calendar": "no events in next 30 h",
-  "citations": "no scholar alert emails in last day",
-  "searches": [
-   {
-    "area": 2,
-    "query": "markets oil stocks news December 17 2026 + fetch thestreet IEA item",
-    "top_results": [
-     "Oil slides even as IEA cuts 2027 glut forecast (TheStreet, 11 Dec 2026)",
-     "Wall Street halts global sell-off (11 Dec 2026)"
-    ],
-    "used": null,
-    "rejected_because": "oil-down development already shown 15 Dec; nothing newer"
-   },
-   {
-    "area": 2,
-    "query": "Iran war OR RBA OR Bank of Japan rate decision December 18 2026",
-    "top_results": [
-     "RBA and Iran-war items (Mar-Apr 2026)"
-    ],
-    "used": null,
-    "rejected_because": "older than 7 days"
-   },
-   {
-    "area": 1,
-    "query": "Anthropic Claude new feature December 17 2026",
-    "top_results": [
-     "Claude release notes (undated)",
-     "Claude Explore coverage (9 Dec 2026)"
-    ],
-    "used": null,
-    "rejected_because": "nothing new within 7 days not already shown"
-   },
-   {
-    "area": 1,
-    "query": "新模型 发布 量子位 12月17日 2026 + fetch ifanr 1701326",
-    "top_results": [
-     "ifanr morning brief (15 Dec 2026): DeepSeek V4.1 Flash computer use; OpenAI Skydive voice control of Mac"
-    ],
-    "used": "開放智能開口就能操作電腦",
-    "rejected_because": "DeepSeek item too close to one shown 15 Dec"
-   },
-   {
-    "area": 5,
-    "query": "isometric CRPG announcement December 2026 Owlcat OR Obsidian OR Larian OR inXile",
-    "top_results": [
-     "Owlcat isometric sale (press release)",
-     "Larian Divinity reveal (Game Awards)"
-    ],
-    "used": null,
-    "rejected_because": "sale is a promotion; Divinity stories already shown"
-   },
-   {
-    "area": 5,
-    "query": "site:rpgwatch.com news December 2026 (site check)",
-    "top_results": [
-     "RPGamer round-up 6-13 Dec 2026",
-     "rpgsite news pages"
-    ],
-    "used": null,
-    "rejected_because": "no isometric CRPG item within 7 days not already shown"
-   },
-   {
-    "area": 11,
-    "query": "sleep exercise longevity study published December 2026 JAMA OR BMJ OR Lancet",
-    "top_results": [
-     "Small changes in sleep diet activity and lifespan (Jan 2026)"
-    ],
-    "used": null,
-    "rejected_because": "older than 7 days"
-   }
-  ],
-  "thoughts": {
-   "fresh": [
-    "後院樹蔭是免月費的健身房"
-   ],
-   "library": [
-    "睡不夠的時候看誰都不順眼",
-    "房間稍微涼一點反而更好睡",
-    "呼吸慢下來以後睏意就來了"
-   ],
-   "live_source_tried": "lemmy showerthoughts TopDay: only English wordplay and AI opinion, skipped"
-  },
-  "corner": {
-   "level": 2,
-   "reason": "bedtime wash window after kids asleep; moisturiser not logged; slow breathing to wind down"
-  },
-  "scores": [
-   {
-    "line": "娃一睡著就去洗漱刷牙牙線",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "line": "做夢睡眠一月最長照昨晚睡",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "line": "後院樹蔭是免月費的健身房",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "line": "連著四天都有蔬菜這勢頭好",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "line": "開放智能開口就能操作電腦",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "line": "睡不夠的時候看誰都不順眼",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "line": "房間稍微涼一點反而更好睡",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "line": "呼吸慢下來以後睏意就來了",
-    "score": 4,
-    "replaced": false
-   }
-  ],
-  "checks": {
-   "grid_12chars": true,
-   "corner_4chars": true,
-   "has_thought": true,
-   "no_repeat_24h": true,
-   "news_not_repeated_7d": true,
-   "line1_not_health": true,
-   "opencc_unchanged": true,
-   "required_searches": true,
-   "privacy_scan": true,
-   "read_all_health_files": true,
-   "health_computed_fresh": true,
-   "every_line_new_clear": true,
-   "corner_fits_now": true,
    "nothing_private": true
   }
  }
