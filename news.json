@@ -1,264 +1,264 @@
 {
- "updated": "2026-12-20T18:23:00Z",
- "day_type": "Monday (holiday at family)",
+ "updated": "2026-12-20T19:23:00Z",
+ "day_type": "Monday (holiday at family; toddler home)",
  "health_status": "ok",
  "items": [
   {
    "title": "伊朗雅尔达夜",
    "area": 22,
    "category": "节日",
-   "source": "",
+   "source": "今日",
    "url": "",
    "why": "节日表"
   },
   {
-   "title": "波兰浴缸养鱼",
+   "title": "墨西哥敲彩罐",
    "area": 32,
    "category": "世界生活",
-   "source": "",
-   "url": "https://en.wikipedia.org/wiki/Christmas_carp",
-   "why": "已查证的各地生活习俗"
+   "source": "History.com",
+   "url": "https://www.history.com/news/latin-american-holiday-traditions",
+   "why": "墨西哥圣诞前的波萨达夜聚会要敲彩罐"
   },
   {
-   "title": "饺子馅今晚剁",
-   "area": 22,
-   "category": "节日预告",
-   "source": "",
-   "url": "",
-   "why": "节日表"
-  },
-  {
-   "title": "窗帘先醒一角",
+   "title": "桉树上有只鸟",
    "area": 30,
    "category": "诗",
-   "source": "",
+   "source": "今日",
    "url": "",
-   "why": "原创现代诗，今日"
+   "why": "今日"
   },
   {
-   "title": "海在远处翻身",
+   "title": "把晨光吹成笛",
    "area": 30,
    "category": "诗",
-   "source": "",
+   "source": "今日",
    "url": "",
-   "why": "原创现代诗，今日"
+   "why": "今日"
   },
   {
-   "title": "把夜轻轻抖落",
+   "title": "草尖顶着露珠",
    "area": 30,
    "category": "诗",
-   "source": "",
+   "source": "今日",
    "url": "",
-   "why": "原创现代诗，今日"
+   "why": "今日"
   },
   {
-   "title": "数羊数到十只",
+   "title": "太阳弯腰来数",
+   "area": 30,
+   "category": "诗",
+   "source": "今日",
+   "url": "",
+   "why": "今日"
+  },
+  {
+   "title": "隔壁猫每天来",
    "area": 33,
    "category": "故事",
-   "source": "",
+   "source": "今日",
    "url": "",
    "why": "原创两句故事"
   },
   {
-   "title": "羊开始数我了",
+   "title": "叼一片叶交租",
    "area": 33,
    "category": "故事",
-   "source": "",
+   "source": "今日",
    "url": "",
    "why": "原创两句故事"
-  },
-  {
-   "title": "蝉还没有开嗓",
-   "area": 30,
-   "category": "诗",
-   "source": "",
-   "url": "",
-   "why": "原创现代诗，今日"
-  },
-  {
-   "title": "第比利斯老城",
-   "area": 28,
-   "category": "远",
-   "source": "",
-   "url": "",
-   "why": "体验库"
-  },
-  {
-   "title": "鸟先叫亮天边",
-   "area": 30,
-   "category": "诗",
-   "source": "",
-   "url": "",
-   "why": "原创现代诗，今日"
-  },
-  {
-   "title": "布克小说轨道",
-   "area": 27,
-   "category": "小说",
-   "source": "",
-   "url": "https://www.chinawriter.com.cn/n1/2025/0305/c405068-40431730.html",
-   "why": "艺术片/小说推荐，已查证"
-  },
-  {
-   "title": "主编在烤火鸡",
-   "area": 34,
-   "category": "工作",
-   "source": "",
-   "url": "",
-   "why": "邮箱无重要来信，日历无工作安排"
-  },
-  {
-   "title": "四二四全攻阵",
-   "area": 35,
-   "category": "足球经理",
-   "source": "",
-   "url": "",
-   "why": "足球经理对称阵型"
-  },
-  {
-   "title": "战国远征新作",
-   "area": 5,
-   "category": "游戏",
-   "source": "",
-   "url": "https://www.rpgsite.net/news/20527-expeditions-samurai-release-date-steam-early-access",
-   "why": "等距角色扮演游戏"
-  },
-  {
-   "title": "写诗才思敏捷",
-   "area": 25,
-   "category": "成语释义",
-   "source": "",
-   "url": "",
-   "why": "成语库释义"
   },
   {
    "title": "北边最长一夜",
    "area": 22,
    "category": "节日",
-   "source": "",
+   "source": "今日",
    "url": "",
    "why": "节日表"
   },
   {
-   "title": "芬兰圣诞桑拿",
+   "title": "日本被炉过冬",
    "area": 32,
    "category": "世界生活",
-   "source": "",
-   "url": "https://finland.fi/christmas/calm-and-harmony-a-relaxing-sauna-continues-to-be-a-finnish-christmas-tradition",
-   "why": "已查证的各地生活习俗"
+   "source": "今日",
+   "url": "",
+   "why": "日本家庭冬天围坐被炉取暖"
   },
   {
-   "title": "冰箱低声哼着",
+   "title": "水壶咕嘟一声",
    "area": 30,
    "category": "诗",
-   "source": "",
+   "source": "今日",
    "url": "",
-   "why": "原创现代诗，今日"
+   "why": "今日"
   },
   {
-   "title": "守着一碗西瓜",
+   "title": "早晨就烧开了",
    "area": 30,
    "category": "诗",
-   "source": "",
+   "source": "今日",
    "url": "",
-   "why": "原创现代诗，今日"
+   "why": "今日"
   },
   {
-   "title": "橘子树挂灯笼",
+   "title": "牛油果树底下",
    "area": 30,
    "category": "诗",
-   "source": "",
+   "source": "今日",
    "url": "",
-   "why": "原创现代诗，今日"
+   "why": "今日"
   },
   {
-   "title": "等风来点亮它",
+   "title": "影子还没睡醒",
    "area": 30,
    "category": "诗",
-   "source": "",
+   "source": "今日",
    "url": "",
-   "why": "原创现代诗，今日"
+   "why": "今日"
   },
   {
-   "title": "楼上没有住户",
+   "title": "全家都睡着了",
    "area": 33,
    "category": "故事",
-   "source": "",
+   "source": "今日",
    "url": "",
    "why": "原创两句故事"
   },
   {
-   "title": "每晚有人拖地",
+   "title": "楼下电视在笑",
    "area": 33,
    "category": "故事",
-   "source": "",
+   "source": "今日",
    "url": "",
    "why": "原创两句故事"
   },
   {
-   "title": "娃把被子踢开",
+   "title": "迷迭香开了花",
    "area": 30,
    "category": "诗",
-   "source": "",
+   "source": "今日",
    "url": "",
-   "why": "原创现代诗，今日"
+   "why": "今日"
   },
   {
-   "title": "学一次水墨画",
+   "title": "罗马清晨走路",
    "area": 28,
-   "category": "家",
-   "source": "",
+   "category": "远",
+   "source": "库",
    "url": "",
-   "why": "体验库"
+   "why": "新体验库"
   },
   {
-   "title": "踢出一片月光",
+   "title": "风路过沾一身",
    "area": 30,
    "category": "诗",
-   "source": "",
+   "source": "今日",
    "url": "",
-   "why": "原创现代诗，今日"
+   "why": "今日"
   },
   {
-   "title": "大马电影地母",
+   "title": "戛纳情感价值",
    "area": 27,
    "category": "电影",
-   "source": "",
-   "url": "https://www.stheadline.com/zh-hans/film-drama/3520303/",
-   "why": "艺术片/小说推荐，已查证"
+   "source": "The Paper",
+   "url": "https://www.thepaper.cn/newsDetail_forward_33234097",
+   "why": "2025戛纳评审团大奖"
   },
   {
-   "title": "博士生在晒背",
+   "title": "打印机也放假",
    "area": 34,
    "category": "工作",
-   "source": "",
+   "source": "今日",
    "url": "",
-   "why": "邮箱无重要来信，日历无工作安排"
+   "why": "近四十八小时没有要回的工作邮件"
   },
   {
-   "title": "对称三四三阵",
+   "title": "菱形四四二阵",
    "area": 35,
-   "category": "足球经理",
-   "source": "",
+   "category": "战术",
+   "source": "今日",
    "url": "",
-   "why": "足球经理对称阵型"
+   "why": "对称阵型"
   },
   {
-   "title": "老派战棋试玩",
+   "title": "开拓者科幻篇",
    "area": 5,
    "category": "游戏",
-   "source": "",
-   "url": "https://turnbasedlovers.com/news/revenge-of-the-firstborn-brings-old-school-isometric-crpg-combat-back-with-a-free-demo/",
-   "why": "等距角色扮演游戏"
+   "source": "Turn Based Lovers",
+   "url": "https://turnbasedlovers.com/lists/top-10-upcoming-isometric-turn-based-rpgs-to-watch-in-2027/",
+   "why": "星际开拓者后光，计划明年第一季度上电脑"
   },
   {
-   "title": "你的觉我不偷",
+   "title": "与鹭鸥做朋友",
+   "area": 25,
+   "category": "成语释义",
+   "source": "今日",
+   "url": "",
+   "why": "鹭朋鸥侣"
+  },
+  {
+   "title": "海水退了一步",
+   "area": 30,
+   "category": "诗",
+   "source": "今日",
+   "url": "",
+   "why": "今日"
+  },
+  {
+   "title": "农庄亲子小住",
+   "area": 28,
+   "category": "近",
+   "source": "库",
+   "url": "",
+   "why": "新体验库"
+  },
+  {
+   "title": "给沙滩留封信",
+   "area": 30,
+   "category": "诗",
+   "source": "今日",
+   "url": "",
+   "why": "今日"
+  },
+  {
+   "title": "芥川奖同情塔",
+   "area": 27,
+   "category": "小说",
+   "source": "CNA",
+   "url": "https://www.cna.com.tw/news/acul/202502130323.aspx",
+   "why": "芥川奖小说东京都同情塔"
+  },
+  {
+   "title": "邮箱风平浪静",
+   "area": 34,
+   "category": "工作",
+   "source": "今日",
+   "url": "",
+   "why": "没有要回的工作邮件"
+  },
+  {
+   "title": "五三二翼卫阵",
+   "area": 35,
+   "category": "战术",
+   "source": "今日",
+   "url": "",
+   "why": "对称阵型"
+  },
+  {
+   "title": "佣兵最后一单",
+   "area": 5,
+   "category": "游戏",
+   "source": "Turn Based Lovers",
+   "url": "https://turnbasedlovers.com/lists/top-10-upcoming-isometric-turn-based-rpgs-to-watch-in-2027/",
+   "why": "等距视角新作，佣兵接最后一单"
+  },
+  {
+   "title": "屋顶替你放哨",
    "area": 31,
    "category": "宠物",
-   "source": "",
+   "source": "今日",
    "url": "",
-   "why": "本小时宠物"
+   "why": "无言宁静"
   }
  ],
- "text": "伊朗雅尔达夜波兰浴缸养鱼\n饺子馅今晚剁窗帘先醒一角\n海在远处翻身把夜轻轻抖落\n数羊数到十只羊开始数我了\n北边最长一夜芬兰圣诞桑拿\n冰箱低声哼着守着一碗西瓜\n橘子树挂灯笼等风来点亮它\n楼上没有住户每晚有人拖地\n蝉还没有开嗓第比利斯老城\n鸟先叫亮天边布克小说轨道\n主编在烤火鸡四二四全攻阵\n战国远征新作写诗才思敏捷\n娃把被子踢开学一次水墨画\n踢出一片月光大马电影地母\n博士生在晒背对称三四三阵\n老派战棋试玩你的觉我不偷"
+ "text": "伊朗雅尔达夜墨西哥敲彩罐\n桉树上有只鸟把晨光吹成笛\n草尖顶着露珠太阳弯腰来数\n隔壁猫每天来叼一片叶交租\n北边最长一夜日本被炉过冬\n水壶咕嘟一声早晨就烧开了\n牛油果树底下影子还没睡醒\n全家都睡着了楼下电视在笑\n迷迭香开了花罗马清晨走路\n风路过沾一身戛纳情感价值\n打印机也放假菱形四四二阵\n开拓者科幻篇与鹭鸥做朋友\n海水退了一步农庄亲子小住\n给沙滩留封信芥川奖同情塔\n邮箱风平浪静五三二翼卫阵\n佣兵最后一单屋顶替你放哨"
 }

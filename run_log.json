@@ -1,5 +1,311 @@
 [
  {
+  "time": "2026-12-20T19:23:00Z",
+  "day_type": "Monday, holiday at family",
+  "wake_gate": "not up (no log entry dated today) -> quiet page: HEALTH positions are couplets",
+  "health": {
+   "facets": {
+    "sleep_last_night": "not yet synced",
+    "sleep_prev_h": 5.99,
+    "sleep_28d_h": 7.33,
+    "hrv_last": 33,
+    "hrv_28d": 25.0,
+    "rhr_last": 58,
+    "rhr_28d": 65.3,
+    "steps_last": 7225,
+    "steps_28d": 7752,
+    "ctl": 6.25,
+    "min_ge_100_110_120_130_7d": [
+     31.6,
+     23.4,
+     16.5,
+     7.8
+    ]
+   },
+   "finding": "recovery good (HRV above own mean, resting HR down); short sleep two nights ago; not shown before he is up",
+   "line1_subtopic": null
+  },
+  "weather": {
+   "open_meteo": "daily limit exceeded, skipped",
+   "bom": "Heatwave Warning (VIC) 20/14:44 unchanged; marine wind warning only",
+   "cfa_central": "MODERATE, no TFB",
+   "item": null
+  },
+  "calendar": {
+   "personal": "kids outing Tue 09:00 (not due today)",
+   "work": "no events"
+  },
+  "work": {
+   "gmail_48h": "notifications and statements only; nothing important",
+   "citations": "no new scholar alerts"
+  },
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news December 2026",
+    "top_results": [
+     "Owlcat Isometric Sale 2026",
+     "December 2026 Biggest Turn-Based RPG Releases",
+     "Top 10 upcoming isometric turn-based RPGs 2027 (Nov 2026)"
+    ],
+    "used": "Starfinder: Afterlight (Q1 2027), Last Solace",
+    "rejected_because": null
+   },
+   {
+    "area": 5,
+    "query": "upcoming party-based CRPG 2027 release date announced",
+    "top_results": [
+     "The Backworld Q2 2027 (Gematsu, 2 Nov 2026)",
+     "Tainted Grail: A King Foretold spring 2027 (Gematsu, 15 Dec 2026)",
+     "Beaten Path 2027"
+    ],
+    "used": null,
+    "rejected_because": "Tainted Grail is first-person action; The Backworld is horror; Beaten Path console tactics"
+   },
+   {
+    "area": 5,
+    "query": "site:pcgamer.com CRPG December 2026 (site check: PC Gamer)",
+    "top_results": [
+     "PC Gamer archive Dec 2026"
+    ],
+    "used": null,
+    "rejected_because": "nothing new"
+   },
+   {
+    "area": 2,
+    "query": "RBA Fed interest rate oil price markets news December 21 2026",
+    "top_results": [
+     "RBA holds 4.85% (8 Dec 2026)"
+    ],
+    "used": null,
+    "rejected_because": "no shock this week"
+   },
+   {
+    "area": 27,
+    "query": "东京都同情塔 九段理江 中文版 芥川奖",
+    "top_results": [
+     "CNA 2025-02-13 Chinese edition",
+     "eslite listing"
+    ],
+    "used": "东京都同情塔",
+    "rejected_because": null
+   },
+   {
+    "area": 27,
+    "query": "情感价值 约阿希姆·提尔 戛纳 评审团大奖",
+    "top_results": [
+     "thepaper.cn",
+     "sortiraparis Cannes 78 winners"
+    ],
+    "used": "情感价值",
+    "rejected_because": null
+   },
+   {
+    "area": 32,
+    "query": "Mexico Las Posadas pinata; Japan kotatsu winter",
+    "top_results": [
+     "history.com Latin American holiday traditions",
+     "uwm.edu Holiday Traditions from Mexico"
+    ],
+    "used": "墨西哥敲彩罐, 日本被炉过冬",
+    "rejected_because": null
+   }
+  ],
+  "thoughts": {
+   "note": "shower thought no longer shown (FM slot)"
+  },
+  "corner": {
+   "idiom": "鹭朋鸥侣",
+   "explanation": "与鹭鸥做朋友",
+   "pet": "无言宁静",
+   "pet_line": "屋顶替你放哨"
+  },
+  "scores": [
+   {
+    "item": "伊朗雅尔达夜",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "墨西哥敲彩罐",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "桉树上有只鸟",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "把晨光吹成笛",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "草尖顶着露珠",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "太阳弯腰来数",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "隔壁猫每天来",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "叼一片叶交租",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "北边最长一夜",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "日本被炉过冬",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "水壶咕嘟一声",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "早晨就烧开了",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "牛油果树底下",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "影子还没睡醒",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "全家都睡着了",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "楼下电视在笑",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "迷迭香开了花",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "罗马清晨走路",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "风路过沾一身",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "戛纳情感价值",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "打印机也放假",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "菱形四四二阵",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "开拓者科幻篇",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "与鹭鸥做朋友",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "海水退了一步",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "农庄亲子小住",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "给沙滩留封信",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "芥川奖同情塔",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "邮箱风平浪静",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "五三二翼卫阵",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "佣兵最后一单",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "屋顶替你放哨",
+    "score": 4,
+    "replaced": false
+   }
+  ],
+  "checks": {
+   "lines_12_cjk": true,
+   "t2s_unchanged": true,
+   "no_ba_fillers": true,
+   "no_pointing": true,
+   "no_24h_repeat": true,
+   "poems_new_30d": true,
+   "no_dup_within_run": true,
+   "corner_BBAAAB": true,
+   "idiom_new_30d": true,
+   "pet_new_in_round_and_diff_source": true,
+   "pet_line_new_30d": true,
+   "fixed_layout": true,
+   "wake_gate_quiet_page": true,
+   "festival_lines_exact": true,
+   "recommend_not_in_interests_or_30d": true,
+   "explore_not_in_10d": true,
+   "fm_new_60d": true,
+   "required_searches_logged": true,
+   "privacy_scan": true,
+   "final_checklist": "answered yes; eve line for 冬至 dropped because today has its own festival row"
+  }
+ },
+ {
   "time": "2026-12-20T18:23:00Z",
   "day_type": "Monday, holiday at family",
   "wake_gate": "not up (no log entry dated today) -> quiet page: HEALTH positions are poems",
@@ -13514,204 +13820,6 @@
    "all_required_searches_logged": true,
    "privacy_scan": true,
    "lines_new_concrete_clear": true,
-   "corner_fits_now": true
-  }
- },
- {
-  "time": "2026-12-17T07:27:35Z",
-  "day_type": "daycare (holiday; movement treated as home-type)",
-  "health": {
-   "facets": {
-    "ctl_last6": [
-     7.27,
-     7.1,
-     6.93,
-     6.77,
-     6.61,
-     6.57
-    ],
-    "ctl_42d_peak": 8.6,
-    "atl_last2": [
-     3.18,
-     3.55
-    ],
-    "hrv_latest": 28,
-    "hrv_28d_mean": 25.6,
-    "sleeping_hr_latest": 59,
-    "readiness_last4": [
-     86,
-     86,
-     88,
-     89
-    ],
-    "sleep_last2_h": [
-     7.54,
-     8.93
-    ],
-    "steps_28d_mean": 8269,
-    "new_activities_since_last_run": 0,
-    "workout_logged_today": true,
-    "sleep_latency_recent_min": "about 40-50"
-   },
-   "finding": "Evening verdict. New: fitness decline (five straight days) nearly halted today after the morning sets (daily drop about a quarter of previous days). Line 1 subtopic 趨勢 differs from last two (飲食, 睡眠). Sleep angle new: recent nights take 40-50 min to fall asleep after lying down, so to be asleep by 21:00 he should lie down around 20:15. Self-care: shower overdue; tied to kids' bath time. No movement prompt (workout logged). Food: no dinner logged yet; hunger already addressed last run.",
-   "line1_subtopic": "趨勢"
-  },
-  "weather": "tonight min about 15 (feels 12), gusts easing from 71 to under 47 by 21:00, no rain; BOM only marine wind warning; CFA feed blocked by challenge page (skipped); thunderstorm asthma not checked this run",
-  "calendar": "no events in next 30 h",
-  "citations": "no scholar alert emails in last day",
-  "searches": [
-   {
-    "area": 2,
-    "query": "RBA Fed oil Iran markets news December 17 2026",
-    "top_results": [
-     "RBA holds at 4.85% (TMGM, 8 Dec 2026)",
-     "Morningstar market minute (undated)",
-     "older Iran-war RBA items"
-    ],
-    "used": null,
-    "rejected_because": "older than 7 days or routine; no new top-tier event"
-   },
-   {
-    "area": 2,
-    "query": "Australia superannuation property investor tax policy announcement December 2026",
-    "top_results": [
-     "Property Council: federal tax changes pass parliament (undated)",
-     "Budget 2026-27 CGT and negative gearing analyses (May 2026)"
-    ],
-    "used": null,
-    "rejected_because": "older than 7 days; no new policy this week"
-   },
-   {
-    "area": 1,
-    "query": "Anthropic Claude new feature announced this week December 2026",
-    "top_results": [
-     "claude.com changelog (undated entries)",
-     "Opus 4.6 coverage (Feb 2026)"
-    ],
-    "used": null,
-    "rejected_because": "nothing dated within 7 days not already shown"
-   },
-   {
-    "area": 1,
-    "query": "new AI model release Gemini OpenAI DeepSeek Qwen December 17 2026 + fetch thursdai.news/releases/2026-12",
-    "top_results": [
-     "Claude Explore (9 Dec 2026)",
-     "Nano Banana 3 (8 Dec 2026)",
-     "Qwen4-35B-A3B (4 Dec 2026)"
-    ],
-    "used": null,
-    "rejected_because": "older than 7 days; page has nothing after 10 Dec"
-   },
-   {
-    "area": 5,
-    "query": "isometric CRPG news December 2026 Pillars Pathfinder Owlcat Underrail patch + fetch turnbasedlovers 12 Dec list, pcgamer December dates",
-    "top_results": [
-     "Rogue Trader Processional of the Damned DLC (8 Dec 2026)",
-     "Owlcat Isometric Sale (store promotion)",
-     "Underrail final patch (undated)"
-    ],
-    "used": null,
-    "rejected_because": "DLC 9 days old (outside 7 days); sale is a promotion; others undated"
-   },
-   {
-    "area": 5,
-    "query": "RPGWatch December 2026 news (site check: RPGWatch)",
-    "top_results": [
-     "RPGamer round-up 6-13 Dec",
-     "RPGFan coming this week 13-19 Dec"
-    ],
-    "used": null,
-    "rejected_because": "no isometric CRPG item within 7 days"
-   },
-   {
-    "area": 11,
-    "query": "large study meta-analysis sleep exercise longevity published December 2026",
-    "top_results": [
-     "Small changes in sleep, diet, activity linked to longer life (Jan 2026)"
-    ],
-    "used": null,
-    "rejected_because": "older than 7 days"
-   },
-   {
-    "area": 11,
-    "query": "randomized trial OR meta-analysis sleep exercise heart study December 2026 BMJ Lancet JAMA (extended) + fetch pubmed 42632303",
-    "top_results": [
-     "Morning vs evening exercise on sleep meta-analysis (PubMed, date unread)",
-     "Frontiers exercise therapies and sleep (2026)"
-    ],
-    "used": null,
-    "rejected_because": "PubMed page unreachable, date unverifiable; others older"
-   }
-  ],
-  "thoughts": {
-   "fresh_written": [
-    "颳了一天的風傍晚累了也歇"
-   ],
-   "library_used": [
-    "手機電量剩一成時特別專心",
-    "剛煮好的米飯香氣飄滿了屋"
-   ],
-   "live_source_tried": "lemmy.world showerthoughts TopDay (2 posts), TopWeek, TopMonth; used dust-pan line (lemmy.ca/post/74835724); youshouldknow TopDay empty"
-  },
-  "corner": {
-   "level": 2,
-   "reason": "dinner time with the kids, wind easing, evening light; tips not used within 3 h"
-  },
-  "scores": [
-   {
-    "line": "體能跌了五天今天基本穩住",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "line": "今夜最低十五度娃穿長袖睡",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "line": "想九點睡著八點一刻就躺下",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "line": "給娃洗澡時自己順手沖一下",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "line": "最後一道灰永遠掃不進簸箕",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "line": "颳了一天的風傍晚累了也歇",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "line": "手機電量剩一成時特別專心",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "line": "剛煮好的米飯香氣飄滿了屋",
-    "score": 4,
-    "replaced": false
-   }
-  ],
-  "checks": {
-   "read_every_health_file": true,
-   "health_computed_fresh": true,
-   "required_searches_logged": true,
-   "shower_thought_present": true,
-   "grid_12_chars_cjk": true,
-   "corner_4_chars": true,
-   "no_repeat_24h": true,
-   "no_news_repeat_7d": true,
-   "line1_subtopic_differs": true,
-   "opencc_traditional": true,
-   "privacy_scan": true,
-   "all_lines_new_clear": true,
    "corner_fits_now": true
   }
  }
