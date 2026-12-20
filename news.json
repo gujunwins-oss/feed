@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-20T21:23:00Z",
- "day_type": "Monday (holiday at family; toddler home)",
+ "updated": "2026-12-20T22:23:00Z",
+ "day_type": "Monday (holiday at family; toddler home, no daycare)",
  "health_status": "ok",
  "items": [
   {
-   "title": "高温三十五度",
+   "title": "正午紫外线强",
    "area": 22,
-   "category": "酷热",
-   "source": "BOM/AccuWeather",
-   "url": "http://reg.bom.gov.au/vic/warnings/heatwave.shtml",
-   "why": "严重热浪预警覆盖本区，今天最高约三十五度、紫外线极端"
+   "category": "紫外线",
+   "source": "AccuWeather",
+   "url": "",
+   "why": "今天正午前后紫外线指数约十一，极端级"
   },
   {
-   "title": "瑞典看唐老鸭",
+   "title": "挪威人藏扫帚",
    "area": 32,
    "category": "世界生活",
-   "source": "Atlas Obscura",
-   "url": "https://atlasobscura.com/articles/sweden-christmas-donald-duck-television",
-   "why": "瑞典人平安夜下午三点全家看唐老鸭圣诞特辑"
+   "source": "Business Insider",
+   "url": "https://businessinsider.in/thelife/culture/15-unusual-christmas-rituals-from-around-the-world/in-norway-families-hide-all-of-the-brooms-on-christmas-eve-to-stop-the-witches-from-playing-mischievous-tricks/slidelist/27863395.cms",
+   "why": "挪威人平安夜把家里扫帚藏起来，传说防女巫偷骑"
   },
   {
    "title": "伊朗雅尔达夜",
@@ -25,127 +25,47 @@
    "category": "节日",
    "source": "节日表",
    "url": "",
-   "why": "今天的节日表行"
+   "why": "今天的节日表行（A 页）"
   },
   {
-   "title": "今天没有安排",
-   "area": 23,
-   "category": "早览",
-   "source": "日历",
-   "url": "",
-   "why": "今天日历没有事件"
-  },
-  {
-   "title": "觉短午后补觉",
+   "title": "恢复好加一组",
    "area": 19,
-   "category": "睡眠",
+   "category": "恢复",
    "source": "intervals.icu",
    "url": "",
-   "why": "两晚各睡约六小时，低于平时七小时多"
+   "why": "心率变异三十一，高于自己四周均值约二十四，静息心率在降：恢复好"
   },
   {
-   "title": "这周动了四天",
+   "title": "高温前喝足水",
    "area": 19,
-   "category": "活动",
-   "source": "intervals.icu",
+   "category": "照顾",
+   "source": "今日",
    "url": "",
-   "why": "过去七天有四天记录了运动"
+   "why": "今天午后约三十五度，热前先补水"
   },
   {
-   "title": "空调遥控丢了",
+   "title": "早餐蔬果齐了",
+   "area": 19,
+   "category": "饮食",
+   "source": "饮食记录",
+   "url": "",
+   "why": "早餐有酸奶、坚果和蔬果，值得表扬"
+  },
+  {
+   "title": "雪人发来求救",
    "area": 33,
    "category": "故事",
-   "source": "今日",
+   "source": "原创",
    "url": "",
-   "why": ""
+   "why": "两句故事上半"
   },
   {
-   "title": "温度自己在降",
+   "title": "说南半球太热",
    "area": 33,
    "category": "故事",
-   "source": "今日",
+   "source": "原创",
    "url": "",
-   "why": ""
-  },
-  {
-   "title": "林林闭眼吸奶",
-   "area": 30,
-   "category": "诗",
-   "source": "今日",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "克里特学做菜",
-   "area": 28,
-   "category": "远",
-   "source": "库",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "把早晨喝慢了",
-   "area": 30,
-   "category": "诗",
-   "source": "今日",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "银熊尼娜萝扎",
-   "area": 27,
-   "category": "电影",
-   "source": "虎嗅",
-   "url": "https://www.huxiu.com/article/4838032.html",
-   "why": "2026柏林主竞赛最佳剧本，保加利亚父女寻根"
-  },
-  {
-   "title": "合作者都失联",
-   "area": 34,
-   "category": "工作",
-   "source": "Gmail",
-   "url": "",
-   "why": "四十八小时内没有需要回复的重要邮件，今天无工作日程"
-  },
-  {
-   "title": "热身赛攒体能",
-   "area": 35,
-   "category": "足球经理",
-   "source": "常识",
-   "url": "",
-   "why": "季前友谊赛提升比赛体能"
-  },
-  {
-   "title": "地下铁路续作",
-   "area": 5,
-   "category": "游戏",
-   "source": "Turn Based Lovers",
-   "url": "https://turnbasedlovers.com/games/underrail-2-infusion/",
-   "why": "UnderRail 2: Infusion 已上Steam页面，发售日待定"
-  },
-  {
-   "title": "带着礼物道贺",
-   "area": 25,
-   "category": "成语释义",
-   "source": "chengyu.txt",
-   "url": "",
-   "why": "牵羊担酒的释义"
-  },
-  {
-   "title": "明天四十一度",
-   "area": 22,
-   "category": "酷热",
-   "source": "AccuWeather",
-   "url": "http://reg.bom.gov.au/vic/warnings/heatwave.shtml",
-   "why": "明天预报四十一度，热浪预警持续"
-  },
-  {
-   "title": "菲律宾挂星灯",
-   "area": 32,
-   "category": "世界生活",
-   "source": "Inquirer",
-   "url": "https://plus.inquirer.net/?p=203566",
-   "why": "菲律宾圣诞季家家挂星形灯笼parol"
+   "why": "两句故事下半"
   },
   {
    "title": "北边最长一夜",
@@ -153,112 +73,192 @@
    "category": "节日",
    "source": "节日表",
    "url": "",
-   "why": "今天的节日表行"
+   "why": "今天的节日表行（B 页）"
   },
   {
-   "title": "腰围比上周小",
-   "area": 21,
+   "title": "巴西人勤冲凉",
+   "area": 32,
+   "category": "世界生活",
+   "source": "The World",
+   "url": "https://theworld.org/stories/2015-03-13/drought-forces-brazilians-curb-their-addiction-multiple-daily-showers",
+   "why": "巴西人平均每周冲澡约十二次，几乎一天两次"
+  },
+  {
+   "title": "盯娃踮脚三十",
+   "area": 19,
+   "category": "活动",
+   "source": "今日",
+   "url": "",
+   "why": "带娃日也能顺手动一动"
+  },
+  {
+   "title": "午前拉帘挡热",
+   "area": 19,
    "category": "照顾",
-   "source": "waist-log",
-   "url": "",
-   "why": "本周一腰围记录比上周少"
-  },
-  {
-   "title": "车里全程冷气",
-   "area": 22,
-   "category": "酷热",
-   "source": "AccuWeather",
-   "url": "",
-   "why": "午后车里午睡时段气温三十度以上"
-  },
-  {
-   "title": "午后待在屋里",
-   "area": 22,
-   "category": "酷热",
-   "source": "AccuWeather",
-   "url": "",
-   "why": "两点到四点约三十五度"
-  },
-  {
-   "title": "温度计到四十",
-   "area": 33,
-   "category": "故事",
    "source": "今日",
    "url": "",
-   "why": ""
+   "why": "午后高温，提前拉窗帘留住凉"
   },
   {
-   "title": "自己跳进海里",
+   "title": "午饭吃清淡些",
+   "area": 19,
+   "category": "饮食",
+   "source": "饮食记录",
+   "url": "",
+   "why": "前两天披萨和炸鸡拉面偏油，今天清淡"
+  },
+  {
+   "title": "今晚九点熄灯",
+   "area": 19,
+   "category": "睡眠",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "连续两晚睡不到六个半小时"
+  },
+  {
+   "title": "沙滩脚印一行",
    "area": 33,
    "category": "故事",
-   "source": "今日",
+   "source": "原创",
    "url": "",
-   "why": ""
+   "why": "两句故事上半"
   },
   {
-   "title": "海风翻过沙丘",
+   "title": "全是倒着走的",
+   "area": 33,
+   "category": "故事",
+   "source": "原创",
+   "url": "",
+   "why": "两句故事下半"
+  },
+  {
+   "title": "蝉在树上烧水",
    "area": 30,
    "category": "诗",
-   "source": "今日",
+   "source": "原创",
    "url": "",
-   "why": ""
+   "why": "A 页诗上句"
   },
   {
-   "title": "拼一千片拼图",
+   "title": "把正午煮沸了",
+   "area": 30,
+   "category": "诗",
+   "source": "原创",
+   "url": "",
+   "why": "A 页诗下句"
+  },
+  {
+   "title": "熊野古道徒步",
    "area": 28,
-   "category": "家",
-   "source": "库",
+   "category": "远",
+   "source": "体验库",
    "url": "",
-   "why": ""
+   "why": "远：日本熊野古道，温泉旅馆间徒步"
   },
   {
-   "title": "给热天扇扇子",
-   "area": 30,
-   "category": "诗",
-   "source": "今日",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "布克小说肉身",
+   "title": "公路片西拉特",
    "area": 27,
-   "category": "小说",
-   "source": "界面新闻",
-   "url": "https://m.jiemian.com/article/13619888.html",
-   "why": "大卫·绍洛伊《肉身》获2025布克奖"
+   "category": "电影",
+   "source": "Sortir à Paris",
+   "url": "https://www.sortiraparis.com/en/what-to-do-in-paris/cinema-series/articles/326951-sirat-film-set-for-2025-release",
+   "why": "二〇二五戛纳评审团奖，沙漠公路片"
   },
   {
-   "title": "评审意见冬眠",
+   "title": "会议室落了灰",
    "area": 34,
    "category": "工作",
    "source": "Gmail",
    "url": "",
-   "why": "没有重要邮件"
+   "why": "四十八小时内无需他回复的重要邮件，日历无工作事项"
   },
   {
-   "title": "老将退役执教",
+   "title": "四二三一压迫",
    "area": 35,
    "category": "足球经理",
-   "source": "常识",
+   "source": "战术",
    "url": "",
-   "why": "退役球员可转为教练组成员"
+   "why": "对称的四二三一高位逼抢"
   },
   {
-   "title": "空轨二章重制",
+   "title": "赛博警局新作",
    "area": 5,
    "category": "游戏",
-   "source": "But Why Tho",
-   "url": "https://butwhytho.net/2026/12/year-in-review-the-best-rpgs-of-2026/",
-   "why": "年度RPG榜第二，空之轨迹第二章重制"
+   "source": "Turn Based Lovers",
+   "url": "https://turnbasedlovers.com/lists/top-10-turn-based-rpgs-expected-for-2027/",
+   "why": "Precinct IX，二〇二七年 PC，赛博朋克警局经营加回合制战斗"
   },
   {
-   "title": "哈里说先防晒",
+   "title": "性子孤僻高傲",
+   "area": 25,
+   "category": "成语释义",
+   "source": "chengyu.txt",
+   "url": "",
+   "why": "不因人热：比喻为人孤僻高傲"
+  },
+  {
+   "title": "桂桂提着水壶",
+   "area": 30,
+   "category": "诗",
+   "source": "原创",
+   "url": "",
+   "why": "B 页诗上句"
+  },
+  {
+   "title": "给影子浇了水",
+   "area": 30,
+   "category": "诗",
+   "source": "原创",
+   "url": "",
+   "why": "B 页诗下句"
+  },
+  {
+   "title": "坐蒸汽小火车",
+   "area": 28,
+   "category": "近",
+   "source": "体验库",
+   "url": "",
+   "why": "近：丹德农山蒸汽小火车"
+  },
+  {
+   "title": "英剧黑帮领地",
+   "area": 27,
+   "category": "剧集",
+   "source": "Plex",
+   "url": "https://watch.plex.tv/zh/show/mobland",
+   "why": "二〇二五英国黑帮剧，盖·里奇参与"
+  },
+  {
+   "title": "日程表一片白",
+   "area": 34,
+   "category": "工作",
+   "source": "日历",
+   "url": "",
+   "why": "工作日历今天没有事项"
+  },
+  {
+   "title": "平行四四二阵",
+   "area": 35,
+   "category": "足球经理",
+   "source": "战术",
+   "url": "",
+   "why": "对称的平行四四二"
+  },
+  {
+   "title": "类铁血联盟作",
+   "area": 5,
+   "category": "游戏",
+   "source": "Turn Based Lovers",
+   "url": "https://turnbasedlovers.com/lists/top-10-turn-based-rpgs-expected-for-2027/",
+   "why": "Ghost Justice，二〇二七年一季度，铁血联盟风格的战术角色扮演"
+  },
+  {
+   "title": "披萨我替你吃",
    "area": 31,
    "category": "宠物",
-   "source": "宠物名表",
+   "source": "宠物",
    "url": "",
-   "why": "德克斯特，紫外线极端"
+   "why": "慵懒西西（C.C.）的一句话"
   }
  ],
- "text": "高温三十五度瑞典看唐老鸭\n伊朗雅尔达夜今天没有安排\n觉短午后补觉这周动了四天\n空调遥控丢了温度自己在降\n明天四十一度菲律宾挂星灯\n北边最长一夜腰围比上周小\n车里全程冷气午后待在屋里\n温度计到四十自己跳进海里\n林林闭眼吸奶克里特学做菜\n把早晨喝慢了银熊尼娜萝扎\n合作者都失联热身赛攒体能\n地下铁路续作带着礼物道贺\n海风翻过沙丘拼一千片拼图\n给热天扇扇子布克小说肉身\n评审意见冬眠老将退役执教\n空轨二章重制哈里说先防晒"
+ "text": "正午紫外线强挪威人藏扫帚\n伊朗雅尔达夜恢复好加一组\n高温前喝足水早餐蔬果齐了\n雪人发来求救说南半球太热\n北边最长一夜巴西人勤冲凉\n盯娃踮脚三十午前拉帘挡热\n午饭吃清淡些今晚九点熄灯\n沙滩脚印一行全是倒着走的\n蝉在树上烧水熊野古道徒步\n把正午煮沸了公路片西拉特\n会议室落了灰四二三一压迫\n赛博警局新作性子孤僻高傲\n桂桂提着水壶坐蒸汽小火车\n给影子浇了水英剧黑帮领地\n日程表一片白平行四四二阵\n类铁血联盟作披萨我替你吃"
 }
