@@ -7,6 +7,227 @@
   "health": {
    "facets": {
     "sleep_last_h": 6.43,
+    "sleep_7d_h": 7.65,
+    "sleep_28d_h": 7.27,
+    "hrv_7d": 28.1,
+    "hrv_28d": 23.9,
+    "rhr_7d": 61.7,
+    "rhr_28d": 65.3,
+    "steps_7d": 6179,
+    "steps_28d": 7417,
+    "ctl": 6.25,
+    "workout_today": false
+   },
+   "finding": "18:23 evening: recovery up this week (HRV 7d above month) as item 1 (subtopic 恢复, differs from 睡眠/压力); week sleep adequate despite two short nights; two days of fried food -> light tomorrow; Yin child's pose; heat -> cool rinse before bed, electrolytes; tips 定时上床, 每周吃鱼; no movement nag (home-day rules, heat)",
+   "line1_subtopic": "恢复"
+  },
+  "weather": {
+   "today": "about 35 now, Heatwave Warning current, tonight min about 25 -> 热夜薄被",
+   "tomorrow": "39, gusts 63"
+  },
+  "calendar": {
+   "personal": "kids outing tomorrow 09:00 -> 木马九点 (18:23 preview)",
+   "work": "no events"
+  },
+  "work": {
+   "gmail_48h": "one prospective research-student enquiry awaiting reply; rest receipts, notices, cc threads",
+   "citations": "no new scholar alerts"
+  },
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG new release announcement December 2026",
+    "top_results": [
+     "Swordhaven full launch December",
+     "Revenge of the Firstborn announced",
+     "Calame Feb 2027 (2026-11)",
+     "Tainted Grail: A King Foretold spring 2027"
+    ],
+    "used": null,
+    "rejected_because": "FM items filled the slot; nothing new this week"
+   },
+   {
+    "area": 5,
+    "query": "RPGWatch news December 21 2026 (site check: RPGWatch)",
+    "top_results": [
+     "RPGamer round-up Dec 6-13",
+     "RPGFan RPGs coming Dec 13-19"
+    ],
+    "used": null,
+    "rejected_because": "not isometric CRPG news"
+   },
+   {
+    "area": 2,
+    "query": "RBA oil price markets news 21 December 2026",
+    "top_results": [
+     "RBA held 4.85% (8 Dec)",
+     "AMP: cuts from Aug 2027"
+    ],
+    "used": null,
+    "rejected_because": "no change this week"
+   },
+   {
+    "area": 32,
+    "query": "Football Manager 26 update patch December 2026",
+    "top_results": [
+     "FM26 confirms December match engine update",
+     "FM26 update 26.1.1"
+    ],
+    "used": null,
+    "rejected_because": "release status unclear; used evergreen tricks"
+   },
+   {
+    "area": 27,
+    "query": "白日之下 2024 电影 金马奖 提名 苦尽柑来 豆瓣",
+    "top_results": [
+     "金像奖赢家《白日之下》",
+     "金像奖2024 白日之下"
+    ],
+    "used": "白日之下; 苦尽柑来",
+    "rejected_because": null
+   }
+  ],
+  "thoughts": "area 20 not shown (rules)",
+  "corner": {
+   "circle": [
+    "岁岁平安",
+    "清静无为"
+   ],
+   "idioms": [
+    {
+     "idiom": "求浆得酒",
+     "explanation": "得过所求"
+    },
+    {
+     "idiom": "东山高卧",
+     "explanation": "隐居安闲"
+    }
+   ],
+   "pets": [
+    {
+     "pet": "雷吉列特",
+     "line": "汗毁发型"
+    },
+    {
+     "pet": "马锡道道",
+     "line": "热浪欠揍"
+    }
+   ]
+  },
+  "contact": "肯",
+  "festival": "冬至 tomorrow; eve field ignored per rules; Yalda already shown today",
+  "scores": [
+   {
+    "item": "replaced poems with repeated images (落日赖在, 蝉, 油桃, 葡萄, 彩虹) and FM 三四三 (shown today)",
+    "score": 2,
+    "replaced": true
+   },
+   {
+    "item": "热夜薄被老肯将睡留句晚安",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "身体回血明天清淡知足常饿",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "婴儿三分定时上床刚坐猫来",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "保加利亚酸奶早餐荷兰骑车",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "木马九点跟肯约聊定个周末",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "一周睡足补电解质吃亏是亏",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "睡前冲凉每周吃鱼最热停电",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "瓷都午后窑火正旺芬兰喝奶",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "毛巾晾在申硕来信白日之下",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "风里变脆半场训话东京钱汤",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "平衡生活雷吉列特求浆得酒",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "两边都欠汗毁发型得过所求",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "冰淇淋在同事冬眠苦尽柑来",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "手心投降角球无敌南翔小笼",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "纯肉香肠马锡道道东山高卧",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "面粉为主热浪欠揍隐居安闲",
+    "score": 4,
+    "replaced": false
+   }
+  ],
+  "checks": {
+   "lines_12": true,
+   "cjk_only": true,
+   "simplified": true,
+   "cells_4": true,
+   "no_fillers": true,
+   "no_pointing": true,
+   "no_dup_within_run": true,
+   "no_dup_24h": true,
+   "corner_6": true,
+   "layout": true,
+   "searches_logged": true,
+   "privacy": true,
+   "first_health_subtopic_differs": true,
+   "slot_check": true
+  }
+ },
+ {
+  "time": "2026-12-21T07:23:00Z",
+  "day_type": "holiday at family -> home-day rules",
+  "layout": "revision 21 Dec 14:12 + humor 14:31/14:38 + slot discipline 15:58",
+  "wake_gate": "up",
+  "health": {
+   "facets": {
+    "sleep_last_h": 6.43,
     "sleep_prev_h": 5.99,
     "sleep_28d_h": 7.27,
     "hrv_last": 31,
@@ -14682,336 +14903,6 @@
    "mainland_simplified": true,
    "thought_good_aftertaste": true,
    "sequels_kin_considered": true
-  }
- },
- {
-  "time": "2026-12-18T05:23:00Z",
-  "day_type": "holiday, kids home (home-type)",
-  "health": {
-   "facets": {
-    "sleep_last_h": 7.24,
-    "deep_last_min": 22,
-    "deep_28d_mean_min": 42,
-    "hrv_last": 28,
-    "hrv_28d_mean": 25.5,
-    "resting_hr_last": 63,
-    "resting_hr_28d": 65.7,
-    "sleeping_hr_last": 59,
-    "stress_index_last": 5.42,
-    "stress_index_28d": 7.96,
-    "steps_7d_mean": 5947,
-    "steps_28d_mean": 7922,
-    "ctl": 6.42,
-    "ctl_42d_peak": 8.6,
-    "min_ge120_last7d": 24.6,
-    "strength_sessions_last28d": "2 days (17, 18 Dec), none before",
-    "workout_logged_today": true
-   },
-   "finding": "Wellness unchanged since earlier runs; item 1 subtopic 照顾 (last two 活动, 饮食): after a demanding home morning, ten quiet minutes for himself. New conclusions: resting HR two days below its 28-day mean (good), strength work has started after four weeks of walking only (praise, not a prompt), last night deep sleep about half usual so an early night. Food: praise the yogurt-nut-tomato snack, evening salty snacks most recent nights so none tonight; dinner DISH is a chilli-steamed fish after three days of processed meat. No movement prompts (workout logged, home-type day).",
-   "line1_subtopic": "照顾"
-  },
-  "weather": "Open-Meteo: max 17, min 14 tonight, rain 0 percent, gusts 48 easing to 39 by 21:00, UV peaked earlier (shown); BOM fire weather warnings not for this district; CFA Central no total fire ban, moderate; no weather item at 16:23",
-  "calendar": "no events in next 30 h; no item",
-  "citations": "not checked for new alerts beyond earlier runs today; no item",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news December 17 2026",
-    "top_results": [
-     "Wolcen II 2027 roadmap (2026-12-07)",
-     "Owlcat 10 years interview (older)",
-     "Swordhaven roadmap (2025)",
-     "New Turn-Based RPGs to Play (2026-12-12)"
-    ],
-    "used": null,
-    "rejected_because": "action RPG, older than 7 days, or already covered"
-   },
-   {
-    "area": 5,
-    "query": "Underrail OR Encased OR Tides of Numenera OR Wasteland OR Pillars of Eternity mod update December 2026",
-    "top_results": [
-     "Underrail Dev Log #75 custom difficulty (undated)",
-     "Underrail final patch (older)",
-     "GOG update thread"
-    ],
-    "used": null,
-    "rejected_because": "no item dated within 7 days"
-   },
-   {
-    "area": 5,
-    "query": "site check Rock Paper Shotgun: RPG news this week December 2026",
-    "top_results": [
-     "RPGamer round-up 6-13 Dec 2026",
-     "PC Gamer news archive Dec 2026",
-     "RPS Steam feed"
-    ],
-    "used": null,
-    "rejected_because": "no new isometric CRPG story within 7 days"
-   },
-   {
-    "area": 2,
-    "query": "RBA Fed oil price stock market news December 18 2026",
-    "top_results": [
-     "RBA holds at 4.85 (2026-12-08)"
-    ],
-    "used": null,
-    "rejected_because": "no new rate move, war escalation or crash this week"
-   },
-   {
-    "area": 27,
-    "query": "Venice 2026 Orizzonti and Cannes 2026 Un Certain Regard winners",
-    "top_results": [
-     "Everytime wins Un Certain Regard 2026",
-     "Venice 2026 official awards"
-    ],
-    "used": null,
-    "rejected_because": "mainland Chinese titles of 2026 winners not confirmed; used 2024 winners with known mainland titles (春行 Golden Horse 2024 best feature; 风流一代 Cannes 2024 competition; 黎明的一切 Berlin 2024 Forum; 箱男 2024)"
-   },
-   {
-    "area": 27,
-    "query": "2026 豆瓣 年度 诗集 新书 外国文学 推荐",
-    "top_results": [
-     "Douban doulists 2026",
-     "jiemian 2026 new books"
-    ],
-    "used": null,
-    "rejected_because": "lists not specific enough; used 拒绝天堂 and 晨与夜 (translated, older deep cuts)"
-   },
-   {
-    "area": 27,
-    "query": "2026 annecy cristal feature film winner animated",
-    "top_results": [
-     "The Violinist wins Annecy Cristal 2026",
-     "Iron Boy three awards"
-    ],
-    "used": null,
-    "rejected_because": "no confirmed mainland Chinese title yet"
-   }
-  ],
-  "thoughts": {
-   "fresh_written": [
-    "傍晚的风变软 (today: wind easing toward evening)"
-   ],
-   "library_used": [
-    "新换床单最好睡 -> 新换床单好睡"
-   ],
-   "live_source_tried": "none this run (library and fresh sufficed)"
-  },
-  "corner": {
-   "idiom_a": "晴耕雨读",
-   "idiom_b": "茂林修竹",
-   "explanations": {
-    "晴耕雨读": "晴天耕雨天读",
-    "茂林修竹": "林茂竹长清幽"
-   }
-  },
-  "scores": [
-   {
-    "item": "抽十分钟独处",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "静息心率变好",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "剁椒蒸尖吻鲈",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "看风流一代吧",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "开始练力量了",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "和桂吹蒲公英",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "傍晚的风变软",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "看黎明的一切",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "酸奶加餐对了",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "读拒绝天堂吧",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "拍晾衣绳飘动",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "玩浮世奇画吧",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "背靠树干拉伸",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "看落语心中吧",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "听段大提琴吧",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "晴天耕雨天读",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "早睡补回深睡",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "春行值得一看",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "今晚不吃零食",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "和桂踩影子玩",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "礁石潮池探险",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "读小说晨与夜",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "给林唱摇篮曲",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "追番宝石之国",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "床边备杯温水",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "看日本片箱男",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "给桂写张贺卡",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "听专辑睡眠吧",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "新换床单好睡",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "和娃分个油桃",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "睡前读首短诗",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "林茂竹长清幽",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "晚饭蔬菜占半",
-    "score": 2,
-    "replaced": true
-   },
-   {
-    "item": "和桂一起浇花",
-    "score": 3,
-    "replaced": true
-   },
-   {
-    "item": "傍晚伸个懒腰",
-    "score": 3,
-    "replaced": true
-   }
-  ],
-  "checks": {
-   "line_len_cjk": true,
-   "t2s_unchanged": true,
-   "all_items_meta": true,
-   "no_cross_page_dup": true,
-   "one_thought_per_page": true,
-   "try_ge3": true,
-   "rec_ge3": true,
-   "explore_one_pageB": true,
-   "dish_pageA_1623": true,
-   "rec_kinds_ge3_A": true,
-   "rec_kinds_ge3_B": true,
-   "idiom_expl_pos": true,
-   "idioms_in_lib": true,
-   "idioms_new_15d": true,
-   "rec_not_30d": true,
-   "explore_dish_not_30d": true,
-   "rec_not_in_interests_roster": true,
-   "no_24h_dup": true,
-   "item1_subtopic_new": true,
-   "searches_logged": true,
-   "privacy": true,
-   "read_health_folder": true,
-   "read_interests_roster_libraries": true,
-   "computed_health": true,
-   "simplified_mainland": true,
-   "no_reread": true,
-   "sequel_kin_considered": true,
-   "new_half": true,
-   "privacy_public": true
   }
  }
 ]
