@@ -1,10 +1,18 @@
 {
- "updated": "2026-12-20T23:23:00Z",
- "day_type": "Monday (holiday at family; toddler home, no daycare)",
+ "updated": "2026-12-21T00:23:00Z",
+ "day_type": "Monday (holiday at family; toddler home, no daycare) -> home-day rules",
  "health_status": "ok",
  "items": [
   {
-   "title": "伊朗雅尔达夜",
+   "title": "三点最热",
+   "area": 22,
+   "category": "酷热",
+   "source": "Open-Meteo",
+   "url": "https://open-meteo.com",
+   "why": "今天最热在下午三点前后"
+  },
+  {
+   "title": "伊朗长夜",
    "area": 22,
    "category": "节日",
    "source": "festivals.md",
@@ -12,253 +20,373 @@
    "why": "节日表：今天是伊朗雅尔达之夜"
   },
   {
-   "title": "冰岛泡池聊天",
+   "title": "韩国汗蒸",
    "area": 32,
    "category": "世界生活",
-   "source": "web",
-   "url": "https://ich.unesco.org/en/RL/swimming-pool-culture-in-iceland-02249",
-   "why": "冰岛公共泳池文化二零二五年列入联合国非遗，大家泡热池聊天"
+   "source": "Stars and Stripes Korea",
+   "url": "https://korea.stripes.com/travel/korean-bathhouse-jjimjilbang.html",
+   "why": "韩国人常去汗蒸房泡澡休息，全家可过夜"
   },
   {
-   "title": "盯娃靠墙静蹲",
+   "title": "做梦太少",
    "area": 19,
-   "category": "活动",
-   "source": "intervals.icu/logs",
+   "category": "睡眠",
+   "source": "intervals.icu",
    "url": "",
-   "why": "今天带娃在家，护腕的小动作"
+   "why": "昨晚做梦睡眠约半小时，远低于平时"
   },
   {
-   "title": "日式冷荞麦面",
-   "area": 29,
-   "category": "菜",
-   "source": "dishes-library",
-   "url": "",
-   "why": "十点半午饭菜单；今天午后约三十五度，清淡凉面"
-  },
-  {
-   "title": "洗脸冲掉花粉",
-   "area": 19,
-   "category": "照顾",
-   "source": "intervals.icu/logs",
-   "url": "",
-   "why": "花粉季出门回来的小习惯"
-  },
-  {
-   "title": "八分饱活得久",
+   "title": "午饭加豆",
    "area": 19,
    "category": "饮食",
-   "source": "intervals.icu/logs",
+   "source": "10-health-core 强",
    "url": "",
-   "why": "健康知识库强证据条目：吃到八分饱"
+   "why": "原样食物和豆类，证据强"
   },
   {
-   "title": "气象员报四十",
-   "area": 33,
-   "category": "故事",
-   "source": "今日",
+   "title": "今天找肯",
+   "area": 36,
+   "category": "联系",
+   "source": "contact list",
    "url": "",
-   "why": "今日原创"
+   "why": "今天联系的朋友"
   },
   {
-   "title": "说完就请了假",
-   "area": 33,
-   "category": "故事",
-   "source": "今日",
-   "url": "",
-   "why": "今日原创"
-  },
-  {
-   "title": "北边最长一夜",
-   "area": 22,
-   "category": "节日",
-   "source": "festivals.md",
-   "url": "",
-   "why": "节日表：北半球一年最长的夜"
-  },
-  {
-   "title": "丹麦人爱点烛",
-   "area": 32,
-   "category": "世界生活",
-   "source": "web",
-   "url": "https://www.statista.com/chart/amp/12694/candles-in-the-tailwind",
-   "why": "丹麦人均蜡烛消耗欧盟最高"
-  },
-  {
-   "title": "冲凉顺手刮胡",
+   "title": "眼痒冷敷",
    "area": 19,
    "category": "照顾",
-   "source": "intervals.icu/logs",
-   "url": "",
-   "why": "刮胡子该做了，淋浴时顺手"
-  },
-  {
-   "title": "绿豆汤解暑热",
-   "area": 19,
-   "category": "饮食",
-   "source": "intervals.icu/logs",
-   "url": "",
-   "why": "今天午后约三十五度"
-  },
-  {
-   "title": "全家同桌吃饭",
-   "area": 19,
-   "category": "照顾",
-   "source": "intervals.icu/logs",
-   "url": "",
-   "why": "健康知识库强证据条目：关系与一起吃饭"
-  },
-  {
-   "title": "早晚凉时刷坡",
-   "area": 19,
-   "category": "活动",
-   "source": "intervals.icu/logs",
-   "url": "",
-   "why": "台阶冲坡是他的核心训练；午后三十度以上"
-  },
-  {
-   "title": "监视器里传来",
-   "area": 33,
-   "category": "故事",
    "source": "今日",
    "url": "",
-   "why": "今日原创"
+   "why": "眼睛痒时冷毛巾敷一敷"
   },
   {
-   "title": "两个人的呼吸",
-   "area": 33,
-   "category": "故事",
+   "title": "黄瓜补水",
+   "area": 19,
+   "category": "饮品",
    "source": "今日",
    "url": "",
-   "why": "今日原创"
+   "why": "高温天啃黄瓜补水"
   },
   {
-   "title": "海鸥站上灯柱",
+   "title": "发张海照",
+   "area": 36,
+   "category": "联系",
+   "source": "contact list",
+   "url": "",
+   "why": "发一张海边照片打招呼"
+  },
+  {
+   "title": "鲨鱼上岸",
+   "area": 33,
+   "category": "故事",
+   "source": "原创",
+   "url": "",
+   "why": "原创故事"
+  },
+  {
+   "title": "不吃游客",
+   "area": 33,
+   "category": "故事",
+   "source": "原创",
+   "url": "",
+   "why": "原创故事"
+  },
+  {
+   "title": "先买冰棍",
+   "area": 33,
+   "category": "故事",
+   "source": "原创",
+   "url": "",
+   "why": "原创故事"
+  },
+  {
+   "title": "海把浪花",
    "area": 30,
    "category": "诗",
-   "source": "今日",
+   "source": "原创",
    "url": "",
-   "why": "今日原创"
+   "why": "原创诗"
   },
   {
-   "title": "上黄山看云海",
+   "title": "催稿全停",
+   "area": 34,
+   "category": "工作",
+   "source": "Gmail/日历",
+   "url": "",
+   "why": "没有要回的重要邮件，日历无工作会"
+  },
+  {
+   "title": "剧同乐者",
+   "area": 27,
+   "category": "剧集",
+   "source": "17173",
+   "url": "https://news.17173.com/content/11082025/110723037.shtml",
+   "why": "绝命毒师主创的新剧 Pluribus（同乐者），2025"
+  },
+  {
+   "title": "晾在沙上",
+   "area": 30,
+   "category": "诗",
+   "source": "原创",
+   "url": "",
+   "why": "原创诗"
+  },
+  {
+   "title": "四三一二",
+   "area": 35,
+   "category": "足球经理",
+   "source": "战术",
+   "url": "",
+   "why": "对称窄菱形四三一二阵"
+  },
+  {
+   "title": "九份夜色",
    "area": 28,
    "category": "远",
    "source": "experiences-library",
    "url": "",
-   "why": "库"
+   "why": "九份山城夜色"
   },
   {
-   "title": "替路灯守白天",
+   "title": "娃踩一脚",
    "area": 30,
    "category": "诗",
-   "source": "今日",
+   "source": "原创",
    "url": "",
-   "why": "今日原创"
+   "why": "原创诗"
   },
   {
-   "title": "金棕榈片峡湾",
-   "area": 27,
-   "category": "电影",
-   "source": "web",
-   "url": "https://www.thepaper.cn/newsDetail_forward_33234097",
-   "why": "二零二六戛纳金棕榈，蒙吉新作"
-  },
-  {
-   "title": "院长去冲浪了",
-   "area": 34,
-   "category": "工作",
-   "source": "Gmail/日历",
-   "url": "",
-   "why": "四十八小时内没有要回的重要邮件，日历无工作会"
-  },
-  {
-   "title": "摆个圣诞树阵",
-   "area": 35,
-   "category": "足球经理",
-   "source": "web",
-   "url": "",
-   "why": "四三二一圣诞树阵型，对称"
-  },
-  {
-   "title": "三月妖精新作",
+   "title": "轮回战棋",
    "area": 5,
    "category": "游戏",
-   "source": "web",
-   "url": "https://rpgamer.com/2026/12/forge-of-the-fae-new-demo-released/",
-   "why": "今日原创"
+   "source": "Gematsu",
+   "url": "https://www.gematsu.com/2026/08/tactical-rpg-beaten-path-launches-in-2027-for-ps5-xbox-series-switch-and-pc",
+   "why": "Beaten Path：时间轮回题材回合制战棋，2027"
   },
   {
-   "title": "待人宽厚大度",
+   "title": "席地幕天",
+   "area": 25,
+   "category": "成语",
+   "source": "chengyu.txt",
+   "url": "",
+   "why": "chengyu.txt"
+  },
+  {
+   "title": "碎成笑声",
+   "area": 30,
+   "category": "诗",
+   "source": "原创",
+   "url": "",
+   "why": "原创诗"
+  },
+  {
+   "title": "天天坚果",
+   "area": 19,
+   "category": "贴士",
+   "source": "10-health-core 强",
+   "url": "",
+   "why": "坚果证据最稳"
+  },
+  {
+   "title": "露天而卧",
    "area": 25,
    "category": "成语释义",
    "source": "chengyu.txt",
    "url": "",
-   "why": "醉吐相茵：比喻宽以待人"
+   "why": "席地幕天：指在露天席地而卧"
   },
   {
-   "title": "葡萄泡在冰水",
-   "area": 30,
-   "category": "诗",
+   "title": "明天大风",
+   "area": 22,
+   "category": "风",
+   "source": "Open-Meteo",
+   "url": "https://open-meteo.com",
+   "why": "明天阵风约六十公里"
+  },
+  {
+   "title": "北边长夜",
+   "area": 22,
+   "category": "节日",
+   "source": "festivals.md",
+   "url": "",
+   "why": "节日表：北半球最长一夜"
+  },
+  {
+   "title": "丹麦冬泳",
+   "area": 32,
+   "category": "世界生活",
+   "source": "VisitDenmark",
+   "url": "https://www.visitdenmark.com/denmark/inspiration/seasons/winter-bathing",
+   "why": "丹麦人冬天爱下海冬泳"
+  },
+  {
+   "title": "冰菊花茶",
+   "area": 19,
+   "category": "饮品",
    "source": "今日",
    "url": "",
-   "why": "今日原创"
+   "why": "高温天的无咖啡因冷饮"
   },
   {
-   "title": "给娃写一封信",
-   "area": 28,
-   "category": "家",
-   "source": "experiences-library",
-   "url": "",
-   "why": "库"
-  },
-  {
-   "title": "一颗颗醒过来",
-   "area": 30,
-   "category": "诗",
+   "title": "陪娃跳舞",
+   "area": 19,
+   "category": "活动",
    "source": "今日",
    "url": "",
-   "why": "今日原创"
+   "why": "带娃日在屋里也能动"
   },
   {
-   "title": "黑执事绿魔女",
-   "area": 27,
-   "category": "动画",
-   "source": "web",
+   "title": "问候老肯",
+   "area": 36,
+   "category": "联系",
+   "source": "contact list",
    "url": "",
-   "why": "黑执事新篇，二零二五年动画"
+   "why": "今天联系的朋友"
   },
   {
-   "title": "财务处去度假",
+   "title": "防晒补涂",
+   "area": 19,
+   "category": "照顾",
+   "source": "今日",
+   "url": "",
+   "why": "紫外线强，出门两小时补一次"
+  },
+  {
+   "title": "墨镜护眼",
+   "area": 19,
+   "category": "照顾",
+   "source": "今日",
+   "url": "",
+   "why": "挡紫外线也挡花粉"
+  },
+  {
+   "title": "聊圣诞假",
+   "area": 36,
+   "category": "联系",
+   "source": "contact list",
+   "url": "",
+   "why": "聊聊彼此的圣诞假期"
+  },
+  {
+   "title": "冰箱夜响",
+   "area": 33,
+   "category": "故事",
+   "source": "原创",
+   "url": "",
+   "why": "原创故事"
+  },
+  {
+   "title": "门自己开",
+   "area": 33,
+   "category": "故事",
+   "source": "原创",
+   "url": "",
+   "why": "原创故事"
+  },
+  {
+   "title": "有人纳凉",
+   "area": 33,
+   "category": "故事",
+   "source": "原创",
+   "url": "",
+   "why": "原创故事"
+  },
+  {
+   "title": "林林睡衣",
+   "area": 30,
+   "category": "诗",
+   "source": "原创",
+   "url": "",
+   "why": "原创诗"
+  },
+  {
+   "title": "院长午睡",
    "area": 34,
    "category": "工作",
    "source": "Gmail/日历",
    "url": "",
-   "why": "同上"
+   "why": "没有要回的重要邮件"
   },
   {
-   "title": "四三三伪九号",
+   "title": "影雷诺阿",
+   "area": 27,
+   "category": "电影",
+   "source": "TheWrap",
+   "url": "https://www.thewrap.com/renoir-review-quiet-japanese-drama-looks-at-death-through-a-young-girls-eyes/",
+   "why": "早川千绘《雷诺阿》，2025戛纳主竞赛"
+  },
+  {
+   "title": "爬满糖果",
+   "area": 30,
+   "category": "诗",
+   "source": "原创",
+   "url": "",
+   "why": "原创诗"
+  },
+  {
+   "title": "续约趁早",
    "area": 35,
    "category": "足球经理",
-   "source": "web",
+   "source": "老玩家技巧",
    "url": "",
-   "why": "足球经理里有伪九号角色"
+   "why": "核心球员趁身价低早续约"
   },
   {
-   "title": "博德模组新区",
+   "title": "亲子渡轮",
+   "area": 28,
+   "category": "近",
+   "source": "experiences-library",
+   "url": "",
+   "why": "亲子渡轮一游"
+  },
+  {
+   "title": "奶瓶一歪",
+   "area": 30,
+   "category": "诗",
+   "source": "原创",
+   "url": "",
+   "why": "原创诗"
+  },
+  {
+   "title": "六角佣兵",
    "area": 5,
    "category": "游戏",
-   "source": "web",
-   "url": "https://www.pcgamer.com/games/baldurs-gate/an-ambitious-fanmade-expansion-for-baldurs-gate-3-is-out-after-almost-two-years-in-development/",
-   "why": "今日原创"
+   "source": "Turn Based Lovers",
+   "url": "https://turnbasedlovers.com/lists/top-10-turn-based-rpgs-expected-for-2027/",
+   "why": "Pathbreakers: Roaming Blades，2027六角格佣兵RPG（积压）"
   },
   {
-   "title": "天热杀手加价",
+   "title": "酷萨姆斯",
+   "area": 31,
+   "category": "宠物名",
+   "source": "宠物名表",
+   "url": "",
+   "why": "宠物名表"
+  },
+  {
+   "title": "梦也甜了",
+   "area": 30,
+   "category": "诗",
+   "source": "原创",
+   "url": "",
+   "why": "原创诗"
+  },
+  {
+   "title": "同时起床",
+   "area": 19,
+   "category": "贴士",
+   "source": "10-health-core 强",
+   "url": "",
+   "why": "作息规律比睡多久要紧"
+  },
+  {
+   "title": "战甲都烫",
    "area": 31,
    "category": "宠物",
-   "source": "宠物档案",
+   "source": "档案-03",
    "url": "",
-   "why": "欧阳锋在沙漠开客栈替人买凶，今天高温"
+   "why": "萨姆斯：连战甲都被晒烫"
   }
  ],
- "text": "伊朗雅尔达夜冰岛泡池聊天\n盯娃靠墙静蹲日式冷荞麦面\n洗脸冲掉花粉八分饱活得久\n气象员报四十说完就请了假\n北边最长一夜丹麦人爱点烛\n冲凉顺手刮胡绿豆汤解暑热\n全家同桌吃饭早晚凉时刷坡\n监视器里传来两个人的呼吸\n海鸥站上灯柱上黄山看云海\n替路灯守白天金棕榈片峡湾\n院长去冲浪了摆个圣诞树阵\n三月妖精新作待人宽厚大度\n葡萄泡在冰水给娃写一封信\n一颗颗醒过来黑执事绿魔女\n财务处去度假四三三伪九号\n博德模组新区天热杀手加价"
+ "text": "三点最热伊朗长夜韩国汗蒸\n做梦太少午饭加豆今天找肯\n眼痒冷敷黄瓜补水发张海照\n鲨鱼上岸不吃游客先买冰棍\n明天大风北边长夜丹麦冬泳\n冰菊花茶陪娃跳舞问候老肯\n防晒补涂墨镜护眼聊圣诞假\n冰箱夜响门自己开有人纳凉\n海把浪花催稿全停剧同乐者\n晾在沙上四三一二九份夜色\n娃踩一脚轮回战棋席地幕天\n碎成笑声天天坚果露天而卧\n林林睡衣院长午睡影雷诺阿\n爬满糖果续约趁早亲子渡轮\n奶瓶一歪六角佣兵酷萨姆斯\n梦也甜了同时起床战甲都烫"
 }
