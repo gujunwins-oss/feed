@@ -1,5 +1,235 @@
 [
  {
+  "time": "2026-12-21T09:23:00Z",
+  "day_type": "holiday at family -> home-day rules",
+  "layout": "revision 21 Dec 19:13",
+  "wake_gate": "up",
+  "health": {
+   "facets": {
+    "sleep_last_h": 6.43,
+    "sleep_7d_h": 7.82,
+    "sleep_28d_h": 7.27,
+    "hrv_7d": 27.0,
+    "hrv_28d": 23.9,
+    "rhr_7d": 61.9,
+    "rhr_28d": 65.2,
+    "steps_7d": 5702,
+    "steps_28d": 7417,
+    "ctl": 6.25,
+    "workout_today": false
+   },
+   "finding": "evening: wash-and-teeth cue first (subtopic 照顾, differs from 饮食/恢复); weekly recovery trend improving (HRV up, RHR down); warm night (25+) so cool feet before bed; tomorrow 39 and outing at 9 -> carry iced water; Yin shoelace and dragon poses (not in last 3 days); strong tip less salt after fried snacks",
+   "line1_subtopic": "照顾"
+  },
+  "weather": {
+   "now": "about 32, clear; heatwave warning current (shown within 3h, not repeated)",
+   "tomorrow": "max 39, gusts 63, Total Fire Ban Central (shown 19:23)"
+  },
+  "calendar": {
+   "personal": "kids outing tomorrow 09:00 (preview already shown; on-day item tomorrow)",
+   "work": "no events"
+  },
+  "work": {
+   "gmail_48h": "nothing new and important (student enquiry already shown); citations none"
+  },
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news this week December 2026",
+    "top_results": [
+     "RPGamer round-up Dec 6-13 (2026-12)",
+     "Turn Based Lovers Dec 12 2026 list",
+     "Owlcat 10-year interview"
+    ],
+    "used": null,
+    "rejected_because": "FM item available for the slot; nothing new"
+   },
+   {
+    "area": 5,
+    "query": "RPGWatch news Owlcat Larian Obsidian (site check)",
+    "top_results": [
+     "Larian Divinity reveal items (older)",
+     "Owlcat interview"
+    ],
+    "used": null,
+    "rejected_because": "not new this week"
+   },
+   {
+    "area": 2,
+    "query": "RBA Fed oil price markets news 22 December 2026",
+    "top_results": [
+     "RBA held 4.85% (8 Dec)",
+     "RBA December minutes Tuesday"
+    ],
+    "used": null,
+    "rejected_because": "no change this week"
+   },
+   {
+    "area": 27,
+    "query": "第62届金马奖 得奖名单",
+    "top_results": [
+     "大蒙 best film",
+     "我家的事 best adapted screenplay"
+    ],
+    "used": "我家的事",
+    "rejected_because": null
+   },
+   {
+    "area": 27,
+    "query": "黑土无言 剧集 2025 悬疑",
+    "top_results": [
+     "陈建斌胡军 东北系悬疑 (2026-04)"
+    ],
+    "used": "黑土无言",
+    "rejected_because": null
+   },
+   {
+    "area": 27,
+    "query": "生息之地 / 日挂中天 / 想象之光 checks",
+    "top_results": [
+     "all real"
+    ],
+    "used": null,
+    "rejected_because": "shown within 30 days"
+   }
+  ],
+  "corner": {
+   "circle": [
+    "阿弥陀佛",
+    "益寿延年"
+   ],
+   "idioms": [
+    {
+     "idiom": "付之丙丁",
+     "explanation": "用火烧掉"
+    },
+    {
+     "idiom": "前度刘郎",
+     "explanation": "去而复来"
+    }
+   ],
+   "pets": [
+    {
+     "pet": "刀疤老板",
+     "line": "汤留明天"
+    },
+    {
+     "pet": "李云龙龙",
+     "line": "给老子睡"
+    }
+   ]
+  },
+  "contact": [
+   "尼克",
+   "丽贝卡"
+  ],
+  "festival": "冬至 tomorrow: not shown the day before; Yalda already shown",
+  "scores": [
+   {
+    "item": "圣诞满月尼克聊课熟能生厌",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "现在洗漱恢复在涨躺下没锁",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "睡前冲脚鞋带三分梅村正念",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "东京傍晚霓虹初亮会安古城",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "九点满潮卡周末聊早起更困",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "顺手牙线带足冰水醒在闹前",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "少盐少腌龙式两分卧佛按摩",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "里约清晨沙滩排球意式家宴",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "吊扇在搅系里熄灯黑土无言",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "一锅夜色选好队长太空丹迪",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "群发祝福刀疤老板付之丙丁",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "一年联系汤留明天用火烧掉",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "路灯排队教务打烊我家的事",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "送车回家球探先行秋兴八首",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "最后三天李云龙龙前度刘郎",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "长期如此给老子睡去而复来",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "幸福之路 (ambiguous with a book title)",
+    "score": 3,
+    "replaced": true
+   }
+  ],
+  "checks": {
+   "lines_12": true,
+   "cjk_only": true,
+   "simplified": true,
+   "cells_4": true,
+   "no_fillers": true,
+   "no_pointing": true,
+   "no_dup_within_run": true,
+   "no_dup_24h": true,
+   "corner_6": true,
+   "layout": true,
+   "searches_logged": true,
+   "privacy": true,
+   "first_health_subtopic_differs": true,
+   "slot_check": true,
+   "read_all_files": true
+  }
+ },
+ {
   "time": "2026-12-21T08:23:00Z",
   "day_type": "holiday at family -> home-day rules",
   "layout": "revision 21 Dec 19:13",
@@ -14481,332 +14711,6 @@
    "sequels_kin_considered": true,
    "no_reread": true,
    "dish_not_due": true
-  }
- },
- {
-  "time": "2026-12-18T07:23:00Z",
-  "day_type": "holiday, kids home (home-type)",
-  "health": {
-   "facets": {
-    "sleep_last_h": 7.24,
-    "deep_last_min": 22,
-    "deep_28d_mean_min": 42,
-    "hrv_last": 28,
-    "hrv_28d_mean": 25.5,
-    "sleeping_hr_last": 59,
-    "sleeping_hr_28d": 62.6,
-    "stress_index_last": 5.42,
-    "stress_index_28d": 8.0,
-    "stress_index_sd": 1.4,
-    "steps_7d_mean": 5947,
-    "steps_28d_mean": 7844,
-    "ctl": 6.42,
-    "ctl_42d_peak": 8.6,
-    "workout_logged_today": true,
-    "wellness_changed_since_last_run": false
-   },
-   "finding": "Item 1 subtopic 压力 (last two 恢复, 照顾): stress index about 1.8 SD below its 28-day mean after a demanding day, not yet shown. Evening verdict: acknowledge the day, dinner being bought now so add vegetables and swap sour cream for salsa (processed meat and cheese on recent days); protect the sleep block before the night feed (deep sleep low last night); tomorrow a home day, so only child-friendly movement; no movement prompts tonight (workout logged); short shower due (last logged three days ago).",
-   "line1_subtopic": "压力"
-  },
-  "weather": {
-   "tonight_min": 14.0,
-   "gusts_max": 49.7,
-   "rain_prob": 0,
-   "bom_warning_area": false,
-   "fire_ban_central": false
-  },
-  "calendar": "no events in next 90 minutes",
-  "citations": "no new scholar alert emails",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news December 2026",
-    "top_results": [
-     "December 2026 biggest turn-based RPG releases (2026-12-02)",
-     "Swordhaven Iron Conspiracy roadmap (2025-06-12)",
-     "Owlcat Isometric Sale 2026 (undated)"
-    ],
-    "used": null,
-    "rejected_because": "fetched: latest isometric CRPG event Rogue Trader expansion 2026-12-08, older than 7 days and already covered window; nothing 11-18 Dec"
-   },
-   {
-    "area": 5,
-    "query": "Pathfinder Owlcat OR Pillars of Eternity OR Underrail OR Wasteland update mod December 17 2026",
-    "top_results": [
-     "Pillars of Eternity turn-based mode (2025)",
-     "Underrail dev log 1.3 (older)"
-    ],
-    "used": null,
-    "rejected_because": "nothing within 7 days"
-   },
-   {
-    "area": 5,
-    "query": "site check Rock Paper Shotgun CRPG news this week",
-    "top_results": [
-     "RPS feed pages (undated)"
-    ],
-    "used": null,
-    "rejected_because": "no dated CRPG story this week"
-   },
-   {
-    "area": 2,
-    "query": "RBA Fed rate oil price markets news December 18 2026",
-    "top_results": [
-     "RBA holds at 4.85% (2026-12-08)"
-    ],
-    "used": null,
-    "rejected_because": "no rate change, war escalation, oil shock or crash this week"
-   },
-   {
-    "area": 27,
-    "query": "豆瓣 火车梦 Train Dreams 2025 电影",
-    "top_results": [
-     "Train Dreams IMDb, NPR review (2025-11-07)"
-    ],
-    "used": "火车梦",
-    "rejected_because": null
-   },
-   {
-    "area": 27,
-    "query": "秘密特工 戛纳 2025 最佳导演 巴西 豆瓣",
-    "top_results": [
-     "Cannes: O Agente Secreto best director 2025"
-    ],
-    "used": "秘密特工",
-    "rejected_because": null
-   },
-   {
-    "area": 27,
-    "query": "2025 金马奖 得奖名单 最佳剧情片 最佳纪录片 最佳动画",
-    "top_results": [
-     "金马奖2025完整得奖名单 张震幸福之路最佳男主角",
-     "世外夺最佳动画"
-    ],
-    "used": "幸福之路; 世外",
-    "rejected_because": "大蒙 already shown"
-   }
-  ],
-  "thoughts": {
-   "fresh_written": "饿过的饭最香",
-   "library_used": "剥橘满手清香 (from 剥橘子满手清香)",
-   "live_source_tried": null
-  },
-  "poems": [
-   "长颈鹿嚼着云",
-   "海在窗外翻身"
-  ],
-  "corner": {
-   "idiom_a": "绿树成荫",
-   "idiom_b": "言简意赅",
-   "explanations": {
-    "绿树成荫": "树茂遮出浓荫",
-    "言简意赅": "话短意思完备"
-   }
-  },
-  "scores": [
-   {
-    "item": "身体压力偏低",
-    "score": 4,
-    "replaced": null
-   },
-   {
-    "item": "碗里多加青菜",
-    "score": 4,
-    "replaced": null
-   },
-   {
-    "item": "夜凉娃加睡袋",
-    "score": 4,
-    "replaced": null
-   },
-   {
-    "item": "你撑住了全家",
-    "score": 4,
-    "replaced": null
-   },
-   {
-    "item": "酸奶油换莎莎",
-    "score": 4,
-    "replaced": null
-   },
-   {
-    "item": "看幸福之路吧",
-    "score": 4,
-    "replaced": null
-   },
-   {
-    "item": "试拍黑白人像",
-    "score": 4,
-    "replaced": null
-   },
-   {
-    "item": "看动画世外吧",
-    "score": 4,
-    "replaced": null
-   },
-   {
-    "item": "饿过的饭最香",
-    "score": 4,
-    "replaced": null
-   },
-   {
-    "item": "和桂学猫走路",
-    "score": 4,
-    "replaced": null
-   },
-   {
-    "item": "缓步这本好读",
-    "score": 4,
-    "replaced": null
-   },
-   {
-    "item": "教桂叠小毛巾",
-    "score": 4,
-    "replaced": null
-   },
-   {
-    "item": "长颈鹿嚼着云",
-    "score": 4,
-    "replaced": null
-   },
-   {
-    "item": "听一首玄秘曲",
-    "score": 4,
-    "replaced": null
-   },
-   {
-    "item": "听窗外的鸟叫",
-    "score": 4,
-    "replaced": null
-   },
-   {
-    "item": "树茂遮出浓荫",
-    "score": 4,
-    "replaced": null
-   },
-   {
-    "item": "夜奶前先睡饱",
-    "score": 4,
-    "replaced": null
-   },
-   {
-    "item": "先拍板不内耗",
-    "score": 4,
-    "replaced": null
-   },
-   {
-    "item": "明天盯娃踮脚",
-    "score": 4,
-    "replaced": null
-   },
-   {
-    "item": "看电影火车梦",
-    "score": 4,
-    "replaced": null
-   },
-   {
-    "item": "和桂比赛刷牙",
-    "score": 4,
-    "replaced": null
-   },
-   {
-    "item": "看秘密特工吧",
-    "score": 4,
-    "replaced": null
-   },
-   {
-    "item": "今晚冲个短澡",
-    "score": 4,
-    "replaced": null
-   },
-   {
-    "item": "追番小市民吧",
-    "score": 4,
-    "replaced": null
-   },
-   {
-    "item": "后院露天电影",
-    "score": 4,
-    "replaced": null
-   },
-   {
-    "item": "剥橘满手清香",
-    "score": 4,
-    "replaced": null
-   },
-   {
-    "item": "玩正义之怒吧",
-    "score": 4,
-    "replaced": null
-   },
-   {
-    "item": "给林做个鬼脸",
-    "score": 4,
-    "replaced": null
-   },
-   {
-    "item": "海在窗外翻身",
-    "score": 4,
-    "replaced": null
-   },
-   {
-    "item": "手抄一句好诗",
-    "score": 4,
-    "replaced": null
-   },
-   {
-    "item": "热毛巾敷敷眼",
-    "score": 4,
-    "replaced": null
-   },
-   {
-    "item": "话短意思完备",
-    "score": 4,
-    "replaced": null
-   },
-   {
-    "item": "读小说缓步吧",
-    "score": 2,
-    "replaced": "缓步这本好读 (near-repeat of 读小说冬泳吧)"
-   }
-  ],
-  "checks": {
-   "grid_shape": true,
-   "simplified": true,
-   "corner_in_lib": true,
-   "corner_expl_pos": true,
-   "corner_fresh_15d": true,
-   "no_24h_repeat": true,
-   "no_dup_pages": true,
-   "one_thought_A": true,
-   "one_poem_A": true,
-   "try3_A": true,
-   "rec3_A": true,
-   "rec_kinds3_A": true,
-   "max1game_A": true,
-   "one_thought_B": true,
-   "one_poem_B": true,
-   "try3_B": true,
-   "rec3_B": true,
-   "rec_kinds3_B": true,
-   "max1game_B": true,
-   "explore_one_B": true,
-   "rec_30d": true,
-   "explore_30d": true,
-   "poem_30d": true,
-   "rec_not_seen": true,
-   "item1_subtopic": true,
-   "privacy": true,
-   "searches_logged": true,
-   "read_health_folder": true,
-   "read_interests_roster_libraries": true,
-   "computed_health": true,
-   "mainland_simplified": true,
-   "thought_good_aftertaste": true,
-   "sequels_kin_considered": true,
-   "no_reread": true,
-   "half_new_A": true,
-   "half_new_B": true
   }
  }
 ]
