@@ -1,104 +1,120 @@
 {
- "updated": "2026-12-21T00:25:00Z",
+ "updated": "2026-12-21T01:23:00Z",
  "day_type": "Monday (holiday at family; toddler home) -> home-day rules",
  "health_status": "ok",
  "items": [
   {
-   "title": "伊朗长夜",
+   "title": "两点退潮",
    "area": 22,
-   "category": "节日",
-   "source": "festivals.md",
-   "url": "",
-   "why": "节日表：今天是伊朗雅尔达之夜"
+   "category": "海况",
+   "source": "Open-Meteo marine",
+   "url": "https://marine-api.open-meteo.com",
+   "why": "海面高度预报下午两点最低"
   },
   {
-   "title": "北边长夜",
+   "title": "海温十九",
    "area": 22,
-   "category": "节日",
-   "source": "festivals.md",
-   "url": "",
-   "why": "节日表：北半球今天最长一夜"
+   "category": "海况",
+   "source": "Open-Meteo marine",
+   "url": "https://marine-api.open-meteo.com",
+   "why": "近岸海温约十九度"
   },
   {
-   "title": "强度偏低",
-   "area": 19,
-   "category": "强度",
-   "source": "intervals.icu",
+   "title": "周四满月",
+   "area": 22,
+   "category": "天象",
+   "source": "月相计算",
    "url": "",
-   "why": "这周心率一百二以上只有十七分钟，偏少"
+   "why": "月龄约十一天半，周四满月"
   },
   {
-   "title": "两晚觉短",
-   "area": 19,
-   "category": "睡眠",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "连续两晚只睡六个多小时"
-  },
-  {
-   "title": "冰巾敷颈",
-   "area": 19,
-   "category": "照顾",
+   "title": "九点天黑",
+   "area": 22,
+   "category": "天色",
    "source": "Open-Meteo",
+   "url": "https://api.open-meteo.com",
+   "why": "日落约八点三刻，九点多天黑"
+  },
+  {
+   "title": "英国拉炮",
+   "area": 32,
+   "category": "世界生活",
+   "source": "常识核对",
    "url": "",
-   "why": "今天下午最高约三十四度"
+   "why": "英国圣诞晚餐拉圣诞拉炮"
   },
   {
-   "title": "瑞典茶歇",
+   "title": "南非烤肉",
    "area": 32,
    "category": "世界生活",
-   "source": "Tasting Table",
-   "url": "https://www.tastingtable.com/854142/why-coffee-breaks-are-so-important-to-swedish-culture",
-   "why": "瑞典人每天有喝咖啡配点心的茶歇习惯"
+   "source": "The Citizen",
+   "url": "https://citizen.co.za/lifestyle/food-and-drink/south-african-christmas-dinner-traditions",
+   "why": "南非夏天过圣诞常在户外烤肉"
   },
   {
-   "title": "西班午睡",
-   "area": 32,
-   "category": "世界生活",
-   "source": "Culture Trip",
-   "url": "https://theculturetrip.com/north-america/usa/articles/how-countries-take-a-break-around-the-world",
-   "why": "西班牙有午后小睡的传统"
+   "title": "底子很稳",
+   "area": 19,
+   "category": "恢复",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "心率变异三十一，高于四周均值约二十四；静息心率低于平时"
   },
   {
-   "title": "剧棋士",
+   "title": "冲坡扛住",
+   "area": 19,
+   "category": "活动",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "周六冲坡后两天恢复指标反而走高"
+  },
+  {
+   "title": "韩影破墓",
    "area": 27,
-   "category": "剧集",
-   "source": "腾讯新闻",
-   "url": "https://news.qq.com/rain/a/20250412A052UO00",
-   "why": "二零二五年犯罪剧，围棋老师卷入罪案"
+   "category": "电影",
+   "source": "柏林电影节论坛单元 2024",
+   "url": "",
+   "why": "2024 韩国志怪悬疑片"
   },
   {
-   "title": "书本巴",
+   "title": "小说长命",
    "area": 27,
    "category": "小说",
    "source": "中国作家网",
-   "url": "https://www.chinawriter.com.cn/n1/2023/0814/c457899-40056258.html",
-   "why": "茅盾文学奖获奖长篇，草原史诗般的梦境小说"
+   "url": "https://www.chinawriter.com.cn/n1/2025/0630/c403994-40511365.html",
+   "why": "2025 年出版的长篇小说"
   },
   {
-   "title": "小将外租",
-   "area": 32,
+   "title": "伊朗今天",
+   "area": 37,
+   "category": "世界此刻",
+   "source": "festivals.md / world-scenes.md",
+   "url": "",
+   "why": "伊朗今晚过雅尔达长夜，吃石榴西瓜"
+  },
+  {
+   "title": "京都上午",
+   "area": 37,
+   "category": "世界此刻",
+   "source": "world-scenes.md",
+   "url": "",
+   "why": "京都周一上午"
+  },
+  {
+   "title": "四二二二",
+   "area": 35,
    "category": "足球经理",
    "source": "Football Manager",
-   "url": "https://www.footballmanager.com/the-dugout/top-tips-youth-development-fm26",
-   "why": "把年轻球员外租去拿比赛时间来成长"
+   "url": "https://www.footballmanager.com/the-dugout/dominate-dual-strikers-fm26",
+   "why": "对称双前锋阵型"
   },
   {
-   "title": "五二一二",
-   "area": 32,
+   "title": "先签门将",
+   "area": 35,
    "category": "足球经理",
-   "source": "库",
+   "source": "老玩家经验",
    "url": "",
-   "why": "对称的五后卫菱形中场阵型"
-  },
-  {
-   "title": "邮箱结冰",
-   "area": 34,
-   "category": "工作",
-   "source": "Gmail",
-   "url": "",
-   "why": "四十八小时内没有需要回复的重要邮件，今天也没有工作日程"
+   "why": "老玩家经验"
   }
  ],
- "text": "伊朗长夜每周两练瑞典茶歇\n强度偏低睡前臀桥约肯视频\n冰巾敷颈不喝甜饮那边周日\n影子跟我我停它走先去冲凉\n北边长夜明早燕麦西班午睡\n两晚觉短今晚补回给肯留言\n火腿少夹阴凉处坐晒娃新照\n驯鹿罢工嫌澳洲热改骑袋鼠\n一根香蕉邮箱结冰剧棋士　\n弯成小船五二一二平遥古城\n早晨咬开哈杜博阿一馈十起\n香到中午今天查案事务繁忙\n红色彩球领导放过书本巴　\n照见小脸小将外租金继修碗\n娃一伸手野性希里澡雪精神\n它就打转热就瞬移洗净心灵"
+ "text": "两点退潮海温十九英国拉炮\n底子很稳冷水冲腕微信老肯\n先垫肚子聚会少酒发个成语\n空调罢工电扇接班电扇辞职\n周四满月九点天黑南非烤肉\n冲坡扛住按合谷穴跟肯聊天\n椰青补水薯片少抓比比天气\n收到快递寄件人我明天日期\n椰壳里藏期刊打烊韩影破墓\n一小片海四二二二塞伦盖蒂\n伊朗今天潘德米克酒龙诗虎\n石榴长夜改行卖扇能饮善诗\n柏油路面教务放假小说长命\n晃成湖水先签门将淘金小镇\n京都上午丁白缨缨长枕大被\n僧人扫叶一刀劈暑兄弟友爱"
 }
