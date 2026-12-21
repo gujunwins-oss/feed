@@ -1,72 +1,392 @@
 {
- "updated": "2026-12-22T08:23:00+11:00",
+ "updated": "2026-12-22T09:23:00+11:00",
  "day_type": "home",
  "health_status": "ok",
  "items": [
   {
-   "title": "九点木马",
-   "area": 23,
-   "category": "kids",
-   "source": "calendar",
-   "url": "",
-   "why": "九点带娃的圣诞旋转木马早场"
-  },
-  {
-   "title": "四十一度",
+   "title": "今日禁火",
    "area": 22,
-   "category": "weather",
-   "source": "AccuWeather; BOM heatwave warning; CFA total fire ban",
-   "url": "https://www.cfa.vic.gov.au/",
-   "why": "今天最高约四十一度，热浪预警，夜里转雷雨"
+   "category": "山火",
+   "source": "",
+   "url": "",
+   "why": "今天本区全面禁火（CFA）"
   },
   {
-   "title": "缺觉三晚",
+   "title": "给源发图",
+   "area": 21,
+   "category": "联系",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "躺平也累",
+   "area": 20,
+   "category": "反向鸡汤",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "身体扛住",
    "area": 19,
-   "category": "health",
+   "category": "恢复",
    "source": "intervals.icu",
    "url": "",
-   "why": "连续三晚只睡约六小时"
+   "why": "连续三晚睡约六小时，但心率变异三十一高于平时二十四，静息心率五十九低于平时"
   },
   {
-   "title": "身体回血",
+   "title": "九点熄灯",
    "area": 19,
-   "category": "health",
+   "category": "睡眠",
    "source": "intervals.icu",
    "url": "",
-   "why": "心率变异七日均值高于四周基线，静息心率偏低"
+   "why": "三晚欠觉，今晚早睡"
   },
   {
-   "title": "陌生女人",
-   "area": 27,
-   "category": "recommend",
-   "source": "新华网",
-   "url": "https://www.news.cn/ent/20260914/4892371ee56349bb9dc63d54a242dff5/c.html",
-   "why": "2026威尼斯金狮奖影片"
-  },
-  {
-   "title": "万物终结",
-   "area": 27,
-   "category": "recommend",
-   "source": "中国作家网",
-   "url": "https://www.chinawriter.com.cn/n1/2026/1110/c404090-40831126.html",
-   "why": "2026布克奖获奖小说"
-  },
-  {
-   "title": "异国日记",
-   "area": 27,
-   "category": "anime",
-   "source": "Kotaku",
-   "url": "https://kotaku.com/ikoku-nikki-journal-with-witch-anime-best-2026-2000673307",
-   "why": "2026年口碑动画"
-  },
-  {
-   "title": "夏夜追凉",
-   "area": 27,
-   "category": "poem",
-   "source": "杨万里",
+   "title": "庄家不输",
+   "area": 20,
+   "category": "冷眼旁观",
+   "source": "库",
    "url": "",
-   "why": "宋诗，写夏夜纳凉"
+   "why": ""
+  },
+  {
+   "title": "湿巾敷颈",
+   "area": 19,
+   "category": "照顾",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "午后最高约四十一度"
+  },
+  {
+   "title": "桥式提臀",
+   "area": 19,
+   "category": "练习",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "带娃间隙一分钟练习"
+  },
+  {
+   "title": "清迈按摩",
+   "area": 28,
+   "category": "身体疗愈",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "香港天星",
+   "area": 28,
+   "category": "世界此刻",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "早班渡海",
+   "area": 28,
+   "category": "世界此刻",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "五渔村镇",
+   "area": 28,
+   "category": "慢城",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "今日夏至",
+   "area": 22,
+   "category": "节气",
+   "source": "",
+   "url": "",
+   "why": "南半球夏至，白昼最长"
+  },
+  {
+   "title": "请婷荐书",
+   "area": 21,
+   "category": "联系",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "鸡汤过期",
+   "area": 20,
+   "category": "反向鸡汤",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "午饭吃足",
+   "area": 19,
+   "category": "饮食",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "记录显示昨天午饭少，傍晚很饿"
+  },
+  {
+   "title": "西瓜解暑",
+   "area": 19,
+   "category": "饮食",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "酷热天补水"
+  },
+  {
+   "title": "满杯必洒",
+   "area": 20,
+   "category": "墨菲定律",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "午觉补上",
+   "area": 19,
+   "category": "睡眠",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "三晚欠觉，午觉补回来，车里要开冷气"
+  },
+  {
+   "title": "下犬拉腿",
+   "area": 19,
+   "category": "练习",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "带娃间隙一分钟练习"
+  },
+  {
+   "title": "冰岛送书",
+   "area": 28,
+   "category": "异国生活",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "伦敦塔桥",
+   "area": 28,
+   "category": "世界此刻",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "桥灯倒映",
+   "area": 28,
+   "category": "世界此刻",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "滨松鳗鱼",
+   "area": 28,
+   "category": "招牌菜",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "衣夹咬住",
+   "area": 30,
+   "category": "诗",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "领导度假",
+   "area": 21,
+   "category": "工作",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "雪山大地",
+   "area": 27,
+   "category": "小说",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "一角蓝天",
+   "area": 30,
+   "category": "诗",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "清道门将",
+   "area": 32,
+   "category": "球员角色",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "夏昼偶作",
+   "area": 27,
+   "category": "诗推荐",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "早餐吃完",
+   "area": 20,
+   "category": "怪念头",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "雅汉尼拔",
+   "area": 31,
+   "category": "宠物",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "白云苍狗",
+   "area": 25,
+   "category": "成语",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "就想午饭",
+   "area": 20,
+   "category": "怪念头",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "肝要冷藏",
+   "area": 31,
+   "category": "宠物",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "世事无常",
+   "area": 25,
+   "category": "成语",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "风车转圈",
+   "area": 30,
+   "category": "诗",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "邮件放假",
+   "area": 21,
+   "category": "工作",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "爱情神话",
+   "area": 27,
+   "category": "电影",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "追着北风",
+   "area": 30,
+   "category": "诗",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "飞铲球童",
+   "area": 32,
+   "category": "球员角色",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "收纳物语",
+   "area": 27,
+   "category": "游戏推荐",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "游客挤爆",
+   "area": 20,
+   "category": "冷眼旁观",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "诸葛青青",
+   "area": 31,
+   "category": "宠物",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "口齿生香",
+   "area": 25,
+   "category": "成语",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "本地人逃",
+   "area": 20,
+   "category": "冷眼旁观",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "算准你困",
+   "area": 31,
+   "category": "宠物",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "读来回甘",
+   "area": 25,
+   "category": "成语",
+   "source": "库",
+   "url": "",
+   "why": ""
   }
  ],
- "text": "九点木马约肯视频梦醒更累\n缺觉三晚空调午睡排队选错\n正午躲晒补电解质奥入濑溪\n多伦多塔湖上日落萨赫蛋糕\n四十一度请尼克饭一劳永累\n身体回血晚饭多菜买扇就凉\n猫牛活脊少吃加工高野宿坊\n罗马斗兽灯照拱门开罗蚕豆\n木马转着系里全休陌生女人\n甩出笑声菱形中场异国日记\n有空再约金镶玉玉广陵散绝\n永远没空蒸成包子绝学失传\n雷声远远审稿休假万物终结\n搬来凉风翼卫插上夏夜追凉\n画蛇添足嚣恩尼路钱可通神\n改第八版雷是我放钱力无边"
+ "text": "今日禁火给源发图躺平也累\n身体扛住九点熄灯庄家不输\n湿巾敷颈桥式提臀清迈按摩\n香港天星早班渡海五渔村镇\n今日夏至请婷荐书鸡汤过期\n午饭吃足西瓜解暑满杯必洒\n午觉补上下犬拉腿冰岛送书\n伦敦塔桥桥灯倒映滨松鳗鱼\n衣夹咬住领导度假雪山大地\n一角蓝天清道门将夏昼偶作\n早餐吃完雅汉尼拔白云苍狗\n就想午饭肝要冷藏世事无常\n风车转圈邮件放假爱情神话\n追着北风飞铲球童收纳物语\n游客挤爆诸葛青青口齿生香\n本地人逃算准你困读来回甘"
 }
