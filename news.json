@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-21T09:23:00Z",
+ "updated": "2026-12-21T10:23:00Z",
  "day_type": "holiday at family -> home-day rules",
  "health_status": "ok",
  "items": [
   {
-   "title": "圣诞满月",
+   "title": "热浪未退",
    "area": 22,
-   "category": "天象",
+   "category": "天气",
    "source": "今日",
    "url": "",
-   "why": "满月在十二月二十四日（天文计算）"
+   "why": "高温预警仍在生效"
   },
   {
-   "title": "尼克聊课",
+   "title": "问源圣诞",
    "area": 36,
    "category": "联系",
    "source": "今日",
@@ -20,7 +20,7 @@
    "why": ""
   },
   {
-   "title": "熟能生厌",
+   "title": "精卫填贷",
    "area": 33,
    "category": "反向鸡汤",
    "source": "今日",
@@ -28,7 +28,23 @@
    "why": ""
   },
   {
-   "title": "躺下没锁",
+   "title": "两晚欠觉",
+   "area": 19,
+   "category": "健康",
+   "source": "今日",
+   "url": "",
+   "why": "最近两晚各睡约六小时，低于月均七小时多"
+  },
+  {
+   "title": "放下手机",
+   "area": 21,
+   "category": "健康",
+   "source": "今日",
+   "url": "",
+   "why": "睡前放下手机"
+  },
+  {
+   "title": "关灯就渴",
    "area": 33,
    "category": "墨菲定律",
    "source": "今日",
@@ -36,135 +52,135 @@
    "why": ""
   },
   {
-   "title": "现在洗漱",
+   "title": "靠墙抬腿",
    "area": 19,
-   "category": "照顾",
+   "category": "健康",
    "source": "今日",
    "url": "",
-   "why": "晚间洗漱提示"
+   "why": "睡前修复瑜伽"
   },
   {
-   "title": "恢复在涨",
+   "title": "风扇定时",
    "area": 19,
-   "category": "恢复",
+   "category": "健康",
    "source": "今日",
    "url": "",
-   "why": "心率变异七日均值高于四周均值，静息心率七日均值低于四周均值"
+   "why": "热夜风扇定时"
   },
   {
-   "title": "睡前冲脚",
-   "area": 19,
-   "category": "睡眠",
-   "source": "今日",
-   "url": "",
-   "why": "今夜气温在二十五度以上"
-  },
-  {
-   "title": "鞋带三分",
-   "area": 19,
-   "category": "练习",
-   "source": "今日",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "梅村正念",
+   "title": "赤泽森林",
    "area": 28,
    "category": "探索",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "那不勒斯",
+   "area": 34,
+   "category": "地点",
    "source": "今日",
    "url": "",
    "why": ""
   },
   {
-   "title": "会安古城",
+   "title": "披萨出炉",
+   "area": 34,
+   "category": "场景",
+   "source": "今日",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "仰光鱼汤",
    "area": 28,
    "category": "探索",
-   "source": "今日",
+   "source": "库",
    "url": "",
    "why": ""
   },
   {
-   "title": "东京傍晚",
-   "area": 34,
-   "category": "世界此刻",
-   "source": "今日",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "霓虹初亮",
-   "area": 34,
-   "category": "世界此刻",
-   "source": "今日",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "吊扇在搅",
+   "title": "浪声翻墙",
    "area": 30,
    "category": "诗",
    "source": "今日",
    "url": "",
-   "why": ""
+   "why": "今日"
   },
   {
-   "title": "一锅夜色",
-   "area": 30,
-   "category": "诗",
-   "source": "今日",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "系里熄灯",
-   "area": 34,
+   "title": "会议全停",
+   "area": 35,
    "category": "工作",
    "source": "今日",
    "url": "",
-   "why": ""
+   "why": "无重要邮件或会议"
   },
   {
-   "title": "选好队长",
-   "area": 35,
+   "title": "隔壁房间",
+   "area": 27,
+   "category": "电影",
+   "source": "今日",
+   "url": "",
+   "why": "二零二四威尼斯金狮"
+  },
+  {
+   "title": "来哄娃睡",
+   "area": 30,
+   "category": "诗",
+   "source": "今日",
+   "url": "",
+   "why": "今日"
+  },
+  {
+   "title": "圣诞轮换",
+   "area": 32,
    "category": "足球经理",
    "source": "今日",
    "url": "",
-   "why": ""
+   "why": "圣诞赛程密集"
   },
   {
-   "title": "黑土无言",
-   "area": 27,
-   "category": "推荐",
+   "title": "夏日山中",
+   "area": 37,
+   "category": "诗",
    "source": "今日",
    "url": "",
-   "why": "二〇二六年东北悬疑剧"
+   "why": "李白"
   },
   {
-   "title": "太空丹迪",
-   "area": 27,
-   "category": "轮换",
-   "source": "今日",
-   "url": "",
-   "why": "渡边信一郎团队原创动画"
-  },
-  {
-   "title": "群发祝福",
-   "area": 39,
-   "category": "辞典",
-   "source": "今日",
+   "title": "马上就到",
+   "area": 38,
+   "category": "套话翻译",
+   "source": "库",
    "url": "",
    "why": ""
   },
   {
-   "title": "一年联系",
-   "area": 39,
-   "category": "辞典",
+   "title": "憨伍六七",
+   "area": 31,
+   "category": "宠物",
    "source": "今日",
+   "url": "",
+   "why": "刺客伍六七"
+  },
+  {
+   "title": "排沙简金",
+   "area": 25,
+   "category": "成语",
+   "source": "库",
    "url": "",
    "why": ""
   },
   {
-   "title": "刀疤老板",
+   "title": "刚刚出门",
+   "area": 38,
+   "category": "套话翻译",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "剃光凉快",
    "area": 31,
    "category": "宠物",
    "source": "今日",
@@ -172,7 +188,191 @@
    "why": ""
   },
   {
-   "title": "汤留明天",
+   "title": "挑出精华",
+   "area": 25,
+   "category": "成语",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "夜温廿五",
+   "area": 22,
+   "category": "天气",
+   "source": "今日",
+   "url": "",
+   "why": "今夜最低约二十五度"
+  },
+  {
+   "title": "问婷假期",
+   "area": 36,
+   "category": "联系",
+   "source": "今日",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "愚公搬家",
+   "area": 33,
+   "category": "反向鸡汤",
+   "source": "今日",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "戴上眼罩",
+   "area": 21,
+   "category": "健康",
+   "source": "今日",
+   "url": "",
+   "why": "睡前戴眼罩"
+  },
+  {
+   "title": "床边耳塞",
+   "area": 21,
+   "category": "健康",
+   "source": "今日",
+   "url": "",
+   "why": "床边放耳塞防打呼"
+  },
+  {
+   "title": "关扇就热",
+   "area": 33,
+   "category": "墨菲定律",
+   "source": "今日",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "按神门穴",
+   "area": 19,
+   "category": "健康",
+   "source": "今日",
+   "url": "",
+   "why": "穴位按压"
+  },
+  {
+   "title": "醒来喝水",
+   "area": 19,
+   "category": "健康",
+   "source": "今日",
+   "url": "",
+   "why": "明天酷热，醒来先喝水"
+  },
+  {
+   "title": "镇江肴肉",
+   "area": 28,
+   "category": "探索",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "高威上午",
+   "area": 34,
+   "category": "地点",
+   "source": "今日",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "彩色街道",
+   "area": 34,
+   "category": "场景",
+   "source": "今日",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "瑞典茶歇",
+   "area": 28,
+   "category": "探索",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "飞蛾绕灯",
+   "area": 30,
+   "category": "诗",
+   "source": "今日",
+   "url": "",
+   "why": "今日"
+  },
+  {
+   "title": "邮箱结冰",
+   "area": 35,
+   "category": "工作",
+   "source": "今日",
+   "url": "",
+   "why": "无重要邮件或会议"
+  },
+  {
+   "title": "照明商店",
+   "area": 27,
+   "category": "剧集",
+   "source": "今日",
+   "url": "",
+   "why": "二零二四韩剧"
+  },
+  {
+   "title": "跳圆圈舞",
+   "area": 30,
+   "category": "诗",
+   "source": "今日",
+   "url": "",
+   "why": "今日"
+  },
+  {
+   "title": "冬窗补强",
+   "area": 32,
+   "category": "足球经理",
+   "source": "今日",
+   "url": "",
+   "why": "冬季转会窗"
+  },
+  {
+   "title": "老人之旅",
+   "area": 37,
+   "category": "游戏",
+   "source": "今日",
+   "url": "",
+   "why": "二零一七独立游戏"
+  },
+  {
+   "title": "望洋兴叹",
+   "area": 38,
+   "category": "成语新解",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "安东奇哥",
+   "area": 31,
+   "category": "宠物",
+   "source": "今日",
+   "url": "",
+   "why": "老无所依"
+  },
+  {
+   "title": "巴山夜雨",
+   "area": 25,
+   "category": "成语",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "看海景房",
+   "area": 38,
+   "category": "成语新解",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "硬币说睡",
    "area": 31,
    "category": "宠物",
    "source": "今日",
@@ -180,21 +380,13 @@
    "why": ""
   },
   {
-   "title": "付之丙丁",
+   "title": "客居孤寂",
    "area": 25,
    "category": "成语",
-   "source": "今日",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "用火烧掉",
-   "area": 25,
-   "category": "成语",
-   "source": "今日",
+   "source": "库",
    "url": "",
    "why": ""
   }
  ],
- "text": "圣诞满月尼克聊课熟能生厌\n现在洗漱恢复在涨躺下没锁\n睡前冲脚鞋带三分梅村正念\n东京傍晚霓虹初亮会安古城\n九点满潮卡周末聊早起更困\n顺手牙线带足冰水醒在闹前\n少盐少腌龙式两分卧佛按摩\n里约清晨沙滩排球意式家宴\n吊扇在搅系里熄灯黑土无言\n一锅夜色选好队长太空丹迪\n群发祝福刀疤老板付之丙丁\n一年联系汤留明天用火烧掉\n路灯排队教务打烊我家的事\n送车回家球探先行秋兴八首\n最后三天李云龙龙前度刘郎\n长期如此给老子睡去而复来"
+ "text": "热浪未退问源圣诞精卫填贷\n两晚欠觉放下手机关灯就渴\n靠墙抬腿风扇定时赤泽森林\n那不勒斯披萨出炉仰光鱼汤\n夜温廿五问婷假期愚公搬家\n戴上眼罩床边耳塞关扇就热\n按神门穴醒来喝水镇江肴肉\n高威上午彩色街道瑞典茶歇\n浪声翻墙会议全停隔壁房间\n来哄娃睡圣诞轮换夏日山中\n马上就到憨伍六七排沙简金\n刚刚出门剃光凉快挑出精华\n飞蛾绕灯邮箱结冰照明商店\n跳圆圈舞冬窗补强老人之旅\n望洋兴叹安东奇哥巴山夜雨\n看海景房硬币说睡客居孤寂"
 }
