@@ -1,5 +1,419 @@
 [
  {
+  "time": "2026-12-21T03:23:00Z",
+  "day_type": "Monday holiday at family -> home-day rules",
+  "layout": "revision 21 Dec 14:12 (contact row 1, dark humour, world row 4, word-and-truth)",
+  "wake_gate": "up",
+  "health": {
+   "facets": {
+    "sleep_last_h": 6.42,
+    "sleep_prev_h": 5.99,
+    "sleep_28d_h": 7.24,
+    "hrv_last": 31,
+    "hrv_28d": 23.9,
+    "rhr_7d": 61.9,
+    "rhr_28d": 65.3,
+    "steps_7d": 5702,
+    "steps_28d": 7417,
+    "min_ge_120_7d": 16.5,
+    "ctl": 6.2,
+    "atl": 3.5
+   },
+   "finding": "lunch choice good (grilled protein, greens instead of rice); vegetables every day this week; hot outing at a house without cooling -> neck cooling, mint water, coconut water, play with water with the toddler; animals at the house -> wash hands after petting; acupressure as body practice; no movement nag (home-day rules)",
+   "line1_subtopic": "饮食"
+  },
+  "weather": {
+   "today": "max 35.9 around 16h, UV 9, no rain; Heatwave Warning current (shown earlier today, not repeated within 3h)",
+   "tomorrow": "38.9, gusts ~62 (shown earlier)",
+   "sunset": "20:45",
+   "cfa_central": "no TFB"
+  },
+  "calendar": {
+   "personal": "kids outing tomorrow 9:00 (preview was shown on schedule; not a preview hour)",
+   "work": "no events"
+  },
+  "work": {
+   "gmail_48h": "receipts, notifications, a land-tax reminder, a cc thread on a staffing matter (sensitive, not for him), a non-work session invite; nothing important",
+   "citations": "no new scholar alerts"
+  },
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news December 21 2026",
+    "top_results": [
+     "Owlcat isometric sale 2026",
+     "Swordhaven full launch December",
+     "Revenge of the Firstborn announcement"
+    ],
+    "used": null,
+    "rejected_because": "FM slot filled; sales/business excluded"
+   },
+   {
+    "area": 5,
+    "query": "Pillars of Eternity OR Pathfinder OR Rogue Trader OR Underrail update announcement December 2026",
+    "top_results": [
+     "PC Gamer: December updates and expansions 2026",
+     "Rogue Trader final DLC release date",
+     "Owlcat 2027 updates"
+    ],
+    "used": null,
+    "rejected_because": "FM item available; nothing new beyond backlog"
+   },
+   {
+    "area": 5,
+    "query": "Rock Paper Shotgun RPG news this week December 2026 (site check: Rock Paper Shotgun)",
+    "top_results": [
+     "RPGamer round-up Dec 6-13",
+     "Turn Based Lovers Dec 12 2026"
+    ],
+    "used": null,
+    "rejected_because": "nothing new"
+   },
+   {
+    "area": 2,
+    "query": "RBA interest rate oil price market news December 21 2026",
+    "top_results": [
+     "RBA held 4.85% on 8 Dec"
+    ],
+    "used": null,
+    "rejected_because": "no change this week"
+   },
+   {
+    "area": 27,
+    "query": "2025 金马奖 最佳剧情片 得主 片名",
+    "top_results": [
+     "HK01: 金马奖2025 大蒙夺最佳电影",
+     "金马奖2026 善男信女"
+    ],
+    "used": "大蒙",
+    "rejected_because": null
+   },
+   {
+    "area": 27,
+    "query": "班宇 缓步 小说集 2024 出版",
+    "top_results": [
+     "逍遥游新版 2024"
+    ],
+    "used": null,
+    "rejected_because": "release year unconfirmed"
+   },
+   {
+    "area": 27,
+    "query": "日剧 热点 ホットスポット 2025 バカリズム 豆瓣",
+    "top_results": [
+     "JustWatch: 热点 (re dian)",
+     "Real Sound 2025 reviews",
+     "ContentAsia Awards"
+    ],
+    "used": "热点",
+    "rejected_because": null
+   },
+   {
+    "area": 32,
+    "query": "Football Manager 26 3-4-2-1 tactic symmetrical",
+    "top_results": [
+     "sortitoutsi FM26 3421 tactic",
+     "FM Scout FM26 tactics index"
+    ],
+    "used": null,
+    "rejected_because": "too close to formations shown today; used mentoring groups (game feature) and save-before-signing trick"
+   }
+  ],
+  "thoughts": "area 20 not shown (rules)",
+  "corner": {
+   "circle": [
+    "一期一会",
+    "健步如飞"
+   ],
+   "idioms": [
+    {
+     "idiom": "一日三岁",
+     "explanation": "思念极深"
+    },
+    {
+     "idiom": "触手生春",
+     "explanation": "技艺神奇"
+    }
+   ],
+   "pets": [
+    {
+     "pet": "双枪莱薇",
+     "line": "冰水砸你"
+    },
+    {
+     "pet": "梅路艾姆",
+     "line": "闷了下棋"
+    }
+   ]
+  },
+  "contact": "肯",
+  "scores": [
+   {
+    "item": "圣诞在望",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "惦记老肯",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "问他滑雪",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "午饭选对",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "冷巾敷颈",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "越急越堵",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "摸猫洗手",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "薄荷冰水",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "忌谈工作",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "冰城正午",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "红肠冒气",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "韩国搓澡",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "日落近九",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "肯在过冬",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "晒晒热浪",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "天天有菜",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "陪娃玩水",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "加人更慢",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "按足三里",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "椰水解暑",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "带薪发呆",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "瓦拉纳西",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "小船渡河",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "泰国用勺",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "水管一甩",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "主任冬眠",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "电影大蒙",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "甩出彩虹",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "导师小组",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "冰河列车",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "弹性工作",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "双枪莱薇",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "一日三岁",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "随时待命",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "冰水砸你",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "思念极深",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "暮色爬墙",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "学院静音",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "日剧热点",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "来偷热气",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "存档再签",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "和娃拼豆",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "清仓甩卖",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "梅路艾姆",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "触手生春",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "年年都甩",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "闷了下棋",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "技艺神奇",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "三四二一",
+    "score": 3,
+    "replaced": true
+   }
+  ],
+  "checks": {
+   "lines_12": true,
+   "cjk_only": true,
+   "simplified": true,
+   "no_fillers": true,
+   "no_dup_within_run": true,
+   "no_dup_24h": true,
+   "corner_6": true,
+   "layout_fixed": true,
+   "read_all_files": true,
+   "health_computed": true,
+   "searches_logged": true,
+   "recommend_new_30d": true,
+   "pets_new_round": true,
+   "idioms_new_30d": true,
+   "privacy": true,
+   "festival": "伊朗雅尔达 already shown in WORLD NOW 12:23; 冬至 is tomorrow (not shown the day before)"
+  }
+ },
+ {
   "time": "2026-12-21T02:23:00Z",
   "day_type": "Monday holiday at family -> home-day rules",
   "layout": "4-character three-column",
@@ -14349,186 +14763,6 @@
    "looked_for_kin": true,
    "dish_not_due": true,
    "privacy": true
-  }
- },
- {
-  "time": "2026-12-18T01:23:00Z",
-  "day_type": "holiday, kids home (home-type)",
-  "health": {
-   "facets": {
-    "sleep_last_h": 7.24,
-    "sleep_score_last": 68,
-    "sleep_7d_mean_h": 7.84,
-    "deep_last_min": 22,
-    "hrv_last": 28,
-    "hrv_28d_mean": 25.5,
-    "lnhrv7_in_band": true,
-    "sleeping_hr_last": 59,
-    "sleeping_hr_28d": 62.6,
-    "stress_index_last": 5.42,
-    "stress_index_28d": 8.0,
-    "ctl": 6.42,
-    "ctl_42d_peak": 8.6,
-    "ctl_change_7d": -0.64,
-    "min_ge120_today": 0,
-    "min_ge120_yesterday_total": 9.2,
-    "workout_logged_today": true,
-    "today_session": "core training about 78 s"
-   },
-   "finding": "Item 1 subtopic 活動 (last two: 飲食, 睡眠): a core session logged today right after yesterday's backyard sets, so praise the two-day streak and stop movement prompts for the day (page B says no more training needed). Body-and-mind: recovery, sleep, stress-index findings all shown in the last 3 runs and the data are unchanged, so instead a stress-relief cue and acknowledgment of a demanding home morning; shoulder care after a morning of carrying and rocking; sunscreen (UV 9).",
-   "line1_subtopic": "活動"
-  },
-  "weather": "Open-Meteo: max 17, overcast, gusts to 50, rain under 3 percent, UV up to 9.3 (UV item already shown today); BOM fire weather warning not for this district; CFA Central no total fire ban; no weather item",
-  "calendar": "no events in next 40 h; no item",
-  "citations": "no scholar alert emails in the last day",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news December 2026",
-    "top_results": [
-     "December 2026 biggest turn-based RPG releases (Dec 2026)",
-     "RPGamer round-up 6-13 Dec 2026",
-     "Wolcen II 2027 roadmap (7 Dec 2026)",
-     "Owlcat isometric sale 2026 (earlier in 2026)"
-    ],
-    "used": null,
-    "rejected_because": "older than 7 days, already covered, or action RPG"
-   },
-   {
-    "area": 5,
-    "query": "Pathfinder OR Rogue Trader OR Underrail OR Pillars of Eternity OR Wasteland patch mod December 2026",
-    "top_results": [
-     "Pillars of Eternity patch and turn-based mode (Jul 2026)",
-     "Underrail changelog (undated)"
-    ],
-    "used": null,
-    "rejected_because": "older than 7 days"
-   },
-   {
-    "area": 5,
-    "query": "site check RPGWatch: site:rpgwatch.com December 2026",
-    "top_results": [
-     "RPGs coming this week 13-19 Dec 2026 (RPGFan)",
-     "RPGamer round-ups Nov 29 - Dec 13"
-    ],
-    "used": null,
-    "rejected_because": "no new isometric CRPG story within 7 days not already covered"
-   },
-   {
-    "area": 2,
-    "query": "RBA Fed oil Iran markets news December 18 2026",
-    "top_results": [
-     "RBA holds at 4.85 (8 Dec 2026)",
-     "older 2026 RBA and oil items"
-    ],
-    "used": null,
-    "rejected_because": "no new rate move, war escalation or crash this week"
-   },
-   {
-    "area": 27,
-    "query": "金馬獎 2025 最佳劇情片 入圍 名單 第62屆 (+ fetched hk01 nominee list)",
-    "top_results": [
-     "Golden Horse 62 nominees: 大濛, 人生海海, 左撇子女孩, 地母; documentary 從來"
-    ],
-    "used": "大濛; 從來",
-    "rejected_because": null
-   },
-   {
-    "area": 27,
-    "query": "2026 Cannes Un Certain Regard winners Asian film",
-    "top_results": [
-     "Everytime wins UCR 2026",
-     "Elephants in the Fog jury prize 2026"
-    ],
-    "used": null,
-    "rejected_because": "no confirmed Chinese release title"
-   },
-   {
-    "area": 27,
-    "query": "公民沉睡者2 Citizen Sleeper 2 中文 東京都同情塔 中文版",
-    "top_results": [
-     "Steam Traditional Chinese store page for Citizen Sleeper 2",
-     "Epic zh-Hant store page"
-    ],
-    "used": "公民沉睡者2",
-    "rejected_because": null
-   }
-  ],
-  "thoughts": {
-   "fresh_written": [
-    "搖椅一搖就睏"
-   ],
-   "library_used": [
-    "翻書的沙沙聲響 -> 翻書沙沙作響"
-   ],
-   "live_source_tried": "none this run (library and fresh sufficed)"
-  },
-  "corner": {
-   "lines": [
-    "輕搖慢呼",
-    "抬眼望遠",
-    "揉頸伸腰",
-    "聽葉甩手",
-    "八風不動",
-    "松風水月"
-   ],
-   "kinds": [
-    "moment",
-    "moment",
-    "moment",
-    "tips2",
-    "zen4",
-    "chengyu"
-   ],
-   "urgent": false,
-   "reason": "no event within 75 min, no rain, no weather danger; quota used"
-  },
-  "scores": [
-   {
-    "item": "all 32 items",
-    "score": "4-5",
-    "replaced": [
-     "睡眠心率很穩 (restated)",
-     "手機留在客廳 (restated)",
-     "今天練夠歇吧 (near-dup)",
-     "連兩天都有練 (near-dup wording)",
-     "午後多喝溫水 (restated hydration)"
-    ]
-   }
-  ],
-  "checks": {
-   "grid_shape": true,
-   "corner_shape": true,
-   "all_items_have_meta": true,
-   "pageA_one_thought": true,
-   "pageA_try3": true,
-   "pageA_rec3": true,
-   "pageA_rec_kinds3": true,
-   "pageA_max1game": true,
-   "pageA_idiom_expl": true,
-   "pageB_one_thought": true,
-   "pageB_try3": true,
-   "pageB_rec3": true,
-   "pageB_rec_kinds3": true,
-   "pageB_max1game": true,
-   "pageB_idiom_expl": true,
-   "no_cross_page_dup": true,
-   "no_24h_repeat": true,
-   "rec_never_repeated": true,
-   "try_14d": true,
-   "item1_subtopic": true,
-   "opencc_stable": true,
-   "searches_ok": true,
-   "privacy": true,
-   "new_half_rule": true,
-   "read_health_folder": true,
-   "read_interests_and_roster": true,
-   "health_computed_fresh": true,
-   "required_searches_logged": true,
-   "thought_good_aftertaste": true,
-   "rec_artHouse_not_seen": true,
-   "looked_for_kin": true,
-   "nothing_private": true
   }
  }
 ]
