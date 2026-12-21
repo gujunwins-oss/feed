@@ -1,32 +1,72 @@
 {
- "updated": "2026-12-21T03:23:00Z",
+ "updated": "2026-12-21T04:23:00Z",
  "day_type": "holiday (home-day rules)",
  "health_status": "ok",
  "items": [
   {
-   "title": "大蒙",
-   "area": 27,
-   "category": "推荐",
-   "source": "HK01 金马奖2025",
-   "url": "https://global.hk01.com/电影/60296731/金马奖2025-张震范冰冰封帝后-柯炜林主演-大蒙-夺最佳电影",
-   "why": "2025年金马最佳影片，雾气氤氲的新片"
+   "title": "明天禁火",
+   "area": 22,
+   "category": "天气",
+   "source": "CFA",
+   "url": "https://www.cfa.vic.gov.au/cfa/rssfeed/tfbfdrforecast_rss.xml",
+   "why": "明天中部地区全面禁火"
   },
   {
-   "title": "热点",
+   "title": "密探",
    "area": 27,
    "category": "推荐",
-   "source": "Real Sound",
-   "url": "https://realsound.jp/2025/05/post-2011642.html/amp",
-   "why": "2025年黑色幽默会话日剧"
+   "source": "豆瓣 第78届戛纳获奖名单",
+   "url": "https://movie.douban.com/awards/cannes/78/nominees",
+   "why": "2025戛纳最佳导演和男演员，七十年代背景的黑色惊悚片"
   },
   {
-   "title": "午饭选对",
+   "title": "新生",
+   "area": 27,
+   "category": "推荐",
+   "source": "澎湃",
+   "url": "https://m.thepaper.cn/newsDetail_forward_27410910",
+   "why": "2024年悬疑剧，一个骗子的冷峻故事"
+  },
+  {
+   "title": "智利晚茶",
+   "area": 32,
+   "category": "世界生活",
+   "source": "Atlas Obscura",
+   "url": "https://www.atlasobscura.com/articles/what-is-la-once",
+   "why": "智利人傍晚的茶点餐叫once"
+  },
+  {
+   "title": "越南矮凳",
+   "area": 32,
+   "category": "世界生活",
+   "source": "Vietcetera",
+   "url": "https://vietcetera.com/en/a-brief-history-of-the-vietnamese-plastic-stool",
+   "why": "越南人坐小塑料凳在街边喝咖啡吃饭"
+  },
+  {
+   "title": "抱娃十蹲",
    "area": 19,
    "category": "健康",
    "source": "今日",
    "url": "",
-   "why": "午饭烤鸡配生菜，选得好"
+   "why": "心率变异高于月均，恢复好，带娃日只做顺手的小动作"
+  },
+  {
+   "title": "清汤火锅",
+   "area": 19,
+   "category": "健康",
+   "source": "今日",
+   "url": "",
+   "why": "吃火锅选清汤底更护肠胃"
+  },
+  {
+   "title": "鲜椒少盐",
+   "area": 19,
+   "category": "健康",
+   "source": "健康核心·减盐少腌",
+   "url": "",
+   "why": "新鲜辣椒比腌的少盐"
   }
  ],
- "text": "圣诞在望惦记老肯问他滑雪\n午饭选对冷巾敷颈越急越堵\n摸猫洗手薄荷冰水忌谈工作\n冰城正午红肠冒气韩国搓澡\n日落近九肯在过冬晒晒热浪\n天天有菜陪娃玩水加人更慢\n按足三里椰水解暑带薪发呆\n瓦拉纳西小船渡河泰国用勺\n水管一甩主任冬眠电影大蒙\n甩出彩虹导师小组冰河列车\n弹性工作双枪莱薇一日三岁\n随时待命冰水砸你思念极深\n暮色爬墙学院静音日剧热点\n来偷热气存档再签和娃拼豆\n清仓甩卖梅路艾姆触手生春\n年年都甩闷了下棋技艺神奇"
+ "text": "明天禁火肯周日晚问他晚饭\n抱娃十蹲清汤火锅勤能补觉\n按内关穴西瓜补水越饿越晚\n巴黎凌晨面包店香智利晚茶\n周五圣诞节前问肯寄电子卡\n鲜椒少盐揉风池穴安居乐贷\n小口勤喝长呼静心到你售罄\n加德满都鸽群广场越南矮凳\n彩灯白天系里打盹电影密探\n假装睡着五四一守甘号列车\n马上就走怪力能井笑傲风月\n天都黑了揍完我治心情悠闲\n晚风还在邮件休战剧集新生\n路上堵车中超挖宝插花一课\n望梅止渴高启强强倾柯卫足\n年终奖金鱼我包了善于自保"
 }
