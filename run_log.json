@@ -1,5 +1,438 @@
 [
  {
+  "time": "2026-12-21T02:23:00Z",
+  "day_type": "Monday holiday at family -> home-day rules",
+  "layout": "4-character three-column",
+  "wake_gate": "up (life-log 07:03, sleep synced)",
+  "health": {
+   "facets": {
+    "sleep_last_h": 6.43,
+    "sleep_prev_h": 5.99,
+    "sleep_28d_h": 7.27,
+    "deep_share_last": 0.067,
+    "deep_share_7d_range": "0.03-0.09",
+    "hrv_last": 31,
+    "hrv_28d": 23.9,
+    "rhr_7d": 61.9,
+    "rhr_28d": 65.2,
+    "steps_7d": 5702,
+    "steps_28d": 7417,
+    "min_ge_100_7d": 31.6,
+    "min_ge_110_7d": 23.4,
+    "min_ge_120_7d": 16.5,
+    "min_ge_130_7d": 7.8,
+    "ctl": 6.25,
+    "atl": 3.48
+   },
+   "finding": "deep share normal for him (no deep-sleep alarm); two short nights -> leave the hot outing early to protect sleep; afternoon 35-36 at a house without air-con -> cooling, electrolytes, hat; tension -> acupressure; tips: less salty sauce, fruit for dessert",
+   "line1_subtopic": "睡眠"
+  },
+  "weather": {
+   "today": "max 35.9 (up from 34) 15-17h, UV 9, no rain",
+   "tomorrow": "max 38.9, gusts ~60 (not shown: shown 11:04)",
+   "bom": "Heatwave Warning (VIC) current",
+   "cfa_central": "HIGH, no TFB",
+   "moon": "rises 17:46, 87% lit",
+   "items": [
+    "三十六度",
+    "六点月出"
+   ]
+  },
+  "calendar": {
+   "personal": "nothing timed today; kids outing tomorrow (preview only first run and 18:23)",
+   "work": "no events"
+  },
+  "work": {
+   "gmail_48h": "land tax reminder, statements, notifications, a cc thread on a staffing matter (sensitive, not for him), a personal (non-work) session invite; nothing important",
+   "citations": "no new scholar alerts"
+  },
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news this week December 2026",
+    "top_results": [
+     "RPGamer round-up Dec 6-13 (2026-12)",
+     "Turn Based Lovers Dec 12 2026",
+     "Owlcat 10 years interview"
+    ],
+    "used": null,
+    "rejected_because": "nothing new; FM slot has items"
+   },
+   {
+    "area": 5,
+    "query": "Divinity OR Pillars OR Pathfinder OR Wasteland announcement December 2026",
+    "top_results": [
+     "Larian: Divinity gameplay debut at PAX East 2027 (Game Informer 2026-12-14)"
+    ],
+    "used": null,
+    "rejected_because": "FM item available; saved to backlog"
+   },
+   {
+    "area": 5,
+    "query": "RPGWatch news December 21 2026 (site check: RPGWatch)",
+    "top_results": [
+     "RPGFan RPGs coming Dec 13-19",
+     "RPGamer round-up"
+    ],
+    "used": null,
+    "rejected_because": "nothing new"
+   },
+   {
+    "area": 2,
+    "query": "RBA Fed interest rate oil price markets news 21 December 2026",
+    "top_results": [
+     "RBA held 4.85% on 8 Dec (AMP)"
+    ],
+    "used": null,
+    "rejected_because": "no change this week"
+   },
+   {
+    "area": 22,
+    "query": "Barwon Heads tide times 21 December 2026",
+    "top_results": [
+     "tide sites without today values"
+    ],
+    "used": null,
+    "rejected_because": "no verified time; used moonrise (computed) instead"
+   },
+   {
+    "area": "season",
+    "query": "hooded plover nesting season Ocean Grove beach December",
+    "top_results": [
+     "City of Greater Geelong: protect hooded plovers this summer",
+     "Barwon Coast"
+    ],
+    "used": "沙滩鸟巢",
+    "rejected_because": null
+   },
+   {
+    "area": 32,
+    "query": "Japan mochitsuki late December; German Gluehwein Christmas market",
+    "top_results": [
+     "Smithsonian Folklife: German Christmas market Gluehwein",
+     "Atlas Obscura customs"
+    ],
+    "used": "德国热酒; 日本捣糕",
+    "rejected_because": null
+   },
+   {
+    "area": 27,
+    "query": "沙尘暴 电视剧 2025 段奕宏 豆瓣",
+    "top_results": [
+     "ifeng 2025 定档"
+    ],
+    "used": null,
+    "rejected_because": "shown 18 Dec"
+   },
+   {
+    "area": 27,
+    "query": "双雪涛 猎人 小说集",
+    "top_results": [
+     "澎湃: 宝珀理想国文学奖首奖 双雪涛《猎人》 (2020)"
+    ],
+    "used": "猎人",
+    "rejected_because": null
+   },
+   {
+    "area": 27,
+    "query": "黄雀 电视剧 2025 反扒",
+    "top_results": [
+     "京报网 2025-03-21",
+     "iQIYI 黄雀"
+    ],
+    "used": "黄雀",
+    "rejected_because": null
+   }
+  ],
+  "thoughts": "area 20 not shown (rules)",
+  "corner": {
+   "circle": [
+    "无病息灾",
+    "濠梁观鱼"
+   ],
+   "idioms": [
+    {
+     "idiom": "一国三公",
+     "explanation": "不知听谁"
+    },
+    {
+     "idiom": "尺幅千里",
+     "explanation": "小中见大"
+    }
+   ],
+   "pets": [
+    {
+     "pet": "狠轮转王",
+     "line": "热浪问斩"
+    },
+    {
+     "pet": "端庄智子",
+     "line": "热如三日"
+    }
+   ]
+  },
+  "contact": "肯",
+  "scores": [
+   {
+    "item": "三十六度",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "年尾十天",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "德国热酒",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "早归护觉",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "冷水浸脚",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "找肯唠嗑",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "补电解质",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "戴帽遮阳",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "互荐新剧",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "企鹅中暑",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "躲进冰箱",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "里面有我",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "六点月出",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "沙滩鸟巢",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "日本捣糕",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "按太冲穴",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "淡柠檬水",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "肯哥有空",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "少蘸咸酱",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "甜点换果",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "约跨年聊",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "浴室起雾",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "镜上有字",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "从里面写",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "猫把午后",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "编辑出海",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "小说猎人",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "叠成一团",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "三四一二",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "大澳渔村",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "阿塔卡马",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "狠轮转王",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "一国三公",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "银河最亮",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "热浪问斩",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "不知听谁",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "狗舌伸长",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "会议绝迹",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "剧集黄雀",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "晾成小旗",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "老将免签",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "清晨听鸟",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "迪拜清晨",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "端庄智子",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "尺幅千里",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "沙漠日出",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "热如三日",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "小中见大",
+    "score": 4,
+    "replaced": false
+   }
+  ],
+  "checks": {
+   "lines_12": true,
+   "cjk_only": true,
+   "simplified": true,
+   "no_fillers": true,
+   "no_dup_24h": true,
+   "layout_fixed": true,
+   "corner_6": true,
+   "read_all_files": true,
+   "health_computed": true,
+   "searches_logged": true,
+   "recommend_new_30d": true,
+   "pets_new_round": true,
+   "idioms_new_30d": true,
+   "privacy": true,
+   "festival": "none today (冬至 is 22 Dec; not shown the day before)"
+  }
+ },
+ {
   "time": "2026-12-21T01:23:00Z",
   "day_type": "Monday, holiday at family -> home-day rules",
   "layout": "4-character three-column",
@@ -14096,327 +14529,6 @@
    "rec_artHouse_not_seen": true,
    "looked_for_kin": true,
    "nothing_private": true
-  }
- },
- {
-  "time": "2026-12-18T00:28:13Z",
-  "day_type": "holiday weekday, kids home (home-type)",
-  "health": {
-   "facets": {
-    "sleep_last_h": 7.24,
-    "hrv_last3": [
-     27,
-     28,
-     28
-    ],
-    "hrv_28d_mean": 25.5,
-    "readiness_last3": [
-     88,
-     89,
-     87
-    ],
-    "resting_hr_last": 63,
-    "sleeping_hr_last": 59,
-    "steps_7d_mean": 5947,
-    "steps_28d_mean": 7844,
-    "ctl": 6.42,
-    "ctl_42d_peak": 8.6,
-    "min_ge120_17dec_session": 8.9,
-    "min_ge120_12dec_walk": 15.4,
-    "workout_logged_today": false
-   },
-   "finding": "Wellness unchanged since morning; sleep and fitness-trend findings already shown. Item 1 subtopic 飲食 (last two: 睡眠, 趨勢): two afternoons of hunger after a small lunch, so a pre-lunch cue to eat more staples. Movement: recovery good three days running, so a short high-knees set; page B side planks and one more fist push-up per set (progressive, wrist-free). Self-care: chest opener after feeding, switch arms when carrying.",
-   "line1_subtopic": "飲食"
-  },
-  "weather": "Open-Meteo: max 17, overcast, gusts up to 49, rain under 5 percent, UV index up to 9 at midday (UV item, first today); BOM: fire weather warning not for this district, marine wind only; CFA Central no total fire ban, moderate",
-  "calendar": "no events in next 40 h; no item",
-  "citations": "no scholar alert emails since last run",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news December 2026",
-    "top_results": [
-     "December 2026 biggest turn-based RPG releases (2 Dec 2026; all entries before 12 Dec)",
-     "Owlcat isometric sale 2026 (Aug 2026)",
-     "Swordhaven roadmap (Jun 2025)"
-    ],
-    "used": null,
-    "rejected_because": "older than 7 days or already covered"
-   },
-   {
-    "area": 5,
-    "query": "Pathfinder OR Rogue Trader OR Wasteland OR Underrail OR Pillars of Eternity mod patch December 17 2026",
-    "top_results": [
-     "Pillars of Eternity patch and turn-based mode (2025 to Jul 2026)"
-    ],
-    "used": null,
-    "rejected_because": "older than 7 days"
-   },
-   {
-    "area": 5,
-    "query": "site check Rock Paper Shotgun: site:rockpapershotgun.com RPG December 2026",
-    "top_results": [
-     "RPS Steam news feed (undated)",
-     "RPGamer round-up 6-13 Dec 2026"
-    ],
-    "used": null,
-    "rejected_because": "nothing new isometric within 7 days"
-   },
-   {
-    "area": 2,
-    "query": "RBA OR Fed OR oil OR Iran markets news December 18 2026",
-    "top_results": [
-     "RBA holds at 4.85 (8 Dec 2026)",
-     "AMP weekly market update (11 Dec 2026)",
-     "Westpac market outlook December 2026"
-    ],
-    "used": null,
-    "rejected_because": "no new rate move, war escalation or crash this week"
-   },
-   {
-    "area": 27,
-    "query": "幻之光 是枝裕和 1995 威尼斯 戀戀風塵 侯孝賢",
-    "top_results": [
-     "eiga.com film entry",
-     "Golden Horse masterclass transcript"
-    ],
-    "used": "幻之光; 戀戀風塵",
-    "rejected_because": null
-   },
-   {
-    "area": 27,
-    "query": "無光之海 Sunless Sea 中文 單車失竊記 吳明益 周夢蝶 孤獨國",
-    "top_results": [
-     "單車失竊記 (eslite, Goodreads)"
-    ],
-    "used": "單車失竊記",
-    "rejected_because": null
-   }
-  ],
-  "thoughts": {
-   "fresh": [
-    "桂桂愛得很重"
-   ],
-   "library": [
-    "撿到圓圓石頭 (from 撿到圓圓的石頭)"
-   ],
-   "live_source_tried": null
-  },
-  "corner": {
-   "lines": [
-    "看雲鬆肩",
-    "蹲下牽桂",
-    "迎風擺臂",
-    "看草泡茶",
-    "日日好日",
-    "雪泥鴻爪"
-   ],
-   "kinds": [
-    "moment",
-    "moment",
-    "moment",
-    "tips2",
-    "zen4",
-    "chengyu"
-   ],
-   "urgent": false,
-   "reason": "no event within 75 min, no rain, no danger; quota"
-  },
-  "scores": [
-   {
-    "item": "午飯多加主食",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "高抬腿做三組",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "三天恢復都好",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "中午紫外線強",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "桂桂愛得很重",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "看電影幻之光",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "餵完奶擴擴胸",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "和桂桂畫粉筆",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "讀單車失竊記",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "拍雲縫漏的光",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "聽一曲鏡中鏡",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "煮鍋番茄蛋湯",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "玩無光之海吧",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "樹蔭下讀十頁",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "睡前做嬰兒式",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "往事留下淡痕",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "側撐各三十秒",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "看蟲師一集吧",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "抱娃左右換手",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "帶桂海邊撿殼",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "撿到圓圓石頭",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "讀孤獨國詩集",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "拍林林的小腳",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "追昨日的美食",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "晚飯煎巴沙魚",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "眼罩先放枕邊",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "赤腳踩後院草",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "看戀戀風塵吧",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "開足球經理吧",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "拳撐多做兩個",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "做碗嫩蒸水蛋",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "往事留下淡痕",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "深蹲跳做三組",
-    "score": 2,
-    "replaced": true
-   },
-   {
-    "item": "剝橘滿手清香",
-    "score": 2,
-    "replaced": true
-   }
-  ],
-  "checks": {
-   "grid_format": true,
-   "corner_format": true,
-   "traditional": true,
-   "one_thought_A": true,
-   "try3_A": true,
-   "rec3_A": true,
-   "idiom_A": true,
-   "one_thought_B": true,
-   "try3_B": true,
-   "rec3_B": true,
-   "idiom_B": true,
-   "no_dup_across_pages": true,
-   "no_repeat_24h": true,
-   "rec_never_repeated": true,
-   "item1_subtopic_differs": true,
-   "privacy": true,
-   "corner_quota": true,
-   "read_health_folder": true,
-   "read_interests": true,
-   "health_computed": true,
-   "searches_logged": true,
-   "secrets_absent": true
   }
  }
 ]
