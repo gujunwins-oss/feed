@@ -1,72 +1,64 @@
 {
- "updated": "2026-12-21T04:23:00Z",
+ "updated": "2026-12-21T05:23:00Z",
  "day_type": "holiday (home-day rules)",
  "health_status": "ok",
  "items": [
   {
-   "title": "明天禁火",
+   "title": "周四满月",
    "area": 22,
-   "category": "天气",
-   "source": "CFA",
-   "url": "https://www.cfa.vic.gov.au/cfa/rssfeed/tfbfdrforecast_rss.xml",
-   "why": "明天中部地区全面禁火"
+   "category": "天象",
+   "source": "计算（ephem）",
+   "url": "",
+   "why": "下一次满月在周四中午，今晚月亮约九成圆"
   },
   {
-   "title": "密探",
+   "title": "凌晨金星",
+   "area": 22,
+   "category": "天象",
+   "source": "计算（ephem）",
+   "url": "",
+   "why": "金星凌晨三点多升起，是东方最亮的星"
+  },
+  {
+   "title": "压力平稳",
+   "area": 19,
+   "category": "健康",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "压力指数七点四五，和自己的月均差不多"
+  },
+  {
+   "title": "草木人间",
    "area": 27,
    "category": "推荐",
-   "source": "豆瓣 第78届戛纳获奖名单",
-   "url": "https://movie.douban.com/awards/cannes/78/nominees",
-   "why": "2025戛纳最佳导演和男演员，七十年代背景的黑色惊悚片"
+   "source": "澎湃 2024 影视佳作",
+   "url": "https://m.thepaper.cn/newsDetail_forward_29809540",
+   "why": "顾晓刚2024年新作，茶山与母子，诗意又冷峻"
   },
   {
-   "title": "新生",
+   "title": "繁城之下",
    "area": 27,
    "category": "推荐",
-   "source": "澎湃",
-   "url": "https://m.thepaper.cn/newsDetail_forward_27410910",
-   "why": "2024年悬疑剧，一个骗子的冷峻故事"
+   "source": "豆瓣",
+   "url": "https://www.douban.com/group/733700/",
+   "why": "2025年明代小城悬疑剧，口碑之作"
   },
   {
-   "title": "智利晚茶",
+   "title": "蒙古咸茶",
    "area": 32,
    "category": "世界生活",
-   "source": "Atlas Obscura",
-   "url": "https://www.atlasobscura.com/articles/what-is-la-once",
-   "why": "智利人傍晚的茶点餐叫once"
+   "source": "Wikipedia: Suutei tsai",
+   "url": "https://en.wikipedia.org/wiki/Suutei_tsai",
+   "why": "蒙古人天天喝加盐的奶茶"
   },
   {
-   "title": "越南矮凳",
+   "title": "荷兰生鲱",
    "area": 32,
    "category": "世界生活",
-   "source": "Vietcetera",
-   "url": "https://vietcetera.com/en/a-brief-history-of-the-vietnamese-plastic-stool",
-   "why": "越南人坐小塑料凳在街边喝咖啡吃饭"
-  },
-  {
-   "title": "抱娃十蹲",
-   "area": 19,
-   "category": "健康",
-   "source": "今日",
+   "source": "常识",
    "url": "",
-   "why": "心率变异高于月均，恢复好，带娃日只做顺手的小动作"
-  },
-  {
-   "title": "清汤火锅",
-   "area": 19,
-   "category": "健康",
-   "source": "今日",
-   "url": "",
-   "why": "吃火锅选清汤底更护肠胃"
-  },
-  {
-   "title": "鲜椒少盐",
-   "area": 19,
-   "category": "健康",
-   "source": "健康核心·减盐少腌",
-   "url": "",
-   "why": "新鲜辣椒比腌的少盐"
+   "why": "荷兰人拎着尾巴生吃腌鲱鱼"
   }
  ],
- "text": "明天禁火肯周日晚问他晚饭\n抱娃十蹲清汤火锅勤能补觉\n按内关穴西瓜补水越饿越晚\n巴黎凌晨面包店香智利晚茶\n周五圣诞节前问肯寄电子卡\n鲜椒少盐揉风池穴安居乐贷\n小口勤喝长呼静心到你售罄\n加德满都鸽群广场越南矮凳\n彩灯白天系里打盹电影密探\n假装睡着五四一守甘号列车\n马上就走怪力能井笑傲风月\n天都黑了揍完我治心情悠闲\n晚风还在邮件休战剧集新生\n路上堵车中超挖宝插花一课\n望梅止渴高启强强倾柯卫足\n年终奖金鱼我包了善于自保"
+ "text": "周四满月联系肯哥约跨年聊\n压力平稳凉拌木耳迎难而躺\n先吃蔬菜按委中穴计划必变\n狮城午间小贩中心荷兰生鲱\n凌晨金星给肯发图拍张月亮\n睡前冲凉搓涌泉穴未雨先淋\n多吃全谷补电解质刷牙想糖\n开罗晨光金字塔影蒙古咸茶\n狗尾扫地期刊歇业草木人间\n把热扫开回购条款马泰拉城\n家庭聚会馋比鲁斯驿寄梅花\n收入盘问饿我者毁遥寄思念\n冰在杯里教务打烊繁城之下\n叮叮唱歌截止抄底撒马尔罕\n一线海景常守朱朱遁世无闷\n侧身才见无聊无罪避世不愁"
 }
