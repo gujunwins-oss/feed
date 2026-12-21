@@ -1,64 +1,408 @@
 {
- "updated": "2026-12-21T05:23:00Z",
- "day_type": "holiday (home-day rules)",
+ "updated": "2026-12-21T07:23:00Z",
+ "day_type": "holiday at family (home-day rules)",
  "health_status": "ok",
  "items": [
   {
-   "title": "周四满月",
+   "title": "今夜闷热",
    "area": 22,
-   "category": "天象",
-   "source": "计算（ephem）",
+   "category": "晚报",
+   "source": "今日",
    "url": "",
-   "why": "下一次满月在周四中午，今晚月亮约九成圆"
+   "why": "今夜最低约二十五度，热浪警告仍在"
   },
   {
-   "title": "凌晨金星",
-   "area": 22,
-   "category": "天象",
-   "source": "计算（ephem）",
+   "title": "肯正深夜",
+   "area": 21,
+   "category": "联系",
+   "source": "今日",
    "url": "",
-   "why": "金星凌晨三点多升起，是东方最亮的星"
+   "why": "联系"
   },
   {
-   "title": "压力平稳",
+   "title": "留言早安",
+   "area": 21,
+   "category": "联系",
+   "source": "今日",
+   "url": "",
+   "why": "联系"
+  },
+  {
+   "title": "两晚缺觉",
    "area": 19,
-   "category": "健康",
-   "source": "intervals.icu",
+   "category": "睡眠",
+   "source": "今日",
    "url": "",
-   "why": "压力指数七点四五，和自己的月均差不多"
+   "why": "最近两晚睡了约六小时和六点四小时，低于月均七点三小时"
   },
   {
-   "title": "草木人间",
-   "area": 27,
-   "category": "推荐",
-   "source": "澎湃 2024 影视佳作",
-   "url": "https://m.thepaper.cn/newsDetail_forward_29809540",
-   "why": "顾晓刚2024年新作，茶山与母子，诗意又冷峻"
+   "title": "今晚早撤",
+   "area": 19,
+   "category": "睡眠",
+   "source": "今日",
+   "url": "",
+   "why": "接上一条：两晚缺觉，九点前睡最要紧"
   },
   {
-   "title": "繁城之下",
-   "area": 27,
-   "category": "推荐",
-   "source": "豆瓣",
-   "url": "https://www.douban.com/group/733700/",
-   "why": "2025年明代小城悬疑剧，口碑之作"
+   "title": "心静不凉",
+   "area": 33,
+   "category": "反向鸡汤",
+   "source": "库",
+   "url": "",
+   "why": "反向鸡汤"
   },
   {
-   "title": "蒙古咸茶",
+   "title": "烤鱼选对",
+   "area": 19,
+   "category": "饮食",
+   "source": "今日",
+   "url": "",
+   "why": "晚饭点了烤鱼配沙拉，好选择"
+  },
+  {
+   "title": "蝴蝶三分",
+   "area": 19,
+   "category": "照顾",
+   "source": "今日",
+   "url": "",
+   "why": "照顾"
+  },
+  {
+   "title": "想走饭来",
+   "area": 33,
+   "category": "墨菲定律",
+   "source": "库",
+   "url": "",
+   "why": "墨菲定律"
+  },
+  {
+   "title": "维也纳晨",
+   "area": 34,
+   "category": "世界此刻",
+   "source": "web",
+   "url": "",
+   "why": "世界此刻"
+  },
+  {
+   "title": "马车铃响",
+   "area": 34,
+   "category": "世界此刻",
+   "source": "web",
+   "url": "",
+   "why": "世界此刻"
+  },
+  {
+   "title": "日本柚浴",
    "area": 32,
    "category": "世界生活",
-   "source": "Wikipedia: Suutei tsai",
-   "url": "https://en.wikipedia.org/wiki/Suutei_tsai",
-   "why": "蒙古人天天喝加盐的奶茶"
+   "source": "web",
+   "url": "https://en.wikipedia.org/wiki/Yuzu_bath",
+   "why": "日本冬至泡柚子澡的习俗（明天是日本冬至）"
   },
   {
-   "title": "荷兰生鲱",
+   "title": "汽水开瓶",
+   "area": 30,
+   "category": "诗",
+   "source": "今日",
+   "url": "",
+   "why": "诗"
+  },
+  {
+   "title": "邮箱长草",
+   "area": 23,
+   "category": "工作",
+   "source": "今日",
+   "url": "",
+   "why": "工作"
+  },
+  {
+   "title": "箱中之羊",
+   "area": 27,
+   "category": "推荐",
+   "source": "web",
+   "url": "https://eiga.com/movie/104699/",
+   "why": "是枝裕和二〇二六年新片，入围戛纳主竞赛"
+  },
+  {
+   "title": "气泡排队",
+   "area": 30,
+   "category": "诗",
+   "source": "今日",
+   "url": "",
+   "why": "诗"
+  },
+  {
+   "title": "试四五一",
+   "area": 35,
+   "category": "足球经理",
+   "source": "web",
+   "url": "",
+   "why": "足球经理"
+  },
+  {
+   "title": "巴勒莫城",
+   "area": 28,
+   "category": "探索",
+   "source": "库",
+   "url": "",
+   "why": "探索"
+  },
+  {
+   "title": "下次再聚",
+   "area": 36,
+   "category": "套话翻译",
+   "source": "库",
+   "url": "",
+   "why": "套话翻译"
+  },
+  {
+   "title": "狠人华强",
+   "area": 31,
+   "category": "宠物",
+   "source": "今日",
+   "url": "",
+   "why": "宠物"
+  },
+  {
+   "title": "攀辕卧辙",
+   "area": 25,
+   "category": "成语",
+   "source": "库",
+   "url": "",
+   "why": "成语"
+  },
+  {
+   "title": "今年够了",
+   "area": 36,
+   "category": "套话翻译",
+   "source": "库",
+   "url": "",
+   "why": "套话翻译"
+  },
+  {
+   "title": "瓜冰透没",
+   "area": 31,
+   "category": "宠物",
+   "source": "今日",
+   "url": "",
+   "why": "宠物"
+  },
+  {
+   "title": "挽留好官",
+   "area": 25,
+   "category": "成语",
+   "source": "库",
+   "url": "",
+   "why": "成语"
+  },
+  {
+   "title": "诸邪退散",
+   "area": 25,
+   "category": "圆圈",
+   "source": "库",
+   "url": "",
+   "why": "圆圈"
+  },
+  {
+   "title": "明早木马",
+   "area": 23,
+   "category": "带娃预告",
+   "source": "今日",
+   "url": "",
+   "why": "带娃活动预告：周二上午九点"
+  },
+  {
+   "title": "给肯语音",
+   "area": 21,
+   "category": "联系",
+   "source": "今日",
+   "url": "",
+   "why": "联系"
+  },
+  {
+   "title": "娃喊叔叔",
+   "area": 21,
+   "category": "联系",
+   "source": "今日",
+   "url": "",
+   "why": "联系"
+  },
+  {
+   "title": "心跳更稳",
+   "area": 19,
+   "category": "恢复",
+   "source": "今日",
+   "url": "",
+   "why": "静息心率五十九，低于四周均值约六十五"
+  },
+  {
+   "title": "深睡偏少",
+   "area": 19,
+   "category": "睡眠",
+   "source": "今日",
+   "url": "",
+   "why": "昨晚深睡约二十六分钟，占比低于他平时约一成"
+  },
+  {
+   "title": "海阔房贵",
+   "area": 33,
+   "category": "反向鸡汤",
+   "source": "库",
+   "url": "",
+   "why": "反向鸡汤"
+  },
+  {
+   "title": "仰卧扭转",
+   "area": 19,
+   "category": "照顾",
+   "source": "今日",
+   "url": "",
+   "why": "照顾"
+  },
+  {
+   "title": "脚伸被外",
+   "area": 19,
+   "category": "睡眠",
+   "source": "今日",
+   "url": "",
+   "why": "睡眠"
+  },
+  {
+   "title": "停远就空",
+   "area": 33,
+   "category": "墨菲定律",
+   "source": "库",
+   "url": "",
+   "why": "墨菲定律"
+  },
+  {
+   "title": "厦门午后",
+   "area": 34,
+   "category": "世界此刻",
+   "source": "web",
+   "url": "",
+   "why": "世界此刻"
+  },
+  {
+   "title": "沙茶面香",
+   "area": 34,
+   "category": "世界此刻",
+   "source": "web",
+   "url": "",
+   "why": "世界此刻"
+  },
+  {
+   "title": "意式站喝",
    "area": 32,
    "category": "世界生活",
-   "source": "常识",
+   "source": "web",
+   "url": "https://www.foodrepublic.com/1666978/sitting-vs-standing-rome-coffee-cafes",
+   "why": "意大利人常在吧台站着喝浓缩咖啡，坐下更贵"
+  },
+  {
+   "title": "柠檬切开",
+   "area": 30,
+   "category": "诗",
+   "source": "今日",
    "url": "",
-   "why": "荷兰人拎着尾巴生吃腌鲱鱼"
+   "why": "诗"
+  },
+  {
+   "title": "领导休假",
+   "area": 23,
+   "category": "工作",
+   "source": "今日",
+   "url": "",
+   "why": "工作"
+  },
+  {
+   "title": "余红旧事",
+   "area": 27,
+   "category": "推荐",
+   "source": "web",
+   "url": "https://www.worldjournal.com/wj/amp/story/121617/9931110",
+   "why": "二〇二六年豆瓣高分国产剧，九十年代东北小城悬疑黑色幽默"
+  },
+  {
+   "title": "刀也酸醒",
+   "area": 30,
+   "category": "诗",
+   "source": "今日",
+   "url": "",
+   "why": "诗"
+  },
+  {
+   "title": "青训预报",
+   "area": 35,
+   "category": "足球经理",
+   "source": "web",
+   "url": "",
+   "why": "足球经理"
+  },
+  {
+   "title": "仙女港镇",
+   "area": 28,
+   "category": "探索",
+   "source": "库",
+   "url": "",
+   "why": "探索"
+  },
+  {
+   "title": "宾至如归",
+   "area": 36,
+   "category": "成语新解",
+   "source": "库",
+   "url": "",
+   "why": "成语新解"
+  },
+  {
+   "title": "草薙素子",
+   "area": 31,
+   "category": "宠物",
+   "source": "今日",
+   "url": "",
+   "why": "宠物"
+  },
+  {
+   "title": "凤泊鸾漂",
+   "area": 25,
+   "category": "成语",
+   "source": "库",
+   "url": "",
+   "why": "成语"
+  },
+  {
+   "title": "客人干活",
+   "area": 36,
+   "category": "成语新解",
+   "source": "库",
+   "url": "",
+   "why": "成语新解"
+  },
+  {
+   "title": "肉身过热",
+   "area": 31,
+   "category": "宠物",
+   "source": "今日",
+   "url": "",
+   "why": "宠物"
+  },
+  {
+   "title": "笔势飘逸",
+   "area": 25,
+   "category": "成语",
+   "source": "库",
+   "url": "",
+   "why": "成语"
+  },
+  {
+   "title": "健康长寿",
+   "area": 25,
+   "category": "圆圈",
+   "source": "库",
+   "url": "",
+   "why": "圆圈"
   }
  ],
- "text": "周四满月联系肯哥约跨年聊\n压力平稳凉拌木耳迎难而躺\n先吃蔬菜按委中穴计划必变\n狮城午间小贩中心荷兰生鲱\n凌晨金星给肯发图拍张月亮\n睡前冲凉搓涌泉穴未雨先淋\n多吃全谷补电解质刷牙想糖\n开罗晨光金字塔影蒙古咸茶\n狗尾扫地期刊歇业草木人间\n把热扫开回购条款马泰拉城\n家庭聚会馋比鲁斯驿寄梅花\n收入盘问饿我者毁遥寄思念\n冰在杯里教务打烊繁城之下\n叮叮唱歌截止抄底撒马尔罕\n一线海景常守朱朱遁世无闷\n侧身才见无聊无罪避世不愁"
+ "text": "今夜闷热肯正深夜留言早安\n两晚缺觉今晚早撤心静不凉\n烤鱼选对蝴蝶三分想走饭来\n维也纳晨马车铃响日本柚浴\n明早木马给肯语音娃喊叔叔\n心跳更稳深睡偏少海阔房贵\n仰卧扭转脚伸被外停远就空\n厦门午后沙茶面香意式站喝\n汽水开瓶邮箱长草箱中之羊\n气泡排队试四五一巴勒莫城\n下次再聚狠人华强攀辕卧辙\n今年够了瓜冰透没挽留好官\n柠檬切开领导休假余红旧事\n刀也酸醒青训预报仙女港镇\n宾至如归草薙素子凤泊鸾漂\n客人干活肉身过热笔势飘逸"
 }

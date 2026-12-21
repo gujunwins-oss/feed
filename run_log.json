@@ -1,5 +1,241 @@
 [
  {
+  "time": "2026-12-21T07:23:00Z",
+  "day_type": "holiday at family -> home-day rules",
+  "layout": "revision 21 Dec 14:12 + humor 14:31/14:38 + slot discipline 15:58",
+  "wake_gate": "up",
+  "health": {
+   "facets": {
+    "sleep_last_h": 6.43,
+    "sleep_prev_h": 5.99,
+    "sleep_28d_h": 7.27,
+    "hrv_last": 31,
+    "hrv_28d": 23.9,
+    "rhr_yday": 59,
+    "rhr_28d": 65.3,
+    "deep_last_min": 26,
+    "rem_last_min": 31,
+    "steps_7d": 5702,
+    "steps_28d": 7417,
+    "ctl": 6.25,
+    "ctl_42d_peak": 8.6,
+    "min_ge_120_7d": 16.5
+   },
+   "finding": "18:23 evening verdict: two short nights -> leave gathering early, asleep early (sleep, differs from last two first items 压力/活动); resting HR below month (good news); deep sleep short last night; dinner choice grilled fish praised; hot night -> feet-out trick; Yin butterfly + supine twist; no movement nag (home-day rules)",
+   "line1_subtopic": "睡眠"
+  },
+  "weather": {
+   "today": "35.5 now, Heatwave Warning current; tonight min about 25 -> 今夜闷热 (18:23 slot)",
+   "tomorrow": "39, TFB Central (shown 15:23, unchanged)"
+  },
+  "calendar": {
+   "personal": "kids outing tomorrow 09:00 (18:23 preview) -> 明早木马",
+   "work": "no events"
+  },
+  "work": {
+   "gmail_48h": "order receipts, land tax reminder, held-mail notice, a cc thread on a staffing matter (sensitive), a non-work session invite: nothing important",
+   "citations": "no new scholar alerts"
+  },
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news announcement December 2026",
+    "top_results": [
+     "Swordhaven full launch December",
+     "Revenge of the Firstborn announced",
+     "Calame launches Feb 2027 (2026-11)",
+     "Tainted Grail: A King Foretold spring 2027"
+    ],
+    "used": null,
+    "rejected_because": "FM slot filled with FM items; nothing new beyond backlog"
+   },
+   {
+    "area": 5,
+    "query": "Rock Paper Shotgun RPG news Pathfinder Owlcat Divinity December 21 2026 (site check: Rock Paper Shotgun)",
+    "top_results": [
+     "Owlcat: several CRPGs planned (2026-11-16)",
+     "GamesRadar Owlcat 10 years interview"
+    ],
+    "used": null,
+    "rejected_because": "not new this week"
+   },
+   {
+    "area": 2,
+    "query": "RBA interest rate oil price ASX news 21 December 2026",
+    "top_results": [
+     "RBA held 4.85% (8 Dec)",
+     "Aussie shares inch lower after hold"
+    ],
+    "used": null,
+    "rejected_because": "no change this week"
+   },
+   {
+    "area": 27,
+    "query": "2026 Venice award winners; 2026 Douban top mainland dramas; 63rd Golden Horse winners",
+    "top_results": [
+     "陌生女人 Golden Lion",
+     "可能的爱情 Grand Jury",
+     "余红旧事 7.8",
+     "善男信女 best feature"
+    ],
+    "used": "余红旧事",
+    "rejected_because": "other 4-char winners shown within 30 days"
+   },
+   {
+    "area": 27,
+    "query": "是枝裕和 箱の中の羊 2026",
+    "top_results": [
+     "eiga.com 箱の中の羊",
+     "Cannes 2026 competition selection"
+    ],
+    "used": "箱中之羊",
+    "rejected_because": null
+   },
+   {
+    "area": 32,
+    "query": "Japan yuzu bath winter solstice; Italians espresso standing at the bar",
+    "top_results": [
+     "Wikipedia Yuzu bath",
+     "Food Republic standing vs sitting Rome"
+    ],
+    "used": "日本柚浴; 意式站喝",
+    "rejected_because": null
+   }
+  ],
+  "thoughts": "area 20 not shown (rules)",
+  "corner": {
+   "circle": [
+    "诸邪退散",
+    "健康长寿"
+   ],
+   "idioms": [
+    {
+     "idiom": "攀辕卧辙",
+     "explanation": "挽留好官"
+    },
+    {
+     "idiom": "凤泊鸾漂",
+     "explanation": "笔势飘逸"
+    }
+   ],
+   "pets": [
+    {
+     "pet": "狠人华强",
+     "line": "瓜冰透没"
+    },
+    {
+     "pet": "草薙素子",
+     "line": "肉身过热"
+    }
+   ]
+  },
+  "contact": "肯",
+  "festival": "Yalda (kind 2) already shown this morning; not repeated within 24h",
+  "scores": [
+   {
+    "item": "replaced near-duplicates: 肯过冬至,晒张夏海,椰水解渴,凉巾敷颈,审稿冬眠,全系潜水,会议清零",
+    "score": 2,
+    "replaced": true
+   },
+   {
+    "item": "今夜闷热肯正深夜留言早安",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "两晚缺觉今晚早撤心静不凉",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "烤鱼选对蝴蝶三分想走饭来",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "维也纳晨马车铃响日本柚浴",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "明早木马给肯语音娃喊叔叔",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "心跳更稳深睡偏少海阔房贵",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "仰卧扭转脚伸被外停远就空",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "厦门午后沙茶面香意式站喝",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "汽水开瓶邮箱长草箱中之羊",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "气泡排队试四五一巴勒莫城",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "下次再聚狠人华强攀辕卧辙",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "今年够了瓜冰透没挽留好官",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "柠檬切开领导休假余红旧事",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "刀也酸醒青训预报仙女港镇",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "宾至如归草薙素子凤泊鸾漂",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "客人干活肉身过热笔势飘逸",
+    "score": 4,
+    "replaced": false
+   }
+  ],
+  "checks": {
+   "lines_12": true,
+   "cjk_only": true,
+   "simplified": true,
+   "cells_4": true,
+   "no_fillers": true,
+   "no_pointing": true,
+   "no_dup_within_run": true,
+   "no_dup_24h": true,
+   "corner_6": true,
+   "layout": true,
+   "searches_logged": true,
+   "privacy": true,
+   "first_health_subtopic_differs": true,
+   "slot_check": true
+  }
+ },
+ {
   "time": "2026-12-21T05:23:00Z",
   "day_type": "Monday holiday at family -> home-day rules",
   "layout": "revision 21 Dec 14:12 + humor 14:31/14:38 + slot discipline 15:58",
@@ -14776,307 +15012,6 @@
    "sequel_kin_considered": true,
    "new_half": true,
    "privacy_public": true
-  }
- },
- {
-  "time": "2026-12-18T04:23:00Z",
-  "day_type": "holiday, kids home (home-type)",
-  "health": {
-   "facets": {
-    "sleep_last_h": 7.24,
-    "sleep_7d_mean_h": 7.84,
-    "deep_share_last": 0.05,
-    "hrv_last": 28,
-    "hrv_28d_mean": 25.5,
-    "lnhrv7_in_band": true,
-    "sleeping_hr_last": 59,
-    "sleeping_hr_28d": 62.6,
-    "stress_index_last": 5.42,
-    "stress_index_28d": 7.96,
-    "steps_7d_mean": 5947,
-    "steps_28d_mean": 7922,
-    "ctl": 6.42,
-    "ctl_42d_peak": 8.6,
-    "ge120_min_rope_10min": 6.8,
-    "ge120_min_walk_50min": 15.4,
-    "workout_logged_today": true,
-    "wellness_changed_since_last_run": false,
-    "new_activity_since_last_run": false
-   },
-   "finding": "Data unchanged since 14:23; sleep, recovery, stress and trend findings all shown in the last 3 runs. Item 1 subtopic 活动 (last two 饮食, 压力): new conclusion from streams that rope gives about twice the minutes at or above 120 per minute as walking. No movement prompts (workout logged). Food: two sweets today and a finished kid's leftover, so gentle trend lines; hydration via bottle at hand after a thirsty morning; evening light dimming for the 21:00 goal.",
-   "line1_subtopic": "活动"
-  },
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news December 2026",
-    "top_results": [
-     "December 2026's Biggest Turn-Based RPG Releases (2026-12-02)",
-     "Owlcat Isometric Sale 2026 (2026-08-15)",
-     "Swordhaven: Iron Conspiracy roadmap (2025-06-12)"
-    ],
-    "used": null,
-    "rejected_because": "Rogue Trader final expansion 8 Dec is older than 7 days; other December releases are roguelikes or not isometric CRPGs; sale ended in August"
-   },
-   {
-    "area": 5,
-    "query": "Pillars of Eternity OR Pathfinder OR Rogue Trader OR Shadowrun mod patch update this week",
-    "top_results": [
-     "Pillars of Eternity patch articles (2024-2026)",
-     "Rogue Trader patch (older)"
-    ],
-    "used": null,
-    "rejected_because": "nothing within 7 days"
-   },
-   {
-    "area": 5,
-    "query": "site check: RPGWatch front page",
-    "top_results": [],
-    "used": null,
-    "rejected_because": "fetch refused"
-   },
-   {
-    "area": 2,
-    "query": "RBA interest rate oil price markets news December 18 2026",
-    "top_results": [
-     "RBA holds at 4.85% (2026-12-08)"
-    ],
-    "used": null,
-    "rejected_because": "no new rate change or shock this week; oil item already shown today"
-   },
-   {
-    "area": 27,
-    "query": "2025 Golden Horse Awards winners; Focus Taiwan 2026 Golden Horse winners",
-    "top_results": [
-     "63rd Golden Horse (2026-11-22): 善男信女 best feature, 双囍 best director, 离开即景 best documentary"
-    ],
-    "used": "善男信女, 双囍, 离开即景",
-    "rejected_because": null
-   },
-   {
-    "area": 27,
-    "query": "剧场版 物怪 唐伞 2024",
-    "top_results": [
-     "劇場版モノノ怪 唐傘 (2024)"
-    ],
-    "used": "剧场版 物怪 唐伞",
-    "rejected_because": null
-   },
-   {
-    "area": 27,
-    "query": "Broken Roads 中文",
-    "top_results": [
-     "Steam/GOG pages"
-    ],
-    "used": null,
-    "rejected_because": "mainland Chinese title not confirmed"
-   }
-  ],
-  "thoughts": {
-   "fresh": [
-    "海鸥顶风踏步 (today's wind)"
-   ],
-   "library": [
-    "冰块杯里叮当"
-   ],
-   "live_source_tried": "none this run (library and fresh sufficed)"
-  },
-  "corner": {
-   "idiom_a": "否极泰来",
-   "idiom_b": "恬然自足",
-   "explanations": {
-    "否极泰来": "坏运尽好运来",
-    "恬然自足": "心中恬淡知足"
-   }
-  },
-  "scores": [
-   {
-    "item": "跳绳效率最高",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "水壶放在手边",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "看善男信女吧",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "和桂摘小橘子",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "今天甜的够了",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "看物怪剧场版",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "试四七八呼吸",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "听一曲秋庭歌",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "抱娃多用腿劲",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "和桂吹泡泡吧",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "读血与蜜之地",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "泡杯菊花茶喝",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "看双囍这部片",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "拍林林的睡相",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "冰块杯里叮当",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "坏运尽好运来",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "娃剩的不用吃",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "看离开即景吧",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "晚饭后调暗灯",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "和桂躲猫猫吧",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "美食家剧场版",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "和娃做只风筝",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "看远处二十秒",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "我的出走日记",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "看晚霞慢慢退",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "读小说冬泳吧",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "七分饱就停筷",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "给桂读本绘本",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "看隔壁房间吧",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "睡前放段雨声",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "海鸥顶风踏步",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "心中恬淡知足",
-    "score": 4,
-    "replaced": false
-   }
-  ],
-  "checks": {
-   "grid_12x8": true,
-   "opencc_t2s_unchanged": true,
-   "corner": true,
-   "one_thought_per_page": true,
-   "three_try_three_rec": true,
-   "rec_kinds3_max1game": true,
-   "explore_one_on_B": true,
-   "half_new_A": true,
-   "half_new_B": true,
-   "no_cross_page_dup": true,
-   "no_24h_repeat_itemwise": true,
-   "try_14d": true,
-   "rec_not_30d": true,
-   "rec_not_in_interests_or_roster": true,
-   "explore_30d": true,
-   "dish_not_due": true,
-   "item1_subtopic_differs": true,
-   "searches_logged": true,
-   "privacy_scan": true,
-   "read_health_folder_interests_roster_libraries": true,
-   "computed_health": true,
-   "simplified_mainland": true,
-   "thought_good_aftertaste": true,
-   "rec_arthouse_not_seen": true,
-   "looked_for_kin": true
   }
  }
 ]
