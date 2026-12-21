@@ -1,88 +1,408 @@
 {
- "updated": "2026-12-21T07:23:00Z",
+ "updated": "2026-12-21T08:23:00Z",
  "day_type": "holiday at family -> home-day rules",
  "health_status": "ok",
  "items": [
   {
-   "title": "热夜薄被",
+   "title": "明日禁火",
    "area": 22,
-   "category": "晚报",
+   "category": "山火",
    "source": "今日",
    "url": "",
-   "why": "今夜最低约二十五度，热浪警告仍在"
+   "why": "明天中部区全面禁火，热浪警告仍在；月相约十二天，二十四日满月"
   },
   {
-   "title": "木马九点",
-   "area": 23,
-   "category": "带娃预告",
-   "source": "日历",
+   "title": "给婷发图",
+   "area": 21,
+   "category": "联系",
+   "source": "今日",
    "url": "",
-   "why": "明早九点有带娃活动"
+   "why": "联系名单轮换；工作邮箱无新的要紧邮件"
   },
   {
-   "title": "身体回血",
-   "area": 19,
-   "category": "恢复",
-   "source": "intervals.icu",
+   "title": "一帆风停",
+   "area": 20,
+   "category": "幽默",
+   "source": "今日",
    "url": "",
-   "why": "心率变异七日均值约二十八，高于四周均值约二十四"
+   "why": "库"
   },
   {
-   "title": "一周睡足",
-   "area": 19,
-   "category": "睡眠",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "七日平均睡眠约七点六小时，虽然最近两晚偏短"
-  },
-  {
-   "title": "明天清淡",
+   "title": "今天吃对",
    "area": 19,
    "category": "饮食",
    "source": "今日",
    "url": "",
-   "why": "连续两天吃到炸物"
+   "why": "intervals.icu 与饮食记录：今晚吃了烤鱼沙拉、炸物剥皮；明天约三十九度"
   },
   {
-   "title": "申硕来信",
-   "area": 34,
+   "title": "剥掉面衣",
+   "area": 19,
+   "category": "饮食",
+   "source": "今日",
+   "url": "",
+   "why": "intervals.icu 与饮食记录：今晚吃了烤鱼沙拉、炸物剥皮；明天约三十九度"
+  },
+  {
+   "title": "空调就凉",
+   "area": 20,
+   "category": "幽默",
+   "source": "今日",
+   "url": "",
+   "why": "库"
+  },
+  {
+   "title": "毛虫三分",
+   "area": 19,
+   "category": "练习",
+   "source": "今日",
+   "url": "",
+   "why": "intervals.icu 与饮食记录：今晚吃了烤鱼沙拉、炸物剥皮；明天约三十九度"
+  },
+  {
+   "title": "睡前关屏",
+   "area": 19,
+   "category": "照顾",
+   "source": "今日",
+   "url": "",
+   "why": "intervals.icu 与饮食记录：今晚吃了烤鱼沙拉、炸物剥皮；明天约三十九度"
+  },
+  {
+   "title": "兰州牛肉",
+   "area": 28,
+   "category": "探索",
+   "source": "今日",
+   "url": "",
+   "why": "探索库"
+  },
+  {
+   "title": "罗瓦涅米",
+   "area": 28,
+   "category": "世界此刻",
+   "source": "今日",
+   "url": "",
+   "why": "探索库"
+  },
+  {
+   "title": "驯鹿拉橇",
+   "area": 28,
+   "category": "世界此刻",
+   "source": "今日",
+   "url": "",
+   "why": "探索库"
+  },
+  {
+   "title": "函馆朝市",
+   "area": 28,
+   "category": "探索",
+   "source": "今日",
+   "url": "",
+   "why": "探索库"
+  },
+  {
+   "title": "月亮渐圆",
+   "area": 22,
+   "category": "天象",
+   "source": "今日",
+   "url": "",
+   "why": "明天中部区全面禁火，热浪警告仍在；月相约十二天，二十四日满月"
+  },
+  {
+   "title": "问源近况",
+   "area": 21,
+   "category": "联系",
+   "source": "今日",
+   "url": "",
+   "why": "联系名单轮换；工作邮箱无新的要紧邮件"
+  },
+  {
+   "title": "远方很贵",
+   "area": 20,
+   "category": "幽默",
+   "source": "今日",
+   "url": "",
+   "why": "库"
+  },
+  {
+   "title": "明午避晒",
+   "area": 19,
+   "category": "酷热",
+   "source": "今日",
+   "url": "",
+   "why": "intervals.icu 与饮食记录：今晚吃了烤鱼沙拉、炸物剥皮；明天约三十九度"
+  },
+  {
+   "title": "天鹅三分",
+   "area": 19,
+   "category": "练习",
+   "source": "今日",
+   "url": "",
+   "why": "intervals.icu 与饮食记录：今晚吃了烤鱼沙拉、炸物剥皮；明天约三十九度"
+  },
+  {
+   "title": "越困越醒",
+   "area": 20,
+   "category": "幽默",
+   "source": "今日",
+   "url": "",
+   "why": "库"
+  },
+  {
+   "title": "宵夜不吃",
+   "area": 19,
+   "category": "照顾",
+   "source": "今日",
+   "url": "",
+   "why": "intervals.icu 与饮食记录：今晚吃了烤鱼沙拉、炸物剥皮；明天约三十九度"
+  },
+  {
+   "title": "床头放水",
+   "area": 19,
+   "category": "照顾",
+   "source": "今日",
+   "url": "",
+   "why": "intervals.icu 与饮食记录：今晚吃了烤鱼沙拉、炸物剥皮；明天约三十九度"
+  },
+  {
+   "title": "荷兰无帘",
+   "area": 28,
+   "category": "探索",
+   "source": "今日",
+   "url": "",
+   "why": "探索库"
+  },
+  {
+   "title": "夏日开普",
+   "area": 28,
+   "category": "世界此刻",
+   "source": "今日",
+   "url": "",
+   "why": "探索库"
+  },
+  {
+   "title": "酒庄品酒",
+   "area": 28,
+   "category": "世界此刻",
+   "source": "今日",
+   "url": "",
+   "why": "探索库"
+  },
+  {
+   "title": "贝伦蛋挞",
+   "area": 28,
+   "category": "探索",
+   "source": "今日",
+   "url": "",
+   "why": "探索库"
+  },
+  {
+   "title": "盘里鱼骨",
+   "area": 30,
+   "category": "诗",
+   "source": "今日",
+   "url": "",
+   "why": "今日"
+  },
+  {
+   "title": "期刊放假",
+   "area": 21,
    "category": "工作",
-   "source": "邮箱",
+   "source": "今日",
    "url": "",
-   "why": "一封研究生申请询问待回"
+   "why": "联系名单轮换；工作邮箱无新的要紧邮件"
   },
   {
-   "title": "白日之下",
+   "title": "白塔之光",
    "area": 27,
-   "category": "电影",
-   "source": "WebSearch",
-   "url": "https://www.ourchinastory.com/cn/10981",
-   "why": "香港电影金像奖得主，冷峻写实"
+   "category": "推荐",
+   "source": "今日",
+   "url": "",
+   "why": "检索确认"
   },
   {
-   "title": "苦尽柑来",
+   "title": "还记得海",
+   "area": 30,
+   "category": "诗",
+   "source": "今日",
+   "url": "",
+   "why": "今日"
+  },
+  {
+   "title": "别乱承诺",
+   "area": 32,
+   "category": "足球经理",
+   "source": "今日",
+   "url": "",
+   "why": "常识"
+  },
+  {
+   "title": "种种可能",
    "area": 27,
-   "category": "剧集",
-   "source": "WebSearch",
+   "category": "推荐",
+   "source": "今日",
    "url": "",
-   "why": "二〇二五年韩剧，温暖治愈"
+   "why": "检索确认"
   },
   {
-   "title": "半场训话",
-   "area": 35,
-   "category": "足球经理",
-   "source": "常识",
+   "title": "稍等一下",
+   "area": 20,
+   "category": "幽默",
+   "source": "今日",
    "url": "",
-   "why": "足球经理老玩家技巧"
+   "why": "库"
   },
   {
-   "title": "角球无敌",
-   "area": 35,
-   "category": "足球经理",
-   "source": "常识",
+   "title": "弗罗斯特",
+   "area": 31,
+   "category": "宠物",
+   "source": "今日",
    "url": "",
-   "why": "足球经理玩家梗"
+   "why": "宠物名表"
+  },
+  {
+   "title": "盛宴难再",
+   "area": 25,
+   "category": "成语",
+   "source": "今日",
+   "url": "",
+   "why": "chengyu.txt"
+  },
+  {
+   "title": "半个小时",
+   "area": 20,
+   "category": "幽默",
+   "source": "今日",
+   "url": "",
+   "why": "库"
+  },
+  {
+   "title": "心里喊撤",
+   "area": 31,
+   "category": "宠物",
+   "source": "今日",
+   "url": "",
+   "why": "宠物名表"
+  },
+  {
+   "title": "好景难留",
+   "area": 25,
+   "category": "成语",
+   "source": "今日",
+   "url": "",
+   "why": "chengyu.txt"
+  },
+  {
+   "title": "晚风推门",
+   "area": 30,
+   "category": "诗",
+   "source": "今日",
+   "url": "",
+   "why": "今日"
+  },
+  {
+   "title": "审稿装睡",
+   "area": 21,
+   "category": "工作",
+   "source": "今日",
+   "url": "",
+   "why": "联系名单轮换；工作邮箱无新的要紧邮件"
+  },
+  {
+   "title": "不虚此行",
+   "area": 27,
+   "category": "推荐",
+   "source": "今日",
+   "url": "",
+   "why": "检索确认"
+  },
+  {
+   "title": "进来乘凉",
+   "area": 30,
+   "category": "诗",
+   "source": "今日",
+   "url": "",
+   "why": "今日"
+  },
+  {
+   "title": "主场加宽",
+   "area": 32,
+   "category": "足球经理",
+   "source": "今日",
+   "url": "",
+   "why": "常识"
+  },
+  {
+   "title": "奥伯拉丁",
+   "area": 27,
+   "category": "推荐",
+   "source": "今日",
+   "url": "",
+   "why": "检索确认"
+  },
+  {
+   "title": "掩耳盗铃",
+   "area": 20,
+   "category": "幽默",
+   "source": "今日",
+   "url": "",
+   "why": "库"
+  },
+  {
+   "title": "哥尔罗杰",
+   "area": 31,
+   "category": "宠物",
+   "source": "今日",
+   "url": "",
+   "why": "宠物名表"
+  },
+  {
+   "title": "无何有乡",
+   "area": 25,
+   "category": "成语",
+   "source": "今日",
+   "url": "",
+   "why": "chengyu.txt"
+  },
+  {
+   "title": "开会静音",
+   "area": 20,
+   "category": "幽默",
+   "source": "今日",
+   "url": "",
+   "why": "库"
+  },
+  {
+   "title": "明早启航",
+   "area": 31,
+   "category": "宠物",
+   "source": "今日",
+   "url": "",
+   "why": "宠物名表"
+  },
+  {
+   "title": "理想国度",
+   "area": 25,
+   "category": "成语",
+   "source": "今日",
+   "url": "",
+   "why": "chengyu.txt"
+  },
+  {
+   "title": "平安喜乐",
+   "area": 25,
+   "category": "圆圈",
+   "source": "今日",
+   "url": "",
+   "why": "chengyu.txt"
+  },
+  {
+   "title": "庄周梦蝶",
+   "area": 25,
+   "category": "圆圈",
+   "source": "今日",
+   "url": "",
+   "why": "chengyu.txt"
   }
  ],
- "text": "热夜薄被老肯将睡留句晚安\n身体回血明天清淡知足常饿\n婴儿三分定时上床刚坐猫来\n保加利亚酸奶早餐荷兰骑车\n木马九点跟肯约聊定个周末\n一周睡足补电解质吃亏是亏\n睡前冲凉每周吃鱼最热停电\n瓷都午后窑火正旺芬兰喝奶\n毛巾晾在申硕来信白日之下\n风里变脆半场训话东京钱汤\n平衡生活雷吉列特求浆得酒\n两边都欠汗毁发型得过所求\n冰淇淋在同事冬眠苦尽柑来\n手心投降角球无敌南翔小笼\n纯肉香肠马锡道道东山高卧\n面粉为主热浪欠揍隐居安闲"
+ "text": "明日禁火给婷发图一帆风停\n今天吃对剥掉面衣空调就凉\n毛虫三分睡前关屏兰州牛肉\n罗瓦涅米驯鹿拉橇函馆朝市\n月亮渐圆问源近况远方很贵\n明午避晒天鹅三分越困越醒\n宵夜不吃床头放水荷兰无帘\n夏日开普酒庄品酒贝伦蛋挞\n盘里鱼骨期刊放假白塔之光\n还记得海别乱承诺种种可能\n稍等一下弗罗斯特盛宴难再\n半个小时心里喊撤好景难留\n晚风推门审稿装睡不虚此行\n进来乘凉主场加宽奥伯拉丁\n掩耳盗铃哥尔罗杰无何有乡\n开会静音明早启航理想国度"
 }

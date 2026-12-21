@@ -1,5 +1,229 @@
 [
  {
+  "time": "2026-12-21T08:23:00Z",
+  "day_type": "holiday at family -> home-day rules",
+  "layout": "revision 21 Dec 19:13",
+  "wake_gate": "up",
+  "health": {
+   "facets": {
+    "sleep_last_h": 6.42,
+    "sleep_7d_h": 7.65,
+    "sleep_28d_h": 7.07,
+    "hrv_7d": 28.1,
+    "hrv_28d": 26.3,
+    "rhr_7d": 61.9,
+    "rhr_28d": 65.7,
+    "steps_7d": 5702,
+    "steps_28d": 8367,
+    "min_ge120_7d": 16.5,
+    "ctl": 6.25,
+    "workout_today": false
+   },
+   "finding": "evening verdict: food choices good today (fish and salad, batter stripped) -> 今天吃对/剥掉面衣 (subtopic 饮食, differs from 恢复/睡眠); sleep debt already shown in last 3 runs, not restated; tomorrow ~39 and Total Fire Ban -> 明午避晒; Yin caterpillar and swan; no movement nag (home-day rules, heat)",
+   "line1_subtopic": "饮食"
+  },
+  "weather": {
+   "now": "about 33, Heatwave Warning current",
+   "tomorrow": "max 39, gusts 63, Total Fire Ban Central district (CFA)"
+  },
+  "calendar": {
+   "personal": "kids outing tomorrow 09:00 (shown at 18:23; on-the-day items tomorrow)",
+   "work": "no events"
+  },
+  "work": {
+   "gmail_48h": "student enquiry already shown within 24h; nothing else important",
+   "citations": "no new scholar alerts"
+  },
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news announcement release date December 2026",
+    "top_results": [
+     "Swordhaven full launch December",
+     "Calame Feb 2027 (2026-11)",
+     "Tainted Grail: A King Foretold spring 2027"
+    ],
+    "used": null,
+    "rejected_because": "FM item available; nothing new this week"
+   },
+   {
+    "area": 5,
+    "query": "Rock Paper Shotgun CRPG Pillars Pathfinder Owlcat news this week (site check)",
+    "top_results": [
+     "Owlcat 10 years interview",
+     "Pillars turn-based mode (old)"
+    ],
+    "used": null,
+    "rejected_because": "not new this week"
+   },
+   {
+    "area": 2,
+    "query": "RBA Fed oil price markets news 22 December 2026",
+    "top_results": [
+     "RBA held 4.85% (8 Dec)",
+     "RBA December minutes Tuesday"
+    ],
+    "used": null,
+    "rejected_because": "no change this week"
+   },
+   {
+    "area": 27,
+    "query": "2025 金马奖 入围 最佳剧情片 片单 (+ 2026 nominee list fetched)",
+    "top_results": [
+     "金马62得奖名单",
+     "金马63提名名单"
+    ],
+    "used": null,
+    "rejected_because": "all 4-character titles already shown within 30 days"
+   },
+   {
+    "area": 27,
+    "query": "白衣苍狗 金马奖 2024 电影",
+    "top_results": [
+     "白衣苍狗 获金马最佳新导演"
+    ],
+    "used": null,
+    "rejected_because": "migrant-worker theme near blacklist"
+   }
+  ],
+  "recommend_note": "白塔之光 (2023 Berlin competition) and 不虚此行 (2023); no unseen, verified 2024-2026 four-character title found this run",
+  "thoughts": "area 20 not shown (rules)",
+  "corner": {
+   "circle": [
+    "平安喜乐",
+    "庄周梦蝶"
+   ],
+   "idioms": [
+    {
+     "idiom": "盛宴难再",
+     "explanation": "好景难留"
+    },
+    {
+     "idiom": "无何有乡",
+     "explanation": "理想国度"
+    }
+   ],
+   "pets": [
+    {
+     "pet": "弗罗斯特",
+     "line": "心里喊撤"
+    },
+    {
+     "pet": "哥尔罗杰",
+     "line": "明早启航"
+    }
+   ]
+  },
+  "contact": [
+   "婷",
+   "源"
+  ],
+  "festival": "Yalda already shown in WORLD NOW at 12:23; 冬至 tomorrow not shown the day before",
+  "scores": [
+   {
+    "item": "明日禁火给婷发图一帆风停",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "今天吃对剥掉面衣空调就凉",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "毛虫三分睡前关屏兰州牛肉",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "罗瓦涅米驯鹿拉橇函馆朝市",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "月亮渐圆问源近况远方很贵",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "明午避晒天鹅三分越困越醒",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "宵夜不吃床头放水荷兰无帘",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "夏日开普酒庄品酒贝伦蛋挞",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "盘里鱼骨期刊放假白塔之光",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "还记得海别乱承诺种种可能",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "稍等一下弗罗斯特盛宴难再",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "半个小时心里喊撤好景难留",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "晚风推门审稿装睡不虚此行",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "进来乘凉主场加宽奥伯拉丁",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "掩耳盗铃哥尔罗杰无何有乡",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "开会静音明早启航理想国度",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "三四二一 (formation, too close to earlier formations)",
+    "score": 3,
+    "replaced": true
+   }
+  ],
+  "checks": {
+   "lines_12": true,
+   "cjk_only": true,
+   "simplified": true,
+   "cells_4": true,
+   "no_fillers": true,
+   "no_pointing": true,
+   "no_dup_within_run": true,
+   "no_dup_24h": true,
+   "corner_6": true,
+   "layout": true,
+   "searches_logged": true,
+   "privacy": true,
+   "first_health_subtopic_differs": true,
+   "slot_check": true
+  }
+ },
+ {
   "time": "2026-12-21T07:23:00Z",
   "day_type": "holiday at family -> home-day rules",
   "layout": "revision 21 Dec 14:12 + humor 14:31/14:38 + slot discipline 15:58",
@@ -14583,326 +14807,6 @@
    "no_reread": true,
    "half_new_A": true,
    "half_new_B": true
-  }
- },
- {
-  "time": "2026-12-18T06:23:00Z",
-  "day_type": "holiday, kids home (home-type)",
-  "health": {
-   "facets": {
-    "sleep_last_h": 7.24,
-    "deep_last_min": 22,
-    "hrv_last": 28,
-    "hrv_28d_mean": 25.5,
-    "sleeping_hr_last4": [
-     61,
-     60,
-     59,
-     59
-    ],
-    "sleeping_hr_28d": 62.6,
-    "resting_hr_28d": 65.6,
-    "stress_index_last": 5.42,
-    "stress_index_28d": 8.0,
-    "steps_7d_mean": 5947,
-    "steps_28d_mean": 7844,
-    "ctl": 6.42,
-    "ctl_42d_peak": 8.6,
-    "workout_logged_today": true,
-    "wellness_changed_since_last_run": false,
-    "new_activity_since_last_run": false
-   },
-   "finding": "Item 1 subtopic 恢复 (last two 照顾, 活动): sleeping HR has fallen three nights running to about 1.7 SD below its 28-day mean, a good recovery sign not yet shown. Evening verdict: a demanding home day, so acknowledge it and protect the sleep block before the night feed (in bed by 20:30). Tomorrow is a home day: only child-friendly movement (squats holding the child). Page B: self-care due (shave in the shower, moisturiser at night), phone in grayscale and no scrolling after the night feed. No food line: dinner not yet logged and the trend lines were shown in the last 3 runs. No movement prompt today (workout logged).",
-   "line1_subtopic": "恢复"
-  },
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG announced December 2026",
-    "top_results": [
-     "Wolcen II roadmap (2026-12-07)",
-     "Tainted Grail: A King Foretold announced (2026-12)",
-     "Calame launches Feb 2027 (2026-11)"
-    ],
-    "used": null,
-    "rejected_because": "action RPGs or tactics, older than 7 days, or not isometric story CRPG"
-   },
-   {
-    "area": 5,
-    "query": "Pathfinder Rogue Trader Owlcat OR Pillars of Eternity OR Baldur's Gate 3 mod patch news this week December 2026",
-    "top_results": [
-     "BG3 free content patch 2026 (undated)",
-     "Pillars of Eternity patch (2025)",
-     "Owlcat 10 years interview (older)"
-    ],
-    "used": null,
-    "rejected_because": "no item dated within 7 days"
-   },
-   {
-    "area": 5,
-    "query": "site check RPGWatch: news December 18 2026",
-    "top_results": [
-     "RPGamer round-up Dec 6-13",
-     "RPGFan RPGs coming this week Dec 13-19",
-     "rpgsite news pages"
-    ],
-    "used": null,
-    "rejected_because": "no new isometric CRPG story within 7 days not already covered"
-   },
-   {
-    "area": 2,
-    "query": "RBA interest rate oil price market news December 18 2026",
-    "top_results": [
-     "RBA holds at 4.85% (2026-12-08)"
-    ],
-    "used": null,
-    "rejected_because": "no rate change, war escalation, oil shock or crash this week"
-   },
-   {
-    "area": 27,
-    "query": "金马奖 2026 获奖名单 最佳剧情片 最佳动画",
-    "top_results": [
-     "金马奖2026得奖名单 善男信女夺剧情片 (2026-11)"
-    ],
-    "used": null,
-    "rejected_because": "善男信女 already shown in last 30 days"
-   },
-   {
-    "area": 27,
-    "query": "Berlinale 2026 Golden Bear winner Encounters award 中文片名",
-    "top_results": [
-     "2026 Berlinale award winners (ASC)",
-     "Criterion: Berlinale 2026"
-    ],
-    "used": null,
-    "rejected_because": "no confirmed mainland Chinese titles; used 2024-2025 festival titles with known mainland names (日挂中天 Venice 2025 competition; 壮游 Cannes 2024 best director; 雷普利 2024 series)"
-   },
-   {
-    "area": 27,
-    "query": "日挂中天 威尼斯 豆瓣 壮游 九龙大众浪漫",
-    "top_results": [
-     "unrelated travel pages"
-    ],
-    "used": null,
-    "rejected_because": "search returned nothing useful; titles used are well established"
-   }
-  ],
-  "thoughts": {
-   "fresh_written": [],
-   "library_used": [
-    "邻居家的饭菜香 → 邻居家饭菜香",
-    "日落前的金色光 → 日落前金色光"
-   ],
-   "live_source_tried": null,
-   "note": "fresh lines from today felt forced; library lines chosen for good aftertaste"
-  },
-  "corner": {
-   "idiom_a": "舐犊情深",
-   "idiom_b": "大音希声",
-   "explanations": {
-    "舐犊情深": "父母疼娃情深",
-    "大音希声": "最美之音无声"
-   }
-  },
-  "weather": "no trigger at 17:23 (max 17, no rain, gusts under 60, Central fire danger moderate, no TFB; BOM fire weather warning not for this district)",
-  "calendar": "no events",
-  "citations": "no new scholar alerts",
-  "scores": [
-   {
-    "item": "睡眠心率在降",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "今天已经够累",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "八点半就上床",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "明天抱娃深蹲",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "看日挂中天吧",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "陪桂玩手影戏",
-    "score": 4,
-    "replaced": true
-   },
-   {
-    "item": "九龙大众浪漫",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "俯拍一桌晚饭",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "读台湾漫游录",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "陪林趴着玩吧",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "邻居家饭菜香",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "听九张明信片",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "睡前靠墙抬腿",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "玩行商浪人吧",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "读两章新网文",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "父母疼娃情深",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "洗澡顺便刮胡",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "看黑白片壮游",
-    "score": 5,
-    "replaced": true
-   },
-   {
-    "item": "写一首俳句吧",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "追番索玛丽吧",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "手机调成黑白",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "和桂堆个沙堡",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "看剧雷普利吧",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "睡前抹点面霜",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "读春秋来信吧",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "和桂看蚂蚁吧",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "日落前金色光",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "拍娃的背影吧",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "听鹅妈妈组曲",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "喂完奶不刷机",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "煮番茄豆腐汤",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "最美之音无声",
-    "score": 5,
-    "replaced": false
-   }
-  ],
-  "checks": {
-   "grid_shape": true,
-   "simplified": true,
-   "corner_in_lib": true,
-   "corner_expl_pos": true,
-   "corner_fresh_15d": true,
-   "one_thought_A": true,
-   "try3_A": true,
-   "rec3_A": true,
-   "rec_kinds3_A": true,
-   "max1game_A": true,
-   "half_new_A": true,
-   "one_thought_B": true,
-   "try3_B": true,
-   "rec3_B": true,
-   "rec_kinds3_B": true,
-   "max1game_B": true,
-   "half_new_B": true,
-   "explore_one_B": true,
-   "no_dup_pages": true,
-   "no_24h_repeat": true,
-   "rec_30d": true,
-   "explore_30d": true,
-   "rec_not_seen": true,
-   "no_reread": true,
-   "item1_subtopic": true,
-   "searches_logged": true,
-   "privacy": true,
-   "read_health_folder": true,
-   "read_interests_roster_libraries": true,
-   "computed_health": true,
-   "mainland_simplified": true,
-   "thought_good_aftertaste": true,
-   "sequels_kin_considered": true
   }
  }
 ]
