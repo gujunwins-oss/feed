@@ -1,5 +1,243 @@
 [
  {
+  "time": "2026-12-21T18:23:00Z",
+  "day_type": "Tuesday, holiday at family -> home-day rules",
+  "layout": "revision 21 Dec 19:13",
+  "wake_gate": "not up (no log entry dated today, no sleep synced, no steps) -> HEALTH cells are a four-line poem",
+  "health": {
+   "facets": {
+    "sleep_last_h": 6.43,
+    "sleep_prev_h": 5.99,
+    "sleep_7d_h": 7.65,
+    "sleep_28d_h": 7.24,
+    "hrv_7d": 28.1,
+    "hrv_28d": 23.9,
+    "rhr_7d": 61.7,
+    "rhr_28d": 65.1,
+    "steps_7d": 6179,
+    "steps_28d": 7250,
+    "ctl": 6.1
+   },
+   "finding": "computed; not shown before he is up",
+   "line1_subtopic": null
+  },
+  "weather": {
+   "now": "Open-Meteo daily limit exceeded (skipped)",
+   "bom": "Heatwave Warning current",
+   "cfa": "Total Fire Ban today, Central district"
+  },
+  "calendar": {
+   "personal": "kids outing 09:00 today (shown from first run after up)",
+   "work": "no events"
+  },
+  "work": {
+   "gmail_48h": "no important unanswered mail (cc threads, a cold enquiry, an invite)"
+  },
+  "festival": "冬至 (his own day) in TODAY on page B; fire ban takes page A",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news December 2026",
+    "top_results": [
+     "December 2026's Biggest Turn-Based RPG Releases",
+     "Swordhaven: Iron Conspiracy full launch in December",
+     "Owlcat 10-year interview"
+    ],
+    "used": null,
+    "rejected_because": "FM item available for the slot"
+   },
+   {
+    "area": 5,
+    "query": "RPG Codex news new CRPG announcement this week (site check)",
+    "top_results": [
+     "Kingsvein (Rad Codex)",
+     "New Blood Fallout-style RPG"
+    ],
+    "used": null,
+    "rejected_because": "not new / FM slot filled"
+   },
+   {
+    "area": 2,
+    "query": "oil price Iran markets news 22 December 2026",
+    "top_results": [
+     "oil near August low as glut outweighs Hormuz (Dec 2026)"
+    ],
+    "used": null,
+    "rejected_because": "no shock this week"
+   },
+   {
+    "area": 27,
+    "query": "坠落之声 Sound of Falling 戛纳 评审团奖",
+    "top_results": [
+     "HK01 康城评审团奖《坠落之声》影评"
+    ],
+    "used": "坠落之声",
+    "rejected_because": null
+   },
+   {
+    "area": 27,
+    "query": "黑鸽 Black Doves 第二季",
+    "top_results": [
+     "NME Black Doves season 2 review (Nov 2026)"
+    ],
+    "used": "黑鸽二季",
+    "rejected_because": null
+   },
+   {
+    "area": 32,
+    "query": "Football Manager 26 update patch December 2026",
+    "top_results": [
+     "FM26 December match engine update"
+    ],
+    "used": null,
+    "rejected_because": "evergreen tactic items chosen"
+   }
+  ],
+  "thoughts": {
+   "note": "shower thoughts retired from the watch"
+  },
+  "corner": {
+   "circle": [
+    "紫气东来",
+    "鹤千龟万"
+   ],
+   "idioms": [
+    {
+     "idiom": "斗转参横",
+     "explanation": "天快亮了"
+    },
+    {
+     "idiom": "抵足而眠",
+     "explanation": "情意深厚"
+    }
+   ],
+   "pets": [
+    {
+     "pet": "佟小湘玉",
+     "line": "电费心疼"
+    },
+    {
+     "pet": "峰不二子",
+     "line": "冷气归我"
+    }
+   ]
+  },
+  "contact": [
+   "肯",
+   "尼克"
+  ],
+  "scores": [
+   {
+    "item": "全面禁火给肯留言早虫被吃",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "趁太阳还没系鞋带刚睡门铃",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "海风先跑进了厨房釜山鱼市",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "塔林夜晚圣诞树亮盲人推拿",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "冬至饺子致电尼克苦尽苦来",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "桉树叶尖挂着一滴吐司朝下",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "太阳钻进去照镜子西安油泼",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "利马正午酸橘鱼生马六甲城",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "光脚一踩甲方在睡坠落之声",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "瓷砖还凉边锋内切读辛夷坞",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "早起打卡佟小湘玉斗转参横",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "半月作废电费心疼天快亮了",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "蜗牛拖着邮箱冬眠黑鸽二季",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "一行银线中卫出球画中世界",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "原价千元峰不二子抵足而眠",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "从未卖过冷气归我情意深厚",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "审稿在睡 (near-repeat of 审稿装睡 within 24 h)",
+    "score": 2,
+    "replaced": true
+   },
+   {
+    "item": "禁火省柴 (restated TODAY on same page)",
+    "score": 3,
+    "replaced": true
+   }
+  ],
+  "checks": {
+   "lines_12": true,
+   "cjk_only": true,
+   "simplified": true,
+   "no_fillers": true,
+   "no_pointing": true,
+   "no_dup_within_run": true,
+   "no_dup_24h": true,
+   "corner_6": true,
+   "layout": true,
+   "slot_check": true,
+   "searches_logged": true,
+   "privacy": true,
+   "read_all_files": true,
+   "cells_4": true,
+   "wake_gate_quiet": true,
+   "first_health_subtopic_differs": true
+  }
+ },
+ {
   "time": "2026-12-21T10:23:00Z",
   "day_type": "holiday at family -> home-day rules",
   "layout": "revision 21 Dec 19:13",
@@ -14263,341 +14501,6 @@
    "item1_subtopic_differs_last2": true,
    "corner_order_BBAAAB": true,
    "privacy_scan": true
-  }
- },
- {
-  "time": "2026-12-18T09:23:00Z",
-  "day_type": "holiday, kids home (home-type); tomorrow Saturday home day",
-  "health": {
-   "facets": {
-    "sleep_last_h": 7.24,
-    "sleep_7d_mean_h": 8.02,
-    "sleep_28d_mean_h": 7.26,
-    "deep_last_min": 22,
-    "hrv_last2": [
-     28,
-     28
-    ],
-    "hrv_28d_mean": 25.5,
-    "sleeping_hr_last": 59,
-    "sleeping_hr_28d": 62.6,
-    "stress_index_last": 5.42,
-    "stress_index_28d": 7.96,
-    "steps_7d_mean": 5947,
-    "steps_28d_mean": 7844,
-    "ctl": 6.42,
-    "ctl_42d_peak": 8.6,
-    "min_ge_120_last7d": 9.2,
-    "workout_logged_today": true,
-    "wellness_changed_since_last_run": false
-   },
-   "finding": "Item 1 subtopic 睡眠 (last two 饮食, 压力): 20:23 wash-and-teeth cue. New: HRV two nights above its 28-day mean (not yet shown as such). Sleep-protection moves for the block before the night feed (phone out of the bedroom, no clock-checking at the feed, no news before bed, morning light). Floss not yet logged tonight. Tomorrow home day: protect the midday nap; no movement prompts (workout logged, home day).",
-   "line1_subtopic": "睡眠"
-  },
-  "weather": {
-   "tonight_min": 14.0,
-   "gusts_max": 49.7,
-   "rain_prob": 0,
-   "bom_warning_area": false,
-   "fire_ban_central": false,
-   "fire_danger_central": "moderate",
-   "thunderstorm_asthma": "page not reachable, skipped",
-   "item": "none due at 20:23"
-  },
-  "calendar": "no events in next 90 minutes",
-  "citations": "no new scholar alert emails",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news December 2026",
-    "top_results": [
-     "Wolcen II roadmap (2026-12-07)",
-     "December 2026 biggest turn-based RPG releases (2026-12-02)",
-     "RPGamer Round-Up Dec 6-13 (2026-12)"
-    ],
-    "used": null,
-    "rejected_because": "fetched December list: all PC entries dated 1-10 Dec, nothing isometric story CRPG within the window not already covered"
-   },
-   {
-    "area": 5,
-    "query": "Underrail OR Encased OR ATOM RPG OR Tides of Numenera OR Wasteland update mod December 2026",
-    "top_results": [
-     "Underrail dev log 1.3 (older)",
-     "Underrail final patch (older)"
-    ],
-    "used": null,
-    "rejected_because": "nothing within 7 days"
-   },
-   {
-    "area": 5,
-    "query": "site check 游民星空: CRPG 新闻 2026年12月",
-    "top_results": [
-     "Tainted Grail: A King Foretold announced",
-     "Armored Core Prisoner's Vigil 2027"
-    ],
-    "used": null,
-    "rejected_because": "action or console titles, not isometric CRPG"
-   },
-   {
-    "area": 2,
-    "query": "RBA Fed rate decision oil price markets December 19 2026",
-    "top_results": [
-     "RBA holds at 4.85% (2026-12-08)",
-     "Westpac cliff notes (2026-12-11)"
-    ],
-    "used": null,
-    "rejected_because": "no rate change, war escalation, oil shock or crash this week"
-   },
-   {
-    "area": 27,
-    "query": "2025 戛纳 一种关注 地平线 获奖 影片 中文片名 豆瓣",
-    "top_results": [
-     "豆瓣 第78届戛纳电影节获奖名单: 金棕榈 普通事故; 评审团奖 接近终点、望向太阳"
-    ],
-    "used": "普通事故; 望向太阳",
-    "rejected_because": "接近终点 skipped (rave setting)"
-   },
-   {
-    "area": 27,
-    "query": "2025 年度 诗集 推荐 豆瓣 新出版 现代诗",
-    "top_results": [
-     "豆瓣书单 2024年诗歌类图书存目: 雪地里的橙 (2025-10), 我们所有人 (2025-12), 乘一根刺穿越大海 (2024-11)"
-    ],
-    "used": "雪地里的橙",
-    "rejected_because": null
-   }
-  ],
-  "recommend_kinds": {
-   "A": [
-    "film 普通事故 2025",
-    "poetry 雪地里的橙 2025",
-    "music 献给阿丽娜 (kin of 镜中镜 composer)"
-   ],
-   "B": [
-    "film 望向太阳 2025",
-    "tv 沙尘暴 2025",
-    "anime 奇诺之旅 (kin of 虫师, wandering)"
-   ]
-  },
-  "thoughts": {
-   "fresh_written": "别人家灯也暖",
-   "library_used": "九点被窝最贵 (from 九点的被窝比十点的更值钱)",
-   "live_source_tried": null
-  },
-  "poems": [
-   "小手凉成贝壳",
-   "灯给夜打补丁"
-  ],
-  "explore": "点一支线香吧",
-  "corner": {
-   "idiom_a": "冬日可爱",
-   "idiom_b": "放情丘壑",
-   "explanations": {
-    "冬日可爱": "如冬阳暖人心",
-    "放情丘壑": "纵情山水之间"
-   }
-  },
-  "scores": [
-   {
-    "item": "现在就去洗漱",
-    "score": 4,
-    "replaced": null
-   },
-   {
-    "item": "心率变异回升",
-    "score": 4,
-    "replaced": null
-   },
-   {
-    "item": "手机留在客厅",
-    "score": 4,
-    "replaced": null
-   },
-   {
-    "item": "明早拍逆光浪",
-    "score": 4,
-    "replaced": null
-   },
-   {
-    "item": "看普通事故吧",
-    "score": 4,
-    "replaced": null
-   },
-   {
-    "item": "今晚记得牙线",
-    "score": 4,
-    "replaced": null
-   },
-   {
-    "item": "读雪地里的橙",
-    "score": 4,
-    "replaced": null
-   },
-   {
-    "item": "别人家灯也暖",
-    "score": 4,
-    "replaced": null
-   },
-   {
-    "item": "夜奶后不看表",
-    "score": 4,
-    "replaced": null
-   },
-   {
-    "item": "听献给阿丽娜",
-    "score": 4,
-    "replaced": null
-   },
-   {
-    "item": "带桂赤脚踩沙",
-    "score": 4,
-    "replaced": null
-   },
-   {
-    "item": "和桂揉面团吧",
-    "score": 4,
-    "replaced": null
-   },
-   {
-    "item": "关灯静坐一会",
-    "score": 4,
-    "replaced": null
-   },
-   {
-    "item": "小手凉成贝壳",
-    "score": 4,
-    "replaced": null
-   },
-   {
-    "item": "明早煮碗燕麦",
-    "score": 4,
-    "replaced": null
-   },
-   {
-    "item": "如冬阳暖人心",
-    "score": 4,
-    "replaced": null
-   },
-   {
-    "item": "把今天放下吧",
-    "score": 4,
-    "replaced": null
-   },
-   {
-    "item": "看望向太阳吧",
-    "score": 4,
-    "replaced": null
-   },
-   {
-    "item": "明早先晒晒光",
-    "score": 4,
-    "replaced": null
-   },
-   {
-    "item": "追剧沙尘暴吧",
-    "score": 4,
-    "replaced": null
-   },
-   {
-    "item": "睡前不看新闻",
-    "score": 4,
-    "replaced": null
-   },
-   {
-    "item": "看奇诺之旅吧",
-    "score": 4,
-    "replaced": null
-   },
-   {
-    "item": "点一支线香吧",
-    "score": 4,
-    "replaced": null
-   },
-   {
-    "item": "和桂听海螺声",
-    "score": 4,
-    "replaced": null
-   },
-   {
-    "item": "躺着做蝴蝶式",
-    "score": 4,
-    "replaced": null
-   },
-   {
-    "item": "拍邻家圣诞灯",
-    "score": 4,
-    "replaced": null
-   },
-   {
-    "item": "九点被窝最贵",
-    "score": 4,
-    "replaced": null
-   },
-   {
-    "item": "灯给夜打补丁",
-    "score": 4,
-    "replaced": null
-   },
-   {
-    "item": "明天陪娃午睡",
-    "score": 4,
-    "replaced": null
-   },
-   {
-    "item": "和桂数海鸥吧",
-    "score": 4,
-    "replaced": null
-   },
-   {
-    "item": "睡前写两行字",
-    "score": 4,
-    "replaced": null
-   },
-   {
-    "item": "纵情山水之间",
-    "score": 4,
-    "replaced": null
-   },
-   {
-    "item": "明早带娃踩沙",
-    "score": 3,
-    "replaced": "带桂赤脚踩沙"
-   },
-   {
-    "item": "听着浪声数息",
-    "score": 3,
-    "replaced": "关灯静坐一会"
-   }
-  ],
-  "checks": {
-   "grid_format": true,
-   "simplified": true,
-   "corner_idioms_in_library": true,
-   "idiom_expl_bottom_right": true,
-   "pageA_one_thought": true,
-   "pageA_one_poem": true,
-   "pageA_try_ge3": true,
-   "pageA_rec_ge3": true,
-   "pageB_one_thought": true,
-   "pageB_one_poem": true,
-   "pageB_try_ge3": true,
-   "pageB_rec_ge3": true,
-   "explore_one_on_B": true,
-   "rec_not_in_30d": true,
-   "no_dup_across_pages": true,
-   "poems_new": true,
-   "rec_not_in_interests_or_roster": true,
-   "no_item_repeat_24h": true,
-   "try_not_repeated_14d": true,
-   "item1_subtopic_differs": true,
-   "required_searches_logged": true,
-   "no_reread_suggestions": true,
-   "at_most_one_game": true,
-   "kinds_ge3_per_page": true,
-   "half_new_2024_2026": true,
-   "privacy_scan": true,
-   "read_all_inputs": true,
-   "computed_health": true
   }
  }
 ]
