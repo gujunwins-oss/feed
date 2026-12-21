@@ -1,5 +1,425 @@
 [
  {
+  "time": "2026-12-21T00:25:00Z",
+  "actual_start": "2026-12-21T00:23Z",
+  "note": "scheduled 11:23 firing; an earlier run at 00:04Z had already filled this slot, so every item here is new",
+  "day_type": "Monday holiday at family -> home-day rules",
+  "wake_gate": "up (life-log 07:03, sleep synced)",
+  "health": {
+   "facets": {
+    "sleep_last_h": 6.43,
+    "sleep_prev_h": 5.99,
+    "sleep_28d_h": 7.27,
+    "hrv_last": 31,
+    "hrv_28d": 23.9,
+    "rhr_7d": 61.9,
+    "rhr_28d": 65.2,
+    "steps_7d": 5702,
+    "steps_28d": 7417,
+    "min_ge_120_7d": 17,
+    "min_ge_100_7d": 32,
+    "active_days_7d": 4,
+    "ctl": 6.2
+   },
+   "finding": "recovery strong but two short nights and little high-effort time this week; hot afternoon -> cooling, no sugary drinks, short indoor strength tonight, catch up on sleep",
+   "line1_subtopic": "强度"
+  },
+  "weather": {
+   "today": "max 34 around 15-17h, UV 9 (shown 09:23), no rain",
+   "tomorrow": "max 39, gusts about 60 (shown 11:04)",
+   "bom": "Heatwave Warning (VIC) current (heat shown 11:04, within 3 h)",
+   "cfa_central": "no TFB today or tomorrow"
+  },
+  "calendar": {
+   "personal": "no events today; kids outing tomorrow (shown on the day)",
+   "work": "no events"
+  },
+  "work": {
+   "gmail_48h": "one cc thread between colleagues (not for him; sensitive kind), statements and notifications; nothing important",
+   "citations": "no new scholar alerts"
+  },
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG announced release date 2027 news",
+    "top_results": [
+     "Calame Feb 2027 (Gematsu Nov 2026)",
+     "Arisen Force: Vonimir Jan 18 2027 (Gematsu Dec 2026)",
+     "Tainted Grail: A King Foretold spring 2027 (RPG Site)"
+    ],
+    "used": null,
+    "rejected_because": "FM items available, game slot not needed; Calame already shown"
+   },
+   {
+    "area": 5,
+    "query": "Pillars of Eternity OR Pathfinder OR Rogue Trader OR Baldur's Gate news December 2026",
+    "top_results": [
+     "Pillars turn-based mode (old)",
+     "Owlcat 10 years interview"
+    ],
+    "used": null,
+    "rejected_because": "not new"
+   },
+   {
+    "area": 5,
+    "query": "site:rockpapershotgun.com RPG December 2026 (site check: Rock Paper Shotgun)",
+    "top_results": [
+     "RPGamer round-up Dec 6-13",
+     "PC Gamer December archive"
+    ],
+    "used": null,
+    "rejected_because": "nothing new"
+   },
+   {
+    "area": 2,
+    "query": "RBA Fed oil price markets news 21 December 2026",
+    "top_results": [
+     "RBA held 4.85% on 8 Dec",
+     "Westpac market outlook Dec 2026"
+    ],
+    "used": null,
+    "rejected_because": "no change this week"
+   },
+   {
+    "area": 27,
+    "query": "本巴 刘亮程 茅盾文学奖 长篇小说",
+    "top_results": [
+     "中国作家网 2023-08-14 茅奖"
+    ],
+    "used": "本巴",
+    "rejected_because": null
+   },
+   {
+    "area": 27,
+    "query": "棋士 电视剧 2025 王宝强 豆瓣 评分",
+    "top_results": [
+     "腾讯新闻 2025-04-12",
+     "杭州网 2025-03-29"
+    ],
+    "used": "棋士",
+    "rejected_because": null
+   },
+   {
+    "area": 32,
+    "query": "Swedish fika coffee break tradition; Spain siesta afternoon nap custom",
+    "top_results": [
+     "Tasting Table fika",
+     "Culture Trip breaks around the world"
+    ],
+    "used": "瑞典茶歇; 西班午睡",
+    "rejected_because": null
+   },
+   {
+    "area": 35,
+    "query": "Football Manager 26 loan young players development game time tips",
+    "top_results": [
+     "FM official: top tips youth development FM26",
+     "sortitoutsi loan vs keep"
+    ],
+    "used": "小将外租",
+    "rejected_because": null
+   }
+  ],
+  "thoughts": "area 20 not shown (rules)",
+  "corner": {
+   "daoist": [
+    "百无禁忌",
+    "道法自然"
+   ],
+   "idioms": [
+    {
+     "idiom": "一馈十起",
+     "explanation": "事务繁忙"
+    },
+    {
+     "idiom": "澡雪精神",
+     "explanation": "洗净心灵"
+    }
+   ],
+   "pets": [
+    {
+     "pet": "哈杜博阿",
+     "line": "今天查案"
+    },
+    {
+     "pet": "野性希里",
+     "line": "热就瞬移"
+    }
+   ]
+  },
+  "contact": "肯",
+  "scores": [
+   {
+    "item": "伊朗长夜",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "每周两练",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "瑞典茶歇",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "一根香蕉",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "邮箱结冰",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "剧棋士",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "强度偏低",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "睡前臀桥",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "约肯视频",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "弯成小船",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "五二一二",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "平遥古城",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "冰巾敷颈",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "不喝甜饮",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "那边周日",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "早晨咬开",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "哈杜博阿",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "一馈十起",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "影子跟我",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "我停它走",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "先去冲凉",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "香到中午",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "今天查案",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "事务繁忙",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "北边长夜",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "明早燕麦",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "西班午睡",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "红色彩球",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "领导放过",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "书本巴",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "两晚觉短",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "今晚补回",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "给肯留言",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "照见小脸",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "小将外租",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "金继修碗",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "火腿少夹",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "阴凉处坐",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "晒娃新照",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "娃一伸手",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "野性希里",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "澡雪精神",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "驯鹿罢工",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "嫌澳洲热",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "改骑袋鼠",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "它就打转",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "热就瞬移",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "洗净心灵",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "牛油果树/撑一把伞/桂桂蹲下/捡起光斑",
+    "score": 2,
+    "replaced": true
+   },
+   {
+    "item": "挂在夏天",
+    "score": 3,
+    "replaced": true
+   }
+  ],
+  "checks": {
+   "line_len_12": true,
+   "cjk_and_padding": true,
+   "simplified_t2s_unchanged": true,
+   "no_fillers": true,
+   "no_pointing": true,
+   "no_digits_latin": true,
+   "no_cross_page_dup": true,
+   "no_24h_repeat": true,
+   "corner_daoist": true,
+   "searches_logged": true,
+   "read_all_files": true,
+   "health_computed": true,
+   "fm_ok": true,
+   "layout_ok": true,
+   "privacy_ok": true,
+   "recommend_new_half": true
+  }
+ },
+ {
   "time": "2026-12-21T00:23:00Z",
   "actual_start": "2026-12-21T00:04Z",
   "day_type": "Monday, holiday at family -> home-day rules",
@@ -13869,357 +14289,6 @@
    "privacy_scan": true,
    "read_every_health_file": true,
    "computed_health_check": true,
-   "news_none_qualified": true,
-   "privacy_public_files": true
-  }
- },
- {
-  "time": "2026-12-17T22:33:08Z",
-  "day_type": "daycare weekday (holiday; kids home; movement treated as home-type)",
-  "health": {
-   "facets": {
-    "sleep_last_h": 7.24,
-    "rem_last_min": 76,
-    "rem_7d_mean_min": 110,
-    "deep_last_min": 22,
-    "hrv_last3": [
-     27,
-     28,
-     28
-    ],
-    "hrv_28d_mean": 25.5,
-    "resting_hr_7d": 65.3,
-    "sleeping_hr_7d": 60.7,
-    "sleeping_hr_28d": 62.6,
-    "stress_index_last": 5.42,
-    "strain_score_private": -0.8,
-    "readiness_7d": 83.6,
-    "steps_7d_mean": 5947,
-    "steps_28d_mean": 7844,
-    "ctl": 6.42,
-    "ctl_42d_peak": 8.6,
-    "ctl_change_from_peak_pct": -25,
-    "load_yesterday": 6,
-    "min_ge120_yesterday": 9.2,
-    "min_ge120_12dec_walk": 15.4,
-    "workout_logged_today": false
-   },
-   "finding": "Late-morning facet (recovery and movement). Item 1 subtopic 趨勢 (last two item 1: 壓力, 恢復). Fitness score has slid about 25 percent from its 42-day peak and fell again today despite yesterday's backyard session, whose load roughly equals the daily load needed to hold it, so the move is a little movement every day (child-friendly squats while holding the toddler). Body-and-mind: REM last night about 76 min vs about 110 min 7-day mean (new vs deep-sleep and stress findings already shown) -> short afternoon eyes-closed rest. Stress, recovery, steps-down, deep-sleep findings shown in the last 3 runs, not restated. Holiday with kids home: no inactivity nagging.",
-   "line1_subtopic": "趨勢"
-  },
-  "weather": "Open-Meteo daily limit hit; AccuWeather hourly: max about 19, cloudy, S gusts 41-46, rain 0 percent, UV max 3.5; BOM only marine wind warning summary; CFA Central no total fire ban (moderate); no trigger, no weather item. Next week shows a 39 degree day on Tuesday 22 Dec (watch from that day).",
-  "calendar": "no events in the next 40 h; no item",
-  "citations": "no scholar alert emails in the last 2 days",
-  "searches": [
-   {
-    "area": 2,
-    "query": "Bank of Japan rate decision December 18 2026",
-    "top_results": [
-     "BoJ rate decision calendar entry 18 Dec 2026 (forexfundamentals)",
-     "Bank of Japan Rate Decision December 2026 (financecalendar)"
-    ],
-    "used": null,
-    "rejected_because": "decision not yet announced at run time (due in Tokyo afternoon)"
-   },
-   {
-    "area": 2,
-    "query": "oil prices Iran stock market news December 18 2026",
-    "top_results": [
-     "Brent falls 2% to 88.4 as Iran war risk premium eases (HDFC Sky, 11 Dec 2026)",
-     "Oil prices fall as fears of wider war ease (Hurriyet, 13 Dec 2026)",
-     "Oil rangebound as US crushes Iran lifeline (Ship & Bunker)"
-    ],
-    "used": null,
-    "rejected_because": "oil-down development already shown; nothing new within 24 h"
-   },
-   {
-    "area": 1,
-    "query": "Anthropic Claude announcement December 2026",
-    "top_results": [
-     "Anthropic news index (undated)",
-     "Claude Opus 5.5 unveiled (BNN Bloomberg, 22 Sep 2026)"
-    ],
-    "used": null,
-    "rejected_because": "older than 7 days"
-   },
-   {
-    "area": 1,
-    "query": "new AI model release this week Gemini OpenAI DeepSeek Qwen December 2026 (+ fetched thursdai.news/releases/2026-12)",
-    "top_results": [
-     "Black Forest Labs acquires mimic robotics (10 Dec 2026)",
-     "Claude Explore gallery (9 Dec 2026)",
-     "Qwen4-35B-A3B open weights (4 Dec 2026)"
-    ],
-    "used": null,
-    "rejected_because": "no model release from the watched labs dated 11-18 Dec; acquisition is business news; others older than 7 days"
-   },
-   {
-    "area": 5,
-    "query": "isometric CRPG news December 2026 patch release (+ site check PC Gamer December 2026 calendar, Turn Based Lovers December list)",
-    "top_results": [
-     "Rogue Trader: Processional of the Damned expansion (8 Dec 2026)",
-     "Legends of the Round Table free DLC (10 Dec 2026)",
-     "Caves of Qud: Diaspora (9 Dec 2026)"
-    ],
-    "used": null,
-    "rejected_because": "Rogue Trader expansion 10 days old (outside 7-day window); others roguelike or not story CRPG"
-   },
-   {
-    "area": 11,
-    "query": "sleep exercise study meta-analysis December 2026 (+ fetched Sleep Medicine Reviews PDF)",
-    "top_results": [
-     "Morning vs evening exercise on sleep: systematic review and meta-analysis, Sleep Med Rev 2026 (online 20 Aug 2026)"
-    ],
-    "used": null,
-    "rejected_because": "published Aug 2026, older than 7 days"
-   },
-   {
-    "area": 18,
-    "query": "professor business school Level E Australia job December 2026 (+ THE UniJobs Australia listing fetch)",
-    "top_results": [
-     "Deakin Discipline Group Chair and Professor in Management (careers.deakin.edu.au, date unknown)",
-     "Western Sydney Professor in AI, Digital Technologies and Analytics (date unknown)"
-    ],
-    "used": null,
-    "rejected_because": "THE UniJobs fetch blocked; posting dates unverifiable within 7 days"
-   }
-  ],
-  "thoughts": {
-   "fresh_written": [
-    "南風吹來海味",
-    "陰天最適合走",
-    "酪梨樹下乘涼",
-    "林林一笑全值",
-    "急件從來不急",
-    "拖鞋踩草微涼",
-    "冷氣不如海風"
-   ],
-   "library_used": [
-    "體能掉兩成多",
-    "天天動才止跌",
-    "做夢睡眠少了",
-    "午後瞇十分鐘",
-    "抱桂深蹲十下",
-    "身體比腦誠實",
-    "電梯每層都停",
-    "放下才走得遠",
-    "昨晚牙線到位",
-    "剛出爐麵包香",
-    "密碼總差一位",
-    "包子咬到肉餡",
-    "天黑前那抹藍",
-    "耳機線自打結",
-    "外婆菜最好吃",
-    "不回也是回覆",
-    "獨自吃飯也香",
-    "娃睡著的鼻息",
-    "襪穿反沒人知",
-    "鞋踩碎石沙沙",
-    "群聊永遠在吵",
-    "抱一下勝千言",
-    "收到手寫的信"
-   ],
-   "live_source_tried": "none this run (library ample; time)"
-  },
-  "corner": {
-   "lines": [
-    "聞海看葉",
-    "逗林抱桂",
-    "踮腳轉肩",
-    "仰望吐氣",
-    "一朝風月",
-    "天光雲影"
-   ],
-   "kinds": [
-    "moment",
-    "moment",
-    "moment",
-    "tips2",
-    "zen4",
-    "chengyu"
-   ],
-   "urgent": false,
-   "reason": "no event, rain or danger within 75 min; quota: moment x3 (sea breeze, kids home, backyard), tips2, zen4, chengyu 天光雲影 (cloudy sky) explained on both pages"
-  },
-  "scores": [
-   {
-    "item": "體能掉兩成多",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "天天動才止跌",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "做夢睡眠少了",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "午後瞇十分鐘",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "抱桂深蹲十下",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "南風吹來海味",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "陰天最適合走",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "雲天倒映水中",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "酪梨樹下乘涼",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "林林一笑全值",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "身體比腦誠實",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "急件從來不急",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "拖鞋踩草微涼",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "電梯每層都停",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "冷氣不如海風",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "放下才走得遠",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "昨晚牙線到位",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "剛出爐麵包香",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "密碼總差一位",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "包子咬到肉餡",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "天黑前那抹藍",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "耳機線自打結",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "外婆菜最好吃",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "雲天倒映水中",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "不回也是回覆",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "獨自吃飯也香",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "娃睡著的鼻息",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "襪穿反沒人知",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "鞋踩碎石沙沙",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "群聊永遠在吵",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "抱一下勝千言",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "收到手寫的信",
-    "score": 4,
-    "replaced": false
-   }
-  ],
-  "checks": {
-   "grid_8_lines_each": true,
-   "grid_12_cjk": true,
-   "corner_6x4": true,
-   "corner_quota": true,
-   "idiom_expl_both_pages": true,
-   "thoughts_pageA>=4": true,
-   "thoughts_pageB>=4": true,
-   "no_cross_page_repeat": true,
-   "no_repeat_24h": true,
-   "thoughts_no_repeat_14d": true,
-   "no_simplified": true,
-   "item1_subtopic_differs": true,
-   "privacy_scan": true,
-   "read_every_health_file": true,
-   "computed_health_check": true,
-   "required_searches_logged": true,
    "news_none_qualified": true,
    "privacy_public_files": true
   }
