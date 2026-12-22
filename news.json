@@ -1,64 +1,80 @@
 {
- "updated": "2026-12-23T09:23:00+11:00",
+ "updated": "2026-12-23T09:45:00+11:00",
  "day_type": "Wednesday, holiday at family -> home-day rules",
  "health_status": "ok",
  "items": [
   {
-   "title": "小鸟咖啡",
+   "title": "近午雨停",
+   "area": 22,
+   "category": "雨",
+   "source": "AccuWeather",
+   "url": "",
+   "why": "上午阵雨概率七八成，中午前后转阴"
+  },
+  {
+   "title": "晚添外套",
+   "area": 22,
+   "category": "降温",
+   "source": "AccuWeather",
+   "url": "",
+   "why": "傍晚降到十四度左右，体感十度上下"
+  },
+  {
+   "title": "乐芙甜点",
+   "area": 22,
+   "category": "本地美食",
+   "source": "searoad.com.au",
+   "url": "https://www.searoad.com.au/blog/best-cafes-queenscliff",
+   "why": "法式小咖啡馆，柠檬蛋白挞和蛋糕出名"
+  },
+  {
+   "title": "安妮食铺",
    "area": 22,
    "category": "本地美食",
    "source": "agfg.com.au",
-   "url": "https://www.agfg.com.au/restaurant/hello-birdie-cafe-92923",
-   "why": "周三六点半到两点营业，有儿童菜单，家常蛋糕出名"
+   "url": "https://www.agfg.com.au/restaurants/geelong-bellarine-peninsula/barwon-heads/childfriendly-category",
+   "why": "带娃友好的咖啡食铺"
   },
   {
-   "title": "漂木早餐",
-   "area": 22,
-   "category": "本地美食",
-   "source": "visitgeelongbellarine.com.au",
-   "url": "https://www.visitgeelongbellarine.com.au/products/the-driftwood-cafe",
-   "why": "家庭经营的全天早餐咖啡馆，适合带娃"
-  },
-  {
-   "title": "靠墙静蹲",
+   "title": "欠觉四晚",
    "area": 19,
-   "category": "健康",
+   "category": "睡眠",
    "source": "intervals.icu",
    "url": "",
-   "why": "三天没有正式运动，假期带娃日只给能在娃身边做的一分钟动作"
+   "why": "连续四晚约六小时，比他平时少一小时"
   },
   {
-   "title": "先吃蔬菜",
+   "title": "恢复略降",
    "area": 19,
-   "category": "健康",
-   "source": "饮食",
-   "url": "",
-   "why": "这几天蔬菜吃得好，顺手把顺序也排好"
-  },
-  {
-   "title": "泡脚助眠",
-   "area": 19,
-   "category": "健康",
+   "category": "恢复",
    "source": "intervals.icu",
    "url": "",
-   "why": "连续四晚只睡六小时左右，今晚降温到十三度"
+   "why": "今天心率变异二十五，低于上周均值二十九"
   },
   {
-   "title": "疯狂世界",
+   "title": "一战再战",
+   "area": 27,
+   "category": "电影",
+   "source": "Douban 2025 annual list via ithome.com",
+   "url": "https://www.ithome.com/0/907/397.htm",
+   "why": "二零二五年作者电影，黑色幽默"
+  },
+  {
+   "title": "四海中医",
+   "area": 27,
+   "category": "纪录剧集",
+   "source": "Douban 2025 annual list via ithome.com",
+   "url": "https://www.ithome.com/0/907/397.htm",
+   "why": "二零二五年豆瓣评分最高纪录剧集之一"
+  },
+  {
+   "title": "疯狂之舞",
    "area": 27,
    "category": "歌曲",
-   "source": "推荐",
-   "url": "",
-   "why": "下雨的早晨，慢歌"
-  },
-  {
-   "title": "问刘十九",
-   "area": 27,
-   "category": "诗",
-   "source": "推荐",
-   "url": "",
-   "why": "白居易小诗，雨天读正好"
+   "source": "Earthbound Papas",
+   "url": "https://en.wikipedia.org/wiki/Earthbound_Papas",
+   "why": "植松伸夫的摇滚乐队，新歌手"
   }
  ],
- "text": "小鸟咖啡问卡近况近水先淹\n靠墙静蹲先吃蔬菜刚扔就用\n无糖豆浆睡前抹霜筑地场外\n杭州西湖老人晨练槟城养老\n漂木早餐尼克电话百炼成渣\n跳绳三组多蒸少炸自助有人\n鞍式拉腿泡脚助眠镰仓道口\n吉隆双塔公园晨跑潮汕牛肉\n面包机叮工作没鸟问刘十九\n早晨开门长传队医灵魂摆渡\n娃看动画冷杰洛特停云落月\n我看娃笑带娃加钱怀念亲友\n毛毯一角邮箱打盹疯狂世界\n藏着体温倒钩场工星际拓荒\n早到的人雪莉坦特心照神交\n等迟到的雨天难烧知心友谊"
+ "text": "近午雨停问源圣诞天生我裁\n欠觉四晚九点熄灯遥控失踪\n抱娃屈膝开窗换气越式滴滤\n北京鼓楼胡同早点舍夫沙万\n晚添外套节后约卡业荒于会\n恢复略降眼罩助眠擦窗鸟拉\n久坐起身温水常喝狮城小贩\n曼谷郑王僧人化缘伦敦炸鱼\n雨在窗上工作睡了一战再战\n画出小河压高防线向山进发\n程门立雪严父短笛浮一大白\n等领导签雨中站岗满饮一杯\n娃数雨点全员下线四海中医\n数成儿歌前插后腰小城日常\n汉隆剃刀严父短笛低唱浅酌\n蠢比坏多披风给娃轻歌小酌"
 }
