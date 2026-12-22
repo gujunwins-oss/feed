@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-22T10:23:00Z",
+ "updated": "2026-12-22T18:23:00Z",
  "day_type": "home",
  "health_status": "ok",
  "items": [
   {
-   "title": "夏至夜雨",
+   "title": "后天圣诞",
    "area": 23,
-   "category": "节气",
+   "category": "倒数",
    "source": "",
    "url": "",
-   "why": "南半球夏至（festivals.md 冬至行按南半球显示）；预报凌晨起有雨"
+   "why": "距圣诞两天"
   },
   {
-   "title": "肯圣诞聊",
+   "title": "源周末聊",
    "area": 21,
    "category": "联系",
    "source": "",
@@ -20,143 +20,143 @@
    "why": ""
   },
   {
-   "title": "风雨无伞",
+   "title": "有志竟穷",
    "area": 20,
    "category": "反向鸡汤",
    "source": "",
    "url": "",
-   "why": ""
+   "why": "库"
   },
   {
-   "title": "缺觉没垮",
-   "area": 19,
-   "category": "恢复",
+   "title": "夜雨洗瓦",
+   "area": 30,
+   "category": "诗",
    "source": "",
    "url": "",
-   "why": "连续三晚约六小时，但心率变异三十一高于平时、静息心率偏低"
+   "why": "起床前安静页：今日"
   },
   {
-   "title": "放下手机",
-   "area": 19,
-   "category": "睡眠",
+   "title": "桉叶滴答",
+   "area": 30,
+   "category": "诗",
    "source": "",
    "url": "",
-   "why": ""
+   "why": "今日"
   },
   {
-   "title": "买被回暖",
+   "title": "说晴就雨",
    "area": 20,
    "category": "墨菲定律",
    "source": "",
    "url": "",
-   "why": ""
+   "why": "库；今天转凉有雨"
   },
   {
-   "title": "百会安神",
-   "area": 19,
-   "category": "练习",
+   "title": "窗缝透蓝",
+   "area": 30,
+   "category": "诗",
    "source": "",
    "url": "",
-   "why": ""
+   "why": "今日"
   },
   {
-   "title": "雨天深蹲",
-   "area": 19,
-   "category": "活动",
+   "title": "壶还在睡",
+   "area": 30,
+   "category": "诗",
    "source": "",
    "url": "",
-   "why": ""
+   "why": "今日"
   },
   {
-   "title": "终南隐居",
+   "title": "瑞诗凯诗",
    "area": 28,
    "category": "静修住宿",
    "source": "",
    "url": "",
-   "why": ""
+   "why": "探索库"
   },
   {
-   "title": "小樽运河",
-   "area": 22,
+   "title": "科隆教堂",
+   "area": 33,
    "category": "世界此刻",
    "source": "",
    "url": "",
-   "why": "日本傍晚 19:23"
+   "why": "当地傍晚七点多，大教堂前圣诞市集开到晚上"
   },
   {
-   "title": "煤灯点亮",
-   "area": 22,
+   "title": "圣诞市集",
+   "area": 33,
    "category": "世界此刻",
    "source": "",
    "url": "",
    "why": ""
   },
   {
-   "title": "南印米糕",
+   "title": "派克市场",
    "area": 28,
-   "category": "世界早餐",
+   "category": "早市集市",
    "source": "",
    "url": "",
-   "why": ""
+   "why": "探索库"
   },
   {
-   "title": "屋顶咔哒",
+   "title": "凉风进门",
    "area": 30,
    "category": "诗",
    "source": "",
    "url": "",
-   "why": ""
+   "why": "今日：热浪后转凉"
   },
   {
-   "title": "教务关灯",
+   "title": "审稿放假",
    "area": 21,
    "category": "工作",
    "source": "",
    "url": "",
-   "why": ""
+   "why": "无重要待回邮件、无工作日程"
   },
   {
-   "title": "我仍在此",
+   "title": "商山早行",
    "area": 27,
-   "category": "电影",
+   "category": "荐诗",
    "source": "",
    "url": "",
-   "why": "2024 巴西电影，奥斯卡最佳国际影片"
+   "why": "温庭筠"
   },
   {
-   "title": "吐出热气",
+   "title": "替夏擦汗",
    "area": 30,
    "category": "诗",
    "source": "",
    "url": "",
-   "why": ""
+   "why": "今日"
   },
   {
-   "title": "自由中卫",
+   "title": "组织后腰",
    "area": 32,
-   "category": "FM角色",
+   "category": "球队角色",
    "source": "",
    "url": "",
-   "why": ""
+   "why": "真实位置"
   },
   {
-   "title": "完美一天",
+   "title": "妄想代理",
    "area": 27,
-   "category": "歌曲",
+   "category": "动画推荐",
    "source": "",
    "url": "",
-   "why": "Lou Reed，完美的日子里的歌，睡前慢歌"
+   "why": "今敏 2004 剧集"
   },
   {
-   "title": "手心捧着",
+   "title": "早上的你",
    "area": 20,
    "category": "怪念头",
    "source": "",
    "url": "",
-   "why": "今日照片"
+   "why": "库"
   },
   {
-   "title": "汉斯兰达",
+   "title": "闷声起灵",
    "area": 31,
    "category": "宠物",
    "source": "",
@@ -164,7 +164,7 @@
    "why": ""
   },
   {
-   "title": "旷若发蒙",
+   "title": "心闲手敏",
    "area": 25,
    "category": "成语",
    "source": "",
@@ -172,15 +172,15 @@
    "why": ""
   },
   {
-   "title": "一座菜园",
+   "title": "比晚上高",
    "area": 20,
    "category": "怪念头",
    "source": "",
    "url": "",
-   "why": ""
+   "why": "库"
   },
   {
-   "title": "再来杯奶",
+   "title": "门我守着",
    "area": 31,
    "category": "宠物",
    "source": "",
@@ -188,7 +188,7 @@
    "why": ""
   },
   {
-   "title": "豁然开窍",
+   "title": "手艺纯熟",
    "area": 25,
    "category": "成语",
    "source": "",
@@ -196,15 +196,15 @@
    "why": ""
   },
   {
-   "title": "明早风雨",
-   "area": 22,
-   "category": "风",
+   "title": "明日满月",
+   "area": 23,
+   "category": "天象",
    "source": "",
    "url": "",
-   "why": "Open-Meteo：明早降雨概率百分百、阵风约八十八公里每小时"
+   "why": "满月在明天中午（澳东夏令时）"
   },
   {
-   "title": "给婷语音",
+   "title": "尼克发图",
    "area": 21,
    "category": "联系",
    "source": "",
@@ -212,135 +212,7 @@
    "why": ""
   },
   {
-   "title": "顾问先撤",
-   "area": 20,
-   "category": "冷眼旁观",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "戴好眼罩",
-   "area": 19,
-   "category": "睡眠",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "补个午觉",
-   "area": 19,
-   "category": "睡眠",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "赶时红灯",
-   "area": 20,
-   "category": "墨菲定律",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "鳄式松腰",
-   "area": 19,
-   "category": "练习",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "明早姜茶",
-   "area": 19,
-   "category": "饮食",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "科尔马城",
-   "area": 28,
-   "category": "慢城",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "米兰教堂",
-   "area": 22,
-   "category": "世界此刻",
-   "source": "",
-   "url": "",
-   "why": "意大利上午 11:23，屋顶平台开放"
-  },
-  {
-   "title": "屋顶漫步",
-   "area": 22,
-   "category": "世界此刻",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "瑞典肉丸",
-   "area": 28,
-   "category": "地方招牌菜",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "枕头翻面",
-   "area": 30,
-   "category": "诗",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "日历清零",
-   "area": 21,
-   "category": "工作",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "星空清理",
-   "area": 27,
-   "category": "动画",
-   "source": "",
-   "url": "",
-   "why": "星空清理者（2003 动画）"
-  },
-  {
-   "title": "凉在背面",
-   "area": 30,
-   "category": "诗",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "铲断园丁",
-   "area": 32,
-   "category": "FM角色",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "笼中窥梦",
-   "area": 27,
-   "category": "游戏",
-   "source": "",
-   "url": "",
-   "why": "2021 独立解谜游戏"
-  },
-  {
-   "title": "球员伤停",
+   "title": "券商稳赚",
    "area": 20,
    "category": "冷眼旁观",
    "source": "",
@@ -348,7 +220,135 @@
    "why": "库"
   },
   {
-   "title": "妮娜威廉",
+   "title": "奶瓶已空",
+   "area": 30,
+   "category": "诗",
+   "source": "",
+   "url": "",
+   "why": "今日"
+  },
+  {
+   "title": "小手握拳",
+   "area": 30,
+   "category": "诗",
+   "source": "",
+   "url": "",
+   "why": "今日"
+  },
+  {
+   "title": "耳机必缠",
+   "area": 20,
+   "category": "墨菲定律",
+   "source": "",
+   "url": "",
+   "why": "库"
+  },
+  {
+   "title": "雨声变细",
+   "area": 30,
+   "category": "诗",
+   "source": "",
+   "url": "",
+   "why": "今日"
+  },
+  {
+   "title": "海在翻身",
+   "area": 30,
+   "category": "诗",
+   "source": "",
+   "url": "",
+   "why": "今日"
+  },
+  {
+   "title": "呼子鱿鱼",
+   "area": 28,
+   "category": "地方招牌菜",
+   "source": "",
+   "url": "",
+   "why": "探索库"
+  },
+  {
+   "title": "奈良公园",
+   "area": 33,
+   "category": "世界此刻",
+   "source": "",
+   "url": "",
+   "why": "当地凌晨五点前，天未亮"
+  },
+  {
+   "title": "群鹿未醒",
+   "area": 33,
+   "category": "世界此刻",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "南昌拌粉",
+   "area": 28,
+   "category": "世界早餐",
+   "source": "",
+   "url": "",
+   "why": "探索库"
+  },
+  {
+   "title": "鸟踩电线",
+   "area": 30,
+   "category": "诗",
+   "source": "",
+   "url": "",
+   "why": "今日"
+  },
+  {
+   "title": "领导度假",
+   "area": 21,
+   "category": "工作",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "冥界狂想",
+   "area": 27,
+   "category": "游戏推荐",
+   "source": "",
+   "url": "",
+   "why": "Grim Fandango 1998"
+  },
+  {
+   "title": "抖落雨珠",
+   "area": 30,
+   "category": "诗",
+   "source": "",
+   "url": "",
+   "why": "今日"
+  },
+  {
+   "title": "长传厨师",
+   "area": 32,
+   "category": "球队角色",
+   "source": "",
+   "url": "",
+   "why": "虚构后勤"
+  },
+  {
+   "title": "旅夜书怀",
+   "area": 27,
+   "category": "荐诗",
+   "source": "",
+   "url": "",
+   "why": "杜甫"
+  },
+  {
+   "title": "看看情况",
+   "area": 20,
+   "category": "套话翻译",
+   "source": "",
+   "url": "",
+   "why": "库"
+  },
+  {
+   "title": "铁腿桑尼",
    "area": 31,
    "category": "宠物",
    "source": "",
@@ -356,7 +356,7 @@
    "why": ""
   },
   {
-   "title": "跳丸日月",
+   "title": "峨峨汤汤",
    "area": 25,
    "category": "成语",
    "source": "",
@@ -364,15 +364,15 @@
    "why": ""
   },
   {
-   "title": "队医健康",
+   "title": "看我心情",
    "area": 20,
-   "category": "冷眼旁观",
+   "category": "套话翻译",
    "source": "",
    "url": "",
-   "why": ""
+   "why": "库"
   },
   {
-   "title": "一枪熄灯",
+   "title": "先扎马步",
    "area": 31,
    "category": "宠物",
    "source": "",
@@ -380,7 +380,7 @@
    "why": ""
   },
   {
-   "title": "光阴飞快",
+   "title": "乐声高亢",
    "area": 25,
    "category": "成语",
    "source": "",
@@ -388,5 +388,5 @@
    "why": ""
   }
  ],
- "text": "夏至夜雨肯圣诞聊风雨无伞\n缺觉没垮放下手机买被回暖\n百会安神雨天深蹲终南隐居\n小樽运河煤灯点亮南印米糕\n明早风雨给婷语音顾问先撤\n戴好眼罩补个午觉赶时红灯\n鳄式松腰明早姜茶科尔马城\n米兰教堂屋顶漫步瑞典肉丸\n屋顶咔哒教务关灯我仍在此\n吐出热气自由中卫完美一天\n手心捧着汉斯兰达旷若发蒙\n一座菜园再来杯奶豁然开窍\n枕头翻面日历清零星空清理\n凉在背面铲断园丁笼中窥梦\n球员伤停妮娜威廉跳丸日月\n队医健康一枪熄灯光阴飞快"
+ "text": "后天圣诞源周末聊有志竟穷\n夜雨洗瓦桉叶滴答说晴就雨\n窗缝透蓝壶还在睡瑞诗凯诗\n科隆教堂圣诞市集派克市场\n明日满月尼克发图券商稳赚\n奶瓶已空小手握拳耳机必缠\n雨声变细海在翻身呼子鱿鱼\n奈良公园群鹿未醒南昌拌粉\n凉风进门审稿放假商山早行\n替夏擦汗组织后腰妄想代理\n早上的你闷声起灵心闲手敏\n比晚上高门我守着手艺纯熟\n鸟踩电线领导度假冥界狂想\n抖落雨珠长传厨师旅夜书怀\n看看情况铁腿桑尼峨峨汤汤\n看我心情先扎马步乐声高亢"
 }
