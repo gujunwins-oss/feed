@@ -1,210 +1,18 @@
 {
- "updated": "2026-12-23T06:45:00+11:00",
+ "updated": "2026-12-23T07:23:00+11:00",
  "day_type": "Wednesday, holiday at family -> home-day rules",
  "health_status": "ok",
  "items": [
   {
-   "title": "雨到中午",
-   "area": 22,
-   "category": "雨",
-   "source": "",
-   "url": "",
-   "why": "上午阵雨概率七成以上"
-  },
-  {
-   "title": "祝卡圣诞",
-   "area": 21,
-   "category": "联系",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "磨刀被催",
-   "area": 21,
-   "category": "冷幽默",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "导航封路",
-   "area": 21,
-   "category": "冷幽默",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "欠觉但稳",
-   "area": 19,
-   "category": "恢复",
-   "source": "",
-   "url": "",
-   "why": "三晚睡约六小时，但心率变异高于平时、静息心率偏低"
-  },
-  {
-   "title": "昨晚吃对",
-   "area": 19,
-   "category": "饮食",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "黄瓜泡水",
-   "area": 19,
-   "category": "恢复",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "桥式提臀",
-   "area": 19,
-   "category": "恢复",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "土式早餐",
-   "area": 28,
-   "category": "探索",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "乌布瑜伽",
-   "area": 28,
-   "category": "探索",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "纽约时代",
-   "area": 21,
-   "category": "世界此刻",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "游客如潮",
-   "area": 21,
-   "category": "世界此刻",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "煎蛋滋滋",
-   "area": 30,
-   "category": "诗",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "学着雨声",
-   "area": 30,
-   "category": "诗",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "雨后泥香",
-   "area": 21,
-   "category": "配对",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "有个名字",
-   "area": 21,
-   "category": "配对",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "全系休眠",
-   "area": 21,
-   "category": "工作",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "边卫套边",
-   "area": 32,
-   "category": "足球经理",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "睡神威利",
-   "area": 31,
-   "category": "宠物",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "补觉上策",
-   "area": 31,
-   "category": "宠物",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "悠悠岁月",
-   "area": 27,
-   "category": "推荐",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "天空之灵",
-   "area": 27,
-   "category": "推荐",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "正冠李下",
-   "area": 25,
-   "category": "成语",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "易招嫌疑",
-   "area": 25,
-   "category": "成语",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "今天凉快",
+   "title": "两点起风",
    "area": 22,
    "category": "风",
    "source": "",
    "url": "",
-   "why": "比昨天凉很多，最高约二十度"
+   "why": "下午两点起阵风约六十公里每小时"
   },
   {
-   "title": "给源发照",
+   "title": "尼克语音",
    "area": 21,
    "category": "联系",
    "source": "",
@@ -212,87 +20,87 @@
    "why": ""
   },
   {
-   "title": "风口会停",
+   "title": "笨鸟先累",
    "area": 21,
    "category": "冷幽默",
    "source": "",
    "url": "",
-   "why": ""
+   "why": "库"
   },
   {
-   "title": "人工难转",
+   "title": "睡短却深",
+   "area": 19,
+   "category": "睡眠",
+   "source": "",
+   "url": "",
+   "why": "昨晚约六点四小时，深睡约五十八分钟，比例高于平时"
+  },
+  {
+   "title": "早餐有菜",
+   "area": 19,
+   "category": "饮食",
+   "source": "",
+   "url": "",
+   "why": "早餐配了番茄和黄瓜"
+  },
+  {
+   "title": "洗澡快递",
    "area": 21,
    "category": "冷幽默",
    "source": "",
    "url": "",
-   "why": ""
+   "why": "库"
   },
   {
-   "title": "雨歇散步",
+   "title": "午后断咖",
    "area": 19,
-   "category": "恢复",
+   "category": "饮食",
    "source": "",
    "url": "",
-   "why": ""
+   "why": "睡眠不足时下午不再喝咖啡"
   },
   {
-   "title": "小睡一刻",
+   "title": "午睡补眠",
    "area": 19,
-   "category": "恢复",
+   "category": "照顾",
    "source": "",
    "url": "",
-   "why": ""
+   "why": "连续四晚睡约六小时"
   },
   {
-   "title": "合谷解乏",
-   "area": 19,
-   "category": "恢复",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "咖啡放温",
-   "area": 19,
-   "category": "恢复",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "日本泡澡",
+   "title": "川越老街",
    "area": 28,
-   "category": "探索",
+   "category": "慢城",
    "source": "",
    "url": "",
-   "why": ""
+   "why": "库"
   },
   {
-   "title": "老火靓汤",
+   "title": "洛城星光",
    "area": 28,
-   "category": "探索",
+   "category": "此刻世界",
+   "source": "",
+   "url": "",
+   "why": "洛杉矶中午"
+  },
+  {
+   "title": "游客找星",
+   "area": 28,
+   "category": "此刻世界",
    "source": "",
    "url": "",
    "why": ""
   },
   {
-   "title": "里约耶稣",
-   "area": 21,
-   "category": "世界此刻",
+   "title": "简阳羊汤",
+   "area": 28,
+   "category": "招牌菜",
    "source": "",
    "url": "",
-   "why": ""
+   "why": "库"
   },
   {
-   "title": "张臂迎客",
-   "area": 21,
-   "category": "世界此刻",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "桂先醒来",
+   "title": "檐下雨滴",
    "area": 30,
    "category": "诗",
    "source": "",
@@ -300,47 +108,55 @@
    "why": ""
   },
   {
-   "title": "叫醒太阳",
-   "area": 30,
-   "category": "诗",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "我们考虑",
-   "area": 21,
-   "category": "配对",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "已经否了",
-   "area": 21,
-   "category": "配对",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "期刊打烊",
+   "title": "领导放过",
    "area": 21,
    "category": "工作",
    "source": "",
    "url": "",
+   "why": "没有重要待回邮件"
+  },
+  {
+   "title": "奇巧计程",
+   "area": 27,
+   "category": "动画",
+   "source": "",
+   "url": "",
+   "why": "奇巧计程车 2021"
+  },
+  {
+   "title": "排队跳水",
+   "area": 30,
+   "category": "诗",
+   "source": "",
+   "url": "",
    "why": ""
   },
   {
-   "title": "盘带司机",
+   "title": "全能中场",
    "area": 32,
-   "category": "足球经理",
+   "category": "角色",
    "source": "",
    "url": "",
    "why": ""
   },
   {
-   "title": "泰勒德顿",
+   "title": "纪念碑谷",
+   "area": 27,
+   "category": "游戏",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "燕麦越狱",
+   "area": 20,
+   "category": "怪念头",
+   "source": "",
+   "url": "",
+   "why": "今日"
+  },
+  {
+   "title": "疯麦克斯",
    "area": 31,
    "category": "宠物",
    "source": "",
@@ -348,7 +164,23 @@
    "why": ""
   },
   {
-   "title": "买了更空",
+   "title": "无肠公子",
+   "area": 25,
+   "category": "成语",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "转盘泡澡",
+   "area": 20,
+   "category": "怪念头",
+   "source": "",
+   "url": "",
+   "why": "今日"
+  },
+  {
+   "title": "再爆一碗",
    "area": 31,
    "category": "宠物",
    "source": "",
@@ -356,23 +188,175 @@
    "why": ""
   },
   {
-   "title": "希腊语课",
-   "area": 27,
-   "category": "推荐",
+   "title": "螃蟹别称",
+   "area": 25,
+   "category": "成语",
+   "source": "",
+   "url": "",
+   "why": "库释义"
+  },
+  {
+   "title": "白昼渐短",
+   "area": 22,
+   "category": "天象",
+   "source": "",
+   "url": "",
+   "why": "南半球夏至刚过，白天开始变短"
+  },
+  {
+   "title": "肯视频聊",
+   "area": 21,
+   "category": "联系",
+   "source": "",
+   "url": "",
+   "why": "温哥华此刻是午间"
+  },
+  {
+   "title": "勇往直堵",
+   "area": 21,
+   "category": "冷幽默",
+   "source": "",
+   "url": "",
+   "why": "库"
+  },
+  {
+   "title": "心跳更稳",
+   "area": 19,
+   "category": "恢复",
+   "source": "",
+   "url": "",
+   "why": "近七天静息心率均值约六十一，低于四周均值约六十五"
+  },
+  {
+   "title": "姜茶暖身",
+   "area": 19,
+   "category": "饮食",
+   "source": "",
+   "url": "",
+   "why": "今天降温有风"
+  },
+  {
+   "title": "彩站稳赚",
+   "area": 21,
+   "category": "冷幽默",
+   "source": "",
+   "url": "",
+   "why": "库"
+  },
+  {
+   "title": "盯娃踮脚",
+   "area": 19,
+   "category": "活动",
+   "source": "",
+   "url": "",
+   "why": "三天没有训练记录；在家看娃也能做"
+  },
+  {
+   "title": "远眺护眼",
+   "area": 19,
+   "category": "照顾",
    "source": "",
    "url": "",
    "why": ""
   },
   {
-   "title": "依然忧郁",
-   "area": 27,
-   "category": "推荐",
+   "title": "荷兰早餐",
+   "area": 28,
+   "category": "世界早餐",
+   "source": "",
+   "url": "",
+   "why": "库"
+  },
+  {
+   "title": "布城老城",
+   "area": 28,
+   "category": "此刻世界",
+   "source": "",
+   "url": "",
+   "why": "布拉格晚上"
+  },
+  {
+   "title": "热酒飘香",
+   "area": 28,
+   "category": "此刻世界",
+   "source": "",
+   "url": "",
+   "why": "老城广场圣诞市集"
+  },
+  {
+   "title": "南昌瓦罐",
+   "area": 28,
+   "category": "药膳",
+   "source": "",
+   "url": "",
+   "why": "库"
+  },
+  {
+   "title": "风翻日历",
+   "area": 30,
+   "category": "诗",
    "source": "",
    "url": "",
    "why": ""
   },
   {
-   "title": "穿云裂石",
+   "title": "邮箱无事",
+   "area": 21,
+   "category": "工作",
+   "source": "",
+   "url": "",
+   "why": "没有重要待回邮件"
+  },
+  {
+   "title": "风之旅人",
+   "area": 27,
+   "category": "游戏",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "翻到圣诞",
+   "area": 30,
+   "category": "诗",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "头球司机",
+   "area": 32,
+   "category": "角色",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "昂首向前",
+   "area": 27,
+   "category": "歌曲",
+   "source": "",
+   "url": "",
+   "why": "坂本九 1963"
+  },
+  {
+   "title": "拎包入住",
+   "area": 20,
+   "category": "广告真相",
+   "source": "",
+   "url": "",
+   "why": "库"
+  },
+  {
+   "title": "拉娜凯恩",
+   "area": 31,
+   "category": "宠物",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "黄发儿齿",
    "area": 25,
    "category": "成语",
    "source": "",
@@ -380,13 +364,29 @@
    "why": ""
   },
   {
-   "title": "歌声嘹亮",
+   "title": "只有床垫",
+   "area": 20,
+   "category": "广告真相",
+   "source": "",
+   "url": "",
+   "why": "库"
+  },
+  {
+   "title": "又得我救",
+   "area": 31,
+   "category": "宠物",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "老人长寿",
    "area": 25,
    "category": "成语",
    "source": "",
    "url": "",
-   "why": ""
+   "why": "库释义"
   }
  ],
- "text": "雨到中午祝卡圣诞磨刀被催\n欠觉但稳昨晚吃对导航封路\n黄瓜泡水桥式提臀土式早餐\n纽约时代游客如潮乌布瑜伽\n今天凉快给源发照风口会停\n雨歇散步小睡一刻人工难转\n合谷解乏咖啡放温日本泡澡\n里约耶稣张臂迎客老火靓汤\n煎蛋滋滋全系休眠悠悠岁月\n学着雨声边卫套边天空之灵\n雨后泥香睡神威利正冠李下\n有个名字补觉上策易招嫌疑\n桂先醒来期刊打烊希腊语课\n叫醒太阳盘带司机依然忧郁\n我们考虑泰勒德顿穿云裂石\n已经否了买了更空歌声嘹亮"
+ "text": "两点起风尼克语音笨鸟先累\n睡短却深早餐有菜洗澡快递\n午后断咖午睡补眠川越老街\n洛城星光游客找星简阳羊汤\n白昼渐短肯视频聊勇往直堵\n心跳更稳姜茶暖身彩站稳赚\n盯娃踮脚远眺护眼荷兰早餐\n布城老城热酒飘香南昌瓦罐\n檐下雨滴领导放过奇巧计程\n排队跳水全能中场纪念碑谷\n燕麦越狱疯麦克斯无肠公子\n转盘泡澡再爆一碗螃蟹别称\n风翻日历邮箱无事风之旅人\n翻到圣诞头球司机昂首向前\n拎包入住拉娜凯恩黄发儿齿\n只有床垫又得我救老人长寿"
 }
