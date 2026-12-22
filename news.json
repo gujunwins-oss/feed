@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-22T09:23:00Z",
+ "updated": "2026-12-22T10:23:00Z",
  "day_type": "home",
  "health_status": "ok",
  "items": [
   {
-   "title": "最短一夜",
+   "title": "夏至夜雨",
    "area": 23,
    "category": "节气",
    "source": "",
    "url": "",
-   "why": "南半球夏至（festivals.md 冬至行按南半球显示）"
+   "why": "南半球夏至（festivals.md 冬至行按南半球显示）；预报凌晨起有雨"
   },
   {
-   "title": "给卡贺年",
+   "title": "肯圣诞聊",
    "area": 21,
    "category": "联系",
    "source": "",
@@ -20,7 +20,7 @@
    "why": ""
   },
   {
-   "title": "云开又阴",
+   "title": "风雨无伞",
    "area": 20,
    "category": "反向鸡汤",
    "source": "",
@@ -28,23 +28,23 @@
    "why": ""
   },
   {
-   "title": "该去洗漱",
-   "area": 19,
-   "category": "照顾",
-   "source": "",
-   "url": "",
-   "why": "20:23 睡前洗漱提示"
-  },
-  {
-   "title": "恢复见好",
+   "title": "缺觉没垮",
    "area": 19,
    "category": "恢复",
    "source": "",
    "url": "",
-   "why": "心率变异 31（28 天均值约 24），静息心率 59（均值约 65）"
+   "why": "连续三晚约六小时，但心率变异三十一高于平时、静息心率偏低"
   },
   {
-   "title": "雨天窗开",
+   "title": "放下手机",
+   "area": 19,
+   "category": "睡眠",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "买被回暖",
    "area": 20,
    "category": "墨菲定律",
    "source": "",
@@ -52,15 +52,7 @@
    "why": ""
   },
   {
-   "title": "凉巾敷颈",
-   "area": 19,
-   "category": "照顾",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "睛明护眼",
+   "title": "百会安神",
    "area": 19,
    "category": "练习",
    "source": "",
@@ -68,7 +60,207 @@
    "why": ""
   },
   {
-   "title": "罗腾堡城",
+   "title": "雨天深蹲",
+   "area": 19,
+   "category": "活动",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "终南隐居",
+   "area": 28,
+   "category": "静修住宿",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "小樽运河",
+   "area": 22,
+   "category": "世界此刻",
+   "source": "",
+   "url": "",
+   "why": "日本傍晚 19:23"
+  },
+  {
+   "title": "煤灯点亮",
+   "area": 22,
+   "category": "世界此刻",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "南印米糕",
+   "area": 28,
+   "category": "世界早餐",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "屋顶咔哒",
+   "area": 30,
+   "category": "诗",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "教务关灯",
+   "area": 21,
+   "category": "工作",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "我仍在此",
+   "area": 27,
+   "category": "电影",
+   "source": "",
+   "url": "",
+   "why": "2024 巴西电影，奥斯卡最佳国际影片"
+  },
+  {
+   "title": "吐出热气",
+   "area": 30,
+   "category": "诗",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "自由中卫",
+   "area": 32,
+   "category": "FM角色",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "完美一天",
+   "area": 27,
+   "category": "歌曲",
+   "source": "",
+   "url": "",
+   "why": "Lou Reed，完美的日子里的歌，睡前慢歌"
+  },
+  {
+   "title": "手心捧着",
+   "area": 20,
+   "category": "怪念头",
+   "source": "",
+   "url": "",
+   "why": "今日照片"
+  },
+  {
+   "title": "汉斯兰达",
+   "area": 31,
+   "category": "宠物",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "旷若发蒙",
+   "area": 25,
+   "category": "成语",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "一座菜园",
+   "area": 20,
+   "category": "怪念头",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "再来杯奶",
+   "area": 31,
+   "category": "宠物",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "豁然开窍",
+   "area": 25,
+   "category": "成语",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "明早风雨",
+   "area": 22,
+   "category": "风",
+   "source": "",
+   "url": "",
+   "why": "Open-Meteo：明早降雨概率百分百、阵风约八十八公里每小时"
+  },
+  {
+   "title": "给婷语音",
+   "area": 21,
+   "category": "联系",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "顾问先撤",
+   "area": 20,
+   "category": "冷眼旁观",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "戴好眼罩",
+   "area": 19,
+   "category": "睡眠",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "补个午觉",
+   "area": 19,
+   "category": "睡眠",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "赶时红灯",
+   "area": 20,
+   "category": "墨菲定律",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "鳄式松腰",
+   "area": 19,
+   "category": "练习",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "明早姜茶",
+   "area": 19,
+   "category": "饮食",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "科尔马城",
    "area": 28,
    "category": "慢城",
    "source": "",
@@ -76,7 +268,15 @@
    "why": ""
   },
   {
-   "title": "大阪道顿",
+   "title": "米兰教堂",
+   "area": 22,
+   "category": "世界此刻",
+   "source": "",
+   "url": "",
+   "why": "意大利上午 11:23，屋顶平台开放"
+  },
+  {
+   "title": "屋顶漫步",
    "area": 22,
    "category": "世界此刻",
    "source": "",
@@ -84,23 +284,15 @@
    "why": ""
   },
   {
-   "title": "巨蟹挥钳",
-   "area": 22,
-   "category": "世界此刻",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "武汉藕汤",
+   "title": "瑞典肉丸",
    "area": 28,
-   "category": "药膳食疗",
+   "category": "地方招牌菜",
    "source": "",
    "url": "",
    "why": ""
   },
   {
-   "title": "蝉在树上",
+   "title": "枕头翻面",
    "area": 30,
    "category": "诗",
    "source": "",
@@ -108,191 +300,23 @@
    "why": ""
   },
   {
-   "title": "唱圣诞歌",
-   "area": 30,
-   "category": "诗",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "系里打烊",
+   "title": "日历清零",
    "area": 21,
    "category": "工作",
    "source": "",
    "url": "",
-   "why": "48 小时内没有需要他回的重要邮件，日历无工作安排"
-  },
-  {
-   "title": "远射保洁",
-   "area": 32,
-   "category": "足球经理",
-   "source": "",
-   "url": "",
    "why": ""
   },
   {
-   "title": "家庭简史",
-   "area": 27,
-   "category": "电影",
-   "source": "",
-   "url": "",
-   "why": "2024 年首映的中国家庭剧情片"
-  },
-  {
-   "title": "乒乓乒乓",
+   "title": "星空清理",
    "area": 27,
    "category": "动画",
    "source": "",
    "url": "",
-   "why": "汤浅政明 2014 年动画《乒乓》"
+   "why": "星空清理者（2003 动画）"
   },
   {
-   "title": "智能手表",
-   "area": 20,
-   "category": "魔鬼辞典",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "焦虑仪器",
-   "area": 20,
-   "category": "魔鬼辞典",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "倔金刚狼",
-   "area": 31,
-   "category": "宠物",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "借你自愈",
-   "area": 31,
-   "category": "宠物",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "鸡虫得失",
-   "area": 25,
-   "category": "成语",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "得失甚微",
-   "area": 25,
-   "category": "成语",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "半夜转凉",
-   "area": 22,
-   "category": "变天",
-   "source": "",
-   "url": "",
-   "why": "Open-Meteo：现在约 35 度，23 点后降到 23 度左右，凌晨起下雨"
-  },
-  {
-   "title": "问尼克好",
-   "area": 21,
-   "category": "联系",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "明天更贵",
-   "area": 20,
-   "category": "反向鸡汤",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "备条薄被",
-   "area": 19,
-   "category": "睡眠",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "深睡没少",
-   "area": 19,
-   "category": "睡眠",
-   "source": "",
-   "url": "",
-   "why": "昨夜约 6 小时，深睡约 42 分钟，占比和平时相当"
-  },
-  {
-   "title": "收衣就晴",
-   "area": 20,
-   "category": "墨菲定律",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "耳塞防吵",
-   "area": 19,
-   "category": "睡眠",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "印堂助眠",
-   "area": 19,
-   "category": "练习",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "美功铁道",
-   "area": 28,
-   "category": "早市集市",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "爱丁城堡",
-   "area": 22,
-   "category": "世界此刻",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "风笛迎客",
-   "area": 22,
-   "category": "世界此刻",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "比隆乐高",
-   "area": 28,
-   "category": "亲子去处",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "初尝果泥",
+   "title": "凉在背面",
    "area": 30,
    "category": "诗",
    "source": "",
@@ -300,63 +324,31 @@
    "why": ""
   },
   {
-   "title": "绿上眉梢",
-   "area": 30,
-   "category": "诗",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "学院空城",
-   "area": 21,
-   "category": "工作",
-   "source": "",
-   "url": "",
-   "why": "同上"
-  },
-  {
-   "title": "回防九号",
+   "title": "铲断园丁",
    "area": 32,
-   "category": "足球经理",
+   "category": "FM角色",
    "source": "",
    "url": "",
    "why": ""
   },
   {
-   "title": "金色偶像",
+   "title": "笼中窥梦",
    "area": 27,
    "category": "游戏",
    "source": "",
    "url": "",
-   "why": "The Case of the Golden Idol，推理解谜"
+   "why": "2021 独立解谜游戏"
   },
   {
-   "title": "白色手套",
-   "area": 27,
-   "category": "歌",
-   "source": "",
-   "url": "",
-   "why": "Khruangbin, White Gloves"
-  },
-  {
-   "title": "刷牙两分",
+   "title": "球员伤停",
    "area": 20,
-   "category": "怪念头",
+   "category": "冷眼旁观",
    "source": "",
    "url": "",
-   "why": ""
+   "why": "库"
   },
   {
-   "title": "像两小时",
-   "area": 20,
-   "category": "怪念头",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "凛艾露莎",
+   "title": "妮娜威廉",
    "area": 31,
    "category": "宠物",
    "source": "",
@@ -364,15 +356,7 @@
    "why": ""
   },
   {
-   "title": "秒换睡衣",
-   "area": 31,
-   "category": "宠物",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "齐烟九点",
+   "title": "跳丸日月",
    "area": 25,
    "category": "成语",
    "source": "",
@@ -380,7 +364,23 @@
    "why": ""
   },
   {
-   "title": "九州如烟",
+   "title": "队医健康",
+   "area": 20,
+   "category": "冷眼旁观",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "一枪熄灯",
+   "area": 31,
+   "category": "宠物",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "光阴飞快",
    "area": 25,
    "category": "成语",
    "source": "",
@@ -388,5 +388,5 @@
    "why": ""
   }
  ],
- "text": "最短一夜给卡贺年云开又阴\n该去洗漱恢复见好雨天窗开\n凉巾敷颈睛明护眼罗腾堡城\n大阪道顿巨蟹挥钳武汉藕汤\n半夜转凉问尼克好明天更贵\n备条薄被深睡没少收衣就晴\n耳塞防吵印堂助眠美功铁道\n爱丁城堡风笛迎客比隆乐高\n蝉在树上系里打烊家庭简史\n唱圣诞歌远射保洁乒乓乒乓\n智能手表倔金刚狼鸡虫得失\n焦虑仪器借你自愈得失甚微\n初尝果泥学院空城金色偶像\n绿上眉梢回防九号白色手套\n刷牙两分凛艾露莎齐烟九点\n像两小时秒换睡衣九州如烟"
+ "text": "夏至夜雨肯圣诞聊风雨无伞\n缺觉没垮放下手机买被回暖\n百会安神雨天深蹲终南隐居\n小樽运河煤灯点亮南印米糕\n明早风雨给婷语音顾问先撤\n戴好眼罩补个午觉赶时红灯\n鳄式松腰明早姜茶科尔马城\n米兰教堂屋顶漫步瑞典肉丸\n屋顶咔哒教务关灯我仍在此\n吐出热气自由中卫完美一天\n手心捧着汉斯兰达旷若发蒙\n一座菜园再来杯奶豁然开窍\n枕头翻面日历清零星空清理\n凉在背面铲断园丁笼中窥梦\n球员伤停妮娜威廉跳丸日月\n队医健康一枪熄灯光阴飞快"
 }

@@ -1,5 +1,273 @@
 [
  {
+  "time": "2026-12-22T10:23:00Z",
+  "day_type": "Tuesday -> home-day rules",
+  "wake_gate": "up since about 06:50",
+  "health": {
+   "facets": {
+    "sleep_h_last3": [
+     6.0,
+     6.4,
+     6.0
+    ],
+    "deep_share_last": 0.12,
+    "rem_min_last": 25,
+    "hrv_last": 31,
+    "hrv_28d_mean": 23.9,
+    "rhr_last": 59,
+    "rhr_28d_mean": 64.9,
+    "steps_7d_mean": 5971,
+    "steps_28d_mean": 7160,
+    "ctl": 6.1,
+    "days_since_session": 2,
+    "min_ge120_7d": 15.0
+   },
+   "finding": "three short nights but recovery markers above baseline -> 缺觉没垮; bedtime phone-down cue; calming acupressure; rainy-day squats tomorrow (wrist-free); page B: eye mask, short nap tomorrow for sleep debt, gentle prone back release for sore back, warm ginger tea for the cool wet morning",
+   "line1_subtopic": "恢复"
+  },
+  "weather": {
+   "source": "Open-Meteo 33.6 now, ~23 by 23:00, rain 48-100% from 03:00, gusts ~88 tomorrow",
+   "bom": "Heatwave Warning (14:35) and marine wind warning listed; heat already shown today",
+   "cfa": "not rechecked",
+   "asthma": "skipped"
+  },
+  "calendar": {
+   "personal": "no events in next 4 days",
+   "work": "no events"
+  },
+  "work": {
+   "gmail_48h": "no important unanswered mail (cc threads, cold enquiry, notices)",
+   "scholar_alerts": "none new"
+  },
+  "festival": "冬至 row -> southern 夏至, page A TODAY (夏至夜雨)",
+  "moment": "20:40 cucumber and tomatoes in a wet palm -> fresh 怪念头 pair on page A",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG announcement news December 2026",
+    "top_results": [
+     "Wolcen II 2027 roadmap (Dec 7)",
+     "Swordhaven full launch target",
+     "Calame launches Feb 2027 (Nov)"
+    ],
+    "used": null,
+    "rejected_because": "nothing new within 7 days or not isometric CRPG; FM slot filled by role names"
+   },
+   {
+    "area": 5,
+    "query": "Divinity Larian Tyranny Underrail Encased new RPG update December 2026",
+    "top_results": [
+     "Larian Divinity PAX East 2027 gameplay reveal press release",
+     "Divinity guide (PC Gamer)"
+    ],
+    "used": null,
+    "rejected_because": "not dated within 7 days"
+   },
+   {
+    "area": 5,
+    "query": "site check: Turn Based Lovers / Gematsu results within the searches above",
+    "top_results": [
+     "turnbasedlovers lists"
+    ],
+    "used": null,
+    "rejected_because": "lists, no fresh item"
+   },
+   {
+    "area": 2,
+    "query": "RBA oil price markets Iran news 23 December 2026",
+    "top_results": [
+     "CommBank: oil stabilises (Dec)",
+     "older Iran-war items"
+    ],
+    "used": null,
+    "rejected_because": "no shock this week"
+   },
+   {
+    "area": 27,
+    "query": "我仍在此 / 星空清理者 / 笼中窥梦 title checks",
+    "top_results": [
+     "I'm Still Here wins best international film Oscar",
+     "moegirl 星空清理者",
+     "douban 笼中窥梦 Moncage"
+    ],
+    "used": "我仍在此, 星空清理, 笼中窥梦",
+    "rejected_because": null
+   }
+  ],
+  "thoughts": {
+   "note": "page A pair fresh from moment; page B 冷眼旁观·配对 from bank"
+  },
+  "corner": {
+   "circle": [
+    "一觉天明",
+    "高枕无忧"
+   ],
+   "idioms": [
+    {
+     "idiom": "旷若发蒙",
+     "explanation": "豁然开窍"
+    },
+    {
+     "idiom": "跳丸日月",
+     "explanation": "光阴飞快"
+    }
+   ],
+   "pets": [
+    {
+     "pet": "汉斯兰达",
+     "line": "再来杯奶"
+    },
+    {
+     "pet": "妮娜威廉",
+     "line": "一枪熄灯"
+    }
+   ]
+  },
+  "contact": [
+   "肯",
+   "婷"
+  ],
+  "recommend": {
+   "A": [
+    "我仍在此 (film, 2024)",
+    "完美一天 (song, Lou Reed Perfect Day, angle 19, artist not in library, wind-down)"
+   ],
+   "B": [
+    "星空清理 (anime, Planetes 2003)",
+    "笼中窥梦 (game, Moncage 2021)"
+   ]
+  },
+  "scores": [
+   {
+    "item": "夏至夜雨肯圣诞聊风雨无伞",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "缺觉没垮放下手机买被回暖",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "百会安神雨天深蹲终南隐居",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "小樽运河煤灯点亮南印米糕",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "明早风雨给婷语音顾问先撤",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "戴好眼罩补个午觉赶时红灯",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "鳄式松腰明早姜茶科尔马城",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "米兰教堂屋顶漫步瑞典肉丸",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "屋顶咔哒教务关灯我仍在此",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "吐出热气自由中卫完美一天",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "手心捧着汉斯兰达旷若发蒙",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "一座菜园再来杯奶豁然开窍",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "枕头翻面日历清零星空清理",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "凉在背面铲断园丁笼中窥梦",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "球员伤停妮娜威廉跳丸日月",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "队医健康一枪熄灯光阴飞快",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "情感价值/平家物语/灰羽联盟/宝石之国/秘密特工 (shown within window)",
+    "score": 1,
+    "replaced": true
+   },
+   {
+    "item": "电脑线圈 (kid-driven story)",
+    "score": 2,
+    "replaced": true
+   },
+   {
+    "item": "窗帘鼓起 (curtain image within 7 days)",
+    "score": 2,
+    "replaced": true
+   },
+   {
+    "item": "明天跳绳 (rain all morning)",
+    "score": 3,
+    "replaced": true
+   }
+  ],
+  "checks": {
+   "lines_12": true,
+   "cjk_only": true,
+   "simplified": true,
+   "no_fillers_pointing": true,
+   "no_dup_within_run": true,
+   "no_dup_24h": true,
+   "idioms_in_lib": true,
+   "idioms_30d": true,
+   "pet_lines_new": true,
+   "fm_roles_21d": true,
+   "explore_20d": true,
+   "poems_new": true,
+   "humor_14d": true,
+   "world_now_new": true,
+   "practice_3d": true,
+   "corner_new_today": true,
+   "privacy": true,
+   "layout": true,
+   "slot_check": true,
+   "first_health_subtopic_differs": true,
+   "corner_6": true,
+   "searches_logged": true,
+   "read_all_files": true,
+   "recommend_pool_4": true,
+   "songs_new_artist": true
+  }
+ },
+ {
   "time": "2026-12-22T09:23:00Z",
   "day_type": "Tuesday -> home-day rules",
   "wake_gate": "up since about 06:50",
@@ -14047,185 +14315,6 @@
    "item1_subtopic_differs": true,
    "no_rewatch_suggestion": true,
    "recommend_tag_directions_distinct_per_page": true
-  }
- },
- {
-  "time": "2026-12-19T09:23:00Z",
-  "day_type": "Saturday home day",
-  "health": {
-   "facets": {
-    "sleep_last_h": 8.54,
-    "sleep_7d_mean_h": 8.0,
-    "sleep_28d_mean_h": 7.29,
-    "deep_7d_min": 27,
-    "deep_28d_min": 42,
-    "hrv_last": 25,
-    "hrv_28d": 25.5,
-    "resting_hr_yesterday": 60,
-    "resting_hr_28d": 65.3,
-    "sleeping_hr_7d": 60.1,
-    "sleeping_hr_28d": 62.4,
-    "respiration_last": 15.4,
-    "stress_index_last": 8.48,
-    "stress_index_28d": 7.77,
-    "stress_index_sd": 1.34,
-    "readiness": 88,
-    "readiness_28d": 76.5,
-    "steps_7d": 5332,
-    "steps_28d": 7752,
-    "ctl_last8": [
-     7.27,
-     7.1,
-     6.93,
-     6.77,
-     6.61,
-     6.57,
-     6.42,
-     6.43
-    ],
-    "ctl_42d_peak": 8.6,
-    "min_ge_100_110_120_130_last7d_incl_12dec_walk": [
-     75.5,
-     69.5,
-     31.9,
-     7.8
-    ],
-    "new_activity_since_last_run": false
-   },
-   "finding": "Evening verdict. Item 1 subtopic 照顾 (wash-and-teeth cue due at 20:23; last two item 1: 活动, 趋势). Stress index about half an SD above 28-day mean after the stair sprints, so lie down early; readiness well above baseline, so tomorrow is fine; tomorrow's planned squats holding the toddler: keep the back straight. Food: fruit and vegetables after a processed-meat pizza dinner, praised. Home day: acknowledged, no movement nag.",
-   "line1_subtopic": "照顾"
-  },
-  "weather": {
-   "min_tonight": 12.8,
-   "max_tomorrow": 19.5,
-   "rain_prob": 0,
-   "gusts_next_hours_kmh": 34,
-   "bom": "Heatwave Warning unchanged (shown 15:23)",
-   "fire_danger_central": "moderate, no total fire ban",
-   "item": "none due this hour"
-  },
-  "calendar": "no events in the next 16 hours",
-  "citations": "no new scholar alert emails",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news this week December 2026",
-    "top_results": [
-     "TurnBasedLovers: New Turn-Based RPGs to Play (2026-12-12)",
-     "RPGamer Round-Up Dec 6-13 (2026)",
-     "Owlcat 10 years interview (older)"
-    ],
-    "used": null,
-    "rejected_because": "fetched TBL 12 Dec: Rogue Trader DLC and Wartales expansion released 8-9 Dec, older than 7 days and Rogue Trader DLC already covered"
-   },
-   {
-    "area": 5,
-    "query": "Underrail OR Encased OR ATOM RPG OR Wasteland OR Tides of Numenera update mod December 2026",
-    "top_results": [
-     "Underrail Dev Log #74 (older)",
-     "Underrail 2 Steam page",
-     "RPGWatch: Underrail final patch (older)"
-    ],
-    "used": null,
-    "rejected_because": "nothing dated within 7 days"
-   },
-   {
-    "area": 5,
-    "query": "site check RPG Codex: site:rpgcodex.net news December 2026",
-    "top_results": [
-     "RPG Codex user/tag pages",
-     "RPGSite news index",
-     "RPGamer Round-Up Nov 29-Dec 6"
-    ],
-    "used": null,
-    "rejected_because": "no dated isometric CRPG item within 7 days"
-   },
-   {
-    "area": 2,
-    "query": "RBA Fed oil price stock market news December 19 2026",
-    "top_results": [
-     "RBA holds at 4.85% (8 Dec 2026)",
-     "Westpac IQ: RBA decision 8 Dec 2026"
-    ],
-    "used": null,
-    "rejected_because": "no rate change, war escalation, oil shock or crash this week"
-   },
-   {
-    "area": 27,
-    "query": "2025 威尼斯 地平线单元 获奖 电影 中文片名 豆瓣",
-    "top_results": [
-     "澎湃: Venice 2026 Golden Lion to the only female-directed film (fetch failed)",
-     "La Biennale 2025 Orizzonti page"
-    ],
-    "used": null,
-    "rejected_because": "pages unreadable; titles already shown"
-   },
-   {
-    "area": 27,
-    "query": "2025 新出版 现代诗集 豆瓣 高分 诗集",
-    "top_results": [
-     "豆瓣 2024年诗歌类图书存目",
-     "豆瓣 新书过眼录 2025(续)"
-    ],
-    "used": null,
-    "rejected_because": "lists only, no new title confirmed"
-   },
-   {
-    "area": 27,
-    "query": "情感价值 约阿希姆·提尔 戛纳评审团大奖 豆瓣 2025",
-    "top_results": [
-     "Filmmaker: Cannes 2025 awards (Sentimental Value, Resurrection)",
-     "sina.cn 2026-07-19"
-    ],
-    "used": null,
-    "rejected_because": "情感价值 and 狂野时代 shown 18 Dec (30-day rule); picks from established titles: 海兽之子 (2019 anime film), 森林情景 (Schumann), 战争传说 (Wartales, new expansion 9 Dec 2026, from the TBL fetch), 巡礼之年 (Liszt)"
-   }
-  ],
-  "thoughts": {
-   "fresh_written": 0,
-   "library_used": [
-    "抓抓头皮好舒服 → 抓头皮真舒服",
-    "咸过才知淡好"
-   ],
-   "live_source_tried": "none this run (library lines fit the evening)"
-  },
-  "corner": {
-   "idiom": "游戏三昧",
-   "explanation": "以游戏心处世",
-   "pet": "莱蒂哈特",
-   "pet_line": "别看我快去睡"
-  },
-  "scores": [
-   {
-    "item": "all 32 items",
-    "score": "4-5",
-    "replaced": [
-     "雪夜巡礼之年 → 钢琴巡礼之年 (tag not true of the work)",
-     "睡前抒情 style music tags avoided"
-    ]
-   }
-  ],
-  "checks": {
-   "grid_8_lines_12_chars_cjk": true,
-   "corner_BBAAAB": true,
-   "pet_new_in_round_and_other_work": true,
-   "pet_line_new_clear_in_character": true,
-   "one_thought_per_page": true,
-   "three_poems_per_page_original": true,
-   "three_explore_per_page": true,
-   "two_try_two_recommend_per_page": true,
-   "recommend_not_in_30d_or_interests": true,
-   "recommend_tag_directions_distinct_per_page": true,
-   "no_rewatch_suggestion": true,
-   "no_filler_or_ba": true,
-   "no_pointing_words": true,
-   "no_24h_near_duplicates": true,
-   "item1_subtopic_differs": true,
-   "required_searches_logged": true,
-   "simplified_t2s_unchanged": true,
-   "privacy_scan": true,
-   "read_all_required_files": true,
-   "health_recomputed": true
   }
  }
 ]
