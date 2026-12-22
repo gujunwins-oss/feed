@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-22T19:23:00Z",
- "day_type": "home",
+ "updated": "2026-12-23T06:45:00+11:00",
+ "day_type": "Wednesday, holiday at family -> home-day rules",
  "health_status": "ok",
  "items": [
   {
-   "title": "早晨阵雨",
+   "title": "雨到中午",
    "area": 22,
    "category": "雨",
    "source": "",
    "url": "",
-   "why": "早上阵雨概率高"
+   "why": "上午阵雨概率七成以上"
   },
   {
-   "title": "问肯假期",
+   "title": "祝卡圣诞",
    "area": 21,
    "category": "联系",
    "source": "",
@@ -20,175 +20,167 @@
    "why": ""
   },
   {
-   "title": "风雨无休",
-   "area": 20,
-   "category": "反向鸡汤",
+   "title": "磨刀被催",
+   "area": 21,
+   "category": "冷幽默",
    "source": "",
    "url": "",
-   "why": "库；下雨天"
+   "why": ""
   },
   {
-   "title": "雨敲窗棂",
-   "area": 30,
-   "category": "诗",
+   "title": "导航封路",
+   "area": 21,
+   "category": "冷幽默",
    "source": "",
    "url": "",
-   "why": "起床前安静页：今日"
+   "why": ""
   },
   {
-   "title": "花圃喝饱",
-   "area": 30,
-   "category": "诗",
+   "title": "欠觉但稳",
+   "area": 19,
+   "category": "恢复",
    "source": "",
    "url": "",
-   "why": "起床前安静页：今日"
+   "why": "三晚睡约六小时，但心率变异高于平时、静息心率偏低"
   },
   {
-   "title": "晴天找伞",
-   "area": 20,
-   "category": "墨菲定律",
+   "title": "昨晚吃对",
+   "area": 19,
+   "category": "饮食",
    "source": "",
    "url": "",
-   "why": "库；下雨天"
+   "why": ""
   },
   {
-   "title": "草地返青",
-   "area": 30,
-   "category": "诗",
+   "title": "黄瓜泡水",
+   "area": 19,
+   "category": "恢复",
    "source": "",
    "url": "",
-   "why": "起床前安静页：今日"
+   "why": ""
   },
   {
-   "title": "被窝还暖",
-   "area": 30,
-   "category": "诗",
+   "title": "桥式提臀",
+   "area": 19,
+   "category": "恢复",
    "source": "",
    "url": "",
-   "why": "起床前安静页：今日"
+   "why": ""
   },
   {
-   "title": "韩国汗蒸",
+   "title": "土式早餐",
    "area": 28,
-   "category": "身体疗愈",
+   "category": "探索",
    "source": "",
    "url": "",
-   "why": "探索库"
+   "why": ""
   },
   {
-   "title": "东京铁塔",
-   "area": 33,
-   "category": "世界此刻",
+   "title": "乌布瑜伽",
+   "area": 28,
+   "category": "探索",
    "source": "",
    "url": "",
-   "why": "当地凌晨四点多，塔灯午夜已熄"
+   "why": ""
   },
   {
-   "title": "塔灯已眠",
-   "area": 33,
+   "title": "纽约时代",
+   "area": 21,
    "category": "世界此刻",
    "source": "",
    "url": "",
    "why": ""
   },
   {
-   "title": "云南菌锅",
-   "area": 28,
-   "category": "药膳食疗",
+   "title": "游客如潮",
+   "area": 21,
+   "category": "世界此刻",
    "source": "",
    "url": "",
-   "why": "探索库"
+   "why": ""
   },
   {
-   "title": "门口彩灯",
+   "title": "煎蛋滋滋",
    "area": 30,
    "category": "诗",
    "source": "",
    "url": "",
-   "why": "起床前安静页：今日"
+   "why": ""
   },
   {
-   "title": "邮箱打盹",
-   "area": 19,
+   "title": "学着雨声",
+   "area": 30,
+   "category": "诗",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "雨后泥香",
+   "area": 21,
+   "category": "配对",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "有个名字",
+   "area": 21,
+   "category": "配对",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "全系休眠",
+   "area": 21,
    "category": "工作",
    "source": "",
    "url": "",
-   "why": "无要紧来信"
+   "why": ""
   },
   {
-   "title": "豺狼之日",
-   "area": 27,
-   "category": "剧集",
-   "source": "",
-   "url": "",
-   "why": "2024 剧集"
-  },
-  {
-   "title": "雨里眨眼",
-   "area": 30,
-   "category": "诗",
-   "source": "",
-   "url": "",
-   "why": "起床前安静页：今日"
-  },
-  {
-   "title": "抢球中场",
+   "title": "边卫套边",
    "area": 32,
-   "category": "球员角色",
+   "category": "足球经理",
    "source": "",
    "url": "",
-   "why": "足球经理真实角色"
+   "why": ""
   },
   {
-   "title": "盖亚幻想",
-   "area": 27,
-   "category": "游戏",
-   "source": "",
-   "url": "",
-   "why": "1993 超任"
-  },
-  {
-   "title": "雨滴其实",
-   "area": 20,
-   "category": "怪念头",
-   "source": "",
-   "url": "",
-   "why": "库"
-  },
-  {
-   "title": "麦克莱恩",
+   "title": "睡神威利",
    "area": 31,
    "category": "宠物",
    "source": "",
    "url": "",
-   "why": "虎胆龙威"
-  },
-  {
-   "title": "蒹葭之思",
-   "area": 25,
-   "category": "成语",
-   "source": "",
-   "url": "",
    "why": ""
   },
   {
-   "title": "不是泪形",
-   "area": 20,
-   "category": "怪念头",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "圣诞必乱",
+   "title": "补觉上策",
    "area": 31,
-   "category": "宠物台词",
+   "category": "宠物",
    "source": "",
    "url": "",
    "why": ""
   },
   {
-   "title": "思念恋人",
+   "title": "悠悠岁月",
+   "area": 27,
+   "category": "推荐",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "天空之灵",
+   "area": 27,
+   "category": "推荐",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "正冠李下",
    "area": 25,
    "category": "成语",
    "source": "",
@@ -196,15 +188,23 @@
    "why": ""
   },
   {
-   "title": "下午起风",
+   "title": "易招嫌疑",
+   "area": 25,
+   "category": "成语",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "今天凉快",
    "area": 22,
    "category": "风",
    "source": "",
    "url": "",
-   "why": "午后阵风可达六十多公里"
+   "why": "比昨天凉很多，最高约二十度"
   },
   {
-   "title": "问婷近况",
+   "title": "给源发照",
    "area": 21,
    "category": "联系",
    "source": "",
@@ -212,151 +212,167 @@
    "why": ""
   },
   {
-   "title": "长风破产",
-   "area": 20,
-   "category": "反向鸡汤",
+   "title": "风口会停",
+   "area": 21,
+   "category": "冷幽默",
    "source": "",
    "url": "",
-   "why": "库；午后起风"
+   "why": ""
   },
   {
-   "title": "风赶云跑",
-   "area": 30,
-   "category": "诗",
+   "title": "人工难转",
+   "area": 21,
+   "category": "冷幽默",
    "source": "",
    "url": "",
-   "why": "起床前安静页：今日"
+   "why": ""
   },
   {
-   "title": "浪拍堤岸",
-   "area": 30,
-   "category": "诗",
+   "title": "雨歇散步",
+   "area": 19,
+   "category": "恢复",
    "source": "",
    "url": "",
-   "why": "起床前安静页：今日"
+   "why": ""
   },
   {
-   "title": "新鞋水坑",
-   "area": 20,
-   "category": "墨菲定律",
+   "title": "小睡一刻",
+   "area": 19,
+   "category": "恢复",
    "source": "",
    "url": "",
-   "why": "库；下雨天"
+   "why": ""
   },
   {
-   "title": "沙滩空着",
-   "area": 30,
-   "category": "诗",
+   "title": "合谷解乏",
+   "area": 19,
+   "category": "恢复",
    "source": "",
    "url": "",
-   "why": "起床前安静页：今日"
+   "why": ""
   },
   {
-   "title": "等人来踩",
-   "area": 30,
-   "category": "诗",
+   "title": "咖啡放温",
+   "area": 19,
+   "category": "恢复",
    "source": "",
    "url": "",
-   "why": "起床前安静页：今日"
+   "why": ""
   },
   {
-   "title": "除夕荞麦",
+   "title": "日本泡澡",
    "area": 28,
-   "category": "异国生活",
+   "category": "探索",
    "source": "",
    "url": "",
-   "why": "探索库"
+   "why": ""
   },
   {
-   "title": "罗马许愿",
-   "area": 33,
-   "category": "世界此刻",
+   "title": "老火靓汤",
+   "area": 28,
+   "category": "探索",
    "source": "",
    "url": "",
-   "why": "当地晚上九点前，许愿池游人投币"
+   "why": ""
   },
   {
-   "title": "硬币落池",
-   "area": 33,
+   "title": "里约耶稣",
+   "area": 21,
    "category": "世界此刻",
    "source": "",
    "url": "",
    "why": ""
   },
   {
-   "title": "拜伯里村",
-   "area": 28,
-   "category": "慢城",
+   "title": "张臂迎客",
+   "area": 21,
+   "category": "世界此刻",
    "source": "",
    "url": "",
-   "why": "探索库"
+   "why": ""
   },
   {
-   "title": "林打哈欠",
+   "title": "桂先醒来",
    "area": 30,
    "category": "诗",
    "source": "",
    "url": "",
-   "why": "起床前安静页：今日"
+   "why": ""
   },
   {
-   "title": "全校躺平",
-   "area": 19,
+   "title": "叫醒太阳",
+   "area": 30,
+   "category": "诗",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "我们考虑",
+   "area": 21,
+   "category": "配对",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "已经否了",
+   "area": 21,
+   "category": "配对",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "期刊打烊",
+   "area": 21,
    "category": "工作",
    "source": "",
    "url": "",
-   "why": "学校假期"
+   "why": ""
   },
   {
-   "title": "东京教父",
-   "area": 27,
-   "category": "动画",
-   "source": "",
-   "url": "",
-   "why": "2003 今敏电影"
-  },
-  {
-   "title": "圆过满月",
-   "area": 30,
-   "category": "诗",
-   "source": "",
-   "url": "",
-   "why": "起床前安静页：今日"
-  },
-  {
-   "title": "远射球童",
+   "title": "盘带司机",
    "area": 32,
-   "category": "球员角色",
+   "category": "足球经理",
    "source": "",
    "url": "",
-   "why": "反差角色"
+   "why": ""
   },
   {
-   "title": "雨过山村",
-   "area": 27,
-   "category": "诗",
-   "source": "",
-   "url": "",
-   "why": "王建"
-  },
-  {
-   "title": "新年计划",
-   "area": 20,
-   "category": "魔鬼辞典",
-   "source": "",
-   "url": "",
-   "why": "库"
-  },
-  {
-   "title": "御坂美琴",
+   "title": "泰勒德顿",
    "area": 31,
    "category": "宠物",
    "source": "",
    "url": "",
-   "why": "超电磁炮"
+   "why": ""
   },
   {
-   "title": "为人说项",
+   "title": "买了更空",
+   "area": 31,
+   "category": "宠物",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "希腊语课",
+   "area": 27,
+   "category": "推荐",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "依然忧郁",
+   "area": 27,
+   "category": "推荐",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "穿云裂石",
    "area": 25,
    "category": "成语",
    "source": "",
@@ -364,23 +380,7 @@
    "why": ""
   },
   {
-   "title": "二月作废",
-   "area": 20,
-   "category": "魔鬼辞典",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "电你起床",
-   "area": 31,
-   "category": "宠物台词",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "替人美言",
+   "title": "歌声嘹亮",
    "area": 25,
    "category": "成语",
    "source": "",
@@ -388,5 +388,5 @@
    "why": ""
   }
  ],
- "text": "早晨阵雨问肯假期风雨无休\n雨敲窗棂花圃喝饱晴天找伞\n草地返青被窝还暖韩国汗蒸\n东京铁塔塔灯已眠云南菌锅\n下午起风问婷近况长风破产\n风赶云跑浪拍堤岸新鞋水坑\n沙滩空着等人来踩除夕荞麦\n罗马许愿硬币落池拜伯里村\n门口彩灯邮箱打盹豺狼之日\n雨里眨眼抢球中场盖亚幻想\n雨滴其实麦克莱恩蒹葭之思\n不是泪形圣诞必乱思念恋人\n林打哈欠全校躺平东京教父\n圆过满月远射球童雨过山村\n新年计划御坂美琴为人说项\n二月作废电你起床替人美言"
+ "text": "雨到中午祝卡圣诞磨刀被催\n欠觉但稳昨晚吃对导航封路\n黄瓜泡水桥式提臀土式早餐\n纽约时代游客如潮乌布瑜伽\n今天凉快给源发照风口会停\n雨歇散步小睡一刻人工难转\n合谷解乏咖啡放温日本泡澡\n里约耶稣张臂迎客老火靓汤\n煎蛋滋滋全系休眠悠悠岁月\n学着雨声边卫套边天空之灵\n雨后泥香睡神威利正冠李下\n有个名字补觉上策易招嫌疑\n桂先醒来期刊打烊希腊语课\n叫醒太阳盘带司机依然忧郁\n我们考虑泰勒德顿穿云裂石\n已经否了买了更空歌声嘹亮"
 }
