@@ -1,5 +1,281 @@
 [
  {
+  "time": "2026-12-22T05:23:00Z",
+  "day_type": "Tuesday -> home-day rules (no exercise nag)",
+  "wake_gate": "up since about 06:50; not first run after up",
+  "health": {
+   "facets": {
+    "sleep_h_last3": [
+     6.0,
+     6.4,
+     6.0
+    ],
+    "hrv_7d": 29.0,
+    "hrv_28d": 22.6,
+    "resting_hr_7d": 60.3,
+    "resting_hr_28d": 64.9,
+    "steps_7d": 5971,
+    "ctl": 6.1,
+    "ctl_42d_peak": 8.6,
+    "min_ge_120_7d": 16.5,
+    "days_since_session": 2
+   },
+   "finding": "recovery markers still good after three short nights; current issue is lower-back discomfort from floor sitting and 39-degree heat during solo childcare -> chair over floor, knees-to-chest release, electrolytes, cooling, light dinner, side-sleep with pillow",
+   "line1_subtopic": "照顾"
+  },
+  "weather": {
+   "source": "Open-Meteo 38.9 now; 33 at 21:00, ~21.5 by midnight; rain 100% from 05:00 tomorrow, gusts to 89",
+   "bom": "Heatwave Warning current",
+   "cfa": "Total Fire Ban Central today (shown 15:23, <3 h, not repeated)",
+   "asthma": "forecast page levels not readable; skipped"
+  },
+  "calendar": {
+   "personal": "no events next two days",
+   "work": "no events"
+  },
+  "work": {
+   "gmail_48h": "no important unanswered mail (cc threads, cold enquiry, notices, bills)",
+   "scholar_alerts": "none new"
+  },
+  "festival": "冬至 row -> southern 夏至 on page B TODAY; heat warning takes page A",
+  "moment": "15:50 photo used for page A 怪念头 pair",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news announcement December 2026",
+    "top_results": [
+     "Wolcen II 2027 roadmap (Dec 7)",
+     "Calame launches Feb 2027 (Nov)",
+     "RPGamer Round-Up Dec 6-13"
+    ],
+    "used": null,
+    "rejected_because": "older than 7 days; FM slot filled by role names"
+   },
+   {
+    "area": 5,
+    "query": "Pillars of Eternity Owlcat Rogue Trader Shadowrun RPG news this week",
+    "top_results": [
+     "Owlcat 10-year interview (gamesradar)",
+     "Owlcat publishing third-party games (Jul)"
+    ],
+    "used": null,
+    "rejected_because": "not this week"
+   },
+   {
+    "area": 5,
+    "query": "site:rpgwatch.com December 2026 (site check)",
+    "top_results": [
+     "RPGamer New Release Round-Up Dec 17",
+     "RPGFan RPGs coming Dec 13-19"
+    ],
+    "used": null,
+    "rejected_because": "nothing specific for slot"
+   },
+   {
+    "area": 2,
+    "query": "RBA Australia interest rate oil price market news 22 December 2026",
+    "top_results": [
+     "RBA holds at 4.85% (Dec 8)",
+     "AMP: cuts from Aug 2027"
+    ],
+    "used": null,
+    "rejected_because": "no shock this week"
+   },
+   {
+    "area": 27,
+    "query": "攻壳机动队 2026 Science SARU 动画 播出",
+    "top_results": [
+     "gcores preview",
+     "4gamers first look at Science SARU 2026 series"
+    ],
+    "used": "攻壳机动 (anime, 2026 series)",
+    "rejected_because": null
+   }
+  ],
+  "thoughts": {
+   "note": "shower thoughts retired; 怪念头 pair from 15:50 photo moment"
+  },
+  "corner": {
+   "circle": [
+    "相濡以沫",
+    "平安喜乐"
+   ],
+   "idioms": [
+    {
+     "idiom": "连枝同气",
+     "explanation": "手足情深"
+    },
+    {
+     "idiom": "蜗角虚名",
+     "explanation": "虚名无用"
+    }
+   ],
+   "pets": [
+    {
+     "pet": "元气琪琪",
+     "line": "急送冰棍"
+    },
+    {
+     "pet": "劳克劳馥",
+     "line": "埃及更热"
+    }
+   ]
+  },
+  "contact": [
+   "婷",
+   "尼克"
+  ],
+  "recommend": {
+   "A": [
+    "纳凉纳凉 (poem, 秦观)",
+    "沉睡公民 (game, Citizen Sleeper)"
+   ],
+   "B": [
+    "攻壳机动 (anime, 2026)",
+    "血型血型 (song, Kino, angle 1)"
+   ]
+  },
+  "scores": [
+   {
+    "item": "酷热预警给婷寄卡大器晚退",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "坐椅护腰淡盐补水带伞不雨",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "抱膝松腰白灼鲜虾瑞典按摩",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "伊城蓝寺晨光初照大理喜洲",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "夏至啃瓜尼克约咖鹏程万贷",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "冷敷手腕侧睡夹枕中介双收",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "喝绿豆汤睡前冲凉冲绳苦瓜",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "京都金阁倒映池中蒙古奶茶",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "云晒化了甲方休假纳凉纳凉",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "天只剩蓝倒挂球童沉睡公民",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "西瓜九成元气琪琪连枝同气",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "是水做的急送冰棍手足情深",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "雨在路上学校放假攻壳机动",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "明早敲窗拖后组织血型血型",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "带薪年假劳克劳馥蜗角虚名",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "带着电脑埃及更热虚名无用",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "伦敦塔桥 (shown in last 24h)",
+    "score": 2,
+    "replaced": true
+   },
+   {
+    "item": "湿巾敷颈 (shown in last 24h)",
+    "score": 2,
+    "replaced": true
+   },
+   {
+    "item": "期刊放假 (near-dup of 期刊休假)",
+    "score": 2,
+    "replaced": true
+   },
+   {
+    "item": "夏日山中 / 蓦然回首 (already recommended)",
+    "score": 1,
+    "replaced": true
+   },
+   {
+    "item": "心静不凉 (used within 14 days)",
+    "score": 2,
+    "replaced": true
+   },
+   {
+    "item": "风扇 / 凉风 poem images (within 7 days)",
+    "score": 2,
+    "replaced": true
+   }
+  ],
+  "checks": {
+   "lines_12": true,
+   "cjk_only": true,
+   "simplified": true,
+   "no_fillers": true,
+   "no_pointing": true,
+   "no_dup_within_run": true,
+   "no_dup_24h": true,
+   "corner_6": true,
+   "layout": true,
+   "slot_check": true,
+   "searches_logged": true,
+   "privacy": true,
+   "read_all_files": true,
+   "first_health_subtopic_differs": true,
+   "pets_new_round": true,
+   "idioms_30d": true,
+   "recommend_pool_4": true,
+   "moment_used": true,
+   "explore_20d": true,
+   "humor_14d": true,
+   "fm_roles_21d": true,
+   "corner_daoist_mix": true,
+   "poem_images_7d": true,
+   "practice_3d": true,
+   "songs_txt": true
+  }
+ },
+ {
   "time": "2026-12-22T04:23:00Z",
   "day_type": "Tuesday -> home-day rules (no exercise nag)",
   "wake_gate": "up since about 06:50; not first run after up",
@@ -14074,165 +14350,6 @@
    "searches_area2_ge1": true,
    "item1_subtopic_differs": true,
    "final_checklist": true
-  }
- },
- {
-  "time": "2026-12-19T04:23:00Z",
-  "day_type": "Saturday home day",
-  "health": {
-   "facets": {
-    "sleep_last_h": 8.54,
-    "sleep_7d_mean_h": 8.0,
-    "sleep_28d_mean_h": 7.29,
-    "hrv_last": 25,
-    "hrv_28d": 25.5,
-    "resting_hr_yesterday": 60,
-    "resting_hr_28d": 65.3,
-    "sleeping_hr_7d": 60.1,
-    "sleeping_hr_28d": 62.4,
-    "stress_index_last": 8.48,
-    "stress_index_28d": 7.77,
-    "steps_7d": 5332,
-    "steps_28d": 7752,
-    "ctl": 6.27,
-    "ctl_42d_peak": 8.6,
-    "min_ge_120_last7d": 10.6,
-    "min_ge_130_last7d": 1.8,
-    "strength_days_in_row": 3,
-    "workout_logged_today": true,
-    "wellness_changed_since_last_run": false
-   },
-   "finding": "Wellness unchanged since morning. Item 1 is a weather warning, not health. Health lines avoid anything shown in 24 h: praise the three-day strength streak (no prompt, workout logged), caffeine-free tea is sleep-friendly, check snack dates, add a plate of vegetables at dinner (lunch had none). Page B: bank sleep before the heat, acknowledge a full home day, do not lie down right after dinner, rub the lower back after carrying the kids.",
-   "line1_subtopic": "预警"
-  },
-  "weather": {
-   "max": 18.6,
-   "min": 13.7,
-   "uv_now": 8.8,
-   "gusts_max": 51.5,
-   "rain_prob": 0,
-   "bom_warning_area": true,
-   "bom": "Heatwave Warning issued 14:33 covering his forecast district; severe heatwave from Monday in the south, peak Tue-Wed",
-   "fire_danger_central": "no total fire ban",
-   "item": "下周一起热浪 (item 1)"
-  },
-  "calendar": "no events in the next 10 hours",
-  "citations": "no new scholar alert emails",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news December 18 19 2026",
-    "top_results": [
-     "Revenge of the Firstborn announcement (2025-02-03)",
-     "Wolcen II 2027 roadmap (2026-12-07)",
-     "Owlcat Isometric Sale 2026 (Aug 2026)"
-    ],
-    "used": null,
-    "rejected_because": "nothing within 7 days; Wolcen is an action RPG"
-   },
-   {
-    "area": 5,
-    "query": "Baldur's Gate OR Pathfinder OR Pillars of Eternity OR Wasteland mod patch announced this week December 2026",
-    "top_results": [
-     "Pillars of Eternity update (Jul 2026)",
-     "BG 1 and 2 EE patch (Feb 2026)",
-     "BG3 2026 hotfixes (Feb 2026)"
-    ],
-    "used": null,
-    "rejected_because": "all older than 7 days"
-   },
-   {
-    "area": 5,
-    "query": "site check PC Gamer: site:pcgamer.com RPG December 2026",
-    "top_results": [
-     "PC Gamer December 2026 archive",
-     "RPGamer round-up Dec 6-13 (2026)"
-    ],
-    "used": null,
-    "rejected_because": "no new item for a game he would like within 7 days"
-   },
-   {
-    "area": 2,
-    "query": "RBA Fed oil price markets news December 19 2026",
-    "top_results": [
-     "RBA holds at 4.85% (8 Dec 2026)",
-     "MNI: oil supply concerns"
-    ],
-    "used": null,
-    "rejected_because": "no rate change, war escalation, oil shock or crash this week"
-   },
-   {
-    "area": 27,
-    "query": "2026 釜山电影节 获奖 影片 中文片名",
-    "top_results": [
-     "新浪/环球 釜山报道 (2026-10-17)",
-     "Screen Daily: Zogsool leads Busan Vision Awards (2026-10)"
-    ],
-    "used": "有一场雪 (Vision Asia award); 阿嘎日 (best Asian documentary)",
-    "rejected_because": "初次尝到寂寞 kept for a later run"
-   },
-   {
-    "area": 27,
-    "query": "2026年 新出版 散文集 OR 诗集 豆瓣 高分 年度",
-    "top_results": [
-     "界面: 2026年值得期待的新书",
-     "豆瓣豆列"
-    ],
-    "used": null,
-    "rejected_because": "no clear confirmed title"
-   },
-   {
-    "area": 27,
-    "query": "芥川奖 2025 获奖作品 中文版 出版",
-    "top_results": [
-     "第172回芥川赏 DTOPIA / 歌德",
-     "台湾版芥川赏作品"
-    ],
-    "used": null,
-    "rejected_because": "no confirmed mainland edition; 东京都同情塔 shown 12-18"
-   }
-  ],
-  "thoughts": {
-   "fresh": "睡醒还是周六",
-   "library": "枕头刚好的高度 -> 枕头高度刚好",
-   "live_source_tried": null
-  },
-  "corner": {
-   "idiom": "暗香浮动",
-   "explanation": "幽香飘散空中",
-   "pet": "志村妙妙",
-   "pet_line": "再吃雪糕揍你"
-  },
-  "scores": [
-   {
-    "item": "all 32",
-    "score": ">=4",
-    "replaced": [
-     "姜茶温着午后 (clashed with 喝姜茶不伤睡)",
-     "傍晚带娃看海 (slot taken by weather)"
-    ]
-   }
-  ],
-  "checks": {
-   "len": true,
-   "t2s": true,
-   "A_mix": true,
-   "B_mix": true,
-   "slots": true,
-   "no_cross_dup": true,
-   "no_24h_repeat": true,
-   "no_pointing": true,
-   "poems_new": true,
-   "explore_4d": true,
-   "rec_30d": true,
-   "pet_line_new": true,
-   "pet_new_in_round": true,
-   "privacy": true,
-   "read_all_files": true,
-   "health_computed": true,
-   "searches_done": true,
-   "simplified": true,
-   "privacy_scan": true
   }
  }
 ]
