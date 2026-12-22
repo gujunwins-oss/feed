@@ -1,80 +1,72 @@
 {
- "updated": "2026-12-23T09:45:00+11:00",
+ "updated": "2026-12-22T23:23:00Z",
  "day_type": "Wednesday, holiday at family -> home-day rules",
  "health_status": "ok",
  "items": [
   {
-   "title": "近午雨停",
+   "title": "下午阵风",
    "area": 22,
-   "category": "雨",
+   "category": "风",
    "source": "AccuWeather",
    "url": "",
-   "why": "上午阵雨概率七八成，中午前后转阴"
+   "why": "午后阵风六十公里每小时以上，上次提示已超过三小时"
   },
   {
-   "title": "晚添外套",
+   "title": "黎明咖啡",
    "area": 22,
-   "category": "降温",
-   "source": "AccuWeather",
+   "category": "本地美食",
+   "source": "fortemag.com.au",
+   "url": "https://fortemag.com.au/discover-ocean-groves-beachside-gem-dawn-cafe-where-good-food-meets-coastal-charm",
+   "why": "附近口碑好的海边咖啡馆，适合带娃"
+  },
+  {
+   "title": "午餐先菜",
+   "area": 19,
+   "category": "饮食",
+   "source": "food-log",
    "url": "",
-   "why": "傍晚降到十四度左右，体感十度上下"
+   "why": "早餐吃得均衡，午饭照样先吃菜"
   },
   {
-   "title": "乐芙甜点",
-   "area": 22,
-   "category": "本地美食",
-   "source": "searoad.com.au",
-   "url": "https://www.searoad.com.au/blog/best-cafes-queenscliff",
-   "why": "法式小咖啡馆，柠檬蛋白挞和蛋糕出名"
-  },
-  {
-   "title": "安妮食铺",
-   "area": 22,
-   "category": "本地美食",
-   "source": "agfg.com.au",
-   "url": "https://www.agfg.com.au/restaurants/geelong-bellarine-peninsula/barwon-heads/childfriendly-category",
-   "why": "带娃友好的咖啡食铺"
-  },
-  {
-   "title": "欠觉四晚",
+   "title": "陪娃午眠",
    "area": 19,
    "category": "睡眠",
    "source": "intervals.icu",
    "url": "",
-   "why": "连续四晚约六小时，比他平时少一小时"
+   "why": "连续几晚不足七小时，带娃日午间跟着补觉"
   },
   {
-   "title": "恢复略降",
-   "area": 19,
-   "category": "恢复",
-   "source": "intervals.icu",
+   "title": "驻站",
+   "area": 27,
+   "category": "剧集",
+   "source": "新京报2025年度剧集榜",
+   "url": "https://www.bjnews.com.cn/detail/1769160866169606.html",
+   "why": "二零二五年口碑剧集"
+  },
+  {
+   "title": "末日后酒店",
+   "area": 27,
+   "category": "动画",
+   "source": "AV Club",
+   "url": "https://www.avclub.com/best-anime-2025",
+   "why": "二零二五年治愈系原创动画"
+  },
+  {
+   "title": "积雨辋川庄作",
+   "area": 27,
+   "category": "诗",
+   "source": "库",
    "url": "",
-   "why": "今天心率变异二十五，低于上周均值二十九"
+   "why": "王维写夏日积雨的名篇，配今天的阵雨"
   },
   {
-   "title": "一战再战",
+   "title": "Over the Rainbow",
    "area": 27,
-   "category": "电影",
-   "source": "Douban 2025 annual list via ithome.com",
-   "url": "https://www.ithome.com/0/907/397.htm",
-   "why": "二零二五年作者电影，黑色幽默"
-  },
-  {
-   "title": "四海中医",
-   "area": 27,
-   "category": "纪录剧集",
-   "source": "Douban 2025 annual list via ithome.com",
-   "url": "https://www.ithome.com/0/907/397.htm",
-   "why": "二零二五年豆瓣评分最高纪录剧集之一"
-  },
-  {
-   "title": "疯狂之舞",
-   "area": 27,
-   "category": "歌曲",
-   "source": "Earthbound Papas",
-   "url": "https://en.wikipedia.org/wiki/Earthbound_Papas",
-   "why": "植松伸夫的摇滚乐队，新歌手"
+   "category": "歌",
+   "source": "今日",
+   "url": "",
+   "why": "雨近午转阴，配一首轻柔尤克里里"
   }
  ],
- "text": "近午雨停问源圣诞天生我裁\n欠觉四晚九点熄灯遥控失踪\n抱娃屈膝开窗换气越式滴滤\n北京鼓楼胡同早点舍夫沙万\n晚添外套节后约卡业荒于会\n恢复略降眼罩助眠擦窗鸟拉\n久坐起身温水常喝狮城小贩\n曼谷郑王僧人化缘伦敦炸鱼\n雨在窗上工作睡了一战再战\n画出小河压高防线向山进发\n程门立雪严父短笛浮一大白\n等领导签雨中站岗满饮一杯\n娃数雨点全员下线四海中医\n数成儿歌前插后腰小城日常\n汉隆剃刀严父短笛低唱浅酌\n蠢比坏多披风给娃轻歌小酌"
+ "text": "下午阵风和肯通话梦里暴富\n午餐先菜芦笋虾仁新鞋水坑\n陪娃午眠小盘装饭扬州修脚\n京都稻荷鸟居晨光马泰拉城\n黎明咖啡给婷发图顾问先撤\n鞋带松臀陪娃弓步三人甩锅\n喝碗热汤多吃豆类台湾蛋饼\n香港维港天星渡轮瓦伦西亚\n小球滚开无人催稿驻站驻站\n地毯日出练定位球末日酒店\n随便吃点古怪神华千里结言\n你请我吃飞刀削果远友之约\n风敲窗框邮箱很闲积雨辋川\n想进来玩低位防守彩虹之上\n海马爸爸马洛阿彻避世墙东\n负责生娃雇个保姆隐居闹市"
 }
