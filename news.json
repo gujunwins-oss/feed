@@ -1,120 +1,64 @@
 {
- "updated": "2026-12-23T08:23:00+11:00",
+ "updated": "2026-12-23T09:23:00+11:00",
  "day_type": "Wednesday, holiday at family -> home-day rules",
  "health_status": "ok",
  "items": [
   {
-   "title": "身体偏紧",
+   "title": "小鸟咖啡",
+   "area": 22,
+   "category": "本地美食",
+   "source": "agfg.com.au",
+   "url": "https://www.agfg.com.au/restaurant/hello-birdie-cafe-92923",
+   "why": "周三六点半到两点营业，有儿童菜单，家常蛋糕出名"
+  },
+  {
+   "title": "漂木早餐",
+   "area": 22,
+   "category": "本地美食",
+   "source": "visitgeelongbellarine.com.au",
+   "url": "https://www.visitgeelongbellarine.com.au/products/the-driftwood-cafe",
+   "why": "家庭经营的全天早餐咖啡馆，适合带娃"
+  },
+  {
+   "title": "靠墙静蹲",
    "area": 19,
    "category": "健康",
    "source": "intervals.icu",
    "url": "",
-   "why": "压力指数高于他的常态约一点五个标准差，心率变异回落"
+   "why": "三天没有正式运动，假期带娃日只给能在娃身边做的一分钟动作"
   },
   {
-   "title": "肾俞松腰",
+   "title": "先吃蔬菜",
    "area": 19,
    "category": "健康",
-   "source": "练习",
+   "source": "饮食",
    "url": "",
-   "why": "昨天久坐地板后腰紧，传统按压放松"
+   "why": "这几天蔬菜吃得好，顺手把顺序也排好"
   },
   {
-   "title": "盘腿护腰",
+   "title": "泡脚助眠",
    "area": 19,
    "category": "健康",
-   "source": "今日",
+   "source": "intervals.icu",
    "url": "",
-   "why": "他发现盘腿坐地时腰不疼"
+   "why": "连续四晚只睡六小时左右，今晚降温到十三度"
   },
   {
-   "title": "慢吃防撑",
-   "area": 19,
-   "category": "健康",
-   "source": "健康核心",
-   "url": "",
-   "why": "吃到八分饱一条的做法"
-  },
-  {
-   "title": "燕麦吃对",
-   "area": 19,
-   "category": "健康",
-   "source": "今日",
-   "url": "",
-   "why": "早餐燕麦加酸奶和蔬菜"
-  },
-  {
-   "title": "长呼减压",
-   "area": 19,
-   "category": "健康",
-   "source": "练习",
-   "url": "",
-   "why": "压力偏高时放长呼气"
-  },
-  {
-   "title": "午饭加菜",
-   "area": 19,
-   "category": "健康",
-   "source": "健康核心",
-   "url": "",
-   "why": "多吃原样食物"
-  },
-  {
-   "title": "节餐选鱼",
-   "area": 19,
-   "category": "健康",
-   "source": "健康核心",
-   "url": "",
-   "why": "节日大餐里优先选鱼"
-  },
-  {
-   "title": "午后转凉",
-   "area": 22,
-   "category": "天气",
-   "source": "AccuWeather",
-   "url": "",
-   "why": "午后气温从二十度降到十四度左右"
-  },
-  {
-   "title": "年尾八天",
-   "area": 23,
-   "category": "倒数",
-   "source": "日历",
-   "url": "",
-   "why": "今年还剩八天"
-  },
-  {
-   "title": "老鹰之歌",
+   "title": "疯狂世界",
    "area": 27,
-   "category": "推荐",
-   "source": "歌曲",
+   "category": "歌曲",
+   "source": "推荐",
    "url": "",
-   "why": "排箫版，雨天早晨的轻快暖场"
+   "why": "下雨的早晨，慢歌"
   },
   {
-   "title": "临安春雨",
+   "title": "问刘十九",
    "area": 27,
-   "category": "推荐",
-   "source": "诗",
+   "category": "诗",
+   "source": "推荐",
    "url": "",
-   "why": "临安春雨初霁"
-  },
-  {
-   "title": "蓝眼武士",
-   "area": 27,
-   "category": "推荐",
-   "source": "动画",
-   "url": "",
-   "why": "二〇二三年成人向动画剧集"
-  },
-  {
-   "title": "短途旅行",
-   "area": 27,
-   "category": "推荐",
-   "source": "游戏",
-   "url": "",
-   "why": "安静小品游戏，适合看人慢慢通关"
+   "why": "白居易小诗，雨天读正好"
   }
  ],
- "text": "午后转凉给婷语音天道酬薪\n身体偏紧肾俞松腰一来三辆\n盘腿护腰慢吃防撑奥尔维托\n布达链桥灯映多瑙印度姜奶\n年尾八天电话问源白手起债\n燕麦吃对长呼减压周末急事\n午饭加菜节餐选鱼台北足底\n惠灵海港风吹人歪昆卡古城\n姜饼小人全员休假老鹰之歌\n满盘赛跑防守边锋临安春雨\n俊的大腿冷面二号掘井及泉\n桂头等舱心软违规善始善终\n林抱奶瓶期刊打烊蓝眼武士\n像抱月亮滑铲保安短途旅行\n家用跑步狠朱尔斯不愧屋漏\n晾衣架子做牧羊人人后守正"
+ "text": "小鸟咖啡问卡近况近水先淹\n靠墙静蹲先吃蔬菜刚扔就用\n无糖豆浆睡前抹霜筑地场外\n杭州西湖老人晨练槟城养老\n漂木早餐尼克电话百炼成渣\n跳绳三组多蒸少炸自助有人\n鞍式拉腿泡脚助眠镰仓道口\n吉隆双塔公园晨跑潮汕牛肉\n面包机叮工作没鸟问刘十九\n早晨开门长传队医灵魂摆渡\n娃看动画冷杰洛特停云落月\n我看娃笑带娃加钱怀念亲友\n毛毯一角邮箱打盹疯狂世界\n藏着体温倒钩场工星际拓荒\n早到的人雪莉坦特心照神交\n等迟到的雨天难烧知心友谊"
 }
