@@ -1,5 +1,271 @@
 [
  {
+  "time": "2026-12-22T09:23:00Z",
+  "day_type": "Tuesday -> home-day rules",
+  "wake_gate": "up since about 06:50",
+  "health": {
+   "facets": {
+    "sleep_h_last3": [
+     6.4,
+     6.0,
+     6.0
+    ],
+    "deep_share_last": 0.12,
+    "hrv_last": 31,
+    "hrv_28d_mean": 23.9,
+    "rhr_last": 59,
+    "rhr_28d_mean": 64.9,
+    "steps_7d_mean": 5971,
+    "ctl": 6.1
+   },
+   "finding": "recovery markers good despite three short nights (HRV above, resting HR below baseline); deep sleep normal share; heat day then cool change after 23:00 -> blanket, window, cooling neck; bedtime wash cue; earplugs and a calming point for sleep",
+   "line1_subtopic": "照顾"
+  },
+  "weather": {
+   "source": "Open-Meteo 35 now, 23 by 23:00, rain from about 03:00, gusts to about 88 tomorrow",
+   "bom": "Heatwave Warning still current (shown 19:53); cool change is the new item",
+   "cfa": "not rechecked",
+   "asthma": "skipped"
+  },
+  "calendar": {
+   "personal": "only the 09:00 kids outing (past); nothing upcoming in 4 days",
+   "work": "no events"
+  },
+  "work": {
+   "gmail_48h": "no important unanswered mail (cc threads, cold supervision enquiry, notices)",
+   "scholar_alerts": "none new"
+  },
+  "festival": "冬至 row -> southern 夏至, page A TODAY (最短一夜)",
+  "moment": "no unused moment within 3 hours",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news December 22 2026",
+    "top_results": [
+     "Owlcat isometric sale 2026",
+     "Swordhaven roadmap",
+     "Wolcen II 2027 roadmap (Dec 7)"
+    ],
+    "used": null,
+    "rejected_because": "sales banned, nothing new qualifying; FM slot filled by role names"
+   },
+   {
+    "area": 5,
+    "query": "Pillars of Eternity Wasteland Shadowrun new RPG announcement December 2026",
+    "top_results": [
+     "Obsidian next RPG at TGA (older)",
+     "Roadless text RPG (2028)"
+    ],
+    "used": null,
+    "rejected_because": "older than 7 days or not isometric CRPG"
+   },
+   {
+    "area": 5,
+    "query": "site check: RPG Codex results within the two searches above",
+    "top_results": [
+     "rpgcodex member pages only"
+    ],
+    "used": null,
+    "rejected_because": "no article"
+   },
+   {
+    "area": 2,
+    "query": "RBA oil price Iran markets news December 22 2026",
+    "top_results": [
+     "CommBank: oil stabilises (Dec)",
+     "older Iran-war items"
+    ],
+    "used": null,
+    "rejected_because": "no shock this week"
+   },
+   {
+    "area": 27,
+    "query": "生息之地 霍猛 柏林 最佳导演 豆瓣",
+    "top_results": [
+     "霍猛获柏林最佳导演"
+    ],
+    "used": null,
+    "rejected_because": "shown 2026-12-18 (<30 days); swapped for 家庭简史"
+   },
+   {
+    "area": 27,
+    "query": "The Case of the Golden Idol 中文名",
+    "top_results": [
+     "Golden Idol: best successor to Obra Dinn (GamesRadar)"
+    ],
+    "used": "金色偶像",
+    "rejected_because": null
+   }
+  ],
+  "thoughts": {
+   "note": "bottom-left pairs from bank: 魔鬼辞典 (A), 怪念头 tooth-brushing (B, fits wash cue)"
+  },
+  "corner": {
+   "circle": [
+    "安时处顺",
+    "心神安宁"
+   ],
+   "idioms": [
+    {
+     "idiom": "鸡虫得失",
+     "explanation": "得失甚微"
+    },
+    {
+     "idiom": "齐烟九点",
+     "explanation": "九州如烟"
+    }
+   ],
+   "pets": [
+    {
+     "pet": "倔金刚狼",
+     "line": "借你自愈"
+    },
+    {
+     "pet": "凛艾露莎",
+     "line": "秒换睡衣"
+    }
+   ]
+  },
+  "contact": [
+   "丽贝卡",
+   "尼克"
+  ],
+  "recommend": {
+   "A": [
+    "家庭简史 (film, 2024)",
+    "乒乓乒乓 (anime, 2014, Yuasa)"
+   ],
+   "B": [
+    "金色偶像 (game, Golden Idol)",
+    "白色手套 (song, Khruangbin, angle 13, artist not in library, wind-down)"
+   ]
+  },
+  "scores": [
+   {
+    "item": "最短一夜给卡贺年云开又阴",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "该去洗漱恢复见好雨天窗开",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "凉巾敷颈睛明护眼罗腾堡城",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "大阪道顿巨蟹挥钳武汉藕汤",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "半夜转凉问尼克好明天更贵",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "备条薄被深睡没少收衣就晴",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "耳塞防吵印堂助眠美功铁道",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "爱丁城堡风笛迎客比隆乐高",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "蝉在树上系里打烊家庭简史",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "唱圣诞歌远射保洁乒乓乒乓",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "智能手表倔金刚狼鸡虫得失",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "焦虑仪器借你自愈得失甚微",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "初尝果泥学院空城金色偶像",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "绿上眉梢回防九号白色手套",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "刷牙两分凛艾露莎齐烟九点",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "像两小时秒换睡衣九州如烟",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "生息之地/风流一代 (shown 12-18)",
+    "score": 1,
+    "replaced": true
+   },
+   {
+    "item": "河内还剑/首尔南山/香港 (shown recently)",
+    "score": 1,
+    "replaced": true
+   },
+   {
+    "item": "坐凳护腰 (near 坐椅护腰), 补水消暑 (near 淡盐补水), wind/sea poem images (used today)",
+    "score": 2,
+    "replaced": true
+   }
+  ],
+  "checks": {
+   "lines_12": true,
+   "cjk_only": true,
+   "simplified": true,
+   "no_fillers": true,
+   "no_pointing": true,
+   "no_dup_within_run": true,
+   "no_dup_24h": true,
+   "layout": true,
+   "slot_check": true,
+   "first_health_subtopic_differs": true,
+   "privacy": true,
+   "corner_6": true,
+   "searches_logged": true,
+   "read_all_files": true,
+   "pets_new_round": true,
+   "idioms_30d": true,
+   "recommend_pool_4": true,
+   "explore_20d": true,
+   "humor_14d": true,
+   "fm_roles_21d": true,
+   "corner_daoist_mix": true,
+   "poem_images_7d": true,
+   "practice_3d": true,
+   "songs_new_artist": true,
+   "world_now_city_3d": true
+  }
+ },
+ {
   "time": "2026-12-22T08:23:00Z",
   "day_type": "Tuesday -> home-day rules",
   "wake_gate": "up since about 06:50",
@@ -13961,331 +14227,5 @@
    "read_all_required_files": true,
    "health_recomputed": true
   }
- },
- {
-  "time": "2026-12-19T08:23:00Z",
-  "day_type": "Saturday home day",
-  "health": {
-   "facets": {
-    "sleep_last_h": 8.54,
-    "sleep_7d_mean_h": 8.0,
-    "sleep_28d_mean_h": 7.29,
-    "deep_7d_min": 27,
-    "deep_28d_min": 42,
-    "hrv_last": 25,
-    "hrv_28d": 25.5,
-    "resting_hr_yesterday": 60,
-    "resting_hr_28d": 65.3,
-    "sleeping_hr_7d": 60.1,
-    "sleeping_hr_28d": 62.4,
-    "respiration_last": 15.4,
-    "stress_index_last": 8.48,
-    "stress_index_28d": 7.77,
-    "readiness": 88,
-    "steps_7d": 5332,
-    "steps_28d": 7752,
-    "ctl_last": 6.43,
-    "min_ge_100_120_130_last7d": [
-     25.8,
-     16.5,
-     7.8
-    ],
-    "sessions_today": 2,
-    "new_activity_since_last_run": false,
-    "strain_score": "below 0 (not strained)"
-   },
-   "finding": "Evening facet: verdict on the day and tomorrow. Item 1 subtopic 活动 (last two: 趋势, 强度): two sessions today (held squats, stair sprints). Sleep 7-day mean 8.0 h vs 7.3 h over 28 days: the earlier deficit is nearly repaid. Recovery keeps up (HRV at baseline, sleeping HR low, strain composite negative). Food: fruit instead of ice cream after dinner. Page B: short shower not logged for days, eye mask by the pillow, electrolyte drink first thing tomorrow (forgotten today), wrist-free child's pose before bed. No movement nag: home day and workouts logged.",
-   "line1_subtopic": "活动"
-  },
-  "weather": {
-   "min_tonight": 15.5,
-   "max_tomorrow": 19.5,
-   "rain_prob": 0,
-   "gusts_next_hours_kmh": 38,
-   "bom": "Heatwave Warning unchanged (shown 15:23)",
-   "fire_danger_central": "no total fire ban, moderate tomorrow",
-   "item": "none due this hour"
-  },
-  "calendar": "no events in the next 16 hours",
-  "citations": "no new scholar alert emails",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news December 2026",
-    "top_results": [
-     "Wolcen II 2027 roadmap (2026-12-07)",
-     "Owlcat isometric sale 2026 (undated)",
-     "December 2026's biggest turn-based RPG releases (undated)"
-    ],
-    "used": null,
-    "rejected_because": "nothing dated within 7 days for a game he would like; Wolcen is an action RPG"
-   },
-   {
-    "area": 5,
-    "query": "Pillars of Eternity OR Baldur's Gate OR Pathfinder OR Rogue Trader mod patch update December 2026",
-    "top_results": [
-     "Pillars of Eternity turn-based mode (2026-07)",
-     "Baldur's Gate 3 2026 hotfixes (older)"
-    ],
-    "used": null,
-    "rejected_because": "older than 7 days"
-   },
-   {
-    "area": 5,
-    "query": "site check RPGWatch: RPGWatch news December 18 2026",
-    "top_results": [
-     "RPGFan: RPGs coming this week Dec 13-19 2026",
-     "RPGamer round-up Dec 6-13"
-    ],
-    "used": null,
-    "rejected_because": "no isometric CRPG item new this week"
-   },
-   {
-    "area": 2,
-    "query": "RBA interest rate oil price market news December 19 2026",
-    "top_results": [
-     "RBA holds at 4.85% (8 Dec 2026)",
-     "AMP: rate cuts from around August 2027"
-    ],
-    "used": null,
-    "rejected_because": "no rate change, war escalation, oil shock or crash this week"
-   },
-   {
-    "area": 27,
-    "query": "2025 金马奖 最佳剧情片 得主 第62届",
-    "top_results": [
-     "星岛: 2025 Golden Horse full winners list",
-     "hk01: 大濛 best film"
-    ],
-    "used": null,
-    "rejected_because": "大濛 already shown; 地母 has a two-character title that cannot take a valid tag"
-   },
-   {
-    "area": 27,
-    "query": "蓦然回首 动画电影 藤本树 2024 豆瓣",
-    "top_results": [
-     "界面: 藤本树的蓦然回首"
-    ],
-    "used": null,
-    "rejected_because": "蓦然回首 shown on 18 Dec (30-day rule)"
-   },
-   {
-    "area": 27,
-    "query": "萨曼莎·哈维 轨道 布克奖 中文版 出版",
-    "top_results": [
-     "中国作家网 2025-03",
-     "界面: 2024 Booker to Orbital"
-    ],
-    "used": null,
-    "rejected_because": "two-character title cannot take a valid tag in six characters"
-   }
-  ],
-  "recommend_note": "边水往事 (2024 crime series, gritty, brotherhood), 默视录 (2024 Venice main competition, Singapore), 童年情景 (Schumann) and 抒情小品 (Grieg) chosen from established knowledge after the three searches; 情感价值 and 东京都同情塔 rejected as shown on 18 Dec",
-  "thoughts": {
-   "fresh": "黄瓜是绿冰棍 (toddler chewing a mini cucumber)",
-   "library": "晒了一天的被子闻著像太阳 compressed to 被子有太阳味",
-   "live_source_tried": "none this run (library and fresh sufficed)"
-  },
-  "corner": {
-   "idiom": "布衣蔬食",
-   "explanation": "穿布衣吃素食",
-   "pet": "哈莉奎茵",
-   "pet_line": "娃比鬣狗还野"
-  },
-  "checks": {
-   "grid_8_lines": true,
-   "line_12_cjk": true,
-   "t2s_unchanged": true,
-   "corner_BBAAAB": true,
-   "idiom_in_lib": true,
-   "idiom_new_30d": true,
-   "idiom_expl_pos": true,
-   "pet_line_pos": true,
-   "pet_in_table": true,
-   "pet_not_in_round": true,
-   "pet_line_new": true,
-   "A_one_thought": true,
-   "A_three_poems": true,
-   "A_three_explore": true,
-   "A_two_rec": true,
-   "A_two_try": true,
-   "A_four_health": true,
-   "B_one_thought": true,
-   "B_three_poems": true,
-   "B_three_explore": true,
-   "B_two_rec": true,
-   "B_two_try": true,
-   "B_four_health": true,
-   "no_fillers_pointers": true,
-   "poems_new": true,
-   "rec_not_30d": true,
-   "explore_not_4d": true,
-   "no_24h_dup": true,
-   "no_cross_page_dup": true,
-   "try_not_14d": true,
-   "item1_subtopic_new": true
-  },
-  "scores": [
-   {
-    "item": "今天练了两场",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "睡眠债快还清",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "身体扛得住练",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "甜点换樱桃好",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "犯罪边水往事",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "布拉格清晨走",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "迷迭香守着门",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "卡斯尔梅恩镇",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "天光赖着不走",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "陪桂读本绘本",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "钢琴童年情景",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "黄瓜是绿冰棍",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "无酒精鸡尾酒",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "灯在树上排队",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "酸奶撒把燕麦",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "穿布衣吃素食",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "今晚冲个快澡",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "眼罩放到枕边",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "起床冲电解质",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "睡前做婴儿式",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "新加坡默视录",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "开普敦桌山顶",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "樱桃藏着夜色",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "清晨坐热气球",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "热毛巾敷眼睛",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "睡前抒情小品",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "衣上星星打盹",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "被子有太阳味",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "一棵树的四季",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "给林按按小脚",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "空碗盛满晚风",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "娃比鬣狗还野",
-    "score": 5,
-    "replaced": false
-   }
-  ]
  }
 ]
