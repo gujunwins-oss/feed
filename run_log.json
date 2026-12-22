@@ -1,5 +1,278 @@
 [
  {
+  "time": "2026-12-22T01:23:00Z",
+  "day_type": "Tuesday -> home-day rules (no exercise nag)",
+  "layout": "21 Dec 18:59/19:13 + 22 Dec rules (RECOMMEND POOL, DARK HUMOUR POOL, seven-kind pair)",
+  "wake_gate": "up since about 06:50; not first run after up",
+  "health": {
+   "facets": {
+    "sleep_h_last3": [
+     5.99,
+     6.42,
+     6.0
+    ],
+    "sleep_score_today": 44,
+    "sleep_28d_h": 7.24,
+    "hrv_latest": 31,
+    "hrv_28d": 23.9,
+    "rhr_latest": 59,
+    "rhr_28d": 64.9,
+    "stress_index_latest": 5.19,
+    "steps_yday": 4724,
+    "ctl": 6.1,
+    "days_since_session": 2,
+    "new_activities": 0
+   },
+   "finding": "data unchanged since last run (sleep debt, good recovery already shown) -> not restated; this run: portion tip at lunch, frog pose, sunscreen (UV 9), hydration check in 39-degree heat, legs-up-wall, cool shower (self-care due), zucchini dinner, open windows after midnight change",
+   "line1_subtopic": "贴士"
+  },
+  "weather": {
+   "source": "Open-Meteo: 37.7 now, max 39.1 about 16:00, gusts to 64, UV 9.35; cool change about midnight (31.6 -> 21.6), rain 100% from 04:00",
+   "bom": "Heatwave Warning, Fire Weather Warning current",
+   "cfa": "Total Fire Ban Central today; none tomorrow"
+  },
+  "calendar": {
+   "personal": "kids outing 09:00 already started -> not shown; nothing in next two days",
+   "work": "no events"
+  },
+  "work": {
+   "gmail_48h": "no important unanswered mail (cc threads, cold enquiry, notices, receipts)",
+   "scholar_alerts": "none new"
+  },
+  "festival": "冬至 row -> southern 夏至 as 夏至夜短 on page B TODAY; cool-change danger takes page A",
+  "moment": "11:59 photo (corn in microwave) used for page A 怪念头 pair",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric RPG news this week December 2026",
+    "top_results": [
+     "RPGamer Round-Up Dec 6-13",
+     "New Turn-Based RPGs to Play Dec 12 2026",
+     "December 2026 biggest turn-based RPG releases"
+    ],
+    "used": null,
+    "rejected_because": "FM slot filled by role names (priority 2)"
+   },
+   {
+    "area": 5,
+    "query": "Baldur's Gate OR Pathfinder OR Pillars of Eternity new announcement December 2026",
+    "top_results": [
+     "Larian Divinity gameplay at PAX East 2027 (Dec 14)",
+     "BG1/BG2 EE new update",
+     "Pillars turn-based mode (older)"
+    ],
+    "used": null,
+    "rejected_because": "already known; slot filled"
+   },
+   {
+    "area": 5,
+    "query": "Rock Paper Shotgun RPG news December 2026 (site check)",
+    "top_results": [
+     "RPS Steam news feed",
+     "PC Gamer December archive"
+    ],
+    "used": null,
+    "rejected_because": "nothing specific"
+   },
+   {
+    "area": 2,
+    "query": "Australia RBA oil price markets news 22 December 2026",
+    "top_results": [
+     "RBA holds at 4.85% (Dec 2026)",
+     "AMP Oliver insights Dec 2026"
+    ],
+    "used": null,
+    "rejected_because": "no shock this week"
+   },
+   {
+    "area": 27,
+    "query": "第62届金马奖 2025 得奖名单 最佳剧情片 最佳导演",
+    "top_results": [
+     "大濛 best film",
+     "地母",
+     "幸福之路"
+    ],
+    "used": null,
+    "rejected_because": "all shown within 30 days or ambiguous in 4"
+   },
+   {
+    "area": 27,
+    "query": "风来之国 Eastward 游戏 评价",
+    "top_results": [
+     "moegirl 风来之国",
+     "gcores reviews",
+     "TapTap review"
+    ],
+    "used": "风来之国",
+    "rejected_because": null
+   }
+  ],
+  "thoughts": {
+   "note": "shower thoughts retired; 怪念头 pair from photo moment"
+  },
+  "corner": {
+   "circle": [
+    "濠梁观鱼",
+    "无病息灾"
+   ],
+   "idioms": [
+    {
+     "idiom": "优游卒岁",
+     "explanation": "悠闲度日"
+    },
+    {
+     "idiom": "箪食瓢饮",
+     "explanation": "生活简朴"
+    }
+   ],
+   "pets": [
+    {
+     "pet": "暖爱丽丝",
+     "line": "你也浇水"
+    },
+    {
+     "pet": "陆亦可可",
+     "line": "热浪立案"
+    }
+   ]
+  },
+  "contact": [
+   "源",
+   "丽贝卡"
+  ],
+  "recommend": {
+   "A": [
+    "江村即事 (poem, 司空曙)",
+    "风来之国 (game, Eastward)"
+   ],
+   "B": [
+    "宇宙兄弟 (anime)",
+    "沉睡太阳 (song, Nightwish Sleeping Sun; not in library)"
+   ]
+  },
+  "scores": [
+   {
+    "item": "半夜变天约源喝茶厚积薄薪",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "吃到八分蛙式开胯洗车必雨",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "出门防晒尿黄多喝死海泥浴",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "首尔南山缆车上山广州早茶",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "夏至夜短问卡假期无纸多印",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "倒箭消肿冲澡降温拉链必卡",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "清炒西葫转凉开窗越南小凳",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "青岛栈桥海鸥翻飞辛特拉镇",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "北风把蝉会议全停江村即事",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "吹成高音倒置边卫风来之国",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "玉米转圈暖爱丽丝优游卒岁",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "偷偷爆花你也浇水悠闲度日",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "远方的云催稿暂停宇宙兄弟",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "正在攒雨头球厨师沉睡太阳",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "帕氏定律陆亦可可箪食瓢饮",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "活随时长热浪立案生活简朴",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "邮件放凉 (near-dup of 邮件放假 within 24h)",
+    "score": 2,
+    "replaced": true
+   },
+   {
+    "item": "午饭加豆/坚果/同桌 tips (shown within 7 days)",
+    "score": 2,
+    "replaced": true
+   },
+   {
+    "item": "情感价值/幸福之路/不做告别/落语心中 (shown within 30 days)",
+    "score": 1,
+    "replaced": true
+   }
+  ],
+  "checks": {
+   "lines_12": true,
+   "cjk_only": true,
+   "simplified": true,
+   "no_fillers": true,
+   "no_pointing": true,
+   "no_dup_within_run": true,
+   "no_dup_24h": true,
+   "corner_6": true,
+   "layout": true,
+   "slot_check": true,
+   "searches_logged": true,
+   "privacy": true,
+   "read_all_files": true,
+   "first_health_subtopic_differs": true,
+   "pets_new_round": true,
+   "idioms_30d": true,
+   "recommend_pool_4": true,
+   "moment_used": true,
+   "explore_20d": true,
+   "humor_14d": true,
+   "fm_roles_21d": true,
+   "corner_daoist_mix": true
+  }
+ },
+ {
   "time": "2026-12-22T00:23:00Z",
   "day_type": "Tuesday -> home-day rules (no exercise nag)",
   "layout": "revision 21 Dec 19:13 + 22 Dec rules incl. 10:52 RECOMMEND POOL",
@@ -13867,196 +14140,6 @@
    "explore_season_mix": true,
    "dish_due": false,
    "corner_order_BBAAAB": true
-  }
- },
- {
-  "time": "2026-12-18T23:23:00Z",
-  "day_type": "Saturday home day (holiday, kids home)",
-  "health": {
-   "facets": {
-    "sleep_last_h": 8.54,
-    "sleep_7d_mean_h": 8.0,
-    "sleep_28d_mean_h": 7.29,
-    "deep_last_min": 23,
-    "deep_7d_min": 27,
-    "deep_28d_min": 42,
-    "hrv_last": 25,
-    "hrv_28d": 25.5,
-    "lnhrv_7d_in_band": true,
-    "sleeping_hr_last": 59,
-    "sleeping_hr_28d": 62.4,
-    "resting_hr_yesterday": 60,
-    "stress_index_last": 8.48,
-    "stress_index_28d": 7.77,
-    "respiration_last": 15.4,
-    "readiness_last": 88,
-    "strain_today": -0.55,
-    "steps_yesterday": 4650,
-    "steps_28d": 7844,
-    "ctl": 6.27,
-    "ctl_42d_peak": 8.6,
-    "min_ge_120_last7d": 24.6,
-    "min_ge_120_yesterday": 0,
-    "workout_logged_today": false
-   },
-   "finding": "Item 1 subtopic 强度 (last two 活动, 睡眠): recovery is full (strain below baseline), so on a home day turn play into effort (run with the toddler) rather than training. Body: the long night wake for the feed did not dent recovery (sleeping HR 59, HRV in band). Food: hungry by mid-afternoon on four days after small lunches, so eat a full lunch. Page B: stress index slightly up this morning (look up, breathe), wrist-free balance play, water before chasing, neck relief during bottle feeds, switch carrying sides. Sunscreen already shown today, not repeated.",
-   "line1_subtopic": "强度"
-  },
-  "weather": {
-   "max": 18.1,
-   "min": 13.7,
-   "uv_max": 9.0,
-   "gusts_max": 51.5,
-   "rain_prob": 0,
-   "bom_warning_area": false,
-   "fire_danger_central": "moderate, no total fire ban",
-   "thunderstorm_asthma": "no storms forecast, skipped",
-   "item": "none due (UV already shown at 07:23, gusts under 60, no rain)"
-  },
-  "calendar": "no events in the next 90 minutes",
-  "citations": "no new scholar alert emails",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news December 19 2026",
-    "top_results": [
-     "Wolcen II roadmap (2026-12-07)",
-     "Owlcat Isometric Sale 2026 (Aug 2026)",
-     "Top 10 upcoming isometric RPGs 2027 (list)"
-    ],
-    "used": null,
-    "rejected_because": "nothing new within 7 days; Wolcen is an action RPG"
-   },
-   {
-    "area": 5,
-    "query": "Pathfinder OR Rogue Trader OR Pillars of Eternity OR Underrail OR Shadowrun mod patch announcement December 2026",
-    "top_results": [
-     "PC Gamer: December updates and expansions (Dec 2026)",
-     "Pillars of Eternity patch notes (May 2026)",
-     "Underrail development update (older)"
-    ],
-    "used": null,
-    "rejected_because": "older than 7 days or already reviewed in earlier runs"
-   },
-   {
-    "area": 5,
-    "query": "site check PC Gamer: site:pcgamer.com RPG December 2026",
-    "top_results": [
-     "PC Gamer December 2026 archive",
-     "RPGamer round-up Dec 6-13"
-    ],
-    "used": null,
-    "rejected_because": "no isometric story CRPG news within 7 days"
-   },
-   {
-    "area": 2,
-    "query": "RBA Fed oil price markets war news December 19 2026",
-    "top_results": [
-     "RBA holds at 4.85% (2026-12-08)",
-     "Oil: supply concerns override geopolitics (market note)"
-    ],
-    "used": null,
-    "rejected_because": "no rate change, war escalation, oil shock or crash this week"
-   },
-   {
-    "area": 27,
-    "query": "第62届金马奖 2025 获奖名单 大濛 最佳剧情片",
-    "top_results": [
-     "HK01: 大濛 best feature 2025"
-    ],
-    "used": null,
-    "rejected_because": "大蒙 already shown within 30 days"
-   },
-   {
-    "area": 27,
-    "query": "韩江 不做告别 中文版 出版 雪",
-    "top_results": [
-     "chinawriter 2025-09 article",
-     "LTI Korea translated books"
-    ],
-    "used": null,
-    "rejected_because": "不做告别 already shown within 30 days"
-   },
-   {
-    "area": 27,
-    "query": "葬送的芙莉莲 第二季 2026年1月 播出 豆瓣",
-    "top_results": [
-     "anihk: season 2 from Jan 2026",
-     "bilibili reviews of season 2"
-    ],
-    "used": null,
-    "rejected_because": "芙莉莲第二季 already shown within 30 days"
-   },
-   {
-    "area": 27,
-    "query": "滨口龙介 新片 2026 戛纳 中文片名 豆瓣 (over the 3-query cap; + fetched huxiu, natalie)",
-    "top_results": [
-     "Huxiu preview: 《突如其来》 (working title)",
-     "Natalie: Cannes 2026 competition premiere"
-    ],
-    "used": null,
-    "rejected_because": "Chinese title only a pre-festival working title; story centres on a bond between two women and terminal illness"
-   }
-  ],
-  "recommend_note": "Picks this run reuse titles confirmed in logged searches of 18 Dec (白象, 乘一根刺穿越大海: Chinese 2024-2025 reading lists) plus two works not searched this run (无光之空, the sequel to the already-shown 无光之海; 四重奏, 2017 TV): flagged as less certain.",
-  "thoughts": {
-   "fresh_written": [],
-   "library_used": [
-    "光从树叶缝漏下 -> 叶缝漏下的光",
-    "烦恼一半没发生 -> 烦恼多半没来"
-   ],
-   "live_source_tried": "none this run"
-  },
-  "corner": {
-   "idiom_a": "桃花潭水",
-   "idiom_b": "明月入怀",
-   "explanations": {
-    "桃花潭水": "友情深如潭水",
-    "明月入怀": "心胸开朗如月"
-   }
-  },
-  "scores": [
-   {
-    "item": "出门先抹防晒",
-    "score": 2,
-    "replaced": "抱娃记得换边 (sunscreen already shown today)"
-   },
-   {
-    "item": "all other 31 items",
-    "score": 4,
-    "replaced": null
-   }
-  ],
-  "checks": {
-   "grid_format": true,
-   "simplified": true,
-   "pageA_mix": true,
-   "pageB_mix": true,
-   "dish_pageA": true,
-   "no_dup_within_run": true,
-   "idiom_expl_pos": true,
-   "no_repeat_24h": true,
-   "poems_new": true,
-   "explore_new": true,
-   "dish_new": true,
-   "recommend_new30": true,
-   "recommend_not_seen": true,
-   "recommend_format": true,
-   "try_new14": true,
-   "corner": true,
-   "item1_subtopic": true,
-   "privacy": true,
-   "read_health_folder_interests_roster_libraries": true,
-   "health_computed_fresh": true,
-   "required_searches_logged": true,
-   "one_thought_per_page_good_aftertaste": true,
-   "three_original_poems_per_page": true,
-   "mix_3explore_2try_2rec": true,
-   "no_reread_rewatch": true,
-   "recommend_logged": true,
-   "half_new_picks": true,
-   "canon_check": true,
-   "nothing_private_in_public_files": true
   }
  }
 ]
