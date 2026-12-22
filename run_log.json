@@ -1,5 +1,286 @@
 [
  {
+  "time": "2026-12-22T02:23:00Z",
+  "day_type": "Tuesday -> home-day rules (no exercise nag)",
+  "wake_gate": "up since about 06:50; not first run after up",
+  "health": {
+   "facets": {
+    "sleep_h_last3": [
+     5.99,
+     6.42,
+     6.0
+    ],
+    "sleep_score_today": 44,
+    "hrv_latest": 31,
+    "hrv_28d": 23.9,
+    "rhr_28d": 64.9,
+    "steps_yday": 4724,
+    "ctl": 6.1,
+    "days_since_session": 2,
+    "min_ge120_7d": 16.5
+   },
+   "finding": "three short nights though recovery markers fine; heat 39 -> chilled fruit, cobra/dragonfly yin, olive-oil tip, cheese enough today, half-plate veg, shave in shower (self-care due)",
+   "line1_subtopic": "睡眠"
+  },
+  "weather": {
+   "source": "Open-Meteo 38.4 now, max 39, 37 at 19:00, cool change ~midnight, rain from 04:00",
+   "bom": "Heatwave Warning current",
+   "cfa": "Total Fire Ban Central today"
+  },
+  "calendar": {
+   "personal": "no events next 3 days",
+   "work": "no events"
+  },
+  "work": {
+   "gmail_48h": "no important unanswered mail (cc threads, cold enquiry, notices)",
+   "scholar_alerts": "none new"
+  },
+  "festival": "冬至 row -> southern 夏至 as 夏至蝉鸣 on page B TODAY; heat danger takes page A",
+  "moment": "12:01 photo (skylight crystals) used for page A 怪念头 pair",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news December 22 2026",
+    "top_results": [
+     "Owlcat Isometric Sale 2026",
+     "Top 10 upcoming isometric RPGs 2027",
+     "Wolcen II roadmap (Dec 7)"
+    ],
+    "used": null,
+    "rejected_because": "sales/business or older; FM slot filled by role names"
+   },
+   {
+    "area": 5,
+    "query": "Owlcat OR Obsidian OR inXile RPG announcement December 2026",
+    "top_results": [
+     "Owlcat 10 years (Aug 2026)",
+     "Obsidian Fallout reports"
+    ],
+    "used": null,
+    "rejected_because": "not new this week"
+   },
+   {
+    "area": 5,
+    "query": "site:rpgwatch.com December 2026 (site check)",
+    "top_results": [
+     "RPGamer New Release Round-Up Dec 17 2026",
+     "RPGfan RPGs coming Dec 13-19"
+    ],
+    "used": null,
+    "rejected_because": "nothing specific for isometric CRPGs"
+   },
+   {
+    "area": 2,
+    "query": "Australia markets oil RBA news 22 December 2026",
+    "top_results": [
+     "RBA holds at 4.85%",
+     "Aussie shares flat, oil retreats on peace hopes"
+    ],
+    "used": null,
+    "rejected_because": "no shock this week"
+   },
+   {
+    "area": 27,
+    "query": "有用的鬼 泰国电影 戛纳 影评人周 大奖",
+    "top_results": [
+     "Nation Thailand: A Useful Ghost wins Critics' Week grand prize",
+     "huxiu review"
+    ],
+    "used": "有用的鬼",
+    "rejected_because": null
+   },
+   {
+    "area": 27,
+    "query": "植物庄园 Botany Manor 游戏 评价",
+    "top_results": [
+     "gaming.net zh-cn review",
+     "Steam page"
+    ],
+    "used": "植物庄园",
+    "rejected_because": null
+   },
+   {
+    "area": 27,
+    "query": "杭盖乐队 酒歌",
+    "top_results": [
+     "last.fm 杭盖 Drinking Song",
+     "Wikipedia Hanggai"
+    ],
+    "used": "杭盖酒歌 (angle 3, artist not in library)",
+    "rejected_because": null
+   }
+  ],
+  "thoughts": {
+   "note": "shower thoughts retired; 怪念头 pair from 12:01 photo moment"
+  },
+  "corner": {
+   "circle": [
+    "和光同尘",
+    "笑门来福"
+   ],
+   "idioms": [
+    {
+     "idiom": "鼓腹击壤",
+     "explanation": "吃饱太平"
+    },
+    {
+     "idiom": "金石交情",
+     "explanation": "牢不可破"
+    }
+   ],
+   "pets": [
+    {
+     "pet": "余则成成",
+     "line": "车里潜伏"
+    },
+    {
+     "pet": "爱财白姬",
+     "line": "想睡开价"
+    }
+   ]
+  },
+  "contact": [
+   "肯",
+   "婷"
+  ],
+  "recommend": {
+   "A": [
+    "辋川闲居 (poem, 王维)",
+    "植物庄园 (game, Botany Manor)"
+   ],
+   "B": [
+    "有用的鬼 (film, A Useful Ghost 2025)",
+    "杭盖酒歌 (song, 杭盖乐队 Drinking Song)"
+   ]
+  },
+  "scores": [
+   {
+    "item": "热到天黑问肯圣诞老板也慌",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "缺觉三晚蛇式伸背早到等人",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "冰镇樱桃改橄榄油大阪串炸",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "纽约自由火炬通明圣淘沙岛",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "夏至蝉鸣约婷视频好事多魔",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "芝士吃够蜻蜓开腿遥控没电",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "菜占半盘冲澡刮胡安吉竹林",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "布城查理雕像守桥意式晚步",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "热浪把天系里静音辋川闲居",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "烤成瓷蓝远射门将植物庄园",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "天窗水晶余则成成鼓腹击壤",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "囤着彩虹车里潜伏吃饱太平",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "南风赶路领导潜水有用的鬼",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "半夜敲窗门将保安杭盖酒歌",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "宝藏小店爱财白姬金石交情",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "没人知道想睡开价牢不可破",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "给肯发图 (near-dup 给婷发图)",
+    "score": 2,
+    "replaced": true
+   },
+   {
+    "item": "勤能补觉/梦醒更累 (within 14 days)",
+    "score": 1,
+    "replaced": true
+   },
+   {
+    "item": "柠檬 poem (image within 7 days)",
+    "score": 2,
+    "replaced": true
+   },
+   {
+    "item": "秘密特工 (within 30 days)",
+    "score": 1,
+    "replaced": true
+   }
+  ],
+  "checks": {
+   "lines_12": true,
+   "cjk_only": true,
+   "simplified": true,
+   "no_fillers": true,
+   "no_pointing": true,
+   "no_dup_within_run": true,
+   "no_dup_24h": true,
+   "layout": true,
+   "corner_6": true,
+   "slot_check": true,
+   "searches_logged": true,
+   "privacy": true,
+   "read_all_files": true,
+   "first_health_subtopic_differs": true,
+   "pets_new_round": true,
+   "idioms_30d": true,
+   "recommend_pool_4": true,
+   "moment_used": true,
+   "explore_20d": true,
+   "humor_14d": true,
+   "fm_roles_21d": true,
+   "corner_daoist_mix": true
+  }
+ },
+ {
   "time": "2026-12-22T01:23:00Z",
   "day_type": "Tuesday -> home-day rules (no exercise nag)",
   "layout": "21 Dec 18:59/19:13 + 22 Dec rules (RECOMMEND POOL, DARK HUMOUR POOL, seven-kind pair)",
@@ -13952,194 +14233,6 @@
    "pet_new_round_draw": true,
    "pet_line_new": true,
    "privacy": true
-  }
- },
- {
-  "time": "2026-12-19T00:23:00Z",
-  "day_type": "Saturday home day (holiday, kids home)",
-  "health": {
-   "facets": {
-    "sleep_last_h": 8.54,
-    "sleep_7d_mean_h": 7.84,
-    "sleep_28d_mean_h": 7.29,
-    "deep_last_min": 23,
-    "deep_28d_min": 42,
-    "hrv_last": 25,
-    "hrv_28d": 25.5,
-    "sleeping_hr_last": 59,
-    "sleeping_hr_28d": 62.4,
-    "stress_index_last": 8.48,
-    "stress_index_28d": 7.8,
-    "readiness_7d": 84.9,
-    "readiness_28d": 76.5,
-    "steps_7d": 5706,
-    "steps_28d": 7752,
-    "ctl": 6.27,
-    "ctl_42d_peak": 8.6,
-    "min_ge_120_last7d": 9.2,
-    "min_ge_130_last7d": 1.8,
-    "workout_logged_today": false,
-    "wellness_changed_since_last_run": false
-   },
-   "finding": "Item 1 subtopic 恢复 (last two 强度, 活动): weekly recovery verdict (readiness week mean well above 4-week mean). Movement: effort minutes this week fell to about 9 because the long walk aged out of the window; home day, so only play-based moves (chasing waves, kicking a ball). Page A: protect the car nap from the phone; hat for UV near 9. Page B: afternoon snack (hungry mid-afternoon on several days), evening family walk, warm foot soak. Many self-care items (floss, shave, moisturiser, sunscreen) already shown within 24 h, so skipped.",
-   "line1_subtopic": "恢复"
-  },
-  "weather": "max 18, UV peak about 9 (UV item already shown at 07:23), gusts about 51 km/h, no rain; no BOM warning; Central fire danger moderate, no ban; thunderstorm asthma page gave no readable rating (skipped)",
-  "calendar": "no events in the next 14 hours",
-  "citations": "no new scholar alert emails since last run",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news December 2025 2026 patch release",
-    "top_results": [
-     "PC Gamer: December is a surprisingly good month for updates (Dec 2026)",
-     "Endless Legend 2 roadmap (Jul 2026)",
-     "Titan Quest 2 last update (Dec 2025)"
-    ],
-    "used": null,
-    "rejected_because": "no isometric story CRPG news within 7 days; others are strategy or action RPGs"
-   },
-   {
-    "area": 5,
-    "query": "Pillars of Eternity OR Rogue Trader OR Shadowrun mod update this week December 2026",
-    "top_results": [
-     "Turn Based Lovers: new turn-based RPGs Dec 12 2026",
-     "Rogue Trader expansion patch (PC Gamer)",
-     "Pillars of Eternity turn-based mode articles"
-    ],
-    "used": null,
-    "rejected_because": "older than 7 days or already reviewed in earlier runs"
-   },
-   {
-    "area": 5,
-    "query": "site check RPGWatch: site:rpgwatch.com December 2026",
-    "top_results": [
-     "RPGFan: RPGs coming this week Dec 13-19 2026",
-     "RPGamer round-up Dec 6-13"
-    ],
-    "used": null,
-    "rejected_because": "no new item for a game he would like within 7 days"
-   },
-   {
-    "area": 2,
-    "query": "RBA OR oil price OR market crash news December 19 2026",
-    "top_results": [
-     "RBA holds at 4.85% (Dec 8)",
-     "SBS: Dow wipes out 2026 gains (16 Dec; ASX down 1.3% that day)"
-    ],
-    "used": null,
-    "rejected_because": "no rate change, war escalation, oil shock or crash-sized fall this week"
-   },
-   {
-    "area": 27,
-    "query": "2026 戛纳 一种关注 获奖 影片 中文片名 豆瓣",
-    "top_results": [
-     "douban doulist: 第79届戛纳电影节主竞赛单元片单"
-    ],
-    "used": "突如其来 (confirmed via the doulist fetch: 滨口龙介, Best Actress)",
-    "rejected_because": null
-   },
-   {
-    "area": 27,
-    "query": "2026 釜山电影节 新浪潮奖 获奖 片名",
-    "top_results": [
-     "Busan 2025: Shu Qi Girl, Zhang Lu Gloaming in Luomu"
-    ],
-    "used": null,
-    "rejected_because": "titles too short or mainland title unconfirmed for a 6-character tag line"
-   },
-   {
-    "area": 27,
-    "query": "第79届戛纳电影节 获奖名单 金棕榈 评审团大奖 2026",
-    "top_results": [
-     "Daily Star: Fjord wins the Palme d'Or (24 May 2026)"
-    ],
-    "used": null,
-    "rejected_because": "峡湾, 故土, 向往的冒险 do not fit a 6-character tag plus title; 峡湾 centres on a child-abuse suspicion"
-   }
-  ],
-  "recommend_note": "Page A: 戛纳突如其来 (film 2026, award tag), 日剧和歌子酒 (TV 2015 deep cut, region tag) -> half new. Page B: 开拓者拥王者 (game, standalone 6-char title), 钢琴雪上足迹 (music, medium tag): no film/TV/book/poetry on B.",
-  "thoughts": {
-   "fresh_written": "树荫下风最甜 (shade of the backyard tree on a windy sunny day)",
-   "library_used": "收衣服满手阳光 -> 收衣满手阳光",
-   "live_source_tried": "none this run"
-  },
-  "corner": {
-   "idiom_a": "秉烛夜游",
-   "idiom_b": "千里鹅毛",
-   "explanations": {
-    "秉烛夜游": "及时把握欢乐",
-    "千里鹅毛": "礼轻情意深重"
-   }
-  },
-  "scores": [
-   {
-    "item": "加工肉歇一天",
-    "score": 2,
-    "replaced": "这周恢复满格 (processed-meat trend already shown in 24 h)"
-   },
-   {
-    "item": "一周睡得更足",
-    "score": 2,
-    "replaced": "moved out; same idea as 这周觉睡够了"
-   },
-   {
-    "item": "抱林深蹲十个",
-    "score": 2,
-    "replaced": "沙滩追浪跑跑 (same idea as 明天抱娃深蹲)"
-   },
-   {
-    "item": "拍桂的小脚印",
-    "score": 2,
-    "replaced": "逆光拍桂剪影"
-   },
-   {
-    "item": "self-care items (刮胡, 面霜, 防晒, 牙线)",
-    "score": 2,
-    "replaced": "all shown within 24 h; replaced by 出门戴顶帽子, 傍晚泡个热脚, 三点备好加餐"
-   },
-   {
-    "item": "陪桂踢球十分",
-    "score": 3,
-    "replaced": "陪桂踢会儿球 (十分 ambiguous)"
-   },
-   {
-    "item": "all other items",
-    "score": 4,
-    "replaced": null
-   }
-  ],
-  "checks": {
-   "lengths": true,
-   "cjk_only": true,
-   "simplified": true,
-   "idioms_in_library": true,
-   "idiom_expl_pos": true,
-   "mix_A": true,
-   "mix_B": true,
-   "no_dup_across_pages": true,
-   "no_repeat_24h": true,
-   "poems_new": true,
-   "recommend_new_30d": true,
-   "explore_4d": true,
-   "recommend_format": true,
-   "try_14d": true,
-   "idioms_30d": true,
-   "item1_subtopic": true,
-   "privacy": true,
-   "read_health_folder_interests_roster_libraries": true,
-   "health_computed_fresh": true,
-   "required_searches_logged": true,
-   "one_thought_per_page_good_aftertaste": true,
-   "three_original_poems_per_page": true,
-   "mix_3explore_2try_2recommend": true,
-   "no_reread_rewatch": true,
-   "recommend_arthouse_not_seen": true,
-   "recommend_tag_directions_differ": true,
-   "half_new_2024_2026": true,
-   "explore_season_mix": true,
-   "dish_due": false,
-   "corner_order_BBAAAB": true
   }
  }
 ]

@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-22T12:23:00+11:00",
+ "updated": "2026-12-22T13:23:00+11:00",
  "day_type": "home",
  "health_status": "ok",
  "items": [
   {
-   "title": "半夜变天",
+   "title": "热到天黑",
    "area": 22,
-   "category": "变天",
+   "category": "酷热",
    "source": "",
    "url": "",
-   "why": "今夜约零点冷锋过境，气温一小时内跌约十度，明早有雨"
+   "why": "今天最高约三十九度，傍晚七点仍约三十七度；酷热预警、全面禁火"
   },
   {
-   "title": "约源喝茶",
+   "title": "问肯圣诞",
    "area": 21,
    "category": "联系",
    "source": "",
@@ -20,7 +20,7 @@
    "why": ""
   },
   {
-   "title": "厚积薄薪",
+   "title": "老板也慌",
    "area": 20,
    "category": "反向鸡汤",
    "source": "",
@@ -28,15 +28,15 @@
    "why": ""
   },
   {
-   "title": "吃到八分",
+   "title": "缺觉三晚",
    "area": 19,
-   "category": "贴士",
+   "category": "睡眠",
    "source": "",
    "url": "",
-   "why": "健康核心库强证据条目"
+   "why": "连续三晚约六小时，睡眠评分四十四"
   },
   {
-   "title": "蛙式开胯",
+   "title": "蛇式伸背",
    "area": 19,
    "category": "练习",
    "source": "",
@@ -44,175 +44,7 @@
    "why": ""
   },
   {
-   "title": "洗车必雨",
-   "area": 20,
-   "category": "墨菲定律",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "出门防晒",
-   "area": 19,
-   "category": "照顾",
-   "source": "",
-   "url": "",
-   "why": "今天紫外线指数九以上"
-  },
-  {
-   "title": "尿黄多喝",
-   "area": 19,
-   "category": "饮水",
-   "source": "",
-   "url": "",
-   "why": "今天最高近四十度"
-  },
-  {
-   "title": "死海泥浴",
-   "area": 28,
-   "category": "身体疗愈",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "首尔南山",
-   "area": 33,
-   "category": "世界此刻",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "缆车上山",
-   "area": 33,
-   "category": "世界此刻",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "广州早茶",
-   "area": 28,
-   "category": "世界早餐",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "北风把蝉",
-   "area": 30,
-   "category": "诗",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "吹成高音",
-   "area": 30,
-   "category": "诗",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "玉米转圈",
-   "area": 20,
-   "category": "怪念头",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "偷偷爆花",
-   "area": 20,
-   "category": "怪念头",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "会议全停",
-   "area": 21,
-   "category": "工作",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "倒置边卫",
-   "area": 32,
-   "category": "球队角色",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "暖爱丽丝",
-   "area": 31,
-   "category": "宠物",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "你也浇水",
-   "area": 31,
-   "category": "宠物",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "江村即事",
-   "area": 27,
-   "category": "荐诗",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "风来之国",
-   "area": 27,
-   "category": "游戏推荐",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "优游卒岁",
-   "area": 25,
-   "category": "成语",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "悠闲度日",
-   "area": 25,
-   "category": "成语",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "夏至夜短",
-   "area": 23,
-   "category": "节气",
-   "source": "",
-   "url": "",
-   "why": "冬至在南半球对应夏至"
-  },
-  {
-   "title": "问卡假期",
-   "area": 21,
-   "category": "联系",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "无纸多印",
+   "title": "早到等人",
    "area": 20,
    "category": "冷眼旁观",
    "source": "",
@@ -220,55 +52,31 @@
    "why": ""
   },
   {
-   "title": "倒箭消肿",
+   "title": "冰镇樱桃",
    "area": 19,
-   "category": "练习",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "冲澡降温",
-   "area": 19,
-   "category": "照顾",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "拉链必卡",
-   "area": 20,
-   "category": "墨菲定律",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "清炒西葫",
-   "area": 29,
    "category": "饮食",
    "source": "",
    "url": "",
-   "why": "冰箱有新鲜西葫芦，晚饭清淡"
+   "why": ""
   },
   {
-   "title": "转凉开窗",
+   "title": "改橄榄油",
    "area": 19,
-   "category": "睡眠",
+   "category": "贴士",
    "source": "",
    "url": "",
    "why": ""
   },
   {
-   "title": "越南小凳",
+   "title": "大阪串炸",
    "area": 28,
-   "category": "异国生活",
+   "category": "地方招牌菜",
    "source": "",
    "url": "",
    "why": ""
   },
   {
-   "title": "青岛栈桥",
+   "title": "纽约自由",
    "area": 33,
    "category": "世界此刻",
    "source": "",
@@ -276,7 +84,7 @@
    "why": ""
   },
   {
-   "title": "海鸥翻飞",
+   "title": "火炬通明",
    "area": 33,
    "category": "世界此刻",
    "source": "",
@@ -284,15 +92,15 @@
    "why": ""
   },
   {
-   "title": "辛特拉镇",
+   "title": "圣淘沙岛",
    "area": 28,
-   "category": "慢城",
+   "category": "亲子去处",
    "source": "",
    "url": "",
    "why": ""
   },
   {
-   "title": "远方的云",
+   "title": "热浪把天",
    "area": 30,
    "category": "诗",
    "source": "",
@@ -300,31 +108,7 @@
    "why": ""
   },
   {
-   "title": "正在攒雨",
-   "area": 30,
-   "category": "诗",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "帕氏定律",
-   "area": 20,
-   "category": "定律",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "活随时长",
-   "area": 20,
-   "category": "定律",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "催稿暂停",
+   "title": "系里静音",
    "area": 21,
    "category": "工作",
    "source": "",
@@ -332,7 +116,23 @@
    "why": ""
   },
   {
-   "title": "头球厨师",
+   "title": "辋川闲居",
+   "area": 27,
+   "category": "荐诗",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "烤成瓷蓝",
+   "area": 30,
+   "category": "诗",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "远射门将",
    "area": 32,
    "category": "球队角色",
    "source": "",
@@ -340,31 +140,199 @@
    "why": ""
   },
   {
-   "title": "陆亦可可",
-   "area": 31,
-   "category": "宠物",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "热浪立案",
-   "area": 31,
-   "category": "宠物",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "宇宙兄弟",
+   "title": "植物庄园",
    "area": 27,
-   "category": "动画",
+   "category": "游戏推荐",
    "source": "",
    "url": "",
    "why": ""
   },
   {
-   "title": "沉睡太阳",
+   "title": "天窗水晶",
+   "area": 20,
+   "category": "怪念头",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "余则成成",
+   "area": 31,
+   "category": "宠物",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "鼓腹击壤",
+   "area": 25,
+   "category": "成语",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "囤着彩虹",
+   "area": 20,
+   "category": "怪念头",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "车里潜伏",
+   "area": 31,
+   "category": "宠物",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "吃饱太平",
+   "area": 25,
+   "category": "成语",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "夏至蝉鸣",
+   "area": 23,
+   "category": "节气",
+   "source": "",
+   "url": "",
+   "why": "冬至行按南半球改为夏至"
+  },
+  {
+   "title": "约婷视频",
+   "area": 21,
+   "category": "联系",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "好事多魔",
+   "area": 20,
+   "category": "反向鸡汤",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "芝士吃够",
+   "area": 19,
+   "category": "饮食",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "蜻蜓开腿",
+   "area": 19,
+   "category": "练习",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "遥控没电",
+   "area": 20,
+   "category": "墨菲定律",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "菜占半盘",
+   "area": 19,
+   "category": "饮食",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "冲澡刮胡",
+   "area": 19,
+   "category": "照顾",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "安吉竹林",
+   "area": 28,
+   "category": "森林疗法",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "布城查理",
+   "area": 33,
+   "category": "世界此刻",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "雕像守桥",
+   "area": 33,
+   "category": "世界此刻",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "意式晚步",
+   "area": 28,
+   "category": "异国生活",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "南风赶路",
+   "area": 30,
+   "category": "诗",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "领导潜水",
+   "area": 21,
+   "category": "工作",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "有用的鬼",
+   "area": 27,
+   "category": "电影",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "半夜敲窗",
+   "area": 30,
+   "category": "诗",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "门将保安",
+   "area": 32,
+   "category": "球队角色",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "杭盖酒歌",
    "area": 27,
    "category": "歌",
    "source": "",
@@ -372,7 +340,23 @@
    "why": ""
   },
   {
-   "title": "箪食瓢饮",
+   "title": "宝藏小店",
+   "area": 20,
+   "category": "广告真相",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "爱财白姬",
+   "area": 31,
+   "category": "宠物",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "金石交情",
    "area": 25,
    "category": "成语",
    "source": "",
@@ -380,29 +364,29 @@
    "why": ""
   },
   {
-   "title": "生活简朴",
+   "title": "没人知道",
+   "area": 20,
+   "category": "广告真相",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "想睡开价",
+   "area": 31,
+   "category": "宠物",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "牢不可破",
    "area": 25,
    "category": "成语",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "濠梁观鱼",
-   "area": 25,
-   "category": "圆圈",
-   "source": "",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "无病息灾",
-   "area": 25,
-   "category": "圆圈",
    "source": "",
    "url": "",
    "why": ""
   }
  ],
- "text": "半夜变天约源喝茶厚积薄薪\n吃到八分蛙式开胯洗车必雨\n出门防晒尿黄多喝死海泥浴\n首尔南山缆车上山广州早茶\n夏至夜短问卡假期无纸多印\n倒箭消肿冲澡降温拉链必卡\n清炒西葫转凉开窗越南小凳\n青岛栈桥海鸥翻飞辛特拉镇\n北风把蝉会议全停江村即事\n吹成高音倒置边卫风来之国\n玉米转圈暖爱丽丝优游卒岁\n偷偷爆花你也浇水悠闲度日\n远方的云催稿暂停宇宙兄弟\n正在攒雨头球厨师沉睡太阳\n帕氏定律陆亦可可箪食瓢饮\n活随时长热浪立案生活简朴"
+ "text": "热到天黑问肯圣诞老板也慌\n缺觉三晚蛇式伸背早到等人\n冰镇樱桃改橄榄油大阪串炸\n纽约自由火炬通明圣淘沙岛\n夏至蝉鸣约婷视频好事多魔\n芝士吃够蜻蜓开腿遥控没电\n菜占半盘冲澡刮胡安吉竹林\n布城查理雕像守桥意式晚步\n热浪把天系里静音辋川闲居\n烤成瓷蓝远射门将植物庄园\n天窗水晶余则成成鼓腹击壤\n囤着彩虹车里潜伏吃饱太平\n南风赶路领导潜水有用的鬼\n半夜敲窗门将保安杭盖酒歌\n宝藏小店爱财白姬金石交情\n没人知道想睡开价牢不可破"
 }
