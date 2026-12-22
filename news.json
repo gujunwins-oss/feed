@@ -1,282 +1,178 @@
 {
- "updated": "2026-12-22T07:23:00Z",
+ "updated": "2026-12-22T08:23:00Z",
  "day_type": "home",
  "health_status": "ok",
  "items": [
   {
-   "title": "夏至晚风",
+   "title": "夏至天长",
    "area": 23,
    "category": "节气",
-   "source": "festivals.md",
-   "url": "",
-   "why": "冬至行按南半球改为夏至，傍晚热风"
-  },
-  {
-   "title": "给源电话",
-   "area": 21,
-   "category": "联系",
-   "source": "库",
+   "source": "节气或天气",
    "url": "",
    "why": ""
   },
   {
-   "title": "自强不歇",
+   "title": "问婷新年",
    "area": 21,
+   "category": "联系",
+   "source": "联系名单",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "持之以疼",
+   "area": 20,
    "category": "反向鸡汤",
    "source": "库",
    "url": "",
    "why": ""
   },
   {
-   "title": "两晚少梦",
-   "area": 19,
-   "category": "睡眠",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "近两晚做梦睡眠约半小时，远低于平时"
-  },
-  {
-   "title": "黑豆护心",
+   "title": "蔬果达标",
    "area": 19,
    "category": "饮食",
-   "source": "intervals.icu",
+   "source": "intervals.icu 与日志",
    "url": "",
-   "why": "晚饭沙拉碗里有黑豆，豆类有助血脂"
+   "why": ""
   },
   {
-   "title": "外卖撒汤",
-   "area": 21,
+   "title": "睡债待还",
+   "area": 19,
+   "category": "睡眠",
+   "source": "intervals.icu 与日志",
+   "url": "",
+   "why": "近三晚各约六小时"
+  },
+  {
+   "title": "收冬就冷",
+   "area": 20,
    "category": "墨菲定律",
    "source": "库",
    "url": "",
    "why": ""
   },
   {
-   "title": "扇前放冰",
+   "title": "腰眼搓热",
    "area": 19,
    "category": "照顾",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "今晚九点仍有三十度以上"
-  },
-  {
-   "title": "毛虫松背",
-   "area": 19,
-   "category": "练习",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "下午腰疼，阴瑜伽放松后背"
-  },
-  {
-   "title": "广州肠粉",
-   "area": 28,
-   "category": "世界早餐",
-   "source": "库",
+   "source": "intervals.icu 与日志",
    "url": "",
    "why": ""
   },
   {
-   "title": "巴塞圣家",
-   "area": 22,
-   "category": "世界此刻",
-   "source": "今日",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "晨光上塔",
-   "area": 22,
-   "category": "世界此刻",
-   "source": "今日",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "马德拉岛",
-   "area": 28,
-   "category": "养老宜居",
-   "source": "库",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "青柠一挤",
-   "area": 30,
-   "category": "诗",
-   "source": "今日",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "邮箱长草",
-   "area": 21,
-   "category": "工作",
-   "source": "库",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "天地创造",
-   "area": 27,
-   "category": "游戏",
-   "source": "今日",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "酸醒晚饭",
-   "area": 30,
-   "category": "诗",
-   "source": "今日",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "压迫前锋",
-   "area": 32,
-   "category": "FM角色",
-   "source": "今日",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "夏日时光",
-   "area": 27,
-   "category": "歌曲",
-   "source": "今日",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "牛油果是",
-   "area": 20,
-   "category": "怪念头",
-   "source": "库",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "白胡老爹",
-   "area": 31,
-   "category": "宠物",
-   "source": "今日",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "山长水阔",
-   "area": 25,
-   "category": "成语",
-   "source": "库",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "大号浆果",
-   "area": 20,
-   "category": "怪念头",
-   "source": "库",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "老爹也歇",
-   "area": 31,
-   "category": "宠物",
-   "source": "今日",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "山高路远",
-   "area": 25,
-   "category": "成语释义",
-   "source": "库",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "心无挂碍",
-   "area": 25,
-   "category": "圆圈",
-   "source": "库",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "薄衣哄睡",
-   "area": 22,
-   "category": "晚报",
-   "source": "今日",
-   "url": "",
-   "why": "入睡时段仍三十多度，半夜才降温"
-  },
-  {
-   "title": "尼克聊课",
-   "area": 21,
-   "category": "联系",
-   "source": "库",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "平台抽成",
-   "area": 21,
-   "category": "冷眼旁观",
-   "source": "库",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "屈膝护腰",
-   "area": 19,
-   "category": "照顾",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "抱娃时护腰"
-  },
-  {
-   "title": "脚露被外",
+   "title": "手机离床",
    "area": 19,
    "category": "睡眠",
-   "source": "intervals.icu",
+   "source": "intervals.icu 与日志",
    "url": "",
-   "why": "热夜散热"
+   "why": ""
   },
   {
-   "title": "时不我贷",
+   "title": "黄姚古镇",
+   "area": 28,
+   "category": "慢城",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "巴黎铁塔",
+   "area": 22,
+   "category": "世界此刻",
+   "source": "今日",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "冬阳初升",
+   "area": 22,
+   "category": "世界此刻",
+   "source": "今日",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "东京指压",
+   "area": 28,
+   "category": "身体疗愈",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "热浪未退",
+   "area": 22,
+   "category": "预警",
+   "source": "节气或天气",
+   "url": "",
+   "why": "气象局热浪预警仍有效"
+  },
+  {
+   "title": "问源圣诞",
    "area": 21,
+   "category": "联系",
+   "source": "联系名单",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "雨后还雨",
+   "area": 20,
    "category": "反向鸡汤",
    "source": "库",
    "url": "",
    "why": ""
   },
   {
-   "title": "摊尸放松",
+   "title": "步数偏少",
    "area": 19,
-   "category": "练习",
-   "source": "intervals.icu",
+   "category": "活动",
+   "source": "intervals.icu 与日志",
    "url": "",
-   "why": "睡前放松"
+   "why": "近七天日均约六千步，低于平时"
   },
   {
-   "title": "慢嚼知饱",
+   "title": "明日快走",
+   "area": 19,
+   "category": "活动",
+   "source": "intervals.icu 与日志",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "假期必病",
+   "area": 20,
+   "category": "墨菲定律",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "夜醒备水",
    "area": 19,
    "category": "饮食",
-   "source": "intervals.icu",
+   "source": "intervals.icu 与日志",
    "url": "",
-   "why": "吃慢一点更容易知道饱"
+   "why": ""
   },
   {
-   "title": "钟水饺子",
+   "title": "垫膝护腰",
+   "area": 19,
+   "category": "照顾",
+   "source": "intervals.icu 与日志",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "帕玛火腿",
    "area": 28,
-   "category": "百年老店",
+   "category": "招牌菜",
    "source": "库",
    "url": "",
    "why": ""
   },
   {
-   "title": "上海外滩",
+   "title": "开普桌山",
    "area": 22,
    "category": "世界此刻",
    "source": "今日",
@@ -284,7 +180,7 @@
    "why": ""
   },
   {
-   "title": "江上游船",
+   "title": "游人登顶",
    "area": 22,
    "category": "世界此刻",
    "source": "今日",
@@ -292,15 +188,15 @@
    "why": ""
   },
   {
-   "title": "康提禅修",
+   "title": "椰子鸡锅",
    "area": 28,
-   "category": "静修住宿",
+   "category": "药膳食疗",
    "source": "库",
    "url": "",
    "why": ""
   },
   {
-   "title": "娃直直倒",
+   "title": "晚霞收摊",
    "area": 30,
    "category": "诗",
    "source": "今日",
@@ -308,23 +204,23 @@
    "why": ""
   },
   {
-   "title": "学生蒸发",
+   "title": "甲方躺平",
    "area": 21,
    "category": "工作",
-   "source": "库",
+   "source": "邮箱与日历均无要事",
    "url": "",
    "why": ""
   },
   {
-   "title": "日本三国",
+   "title": "比海更深",
    "area": 27,
-   "category": "动画",
-   "source": "今日",
+   "category": "电影",
+   "source": "推荐",
    "url": "",
    "why": ""
   },
   {
-   "title": "落成笑声",
+   "title": "星星出摊",
    "area": 30,
    "category": "诗",
    "source": "今日",
@@ -332,77 +228,165 @@
    "why": ""
   },
   {
-   "title": "盘带厨师",
+   "title": "倒钩门将",
    "area": 32,
    "category": "FM角色",
-   "source": "今日",
+   "source": "足球经理角色",
    "url": "",
    "why": ""
   },
   {
-   "title": "夏意夏意",
+   "title": "夏日南亭",
    "area": 27,
-   "category": "诗推荐",
-   "source": "今日",
+   "category": "诗",
+   "source": "推荐",
    "url": "",
    "why": ""
   },
   {
-   "title": "杰文悖论",
-   "area": 21,
-   "category": "定律",
-   "source": "库",
+   "title": "纱帘一挂",
+   "area": 20,
+   "category": "怪念头",
+   "source": "库或今日",
    "url": "",
    "why": ""
   },
   {
-   "title": "芙莉小莲",
+   "title": "罗麦考尔",
    "area": 31,
    "category": "宠物",
-   "source": "今日",
+   "source": "宠物",
    "url": "",
    "why": ""
   },
   {
-   "title": "清心少欲",
+   "title": "空谷传声",
    "area": 25,
    "category": "成语",
-   "source": "库",
+   "source": "chengyu.txt",
    "url": "",
    "why": ""
   },
   {
-   "title": "越省越用",
-   "area": 21,
-   "category": "定律",
-   "source": "库",
+   "title": "夕阳带花",
+   "area": 20,
+   "category": "怪念头",
+   "source": "库或今日",
    "url": "",
    "why": ""
   },
   {
-   "title": "凉风魔法",
+   "title": "掐表哄睡",
    "area": 31,
    "category": "宠物",
+   "source": "宠物",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "回应极快",
+   "area": 25,
+   "category": "成语",
+   "source": "chengyu.txt",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "西瓜一刀",
+   "area": 30,
+   "category": "诗",
    "source": "今日",
    "url": "",
    "why": ""
   },
   {
-   "title": "心净欲少",
-   "area": 25,
-   "category": "成语释义",
-   "source": "库",
+   "title": "邮箱静悄",
+   "area": 21,
+   "category": "工作",
+   "source": "邮箱与日历均无要事",
    "url": "",
    "why": ""
   },
   {
-   "title": "虚室生白",
+   "title": "飞越彩虹",
+   "area": 27,
+   "category": "歌",
+   "source": "推荐",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "夏天裂开",
+   "area": 30,
+   "category": "诗",
+   "source": "今日",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "跳水队医",
+   "area": 32,
+   "category": "FM角色",
+   "source": "足球经理角色",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "林中之夜",
+   "area": 27,
+   "category": "游戏",
+   "source": "推荐",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "辛苦你了",
+   "area": 20,
+   "category": "套话翻译",
+   "source": "库或今日",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "游方银古",
+   "area": 31,
+   "category": "宠物",
+   "source": "宠物",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "艰难玉成",
    "area": 25,
-   "category": "圆圈",
-   "source": "库",
+   "category": "成语",
+   "source": "chengyu.txt",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "再改一版",
+   "area": 20,
+   "category": "套话翻译",
+   "source": "库或今日",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "热虫怕雨",
+   "area": 31,
+   "category": "宠物",
+   "source": "宠物",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "磨难成器",
+   "area": 25,
+   "category": "成语",
+   "source": "chengyu.txt",
    "url": "",
    "why": ""
   }
  ],
- "text": "夏至晚风给源电话自强不歇\n两晚少梦黑豆护心外卖撒汤\n扇前放冰毛虫松背广州肠粉\n巴塞圣家晨光上塔马德拉岛\n薄衣哄睡尼克聊课平台抽成\n屈膝护腰脚露被外时不我贷\n摊尸放松慢嚼知饱钟水饺子\n上海外滩江上游船康提禅修\n青柠一挤邮箱长草天地创造\n酸醒晚饭压迫前锋夏日时光\n牛油果是白胡老爹山长水阔\n大号浆果老爹也歇山高路远\n娃直直倒学生蒸发日本三国\n落成笑声盘带厨师夏意夏意\n杰文悖论芙莉小莲清心少欲\n越省越用凉风魔法心净欲少"
+ "text": "夏至天长问婷新年持之以疼\n蔬果达标睡债待还收冬就冷\n腰眼搓热手机离床黄姚古镇\n巴黎铁塔冬阳初升东京指压\n热浪未退问源圣诞雨后还雨\n步数偏少明日快走假期必病\n夜醒备水垫膝护腰帕玛火腿\n开普桌山游人登顶椰子鸡锅\n晚霞收摊甲方躺平比海更深\n星星出摊倒钩门将夏日南亭\n纱帘一挂罗麦考尔空谷传声\n夕阳带花掐表哄睡回应极快\n西瓜一刀邮箱静悄飞越彩虹\n夏天裂开跳水队医林中之夜\n辛苦你了游方银古艰难玉成\n再改一版热虫怕雨磨难成器"
 }
