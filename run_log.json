@@ -1,5 +1,205 @@
 [
  {
+  "time": "2026-12-23T09:23:00Z",
+  "day_type": "Wednesday, holiday with family -> home-day rules",
+  "layout": "rules file 23 Dec 00:33Z",
+  "wake_gate": "up since about 05:50 -> normal mix",
+  "health": {
+   "facets": {
+    "sleep_last_night_h": 6.38,
+    "nights_under_6_5h_in_row": 4,
+    "hrv_today": 25,
+    "hrv_7d": 29.0,
+    "hrv_28d": 24.1,
+    "rhr_7d": 60.7,
+    "rhr_28d": 64.9,
+    "stress_index_today_z": 1.5,
+    "steps_7d": 5665,
+    "days_since_session": 3,
+    "ctl": 6.0
+   },
+   "finding": "no new upload since morning; stress and sleep-debt findings already shown today so not restated; 20:23 wash-and-teeth cue; food praise for lettuce-based bowls and less cheese; cool night -> warm feet; home-day rules, no movement nag; tomorrow pram walk offered",
+   "line1_subtopic": "照顾"
+  },
+  "weather": {
+   "source": "AccuWeather (Open-Meteo daily limit exceeded)",
+   "tonight": "showers 23:00-00:00 (55%), gusts to 56 km/h, feels-like 7 overnight",
+   "warnings": "none for his area"
+  },
+  "calendar": {
+   "personal": "no events",
+   "work": "no events"
+  },
+  "work": {
+   "gmail_48h": "tutor allocation question still unanswered -> 助教要回; rest newsletters/cc",
+   "scholar_alerts": "none"
+  },
+  "festival": "none today (Christmas in two days; countdown only)",
+  "moment": "20:09 moment used for the 怪念头 pair",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news December 2026",
+    "top_results": [
+     "Swordhaven: Iron Conspiracy full launch December",
+     "Owlcat isometric sale 2026",
+     "Owlcat 10 years interview"
+    ],
+    "used": null,
+    "rejected_because": "nothing new within 7 days; FM slot filled by role names"
+   },
+   {
+    "area": 5,
+    "query": "Rock Paper Shotgun RPG news Pathfinder Pillars Baldur's Gate mod December 2026 (site check)",
+    "top_results": [
+     "Pillars of Eternity turn-based mode (older)",
+     "PC Gamer RPG tag pages"
+    ],
+    "used": null,
+    "rejected_because": "not new this week"
+   },
+   {
+    "area": 2,
+    "query": "Australia RBA oil price markets news 23 December 2026",
+    "top_results": [
+     "RBA holds at 4.85%",
+     "AMP: cuts from Aug 2027"
+    ],
+    "used": null,
+    "rejected_because": "no shock this week"
+   },
+   {
+    "area": 27,
+    "query": "2025 威尼斯 戛纳 艺术电影 豆瓣 高分 冷门 片单 中文片名",
+    "top_results": [
+     "日挂中天, 女孩 in Venice competition"
+    ],
+    "used": null,
+    "rejected_because": "both shown or unclear in 4 characters; used 第一头牛 (2019 deep cut)"
+   },
+   {
+    "area": 27,
+    "query": "地。关于地球的运动 动画 豆瓣",
+    "top_results": [
+     "bilibili 地。—关于地球的运动—",
+     "gcores article"
+    ],
+    "used": "地球运动",
+    "rejected_because": null
+   },
+   {
+    "area": 27,
+    "query": "Alice in Chains MTV Unplugged Nutshell 1996",
+    "top_results": [
+     "Unplugged (Alice in Chains album) Wikipedia"
+    ],
+    "used": "果壳果壳",
+    "rejected_because": null
+   },
+   {
+    "area": 27,
+    "query": "贾木许 Father Mother Sister Brother 中文片名",
+    "top_results": [
+     "Venice 2025 Golden Lion reports"
+    ],
+    "used": null,
+    "rejected_because": "shown 12-18 (30-day window)"
+   }
+  ],
+  "thoughts": {
+   "fresh": "two poems and one 怪念头 pair written fresh",
+   "library": "humor bank, explore bank, chengyu",
+   "live": "not used"
+  },
+  "corner": {
+   "circle": [
+    "清心寡欲",
+    "惟道独尊"
+   ],
+   "corner8": [
+    "真气从之/精神内守"
+   ],
+   "corner1": [
+    "真安"
+   ],
+   "idioms": [
+    {
+     "idiom": "言近旨远",
+     "explanation": "话浅意深"
+    },
+    {
+     "idiom": "一碧万顷",
+     "explanation": "碧水无边"
+    }
+   ],
+   "pets": [
+    {
+     "pet": "贝丝达顿",
+     "line": "牛仔睡地"
+    },
+    {
+     "pet": "肃拳四郎",
+     "line": "你已睡着"
+    }
+   ]
+  },
+  "contact": [
+   "肯",
+   "婷"
+  ],
+  "recommend": {
+   "grid12": [
+    "第一头牛 (film 2019)",
+    "渔舟唱晚 (moment song)",
+    "地球运动 (anime 2024-25)",
+    "月下独酌 (poem)"
+   ],
+   "grid21b": [
+    "超越善恶 (game 2003)",
+    "Alice in Chains - Nutshell (angle 12)"
+   ]
+  },
+  "scores": [
+   {
+    "item": "all 96 cells",
+    "score": "4-5",
+    "replaced": [
+     "身体喊累 (stress finding already shown today)",
+     "肯周六聊 (24h)",
+     "伊城蓝寺, 上海外滩, 奈良公园, 布城, 开普桌山 (city within 3 days)",
+     "生息之地, 远山淡影, 父母姐弟 (30-day window)",
+     "涌泉/蝴蝶/毛虫 practices (3-day window)",
+     "奶瓶 poem (same image as pair)"
+    ]
+   }
+  ],
+  "checks": {
+   "grid12": true,
+   "grid12b": true,
+   "grid21": true,
+   "grid21b": true,
+   "no_dup_21": true,
+   "no_dup_pages": true,
+   "corner": true,
+   "corner8": true,
+   "corner1": true,
+   "t2s": true,
+   "fillers": true,
+   "pointing": true,
+   "repeat_24h_item_check": true,
+   "corner1_24h": true,
+   "searches_area5_2_area2_1": true,
+   "slot_check": true,
+   "read_health_folder_interests_roster_libraries": true,
+   "fixed_layout": true,
+   "first_health_subtopic_differs": true,
+   "no_page_b_files": true,
+   "logs_appended": true,
+   "wake_gate": true,
+   "privacy_scan": true
+  }
+ },
+ {
   "time": "2026-12-23T08:23:00Z",
   "day_type": "Wednesday, holiday with family -> home-day rules",
   "layout": "rules file 23 Dec 00:33Z",
@@ -13179,305 +13379,6 @@
    "required_searches_logged": true,
    "privacy_scan": true,
    "final_checklist": "answered yes; eve line for 冬至 dropped (today has its own row); festival table runs to 2027-12-31, no message needed"
-  }
- },
- {
-  "time": "2026-12-20T20:23:00Z",
-  "day_type": "Monday, holiday at family",
-  "wake_gate": "not up (no log entry dated today) -> quiet page: HEALTH positions are couplets",
-  "health": {
-   "facets": {
-    "sleep_last_night_h": 6.43,
-    "sleep_28d_h": 7.27,
-    "hrv_last": 31,
-    "hrv_28d": 23.9,
-    "rhr_7d": 61.9,
-    "rhr_28d": 65.3,
-    "steps_last": 6404,
-    "steps_28d": 7417,
-    "ctl": 6.25,
-    "ctl_28d": 7.5
-   },
-   "finding": "recovery good (HRV above own mean, resting HR down); sleep a bit short; not shown before he is up",
-   "line1_subtopic": null
-  },
-  "weather": {
-   "open_meteo": "daily limit exceeded, skipped",
-   "bom": "Heatwave Warning (VIC) 20/14:44 unchanged; marine wind warning only",
-   "cfa_central": "MODERATE, no TFB",
-   "item": null
-  },
-  "calendar": {
-   "personal": "kids outing Tue 09:00 (preview was Sunday; not due today)",
-   "work": "no events"
-  },
-  "work": {
-   "gmail_48h": "notifications and statements only; nothing important",
-   "citations": "no new scholar alerts"
-  },
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news this week December 2026",
-    "top_results": [
-     "New Turn-Based RPGs to Play – December 12, 2026",
-     "December 2026’s Biggest Turn-Based RPG Releases",
-     "RPGamer Round-Up Dec 6–13"
-    ],
-    "used": "Wartales Knights of Fardensa; Legends of the Round Table For Olwen's Hand",
-    "rejected_because": null
-   },
-   {
-    "area": 5,
-    "query": "Pillars of Eternity OR Pathfinder OR Rogue Trader OR Wasteland patch update December 2026",
-    "top_results": [
-     "Rogue Trader expansion + patch (PC Gamer)",
-     "Pillars of Eternity turn-based patch (older)"
-    ],
-    "used": null,
-    "rejected_because": "Rogue Trader final expansion already shown; Pillars patch not new"
-   },
-   {
-    "area": 5,
-    "query": "RPGWatch news December 2026 (site check: RPGWatch)",
-    "top_results": [
-     "RPGamer round-ups",
-     "rpgsite news"
-    ],
-    "used": null,
-    "rejected_because": "nothing new for him"
-   },
-   {
-    "area": 2,
-    "query": "RBA interest rate oil price market news December 21 2026",
-    "top_results": [
-     "RBA holds 4.85% (8 Dec 2026)"
-    ],
-    "used": null,
-    "rejected_because": "no shock this week"
-   },
-   {
-    "area": 27,
-    "query": "2026 第63届金马奖 获奖名单 最佳剧情片 最佳动画",
-    "top_results": [
-     "HK01 金马奖2026得奖名单"
-    ],
-    "used": "女孩; 夜行",
-    "rejected_because": "善男信女, 沧海琴声, 双囍, 离开即景 shown within 30 days"
-   },
-   {
-    "area": 27,
-    "query": "芥川奖 2026 获奖作品 中文版",
-    "top_results": [
-     "CNA 2026-01-14",
-     "bunshun"
-    ],
-    "used": null,
-    "rejected_because": "no established mainland Chinese titles"
-   },
-   {
-    "area": 32,
-    "query": "Iceland Jólabókaflóð; Ukrainian Christmas spider web ornament",
-    "top_results": [
-     "In Your Pocket: Weird Christmas Traditions in Europe",
-     "V&A Christmas traditions around the world"
-    ],
-    "used": "冰岛圣诞送书, 乌克兰挂蛛网",
-    "rejected_because": null
-   }
-  ],
-  "thoughts": {
-   "note": "shower thought no longer shown (FM slot)"
-  },
-  "corner": {
-   "idiom": "投刃皆虚",
-   "explanation": "处事得心应手",
-   "pet": "老练雷利",
-   "pet_line": "带娃胜过出海"
-  },
-  "scores": [
-   {
-    "item": "伊朗雅尔达夜",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "冰岛圣诞送书",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "太阳起得最早",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "傍晚赖着不走",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "喜鹊踱过草坪",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "脚印叮当作响",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "门铃响了三下",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "猫眼里是自己",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "北边最长一夜",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "乌克兰挂蛛网",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "监视器亮绿灯",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "像萤火守着门",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "风扇慢慢转头",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "把凉分给全家",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "圣诞老人来了",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "先问厕所在哪",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "光在砖墙上爬",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "里加看新艺术",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "爬到娃的鼻尖",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "威尼斯片女孩",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "同事都去烧烤",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "四一四一控球",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "战争传说新篇",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "处事得心应手",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "垃圾车哼着歌",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "读完一本诗集",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "把整条街叫醒",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "纪录短片夜行",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "催稿人睡懒觉",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "三五二双前锋",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "亚瑟战棋新篇",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "带娃胜过出海",
-    "score": 4,
-    "replaced": false
-   }
-  ],
-  "checks": {
-   "lines_12_cjk": true,
-   "t2s_unchanged": true,
-   "no_ba_fillers": true,
-   "no_pointing": true,
-   "no_dup_within_run": true,
-   "no_24h_repeat": true,
-   "poems_new_30d": true,
-   "idiom_new_30d": true,
-   "corner_BBAAAB": true,
-   "pet_line_new_30d": true,
-   "pet_new_in_round_and_diff_source": true,
-   "recommend_not_in_interests_or_30d": true,
-   "explore_not_in_10d": true,
-   "fm_new_60d": true,
-   "festival_lines_exact": true,
-   "fixed_layout": true,
-   "wake_gate_quiet_page": true,
-   "required_searches_logged": true,
-   "privacy_scan": true,
-   "final_checklist": "answered yes; eve line for 冬至 dropped because today has its own festival row; replaced three fruit poems that repeated recent images"
   }
  }
 ]

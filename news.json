@@ -1,88 +1,72 @@
 {
- "updated": "2026-12-23T08:23:00Z",
+ "updated": "2026-12-23T09:23:00Z",
  "day_type": "Wednesday, holiday with family -> home-day rules",
  "health_status": "ok",
  "items": [
   {
-   "title": "青春之泉",
-   "area": 27,
-   "category": "电影",
-   "source": "盖·里奇2025年新片",
-   "url": "",
-   "why": "他喜欢的导演的新作，轻松冒险"
-  },
-  {
-   "title": "元气囝仔",
-   "area": 27,
-   "category": "动画",
-   "source": "冷门治愈番",
-   "url": "",
-   "why": "海岛小镇里书法家的治愈日常"
-  },
-  {
-   "title": "最长旅程",
-   "area": 27,
-   "category": "游戏",
-   "source": "1999年冒险游戏",
-   "url": "",
-   "why": "节奏慢、故事好，适合看人通关"
-  },
-  {
-   "title": "野雁野雁",
-   "area": 27,
-   "category": "诗题",
-   "source": "玛丽·奥利弗",
-   "url": "",
-   "why": "一首安静的现代诗，适合夜里读"
-  },
-  {
-   "title": "月光月光",
-   "area": 27,
-   "category": "歌",
-   "source": "德彪西",
-   "url": "",
-   "why": "孩子要睡了，慢钢琴收尾"
-  },
-  {
-   "title": "海湾码头",
-   "area": 27,
-   "category": "歌",
-   "source": "奥蒂斯·雷丁",
-   "url": "",
-   "why": "他喜欢的电影《完美的日子》里出现的老灵魂乐"
-  },
-  {
-   "title": "清淡连胜",
+   "title": "先去洗漱",
    "area": 19,
-   "category": "饮食",
-   "source": "food-log",
+   "category": "bedtime",
+   "source": "routine",
    "url": "",
-   "why": "这两天午饭晚饭都挑了鱼、鸡和沙拉"
+   "why": "20:23 wash-and-teeth cue before an early night"
   },
   {
-   "title": "四晚欠觉",
+   "title": "生菜打底",
    "area": 19,
-   "category": "睡眠",
-   "source": "intervals.icu",
+   "category": "food",
+   "source": "food log",
    "url": "",
-   "why": "连续四晚只睡六小时左右"
+   "why": "Dinner bowls built on lettuce instead of rice: a good swap worth keeping"
   },
   {
-   "title": "半夜阵雨",
+   "title": "暖脚好睡",
+   "area": 19,
+   "category": "habit",
+   "source": "今日",
+   "url": "",
+   "why": "Cool windy night (feels about 7 degrees after midnight); warm feet help falling asleep"
+  },
+  {
+   "title": "神门安神",
+   "area": 19,
+   "category": "practice",
+   "source": "acupressure",
+   "url": "",
+   "why": "Evening acupressure point traditionally used to settle before sleep"
+  },
+  {
+   "title": "地铺加被",
    "area": 22,
-   "category": "天气",
+   "category": "weather",
    "source": "AccuWeather",
    "url": "",
-   "why": "今夜十一点到午夜阵雨概率五成多"
+   "why": "Showers around midnight, gusts near 55 km/h, feels-like about 7 degrees overnight"
   },
   {
-   "title": "横滨红砖",
-   "area": 33,
-   "category": "世界此刻",
-   "source": "红砖仓库圣诞市集",
-   "url": "https://metropolisjapan.com/events/christmas-market-at-yokohama-red-brickwarehouse/",
-   "why": "日本傍晚，圣诞市集开到二十五日"
+   "title": "助教要回",
+   "area": 23,
+   "category": "work",
+   "source": "Gmail",
+   "url": "",
+   "why": "One work email about tutor allocation is waiting for a reply"
+  },
+  {
+   "title": "第一头牛",
+   "area": 27,
+   "category": "film",
+   "source": "recommend",
+   "url": "",
+   "why": "Quiet frontier film about a warm friendship (2019)"
+  },
+  {
+   "title": "林捧奶瓶|像捧奖杯",
+   "area": 20,
+   "category": "怪念头",
+   "source": "今日",
+   "url": "",
+   "why": "Fresh shower thought from tonight's last bottle"
   }
  ],
- "text": "半夜阵雨寄尼克卡否极更否\n清淡连胜八点收机吹头起风\n四晚欠觉天柱松颈元旦贺卡\n横滨红砖圣诞集市武当道观\n年末八天给卡发图光阴不值\n照海助眠明天午睡刚说就来\n酸奶无糖希腊烤鱼曼谷早粥\n首尔南山塔灯初亮长沙足疗\n风把窗帘助教待排青春之泉\n鼓成船帆目标中锋月光月光\n番茄其实刀锋战士沙鸥翔集\n是个水果天黑磨刀水鸟聚散\n圣诞灯串邮箱打烊元气囝仔\n眨着困眼抢断门将野雁野雁\n空气炸锅醉鬼瑞克班衣戏彩\n厨房摆设传送回家逗乐父母"
+ "text": "地铺加被视频找肯生在罗马\n先去洗漱生菜打底发完才错\n暖脚好睡神门安神冈山白桃\n暹粒吴哥树根抱寺芬兰桑拿\n后天圣诞问婷近况导师更富\n刷完就躺明早推车迟到全到\n少喝少醒香蕉侧拉咖椰吐司\n伊瓜瀑布晨雾升腾妻笼宿场\n洗净的碗助教要回第一头牛\n排队睡觉长传门将渔舟唱晚\n林捧奶瓶贝丝达顿言近旨远\n像捧奖杯牛仔睡地话浅意深\n路灯站岗排好助教地球运动\n等雨来接冲刺保洁月下独酌\n股评专家肃拳四郎一碧万顷\n自己不买你已睡着碧水无边"
 }
