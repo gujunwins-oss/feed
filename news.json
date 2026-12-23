@@ -1,80 +1,32 @@
 {
- "updated": "2026-12-23T06:23:00Z",
+ "updated": "2026-12-23T07:23:00Z",
  "day_type": "Wednesday, holiday with family -> home-day rules",
  "health_status": "ok",
  "items": [
   {
-   "title": "巴黎夏日",
+   "title": "登岳阳楼",
    "area": 27,
-   "category": "film",
-   "source": "豆瓣2025冷门佳片",
+   "category": "诗题",
+   "source": "杜甫",
+   "url": "",
+   "why": "杜甫晚年名篇，适合风大的傍晚读"
+  },
+  {
+   "title": "秋日何时",
+   "area": 27,
+   "category": "电影",
+   "source": "豆瓣2025年度冷门佳片",
    "url": "https://www.ithome.com/0/907/397.htm",
-   "why": "二〇二五年豆瓣冷门佳片榜上的法国小品"
+   "why": "欧容2024年新片，豆瓣冷门佳片榜"
   },
   {
-   "title": "听到涛声",
+   "title": "塞伯利亚",
    "area": 27,
-   "category": "anime",
-   "source": "",
-   "url": "",
-   "why": "吉卜力少有人提的一九九三年电视电影"
-  },
-  {
-   "title": "多尔多涅",
-   "area": 27,
-   "category": "game",
-   "source": "",
-   "url": "",
-   "why": "水彩风慢节奏叙事小游戏，适合看实况"
-  },
-  {
-   "title": "晚晴晚晴",
-   "area": 27,
-   "category": "poem",
-   "source": "",
-   "url": "",
-   "why": "李商隐《晚晴》，初夏雨后的傍晚"
-  },
-  {
-   "title": "哈密瓜岛",
-   "area": 27,
-   "category": "song",
-   "source": "",
-   "url": "",
-   "why": "晚饭带娃时段，轻快爵士律动"
-  },
-  {
-   "title": "日升之屋",
-   "area": 27,
-   "category": "song",
-   "source": "",
-   "url": "",
-   "why": "一首老民谣的日语版本，新歌手"
-  },
-  {
-   "title": "呼吸平稳",
-   "area": 19,
-   "category": "health",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "夜间呼吸频率与二十八天均值一致"
-  },
-  {
-   "title": "今天吃对",
-   "area": 19,
-   "category": "health",
-   "source": "food log",
-   "url": "",
-   "why": "早餐燕麦坚果酸奶，午饭以鱼和蔬菜为主"
-  },
-  {
-   "title": "明早阵雨",
-   "area": 22,
-   "category": "weather",
-   "source": "AccuWeather",
-   "url": "",
-   "why": "明天上午有阵雨，白天最高约十九度"
+   "category": "游戏",
+   "source": "Syberia",
+   "url": "https://www.douban.com/game/35224151/",
+   "why": "安静好看的老派冒险游戏"
   }
  ],
- "text": "明早阵雨给卡留言钱能解忧\n呼吸平稳鱼肉卷饼袋口难开\n整果代汁鱼式开胸印度手吃\n哈市中央零下吃冰怡保养老\n明天偏凉肯圣诞聊只怕有薪\n今天吃对红薯当饭坐下没纸\n假日同起坐角开腿布达菜市\n斯京老城窗台烛灯精进料理\n绘本翻开助教待回巴黎夏日\n跳出狐狸完全翼卫哈密瓜岛\n米饭煮糊酒疯月咏鼓腹含和\n锅巴更香苦无守夜太平欢乐\n小勺敲碗会议绝迹听到涛声\n晚饭开场冲刺门将晚晴晚晴\n会员专享冷飒嘉米让枣推梨\n人人都是报告开饭兄弟友爱"
+ "text": "夜凉加被年后约婷亡羊再亡\n静息回落今晚补觉如厕点名\n泡脚助眠同点起床下班断网\n雷城教堂臭鳐待煮德式桑拿\n夜风关窗问源假期学而时累\n恢复不错深睡变多新密必忘\n晚饭八分膻中舒胸马来椰饭\n迪拜帆船海边晒背安纳西城\n网球滚远排课待回秋日何时\n狗追着风头球保洁自由颂歌\n狗捡回球杰西琼斯容膝之地\n只求再扔狗没前科居室狭小\n云赶着路系里歇了千年女优\n天光掉队远射园丁登岳阳楼\n闹中取静傲贝吉塔探竿影草\n楼下夜市王子先吃随机施教"
 }
