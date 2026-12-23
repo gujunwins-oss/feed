@@ -1,88 +1,104 @@
 {
- "updated": "2026-12-23T21:23:00Z",
+ "updated": "2026-12-23T22:23:00Z",
  "day_type": "Thursday, Christmas Eve, holiday with family -> home-day rules",
  "health_status": "ok",
  "items": [
   {
-   "title": "最高十九",
+   "title": "正午最晒",
    "area": 22,
    "category": "天气",
    "source": "AccuWeather",
    "url": "",
-   "why": "今天最高约十九度，午后南风阵风较大"
+   "why": "今天紫外线一点前后达极强"
   },
   {
-   "title": "南风送凉",
+   "title": "明日阵雨",
    "area": 22,
    "category": "天气",
    "source": "AccuWeather",
    "url": "",
-   "why": "整天南风，初夏里偏凉的一天"
+   "why": "圣诞当天降雨概率高，今夜晚些时候可能有雷暴"
   },
   {
-   "title": "恢复回升",
+   "title": "睡够七时",
    "area": 19,
    "category": "健康",
    "source": "intervals.icu",
    "url": "",
-   "why": "心率变异七天均值约二十九，高于二十八天均值约二十四"
+   "why": "昨夜睡眠约七小时，睡眠评分八十，是一周里最好的一晚"
   },
   {
-   "title": "心率安稳",
+   "title": "咖啡午前",
+   "area": 19,
+   "category": "健康",
+   "source": "今日",
+   "url": "",
+   "why": "午后的咖啡会推迟入睡，咖啡放在中午前"
+  },
+  {
+   "title": "压力回落",
    "area": 19,
    "category": "健康",
    "source": "intervals.icu",
    "url": "",
-   "why": "静息心率七天均值约六十一，低于平常的六十五"
+   "why": "今天的压力指标明显低于近四周平均"
   },
   {
-   "title": "野马九号",
-   "area": 27,
-   "category": "电影",
-   "source": "威尼斯电影节 2026 最佳男演员",
-   "url": "https://www.news.cn/ent/20260914/4892371ee56349bb9dc63d54a242dff5/c.html",
-   "why": "今年威尼斯获奖新片"
-  },
-  {
-   "title": "横滨购物",
-   "area": 27,
-   "category": "动画",
-   "source": "横滨购物纪行",
-   "url": "https://www.bilibili.com/read/cv4680317",
-   "why": "安静的末世日常，咖啡馆和海边公路"
-  },
-  {
-   "title": "甜蜜之家",
-   "area": 27,
-   "category": "游戏",
-   "source": "Capcom 1989 FC",
-   "url": "https://en.wikipedia.org/wiki/Sweet_Home_(video_game)",
-   "why": "红白机冷门恐怖角色扮演，生化危机的前身"
-  },
-  {
-   "title": "望湖楼醉",
-   "area": 27,
-   "category": "诗",
-   "source": "苏轼",
+   "title": "九点熄灯",
+   "area": 19,
+   "category": "健康",
+   "source": "今日",
    "url": "",
-   "why": "夏日骤雨一首，配今夜可能的雷雨"
+   "why": "今晚目标九点前睡着"
   },
   {
-   "title": "雪橇之旅",
+   "title": "日落日出",
+   "area": 27,
+   "category": "推荐",
+   "source": "eiga.com",
+   "url": "https://eiga.com/movie/102321/",
+   "why": "二〇二五年日本电影，海边小镇的饭和人"
+  },
+  {
+   "title": "道子哈金",
+   "area": 27,
+   "category": "推荐",
+   "source": "库",
+   "url": "",
+   "why": "二〇〇八年冷门动画，公路加江湖情义"
+  },
+  {
+   "title": "奇奇怪界",
+   "area": 27,
+   "category": "推荐",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kiki_Kaikai",
+   "why": "一九八六年太东街机，巫女驱妖"
+  },
+  {
+   "title": "客至客至",
+   "area": 27,
+   "category": "推荐",
+   "source": "库",
+   "url": "",
+   "why": "杜甫《客至》，平安夜有客上门"
+  },
+  {
+   "title": "伊帕内玛",
    "area": 27,
    "category": "歌",
-   "source": "The Ronettes",
+   "source": "今日",
    "url": "",
-   "why": "平安夜早上的轻快节日歌"
+   "why": "早餐时的轻快波萨诺瓦"
   },
   {
-   "title": "曼波五号",
+   "title": "朋友再见",
    "area": 27,
    "category": "歌",
-   "source": "Lou Bega",
+   "source": "今日",
    "url": "",
-   "why": "德国来的一曲成名，轻快"
+   "why": "巴尔干铜管版的老歌"
   }
  ],
- "text": "最高十九约婷饮茶万事如旧\n恢复回升烧水踮脚戒糖请客\n先吃蔬菜晨光定钟道口烧鸡\n温城汽钟整刻鸣笛普罗旺斯\n南风送凉肯周末聊自律好累\n心率安稳饭后百步要用没水\n托天伸脊一杯一水锡兰碗饼\n奥城天塔蹦极跳下驹形泥鳅\n球抛向天阿克等回野马九号\n狗去接夏射门后卫横滨购物\n方向没错铁士官长担雪填井\n细节全错护盾满了徒劳无功\n樱桃滚桌阿克问课甜蜜之家\n一路点灯拦截前锋望湖楼醉\n赛场输球吉米两牙不蔓不支\n球衣大卖奶酪上供简明扼要"
+ "text": "正午最晒问源圣诞长风破产\n睡够七时咖啡午前说晴就雨\n抱娃深蹲午睡半时西西里岛\n神户港塔海面泛金厦门八市\n明日阵雨卡新年聊前程似贷\n压力回落九点熄灯车位最远\n树式平衡久坐起身罗浮道观\n佛城老桥金铺关门英式全早\n南风捎信助教待排日落日出\n来自冰山长传球童奇奇怪界\n被动收入快枪雷兰临风对月\n主动焦虑咖啡上铐触景生情\n桂的勺子阿克盼复道子哈金\n敲响早晨铲断边锋客至客至\n咖啡因是倔红莉栖曲终奏雅\n植物农药假说成立结局很好"
 }

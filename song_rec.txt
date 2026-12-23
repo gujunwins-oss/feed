@@ -54,3 +54,5 @@
 2026-12-24|棕眼女孩|Brown Eyed Girl|Van Morrison|19|new artist -> a song from Perfect Days, a film he loves; bright easy morning groove
 2026-12-24|雪橇之旅|Sleigh Ride|The Ronettes|moment|Christmas Eve morning at home with the kids, cool and breezy -> light, rhythmic festive pop for breakfast and wrapping
 2026-12-24|曼波五号|Mambo No. 5 (A Little Bit of...)|Lou Bega|15|one-hit wonder from abroad (Germany, 1999); bouncy and light for a busy holiday morning
+2026-12-24|伊帕内玛|The Girl from Ipanema|Stan Getz & João Gilberto (Astrud Gilberto)|moment|Christmas Eve breakfast at family, cool breezy morning after a late night -> easy bossa nova warm-up
+2026-12-24|朋友再见|Bella Ciao|Goran Bregović|11|one song, many countries: Balkan brass version of the Italian partisan song; bright holiday-morning energy
