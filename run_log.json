@@ -1,5 +1,177 @@
 [
  {
+  "time": "2026-12-23T04:23:00Z",
+  "day_type": "Wednesday, holiday with family -> home-day rules",
+  "layout": "rules file 23 Dec 00:33Z (NO PAGE B for grid21/grid21b/corner8/corner1)",
+  "wake_gate": "up since about 05:50 (logs) -> normal mix",
+  "health": {
+   "facets": {
+    "sleep_last_night_h": 6.38,
+    "nights_under_6_5h_in_row": 4,
+    "hrv_7d": 28.7,
+    "hrv_28d": 24.1,
+    "rhr_7d": 60.3,
+    "rhr_28d": 64.9,
+    "stress_index_today": 9.9,
+    "stress_index_28d": 7.8,
+    "ctl": 5.96,
+    "days_since_session": 3
+   },
+   "finding": "no new upload; afternoon facet: recovery (HRV 7-day mean above baseline, resting HR low) -> 恢复见好 and 明天可练; rich lunch -> light tea, light dinner dish; home-day: no movement nag",
+   "line1_subtopic": "恢复"
+  },
+  "weather": {
+   "source": "AccuWeather (Open-Meteo daily limit exceeded)",
+   "today": "cloudy 15 falling to 13, gusts about 60 km/h into the evening (shown 14:23), showers about 23:00 (53%)",
+   "bom": "severe thunderstorm warning for northern districts, not his area",
+   "cfa": "not checked"
+  },
+  "calendar": {
+   "personal": "no events next 4 days",
+   "work": "no events next 4 days"
+  },
+  "work": {
+   "gmail_48h": "no important unanswered mail (holiday cc threads, notices, one unsolicited enquiry)",
+   "scholar_alerts": "none new"
+  },
+  "festival": "none today",
+  "moment": "13:30 moment used for page A 怪念头 pair",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news December 23 2026",
+    "top_results": [
+     "Owlcat Isometric Sale 2026 live",
+     "Swordhaven: Iron Conspiracy December launch",
+     "Wolcen II 2027 roadmap (Dec 7)"
+    ],
+    "used": null,
+    "rejected_because": "sales and older news only; FM slot filled"
+   },
+   {
+    "area": 5,
+    "query": "PC Gamer RPG news this week (site check PC Gamer)",
+    "top_results": [
+     "PC Gamer news archive December 2026"
+    ],
+    "used": null,
+    "rejected_because": "no dated isometric CRPG item within 7 days"
+   },
+   {
+    "area": 2,
+    "query": "Australia markets oil RBA news December 23 2026",
+    "top_results": [
+     "Aussie shares trade flat, oil retreats on peace hopes (CommBank)",
+     "RBA holds at 4.85%"
+    ],
+    "used": null,
+    "rejected_because": "no shock this week"
+   },
+   {
+    "area": 27,
+    "query": "Sentimental Value Chinese title / 2026 Cannes winners Chinese titles",
+    "top_results": [
+     "Cannes 2026: Fjord wins Palme (RTE)",
+     "Douban Cannes 78 awards"
+    ],
+    "used": null,
+    "rejected_because": "情感价值 shown within 30 days; 2026 Chinese titles not confirmed"
+   }
+  ],
+  "thoughts": {
+   "fresh": "poems written fresh; 怪念头 pair from the 13:30 moment",
+   "library": "humor bank"
+  },
+  "corner": {
+   "circle": [
+    "无用之用",
+    "颐养天年"
+   ],
+   "corner8": [
+    "落霞孤鹜/秋水长天"
+   ],
+   "corner1": [
+    "起茶"
+   ],
+   "idioms": [
+    {
+     "idiom": "破颜微笑",
+     "explanation": "心领神会"
+    },
+    {
+     "idiom": "拨草瞻风",
+     "explanation": "善于观察"
+    }
+   ],
+   "pets": [
+    {
+     "pet": "美伊蕾娜",
+     "line": "扫帚停飞"
+    },
+    {
+     "pet": "随和十七",
+     "line": "我去巡林"
+    }
+   ]
+  },
+  "contact": [
+   "肯",
+   "婷"
+  ],
+  "recommend": {
+   "grid12": [
+    "里斯本丸沉没 (documentary 2024)",
+    "Kansas - Dust in the Wind (moment)",
+    "大欺诈师 Great Pretender (anime)",
+    "山中问答 (poem, 李白)"
+   ],
+   "grid21b": [
+    "银河历险记 Samorost (game)",
+    "Whitesnake - Here I Go Again (angle 5)"
+   ]
+  },
+  "scores": [
+   {
+    "item": "all 96 cells",
+    "score": "4-5",
+    "replaced": [
+     "奥伯拉丁 (game 90d)",
+     "夏日山中 (poem 90d)",
+     "情感价值/风流一代/雪山大地/不做告别 (recommended 30d)",
+     "平家物语/蓦然回首 (recent)",
+     "白鹤亮翅 (guocui 30d)",
+     "东京/上海/开普/首尔/河内/加德满都 (city within 3 days)",
+     "巴黎铁塔 (3 days)",
+     "Final Countdown (covers in library)"
+    ]
+   }
+  ],
+  "checks": {
+   "grid12_8x12": true,
+   "grid12b_8x12": true,
+   "grid21_24x4": true,
+   "grid21b_24x4": true,
+   "no_dup_grid21_blocks": true,
+   "no_dup_grid12_pages": true,
+   "corner_6": true,
+   "corner8_2x4": true,
+   "corner1_2x1": true,
+   "t2s_unchanged": true,
+   "no_fillers_pointers": true,
+   "repeat_24h_item_check": true,
+   "searches_area5_2_area2_1": true,
+   "privacy_scan": true,
+   "slot_check": true,
+   "read_health_folder_interests_roster_libraries": true,
+   "fixed_layout": true,
+   "first_health_subtopic_differs": true,
+   "no_page_b_files": true,
+   "logs_appended": true,
+   "wake_gate": true,
+   "corner1_no_same_position": true
+  }
+ },
+ {
   "time": "2026-12-23T03:23:00Z",
   "day_type": "Wednesday, holiday with family -> home-day rules",
   "layout": "rules file 23 Dec 00:33Z (NO PAGE B for grid21/grid21b/corner8/corner1)",
@@ -13890,359 +14062,6 @@
    "read_all_files": true,
    "health_recomputed": true,
    "festival_eve_line": true
-  }
- },
- {
-  "time": "2026-12-20T07:23:00Z",
-  "day_type": "Sunday home day",
-  "wake_gate": "up (logs since 05:00)",
-  "layout": "FIXED LAYOUT (rules 20 Dec 13:29-17:53), first run applying it",
-  "health": {
-   "facets": {
-    "sleep_last_h": 5.99,
-    "sleep_7d_h": 8.0,
-    "sleep_28d_h": 7.33,
-    "hrv_last": 33,
-    "hrv_28d": 25.0,
-    "hrv_28d_sd": 8.5,
-    "rhr_y": 58,
-    "rhr_28d": 65.3,
-    "avgSleepingHR_last": 62,
-    "steps_y": 7225,
-    "steps_7d": 5602,
-    "ctl": 6.4,
-    "min_ge_100_110_120_130_7d": [
-     31.6,
-     23.4,
-     16.5,
-     7.8
-    ],
-    "today_activity": "37 min easy beach walk"
-   },
-   "finding": "Short sleep but strong HRV; tonight protect sleep (phone silent), tomorrow train early before the heat; dinner had beans and vegetables (praise).",
-   "line1_subtopic": "睡眠"
-  },
-  "weather": {
-   "tonight_min": 14.9,
-   "tomorrow_max": 31.7,
-   "rain": "none",
-   "bom": "Heatwave Warning (VIC) 14:44 unchanged",
-   "cfa_central": "MODERATE, no TFB",
-   "item": "夜凉娃盖薄被 (18:23 evening min)"
-  },
-  "calendar": {
-   "events_next_5_days": 0,
-   "kids_events": 0
-  },
-  "today_slot": {
-   "page_A": "festival eve line (Yalda tomorrow)",
-   "page_B": "18:23 tonight-min weather; local food item skipped because cafes are closing at this hour"
-  },
-  "work": {
-   "gmail_48h": "only notifications, receipts and newsletters; nothing important",
-   "citations": "no new scholar alerts"
-  },
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news this week December 2026",
-    "top_results": [
-     "Turn Based Lovers Dec 12 2026 list",
-     "RPGamer round-up Dec 6-13 2026"
-    ],
-    "used": "Rogue Trader DLC Processional of the Damned (Dec 8)",
-    "rejected_because": null
-   },
-   {
-    "area": 5,
-    "query": "upcoming CRPG 2027 release date announced Owlcat Obsidian Larian",
-    "top_results": [
-     "Dark Heresy releases Jan 28 2027 (RPG Site, Nov 2026)",
-     "Divinity release speculation"
-    ],
-    "used": "Dark Heresy Jan 2027",
-    "rejected_because": null
-   },
-   {
-    "area": 5,
-    "query": "rockpapershotgun RPG December 2026 (site check: Rock Paper Shotgun)",
-    "top_results": [
-     "RPS Steam news feed",
-     "PC Gamer Dec 2026 archive"
-    ],
-    "used": null,
-    "rejected_because": "nothing new beyond the above"
-   },
-   {
-    "area": 5,
-    "query": "战锤40K 黑暗异端 Owlcat 2027年1月28日 发售",
-    "top_results": [
-     "gcores article",
-     "Gematsu Nov 2026"
-    ],
-    "used": "confirmed date",
-    "rejected_because": null
-   },
-   {
-    "area": 2,
-    "query": "RBA interest rate oil price markets news December 20 2026",
-    "top_results": [
-     "RBA holds at 4.85% (8 Dec 2026)"
-    ],
-    "used": null,
-    "rejected_because": "no rate change, war escalation, oil shock or crash this week"
-   },
-   {
-    "area": 27,
-    "query": "2025 洛迦诺电影节 金豹奖 获奖影片 中文片名",
-    "top_results": [
-     "Two Seasons, Two Strangers (旅与日)"
-    ],
-    "used": null,
-    "rejected_because": "shown 2026-12-19"
-   },
-   {
-    "area": 27,
-    "query": "2025 豆瓣高分 冷门日剧 治愈 推荐 片单",
-    "top_results": [
-     "generic lists"
-    ],
-    "used": null,
-    "rejected_because": "mainstream or titles too long"
-   },
-   {
-    "area": 27,
-    "query": "沙尘暴 段奕宏 剧集 2025 豆瓣评分 悬疑",
-    "top_results": [
-     "沙尘暴 2025"
-    ],
-    "used": null,
-    "rejected_because": "shown 2026-12-18"
-   },
-   {
-    "area": 32,
-    "query": "Japan toshikoshi soba New Year's Eve tradition",
-    "top_results": [
-     "Wikipedia: Toshikoshi soba"
-    ],
-    "used": "日本荞麦辞岁",
-    "rejected_because": null
-   },
-   {
-    "area": 32,
-    "query": "Nordic babies nap outside in prams in winter",
-    "top_results": [
-     "The Local DK 2026-12-09",
-     "BBC"
-    ],
-    "used": "北欧娃露天睡",
-    "rejected_because": null
-   }
-  ],
-  "recommend_note": "Over the 3-query limit again; every searched candidate was already in recommended.txt. Final picks from knowledge, not re-verified this run: 迷宫饭 (2024 anime, Delicious in Dungeon) and 漂白 (2025 crime series).",
-  "thoughts": {
-   "fresh_written": [],
-   "library_used": [
-    "计划之外的事情最让人难忘 → 计划外最难忘",
-    "家人不用说谢谢 → 家里不必道谢"
-   ],
-   "live_source_tried": "none this run"
-  },
-  "corner": {
-   "idiom": "兰桂齐芳",
-   "explanation": "儿孙个个出息",
-   "pet": "吃货神乐",
-   "pet_line": "娃抢食有前途"
-  },
-  "scores": [
-   {
-    "item": "明晚波斯长夜",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "日本荞麦辞岁",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "手机静音助眠",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "明早凉快可练",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "晚餐豆菜齐全",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "饭后散步消食",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "我数楼梯十级",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "下楼时十一级",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "夜凉娃盖薄被",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "北欧娃露天睡",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "陪看电视松髋",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "夜奶时不看钟",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "明天水杯随身",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "远眺海面护眼",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "猫打翻了花瓶",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "还写了检讨书",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "晚霞赖在海上",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "住一晚灯塔屋",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "等娃说声晚安",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "美食番迷宫饭",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "邮箱今天放假",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "计划外最难忘",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "一月战锤异端",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "儿孙个个出息",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "油桃被咬一口",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "慢慢抄一遍经",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "夏天就缺了角",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "冷峻剧集漂白",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "审稿人在冲浪",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "家里不必道谢",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "行商浪人新篇",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "娃抢食有前途",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "早半小时上床",
-    "score": 3,
-    "replaced": true
-   },
-   {
-    "item": "远眺晚霞护眼",
-    "score": 3,
-    "replaced": true
-   }
-  ],
-  "checks": {
-   "len_and_cjk": true,
-   "t2s_unchanged": true,
-   "unique_items": true,
-   "no_filler_or_pointing": true,
-   "no_24h_repeat_except_required_festival_eve": true,
-   "fixed_layout": true,
-   "corner_BBAAAB": true,
-   "pet_new_in_round_and_other_work": true,
-   "idiom_new_30d": true,
-   "recommend_not_in_30d": true,
-   "explore_not_in_10d": true,
-   "poems_new": true,
-   "searches_area5_2_area2_1": true,
-   "privacy_scan": true,
-   "read_all_files": true,
-   "health_recomputed": true
   }
  }
 ]

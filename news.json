@@ -1,522 +1,194 @@
 {
- "updated": "2026-12-23T03:23:00Z",
+ "updated": "2026-12-23T04:23:00Z",
  "day_type": "Wednesday, holiday with family -> home-day rules",
  "health_status": "ok",
  "items": [
   {
-   "title": "大风到夜",
+   "title": "跨年九天",
    "area": 22,
-   "category": "风",
-   "source": "AccuWeather",
+   "category": "倒数",
+   "source": "今日",
    "url": "",
-   "why": "今天下午到晚上阵风六十公里上下"
+   "why": "离元旦还有九天"
   },
   {
-   "title": "给源去电",
+   "title": "明平安夜",
+   "area": 23,
+   "category": "预告",
+   "source": "今日",
+   "url": "",
+   "why": "明天是平安夜"
+  },
+  {
+   "title": "给肯发图",
    "area": 21,
    "category": "联系",
-   "source": "库",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "山前收费",
-   "area": 21,
-   "category": "冷幽默",
-   "source": "库",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "四晚睡短",
-   "area": 19,
-   "category": "睡眠",
-   "source": "今日",
-   "url": "",
-   "why": "近四晚都不到六个半小时"
-  },
-  {
-   "title": "九点上床",
-   "area": 19,
-   "category": "睡眠",
-   "source": "今日",
-   "url": "",
-   "why": "连续睡短，今晚早睡补回"
-  },
-  {
-   "title": "包装难拆",
-   "area": 21,
-   "category": "冷幽默",
-   "source": "库",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "点鱼点对",
-   "area": 19,
-   "category": "饮食",
-   "source": "今日",
-   "url": "",
-   "why": "午饭选了煎鱼配蔬菜"
-  },
-  {
-   "title": "鹰臂松肩",
-   "area": 19,
-   "category": "照顾",
    "source": "今日",
    "url": "",
    "why": ""
   },
   {
-   "title": "哈施塔特",
-   "area": 28,
-   "category": "探索",
-   "source": "库",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "札幌钟楼",
-   "area": 22,
-   "category": "世界",
-   "source": "库",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "屋顶积雪",
-   "area": 22,
-   "category": "世界",
-   "source": "库",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "梧州龟苓",
-   "area": 28,
-   "category": "探索",
-   "source": "库",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "风把海鸥",
-   "area": 30,
-   "category": "诗",
-   "source": "今日",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "邮箱冬眠",
-   "area": 21,
-   "category": "工作",
-   "source": "库",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "白衣苍狗",
-   "area": 27,
-   "category": "电影",
-   "source": "库",
-   "url": "",
-   "why": "二〇二四戛纳金摄影机特别提及"
-  },
-  {
-   "title": "挂成风筝",
-   "area": 30,
-   "category": "诗",
-   "source": "今日",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "头球园丁",
-   "area": 32,
-   "category": "FM",
-   "source": "库",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "派对孔明",
-   "area": 27,
-   "category": "动画",
-   "source": "库",
-   "url": "",
-   "why": "二〇二二年原创音乐动画"
-  },
-  {
-   "title": "沙拉吃光",
-   "area": 20,
-   "category": "怪念头",
-   "source": "今日",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "沧桑维达",
-   "area": 31,
-   "category": "宠物",
-   "source": "库",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "期颐之寿",
-   "area": 25,
-   "category": "成语",
-   "source": "库",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "凯撒还在",
-   "area": 20,
-   "category": "怪念头",
-   "source": "今日",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "风学我喘",
-   "area": 31,
-   "category": "宠物",
-   "source": "库",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "活到百岁",
-   "area": 25,
-   "category": "成语",
-   "source": "库",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "圣诞带伞",
-   "area": 22,
-   "category": "雨",
-   "source": "AccuWeather",
-   "url": "",
-   "why": "圣诞当天阵雨概率约九成"
-  },
-  {
-   "title": "回卡贺信",
+   "title": "约婷吃饭",
    "area": 21,
    "category": "联系",
-   "source": "库",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "衣锦还贷",
-   "area": 21,
-   "category": "冷幽默",
-   "source": "库",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "压力偏高",
-   "area": 19,
-   "category": "压力",
-   "source": "今日",
-   "url": "",
-   "why": "今天压力指数高于自己四周平均"
-  },
-  {
-   "title": "慢呼十次",
-   "area": 19,
-   "category": "压力",
    "source": "今日",
    "url": "",
    "why": ""
   },
   {
-   "title": "会员全员",
-   "area": 21,
-   "category": "冷幽默",
-   "source": "库",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "白水代酒",
+   "title": "恢复见好",
    "area": 19,
-   "category": "饮食",
-   "source": "今日",
+   "category": "恢复",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "近七天心率变异均值高于四周基线，静息心率偏低"
+  },
+  {
+   "title": "常见老友",
+   "area": 19,
+   "category": "贴士",
+   "source": "intervals.icu",
    "url": "",
    "why": ""
   },
   {
-   "title": "杂菇豆腐",
+   "title": "战士开胯",
+   "area": 19,
+   "category": "练习",
+   "source": "intervals.icu",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "虾仁蒸蛋",
    "area": 29,
    "category": "菜",
-   "source": "库",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "清迈禅修",
-   "area": 28,
-   "category": "探索",
-   "source": "库",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "广州沙面",
-   "area": 22,
-   "category": "世界",
-   "source": "库",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "婚纱外拍",
-   "area": 22,
-   "category": "世界",
-   "source": "库",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "红杉林道",
-   "area": 28,
-   "category": "探索",
-   "source": "库",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "桂的毯子",
-   "area": 30,
-   "category": "诗",
    "source": "今日",
    "url": "",
    "why": ""
   },
   {
-   "title": "同事全休",
-   "area": 21,
-   "category": "工作",
-   "source": "库",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "无尽旅图",
-   "area": 27,
-   "category": "游戏",
-   "source": "库",
-   "url": "",
-   "why": "安静的拼地块游戏"
-  },
-  {
-   "title": "粉成晚霞",
-   "area": 30,
-   "category": "诗",
-   "source": "今日",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "防守前腰",
-   "area": 32,
-   "category": "FM",
-   "source": "库",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "东栏梨花",
-   "area": 27,
-   "category": "诗题",
-   "source": "库",
-   "url": "",
-   "why": "苏轼七绝"
-  },
-  {
-   "title": "你说得对",
-   "area": 20,
-   "category": "套话",
-   "source": "今日",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "瑞弗塔姆",
-   "area": 31,
-   "category": "宠物",
-   "source": "库",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "浮家泛宅",
-   "area": 25,
-   "category": "成语",
-   "source": "库",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "你别说了",
-   "area": 20,
-   "category": "套话",
-   "source": "今日",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "听见你困",
-   "area": 31,
-   "category": "宠物",
-   "source": "库",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "以船为家",
-   "area": 25,
-   "category": "成语",
-   "source": "库",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "冰岛泡池",
-   "area": 28,
-   "category": "异国",
-   "source": "库",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "法人长午",
-   "area": 28,
-   "category": "异国",
-   "source": "库",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "下午补水",
+   "title": "明天可练",
    "area": 19,
-   "category": "照顾",
-   "source": "今日",
+   "category": "活动",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "恢复指标回升，明天适合短练"
+  },
+  {
+   "title": "淡茶解腻",
+   "area": 19,
+   "category": "饮品",
+   "source": "intervals.icu",
    "url": "",
    "why": ""
   },
   {
-   "title": "扁豆咖喱",
+   "title": "蝗式强背",
+   "area": 19,
+   "category": "练习",
+   "source": "intervals.icu",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "腐竹白菜",
    "area": 29,
    "category": "菜",
-   "source": "库",
+   "source": "今日",
    "url": "",
    "why": ""
   },
   {
-   "title": "夏至清淡",
+   "title": "冬瓜煲汤",
    "area": 19,
    "category": "节气",
-   "source": "今日",
+   "source": "intervals.icu",
    "url": "",
    "why": ""
   },
   {
-   "title": "免费试用",
+   "title": "没钱万万",
    "area": 20,
-   "category": "魔鬼辞典",
-   "source": "今日",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "自动续费",
-   "area": 20,
-   "category": "魔鬼辞典",
-   "source": "今日",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "退货就涨",
-   "area": 21,
-   "category": "冷幽默",
+   "category": "反向鸡汤",
    "source": "库",
    "url": "",
    "why": ""
   },
   {
-   "title": "不满意退",
+   "title": "越急越慢",
    "area": 20,
-   "category": "广告",
-   "source": "今日",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "运费自付",
-   "area": 20,
-   "category": "广告",
-   "source": "今日",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "淘金热潮",
-   "area": 20,
-   "category": "冷眼",
-   "source": "今日",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "卖铲发财",
-   "area": 20,
-   "category": "冷眼",
-   "source": "今日",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "北斗延生",
-   "area": 25,
-   "category": "真言",
+   "category": "墨菲定律",
    "source": "库",
    "url": "",
    "why": ""
   },
   {
-   "title": "保身续寿",
-   "area": 25,
-   "category": "真言",
+   "title": "斜杠加班",
+   "area": 20,
+   "category": "反向鸡汤",
    "source": "库",
    "url": "",
    "why": ""
   },
   {
-   "title": "大桥之战",
-   "area": 27,
-   "category": "歌",
+   "title": "说稳就崩",
+   "area": 20,
+   "category": "墨菲定律",
    "source": "库",
    "url": "",
    "why": ""
   },
   {
-   "title": "九九气球",
-   "area": 27,
-   "category": "歌",
+   "title": "九记牛腩",
+   "area": 28,
+   "category": "探索",
    "source": "库",
    "url": "",
    "why": ""
   },
   {
-   "title": "巴旺河口",
+   "title": "爱沙烟蒸",
+   "area": 28,
+   "category": "探索",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "苏州头汤",
+   "area": 28,
+   "category": "探索",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "郡上八幡",
+   "area": 28,
+   "category": "探索",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "火车便当",
+   "area": 28,
+   "category": "异国生活",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "芬兰跳湖",
+   "area": 28,
+   "category": "异国生活",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "艾瑞斯湾",
    "area": 28,
    "category": "周边",
    "source": "库",
@@ -524,7 +196,7 @@
    "why": ""
   },
   {
-   "title": "大洋路口",
+   "title": "阿迪斯角",
    "area": 28,
    "category": "周边",
    "source": "库",
@@ -532,77 +204,357 @@
    "why": ""
   },
   {
-   "title": "远射厨师",
-   "area": 32,
-   "category": "FM",
+   "title": "伊城海峡",
+   "area": 28,
+   "category": "世界此刻",
    "source": "库",
    "url": "",
    "why": ""
   },
   {
-   "title": "拖后前锋",
-   "area": 32,
-   "category": "FM",
+   "title": "海鸥追船",
+   "area": 28,
+   "category": "世界此刻",
    "source": "库",
    "url": "",
    "why": ""
   },
   {
-   "title": "一期一会",
+   "title": "斋城风宫",
+   "area": 28,
+   "category": "世界此刻",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "粉城开市",
+   "area": 28,
+   "category": "世界此刻",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "芦笋列队",
    "area": 30,
-   "category": "国粹",
+   "category": "诗",
    "source": "今日",
    "url": "",
    "why": ""
   },
   {
-   "title": "逆光拍娃",
+   "title": "盘里成林",
+   "area": 30,
+   "category": "诗",
+   "source": "今日",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "积木倒了",
+   "area": 30,
+   "category": "诗",
+   "source": "今日",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "笑声站起",
+   "area": 30,
+   "category": "诗",
+   "source": "今日",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "期刊放假",
+   "area": 24,
+   "category": "工作",
+   "source": "今日",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "邮件也歇",
+   "area": 24,
+   "category": "工作",
+   "source": "今日",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "边路中卫",
+   "area": 32,
+   "category": "FM",
+   "source": "今日",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "点球保安",
+   "area": 32,
+   "category": "FM",
+   "source": "今日",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "里斯本丸",
+   "area": 27,
+   "category": "荐",
+   "source": "今日",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "风中之尘",
+   "area": 27,
+   "category": "荐",
+   "source": "今日",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "大欺诈师",
+   "area": 27,
+   "category": "荐",
+   "source": "今日",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "山中问答",
+   "area": 27,
+   "category": "荐",
+   "source": "今日",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "银河历险",
+   "area": 27,
+   "category": "荐",
+   "source": "今日",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "再次出发",
+   "area": 27,
+   "category": "荐",
+   "source": "今日",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "鱼皮煎脆",
+   "area": 20,
+   "category": "怪念头",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "抢了主角",
+   "area": 20,
+   "category": "怪念头",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "走马观花",
+   "area": 20,
+   "category": "成语新解",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "看合同书",
+   "area": 20,
+   "category": "成语新解",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "专业团队",
+   "area": 20,
+   "category": "广告真相",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "三个实习",
+   "area": 20,
+   "category": "广告真相",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "林迪效应",
+   "area": 20,
+   "category": "定律",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "越老越久",
+   "area": 20,
+   "category": "定律",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "节能大楼",
+   "area": 20,
+   "category": "冷眼旁观",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "通宵亮灯",
+   "area": 20,
+   "category": "冷眼旁观",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "美伊蕾娜",
+   "area": 31,
+   "category": "宠物",
+   "source": "今日",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "扫帚停飞",
+   "area": 31,
+   "category": "宠物",
+   "source": "今日",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "随和十七",
+   "area": 31,
+   "category": "宠物",
+   "source": "今日",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "我去巡林",
+   "area": 31,
+   "category": "宠物",
+   "source": "今日",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "破颜微笑",
+   "area": 25,
+   "category": "成语",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "心领神会",
+   "area": 25,
+   "category": "成语",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "拨草瞻风",
+   "area": 25,
+   "category": "成语",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "善于观察",
+   "area": 25,
+   "category": "成语",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "无用之用",
+   "area": 25,
+   "category": "真言",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "颐养天年",
+   "area": 25,
+   "category": "真言",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "落霞孤鹜",
+   "area": 25,
+   "category": "真言",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "秋水长天",
+   "area": 25,
+   "category": "真言",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "海阔天空",
+   "area": 25,
+   "category": "真言",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "云淡风轻",
+   "area": 25,
+   "category": "真言",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "古池蛙跃",
+   "area": 25,
+   "category": "国粹",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "叠纸飞机",
    "area": 26,
    "category": "试试",
-   "source": "库",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "道法自然",
-   "area": 25,
-   "category": "圆圈",
-   "source": "库",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "知足常乐",
-   "area": 25,
-   "category": "圆圈",
-   "source": "库",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "大音希声",
-   "area": 25,
-   "category": "圆圈",
-   "source": "库",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "大象无形",
-   "area": 25,
-   "category": "圆圈",
-   "source": "库",
-   "url": "",
-   "why": ""
-  },
-  {
-   "title": "爱松",
-   "area": 25,
-   "category": "圆圈",
-   "source": "库",
+   "source": "今日",
    "url": "",
    "why": ""
   }
  ],
- "text": "大风到夜给源去电山前收费\n四晚睡短九点上床包装难拆\n点鱼点对鹰臂松肩哈施塔特\n札幌钟楼屋顶积雪梧州龟苓\n圣诞带伞回卡贺信衣锦还贷\n压力偏高慢呼十次会员全员\n白水代酒杂菇豆腐清迈禅修\n广州沙面婚纱外拍红杉林道\n风把海鸥邮箱冬眠白衣苍狗\n挂成风筝头球园丁派对孔明\n沙拉吃光沧桑维达期颐之寿\n凯撒还在风学我喘活到百岁\n桂的毯子同事全休无尽旅图\n粉成晚霞防守前腰东栏梨花\n你说得对瑞弗塔姆浮家泛宅\n你别说了听见你困以船为家"
+ "text": "跨年九天给肯发图没钱万万\n恢复见好常见老友越急越慢\n战士开胯虾仁蒸蛋九记牛腩\n伊城海峡海鸥追船爱沙烟蒸\n明平安夜约婷吃饭斜杠加班\n明天可练淡茶解腻说稳就崩\n蝗式强背腐竹白菜苏州头汤\n斋城风宫粉城开市郡上八幡\n芦笋列队期刊放假里斯本丸\n盘里成林边路中卫风中之尘\n鱼皮煎脆美伊蕾娜破颜微笑\n抢了主角扫帚停飞心领神会\n积木倒了邮件也歇大欺诈师\n笑声站起点球保安山中问答\n走马观花随和十七拨草瞻风\n看合同书我去巡林善于观察"
 }
