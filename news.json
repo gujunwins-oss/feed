@@ -1,40 +1,576 @@
 {
- "updated": "2026-12-23T22:24:00Z",
+ "updated": "2026-12-23T23:23:00Z",
  "day_type": "Thursday, Christmas Eve, holiday with family -> home-day rules",
  "health_status": "ok",
  "items": [
   {
-   "title": "全天无雨",
+   "title": "南风全天",
    "area": 22,
-   "category": "天气",
-   "source": "AccuWeather",
+   "category": "风",
+   "source": "",
    "url": "",
-   "why": "今天降雨概率接近零，南风偏大"
+   "why": "今天全天南风，阵风约五十公里"
   },
   {
-   "title": "深睡回血",
+   "title": "圣诞找肯",
+   "area": 21,
+   "category": "联系",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "不忘初薪",
+   "area": 0,
+   "category": "cell",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "过午停咖",
    "area": 19,
-   "category": "健康",
+   "category": "睡眠",
    "source": "intervals.icu",
    "url": "",
-   "why": "昨夜约七小时，深睡占比高于他平常"
+   "why": "他说下午一小杯咖啡让他晚睡；今天守住中午前"
   },
   {
-   "title": "恢复满格",
+   "title": "抱娃弓步",
    "area": 19,
-   "category": "健康",
+   "category": "活动",
    "source": "intervals.icu",
    "url": "",
-   "why": "一周心率变异高于四周均值，静息心率低约四下"
+   "why": "四天没练，今天是带娃日，只给能抱娃做的"
   },
   {
-   "title": "春江水暖",
+   "title": "换队更慢",
+   "area": 0,
+   "category": "cell",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "凉拌柚子",
+   "area": 29,
+   "category": "菜",
+   "source": "库",
+   "url": "",
+   "why": "菜谱库"
+  },
+  {
+   "title": "毛巾拉腿",
+   "area": 19,
+   "category": "练习",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "带娃久坐地板后放松腰背"
+  },
+  {
+   "title": "广州生滚",
+   "area": 28,
+   "category": "探索",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "京都清水",
+   "area": 0,
+   "category": "cell",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "冬晨登台",
+   "area": 0,
+   "category": "cell",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "金马伦林",
+   "area": 28,
+   "category": "探索",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "蝉调琴弦",
+   "area": 30,
+   "category": "诗",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "排助教表",
+   "area": 23,
+   "category": "工作",
+   "source": "",
+   "url": "",
+   "why": "同事来信问助教安排，尚未回复"
+  },
+  {
+   "title": "街头顽童",
    "area": 27,
    "category": "推荐",
-   "source": "澎湃新闻",
-   "url": "https://m.thepaper.cn/newsDetail_forward_3540739",
-   "why": "二〇一九戛纳影评人周闭幕片，冷门佳作"
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "树先醒了",
+   "area": 30,
+   "category": "诗",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "鱼跃前锋",
+   "area": 0,
+   "category": "cell",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "铃儿摇滚",
+   "area": 27,
+   "category": "推荐",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "酸奶碗里",
+   "area": 0,
+   "category": "cell",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "铁拳蒂法",
+   "area": 31,
+   "category": "宠物",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "食甘寝安",
+   "area": 25,
+   "category": "成语",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "藏着菜园",
+   "area": 0,
+   "category": "cell",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "本店禁酒",
+   "area": 31,
+   "category": "宠物",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "吃香睡稳",
+   "area": 25,
+   "category": "成语",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "八天跨年",
+   "area": 22,
+   "category": "倒计时",
+   "source": "",
+   "url": "",
+   "why": "离元旦还有八天"
+  },
+  {
+   "title": "约婷新年",
+   "area": 21,
+   "category": "联系",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "驯鹿无薪",
+   "area": 0,
+   "category": "cell",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "早餐有菜",
+   "area": 19,
+   "category": "饮食",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "连续几天早餐配黄瓜番茄"
+  },
+  {
+   "title": "九点上床",
+   "area": 19,
+   "category": "睡眠",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "昨晚入睡偏晚，今晚目标九点"
+  },
+  {
+   "title": "没电扫码",
+   "area": 0,
+   "category": "cell",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "甜饮换水",
+   "area": 19,
+   "category": "饮食",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "健康核心库（强）"
+  },
+  {
+   "title": "心率回稳",
+   "area": 19,
+   "category": "恢复",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "静息心率七日均值约六十，低于二十八日均值约六十五"
+  },
+  {
+   "title": "永平寺禅",
+   "area": 28,
+   "category": "探索",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "哈瓦那堤",
+   "area": 0,
+   "category": "cell",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "海边闲坐",
+   "area": 0,
+   "category": "cell",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "利马鱼生",
+   "area": 28,
+   "category": "探索",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "浪把沙滩",
+   "area": 30,
+   "category": "诗",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "阿克等信",
+   "area": 23,
+   "category": "工作",
+   "source": "",
+   "url": "",
+   "why": "同一封工作来信"
+  },
+  {
+   "title": "王立宇宙",
+   "area": 27,
+   "category": "推荐",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "熨了又熨",
+   "area": 30,
+   "category": "诗",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "直塞厨师",
+   "area": 0,
+   "category": "cell",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "池上早夏",
+   "area": 27,
+   "category": "推荐",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "全场五折",
+   "area": 0,
+   "category": "cell",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "鲍贝尔彻",
+   "area": 31,
+   "category": "宠物",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "青鞋布袜",
+   "area": 25,
+   "category": "成语",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "只限袜子",
+   "area": 0,
+   "category": "cell",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "平安夜堡",
+   "area": 31,
+   "category": "宠物",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "平民装束",
+   "area": 25,
+   "category": "成语",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "游龙宛转",
+   "area": 0,
+   "category": "cell",
+   "source": "",
+   "url": "",
+   "why": "风月格"
+  },
+  {
+   "title": "燕子回翻",
+   "area": 0,
+   "category": "cell",
+   "source": "",
+   "url": "",
+   "why": "风月格"
+  },
+  {
+   "title": "购物车里",
+   "area": 0,
+   "category": "cell",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "草莓正甜",
+   "area": 19,
+   "category": "时令",
+   "source": "intervals.icu",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "心理安慰",
+   "area": 0,
+   "category": "cell",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "活到老卷",
+   "area": 0,
+   "category": "cell",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "周五必炸",
+   "area": 0,
+   "category": "cell",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "笑到抽筋",
+   "area": 0,
+   "category": "cell",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "误回全部",
+   "area": 0,
+   "category": "cell",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "所罗门钥",
+   "area": 27,
+   "category": "推荐",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "朝三暮四",
+   "area": 0,
+   "category": "cell",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "股市暴跌",
+   "area": 0,
+   "category": "cell",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "云卷云舒",
+   "area": 0,
+   "category": "cell",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "玛卡瑞纳",
+   "area": 27,
+   "category": "推荐",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "吉朗彩桩",
+   "area": 28,
+   "category": "探索",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "隆斯栈桥",
+   "area": 28,
+   "category": "探索",
+   "source": "库",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "调薪方案",
+   "area": 0,
+   "category": "cell",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "券商收佣",
+   "area": 0,
+   "category": "cell",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "潮起潮落",
+   "area": 0,
+   "category": "cell",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "套边中卫",
+   "area": 0,
+   "category": "cell",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "拼抢前锋",
+   "area": 0,
+   "category": "cell",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "花鸟风月",
+   "area": 0,
+   "category": "cell",
+   "source": "",
+   "url": "",
+   "why": ""
+  },
+  {
+   "title": "沙上写名",
+   "area": 26,
+   "category": "试试",
+   "source": "",
+   "url": "",
+   "why": ""
   }
  ],
- "text": "全天无雨尼克通话团结加班\n清淡一天深睡回血进度九九\n蹲式开髋原型食物全聚德店\n东京明治晨扫参道锡耶纳城\n风大偏凉给婷发图罗马延期\n恢复满格盯娃提踵上传必断\n酒只一杯早餐加菜东北洗浴\n里约耶稣夜灯亮起黑门市场\n桂吃三碗回阿克信春江水暖\n晨光添饭前场组织圣诞时光\n周末的鸟莱因哈特竹苞松茂\n起得最早朕令休战家门兴盛\n林睡到亮该排助教飞翔魔女\n梦比夜长点球队医月风魔传\n我记下了宇智波鼬山中宰相\n左耳出了定是幻术隐居高贤"
+ "text": "南风全天圣诞找肯不忘初薪\n过午停咖抱娃弓步换队更慢\n凉拌柚子毛巾拉腿广州生滚\n京都清水冬晨登台金马伦林\n八天跨年约婷新年驯鹿无薪\n早餐有菜九点上床没电扫码\n甜饮换水心率回稳永平寺禅\n哈瓦那堤海边闲坐利马鱼生\n蝉调琴弦排助教表街头顽童\n树先醒了鱼跃前锋铃儿摇滚\n酸奶碗里铁拳蒂法食甘寝安\n藏着菜园本店禁酒吃香睡稳\n浪把沙滩阿克等信王立宇宙\n熨了又熨直塞厨师池上早夏\n全场五折鲍贝尔彻青鞋布袜\n只限袜子平安夜堡平民装束"
 }
