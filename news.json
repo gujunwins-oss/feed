@@ -1,104 +1,40 @@
 {
- "updated": "2026-12-23T22:23:00Z",
+ "updated": "2026-12-23T22:24:00Z",
  "day_type": "Thursday, Christmas Eve, holiday with family -> home-day rules",
  "health_status": "ok",
  "items": [
   {
-   "title": "正午最晒",
+   "title": "全天无雨",
    "area": 22,
    "category": "天气",
    "source": "AccuWeather",
    "url": "",
-   "why": "今天紫外线一点前后达极强"
+   "why": "今天降雨概率接近零，南风偏大"
   },
   {
-   "title": "明日阵雨",
-   "area": 22,
-   "category": "天气",
-   "source": "AccuWeather",
-   "url": "",
-   "why": "圣诞当天降雨概率高，今夜晚些时候可能有雷暴"
-  },
-  {
-   "title": "睡够七时",
+   "title": "深睡回血",
    "area": 19,
    "category": "健康",
    "source": "intervals.icu",
    "url": "",
-   "why": "昨夜睡眠约七小时，睡眠评分八十，是一周里最好的一晚"
+   "why": "昨夜约七小时，深睡占比高于他平常"
   },
   {
-   "title": "咖啡午前",
-   "area": 19,
-   "category": "健康",
-   "source": "今日",
-   "url": "",
-   "why": "午后的咖啡会推迟入睡，咖啡放在中午前"
-  },
-  {
-   "title": "压力回落",
+   "title": "恢复满格",
    "area": 19,
    "category": "健康",
    "source": "intervals.icu",
    "url": "",
-   "why": "今天的压力指标明显低于近四周平均"
+   "why": "一周心率变异高于四周均值，静息心率低约四下"
   },
   {
-   "title": "九点熄灯",
-   "area": 19,
-   "category": "健康",
-   "source": "今日",
-   "url": "",
-   "why": "今晚目标九点前睡着"
-  },
-  {
-   "title": "日落日出",
+   "title": "春江水暖",
    "area": 27,
    "category": "推荐",
-   "source": "eiga.com",
-   "url": "https://eiga.com/movie/102321/",
-   "why": "二〇二五年日本电影，海边小镇的饭和人"
-  },
-  {
-   "title": "道子哈金",
-   "area": 27,
-   "category": "推荐",
-   "source": "库",
-   "url": "",
-   "why": "二〇〇八年冷门动画，公路加江湖情义"
-  },
-  {
-   "title": "奇奇怪界",
-   "area": 27,
-   "category": "推荐",
-   "source": "Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Kiki_Kaikai",
-   "why": "一九八六年太东街机，巫女驱妖"
-  },
-  {
-   "title": "客至客至",
-   "area": 27,
-   "category": "推荐",
-   "source": "库",
-   "url": "",
-   "why": "杜甫《客至》，平安夜有客上门"
-  },
-  {
-   "title": "伊帕内玛",
-   "area": 27,
-   "category": "歌",
-   "source": "今日",
-   "url": "",
-   "why": "早餐时的轻快波萨诺瓦"
-  },
-  {
-   "title": "朋友再见",
-   "area": 27,
-   "category": "歌",
-   "source": "今日",
-   "url": "",
-   "why": "巴尔干铜管版的老歌"
+   "source": "澎湃新闻",
+   "url": "https://m.thepaper.cn/newsDetail_forward_3540739",
+   "why": "二〇一九戛纳影评人周闭幕片，冷门佳作"
   }
  ],
- "text": "正午最晒问源圣诞长风破产\n睡够七时咖啡午前说晴就雨\n抱娃深蹲午睡半时西西里岛\n神户港塔海面泛金厦门八市\n明日阵雨卡新年聊前程似贷\n压力回落九点熄灯车位最远\n树式平衡久坐起身罗浮道观\n佛城老桥金铺关门英式全早\n南风捎信助教待排日落日出\n来自冰山长传球童奇奇怪界\n被动收入快枪雷兰临风对月\n主动焦虑咖啡上铐触景生情\n桂的勺子阿克盼复道子哈金\n敲响早晨铲断边锋客至客至\n咖啡因是倔红莉栖曲终奏雅\n植物农药假说成立结局很好"
+ "text": "全天无雨尼克通话团结加班\n清淡一天深睡回血进度九九\n蹲式开髋原型食物全聚德店\n东京明治晨扫参道锡耶纳城\n风大偏凉给婷发图罗马延期\n恢复满格盯娃提踵上传必断\n酒只一杯早餐加菜东北洗浴\n里约耶稣夜灯亮起黑门市场\n桂吃三碗回阿克信春江水暖\n晨光添饭前场组织圣诞时光\n周末的鸟莱因哈特竹苞松茂\n起得最早朕令休战家门兴盛\n林睡到亮该排助教飞翔魔女\n梦比夜长点球队医月风魔传\n我记下了宇智波鼬山中宰相\n左耳出了定是幻术隐居高贤"
 }
