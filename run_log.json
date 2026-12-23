@@ -1,5 +1,257 @@
 [
  {
+  "time": "2026-12-23T02:23:00Z",
+  "day_type": "Wednesday, holiday with family -> home-day rules",
+  "layout": "rules file 23 Dec 00:33Z (NO PAGE B for grid21/grid21b/corner8/corner1)",
+  "wake_gate": "up since about 05:50 (logs), sleep synced -> normal mix",
+  "health": {
+   "facets": {
+    "sleep_last_night_h": 6.38,
+    "deep_min": 58,
+    "rem_h": 1.67,
+    "hrv_today": 25,
+    "rhr_7d": 60.7,
+    "rhr_28d": 64.9,
+    "stress_index_today": 9.9,
+    "stress_index_28d": 7.8,
+    "nights_under_6_5h_in_row": 4,
+    "ctl": 6.0,
+    "ctl_42d_peak": 8.6,
+    "days_since_session": 3,
+    "min_ge120_7d": 16.5
+   },
+   "finding": "short nights continue but last night's deep and dream sleep recovered; resting HR below baseline; stress index up today -> calm practice; home-day: no movement nag; lunch out now -> grilled over fried",
+   "line1_subtopic": "饮食"
+  },
+  "weather": {
+   "source": "AccuWeather (Open-Meteo daily limit exceeded)",
+   "today": "cloudy 17 falling to 13, gusts 61-63 km/h, showers about 23:00 (53%)",
+   "shown": "tonight's showers; gusts already shown within 3 h",
+   "bom": "not checked separately; no AccuWeather alerts",
+   "cfa": "not checked"
+  },
+  "calendar": {
+   "personal": "no events next 4 days",
+   "work": "no events next 4 days"
+  },
+  "work": {
+   "gmail_48h": "no important unanswered mail (cc holiday threads, notices, one unsolicited enquiry)",
+   "scholar_alerts": "none new"
+  },
+  "festival": "none today",
+  "moment": "12:44 moment used for page A 怪念头 pair",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news this week December 2026",
+    "top_results": [
+     "New Turn-Based RPGs to Play - Dec 12 2026",
+     "December 2026's Biggest Turn-Based RPG Releases (Dec 2)"
+    ],
+    "used": null,
+    "rejected_because": "Rogue Trader DLC (Dec 8) older than 7 days; nothing new this week; FM slot filled"
+   },
+   {
+    "area": 5,
+    "query": "RPG Codex news December 2026 CRPG (site check RPG Codex / RPGamer)",
+    "top_results": [
+     "RPGamer Round-Up Dec 6-13 (Glasshouse trailer)",
+     "RPG Site: RPGs of 2026"
+    ],
+    "used": null,
+    "rejected_because": "no dated isometric CRPG item within 7 days"
+   },
+   {
+    "area": 2,
+    "query": "Australia RBA interest rates oil price markets news 23 December 2026",
+    "top_results": [
+     "RBA holds at 4.85% (Dec 8)",
+     "RBA December minutes: upside inflation risks"
+    ],
+    "used": null,
+    "rejected_because": "no shock this week"
+   },
+   {
+    "area": 27,
+    "query": "2025 Golden Horse Awards best feature film / 想飞的女孩 柏林 2025 / 椒麻堂会",
+    "top_results": [
+     "63rd Golden Horse winners (Nov 22 2026)",
+     "想飞的女孩 Berlin premiere",
+     "椒麻堂会 Locarno jury prize"
+    ],
+    "used": "想飞女孩",
+    "rejected_because": "Golden Horse winners already recommended within 30 days"
+   },
+   {
+    "area": 27,
+    "query": "杀手旅馆 动画 2025 Hotel Inhumans",
+    "top_results": [
+     "Hotel Inhumans (Netflix)"
+    ],
+    "used": null,
+    "rejected_because": "mainland title not confirmed"
+   }
+  ],
+  "thoughts": {
+   "fresh": "poems written fresh; 怪念头 pair from the 12:44 moment",
+   "library": "humor bank"
+  },
+  "corner": {
+   "circle": [
+    "吉星高照",
+    "福寿安康"
+   ],
+   "corner8": [
+    "否极泰来/时来运转"
+   ],
+   "corner1": [
+    "勇暖"
+   ],
+   "idioms": [
+    {
+     "idiom": "鹭约鸥盟",
+     "explanation": "与鸥为友"
+    },
+    {
+     "idiom": "天保九如",
+     "explanation": "福寿绵长"
+    }
+   ],
+   "pets": [
+    {
+     "pet": "傲娇龙卷",
+     "line": "哼风我挡"
+    },
+    {
+     "pet": "坂田银时",
+     "line": "甜点你付"
+    }
+   ]
+  },
+  "contact": [
+   "婷",
+   "尼克"
+  ],
+  "recommend": {
+   "grid12": [
+    "想飞的女孩 Girls on Wire (film 2025)",
+    "混沌武士 Samurai Champloo (anime)",
+    "古堡迷踪 ICO (game)",
+    "渭川田家 (poem, 王维)"
+   ],
+   "songs": [
+    "Mariya Takeuchi - Plastic Love (moment)",
+    "Rainbow - The Temple of the King (angle 5)"
+   ]
+  },
+  "scores": [
+   {
+    "item": "后天圣诞问婷假期前程似贷",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "选烤别炸深睡回血车位最远",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "狮身伸腰姜茶暖身京都朝粥",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "冲绳万座海如果冻成都采耳",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "今夜阵雨尼克发图长一智齿",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "心跳沉稳睡短质好钥匙最后",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "狮式松脸洗澡刮胡巴塞菜市",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "会安古桥裁缝开铺参鸡汤馆",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "云把天空领导放过想飞女孩",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "叠成棉被预签合同混沌武士",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "菜单再厚傲娇龙卷鹭约鸥盟",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "照点老样哼风我挡与鸥为友",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "夜雨赶来合作失联古堡迷踪",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "替我哄睡倒钩保安渭川田家",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "霍氏定律坂田银时天保九如",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "永远超时甜点你付福寿绵长",
+    "score": 4,
+    "replaced": false
+   }
+  ],
+  "checks": {
+   "grid12": true,
+   "grid12b": true,
+   "grid21": true,
+   "grid21b": true,
+   "grid21_unique": true,
+   "corner": true,
+   "corner8": true,
+   "corner1": true,
+   "no_traditional": true,
+   "no_fillers": true,
+   "pages_unique_12": true,
+   "no_repeat_24h": true,
+   "fixed_layout": true,
+   "health_4_per_page": true,
+   "privacy_scan": true,
+   "required_searches": true,
+   "logs_appended": true,
+   "read_all_files": true,
+   "first_health_subtopic_differs": true,
+   "corner1_no_same_position": true,
+   "wake_gate": true,
+   "no_page_b_files": true
+  }
+ },
+ {
   "time": "2026-12-23T01:23:00Z",
   "day_type": "Wednesday, holiday at family -> home-day rules",
   "layout": "rules file 23 Dec 00:33Z (NO PAGE B: grid21/grid21b 24 lines, corner8/corner1 2 lines)",
@@ -14231,334 +14483,6 @@
    "pet_new_this_round": true,
    "no_private": true,
    "recommend_search_limit_3": false
-  }
- },
- {
-  "time": "2026-12-20T05:23:00Z",
-  "day_type": "Sunday home day",
-  "wake_gate": "up (logs show him up since about 05:00)",
-  "health": {
-   "facets": {
-    "sleep_last_h": 5.99,
-    "sleep_28d_h": 7.33,
-    "sleep_7d_h": 8.0,
-    "hrv_last": 33,
-    "hrv_28d": 25.0,
-    "rhr_y": 58,
-    "rhr_28d": 65.3,
-    "steps_y": 7225,
-    "steps_7d": 5602,
-    "ctl": 6.4,
-    "ctl_peak42": 8.6,
-    "min_ge_100_110_120_130_7d": [
-     31.6,
-     23.4,
-     16.5,
-     7.8
-    ],
-    "new_activity": "none since the 10:32 beach walk"
-   },
-   "finding": "Data unchanged. First HEALTH subtopic 饮食 (last two: 恢复, 活动): fried lunch today after pizza yesterday, so light evening; DISH for dinner; walk already logged and home day, so no movement prompts; short night so sleep-onset habits; stress relief after a long home day.",
-   "line1_subtopic": "饮食"
-  },
-  "weather": {
-   "source": "Open-Meteo",
-   "now": 19.7,
-   "tonight_min": 14.9,
-   "tomorrow_max": 31.7,
-   "rain_prob": 0,
-   "gusts_kmh": 38.5,
-   "bom": "Heatwave Warning (VIC) 14:44 unchanged, shown within 3 h",
-   "fire_danger_central": "MODERATE, no total fire ban",
-   "thunderstorm_asthma": "forecast is image-only, not readable",
-   "item": "none due"
-  },
-  "calendar": "no events in the next four days; no 带娃 events",
-  "citations": "no new scholar alert emails",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news this week December 2026",
-    "top_results": [
-     "RPGamer Round-Up Dec 6-13 (2026-12-13)",
-     "New Turn-Based RPGs to Play Dec 12 2026",
-     "Revenge of the Firstborn announcement (2025-02-03)"
-    ],
-    "used": null,
-    "rejected_because": "nothing new within 7 days; Revenge of the Firstborn article is from 2025"
-   },
-   {
-    "area": 5,
-    "query": "Owlcat OR Obsidian OR inXile OR Larian OR Harebrained new RPG announcement December 2026",
-    "top_results": [
-     "Larian Divinity PAX East 2027 gameplay reveal (press release, undated)",
-     "Owlcat 10 years (2026-08)"
-    ],
-    "used": null,
-    "rejected_because": "older than 7 days or undated"
-   },
-   {
-    "area": 5,
-    "query": "site:rpgwatch.com December 2026 (site check: RPGWatch)",
-    "top_results": [
-     "RPGFan RPGs coming Dec 13-19 2026",
-     "RPGamer round-ups"
-    ],
-    "used": null,
-    "rejected_because": "no qualifying isometric CRPG item this week"
-   },
-   {
-    "area": 2,
-    "query": "RBA Fed rate decision oil price shock war escalation market crash December 20 2026",
-    "top_results": [
-     "RBA holds at 4.85% (8 Dec 2026)",
-     "AMP weekly 11 Dec 2026"
-    ],
-    "used": null,
-    "rejected_because": "no rate change, war escalation, oil shock or crash this week"
-   },
-   {
-    "area": 27,
-    "query": "2026 柏林电影节 遭遇单元 获奖 影片 中文片名",
-    "top_results": [
-     "Yellow Letters Golden Bear 2026 (already shown as 告知信)"
-    ],
-    "used": null,
-    "rejected_because": "page fetch failed; Golden Bear already shown"
-   },
-   {
-    "area": 27,
-    "query": "2026 豆瓣 高分 小众 文学 新书 译本 推荐 年度 (+ fetch jiemian 2026 new books)",
-    "top_results": [
-     "螺线管 (Cărtărescu, new Chinese translation 2026)",
-     "纪念日 (青山七惠)",
-     "另一个国度 (杨潇)"
-    ],
-    "used": "螺线管",
-    "rejected_because": null
-   },
-   {
-    "area": 27,
-    "query": "柏林电影节 2026 金熊奖 Yellow Letters 中文片名",
-    "top_results": [
-     "Golden Bear Yellow Letters"
-    ],
-    "used": null,
-    "rejected_because": "already shown; second pick 破·地狱 (2024 Hong Kong Cantonese film) chosen instead"
-   }
-  ],
-  "thoughts": {
-   "fresh_written": [
-    "大海从不收费",
-    "想要时最好吃"
-   ],
-   "library_used": [],
-   "live_source_tried": "none this run"
-  },
-  "corner": {
-   "idiom": "乞浆得酒",
-   "explanation": "所得超过所求",
-   "pet": "残虐巴尔",
-   "pet_line": "炸物统统毁灭"
-  },
-  "scores": [
-   {
-    "item": "明晚波斯长夜",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "今天炸物额满",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "卷越南鲜春卷",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "饭前清汤垫肚",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "早点冲澡助眠",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "侧睡夹枕护腰",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "嘴馋就啃黄瓜",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "开窗透气助眠",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "七分饱睡更稳",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "饭后不躺护胃",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "先菜后饭稳糖",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "双吸一呼减压",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "委屈写下就撕",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "睡前松开牙关",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "明天事明天想",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "伸懒腰叫醒背",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "斜阳爬上石阶",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "波尔图看河景",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "藤椅轻轻一响",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "超长篇螺线管",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "萝卜先被娃啃",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "大海从不收费",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "剩下半截最甜",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "所得超过所求",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "初夏晚风转凉",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "午后点支线香",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "毛豆弹出豆荚",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "粤语片破地狱",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "娃学我的样子",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "想要时最好吃",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "腮帮鼓成小球",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "炸物统统毁灭",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "一人散步解压",
-    "score": 3,
-    "replaced": true
-   },
-   {
-    "item": "闭眼十息回神",
-    "score": 3,
-    "replaced": true
-   }
-  ],
-  "checks": {
-   "len_and_cjk": true,
-   "t2s_unchanged": true,
-   "unique_items": true,
-   "no_fillers_pointers": true,
-   "no_24h_repeat": true,
-   "poems_new": true,
-   "explore_10d": true,
-   "recommend_30d": true,
-   "dish_30d": true,
-   "idiom_ok": true,
-   "pet_new_this_round": true,
-   "pet_line_new": true,
-   "fixed_layout": true,
-   "privacy_items": true,
-   "read_all_files": true,
-   "health_computed": true,
-   "searches_logged": true,
-   "simplified": true,
-   "festival_eve_line": true,
-   "recommend_tags_kinds": true,
-   "half_new_picks": true,
-   "no_try": true,
-   "item1_subtopic_diff": true,
-   "dish_on_page_A_1623": true,
-   "no_private": true
   }
  }
 ]

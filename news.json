@@ -1,112 +1,104 @@
 {
- "updated": "2026-12-23T01:23:00Z",
- "day_type": "Wednesday, holiday at family -> home-day rules",
+ "updated": "2026-12-23T02:23:00Z",
+ "day_type": "Wednesday, holiday with family, home-day rules",
  "health_status": "ok",
  "items": [
   {
-   "title": "圣诞有雨",
+   "title": "后天圣诞",
+   "area": 22,
+   "category": "TODAY",
+   "source": "日历推算",
+   "url": "",
+   "why": "距圣诞还有两天"
+  },
+  {
+   "title": "今夜阵雨",
    "area": 22,
    "category": "TODAY",
    "source": "AccuWeather",
    "url": "",
-   "why": "圣诞当天降雨概率约九成，最高二十一度"
+   "why": "今晚十一点前后阵雨概率约五成，阵风六十公里上下"
   },
   {
-   "title": "下周转热",
-   "area": 22,
-   "category": "TODAY",
-   "source": "AccuWeather",
-   "url": "",
-   "why": "下周一周二转晴，最高三十度上下"
-  },
-  {
-   "title": "风大添衣",
+   "title": "深睡回血",
    "area": 19,
-   "category": "照顾",
-   "source": "AccuWeather",
+   "category": "HEALTH",
+   "source": "intervals.icu",
    "url": "",
-   "why": "下午阵风六十公里以上，傍晚降到十四度"
+   "why": "昨夜深睡约五十八分钟，近几周最多；做梦睡眠也补回来"
   },
   {
-   "title": "风池松颈",
+   "title": "心跳沉稳",
    "area": 19,
-   "category": "练习",
+   "category": "HEALTH",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "静息心率七天均值约六十一，低于四周均值约六十五"
+  },
+  {
+   "title": "睡短质好",
+   "area": 19,
+   "category": "HEALTH",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "连续几晚只睡六小时多，但昨夜睡眠结构好"
+  },
+  {
+   "title": "选烤别炸",
+   "area": 19,
+   "category": "HEALTH",
    "source": "今日",
    "url": "",
-   "why": "按揉风池穴一两分钟，传统放松颈部的做法"
+   "why": "午饭在外吃，点烤的比炸的清爽"
   },
   {
-   "title": "三里养胃",
-   "area": 19,
-   "category": "练习",
-   "source": "今日",
-   "url": "",
-   "why": "按揉足三里，传统的饭前饭后小习惯"
-  },
-  {
-   "title": "狮城滨海",
-   "area": 22,
-   "category": "世界此刻",
-   "source": "world-scenes",
-   "url": "",
-   "why": "新加坡上午九点多，滨海湾边常有人跑步"
-  },
-  {
-   "title": "温市狮门",
-   "area": 22,
-   "category": "世界此刻",
-   "source": "world-scenes",
-   "url": "",
-   "why": "温哥华傍晚五点多已天黑，狮门大桥亮灯"
-  },
-  {
-   "title": "哈姆奈特",
+   "title": "想飞女孩",
    "area": 27,
-   "category": "电影",
-   "source": "多伦多电影节观众奖",
-   "url": "",
-   "why": "二零二五年文学改编电影，丧子与父亲"
+   "category": "RECOMMEND",
+   "source": "柏林电影节",
+   "url": "https://m.thepaper.cn/newsDetail_forward_30182274",
+   "why": "二〇二五年柏林主竞赛片《想飞的女孩》"
   },
   {
-   "title": "琉璃宝石",
+   "title": "混沌武士",
    "area": 27,
-   "category": "动画",
-   "source": "萌娘百科",
-   "url": "https://zh.moegirl.org.cn/%E7%90%89%E7%92%83%E7%9A%84%E5%AE%9D%E7%9F%B3",
-   "why": "二零二五年矿物采集日常动画，安静治愈"
-  },
-  {
-   "title": "地球冒险",
-   "area": 27,
-   "category": "游戏",
+   "category": "ANIME",
    "source": "库",
    "url": "",
-   "why": "超任经典，适合看人慢慢通关"
+   "why": "星际牛仔导演的另一部动画"
   },
   {
-   "title": "山中留客",
+   "title": "古堡迷踪",
    "area": 27,
-   "category": "诗",
+   "category": "GAME",
    "source": "库",
    "url": "",
-   "why": "张旭七绝，云深沾衣，合阴天"
+   "why": "安静好看的老游戏"
   },
   {
-   "title": "虚度时光",
+   "title": "渭川田家",
    "area": 27,
-   "category": "歌",
+   "category": "POEM",
+   "source": "库",
+   "url": "",
+   "why": "王维的田园诗"
+  },
+  {
+   "title": "塑料爱情",
+   "area": 27,
+   "category": "SONG",
    "source": "今日",
    "url": "",
-   "why": "午间安静的诗歌民谣"
+   "why": "冷风天的家庭午饭，配轻快的城市流行"
   },
   {
-   "title": "圣诞快乐",
+   "title": "王之神殿",
    "area": 27,
-   "category": "歌",
-   "source": "livefans.jp",
-   "url": "https://www.livefans.jp/songs/51518",
-   "why": "指弹吉他版，他库里有原曲"
+   "category": "SONG",
+   "source": "发现角度五",
+   "url": "",
+   "why": "深紫乐队成员另组的乐队"
   }
  ],
- "text": "圣诞有雨约卡喝茶难得清醒\n风大添衣麦茶当水买新旧好\n风池松颈凉水提神洛阳牛汤\n狮城滨海湾边慢跑托斯卡纳\n下周转热肯周六聊友谊第二\n三里养胃暗灯助眠换道就堵\n热水松肩梳头醒脑摩洛哈曼\n温市狮门桥灯亮起清迈养老\n海风翻书审稿放假哈姆奈特\n翻到夏天冲刺园丁琉璃宝石\n圣诞大餐哈利霍勒积露为波\n剩到元旦嫌犯午睡积少成多\n奶洒转盘系里静音地球冒险\n画出满月盘带保安山中留客\n团队建设淡然鹰眼渊亭山立\n强制快乐黑刀守门沉稳如山"
+ "text": "后天圣诞问婷假期前程似贷\n选烤别炸深睡回血车位最远\n狮身伸腰姜茶暖身京都朝粥\n冲绳万座海如果冻成都采耳\n今夜阵雨尼克发图长一智齿\n心跳沉稳睡短质好钥匙最后\n狮式松脸洗澡刮胡巴塞菜市\n会安古桥裁缝开铺参鸡汤馆\n云把天空领导放过想飞女孩\n叠成棉被预签合同混沌武士\n菜单再厚傲娇龙卷鹭约鸥盟\n照点老样哼风我挡与鸥为友\n夜雨赶来合作失联古堡迷踪\n替我哄睡倒钩保安渭川田家\n霍氏定律坂田银时天保九如\n永远超时甜点你付福寿绵长"
 }
