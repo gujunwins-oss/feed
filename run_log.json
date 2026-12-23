@@ -1,5 +1,218 @@
 [
  {
+  "time": "2026-12-23T19:23:00Z",
+  "day_type": "Thursday, Christmas Eve, holiday with family -> home-day rules",
+  "layout": "rules file 23 Dec 10:00Z",
+  "wake_gate": "not up (no log entry dated today, no sleep or steps synced for today) -> HEALTH cells are a four-cell poem on both pages and grid21 cells 9-12",
+  "health": {
+   "facets": {
+    "sleep_last3_h": [
+     6.4,
+     6.0,
+     6.4
+    ],
+    "sleep_7d_h": 7.07,
+    "sleep_28d_h": 7.16,
+    "hrv_last": 25,
+    "hrv_7d": 28.7,
+    "hrv_28d": 24.4,
+    "rhr_7d": 60.3,
+    "rhr_28d": 64.6,
+    "steps_7d": 5612,
+    "steps_28d": 6992,
+    "stress_index_last": 9.9,
+    "ctl": 5.82,
+    "ctl_42d_peak": 8.6,
+    "days_since_session": 4
+   },
+   "finding": "computed; not shown before he is up (short nights, recovery still above baseline, no session since 20 Dec)",
+   "line1_subtopic": null
+  },
+  "weather": {
+   "source": "AccuWeather (Open-Meteo daily limit exceeded)",
+   "today": "cloudy 13 now, max about 19, gusts to 56 km/h, UV extreme around midday, no rain",
+   "bom": "marine wind warning; heatwave warning not for his district",
+   "cfa": "Central moderate, no Total Fire Ban",
+   "note": "no danger item before he is up"
+  },
+  "calendar": {
+   "personal": "Google Calendar connector: no events 24-26 Dec (iCal address refused automated request)",
+   "work": "no events"
+  },
+  "work": {
+   "gmail_48h": "tutor allocation question from a colleague still unanswered -> 助教待定 (A) / 阿克来信 (B); rest newsletters and notices",
+   "scholar_alerts": "none new"
+  },
+  "festival": "no row for 24 Dec; TODAY uses New Year countdown (A) and post-solstice daylight fact (B)",
+  "moment": "no unused moment within 3 hours",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news December 2026",
+    "top_results": [
+     "Swordhaven full launch target December",
+     "Owlcat isometric sale 2026",
+     "Top 10 upcoming isometric RPGs 2027"
+    ],
+    "used": null,
+    "rejected_because": "nothing new within 7 days; FM slot filled by role names"
+   },
+   {
+    "area": 5,
+    "query": "Pillars of Eternity / Pathfinder / Rogue Trader / Baldur's Gate update this week (site check PC Gamer)",
+    "top_results": [
+     "PC Gamer: December updates and expansions 2026",
+     "Rogue Trader final DLC release date",
+     "Owlcat updates for 2027"
+    ],
+    "used": null,
+    "rejected_because": "older than 7 days or business news"
+   },
+   {
+    "area": 2,
+    "query": "RBA oil price Iran markets news 24 December 2026",
+    "top_results": [
+     "CommBank commodity view Dec 2026: oil stabilises"
+    ],
+    "used": null,
+    "rejected_because": "no shock this week"
+   },
+   {
+    "area": 27,
+    "query": "2025 金马奖 最佳剧情片 得主",
+    "top_results": [
+     "hk01: 金马奖2026《善男信女》夺剧情片",
+     "hk01: 金马奖2025《大濛》夺最佳电影"
+    ],
+    "used": "善男信女",
+    "rejected_because": null
+   },
+   {
+    "area": 27,
+    "query": "2026 戛纳 金棕榈 中文片名",
+    "top_results": [
+     "蒙吉《峡湾》二封金棕榈 (2026-05-24)"
+    ],
+    "used": null,
+    "rejected_because": "峡湾 shown 21 Dec (30-day window)"
+   },
+   {
+    "area": 27,
+    "query": "所罗门之钥 / 沙罗曼蛇 FC Konami 1986",
+    "top_results": [
+     "Wikipedia Solomon's Key",
+     "zhwiki 所罗门之匙"
+    ],
+    "used": "沙罗曼蛇",
+    "rejected_because": null
+   },
+   {
+    "area": 27,
+    "query": "Corelli Christmas Concerto Op 6 No 8 I Musici",
+    "top_results": [
+     "Wikipedia Christmas Concerto",
+     "Apple Music Concerto Grosso No. 8"
+    ],
+    "used": "圣诞协奏",
+    "rejected_because": null
+   }
+  ],
+  "thoughts": {
+   "fresh": "two pre-wake four-cell poems, two couplets",
+   "library": "humor bank, explore bank, chengyu, corner pools",
+   "live": "not used"
+  },
+  "corner": {
+   "circle": [
+    "天地自然",
+    "平安喜乐"
+   ],
+   "corner8": [
+    "金光速现/覆护真人"
+   ],
+   "corner1": [
+    "露和"
+   ],
+   "idioms": [
+    {
+     "idiom": "浮瓜沉李",
+     "explanation": "暑天消夏"
+    },
+    {
+     "idiom": "拨云睹日",
+     "explanation": "豁然开朗"
+    }
+   ],
+   "pets": [
+    {
+     "pet": "约翰威克",
+     "line": "狗我罩着"
+    },
+    {
+     "pet": "丧波杰克",
+     "line": "酒都归我"
+    }
+   ]
+  },
+  "contact": [
+   "源",
+   "丽贝卡"
+  ],
+  "recommend": {
+   "grid12": [
+    "善男信女 (film 2026)",
+    "电脑线圈 (anime 2007)",
+    "沙罗曼蛇 (game 1986)",
+    "酬张少府 (poem, 王维)"
+   ],
+   "grid21b": [
+    "圣诞协奏 (moment)",
+    "黑水河畔 (new artist, angle 16)"
+   ]
+  },
+  "scores": [
+   {
+    "item": "all 96 cells",
+    "score": "4-5",
+    "replaced": [
+     "一信待回 (shown within 24h)",
+     "幸福之路, 峡湾 (recommended within 30 days)",
+     "落语心中 (anime within 60 days)",
+     "辋川闲居 (poem within 90 days)",
+     "天堂阶梯 (already in songs.txt)",
+     "奶瓶, 叠, 南风 images (within 7 days)",
+     "婴式松背, 鸽式开臀 and other practices (within 3 days)",
+     "影子前锋 and other roles (within 21 days)",
+     "乾 (t2s converts it)",
+     "赛场输球 (unsure true)"
+    ]
+   }
+  ],
+  "checks": {
+   "grid12_8x12": true,
+   "grid21_24x4": true,
+   "corner_6_BBAAAB": true,
+   "corner8_corner1": true,
+   "simplified": true,
+   "no_fillers_pointing": true,
+   "no_dup_within_pages": true,
+   "no_dup_24h": true,
+   "privacy": true,
+   "layout": true,
+   "slot_check": true,
+   "searches_logged": true,
+   "read_all_files": true,
+   "wake_gate_quiet": true,
+   "pets_new_round_diff_source": true,
+   "idioms_new_30d": true,
+   "explore_new_20d": true,
+   "recommend_logged": true,
+   "songs_new_artists": true,
+   "festival_checked": true,
+   "pre_wake_cells_whole": true
+  }
+ },
+ {
   "time": "2026-12-23T18:23:00Z",
   "day_type": "Thursday, Christmas Eve, holiday with family -> home-day rules",
   "layout": "rules file 23 Dec 10:00Z",
@@ -12729,372 +12942,6 @@
    "searches_done": true,
    "festival_in_place": true,
    "checklist_answered": true
-  }
- },
- {
-  "time": "2026-12-20T23:23:00Z",
-  "day_type": "Monday, holiday at family (toddler home, no daycare) -> home-day rules",
-  "wake_gate": "up (life-log 07:03, sleep synced); morning items already shown at 08:23",
-  "health": {
-   "facets": {
-    "sleep_last_night_h": 6.43,
-    "rem_last_min": 31,
-    "deep_last_min": 26,
-    "sleep_28d_h": 7.27,
-    "hrv_last": 31,
-    "hrv_28d": 23.9,
-    "hrv_sd": 3.7,
-    "rhr_7d": 61.9,
-    "rhr_28d": 65.2,
-    "steps_7d": 5702,
-    "steps_28d": 7417,
-    "ctl": 6.25,
-    "ctl_peak42": 8.6,
-    "min_ge_100_110_120_130_7d": [
-     31.6,
-     23.4,
-     16.5,
-     7.8
-    ],
-    "strain": "below 0"
-   },
-   "finding": "recovery still strong after two short nights (already shown); home day, so a child-minding move (wall sit) not a nag; 35-degree afternoon -> cool lunch, mung-bean soup, hill repeats only when cool; sneezing logged -> wash pollen off face; shave due",
-   "line1_subtopic": "活动"
-  },
-  "weather": {
-   "open_meteo": "daily limit exceeded; AccuWeather hourly used",
-   "today": "max ~35 at 14:00-15:00, UV 11 at 13:00, no rain, gusts <30",
-   "bom": "Heatwave Warning (VIC) 20/14:44 still current; marine wind only",
-   "cfa_central": "MODERATE today, HIGH tomorrow, no TFB",
-   "item": "none this run (heat shown 08:23, UV 09:23; 3-hour rule)"
-  },
-  "calendar": {
-   "personal": "nothing today; kids outing tomorrow 09:00 (shown on the day)",
-   "work": "no events"
-  },
-  "work": {
-   "gmail_48h": "one cc thread between colleagues (not a question to him), statements and notifications; nothing important",
-   "citations": "no new scholar alerts"
-  },
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG announced December 2026 new trailer",
-    "top_results": [
-     "Calame launches Feb 2027 (Gematsu, Nov 17 2026)",
-     "Revenge of the Firstborn (TBL)",
-     "Tainted Grail: A King Foretold spring 2027"
-    ],
-    "used": null,
-    "rejected_because": "Calame and Firstborn already shown; Tainted Grail first-person action"
-   },
-   {
-    "area": 5,
-    "query": "upcoming party-based RPG 2027 release date Steam demo isometric turn-based",
-    "top_results": [
-     "Forge of the Fae new Steam demo, March 2027 (RPGamer, Dec 6 2026)",
-     "The Backworld Q2 2027 (Gematsu, Nov 2 2026)",
-     "Dungeons of DUSK EA Feb 2027"
-    ],
-    "used": "Forge of the Fae",
-    "rejected_because": "Backworld horror; DUSK first-person"
-   },
-   {
-    "area": 5,
-    "query": "PC Gamer RPG news December 2026 CRPG (site check: PC Gamer)",
-    "top_results": [
-     "PC Gamer December 2026 updates and expansions",
-     "TBL Dec 12 list"
-    ],
-    "used": null,
-    "rejected_because": "nothing new"
-   },
-   {
-    "area": 5,
-    "query": "Baldur's Gate 3 OR Pillars of Eternity OR Pathfinder mod released December 2026",
-    "top_results": [
-     "PC Gamer: fanmade BG3 Act Two Expansion out (19 Sep 2026)"
-    ],
-    "used": "BG3 Act Two Expansion mod (new region)",
-    "rejected_because": null
-   },
-   {
-    "area": 2,
-    "query": "RBA oil price ASX market news December 21 2026",
-    "top_results": [
-     "CommBank: Aussie shares flat, oil retreats on peace hopes",
-     "RBA hold (Dec 2026)"
-    ],
-    "used": null,
-    "rejected_because": "no shock this week"
-   },
-   {
-    "area": 27,
-    "query": "2025 洛迦诺 金豹奖 获奖影片 中文片名",
-    "top_results": [
-     "Two Seasons, Two Strangers (旅与日) Golden Leopard"
-    ],
-    "used": null,
-    "rejected_because": "旅与日 shown 2026-12-19"
-   },
-   {
-    "area": 27,
-    "query": "珀西瓦尔·埃弗雷特 詹姆斯 普利策 中文版 出版",
-    "top_results": [
-     "chinawriter pages"
-    ],
-    "used": null,
-    "rejected_because": "Chinese edition not confirmed"
-   },
-   {
-    "area": 27,
-    "query": "2026 戛纳 一种关注 大奖 获奖影片 中文片名",
-    "top_results": [
-     "thepaper.cn 2026-05-26: 金棕榈《峡湾》蒙吉; 《突如其来》滨口龙介"
-    ],
-    "used": "峡湾",
-    "rejected_because": "突如其来 shown within 30 days"
-   },
-   {
-    "area": 32,
-    "query": "Iceland swimming pool culture UNESCO; Danes candles per capita",
-    "top_results": [
-     "UNESCO ICH: Swimming pool culture in Iceland (2025)",
-     "Statista: Candles in the tailwind"
-    ],
-    "used": "冰岛泡池聊天, 丹麦人爱点烛",
-    "rejected_because": null
-   },
-   {
-    "area": 35,
-    "query": "Football Manager 26 best young goalkeeper wonderkid cheap",
-    "top_results": [
-     "SI cheapest wonderkids FM26",
-     "FourFourTwo reliable goalkeepers"
-    ],
-    "used": null,
-    "rejected_because": "formation items used instead (圣诞树 4-3-2-1, 4-3-3 false nine)"
-   }
-  ],
-  "thoughts": {
-   "note": "shower thought no longer shown (FM slot)"
-  },
-  "corner": {
-   "idiom": "醉吐相茵",
-   "explanation": "待人宽厚大度",
-   "pet": "寂欧阳锋",
-   "pet_line": "天热杀手加价"
-  },
-  "scores": [
-   {
-    "item": "伊朗雅尔达夜",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "冰岛泡池聊天",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "盯娃靠墙静蹲",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "日式冷荞麦面",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "洗脸冲掉花粉",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "八分饱活得久",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "气象员报四十",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "说完就请了假",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "北边最长一夜",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "丹麦人爱点烛",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "冲凉顺手刮胡",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "绿豆汤解暑热",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "全家同桌吃饭",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "早晚凉时刷坡",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "监视器里传来",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "两个人的呼吸",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "海鸥站上灯柱",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "上黄山看云海",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "替路灯守白天",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "金棕榈片峡湾",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "院长去冲浪了",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "摆个圣诞树阵",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "三月妖精新作",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "待人宽厚大度",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "葡萄泡在冰水",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "给娃写一封信",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "一颗颗醒过来",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "黑执事绿魔女",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "财务处去度假",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "四三三伪九号",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "博德模组新区",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "天热杀手加价",
-    "score": 5,
-    "replaced": false
-   },
-   {
-    "item": "抱桂深蹲三组",
-    "score": 2,
-    "replaced": true
-   },
-   {
-    "item": "审稿人在海边",
-    "score": 2,
-    "replaced": true
-   },
-   {
-    "item": "桉树收起影子",
-    "score": 2,
-    "replaced": true
-   },
-   {
-    "item": "撑成一把小伞",
-    "score": 2,
-    "replaced": true
-   },
-   {
-    "item": "戛纳突如其来",
-    "score": 2,
-    "replaced": true
-   }
-  ],
-  "checks": {
-   "lines_12_cjk": true,
-   "t2s_unchanged": true,
-   "no_ba_fillers": true,
-   "no_pointing": true,
-   "no_dup_within_run": true,
-   "no_24h_repeat": true,
-   "poems_new_30d": true,
-   "explore_not_in_10d": true,
-   "recommend_not_30d": true,
-   "fm_new_60d": true,
-   "pet_line_new": true,
-   "corner_BBAAAB": true,
-   "idiom_in_library": true,
-   "idiom_new_30d": true,
-   "privacy_scan": true,
-   "fixed_layout": "true: TODAY=festival lines (A/B), NEWS=world life, four HEALTH per page in rows 2-3, STORY row 4, couplet, WORK, GAME, EXPLORE, RECOMMEND, FM, idiom/pet",
-   "first_health_subtopic_differs": "活动 vs 恢复/睡眠",
-   "dish_at_1023": true,
-   "health_tips_max2_per_page": true,
-   "required_searches_logged": true,
-   "festival_lines_exact": true,
-   "final_checklist": "answered yes; eve line for 冬至 dropped (today has its own row); festival table runs to 2027-12-31; home-day rules applied"
   }
  }
 ]

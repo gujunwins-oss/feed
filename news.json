@@ -1,112 +1,96 @@
 {
- "updated": "2026-12-23T18:23:00Z",
+ "updated": "2026-12-23T19:23:00Z",
  "day_type": "Thursday, Christmas Eve, holiday with family -> home-day rules",
  "health_status": "ok",
  "items": [
   {
-   "title": "明日圣诞",
+   "title": "元旦八天",
    "area": 22,
    "category": "倒数",
    "source": "日历",
    "url": "",
-   "why": "明天圣诞，今天是平安夜"
+   "why": "今天平安夜，离元旦还有八天"
   },
   {
-   "title": "平安三点全国看鸭",
+   "title": "白昼渐短",
+   "area": 22,
+   "category": "天色",
+   "source": "节气",
+   "url": "",
+   "why": "夏至刚过，白天开始一点点变短"
+  },
+  {
+   "title": "善男信女",
+   "area": 27,
+   "category": "电影",
+   "source": "2026金马奖最佳剧情片",
+   "url": "https://global.hk01.com/%E7%94%B5%E5%BD%B1/60413721/",
+   "why": "今年金马最佳剧情片，新片"
+  },
+  {
+   "title": "电脑线圈",
+   "area": 27,
+   "category": "动画",
+   "source": "2007 动画",
+   "url": "",
+   "why": "口碑极高却少人知道的科幻动画"
+  },
+  {
+   "title": "沙罗曼蛇",
+   "area": 27,
+   "category": "游戏",
+   "source": "Konami 1986",
+   "url": "https://en.wikipedia.org/wiki/Salamander_(video_game)",
+   "why": "红白机和街机时代的横版射击"
+  },
+  {
+   "title": "酬张少府",
+   "area": 27,
+   "category": "诗题",
+   "source": "王维",
+   "url": "",
+   "why": "晚年唯好静的那首，不在课本里"
+  },
+  {
+   "title": "圣诞协奏",
+   "area": 27,
+   "category": "歌曲",
+   "source": "I Musici",
+   "url": "https://en.wikipedia.org/wiki/Christmas_Concerto",
+   "why": "为圣诞夜写的巴洛克弦乐，清晨轻放"
+  },
+  {
+   "title": "黑水河畔",
+   "area": 27,
+   "category": "歌曲",
+   "source": "Bert Jansch",
+   "url": "",
+   "why": "吉他手偶像的偶像，安静的民谣吉他"
+  },
+  {
+   "title": "午夜跳椅跳进新年",
    "area": 28,
    "category": "异国风俗",
    "source": "explore-bank",
    "url": "",
-   "why": "瑞典人平安夜下午三点全家一起看唐老鸭圣诞特辑，几十年不变"
+   "why": "丹麦人跨年午夜从椅子上跳下来，跳进新年"
   },
   {
-   "title": "芝城云门游客自拍",
-   "area": 33,
+   "title": "纽约洛克冰场转圈",
+   "area": 28,
    "category": "世界此刻",
    "source": "world-scenes",
    "url": "",
-   "why": "芝加哥正午，千禧公园的云门雕塑前游客排队自拍"
+   "why": "纽约下午两点多，洛克菲勒中心圣诞树下的冰场"
   },
   {
-   "title": "檀岛威基清晨冲浪",
-   "area": 33,
+   "title": "伦敦大本钟面亮灯",
+   "area": 28,
    "category": "世界此刻",
    "source": "world-scenes",
    "url": "",
-   "why": "夏威夷早上八点多，威基基海滩已有人冲早浪"
-  },
-  {
-   "title": "父影之下",
-   "area": 27,
-   "category": "电影",
-   "source": "Cannes 2025 Caméra d'Or",
-   "url": "https://finance.sina.cn/2025-05-25/detail-inexucqa6599004.d.html?vt=4",
-   "why": "2025年戛纳金摄影机奖，一位父亲带两个儿子在拉各斯度过的一天"
-  },
-  {
-   "title": "夏雪密会",
-   "area": 27,
-   "category": "动画",
-   "source": "moegirl",
-   "url": "https://zh.moegirl.org.cn/%E5%A4%8F%E9%9B%AA%E5%AF%86%E4%BC%9A",
-   "why": "2012年成人向治愈动画，花店、亡夫的幽灵与重新开始"
-  },
-  {
-   "title": "失落维京",
-   "area": 27,
-   "category": "游戏",
-   "source": "bgm.tv",
-   "url": "https://bgm.tv/subject/213966",
-   "why": "暴雪1992年的三人合作解谜平台老游戏，适合看通关录像"
-  },
-  {
-   "title": "初夏即事",
-   "area": 27,
-   "category": "诗题",
-   "source": "王安石",
-   "url": "",
-   "why": "晴日暖风生麦气，正合澳洲十二月的初夏"
-  },
-  {
-   "title": "黑鸟之舞",
-   "area": 27,
-   "category": "歌",
-   "source": "Los Mirlos",
-   "url": "https://wikipedia.com/wiki/Los_Mirlos",
-   "why": "秘鲁亚马孙迷幻昆比亚，吉他领奏的冷门摇滚"
-  },
-  {
-   "title": "圣诞之歌",
-   "area": 27,
-   "category": "歌",
-   "source": "Nat King Cole",
-   "url": "",
-   "why": "平安夜清晨的暖嗓老歌"
-  },
-  {
-   "title": "巧布尔玛胶囊变树",
-   "area": 31,
-   "category": "宠物",
-   "source": "今日",
-   "url": "",
-   "why": "布尔玛的胶囊公司，什么都能装进胶囊，圣诞树也行"
-  },
-  {
-   "title": "馋嘴九月吃完再称",
-   "area": 31,
-   "category": "宠物",
-   "source": "今日",
-   "url": "",
-   "why": "九月爱吃又愁体重，节日先吃再说"
-  },
-  {
-   "title": "助教来信",
-   "area": 21,
-   "category": "工作",
-   "source": "Gmail",
-   "url": "",
-   "why": "一封关于下学期助教安排的邮件还没回"
+   "why": "伦敦晚上七点多，大本钟钟面亮着灯"
   }
  ],
- "text": "明日圣诞问肯滑雪明天更贵\n天色泛灰海声进屋急用更新\n长袜张口礼物屏息同里古镇\n芝城云门游客自拍日式朝食\n圣诞前夜发婷海照衣锦还贷\n鸟啄晨光露珠打盹包装难拆\n林翻个身被角滑落康沃馅饼\n檀岛威基清晨冲浪泰式药包\n海把灰云助教来信父影之下\n擦出银边倒钩厨师夏雪密会\n鸭子叫声巧布尔玛举步生风\n也有回音胶囊变树办事利索\n面团醒着节前回信失落维京\n厨房先暖远射队医初夏即事\n销量第一馋嘴九月目击道存\n自家统计吃完再称一见悟道"
+ "text": "元旦八天问源新年努力有限\n桉树摇铃喜鹊报晓泡面来电\n小狗竖耳听云走路西贡早粉\n纽约洛克冰场转圈宜兴竹海\n白昼渐短卡节后聊素颜偶遇\n灯串歇了松针还香步步加班\n云缝透光鸟在试音沙溪古镇\n伦敦大本钟面亮灯阿尔加维\n海鸥踩浪助教待定善男信女\n像踩琴键盘带队医电脑线圈\n用户协议约翰威克浮瓜沉李\n无人读完狗我罩着暑天消夏\n饼干留门阿克来信沙罗曼蛇\n等远方客全能翼卫酬张少府\n拿着手机丧波杰克拨云睹日\n找着手机酒都归我豁然开朗"
 }
