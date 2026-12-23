@@ -1,48 +1,112 @@
 {
- "updated": "2026-12-23T10:23:00Z",
- "day_type": "Wednesday, holiday with family -> home-day rules",
+ "updated": "2026-12-23T18:23:00Z",
+ "day_type": "Thursday, Christmas Eve, holiday with family -> home-day rules",
  "health_status": "ok",
  "items": [
   {
-   "title": "十三精灵偷肠摔门",
+   "title": "明日圣诞",
+   "area": 22,
+   "category": "倒数",
+   "source": "日历",
+   "url": "",
+   "why": "明天圣诞，今天是平安夜"
+  },
+  {
+   "title": "平安三点全国看鸭",
    "area": 28,
    "category": "异国风俗",
    "source": "explore-bank",
    "url": "",
-   "why": "冰岛圣诞前的十三个淘气精灵，偷香肠、摔门的都在其中"
+   "why": "瑞典人平安夜下午三点全家一起看唐老鸭圣诞特辑，几十年不变"
   },
   {
-   "title": "惠子凝视",
+   "title": "芝城云门游客自拍",
+   "area": 33,
+   "category": "世界此刻",
+   "source": "world-scenes",
+   "url": "",
+   "why": "芝加哥正午，千禧公园的云门雕塑前游客排队自拍"
+  },
+  {
+   "title": "檀岛威基清晨冲浪",
+   "area": 33,
+   "category": "世界此刻",
+   "source": "world-scenes",
+   "url": "",
+   "why": "夏威夷早上八点多，威基基海滩已有人冲早浪"
+  },
+  {
+   "title": "父影之下",
    "area": 27,
    "category": "电影",
-   "source": "Berlin 2022 Encounters",
-   "url": "",
-   "why": "三宅唱的安静拳击片，和他爱的完美的日子同一种日常诗意"
+   "source": "Cannes 2025 Caméra d'Or",
+   "url": "https://finance.sina.cn/2025-05-25/detail-inexucqa6599004.d.html?vt=4",
+   "why": "2025年戛纳金摄影机奖，一位父亲带两个儿子在拉各斯度过的一天"
   },
   {
-   "title": "王牌酒保",
+   "title": "夏雪密会",
    "area": 27,
    "category": "动画",
-   "source": "anibase.net",
-   "url": "https://anibase.net/zh-hans/anime/0129m/%E7%8E%8B%E7%89%8C%E9%85%92%E4%BF%9D",
-   "why": "成年人的深夜小酒馆治愈动画，深夜食堂的气质"
+   "source": "moegirl",
+   "url": "https://zh.moegirl.org.cn/%E5%A4%8F%E9%9B%AA%E5%AF%86%E4%BC%9A",
+   "why": "2012年成人向治愈动画，花店、亡夫的幽灵与重新开始"
   },
   {
-   "title": "赤影战士",
+   "title": "失落维京",
    "area": 27,
-   "category": "老游戏",
-   "source": "库",
-   "url": "",
-   "why": "红白机一九九零年的忍者动作冷门佳作"
+   "category": "游戏",
+   "source": "bgm.tv",
+   "url": "https://bgm.tv/subject/213966",
+   "why": "暴雪1992年的三人合作解谜平台老游戏，适合看通关录像"
   },
   {
-   "title": "日光本质",
+   "title": "初夏即事",
+   "area": 27,
+   "category": "诗题",
+   "source": "王安石",
+   "url": "",
+   "why": "晴日暖风生麦气，正合澳洲十二月的初夏"
+  },
+  {
+   "title": "黑鸟之舞",
    "area": 27,
    "category": "歌",
-   "source": "库",
+   "source": "Los Mirlos",
+   "url": "https://wikipedia.com/wiki/Los_Mirlos",
+   "why": "秘鲁亚马孙迷幻昆比亚，吉他领奏的冷门摇滚"
+  },
+  {
+   "title": "圣诞之歌",
+   "area": 27,
+   "category": "歌",
+   "source": "Nat King Cole",
    "url": "",
-   "why": "睡前慢弦乐，无歌词"
+   "why": "平安夜清晨的暖嗓老歌"
+  },
+  {
+   "title": "巧布尔玛胶囊变树",
+   "area": 31,
+   "category": "宠物",
+   "source": "今日",
+   "url": "",
+   "why": "布尔玛的胶囊公司，什么都能装进胶囊，圣诞树也行"
+  },
+  {
+   "title": "馋嘴九月吃完再称",
+   "area": 31,
+   "category": "宠物",
+   "source": "今日",
+   "url": "",
+   "why": "九月爱吃又愁体重，节日先吃再说"
+  },
+  {
+   "title": "助教来信",
+   "area": 21,
+   "category": "工作",
+   "source": "Gmail",
+   "url": "",
+   "why": "一封关于下学期助教安排的邮件还没回"
   }
  ],
- "text": "明涂防晒尼克约咖寒窗加班\n身体绷紧放机早睡删了就要\n躲开培根安眠助睡埃及沙浴\n函馆红砖巨树点灯成都豆花\n明天转晴源节日聊知识付费\n带娃满分底子还稳好款断码\n日走八千酱油减半大澳渔村\n布鲁钟楼运河天鹅高野杉道\n雨在路上助教一问惠子凝视\n先派来风边路组织王牌酒保\n窗台花篮暴烈大友回文织锦\n盛满夜空手机缴械相思妙诗\n灯一盏盏一信待回赤影战士\n关进梦里头球球童日光本质\n黔驴技穷全能塞巴舍策追羊\n第三版稿被褥已暖有错就补"
+ "text": "明日圣诞问肯滑雪明天更贵\n天色泛灰海声进屋急用更新\n长袜张口礼物屏息同里古镇\n芝城云门游客自拍日式朝食\n圣诞前夜发婷海照衣锦还贷\n鸟啄晨光露珠打盹包装难拆\n林翻个身被角滑落康沃馅饼\n檀岛威基清晨冲浪泰式药包\n海把灰云助教来信父影之下\n擦出银边倒钩厨师夏雪密会\n鸭子叫声巧布尔玛举步生风\n也有回音胶囊变树办事利索\n面团醒着节前回信失落维京\n厨房先暖远射队医初夏即事\n销量第一馋嘴九月目击道存\n自家统计吃完再称一见悟道"
 }

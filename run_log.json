@@ -1,5 +1,223 @@
 [
  {
+  "time": "2026-12-23T18:23:00Z",
+  "day_type": "Thursday, Christmas Eve, holiday with family -> home-day rules",
+  "layout": "rules file 23 Dec 10:00Z",
+  "wake_gate": "not up (no log entry dated today, no sleep synced for today, no steps) -> HEALTH cells are a four-line poem on both pages and grid21 cells 9-12",
+  "health": {
+   "facets": {
+    "sleep_last3_h": [
+     6.4,
+     6.0,
+     6.4
+    ],
+    "sleep_7d_h": 7.07,
+    "sleep_28d_h": 7.16,
+    "hrv_last": 25,
+    "hrv_7d": 28.7,
+    "hrv_28d": 24.4,
+    "rhr_7d": 60.3,
+    "rhr_28d": 64.6,
+    "steps_7d": 5612,
+    "steps_28d": 6993,
+    "stress_index_last": 9.88,
+    "stress_index_28d": 7.8,
+    "ctl": 5.82,
+    "ctl_42d_peak": 8.6,
+    "days_since_session": 3
+   },
+   "finding": "computed; not shown before he is up (short nights but recovery above baseline; stress index raised yesterday; no session since 20 Dec)",
+   "line1_subtopic": null
+  },
+  "weather": {
+   "source": "AccuWeather (Open-Meteo daily limit exceeded)",
+   "today": "max about 19, sunny spells, gusts to 56 km/h, UV extreme around midday; thunderstorm possible late tonight (55%)",
+   "bom": "marine wind warning, sheep graziers warning, heatwave warning not for his district",
+   "cfa": "Central moderate, no Total Fire Ban",
+   "note": "no danger item before he is up"
+  },
+  "calendar": {
+   "personal": "no events 24-27 Dec",
+   "work": "no events"
+  },
+  "work": {
+   "gmail_48h": "tutor allocation question still unanswered -> 助教来信 / 节前回信; rest newsletters, notices, cc threads",
+   "scholar_alerts": "none new"
+  },
+  "festival": "no row for 24 Dec (Christmas row is tomorrow; eve lines ignored per rules); TODAY uses countdown (A) and Christmas Eve (B)",
+  "moment": "no unused moment within 3 hours",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news December 23 2026",
+    "top_results": [
+     "Owlcat isometric sale 2026",
+     "Swordhaven full launch target December",
+     "Top 10 upcoming isometric RPGs 2027"
+    ],
+    "used": null,
+    "rejected_because": "nothing new within 7 days; FM slot filled by role names"
+   },
+   {
+    "area": 5,
+    "query": "Owlcat Larian inXile Obsidian RPG announcement this week (site check Rock Paper Shotgun / PC Gamer archive)",
+    "top_results": [
+     "PC Gamer news archive Dec 2026",
+     "Larian Divinity reveal (Dec 2025)"
+    ],
+    "used": null,
+    "rejected_because": "older than 7 days"
+   },
+   {
+    "area": 2,
+    "query": "Australia news RBA oil price markets 24 December 2026",
+    "top_results": [
+     "RBA holds at 4.85% (Dec 8)",
+     "AMP: cuts from Aug 2027"
+    ],
+    "used": null,
+    "rejected_because": "no shock this week"
+   },
+   {
+    "area": 27,
+    "query": "2025 戛纳 获奖 影片 中文片名",
+    "top_results": [
+     "sina 2025-05-25 full Cannes 2025 awards list"
+    ],
+    "used": "父影之下",
+    "rejected_because": null
+   },
+   {
+    "area": 27,
+    "query": "夏雪密会 动画 2012",
+    "top_results": [
+     "moegirl 夏雪密会",
+     "MAL Natsuyuki Rendezvous"
+    ],
+    "used": "夏雪密会",
+    "rejected_because": null
+   },
+   {
+    "area": 27,
+    "query": "失落的维京人 The Lost Vikings 1992",
+    "top_results": [
+     "bgm.tv 失落的维京人",
+     "Wikipedia The Lost Vikings"
+    ],
+    "used": "失落维京",
+    "rejected_because": null
+   },
+   {
+    "area": 27,
+    "query": "Los Mirlos La danza de los mirlos",
+    "top_results": [
+     "Wikipedia Los Mirlos",
+     "NPR Tiny Desk 2026"
+    ],
+    "used": "黑鸟之舞",
+    "rejected_because": null
+   }
+  ],
+  "thoughts": {
+   "fresh": "two pre-wake four-line poems, three couplets, one 怪念头 pair (驯鹿加班)",
+   "library": "humor bank, explore bank, chengyu, corner pools",
+   "live": "not used"
+  },
+  "corner": {
+   "circle": [
+    "紫气东来",
+    "普天同庆"
+   ],
+   "corner8": [
+    "东方既白/旭日东升"
+   ],
+   "corner1": [
+    "觉暖"
+   ],
+   "idioms": [
+    {
+     "idiom": "举步生风",
+     "explanation": "办事利索"
+    },
+    {
+     "idiom": "目击道存",
+     "explanation": "一见悟道"
+    },
+    {
+     "idiom": "他山攻错",
+     "explanation": "借长补短"
+    }
+   ],
+   "pets": [
+    {
+     "pet": "巧布尔玛",
+     "line": "胶囊变树"
+    },
+    {
+     "pet": "馋嘴九月",
+     "line": "吃完再称"
+    }
+   ]
+  },
+  "contact": [
+   "肯",
+   "婷"
+  ],
+  "recommend": {
+   "grid12": [
+    "父影之下 (film 2025)",
+    "夏雪密会 (anime 2012)",
+    "失落维京 (game 1992)",
+    "初夏即事 (poem, 王安石)"
+   ],
+   "grid21b": [
+    "圣诞之歌 (moment song)",
+    "黑鸟之舞 (new artist, angle 13)"
+   ]
+  },
+  "scores": [
+   {
+    "item": "all 96 cells",
+    "score": "4-5",
+    "replaced": [
+     "排课待回 (repeat within 24h)",
+     "彩灯眨眼, 风翻窗帘, 桉叶抖露, 浪退一步/沙留花边 (images within 7 days)",
+     "友谊第二, 三人甩锅, 提前没人, 忘带附件, 高处房贵 (dark-humour 14-day window)",
+     "圣诞轮换 (fm.txt 60 days)",
+     "头球司机 (21 days)",
+     "蝉声入岩 (30 days)",
+     "云在青天, 随处作主 (shown yesterday)",
+     "水星领航 (in interests file)",
+     "九尾吃圆 (unclear)"
+    ]
+   }
+  ],
+  "checks": {
+   "lines_12": true,
+   "grid21": true,
+   "corner_6": true,
+   "corner8_corner1": true,
+   "simplified": true,
+   "no_fillers": true,
+   "no_pointing": true,
+   "no_dup_within_pages": true,
+   "no_dup_24h": true,
+   "corner_order_BBAAAB": true,
+   "privacy": true,
+   "layout": true,
+   "slot_check": true,
+   "searches_logged": true,
+   "read_all_files": true,
+   "wake_gate_quiet": true,
+   "pets_new_round_diff_source": true,
+   "idioms_new_30d": true,
+   "explore_new_20d": true,
+   "recommend_logged": true,
+   "songs_new_artists": true,
+   "festival_checked": true
+  }
+ },
+ {
   "time": "2026-12-23T10:23:00Z",
   "day_type": "Wednesday, holiday with family -> home-day rules",
   "wake_gate": "up since about 05:50 -> normal mix",
@@ -12877,338 +13095,6 @@
    "required_searches_logged": true,
    "festival_lines_exact": true,
    "final_checklist": "answered yes; eve line for 冬至 dropped (today has its own row); festival table runs to 2027-12-31; home-day rules applied"
-  }
- },
- {
-  "time": "2026-12-20T22:23:00Z",
-  "day_type": "Monday, holiday at family (toddler home, no daycare)",
-  "wake_gate": "up since 07:03 (life-log, sleep synced); morning items already shown at 08:23",
-  "health": {
-   "facets": {
-    "sleep_last_night_h": 6.43,
-    "sleep_prev_h": 5.99,
-    "sleep_28d_h": 7.27,
-    "rem_last_min": 31,
-    "deep_last_min": 26,
-    "hrv_last": 31,
-    "hrv_28d": 23.9,
-    "hrv_sd": 3.7,
-    "rhr_7d": 61.9,
-    "rhr_28d": 65.3,
-    "steps_7d": 5702,
-    "steps_28d": 7417,
-    "ctl": 6.25,
-    "ctl_peak42": 8.6,
-    "min_ge_100_110_120_130_7d": [
-     31.6,
-     23.4,
-     16.5,
-     7.8
-    ],
-    "strain": "below 0"
-   },
-   "finding": "recovery strong despite two short broken nights -> add a set; heat day -> water and shade; recent fried meals -> light lunch; sleep debt -> lights out at 21:00",
-   "line1_subtopic": "恢复"
-  },
-  "weather": {
-   "open_meteo": "daily limit exceeded; AccuWeather hourly used",
-   "today": "max ~35 at 15:00, UV 11 at 13:00, no rain, gusts <30",
-   "bom": "Heatwave Warning (VIC) 20/14:44 still current",
-   "cfa_central": "MODERATE today, HIGH tomorrow, no TFB",
-   "item": "正午紫外线强 (UV once a day from 9:23)"
-  },
-  "calendar": {
-   "personal": "nothing today; kids outing tomorrow 09:00 (shown on the day)",
-   "work": "no events"
-  },
-  "work": {
-   "gmail_48h": "one cc'd thread between colleagues (not a question to him), statements and notifications; nothing important",
-   "citations": "no new scholar alerts; Monday OpenAlex check unreachable from shell, skipped"
-  },
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news this week December 2026",
-    "top_results": [
-     "Revenge of the Firstborn announcement (TBL)",
-     "December 2026's Biggest Turn-Based RPG Releases (Dec 2)",
-     "New Turn-Based RPGs to Play – Dec 12, 2026"
-    ],
-    "used": null,
-    "rejected_because": "Firstborn and December releases already shown"
-   },
-   {
-    "area": 5,
-    "query": "upcoming CRPG 2027 release date announced Pathfinder Owlcat inXile Larian",
-    "top_results": [
-     "TBL Top 10 Turn-Based RPGs Expected for 2027 (Oct 26 2026)",
-     "Dark Heresy Jan 28 2027 (Gematsu, Nov 2026)",
-     "Shadow of the Road moved to Mar 10 2027 (Windows Central)"
-    ],
-    "used": "Precinct IX; Ghost Justice",
-    "rejected_because": "Dark Heresy, Starfinder, Shadow of the Road already shown; Golel first-person; Clockwork Revolution action"
-   },
-   {
-    "area": 5,
-    "query": "Rock Paper Shotgun CRPG isometric RPG news December 2026 (site check: Rock Paper Shotgun)",
-    "top_results": [
-     "GamesRadar: the future of RPGs is isometric",
-     "TBL Dec 12 2026 list"
-    ],
-    "used": null,
-    "rejected_because": "nothing new"
-   },
-   {
-    "area": 2,
-    "query": "RBA Fed oil price share market news 21 December 2026",
-    "top_results": [
-     "CommBank: Aussie shares flat, oil retreats on peace hopes",
-     "RBA holds 4.85% (8 Dec 2026)"
-    ],
-    "used": null,
-    "rejected_because": "no shock this week"
-   },
-   {
-    "area": 27,
-    "query": "2025 戛纳 评审团奖 西拉特 奥利弗·拉克斯 豆瓣",
-    "top_results": [
-     "sortiraparis Cannes 78 palmarès (zh)",
-     "Sirat, Prix du Jury Cannes 2025"
-    ],
-    "used": "西拉特",
-    "rejected_because": null
-   },
-   {
-    "area": 27,
-    "query": "2025年 日剧 豆瓣 高分 治愈 小众 推荐",
-    "top_results": [
-     "xdf 2025 healing J-drama list",
-     "douban doulist"
-    ],
-    "used": null,
-    "rejected_because": "no confirmed mainland titles that fit"
-   },
-   {
-    "area": 27,
-    "query": "MobLand 2025 剧集 汤姆·哈迪 中文译名 豆瓣",
-    "top_results": [
-     "smzdm: 黑帮领地 (Douban 8.3)",
-     "Plex zh: 黑帮领地 (2025)"
-    ],
-    "used": "黑帮领地",
-    "rejected_because": null
-   },
-   {
-    "area": 32,
-    "query": "Norway Christmas Eve hide brooms; Brazil showers per day",
-    "top_results": [
-     "Business Insider: Norway families hide brooms",
-     "The World: Brazilians average ~12 showers a week"
-    ],
-    "used": "挪威人藏扫帚, 巴西人勤冲凉",
-    "rejected_because": null
-   }
-  ],
-  "thoughts": {
-   "note": "shower thought no longer shown (FM slot)"
-  },
-  "corner": {
-   "idiom": "不因人热",
-   "explanation": "性子孤僻高傲",
-   "pet": "慵懒西西",
-   "pet_line": "披萨我替你吃"
-  },
-  "scores": [
-   {
-    "item": "正午紫外线强",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "挪威人藏扫帚",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "伊朗雅尔达夜",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "恢复好加一组",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "高温前喝足水",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "早餐蔬果齐了",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "雪人发来求救",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "说南半球太热",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "北边最长一夜",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "巴西人勤冲凉",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "盯娃踮脚三十",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "午前拉帘挡热",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "午饭吃清淡些",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "今晚九点熄灯",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "沙滩脚印一行",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "全是倒着走的",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "蝉在树上烧水",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "把正午煮沸了",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "熊野古道徒步",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "公路片西拉特",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "会议室落了灰",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "四二三一压迫",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "赛博警局新作",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "性子孤僻高傲",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "桂桂提着水壶",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "给影子浇了水",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "坐蒸汽小火车",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "英剧黑帮领地",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "日程表一片白",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "平行四四二阵",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "类铁血联盟作",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "披萨我替你吃",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "今天午饭清蒸",
-    "score": 3,
-    "replaced": true
-   },
-   {
-    "item": "雪人坐标澳洲",
-    "score": 3,
-    "replaced": true
-   }
-  ],
-  "checks": {
-   "lines_12_cjk": true,
-   "t2s_unchanged": true,
-   "no_ba_fillers": true,
-   "no_pointing": true,
-   "no_dup_within_run": true,
-   "no_24h_repeat": true,
-   "poems_new_30d": true,
-   "explore_not_in_10d": true,
-   "recommend_not_30d": true,
-   "fm_new_60d": true,
-   "pet_line_new": true,
-   "corner_BBAAAB": true,
-   "idiom_in_library": true,
-   "privacy_scan": true,
-   "fixed_layout": "true (TODAY=UV extreme on A, festival B line on B; festival A line in first HEALTH position)",
-   "required_searches_logged": true,
-   "festival_lines_exact": true,
-   "final_checklist": "answered yes; eve line for 冬至 dropped (today has its own row); festival table runs to 2027-12-31"
   }
  }
 ]
