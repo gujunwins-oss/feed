@@ -1,5 +1,257 @@
 [
  {
+  "time": "2026-12-23T00:23:00Z",
+  "day_type": "Wednesday, holiday at family -> home-day rules",
+  "layout": "rules file 22 Dec 22:43Z (48-CELL LAYOUT, CORNER1)",
+  "wake_gate": "up since about 05:50 (logs), sleep synced -> normal mix",
+  "health": {
+   "facets": {
+    "sleep_last_night_h": 6.38,
+    "short_nights_in_row": 4,
+    "deep_min": 58,
+    "hrv_today": 25,
+    "hrv_7d": 28.7,
+    "hrv_28d": 24.1,
+    "rhr_7d": 60.7,
+    "rhr_28d": 64.9,
+    "stress_index_today": 9.88,
+    "stress_index_28d": 7.78,
+    "strain_score": 0.41,
+    "steps_7d": 5665,
+    "ctl": 5.96,
+    "days_since_session": 3,
+    "min_ge120_7d": 16.6
+   },
+   "finding": "data unchanged since morning; new angles only: a pram walk once showers ease (home-day, toddler-friendly), his own plan to sleep beside the baby means one wake-up a night, body holding up despite four short nights, eat a full lunch (he noted late-day hunger after light lunches); sore lower back -> side bend; no HEALTH CORE tips (all seven strong ideas shown within 7 days)",
+   "line1_subtopic": "活动"
+  },
+  "weather": {
+   "source": "AccuWeather (Open-Meteo hourly limit exceeded)",
+   "today": "cloudy 18 falling to 14 by 17:00, gusts 52-63 km/h, shower chance about 50% now, 20% from 14:00, showers around 23:00",
+   "shown": "tonight shower (B), Christmas Eve cool, gusts into evening (grid21)",
+   "bom": "no warning for his district (heatwave warning of 22 Dec stale)",
+   "cfa": "Central: no TFB, moderate"
+  },
+  "calendar": {
+   "personal": "no events next 3 days",
+   "work": "no events next 3 days"
+  },
+  "work": {
+   "gmail_48h": "no important unanswered mail (holiday cc threads, cold enquiry, notices)",
+   "scholar_alerts": "none new"
+  },
+  "festival": "none today",
+  "moment": "no new moments since 08:58 (already used)",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news this week December 2026",
+    "top_results": [
+     "December 2026's Biggest Turn-Based RPG Releases (turnbasedlovers)",
+     "New Turn-Based RPGs to Play - December 12, 2026",
+     "RPGamer Round-Up Dec 6-13"
+    ],
+    "used": null,
+    "rejected_because": "nothing new within 7 days beyond earlier runs; FM slot filled"
+   },
+   {
+    "area": 5,
+    "query": "Rock Paper Shotgun RPG news December 23 2026 (site check RPS)",
+    "top_results": [
+     "RPS Steam news feed",
+     "PC Gamer news archive 2026/12",
+     "rpgsite news"
+    ],
+    "used": null,
+    "rejected_because": "no dated isometric CRPG item this week"
+   },
+   {
+    "area": 2,
+    "query": "Australia economy markets news December 23 2026 RBA oil",
+    "top_results": [
+     "RBA holds at 4.85% (Dec)",
+     "RBA December minutes: upside inflation risks",
+     "Westpac: RBA's last hold of the year"
+    ],
+    "used": null,
+    "rejected_because": "no shock this week"
+   },
+   {
+    "area": "TODAY",
+    "query": "best family friendly cafe bakery (nearby towns) 2026 review",
+    "top_results": [
+     "Starfish Bakery (closed Wednesdays)",
+     "Barwon Edge Boathouse (open Wed, playground)",
+     "AGFG child-friendly list"
+    ],
+    "used": "Barwon Edge Boathouse",
+    "rejected_because": null
+   }
+  ],
+  "thoughts": {
+   "fresh": "none (shower thought retired)",
+   "library": "怪念头 pairs from humor bank"
+  },
+  "corner": {
+   "circle": [
+    "心神安宁",
+    "安居乐业"
+   ],
+   "corner8": [
+    "气定神闲/宁静致远",
+    "逢凶化吉/遇难呈祥"
+   ],
+   "corner1": [
+    "犇静",
+    "焱福"
+   ],
+   "idioms": [
+    {
+     "idiom": "松柏之寿",
+     "explanation": "活得长久"
+    },
+    {
+     "idiom": "餐云卧石",
+     "explanation": "隐逸山林"
+    }
+   ],
+   "pets": [
+    {
+     "pet": "吉姆雷诺",
+     "line": "游击补觉"
+    },
+    {
+     "pet": "齐木楠雄",
+     "line": "超能难哄"
+    }
+   ]
+  },
+  "contact": [
+   "尼克",
+   "源"
+  ],
+  "recommend": {
+   "A": [
+    "宇宙探索编辑部 (film 2023)",
+    "春宵苦短 (anime film 2017)",
+    "城镇叠叠乐 (game)",
+    "夏夜叹 (poem, 杜甫)",
+    "Banana Pancakes (song, moment)",
+    "Kino - Star Called Sun (song, angle 1)"
+   ],
+   "B": [
+    "熊家餐馆 (series)",
+    "白蛇：缘起 (animated film 2019)",
+    "开箱 Unpacking (game)",
+    "江畔独步寻花 (poem)",
+    "Spiegel im Spiegel (song, moment)",
+    "Altın Gün - Goca Dünya (song, angle 13)"
+   ]
+  },
+  "scores": [
+   {
+    "item": "河畔船屋尼克留言高处房贵",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "雨停推车分床少醒袜子单只",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "侧弯拉腰午饭吃足吉维尼村",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "成都熊猫大口啃竹宇都宫饺",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "夜有阵雨跨年约源卖伞盼雨",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "身体扛住小睡半时胶带无头",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "黄瓜解馋手机离床首尔广藏",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "西贡教堂摩托如潮芬兰木屋",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "云压低了老板失联宇宙探索",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "像要午睡设解约金香蕉松饼",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "笑声也会吉姆雷诺松柏之寿",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "传染别人游击补觉活得长久",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "秋千空着无人找你熊家餐馆",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "风在荡它先查伤病江畔独步",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "待办清单齐木楠雄餐云卧石",
+    "score": 4,
+    "replaced": false
+   },
+   {
+    "item": "愿望清单超能难哄隐逸山林",
+    "score": 4,
+    "replaced": false
+   }
+  ],
+  "checks": {
+   "grid12": true,
+   "grid21": true,
+   "corner": true,
+   "corner8": true,
+   "corner1": true,
+   "no_traditional": true,
+   "no_fillers_pointers": true,
+   "pages_unique_12": true,
+   "pages_unique_21": true,
+   "no_repeat_24h": true,
+   "fixed_layout": true,
+   "health_4_per_page": true,
+   "privacy_scan": true,
+   "required_searches": true,
+   "logs_appended": true,
+   "read_all_files": true,
+   "first_health_subtopic_differs": true,
+   "corner1_no_same_position": true
+  }
+ },
+ {
   "time": "2026-12-22T23:23:00Z",
   "day_type": "Wednesday, holiday at family -> home-day rules",
   "layout": "rules file uploaded 22 Dec 22:43Z (48-CELL LAYOUT, CORNER1)",
@@ -14373,336 +14625,6 @@
    "pet_line_new": true,
    "fixed_layout_A": true,
    "fixed_layout_B": true,
-   "item1_subtopic_diff": true,
-   "privacy_items": true,
-   "read_all_files": true,
-   "health_computed": true,
-   "searches_logged": true,
-   "simplified": true,
-   "festival_eve_line": true,
-   "recommend_tags_kinds": true,
-   "half_new_picks": true,
-   "no_private": true
-  }
- },
- {
-  "time": "2026-12-20T03:23:00Z",
-  "day_type": "Sunday home day",
-  "wake_gate": "up (logs show him up since about 05:00)",
-  "health": {
-   "facets": {
-    "sleep_last_h": 5.99,
-    "sleep_7d_h": 7.82,
-    "sleep_28d_h": 7.27,
-    "hrv_last": 33,
-    "hrv_28d": 23.9,
-    "hrv_7d": 27.0,
-    "ln_hrv_7d_in_band": true,
-    "rhr_y": 58,
-    "rhr_28d": 65.3,
-    "steps_y": 7225,
-    "steps_7d": 5602,
-    "steps_28d": 7422,
-    "ctl": 6.4,
-    "ctl_peak42": 8.6,
-    "min_ge_100_110_120_130_7d": [
-     31.6,
-     23.4,
-     16.5,
-     7.8
-    ],
-    "new_activity": "none since the morning beach walk"
-   },
-   "finding": "Data unchanged since the morning. First HEALTH item subtopic 活动 (last two: 饮食, 睡眠): steps below his own average this week, but carrying the toddler is effort the count misses (he said so). Home day: only child-friendly moves; afternoon facet movement and food; tomorrow above 30 so prepare water and go out early; page B evening body care, digestion, balance, shave due.",
-   "line1_subtopic": "活动"
-  },
-  "weather": {
-   "source": "Open-Meteo",
-   "max_today": 19.9,
-   "uv_now": 9.3,
-   "rain_prob": 0,
-   "gusts_kmh": 39,
-   "tomorrow_max": 31.7,
-   "bom": "Heatwave Warning (VIC) unchanged, shown earlier",
-   "fire_danger_central": "no total fire ban",
-   "item": "none due"
-  },
-  "calendar": "no events today or in the next three days; no 带娃 events",
-  "citations": "no new scholar alert emails",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news December 20 2026",
-    "top_results": [
-     "Wolcen II roadmap (2026-12-07)",
-     "Owlcat Isometric Sale 2026",
-     "December 2026 turn-based RPG releases"
-    ],
-    "used": null,
-    "rejected_because": "nothing new within 7 days; action RPGs excluded"
-   },
-   {
-    "area": 5,
-    "query": "Divinity OR Wasteland OR Underrail OR Tides of Numenera OR Encased update announcement December 2026",
-    "top_results": [
-     "Larian Divinity reactive world (older)",
-     "Larian Christmas upgrade (older)"
-    ],
-    "used": null,
-    "rejected_because": "older than 7 days"
-   },
-   {
-    "area": 5,
-    "query": "site:rockpapershotgun.com CRPG December 2026 (site check: Rock Paper Shotgun)",
-    "top_results": [
-     "RPS Steam news feed",
-     "New turn-based RPGs Dec 12 2026"
-    ],
-    "used": null,
-    "rejected_because": "no qualifying item this week"
-   },
-   {
-    "area": 2,
-    "query": "oil price war interest rate shock news December 20 2026",
-    "top_results": [
-     "Brent below 90 on 2027 oversupply fears",
-     "Oil plunges to four-month low (Dec 2026)"
-    ],
-    "used": null,
-    "rejected_because": "oil falling, no rate change, war escalation or crash this week"
-   },
-   {
-    "area": 27,
-    "query": "毕赣 狂野时代 戛纳 评审团特别奖 2025",
-    "top_results": [
-     "新华网 2025-05-25: 毕赣获特别奖"
-    ],
-    "used": null,
-    "rejected_because": "狂野时代 shown 2026-12-18 (30-day rule)"
-   },
-   {
-    "area": 27,
-    "query": "第174回 芥川賞 2025 受賞作 中文译名",
-    "top_results": [
-     "CNA 2026-01: 芥川赏 鸟山真琴、畠山丑雄"
-    ],
-    "used": null,
-    "rejected_because": "no mainland Chinese edition confirmed"
-   },
-   {
-    "area": 27,
-    "query": "郑保瑞 风林火山 上映 2026 戛纳 OR 苦尽柑来遇见你 百想大赏 (+ fetch huanqiu)",
-    "top_results": [
-     "环球网: 麦浚龙《风林火山》戛纳午夜展映全球首映 (2025)"
-    ],
-    "used": "风林火山",
-    "rejected_because": "苦尽柑来 not confirmed; music pick 天鹅之歌 (Schubert, established) instead"
-   }
-  ],
-  "thoughts": {
-   "fresh_written": [
-    "旧爱好还在等"
-   ],
-   "library_used": [
-    "娃跑过来一把就抱住你的腿 → 娃冲来抱住腿"
-   ],
-   "live_source_tried": "none this run"
-  },
-  "corner": {
-   "idiom": "长绳系日",
-   "explanation": "想把时光留住",
-   "pet": "贤狼赫萝",
-   "pet_line": "汝扔面麦在哭"
-  },
-  "scores": [
-   {
-    "item": "明晚波斯长夜",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "抱娃也算锻炼",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "久坐后起身走",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "午后温柠檬水",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "抱娃前先收腹",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "晚饭拍盘黄瓜",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "冻瓶水备明天",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "等人时踮踮脚",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "明早凉时出门",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "单脚刷牙练稳",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "薄荷茶助消化",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "热水冲背解乏",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "睡前抱膝滚背",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "屏幕调暖护眼",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "洗澡顺便刮胡",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "零食换成苹果",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "引擎熄了蝉响",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "北海道看云海",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "冰西瓜冒着汗",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "拍后视镜里娃",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "窗台番茄转红",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "港片风林火山",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "旧爱好还在等",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "想把时光留住",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "正着急娃笑了",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "十二门徒俯瞰",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "沙堡等着涨潮",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "和桂叠纸飞机",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "车里娃窗外麦",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "唱片天鹅之歌",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "娃冲来抱住腿",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "汝扔面麦在哭",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "带娃不算步数",
-    "score": 3,
-    "replaced": true
-   },
-   {
-    "item": "韩剧苦尽柑来",
-    "score": 3,
-    "replaced": true
-   }
-  ],
-  "checks": {
-   "len_and_cjk": true,
-   "t2s_unchanged": true,
-   "unique_items": true,
-   "fixed_layout_A": true,
-   "fixed_layout_B": true,
-   "corner_slots": true,
-   "no_fillers_pointers": true,
-   "no_24h_repeat": true,
-   "poems_new": true,
-   "explore_10d": true,
-   "recommend_30d": true,
-   "try_14d": true,
-   "idiom_ok": true,
-   "pet_new_this_round": true,
-   "pet_other_work": true,
-   "pet_line_new": true,
    "item1_subtopic_diff": true,
    "privacy_items": true,
    "read_all_files": true,
