@@ -1,5 +1,176 @@
 [
  {
+  "time": "2026-12-23T03:23:00Z",
+  "day_type": "Wednesday, holiday with family -> home-day rules",
+  "layout": "rules file 23 Dec 00:33Z (NO PAGE B for grid21/grid21b/corner8/corner1)",
+  "wake_gate": "up since about 05:50 (logs) -> normal mix",
+  "health": {
+   "facets": {
+    "sleep_last_night_h": 6.38,
+    "nights_under_6_5h_in_row": 4,
+    "deep_min": 58,
+    "hrv_today": 25,
+    "rhr_7d": 60.7,
+    "rhr_28d": 64.9,
+    "stress_index_today": 9.9,
+    "stress_index_28d": 7.8,
+    "ctl": 5.96,
+    "days_since_session": 3
+   },
+   "finding": "no new upload; afternoon facet: four short nights in a row -> early night; lunch chose grilled fish (praise); stress index above baseline -> slow breathing; home-day: no movement nag",
+   "line1_subtopic": "睡眠"
+  },
+  "weather": {
+   "source": "AccuWeather (Open-Meteo daily limit exceeded)",
+   "today": "cloudy 16 falling to 13, gusts 61-63 km/h into the evening, showers about 23:00 (53%); Christmas Day showers 91%",
+   "bom": "one heatwave warning, not for his district",
+   "cfa": "not checked"
+  },
+  "calendar": {
+   "personal": "no events next 3 days",
+   "work": "no events next 3 days"
+  },
+  "work": {
+   "gmail_48h": "no important unanswered mail (holiday cc threads, notices, one unsolicited enquiry)",
+   "scholar_alerts": "none new"
+  },
+  "festival": "none today (Christmas in 2 days)",
+  "moment": "14:02/14:09 moment used for page A 怪念头 pair",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news announcement December 2026",
+    "top_results": [
+     "Wolcen II 2027 roadmap (Dec 7)",
+     "Swordhaven: Iron Conspiracy December launch",
+     "Calame launches Feb 2027 (Nov)"
+    ],
+    "used": null,
+    "rejected_because": "nothing new within 7 days; FM slot filled"
+   },
+   {
+    "area": 5,
+    "query": "Rock Paper Shotgun RPG news this week December 2026 (site check RPS)",
+    "top_results": [
+     "RPGamer Round-Up Dec 6-13",
+     "New Turn-Based RPGs to Play Dec 12 2026"
+    ],
+    "used": null,
+    "rejected_because": "no dated isometric CRPG item this week"
+   },
+   {
+    "area": 2,
+    "query": "Australia economy oil price markets news December 23 2026",
+    "top_results": [
+     "Aussie shares trade flat, oil retreats on peace hopes (CommBank)",
+     "Westpac market outlook December 2026"
+    ],
+    "used": null,
+    "rejected_because": "no shock this week"
+   },
+   {
+    "area": 27,
+    "query": "白衣苍狗 Mongrel 2024 Cannes Camera d'Or special mention",
+    "top_results": [
+     "Cannes: Special Mention for Camera d'Or Mongrel"
+    ],
+    "used": "白衣苍狗",
+    "rejected_because": null
+   },
+   {
+    "area": 27,
+    "query": "派对咖孔明 动画 中文名",
+    "top_results": [
+     "萌娘百科 派对咖孔明"
+    ],
+    "used": "派对孔明",
+    "rejected_because": null
+   },
+   {
+    "area": 27,
+    "query": "Dorfromantik 无尽旅图",
+    "top_results": [
+     "Steam: Dorfromantik"
+    ],
+    "used": "无尽旅图",
+    "rejected_because": null
+   }
+  ],
+  "thoughts": {
+   "fresh": "poems written fresh; 怪念头 pair from the 14:09 moment",
+   "library": "humor bank"
+  },
+  "corner": {
+   "circle": [
+    "道法自然",
+    "知足常乐"
+   ],
+   "corner8": [
+    "大音希声/大象无形"
+   ],
+   "corner1": [
+    "爱松"
+   ],
+   "idioms": [
+    {
+     "idiom": "期颐之寿",
+     "explanation": "活到百岁"
+    },
+    {
+     "idiom": "浮家泛宅",
+     "explanation": "以船为家"
+    }
+   ],
+   "pets": [
+    {
+     "pet": "沧桑维达",
+     "line": "风学我喘"
+    },
+    {
+     "pet": "瑞弗塔姆",
+     "line": "听见你困"
+    }
+   ]
+  },
+  "scores": [
+   {
+    "item": "all 72 cells",
+    "score": "4-5",
+    "replaced": [
+     "周一转热(near 下周转热)",
+     "审稿放假(repeat)",
+     "家人闲坐/灯火可亲(shown today)",
+     "百无禁忌(shown today)",
+     "皇后崖镇(shown today)",
+     "随处作主/立处皆真(shown today)",
+     "雨在路上(poems 30d)",
+     "德里红堡(3 days)",
+     "东京筑地(筑地 shown)",
+     "托基海滩(托基 shown)"
+    ]
+   }
+  ],
+  "checks": {
+   "grid12_8x12": true,
+   "grid12b_8x12": true,
+   "grid21_24x4": true,
+   "grid21b_24x4": true,
+   "no_dup_grid21_blocks": true,
+   "corner_6": true,
+   "corner8_2x4": true,
+   "corner1_2x1": true,
+   "no_item_both_pages": true,
+   "no_fillers_pointers": true,
+   "t2s_unchanged": true,
+   "repeat_24h_item_check": true,
+   "searches_area5_2_area2_1": true,
+   "privacy_scan": true,
+   "slot_check": true,
+   "read_health_folder_interests_roster_libraries": true,
+   "fixed_layout": true
+  }
+ },
+ {
   "time": "2026-12-23T02:23:00Z",
   "day_type": "Wednesday, holiday with family -> home-day rules",
   "layout": "rules file 23 Dec 00:33Z (NO PAGE B for grid21/grid21b/corner8/corner1)",
@@ -14072,417 +14243,6 @@
    "privacy_scan": true,
    "read_all_files": true,
    "health_recomputed": true
-  }
- },
- {
-  "time": "2026-12-20T06:23:00Z",
-  "day_type": "Sunday home day",
-  "wake_gate": "up (logs since 05:00)",
-  "health": {
-   "facets": {
-    "sleep_last_h": 5.99,
-    "sleep_7d_h": 7.82,
-    "sleep_28d_h": 7.33,
-    "hrv_last": 33,
-    "hrv_7d": 27.0,
-    "hrv_28d": 25.0,
-    "rhr_y": 58,
-    "rhr_28d": 65.3,
-    "steps_y": 7225,
-    "steps_7d": 5602,
-    "steps_28d": 7422,
-    "ctl": 6.4,
-    "ctl_peak42": 8.6,
-    "min_ge_100_110_120_130_7d": [
-     31.6,
-     23.4,
-     16.5,
-     7.8
-    ],
-    "new_activity": "none since the morning beach walk"
-   },
-   "finding": "Data unchanged. Evening facet: verdict and tomorrow. First HEALTH subtopic 活动 (last two: 饮食, 恢复): Monday is a daycare day, room for a short session. Many evening habits already shown today, so fresh angles only (portion, warm light for the night feed, seated twist, eye palming).",
-   "line1_subtopic": "活动"
-  },
-  "weather": {
-   "max_today": 19.9,
-   "tomorrow_max": 31.7,
-   "rain": "none",
-   "note": "BOM heatwave warning active (already shown at 15:23 run, within 3 h); CFA Central moderate, no TFB; nothing new due this hour"
-  },
-  "calendar": {
-   "events_next_90min": 0,
-   "kids_events_next_3_days": 0
-  },
-  "citations": "not checked this hour (no new scholar alert check needed beyond daily)",
-  "searches": [
-   {
-    "area": 5,
-    "query": "CRPG news December 18 2026 isometric RPG patch update announced",
-    "top_results": [
-     "steamdb patch notes (undated)",
-     "Titan Quest 2 last update (2025-12-21)"
-    ],
-    "used": null,
-    "rejected_because": "nothing isometric CRPG within 7 days"
-   },
-   {
-    "area": 5,
-    "query": "Pillars of Eternity OR Pathfinder OR Rogue Trader OR Wasteland OR Shadowrun news December 2026",
-    "top_results": [
-     "Owlcat 10 years interview (older)",
-     "Obsidian RSS"
-    ],
-    "used": null,
-    "rejected_because": "older than 7 days"
-   },
-   {
-    "area": 5,
-    "query": "site:pcgamer.com RPG December 2026 (site check: PC Gamer)",
-    "top_results": [
-     "PC Gamer Dec 2026 archive",
-     "RPGamer Round-Up Dec 6-13"
-    ],
-    "used": null,
-    "rejected_because": "no qualifying item"
-   },
-   {
-    "area": 2,
-    "query": "markets oil RBA news December 20 2026",
-    "top_results": [
-     "RBA holds at 4.85% (8 Dec 2026)"
-    ],
-    "used": null,
-    "rejected_because": "no rate change, war escalation, oil shock or crash this week"
-   },
-   {
-    "area": 27,
-    "query": "2025 金马奖 最佳剧情片 入围 影片 片名",
-    "top_results": [
-     "62nd Golden Horse winners: 大濛 best film, 幸福之路 best actor"
-    ],
-    "used": null,
-    "rejected_because": "both shown within 30 days"
-   },
-   {
-    "area": 27,
-    "query": "2026 日剧 小众 高分 文艺 治愈 新剧 推荐",
-    "top_results": [
-     "winter 2026 drama lists"
-    ],
-    "used": null,
-    "rejected_because": "mainstream"
-   },
-   {
-    "area": 27,
-    "query": "平屋 日剧 ひらやすみ 2025 中文 剧名 (+ fetch sohu)",
-    "top_results": [
-     "平屋慢生活 (2025, 20 x 15 min, Douban 8.8)"
-    ],
-    "used": null,
-    "rejected_because": "title cannot fit tag plus title in 6 characters"
-   },
-   {
-    "area": 27,
-    "query": "第62届金马奖 幸福之路 张震",
-    "top_results": [
-     "Zhang Zhen best actor"
-    ],
-    "used": null,
-    "rejected_because": "shown 2026-12-18"
-   },
-   {
-    "area": 27,
-    "query": "埃彭贝克 凯罗斯 中文版",
-    "top_results": [
-     "International Booker 2024 news"
-    ],
-    "used": null,
-    "rejected_because": "Chinese edition not confirmed"
-   },
-   {
-    "area": 27,
-    "query": "东京都同情塔 中文版",
-    "top_results": [
-     "eslite edition"
-    ],
-    "used": null,
-    "rejected_because": "shown 2026-12-18"
-   },
-   {
-    "area": 27,
-    "query": "众生相 李骏硕 金马",
-    "top_results": [
-     "best director 2025"
-    ],
-    "used": null,
-    "rejected_because": "queer-themed per coverage; blacklist"
-   }
-  ],
-  "recommend_note": "Over the 3-query limit this run (7 queries) because the strongest candidates were already in recommended.txt. Final picks from knowledge, not re-verified this run: 我的太阳 (2024 Japanese film, Cannes Un Certain Regard) and 我是刑警 (2024 Chinese crime series).",
-  "thoughts": {
-   "fresh_written": [
-    "红灯多娃睡香",
-    "防晒霜是门票"
-   ],
-   "library_used": [],
-   "live_source_tried": "none this run"
-  },
-  "corner": {
-   "idiom": "乔松之寿",
-   "explanation": "像仙人般长寿",
-   "pet": "四眉小凤",
-   "pet_line": "娃比奇案难破"
-  },
-  "scores": [
-   {
-    "item": "明晚波斯长夜",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "明天日托补练",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "盐烤一条鲭鱼",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "耸肩放下解压",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "宵夜换杯豆浆",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "调暗灯光助眠",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "傍晚院里乘凉",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "晚饭用小碗盛",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "海摊开蓝桌布",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "希腊小岛慢活",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "浪端来白瓷盘",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "日片我的太阳",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "海鸥落座点菜",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "红灯多娃睡香",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "夕阳在买单了",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "像仙人般长寿",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "晚饭配盘青菜",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "饭后刷牙防馋",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "坐姿扭转松腰",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "梳梳头皮解压",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "手掌搓热敷眼",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "放首慢歌降速",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "喂奶开暖光灯",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "枕头拍松再躺",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "娃拿着喷水壶",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "草地上吹口琴",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "给花悄悄下雨",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "剧集我是刑警",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "美人蕉喝醉了",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "防晒霜是门票",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "红着脸靠栅栏",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "娃比奇案难破",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "欠觉今晚早睡",
-    "score": 3,
-    "replaced": true
-   },
-   {
-    "item": "海边散步算练",
-    "score": 3,
-    "replaced": true
-   },
-   {
-    "item": "抱娃屈膝护腰",
-    "score": 3,
-    "replaced": true
-   },
-   {
-    "item": "睡前牙线护龈",
-    "score": 3,
-    "replaced": true
-   },
-   {
-    "item": "手机离床助眠",
-    "score": 3,
-    "replaced": true
-   },
-   {
-    "item": "温水泡脚助眠",
-    "score": 3,
-    "replaced": true
-   },
-   {
-    "item": "睡前喝口温水",
-    "score": 3,
-    "replaced": true
-   },
-   {
-    "item": "大麦茶来解渴",
-    "score": 3,
-    "replaced": true
-   },
-   {
-    "item": "拉伸小腿解乏",
-    "score": 3,
-    "replaced": true
-   },
-   {
-    "item": "西瓜切开清晨",
-    "score": 3,
-    "replaced": true
-   },
-   {
-    "item": "记下三件好事",
-    "score": 3,
-    "replaced": true
-   },
-   {
-    "item": "光脚踩踩草地",
-    "score": 3,
-    "replaced": true
-   }
-  ],
-  "checks": {
-   "len_and_cjk": true,
-   "t2s_unchanged": true,
-   "unique_items": true,
-   "no_fillers_pointers": true,
-   "no_24h_repeat": true,
-   "poems_new": true,
-   "explore_10d": true,
-   "recommend_30d": true,
-   "dish_30d": true,
-   "pet_line_new": true,
-   "idiom_ok": true,
-   "fixed_layout": true,
-   "no_try": true,
-   "privacy_items": true,
-   "read_all_files": true,
-   "health_computed": true,
-   "searches_logged": true,
-   "simplified": true,
-   "festival_eve_line": true,
-   "recommend_tags_kinds": true,
-   "half_new_picks": true,
-   "item1_subtopic_diff": true,
-   "idiom_explanation_pos": true,
-   "pet_new_this_round": true,
-   "no_private": true,
-   "recommend_search_limit_3": false
   }
  }
 ]
