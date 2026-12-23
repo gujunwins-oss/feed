@@ -1,5 +1,215 @@
 [
  {
+  "time": "2026-12-23T20:23:00Z",
+  "day_type": "Thursday, Christmas Eve, holiday with family -> home-day rules",
+  "layout": "rules file 23 Dec 10:00Z",
+  "wake_gate": "not up (no log entry dated today, no sleep or steps synced for today) -> HEALTH cells are a four-cell poem on both pages and grid21 cells 9-12",
+  "health": {
+   "facets": {
+    "sleep_last3_h": [
+     6.42,
+     6.0,
+     6.38
+    ],
+    "sleep_7d_h": 7.07,
+    "sleep_28d_h": 7.16,
+    "hrv_last": 25,
+    "hrv_7d": 28.7,
+    "hrv_28d": 24.4,
+    "rhr_7d": 60.7,
+    "rhr_28d": 64.6,
+    "steps_7d": 5665,
+    "steps_28d": 6992,
+    "stress_index_last": 9.88,
+    "stress_index_28d": 7.83,
+    "ctl": 5.82,
+    "ctl_42d_peak": 8.6,
+    "days_since_session": 4,
+    "min_at_or_above_120_last7d": 16.5
+   },
+   "finding": "computed; not shown before he is up (three short nights but recovery above baseline; no session since 20 Dec)",
+   "line1_subtopic": null
+  },
+  "weather": {
+   "source": "AccuWeather (Open-Meteo daily limit exceeded)",
+   "today": "max about 19, intervals of sun, gusts to 56 km/h, UV 11; thunderstorm possible late tonight",
+   "bom": "marine wind warning; heatwave warning not for his district",
+   "cfa": "Central moderate, no Total Fire Ban",
+   "note": "no danger; TODAY cells carry tonight's storm chance and the UV"
+  },
+  "calendar": {
+   "personal": "iCal fetched: no events 24-26 Dec",
+   "work": "iCal fetched: no events"
+  },
+  "work": {
+   "gmail_48h": "tutor allocation question from a colleague still unanswered -> 助教在问 (A) / 回信助教 (B); rest newsletters and notices",
+   "scholar_alerts": "none new"
+  },
+  "festival": "no row for 24 Dec; Christmas row is tomorrow (eve field ignored)",
+  "moment": "no unused moment within 3 hours",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news this week December 24 2026",
+    "top_results": [
+     "Owlcat Isometric Sale 2026 live",
+     "Revenge of the Firstborn announcement (older)"
+    ],
+    "used": null,
+    "rejected_because": "sale or older than 7 days; FM slot filled by role names"
+   },
+   {
+    "area": 5,
+    "query": "Owlcat Obsidian inXile Larian RPG announcement December 2026 (site check Rock Paper Shotgun)",
+    "top_results": [
+     "Larian reveals Divinity (Dec 2025)",
+     "Divinity gameplay reveal for PAX East 2027 press release"
+    ],
+    "used": null,
+    "rejected_because": "not within 7 days"
+   },
+   {
+    "area": 2,
+    "query": "Australia RBA oil price markets news 24 December 2026",
+    "top_results": [
+     "RBA holds at 4.85%",
+     "AMP: cuts from Aug 2027"
+    ],
+    "used": null,
+    "rejected_because": "no shock this week"
+   },
+   {
+    "area": 27,
+    "query": "Perfect Days soundtrack Van Morrison Brown Eyed Girl",
+    "top_results": [
+     "NME: every song on the Perfect Days soundtrack"
+    ],
+    "used": "棕眼女孩",
+    "rejected_because": null
+   },
+   {
+    "area": 27,
+    "query": "鹧鸪天 林断山明竹隐墙 苏轼",
+    "top_results": [
+     "bilibili opus 鹧鸪天"
+    ],
+    "used": "林断山明",
+    "rejected_because": null
+   },
+   {
+    "area": 27,
+    "query": "赤色要塞 Jackal Konami FC 1988",
+    "top_results": [
+     "moegirl 赤色要塞",
+     "Wikipedia Jackal (video game)"
+    ],
+    "used": "赤色要塞",
+    "rejected_because": null
+   },
+   {
+    "area": 27,
+    "query": "少女终末旅行 动画 2017",
+    "top_results": [
+     "MAL Shoujo Shuumatsu Ryokou",
+     "Wikipedia Girls' Last Tour"
+    ],
+    "used": "终末旅行",
+    "rejected_because": null
+   }
+  ],
+  "thoughts": {
+   "fresh": "two pre-wake four-cell poems, two couplets",
+   "library": "humor bank, explore bank, chengyu, corner pools",
+   "live": "not used"
+  },
+  "corner": {
+   "circle": [
+    "笑门来福",
+    "吉星高照"
+   ],
+   "corner8": [
+    "家人闲坐/灯火可亲"
+   ],
+   "corner1": [
+    "雷喜"
+   ],
+   "idioms": [
+    {
+     "idiom": "载欢载笑",
+     "explanation": "尽情欢笑"
+    },
+    {
+     "idiom": "霞明玉映",
+     "explanation": "光彩照人"
+    }
+   ],
+   "pets": [
+    {
+     "pet": "怕死无惨",
+     "line": "日出快躲"
+    },
+    {
+     "pet": "娜乌西卡",
+     "line": "风好宜飞"
+    }
+   ]
+  },
+  "contact": [
+   "尼克",
+   "肯"
+  ],
+  "recommend": {
+   "grid12": [
+    "群山之巅 (novel 2015)",
+    "终末旅行 (anime 2017)",
+    "赤色要塞 (game 1988)",
+    "林断山明 (poem, 苏轼)"
+   ],
+   "grid21b": [
+    "白色圣诞 (moment)",
+    "棕眼女孩 (new artist, angle 19)"
+   ]
+  },
+  "scores": [
+   {
+    "item": "all 96 cells",
+    "score": "4-5",
+    "replaced": [
+     "早虫被吃, 学到秃了, 知足常穷 (humor within 14 days)",
+     "情感价值, 秘密特工, 海兽之子, 平家物语, 吉诺佩蒂 (recommended within 30 days)",
+     "夏日南亭, 夏昼偶作 (poem within 90 days)",
+     "Dido, Johnny Cash, Mungo Jerry (artist in library or song already listed)",
+     "巴黎铁塔, 巴塞圣家 (same city within 3 days)",
+     "吉朗植园, 托基海滩, 安格西镇 (nearby within 10 days)",
+     "云在青天, 行到水穷 pairs (prefer fresh)",
+     "露, 海, 云, 灯串 images (within 7 days)"
+    ]
+   }
+  ],
+  "checks": {
+   "grid12_8x12": true,
+   "grid21_24x4": true,
+   "corner_files": true,
+   "simplified": true,
+   "no_fillers_pointing": true,
+   "no_dup_within_pages": true,
+   "no_dup_24h": true,
+   "privacy": true,
+   "layout": true,
+   "slot_check": true,
+   "searches_logged": true,
+   "read_all_files": true,
+   "wake_gate_quiet": true,
+   "pets_new_round_diff_source": true,
+   "idioms_new_30d": true,
+   "explore_new_20d": true,
+   "recommend_logged": true,
+   "songs_new_artists": true,
+   "festival_checked": true,
+   "pre_wake_cells_whole": true
+  }
+ },
+ {
   "time": "2026-12-23T19:23:00Z",
   "day_type": "Thursday, Christmas Eve, holiday with family -> home-day rules",
   "layout": "rules file 23 Dec 10:00Z",
@@ -12502,446 +12712,6 @@
    "layout_ok": true,
    "privacy_ok": true,
    "recommend_new_half": true
-  }
- },
- {
-  "time": "2026-12-21T00:23:00Z",
-  "actual_start": "2026-12-21T00:04Z",
-  "day_type": "Monday, holiday at family -> home-day rules",
-  "layout": "first run of the 4-character three-column layout (rules 21 Dec 11:02)",
-  "wake_gate": "up (life-log 07:03, sleep synced)",
-  "health": {
-   "facets": {
-    "sleep_last_h": 6.42,
-    "sleep_prev_h": 5.99,
-    "sleep_28d_h": 7.27,
-    "rem_last_min": 31,
-    "rem_7d_min": 100,
-    "hrv_last": 31,
-    "hrv_28d": 23.9,
-    "rhr_7d": 61.9,
-    "rhr_28d": 65.3,
-    "steps_7d": 5702,
-    "steps_28d": 7417,
-    "ctl": 6.2
-   },
-   "finding": "second short night with very little dreaming sleep; recovery markers still strong; hot home day -> hydration, sun and eye care, indoor movement with the toddler",
-   "line1_subtopic": "睡眠"
-  },
-  "weather": {
-   "source": "Open-Meteo (working again)",
-   "today": "max 34 around 15:00-17:00, UV 9, no rain",
-   "tomorrow": "max 39, gusts ~60",
-   "bom": "Heatwave Warning (VIC) still current",
-   "cfa_central": "MODERATE today, HIGH tomorrow, no TFB",
-   "items": [
-    "三点最热",
-    "明天大风"
-   ]
-  },
-  "calendar": {
-   "personal": "nothing today; kids outing tomorrow 09:00 (shown on the day)",
-   "work": "no events"
-  },
-  "work": {
-   "gmail_48h": "cc thread between colleagues, statements and notifications; nothing important",
-   "citations": "no new scholar alerts"
-  },
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news announcement December 2026",
-    "top_results": [
-     "Calame Feb 2027 (Gematsu, Nov 2026)",
-     "Swordhaven roadmap",
-     "Tainted Grail: A King Foretold spring 2027"
-    ],
-    "used": null,
-    "rejected_because": "shown already, old (Swordhaven 1.0 was Dec 2025) or action"
-   },
-   {
-    "area": 5,
-    "query": "upcoming turn-based party RPG 2027 release date revealed this week",
-    "top_results": [
-     "The Backworld Q2 2027",
-     "Beaten Path 2027 (Gematsu, Aug 5 2026)",
-     "Eternal Anima Mar 4 2027"
-    ],
-    "used": "Beaten Path",
-    "rejected_because": "Backworld horror; Eternal Anima JRPG"
-   },
-   {
-    "area": 5,
-    "query": "RPGWatch news December 2026 (site check: RPGWatch)",
-    "top_results": [
-     "RPGamer round-up Dec 6-13",
-     "RPGFan RPGs coming Dec 13-19"
-    ],
-    "used": null,
-    "rejected_because": "nothing new"
-   },
-   {
-    "area": 2,
-    "query": "RBA interest rate oil price markets news 21 December 2026",
-    "top_results": [
-     "RBA held 4.85% on 8 Dec",
-     "AMP: cuts from Aug 2027"
-    ],
-    "used": null,
-    "rejected_because": "no change this week"
-   },
-   {
-    "area": 35,
-    "query": "Football Manager 26 latest update patch December 2026",
-    "top_results": [
-     "FM26 26.3 (Mar 2026)",
-     "December match engine update (2025)"
-    ],
-    "used": null,
-    "rejected_because": "not new; used tactic and veteran trick instead"
-   },
-   {
-    "area": 32,
-    "query": "Korean jjimjilbang ...; Danish winter sea bathing",
-    "top_results": [
-     "Stars and Stripes Korea jjimjilbang",
-     "VisitDenmark winter bathing"
-    ],
-    "used": "韩国汗蒸; 丹麦冬泳",
-    "rejected_because": null
-   },
-   {
-    "area": 27,
-    "query": "国宝 李相日 戛纳 导演双周 2025",
-    "top_results": [
-     "Kokuho Cannes Directors Fortnight"
-    ],
-    "used": null,
-    "rejected_because": "shown 19 Dec"
-   },
-   {
-    "area": 27,
-    "query": "Pluribus 同乐者 豆瓣 文斯·吉利根",
-    "top_results": [
-     "17173: 《Pluribus》（同乐者）"
-    ],
-    "used": "同乐者",
-    "rejected_because": null
-   },
-   {
-    "area": 27,
-    "query": "第63届金马奖 2026 最佳剧情片",
-    "top_results": [
-     "善男信女 best feature"
-    ],
-    "used": null,
-    "rejected_because": "title too long for the new 4-cell format"
-   },
-   {
-    "area": 27,
-    "query": "旅与日 三宅唱 (x2)",
-    "top_results": [
-     "Locarno Golden Leopard"
-    ],
-    "used": null,
-    "rejected_because": "shown 19 Dec"
-   },
-   {
-    "area": 27,
-    "query": "大濛 陈玉勋",
-    "top_results": [
-     "Golden Horse 62, 11 nominations"
-    ],
-    "used": null,
-    "rejected_because": "shown 20 Dec"
-   },
-   {
-    "area": 27,
-    "query": "小市民系列 动画 第二季",
-    "top_results": [
-     "Shoshimin S2 2025"
-    ],
-    "used": null,
-    "rejected_because": "shown 18 Dec"
-   },
-   {
-    "area": 27,
-    "query": "雷诺阿 早川千绘 戛纳 2025",
-    "top_results": [
-     "TheWrap Renoir review"
-    ],
-    "used": "雷诺阿",
-    "rejected_because": null
-   }
-  ],
-  "searches_note": "RECOMMEND took 8 queries, over the 3-query limit: the new 1+3 character format ruled out most titles and four verified picks turned out to be shown within 30 days",
-  "thoughts": "area 20 not shown (rules)",
-  "corner": {
-   "idiom": "席地幕天",
-   "explanation": "露天而卧",
-   "daoist": [
-    "上善若水",
-    "和光同尘"
-   ],
-   "pet": "酷萨姆斯",
-   "pet_line": "战甲都烫"
-  },
-  "contact": "肯",
-  "scores": [
-   {
-    "item": "三点最热",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "伊朗长夜",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "韩国汗蒸",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "做梦太少",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "午饭加豆",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "今天找肯",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "眼痒冷敷",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "黄瓜补水",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "发张海照",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "鲨鱼上岸",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "不吃游客",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "先买冰棍",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "海把浪花",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "催稿全停",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "剧同乐者",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "晾在沙上",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "四三一二",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "九份夜色",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "娃踩一脚",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "轮回战棋",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "席地幕天",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "碎成笑声",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "天天坚果",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "露天而卧",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "明天大风",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "北边长夜",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "丹麦冬泳",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "冰菊花茶",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "陪娃跳舞",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "问候老肯",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "防晒补涂",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "墨镜护眼",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "聊圣诞假",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "冰箱夜响",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "门自己开",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "有人纳凉",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "林林睡衣",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "院长午睡",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "影雷诺阿",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "爬满糖果",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "续约趁早",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "亲子渡轮",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "奶瓶一歪",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "六角佣兵",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "酷萨姆斯",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "梦也甜了",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "同时起床",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "战甲都烫",
-    "score": 4,
-    "replaced": false
-   }
-  ],
-  "checks": {
-   "12chars": true,
-   "charset": true,
-   "pad_end_only": true,
-   "t2s": true,
-   "fillers": true,
-   "no_dup24h": true,
-   "no_cross_page": true,
-   "layout": true,
-   "privacy": true,
-   "searches_done": true,
-   "festival_in_place": true,
-   "checklist_answered": true
   }
  }
 ]
