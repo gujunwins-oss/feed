@@ -1,5 +1,220 @@
 [
  {
+  "time": "2026-12-23T21:23:00Z",
+  "day_type": "Thursday, Christmas Eve, holiday with family -> home-day rules",
+  "layout": "rules file 23 Dec 10:00Z",
+  "wake_gate": "8:23 run, no log entry today and sleep not yet synced -> up by the 8:23 default; first run after up (morning items)",
+  "health": {
+   "facets": {
+    "sleep_last3_h": [
+     6.43,
+     6.0,
+     6.38
+    ],
+    "sleep_last_night": "not synced yet",
+    "hrv_7d": 28.7,
+    "hrv_28d": 24.4,
+    "rhr_7d": 60.7,
+    "rhr_28d": 64.9,
+    "steps_7d": 5665,
+    "steps_28d": 7100,
+    "stress_index_last": 9.88,
+    "stress_index_28d": 7.83,
+    "ctl": 5.82,
+    "ctl_42d_peak": 8.6,
+    "days_since_session": 4,
+    "min_at_or_above_120_last7d": 16.5
+   },
+   "finding": "recovery above his baseline (HRV up, resting HR down); last night not synced so no sleep verdict; home-day rules so no movement nag, only habits doable with kids around",
+   "line1_subtopic": "恢复"
+  },
+  "weather": {
+   "source": "AccuWeather (Open-Meteo daily limit exceeded)",
+   "today": "max about 19, south wind gusts to 56 km/h, UV extreme around 13:00, thunderstorm possible late tonight",
+   "bom": "marine wind warning; heatwave warning not for his district",
+   "cfa": "Central moderate, no Total Fire Ban",
+   "note": "no danger; morning overview in TODAY"
+  },
+  "calendar": {
+   "personal": "iCal fetched: no events 24-26 Dec",
+   "work": "iCal fetched: no events"
+  },
+  "work": {
+   "gmail_48h": "tutor allocation question from a colleague still unanswered -> 阿克等回 (A) / 阿克问课 (B); rest newsletters and notices",
+   "scholar_alerts": "none new"
+  },
+  "festival": "no row for 24 Dec; Christmas row is tomorrow (eve field ignored)",
+  "moment": "no unused moment within 3 hours",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news December 2026",
+    "top_results": [
+     "Owlcat Isometric Sale 2026",
+     "Swordhaven full launch target December",
+     "December 2026's biggest turn-based RPG releases"
+    ],
+    "used": null,
+    "rejected_because": "sales or older than 7 days; FM slot filled by role names"
+   },
+   {
+    "area": 5,
+    "query": "RPG Codex news Christmas 2026 Pathfinder Pillars Wasteland Underrail update (site check RPG Codex)",
+    "top_results": [
+     "only forum user pages"
+    ],
+    "used": null,
+    "rejected_because": "nothing usable"
+   },
+   {
+    "area": 2,
+    "query": "Australia markets oil RBA news 24 December 2026",
+    "top_results": [
+     "CommBank: shares flat, oil retreats on peace hopes",
+     "AMP: RBA holds at 4.85%"
+    ],
+    "used": null,
+    "rejected_because": "no shock this week"
+   },
+   {
+    "area": 27,
+    "query": "2026 威尼斯电影节 金狮奖 得主 片名",
+    "top_results": [
+     "新华网 2026-09-14 第83届威尼斯电影节闭幕"
+    ],
+    "used": "野马九号",
+    "rejected_because": null
+   },
+   {
+    "area": 27,
+    "query": "横滨购物纪行 动画 评价",
+    "top_results": [
+     "bilibili 横滨购物纪行观后感"
+    ],
+    "used": "横滨购物",
+    "rejected_because": null
+   },
+   {
+    "area": 27,
+    "query": "Sweet Home 1989 Famicom Capcom",
+    "top_results": [
+     "Wikipedia Sweet Home (video game)",
+     "Kotaku: the NES game that inspired Resident Evil"
+    ],
+    "used": "甜蜜之家",
+    "rejected_because": null
+   },
+   {
+    "area": 27,
+    "query": "生息之地 / 古巴战士 / 落语心中 / 雨过山村 / 杭盖 酒歌",
+    "top_results": [
+     "all real"
+    ],
+    "used": null,
+    "rejected_because": "shown within window or too popular"
+   },
+   {
+    "area": "TODAY",
+    "query": "local cafe open Christmas Eve near his location",
+    "top_results": [
+     "OpenTable best breakfast list"
+    ],
+    "used": null,
+    "rejected_because": "could not confirm opening today"
+   }
+  ],
+  "thoughts": {
+   "fresh": "two couplets (dog and ball, cherries), 怪念头 bank pair fitted to Christmas Eve",
+   "library": "humor bank, explore bank, chengyu, corner pools",
+   "live": "not used"
+  },
+  "corner": {
+   "circle": [
+    "福生无量",
+    "百无禁忌"
+   ],
+   "corner8": [
+    "体有金光/覆映吾身"
+   ],
+   "corner1": [
+    "醒晴"
+   ],
+   "idioms": [
+    {
+     "idiom": "担雪填井",
+     "explanation": "徒劳无功"
+    },
+    {
+     "idiom": "不蔓不支",
+     "explanation": "简明扼要"
+    }
+   ],
+   "pets": [
+    {
+     "pet": "铁士官长",
+     "line": "护盾满了"
+    },
+    {
+     "pet": "吉米两牙",
+     "line": "奶酪上供"
+    }
+   ]
+  },
+  "contact": [
+   "婷",
+   "肯"
+  ],
+  "recommend": {
+   "grid12": [
+    "野马九号 (film 2026)",
+    "横滨购物 (anime)",
+    "甜蜜之家 (game 1989)",
+    "望湖楼醉 (poem, 苏轼)"
+   ],
+   "grid21b": [
+    "雪橇之旅 (moment)",
+    "曼波五号 (new artist, angle 15)"
+   ]
+  },
+  "scores": [
+   {
+    "item": "all 96 cells",
+    "score": "4-5",
+    "replaced": [
+     "问婷假期 (near 问源假期 within 24h)",
+     "龙式压胯, 鸽式开臀, 倒箭消肿 (practice within 3 days)",
+     "少盐少腌, 不喝甜饮, 小盘取餐 (tip within 7 days)",
+     "生息之地, 落语心中, 雨过山村, 灰羽联盟, 杭盖酒歌 (within windows)",
+     "樱桃正甜, 绿豆 (season within 30 days)",
+     "洛城, 札幌, 布城, 里约 (city within 3 days or scene within 60)",
+     "清蒸鲈鱼 (dish within 30 days)",
+     "车泰植植 (no Korea)"
+    ]
+   }
+  ],
+  "checks": {
+   "grid12_8x12": true,
+   "grid21_24x4": true,
+   "corner_files": true,
+   "simplified": true,
+   "no_fillers_pointing": true,
+   "no_dup_within_pages": true,
+   "no_dup_24h": true,
+   "privacy": true,
+   "layout": true,
+   "slot_check": true,
+   "searches_logged": true,
+   "read_all_files": true,
+   "pets_new_round_diff_source": true,
+   "idioms_new_30d": true,
+   "explore_new_20d": true,
+   "recommend_logged": true,
+   "songs_new_artists": true,
+   "festival_checked": true,
+   "first_health_subtopic_differs": true
+  }
+ },
+ {
   "time": "2026-12-23T20:23:00Z",
   "day_type": "Thursday, Christmas Eve, holiday with family -> home-day rules",
   "layout": "rules file 23 Dec 10:00Z",
@@ -12292,426 +12507,6 @@
    "layout_ok": true,
    "recommend_new": true,
    "festival_world_now": true
-  }
- },
- {
-  "time": "2026-12-21T00:25:00Z",
-  "actual_start": "2026-12-21T00:23Z",
-  "note": "scheduled 11:23 firing; an earlier run at 00:04Z had already filled this slot, so every item here is new",
-  "day_type": "Monday holiday at family -> home-day rules",
-  "wake_gate": "up (life-log 07:03, sleep synced)",
-  "health": {
-   "facets": {
-    "sleep_last_h": 6.43,
-    "sleep_prev_h": 5.99,
-    "sleep_28d_h": 7.27,
-    "hrv_last": 31,
-    "hrv_28d": 23.9,
-    "rhr_7d": 61.9,
-    "rhr_28d": 65.2,
-    "steps_7d": 5702,
-    "steps_28d": 7417,
-    "min_ge_120_7d": 17,
-    "min_ge_100_7d": 32,
-    "active_days_7d": 4,
-    "ctl": 6.2
-   },
-   "finding": "recovery strong but two short nights and little high-effort time this week; hot afternoon -> cooling, no sugary drinks, short indoor strength tonight, catch up on sleep",
-   "line1_subtopic": "强度"
-  },
-  "weather": {
-   "today": "max 34 around 15-17h, UV 9 (shown 09:23), no rain",
-   "tomorrow": "max 39, gusts about 60 (shown 11:04)",
-   "bom": "Heatwave Warning (VIC) current (heat shown 11:04, within 3 h)",
-   "cfa_central": "no TFB today or tomorrow"
-  },
-  "calendar": {
-   "personal": "no events today; kids outing tomorrow (shown on the day)",
-   "work": "no events"
-  },
-  "work": {
-   "gmail_48h": "one cc thread between colleagues (not for him; sensitive kind), statements and notifications; nothing important",
-   "citations": "no new scholar alerts"
-  },
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG announced release date 2027 news",
-    "top_results": [
-     "Calame Feb 2027 (Gematsu Nov 2026)",
-     "Arisen Force: Vonimir Jan 18 2027 (Gematsu Dec 2026)",
-     "Tainted Grail: A King Foretold spring 2027 (RPG Site)"
-    ],
-    "used": null,
-    "rejected_because": "FM items available, game slot not needed; Calame already shown"
-   },
-   {
-    "area": 5,
-    "query": "Pillars of Eternity OR Pathfinder OR Rogue Trader OR Baldur's Gate news December 2026",
-    "top_results": [
-     "Pillars turn-based mode (old)",
-     "Owlcat 10 years interview"
-    ],
-    "used": null,
-    "rejected_because": "not new"
-   },
-   {
-    "area": 5,
-    "query": "site:rockpapershotgun.com RPG December 2026 (site check: Rock Paper Shotgun)",
-    "top_results": [
-     "RPGamer round-up Dec 6-13",
-     "PC Gamer December archive"
-    ],
-    "used": null,
-    "rejected_because": "nothing new"
-   },
-   {
-    "area": 2,
-    "query": "RBA Fed oil price markets news 21 December 2026",
-    "top_results": [
-     "RBA held 4.85% on 8 Dec",
-     "Westpac market outlook Dec 2026"
-    ],
-    "used": null,
-    "rejected_because": "no change this week"
-   },
-   {
-    "area": 27,
-    "query": "本巴 刘亮程 茅盾文学奖 长篇小说",
-    "top_results": [
-     "中国作家网 2023-08-14 茅奖"
-    ],
-    "used": "本巴",
-    "rejected_because": null
-   },
-   {
-    "area": 27,
-    "query": "棋士 电视剧 2025 王宝强 豆瓣 评分",
-    "top_results": [
-     "腾讯新闻 2025-04-12",
-     "杭州网 2025-03-29"
-    ],
-    "used": "棋士",
-    "rejected_because": null
-   },
-   {
-    "area": 32,
-    "query": "Swedish fika coffee break tradition; Spain siesta afternoon nap custom",
-    "top_results": [
-     "Tasting Table fika",
-     "Culture Trip breaks around the world"
-    ],
-    "used": "瑞典茶歇; 西班午睡",
-    "rejected_because": null
-   },
-   {
-    "area": 35,
-    "query": "Football Manager 26 loan young players development game time tips",
-    "top_results": [
-     "FM official: top tips youth development FM26",
-     "sortitoutsi loan vs keep"
-    ],
-    "used": "小将外租",
-    "rejected_because": null
-   }
-  ],
-  "thoughts": "area 20 not shown (rules)",
-  "corner": {
-   "daoist": [
-    "百无禁忌",
-    "道法自然"
-   ],
-   "idioms": [
-    {
-     "idiom": "一馈十起",
-     "explanation": "事务繁忙"
-    },
-    {
-     "idiom": "澡雪精神",
-     "explanation": "洗净心灵"
-    }
-   ],
-   "pets": [
-    {
-     "pet": "哈杜博阿",
-     "line": "今天查案"
-    },
-    {
-     "pet": "野性希里",
-     "line": "热就瞬移"
-    }
-   ]
-  },
-  "contact": "肯",
-  "scores": [
-   {
-    "item": "伊朗长夜",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "每周两练",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "瑞典茶歇",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "一根香蕉",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "邮箱结冰",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "剧棋士",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "强度偏低",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "睡前臀桥",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "约肯视频",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "弯成小船",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "五二一二",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "平遥古城",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "冰巾敷颈",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "不喝甜饮",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "那边周日",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "早晨咬开",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "哈杜博阿",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "一馈十起",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "影子跟我",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "我停它走",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "先去冲凉",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "香到中午",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "今天查案",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "事务繁忙",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "北边长夜",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "明早燕麦",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "西班午睡",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "红色彩球",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "领导放过",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "书本巴",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "两晚觉短",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "今晚补回",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "给肯留言",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "照见小脸",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "小将外租",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "金继修碗",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "火腿少夹",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "阴凉处坐",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "晒娃新照",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "娃一伸手",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "野性希里",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "澡雪精神",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "驯鹿罢工",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "嫌澳洲热",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "改骑袋鼠",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "它就打转",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "热就瞬移",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "洗净心灵",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "牛油果树/撑一把伞/桂桂蹲下/捡起光斑",
-    "score": 2,
-    "replaced": true
-   },
-   {
-    "item": "挂在夏天",
-    "score": 3,
-    "replaced": true
-   }
-  ],
-  "checks": {
-   "line_len_12": true,
-   "cjk_and_padding": true,
-   "simplified_t2s_unchanged": true,
-   "no_fillers": true,
-   "no_pointing": true,
-   "no_digits_latin": true,
-   "no_cross_page_dup": true,
-   "no_24h_repeat": true,
-   "corner_daoist": true,
-   "searches_logged": true,
-   "read_all_files": true,
-   "health_computed": true,
-   "fm_ok": true,
-   "layout_ok": true,
-   "privacy_ok": true,
-   "recommend_new_half": true
   }
  }
 ]
