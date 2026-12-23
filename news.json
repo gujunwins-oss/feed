@@ -1,72 +1,48 @@
 {
- "updated": "2026-12-23T09:23:00Z",
+ "updated": "2026-12-23T10:23:00Z",
  "day_type": "Wednesday, holiday with family -> home-day rules",
  "health_status": "ok",
  "items": [
   {
-   "title": "先去洗漱",
-   "area": 19,
-   "category": "bedtime",
-   "source": "routine",
+   "title": "十三精灵偷肠摔门",
+   "area": 28,
+   "category": "异国风俗",
+   "source": "explore-bank",
    "url": "",
-   "why": "20:23 wash-and-teeth cue before an early night"
+   "why": "冰岛圣诞前的十三个淘气精灵，偷香肠、摔门的都在其中"
   },
   {
-   "title": "生菜打底",
-   "area": 19,
-   "category": "food",
-   "source": "food log",
-   "url": "",
-   "why": "Dinner bowls built on lettuce instead of rice: a good swap worth keeping"
-  },
-  {
-   "title": "暖脚好睡",
-   "area": 19,
-   "category": "habit",
-   "source": "今日",
-   "url": "",
-   "why": "Cool windy night (feels about 7 degrees after midnight); warm feet help falling asleep"
-  },
-  {
-   "title": "神门安神",
-   "area": 19,
-   "category": "practice",
-   "source": "acupressure",
-   "url": "",
-   "why": "Evening acupressure point traditionally used to settle before sleep"
-  },
-  {
-   "title": "地铺加被",
-   "area": 22,
-   "category": "weather",
-   "source": "AccuWeather",
-   "url": "",
-   "why": "Showers around midnight, gusts near 55 km/h, feels-like about 7 degrees overnight"
-  },
-  {
-   "title": "助教要回",
-   "area": 23,
-   "category": "work",
-   "source": "Gmail",
-   "url": "",
-   "why": "One work email about tutor allocation is waiting for a reply"
-  },
-  {
-   "title": "第一头牛",
+   "title": "惠子凝视",
    "area": 27,
-   "category": "film",
-   "source": "recommend",
+   "category": "电影",
+   "source": "Berlin 2022 Encounters",
    "url": "",
-   "why": "Quiet frontier film about a warm friendship (2019)"
+   "why": "三宅唱的安静拳击片，和他爱的完美的日子同一种日常诗意"
   },
   {
-   "title": "林捧奶瓶|像捧奖杯",
-   "area": 20,
-   "category": "怪念头",
-   "source": "今日",
+   "title": "王牌酒保",
+   "area": 27,
+   "category": "动画",
+   "source": "anibase.net",
+   "url": "https://anibase.net/zh-hans/anime/0129m/%E7%8E%8B%E7%89%8C%E9%85%92%E4%BF%9D",
+   "why": "成年人的深夜小酒馆治愈动画，深夜食堂的气质"
+  },
+  {
+   "title": "赤影战士",
+   "area": 27,
+   "category": "老游戏",
+   "source": "库",
    "url": "",
-   "why": "Fresh shower thought from tonight's last bottle"
+   "why": "红白机一九九零年的忍者动作冷门佳作"
+  },
+  {
+   "title": "日光本质",
+   "area": 27,
+   "category": "歌",
+   "source": "库",
+   "url": "",
+   "why": "睡前慢弦乐，无歌词"
   }
  ],
- "text": "地铺加被视频找肯生在罗马\n先去洗漱生菜打底发完才错\n暖脚好睡神门安神冈山白桃\n暹粒吴哥树根抱寺芬兰桑拿\n后天圣诞问婷近况导师更富\n刷完就躺明早推车迟到全到\n少喝少醒香蕉侧拉咖椰吐司\n伊瓜瀑布晨雾升腾妻笼宿场\n洗净的碗助教要回第一头牛\n排队睡觉长传门将渔舟唱晚\n林捧奶瓶贝丝达顿言近旨远\n像捧奖杯牛仔睡地话浅意深\n路灯站岗排好助教地球运动\n等雨来接冲刺保洁月下独酌\n股评专家肃拳四郎一碧万顷\n自己不买你已睡着碧水无边"
+ "text": "明涂防晒尼克约咖寒窗加班\n身体绷紧放机早睡删了就要\n躲开培根安眠助睡埃及沙浴\n函馆红砖巨树点灯成都豆花\n明天转晴源节日聊知识付费\n带娃满分底子还稳好款断码\n日走八千酱油减半大澳渔村\n布鲁钟楼运河天鹅高野杉道\n雨在路上助教一问惠子凝视\n先派来风边路组织王牌酒保\n窗台花篮暴烈大友回文织锦\n盛满夜空手机缴械相思妙诗\n灯一盏盏一信待回赤影战士\n关进梦里头球球童日光本质\n黔驴技穷全能塞巴舍策追羊\n第三版稿被褥已暖有错就补"
 }
