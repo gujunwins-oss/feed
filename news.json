@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T19:23:00Z",
+"updated": "2026-12-24T20:23:00Z",
 "day_type": "Friday, Christmas Day, public holiday with family -> home-day rules",
 "health_status": "ok",
 "items": [
@@ -20,69 +20,61 @@
 "why": "圣诞当天 B 页节日格"
 },
 {
-"title": "刺心切骨",
-"area": 27,
-"category": "电影",
-"source": "Karlovy Vary 2024",
-"url": "https://en.wikipedia.org/wiki/Pierce_(film)",
-"why": "2024 年新加坡电影，击剑兄弟，冷峻又重情"
+"title": "小雨叩窗",
+"area": 30,
+"category": "诗",
+"source": "今日",
+"url": "",
+"why": "起床前的四言小诗"
 },
 {
-"title": "死亡代理",
+"title": "烟火漫卷",
+"area": 27,
+"category": "小说",
+"source": "迟子建 2020",
+"url": "",
+"why": "哈尔滨烟火气长篇"
+},
+{
+"title": "七宝奇谋",
+"area": 27,
+"category": "老游戏",
+"source": "科乐美 红白机 1986",
+"url": "",
+"why": "红白机冷门好作"
+},
+{
+"title": "朝花夕誓",
 "area": 27,
 "category": "动画",
-"source": "库",
+"source": "冈田麿里 2018",
 "url": "",
-"why": "赛博朋克加伙伴情的冷门老番"
+"why": "关于陪伴长大的动画电影"
 },
 {
-"title": "番茄公主",
+"title": "水槛遣心",
 "area": 27,
-"category": "游戏",
-"source": "Hudson 1988",
-"url": "https://en.wikipedia.org/wiki/Princess_Tomato_in_the_Salad_Kingdom",
-"why": "红白机冷门冒险游戏"
-},
-{
-"title": "羌村三首",
-"area": 27,
-"category": "诗",
+"category": "诗题",
 "source": "杜甫",
 "url": "",
-"why": "战乱后回家团聚的组诗，合节日团圆"
+"why": "细雨鱼儿出那一首"
 },
 {
-"title": "夜曲二号",
+"title": "明日之歌",
 "area": 27,
 "category": "歌",
-"source": "今日",
+"source": "Ólafur Arnalds - Tomorrow's Song",
 "url": "",
-"why": "圣诞清晨他还没起，慢速钢琴无歌词"
+"why": "清晨安静的钢琴弦乐"
 },
 {
-"title": "金色城市",
+"title": "因为爱你",
 "area": 27,
 "category": "歌",
-"source": "今日",
+"source": "Ricchi e Poveri - Sarà perché ti amo",
 "url": "",
-"why": "新乐队，苏联地下摇滚的温柔老歌"
-},
-{
-"title": "爱城城堡",
-"area": 20,
-"category": "世界此刻",
-"source": "今日",
-"url": "",
-"why": "当地平安夜晚上，城堡亮灯"
-},
-{
-"title": "布宜博卡",
-"area": 20,
-"category": "世界此刻",
-"source": "今日",
-"url": "",
-"why": "当地平安夜下午，街头探戈"
+"why": "意大利一曲成名的老歌"
 }
 ],
-"text": "圣诞快乐致电尼克心想事贵\n云压海面浪声放轻手湿没液\n门廊未醒厨房尚凉马赛鱼汤\n爱城城堡灯照岩顶角馆武家\n沙滩圣诞约卡元旦足下起泡\n鸥鸟巡滩沙上无痕麦没打开\n风翻树叶数遍露珠德式面包\n布宜博卡探戈街演毛里求斯\n雨点敲窗老板失联刺心切骨\n练习拆包长传门卫死亡代理\n闻鸡起舞高小琴琴锦天绣地\n闹钟早起礼单我拟布置华美\n彩灯未熄全系休战番茄公主\n和月闲聊下沉后腰羌村三首\n切洋葱时傲埃雷丁麦穗两歧\n全屋都哭霜骑守门年成丰收"
+"text": "圣诞快乐和婷视频礼多人穷\n小雨叩窗彩纸屏息刚加就降\n南风翻页等娃醒来盛冈荞麦\n柏林城门广场人稀圣米格尔\n沙滩圣诞问源过节一笑多皱\n晨光蹑脚海风带盐验证超时\n鸥鸣三声桉叶滴水新山乐高\n墨城天使车流绕柱峨眉禅修\n雨后海面领导放假烟火漫卷\n晾着银光挑射中卫七宝奇谋\n一夜见效巴拉莱卡咳唾成珠\n一夜见底圣诞停火出口成章\n桂把贝壳同事装睡朝花夕誓\n摆成星星倒钩草坪水槛遣心\n冰淇淋在井上织姬云兴霞蔚\n跟你赛跑拒绝下雨云霞绚烂"
 }
