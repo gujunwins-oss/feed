@@ -1,5 +1,209 @@
 [
 {
+"time": "2026-12-24T21:23:00Z",
+"day_type": "Friday, Christmas Day, public holiday with family -> home-day rules",
+"layout": "rules file 24 Dec 07:44Z",
+"wake_gate": "UP: 8:23 run (failing-all fallback) and last night's sleep synced in today's wellness record; first run after up carries the sleep verdict, festival and weather overview",
+"health": {
+"facets": {
+"sleep_last_h": 7.88,
+"sleep_score_last": 81,
+"deep_share": 0.12,
+"rem_share": 0.24,
+"sleep_7d_h": 6.79,
+"sleep_28d_h": 7.16,
+"nights_under_6h_7d": 2,
+"hrv_last": 44,
+"hrv_7d": 36.7,
+"hrv_28d": 26.4,
+"rhr_7d": 59.6,
+"rhr_28d": 64.1,
+"respiration_last": 14.9,
+"ctl": 5.68,
+"ctl_42d_peak": 8.6,
+"days_since_session": 5
+},
+"finding": "best night of the week (near 8 h, deep share normal for him), recovery markers well above baseline; his own note: about 50 minutes of phone in bed delayed sleep -> 睡足八时 / 恢复上佳 / 刷屏少睡; holiday home day so movement only child-friendly (盯娃踮脚) plus a back-rolling stretch after the floor bed",
+"line1_subtopic": "睡眠"
+},
+"weather": {
+"source": "AccuWeather hourly and daily (Open-Meteo daily limit exceeded); BOM RSS; CFA RSS",
+"today": "showers early then sunny, max about 21, UV 11 around 1 pm, gusts to about 43 km/h",
+"bom": "marine wind warning and a Gippsland flood watch only",
+"cfa": "Central moderate, no Total Fire Ban",
+"cell": "紫外爆表 in grid21 TODAY 2"
+},
+"calendar": {
+"personal": "fetched: no events today; kids outings Sat 26 and Sun 27 (shown on the day)",
+"work": "fetched: no events"
+},
+"work": {
+"gmail_48h": "one colleague staffing question already shown many times -> not repeated; rest notices",
+"scholar_alerts": "none new",
+"cell": "all-clear jokes 教务装死 / 邮箱休战"
+},
+"festival": "圣诞 (his own day): page A 圣诞快乐, page B 沙滩圣诞",
+"moment": "08:22 moments line used for page A pair 林穿条纹|像拐杖糖 (timestamp logged)",
+"searches": [
+{
+"area": 5,
+"query": "isometric CRPG news December 2026 announcement release",
+"top_results": [
+"Turn Based Lovers: December 2026's biggest turn-based RPG releases",
+"Calame launches February 2027 (Gematsu, Nov 2026)",
+"Tainted Grail: A King Foretold spring 2027"
+],
+"used": null,
+"rejected_because": "nothing new within 7 days; FM cells filled by role names"
+},
+{
+"area": 5,
+"query": "Rock Paper Shotgun RPG news Christmas 2026 (site check Rock Paper Shotgun)",
+"top_results": [
+"Turn Based Lovers new RPGs Dec 19 2026",
+"PC Gamer December 2026 updates"
+],
+"used": null,
+"rejected_because": "round-ups only"
+},
+{
+"area": 2,
+"query": "RBA interest rate oil price markets news 25 December 2026",
+"top_results": [
+"RBA holds at 4.85% (8 Dec 2026)",
+"AMP Oliver's insights Dec 2026"
+],
+"used": null,
+"rejected_because": "no shock this week"
+},
+{
+"area": 27,
+"query": "Rental Family 中文片名",
+"top_results": [
+"Wikipedia Rental Family"
+],
+"used": null,
+"rejected_because": "mainland title unconfirmed"
+},
+{
+"area": 27,
+"query": "戴复古 江村晚眺",
+"top_results": [
+"钱锺书 宋诗选注·戴复古",
+"Wikisource"
+],
+"used": "江村晚眺",
+"rejected_because": null
+},
+{
+"area": 27,
+"query": "Elevator Action 中文名",
+"top_results": [
+"Wikipedia Elevator Action"
+],
+"used": null,
+"rejected_because": "Chinese name unconfirmed; used 南极冒险 instead"
+},
+{
+"area": 27,
+"query": "白银之匙 荒川弘",
+"top_results": [
+"萌娘百科 银之匙",
+"MyAnimeList Gin no Saji"
+],
+"used": "白银之匙",
+"rejected_because": null
+}
+],
+"thoughts": {
+"fresh": "two couplets, four new humor singles (熟能生忙 时间免费 玩具缺电 开会更新; single banks used up), new pairs 节礼大促|原价先涨 and 驯鹿拉车|从没加薪, photo-moment pair",
+"library": "humor bank, explore bank, chengyu, corner pools, 47 pool, dishes library, health core",
+"live": "not used"
+},
+"corner": {
+"circle": [
+"竹报平安",
+"大道至简"
+],
+"corner8": "福至心灵/喜上眉梢",
+"corner1": "醒喜",
+"idioms": [
+"上和下睦|长幼和睦",
+"共挽鹿车|夫妻同心"
+],
+"pets": [
+"肥羊纲手|总算赌赢",
+"妖媚小青|脱皮我熟"
+],
+"zhenyan": "北斗延生/保身续寿"
+},
+"contact": [
+"肯",
+"丽贝卡"
+],
+"recommend": {
+"grid12": [
+"撒旦探戈 (novel 1985, Nobel 2025 author)",
+"白银之匙 (anime 2013)",
+"南极冒险 (Konami 1983)",
+"江村晚眺 (poem, 戴复古)"
+],
+"grid21b": [
+"美好一天 (moment: Bill Withers, Lovely Day)",
+"晴朗午后 (new artist, angle 19: The Kinks, Sunny Afternoon from Perfect Days)"
+]
+},
+"scores": [
+{
+"item": "all 96 cells",
+"score": "4-5",
+"replaced": [
+"房贷方长, 罗马延期 (humor within 30 days)",
+"恢复满格, 恢复到位, 身体回血 (shown within 24h)",
+"抱娃弓步, 抱娃深蹲 (24h)",
+"备好防晒 / 出门防晒 (same idea within 7 days)",
+"手机出房 idea -> data verdict 刷屏少睡",
+"东京筑地 scene, 雷城, 伦敦, 札幌 (scene 60 days / city 3 days)",
+"审稿过节 (24h)",
+"给卡发图 (contact line used)",
+"婴式松背, 猫牛活脊, 仰卧扭腰 (practice within 3 days)",
+"清仓甩卖 (30 days)",
+"吉朗海滨, 安格尔西, 皇后崖镇, 托基冲浪, 波特灵顿, 十三号滩, 吉朗码头 (nearby within 10 days)",
+"宝石之国, 雪山大地, 地球冒险, 夏夜追凉, 水星领航, 哥特王朝 (windows or seen)",
+"这回赌赢 (pointing word) -> 总算赌赢",
+"心想事成 and recent circle pairs (24h)"
+]
+}
+],
+"checks": {
+"grid12": true,
+"grid12b": true,
+"grid21": true,
+"grid21b": true,
+"grid21_unique": true,
+"pages_unique": true,
+"corner": true,
+"corner8": true,
+"corner1": true,
+"simplified": true,
+"no_fillers_pointers": true,
+"no_24h_repeats": true,
+"privacy_scan": true,
+"slot_check": true,
+"fixed_layout": true,
+"required_searches": true,
+"read_all_files": "newest copy of every log changed since the last run, the new sleep entry, banks, interests, roster list, pet table and both pets' cards, music taste and library",
+"wake_gate_up": true,
+"pets_new_round_diff_source": true,
+"idioms_new_30d": true,
+"explore_new_20d": true,
+"recommend_logged": true,
+"songs_new_artists": true,
+"festival_checked": true,
+"logs_appended": true
+}
+},
+{
 "time": "2026-12-24T20:23:00Z",
 "day_type": "Friday, Christmas Day, public holiday with family -> home-day rules",
 "layout": "rules file 24 Dec 07:44Z",
@@ -10369,287 +10573,6 @@
 "fm_roles_21d": true,
 "corner_daoist_mix": true,
 "poem_images_7d": true
-}
-},
-{
-"time": "2026-12-22T02:23:00Z",
-"day_type": "Tuesday -> home-day rules (no exercise nag)",
-"wake_gate": "up since about 06:50; not first run after up",
-"health": {
-"facets": {
-"sleep_h_last3": [
-5.99,
-6.42,
-6.0
-],
-"sleep_score_today": 44,
-"hrv_latest": 31,
-"hrv_28d": 23.9,
-"rhr_28d": 64.9,
-"steps_yday": 4724,
-"ctl": 6.1,
-"days_since_session": 2,
-"min_ge120_7d": 16.5
-},
-"finding": "three short nights though recovery markers fine; heat 39 -> chilled fruit, cobra/dragonfly yin, olive-oil tip, cheese enough today, half-plate veg, shave in shower (self-care due)",
-"line1_subtopic": "睡眠"
-},
-"weather": {
-"source": "Open-Meteo 38.4 now, max 39, 37 at 19:00, cool change ~midnight, rain from 04:00",
-"bom": "Heatwave Warning current",
-"cfa": "Total Fire Ban Central today"
-},
-"calendar": {
-"personal": "no events next 3 days",
-"work": "no events"
-},
-"work": {
-"gmail_48h": "no important unanswered mail (cc threads, cold enquiry, notices)",
-"scholar_alerts": "none new"
-},
-"festival": "冬至 row -> southern 夏至 as 夏至蝉鸣 on page B TODAY; heat danger takes page A",
-"moment": "12:01 photo (skylight crystals) used for page A 怪念头 pair",
-"searches": [
-{
-"area": 5,
-"query": "isometric CRPG news December 22 2026",
-"top_results": [
-"Owlcat Isometric Sale 2026",
-"Top 10 upcoming isometric RPGs 2027",
-"Wolcen II roadmap (Dec 7)"
-],
-"used": null,
-"rejected_because": "sales/business or older; FM slot filled by role names"
-},
-{
-"area": 5,
-"query": "Owlcat OR Obsidian OR inXile RPG announcement December 2026",
-"top_results": [
-"Owlcat 10 years (Aug 2026)",
-"Obsidian Fallout reports"
-],
-"used": null,
-"rejected_because": "not new this week"
-},
-{
-"area": 5,
-"query": "site:rpgwatch.com December 2026 (site check)",
-"top_results": [
-"RPGamer New Release Round-Up Dec 17 2026",
-"RPGfan RPGs coming Dec 13-19"
-],
-"used": null,
-"rejected_because": "nothing specific for isometric CRPGs"
-},
-{
-"area": 2,
-"query": "Australia markets oil RBA news 22 December 2026",
-"top_results": [
-"RBA holds at 4.85%",
-"Aussie shares flat, oil retreats on peace hopes"
-],
-"used": null,
-"rejected_because": "no shock this week"
-},
-{
-"area": 27,
-"query": "有用的鬼 泰国电影 戛纳 影评人周 大奖",
-"top_results": [
-"Nation Thailand: A Useful Ghost wins Critics' Week grand prize",
-"huxiu review"
-],
-"used": "有用的鬼",
-"rejected_because": null
-},
-{
-"area": 27,
-"query": "植物庄园 Botany Manor 游戏 评价",
-"top_results": [
-"gaming.net zh-cn review",
-"Steam page"
-],
-"used": "植物庄园",
-"rejected_because": null
-},
-{
-"area": 27,
-"query": "杭盖乐队 酒歌",
-"top_results": [
-"last.fm 杭盖 Drinking Song",
-"Wikipedia Hanggai"
-],
-"used": "杭盖酒歌 (angle 3, artist not in library)",
-"rejected_because": null
-}
-],
-"thoughts": {
-"note": "shower thoughts retired; 怪念头 pair from 12:01 photo moment"
-},
-"corner": {
-"circle": [
-"和光同尘",
-"笑门来福"
-],
-"idioms": [
-{
-"idiom": "鼓腹击壤",
-"explanation": "吃饱太平"
-},
-{
-"idiom": "金石交情",
-"explanation": "牢不可破"
-}
-],
-"pets": [
-{
-"pet": "余则成成",
-"line": "车里潜伏"
-},
-{
-"pet": "爱财白姬",
-"line": "想睡开价"
-}
-]
-},
-"contact": [
-"肯",
-"婷"
-],
-"recommend": {
-"A": [
-"辋川闲居 (poem, 王维)",
-"植物庄园 (game, Botany Manor)"
-],
-"B": [
-"有用的鬼 (film, A Useful Ghost 2025)",
-"杭盖酒歌 (song, 杭盖乐队 Drinking Song)"
-]
-},
-"scores": [
-{
-"item": "热到天黑问肯圣诞老板也慌",
-"score": 4,
-"replaced": false
-},
-{
-"item": "缺觉三晚蛇式伸背早到等人",
-"score": 4,
-"replaced": false
-},
-{
-"item": "冰镇樱桃改橄榄油大阪串炸",
-"score": 4,
-"replaced": false
-},
-{
-"item": "纽约自由火炬通明圣淘沙岛",
-"score": 4,
-"replaced": false
-},
-{
-"item": "夏至蝉鸣约婷视频好事多魔",
-"score": 4,
-"replaced": false
-},
-{
-"item": "芝士吃够蜻蜓开腿遥控没电",
-"score": 4,
-"replaced": false
-},
-{
-"item": "菜占半盘冲澡刮胡安吉竹林",
-"score": 4,
-"replaced": false
-},
-{
-"item": "布城查理雕像守桥意式晚步",
-"score": 4,
-"replaced": false
-},
-{
-"item": "热浪把天系里静音辋川闲居",
-"score": 4,
-"replaced": false
-},
-{
-"item": "烤成瓷蓝远射门将植物庄园",
-"score": 4,
-"replaced": false
-},
-{
-"item": "天窗水晶余则成成鼓腹击壤",
-"score": 4,
-"replaced": false
-},
-{
-"item": "囤着彩虹车里潜伏吃饱太平",
-"score": 4,
-"replaced": false
-},
-{
-"item": "南风赶路领导潜水有用的鬼",
-"score": 4,
-"replaced": false
-},
-{
-"item": "半夜敲窗门将保安杭盖酒歌",
-"score": 4,
-"replaced": false
-},
-{
-"item": "宝藏小店爱财白姬金石交情",
-"score": 4,
-"replaced": false
-},
-{
-"item": "没人知道想睡开价牢不可破",
-"score": 4,
-"replaced": false
-},
-{
-"item": "给肯发图 (near-dup 给婷发图)",
-"score": 2,
-"replaced": true
-},
-{
-"item": "勤能补觉/梦醒更累 (within 14 days)",
-"score": 1,
-"replaced": true
-},
-{
-"item": "柠檬 poem (image within 7 days)",
-"score": 2,
-"replaced": true
-},
-{
-"item": "秘密特工 (within 30 days)",
-"score": 1,
-"replaced": true
-}
-],
-"checks": {
-"lines_12": true,
-"cjk_only": true,
-"simplified": true,
-"no_fillers": true,
-"no_pointing": true,
-"no_dup_within_run": true,
-"no_dup_24h": true,
-"layout": true,
-"corner_6": true,
-"slot_check": true,
-"searches_logged": true,
-"privacy": true,
-"read_all_files": true,
-"first_health_subtopic_differs": true,
-"pets_new_round": true,
-"idioms_30d": true,
-"recommend_pool_4": true,
-"moment_used": true,
-"explore_20d": true,
-"humor_14d": true,
-"fm_roles_21d": true,
-"corner_daoist_mix": true
 }
 }
 ]

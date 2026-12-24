@@ -1,80 +1,96 @@
 {
-"updated": "2026-12-24T20:23:00Z",
-"day_type": "Friday, Christmas Day, public holiday with family -> home-day rules",
-"health_status": "ok",
-"items": [
-{
-"title": "圣诞快乐",
-"area": 25,
-"category": "节日",
-"source": "festivals.md",
-"url": "",
-"why": "圣诞当天 A 页节日格"
-},
-{
-"title": "沙滩圣诞",
-"area": 25,
-"category": "节日",
-"source": "festivals.md",
-"url": "",
-"why": "圣诞当天 B 页节日格"
-},
-{
-"title": "小雨叩窗",
-"area": 30,
-"category": "诗",
-"source": "今日",
-"url": "",
-"why": "起床前的四言小诗"
-},
-{
-"title": "烟火漫卷",
-"area": 27,
-"category": "小说",
-"source": "迟子建 2020",
-"url": "",
-"why": "哈尔滨烟火气长篇"
-},
-{
-"title": "七宝奇谋",
-"area": 27,
-"category": "老游戏",
-"source": "科乐美 红白机 1986",
-"url": "",
-"why": "红白机冷门好作"
-},
-{
-"title": "朝花夕誓",
-"area": 27,
-"category": "动画",
-"source": "冈田麿里 2018",
-"url": "",
-"why": "关于陪伴长大的动画电影"
-},
-{
-"title": "水槛遣心",
-"area": 27,
-"category": "诗题",
-"source": "杜甫",
-"url": "",
-"why": "细雨鱼儿出那一首"
-},
-{
-"title": "明日之歌",
-"area": 27,
-"category": "歌",
-"source": "Ólafur Arnalds - Tomorrow's Song",
-"url": "",
-"why": "清晨安静的钢琴弦乐"
-},
-{
-"title": "因为爱你",
-"area": 27,
-"category": "歌",
-"source": "Ricchi e Poveri - Sarà perché ti amo",
-"url": "",
-"why": "意大利一曲成名的老歌"
-}
-],
-"text": "圣诞快乐和婷视频礼多人穷\n小雨叩窗彩纸屏息刚加就降\n南风翻页等娃醒来盛冈荞麦\n柏林城门广场人稀圣米格尔\n沙滩圣诞问源过节一笑多皱\n晨光蹑脚海风带盐验证超时\n鸥鸣三声桉叶滴水新山乐高\n墨城天使车流绕柱峨眉禅修\n雨后海面领导放假烟火漫卷\n晾着银光挑射中卫七宝奇谋\n一夜见效巴拉莱卡咳唾成珠\n一夜见底圣诞停火出口成章\n桂把贝壳同事装睡朝花夕誓\n摆成星星倒钩草坪水槛遣心\n冰淇淋在井上织姬云兴霞蔚\n跟你赛跑拒绝下雨云霞绚烂"
+ "updated": "2026-12-24T21:23:00Z",
+ "day_type": "Friday, Christmas Day, public holiday with family -> home-day rules",
+ "health_status": "ok",
+ "items": [
+  {
+   "title": "圣诞快乐",
+   "area": 25,
+   "category": "节日",
+   "source": "festivals.md",
+   "url": "",
+   "why": "圣诞当天 A 页节日格"
+  },
+  {
+   "title": "沙滩圣诞",
+   "area": 25,
+   "category": "节日",
+   "source": "festivals.md",
+   "url": "",
+   "why": "圣诞当天 B 页节日格"
+  },
+  {
+   "title": "睡足八时",
+   "area": 19,
+   "category": "健康",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "昨夜实睡约七小时五十五分，一周最好"
+  },
+  {
+   "title": "恢复上佳",
+   "area": 19,
+   "category": "健康",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "心率变异远高于四周均值，静息心率偏低"
+  },
+  {
+   "title": "紫外爆表",
+   "area": 22,
+   "category": "天气",
+   "source": "AccuWeather",
+   "url": "",
+   "why": "今天午后紫外线指数到十一，最高约二十一度"
+  },
+  {
+   "title": "撒旦探戈",
+   "area": 27,
+   "category": "小说",
+   "source": "克拉斯诺霍尔卡伊 1985",
+   "url": "",
+   "why": "二〇二五诺奖得主的雨中小说"
+  },
+  {
+   "title": "白银之匙",
+   "area": 27,
+   "category": "动画",
+   "source": "荒川弘 2013",
+   "url": "",
+   "why": "钢之炼金术师作者的农校日常"
+  },
+  {
+   "title": "南极冒险",
+   "area": 27,
+   "category": "老游戏",
+   "source": "科乐美 1983",
+   "url": "",
+   "why": "企鹅赛跑的老红白机游戏"
+  },
+  {
+   "title": "江村晚眺",
+   "area": 27,
+   "category": "诗题",
+   "source": "戴复古",
+   "url": "",
+   "why": "落日潮退白鸟入芦花"
+  },
+  {
+   "title": "美好一天",
+   "area": 27,
+   "category": "歌",
+   "source": "Bill Withers - Lovely Day",
+   "url": "",
+   "why": "圣诞早晨轻快的灵魂乐"
+  },
+  {
+   "title": "晴朗午后",
+   "area": 27,
+   "category": "歌",
+   "source": "The Kinks - Sunny Afternoon",
+   "url": "",
+   "why": "完美的日子里的一首"
+  }
+ ],
+ "text": "圣诞快乐祝肯圣诞熟能生忙\n睡足八时恢复上佳玩具缺电\n刷屏少睡抱膝滚背纽约百吉\n利马海崖滑翔伞飞竹富岛上\n沙滩圣诞卡周三咖时间免费\n午睡廿分虾代火腿开会更新\n盯娃踮脚西瓜补水尾道坂道\n莫城红场新年灯饰威城咖啡\n云把阵雨教务装死撒旦探戈\n收进口袋传中门卫白银之匙\n林穿条纹肥羊纲手上和下睦\n像拐杖糖总算赌赢长幼和睦\n海风拆礼邮箱休战南极冒险\n比娃还急门线厨师江村晚眺\n你人很好妖媚小青共挽鹿车\n但是不要脱皮我熟夫妻同心"
 }
