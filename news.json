@@ -1,200 +1,88 @@
 {
- "updated": "2026-12-24T18:23:00Z",
- "day_type": "Friday, Christmas Day, public holiday with family -> home-day rules",
- "health_status": "ok",
- "items": [
-  {
-   "title": "圣诞快乐",
-   "area": 25,
-   "category": "节日",
-   "source": "festivals.md",
-   "url": "",
-   "why": "圣诞当天 A 页节日格"
-  },
-  {
-   "title": "沙滩圣诞",
-   "area": 25,
-   "category": "节日",
-   "source": "festivals.md",
-   "url": "",
-   "why": "圣诞当天 B 页节日格"
-  },
-  {
-   "title": "给肯语音",
-   "area": 21,
-   "category": "联系",
-   "source": "",
-   "url": "",
-   "why": "圣诞清晨给远方老友发条语音"
-  },
-  {
-   "title": "约源烧烤",
-   "area": 21,
-   "category": "联系",
-   "source": "",
-   "url": "",
-   "why": "夏天约朋友烧烤"
-  },
-  {
-   "title": "蟋蟀收声",
-   "area": 30,
-   "category": "诗",
-   "source": "今日",
-   "url": "",
-   "why": "他还没起，健康格换成四言小诗"
-  },
-  {
-   "title": "斑鸠咕咕",
-   "area": 30,
-   "category": "诗",
-   "source": "今日",
-   "url": "",
-   "why": "他还没起，健康格换成四言小诗"
-  },
-  {
-   "title": "天生我裁",
-   "area": 20,
-   "category": "反向鸡汤",
-   "source": "库",
-   "url": "",
-   "why": "毒舌库单格"
-  },
-  {
-   "title": "收衣就晴",
-   "area": 20,
-   "category": "墨菲定律",
-   "source": "库",
-   "url": "",
-   "why": "早上有阵雨、午后转晴"
-  },
-  {
-   "title": "免排最长",
-   "area": 20,
-   "category": "冷眼旁观",
-   "source": "库",
-   "url": "",
-   "why": "毒舌库单格"
-  },
-  {
-   "title": "躺平也累",
-   "area": 20,
-   "category": "反向鸡汤",
-   "source": "库",
-   "url": "",
-   "why": "毒舌库单格"
-  },
-  {
-   "title": "奥丹汤豆",
-   "area": 28,
-   "category": "百年老店",
-   "source": "explore-bank",
-   "url": "",
-   "why": "京都三百多年的汤豆腐老店"
-  },
-  {
-   "title": "爱奥那岛",
-   "area": 28,
-   "category": "静修住宿",
-   "source": "explore-bank",
-   "url": "",
-   "why": "苏格兰的静修小岛"
-  },
-  {
-   "title": "墨式早餐",
-   "area": 28,
-   "category": "世界早餐",
-   "source": "explore-bank",
-   "url": "",
-   "why": "墨西哥早餐"
-  },
-  {
-   "title": "鼎湖山林",
-   "area": 28,
-   "category": "森林疗法",
-   "source": "explore-bank",
-   "url": "",
-   "why": "广东鼎湖山森林"
-  },
-  {
-   "title": "三藩金门",
-   "area": 20,
-   "category": "世界此地",
-   "source": "",
-   "url": "",
-   "why": "旧金山上午十点半，游客骑车过金门桥"
-  },
-  {
-   "title": "里约科帕",
-   "area": 20,
-   "category": "世界此地",
-   "source": "",
-   "url": "",
-   "why": "里约盛夏下午四点，科帕卡巴纳海滩人满"
-  },
-  {
-   "title": "坠落之声",
-   "area": 27,
-   "category": "电影",
-   "source": "festival-cannes.com",
-   "url": "",
-   "why": "二零二五年戛纳评审团奖"
-  },
-  {
-   "title": "新晴野望",
-   "area": 27,
-   "category": "诗题",
-   "source": "库",
-   "url": "",
-   "why": "王维的诗，雨后初晴，正合今天天气"
-  },
-  {
-   "title": "雪人兄弟",
-   "area": 27,
-   "category": "老游戏",
-   "source": "",
-   "url": "",
-   "why": "一九九零年街机，圣诞应景"
-  },
-  {
-   "title": "三月狮子",
-   "area": 27,
-   "category": "动画",
-   "source": "",
-   "url": "",
-   "why": "三月的狮子，安静的成长故事"
-  },
-  {
-   "title": "老板放假",
-   "area": 23,
-   "category": "工作",
-   "source": "Gmail",
-   "url": "",
-   "why": "近两天没有新的要紧邮件"
-  },
-  {
-   "title": "审稿过节",
-   "area": 23,
-   "category": "工作",
-   "source": "Gmail",
-   "url": "",
-   "why": "近两天没有新的要紧邮件"
-  },
-  {
-   "title": "躺平青雉",
-   "area": 31,
-   "category": "宠物",
-   "source": "宠物名表",
-   "url": "",
-   "why": "本小时宠物：懒懒的冰冻大将"
-  },
-  {
-   "title": "楚云飞飞",
-   "area": 31,
-   "category": "宠物",
-   "source": "宠物名表",
-   "url": "",
-   "why": "半点宠物：亮剑里的儒将"
-  }
- ],
- "text": "圣诞快乐给肯语音天生我裁\n蟋蟀收声百叶渗白收衣就晴\n海雾上岸轻叩后门奥丹汤豆\n三藩金门单车过桥爱奥那岛\n沙滩圣诞约源烧烤免排最长\n斑鸠咕咕瓦上踱步躺平也累\n薄荷沾露指尖生香墨式早餐\n里约科帕海滩爆满鼎湖山林\n糖果手杖老板放假坠落之声\n挂成问号挑射保洁雪人兄弟\n年终奖金躺平青雉十光五色\n传说之物冻住闹钟色彩缤纷\n火鸡未醒审稿过节新晴野望\n烤箱眨眼凌空厨师三月狮子\n头顶星光楚云飞飞鹅行鸭步\n多是旧光楚某贺节慢慢踱步"
+"updated": "2026-12-24T19:23:00Z",
+"day_type": "Friday, Christmas Day, public holiday with family -> home-day rules",
+"health_status": "ok",
+"items": [
+{
+"title": "圣诞快乐",
+"area": 25,
+"category": "节日",
+"source": "festivals.md",
+"url": "",
+"why": "圣诞当天 A 页节日格"
+},
+{
+"title": "沙滩圣诞",
+"area": 25,
+"category": "节日",
+"source": "festivals.md",
+"url": "",
+"why": "圣诞当天 B 页节日格"
+},
+{
+"title": "刺心切骨",
+"area": 27,
+"category": "电影",
+"source": "Karlovy Vary 2024",
+"url": "https://en.wikipedia.org/wiki/Pierce_(film)",
+"why": "2024 年新加坡电影，击剑兄弟，冷峻又重情"
+},
+{
+"title": "死亡代理",
+"area": 27,
+"category": "动画",
+"source": "库",
+"url": "",
+"why": "赛博朋克加伙伴情的冷门老番"
+},
+{
+"title": "番茄公主",
+"area": 27,
+"category": "游戏",
+"source": "Hudson 1988",
+"url": "https://en.wikipedia.org/wiki/Princess_Tomato_in_the_Salad_Kingdom",
+"why": "红白机冷门冒险游戏"
+},
+{
+"title": "羌村三首",
+"area": 27,
+"category": "诗",
+"source": "杜甫",
+"url": "",
+"why": "战乱后回家团聚的组诗，合节日团圆"
+},
+{
+"title": "夜曲二号",
+"area": 27,
+"category": "歌",
+"source": "今日",
+"url": "",
+"why": "圣诞清晨他还没起，慢速钢琴无歌词"
+},
+{
+"title": "金色城市",
+"area": 27,
+"category": "歌",
+"source": "今日",
+"url": "",
+"why": "新乐队，苏联地下摇滚的温柔老歌"
+},
+{
+"title": "爱城城堡",
+"area": 20,
+"category": "世界此刻",
+"source": "今日",
+"url": "",
+"why": "当地平安夜晚上，城堡亮灯"
+},
+{
+"title": "布宜博卡",
+"area": 20,
+"category": "世界此刻",
+"source": "今日",
+"url": "",
+"why": "当地平安夜下午，街头探戈"
+}
+],
+"text": "圣诞快乐致电尼克心想事贵\n云压海面浪声放轻手湿没液\n门廊未醒厨房尚凉马赛鱼汤\n爱城城堡灯照岩顶角馆武家\n沙滩圣诞约卡元旦足下起泡\n鸥鸟巡滩沙上无痕麦没打开\n风翻树叶数遍露珠德式面包\n布宜博卡探戈街演毛里求斯\n雨点敲窗老板失联刺心切骨\n练习拆包长传门卫死亡代理\n闻鸡起舞高小琴琴锦天绣地\n闹钟早起礼单我拟布置华美\n彩灯未熄全系休战番茄公主\n和月闲聊下沉后腰羌村三首\n切洋葱时傲埃雷丁麦穗两歧\n全屋都哭霜骑守门年成丰收"
 }
