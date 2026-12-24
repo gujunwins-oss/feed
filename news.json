@@ -1,64 +1,392 @@
 {
- "updated": "2026-12-24T05:23:00Z",
- "day_type": "Thursday, Christmas Eve, holiday with family -> home-day rules",
- "health_status": "ok",
- "items": [
-  {
-   "title": "今夜放晴",
-   "area": 22,
-   "category": "雨",
-   "source": "Open-Meteo",
-   "url": "",
-   "why": "毛毛雨还在，降雨概率傍晚约六七成，九点后降到三成五以下，半夜归零"
-  },
-  {
-   "title": "海边风大",
-   "area": 22,
-   "category": "风",
-   "source": "Open-Meteo, BOM",
-   "url": "",
-   "why": "阵风约五十公里，气象局发布海上大风警报"
-  },
-  {
-   "title": "停车伸腰",
-   "area": 19,
-   "category": "照顾",
-   "source": "life-log",
-   "url": "",
-   "why": "计划分三天开车回去，长途开车每段停下伸展腰背"
-  },
-  {
-   "title": "备果上路",
-   "area": 19,
-   "category": "饮食",
-   "source": "food-log",
-   "url": "",
-   "why": "担心路上服务区吃不健康，水果和坚果先备好"
-  },
-  {
-   "title": "烤鱼卷饼",
-   "area": 29,
-   "category": "DISH",
-   "source": "库",
-   "url": "",
-   "why": "晚饭新菜：烤鱼加卷心菜丝和牛油果，比牛肉卷饼轻"
-  },
-  {
-   "title": "旅与日子",
-   "area": 27,
-   "category": "film",
-   "source": "Locarno 2025 Golden Leopard",
-   "url": "https://hollywoodreporter.jp/fest/locarno/130566/",
-   "why": "三宅唱新片，二零二五年洛迦诺金豹奖，日常诗意"
-  },
-  {
-   "title": "萨拉热窝",
-   "area": 27,
-   "category": "song",
-   "source": "Trans-Siberian Orchestra",
-   "url": "",
-   "why": "平安夜摇滚管弦版圣诞老歌"
-  }
- ],
- "text": "今夜放晴问源近况学费无涯\n停车伸腰备果上路不备必坏\n烤鱼卷饼屈膝护腰黎巴嫩饼\n卢克王谷热气球飘鞆之浦港\n海边风大问婷跨年稳中求稳\n热敷后腰委中松腰学会改版\n车上备水鲷鱼正肥爪哇草药\n桑岛石城渔船归港格雷韦镇\n彩灯数雨节前无会旅与日子\n数到天黑鱼跃翻译空之境界\n会员积分喷火队长范张鸡黍\n锁住你钱返程作战友情守信\n松树戴星期刊歇业萨拉热窝\n守着礼物直塞司机铃儿叮当\n普莱斯律张之维维读书三余\n少数干活金光挡雨抓闲读书"
+"updated": "2026-12-24T07:23:00Z",
+"day_type": "Thursday, Christmas Eve, holiday with family (home-day rules)",
+"health_status": "ok",
+"items": [
+{
+"title": "夜凉加被",
+"area": 22,
+"category": "晚报",
+"source": "",
+"url": "",
+"why": "今夜最低约十二度，凌晨有雷雨可能"
+},
+{
+"title": "发肯海照",
+"area": 21,
+"category": "联系",
+"source": "",
+"url": "",
+"why": "联系名单轮换"
+},
+{
+"title": "始于堵车",
+"area": 20,
+"category": "HUMOR",
+"source": "",
+"url": "",
+"why": "库"
+},
+{
+"title": "睡眠回升",
+"area": 19,
+"category": "睡眠",
+"source": "",
+"url": "",
+"why": "近三晚睡眠评分依次上升；傍晚海边受凉"
+},
+{
+"title": "温水润喉",
+"area": 19,
+"category": "照顾",
+"source": "",
+"url": "",
+"why": "近三晚睡眠评分依次上升；傍晚海边受凉"
+},
+{
+"title": "演示必崩",
+"area": 20,
+"category": "HUMOR",
+"source": "",
+"url": "",
+"why": "库"
+},
+{
+"title": "早睡防病",
+"area": 19,
+"category": "照顾",
+"source": "",
+"url": "",
+"why": "近三晚睡眠评分依次上升；傍晚海边受凉"
+},
+{
+"title": "甜点小份",
+"area": 19,
+"category": "照顾",
+"source": "",
+"url": "",
+"why": "近三晚睡眠评分依次上升；傍晚海边受凉"
+},
+{
+"title": "秘鲁烤鸡",
+"area": 28,
+"category": "EXPLORE",
+"source": "",
+"url": "",
+"why": "库"
+},
+{
+"title": "东京铁塔",
+"area": 28,
+"category": "EXPLORE",
+"source": "",
+"url": "",
+"why": "库"
+},
+{
+"title": "情侣约会",
+"area": 28,
+"category": "EXPLORE",
+"source": "",
+"url": "",
+"why": "库"
+},
+{
+"title": "建长寺禅",
+"area": 28,
+"category": "EXPLORE",
+"source": "",
+"url": "",
+"why": "库"
+},
+{
+"title": "李子挨杏",
+"area": 30,
+"category": "POEM",
+"source": "",
+"url": "",
+"why": "今日"
+},
+{
+"title": "审稿放假",
+"area": 23,
+"category": "工作",
+"source": "",
+"url": "",
+"why": "没有需要回复的重要邮件"
+},
+{
+"title": "风流一代",
+"area": 27,
+"category": "RECOMMEND",
+"source": "",
+"url": "",
+"why": "推荐池抽取"
+},
+{
+"title": "挤出夏天",
+"area": 30,
+"category": "POEM",
+"source": "",
+"url": "",
+"why": "今日"
+},
+{
+"title": "鱼跃厨师",
+"area": 20,
+"category": "HUMOR",
+"source": "",
+"url": "",
+"why": "库"
+},
+{
+"title": "海兽之子",
+"area": 27,
+"category": "RECOMMEND",
+"source": "",
+"url": "",
+"why": "推荐池抽取"
+},
+{
+"title": "红桶舀海",
+"area": 20,
+"category": "HUMOR",
+"source": "",
+"url": "",
+"why": "库"
+},
+{
+"title": "冰冷卡妙",
+"area": 31,
+"category": "PET",
+"source": "",
+"url": "",
+"why": "本小时宠物"
+},
+{
+"title": "木本水源",
+"area": 25,
+"category": "IDIOM",
+"source": "",
+"url": "",
+"why": "成语库"
+},
+{
+"title": "海没变少",
+"area": 20,
+"category": "HUMOR",
+"source": "",
+"url": "",
+"why": "库"
+},
+{
+"title": "这也叫冷",
+"area": 31,
+"category": "PET",
+"source": "",
+"url": "",
+"why": "本小时宠物"
+},
+{
+"title": "事物根本",
+"area": 25,
+"category": "IDIOM",
+"source": "",
+"url": "",
+"why": "成语库"
+},
+{
+"title": "凌晨雷雨",
+"area": 22,
+"category": "晚报",
+"source": "",
+"url": "",
+"why": "今夜最低约十二度，凌晨有雷雨可能"
+},
+{
+"title": "卡年后咖",
+"area": 21,
+"category": "联系",
+"source": "",
+"url": "",
+"why": "联系名单轮换"
+},
+{
+"title": "吃亏是亏",
+"area": 20,
+"category": "HUMOR",
+"source": "",
+"url": "",
+"why": "库"
+},
+{
+"title": "热澡驱寒",
+"area": 19,
+"category": "照顾",
+"source": "",
+"url": "",
+"why": "近三晚睡眠评分依次上升；傍晚海边受凉"
+},
+{
+"title": "牙线护龈",
+"area": 19,
+"category": "照顾",
+"source": "",
+"url": "",
+"why": "近三晚睡眠评分依次上升；傍晚海边受凉"
+},
+{
+"title": "打扮没约",
+"area": 20,
+"category": "HUMOR",
+"source": "",
+"url": "",
+"why": "库"
+},
+{
+"title": "融心开肩",
+"area": 19,
+"category": "照顾",
+"source": "",
+"url": "",
+"why": "近三晚睡眠评分依次上升；傍晚海边受凉"
+},
+{
+"title": "清蒸茄子",
+"area": 29,
+"category": "DISH",
+"source": "",
+"url": "",
+"why": "库"
+},
+{
+"title": "诺邓古村",
+"area": 28,
+"category": "EXPLORE",
+"source": "",
+"url": "",
+"why": "库"
+},
+{
+"title": "布城广场",
+"area": 28,
+"category": "EXPLORE",
+"source": "",
+"url": "",
+"why": "库"
+},
+{
+"title": "木桶卖鲤",
+"area": 28,
+"category": "EXPLORE",
+"source": "",
+"url": "",
+"why": "库"
+},
+{
+"title": "岩盘浴场",
+"area": 28,
+"category": "EXPLORE",
+"source": "",
+"url": "",
+"why": "库"
+},
+{
+"title": "白昼拖长",
+"area": 30,
+"category": "POEM",
+"source": "",
+"url": "",
+"why": "今日"
+},
+{
+"title": "院长度假",
+"area": 23,
+"category": "工作",
+"source": "",
+"url": "",
+"why": "没有需要回复的重要邮件"
+},
+{
+"title": "最终任务",
+"area": 27,
+"category": "RECOMMEND",
+"source": "",
+"url": "",
+"why": "推荐池抽取"
+},
+{
+"title": "等着驯鹿",
+"area": 30,
+"category": "POEM",
+"source": "",
+"url": "",
+"why": "今日"
+},
+{
+"title": "手抛边锋",
+"area": 20,
+"category": "HUMOR",
+"source": "",
+"url": "",
+"why": "库"
+},
+{
+"title": "两朵栀子",
+"area": 27,
+"category": "RECOMMEND",
+"source": "",
+"url": "",
+"why": "推荐池抽取"
+},
+{
+"title": "再观察下",
+"area": 20,
+"category": "HUMOR",
+"source": "",
+"url": "",
+"why": "库"
+},
+{
+"title": "葛城美里",
+"area": 31,
+"category": "PET",
+"source": "",
+"url": "",
+"why": "本小时宠物"
+},
+{
+"title": "落纸云烟",
+"area": 25,
+"category": "IDIOM",
+"source": "",
+"url": "",
+"why": "成语库"
+},
+{
+"title": "等你犯错",
+"area": 20,
+"category": "HUMOR",
+"source": "",
+"url": "",
+"why": "库"
+},
+{
+"title": "噗哈开饭",
+"area": 31,
+"category": "PET",
+"source": "",
+"url": "",
+"why": "本小时宠物"
+},
+{
+"title": "书法高妙",
+"area": 25,
+"category": "IDIOM",
+"source": "",
+"url": "",
+"why": "成语库"
+}
+],
+"text": "夜凉加被发肯海照始于堵车\n甜点小份温水润喉演示必崩\n早睡防病睡眠回升秘鲁烤鸡\n东京铁塔情侣约会建长寺禅\n凌晨雷雨卡年后咖吃亏是亏\n热澡驱寒牙线护龈打扮没约\n融心开肩清蒸茄子诺邓古村\n布城广场木桶卖鲤岩盘浴场\n李子挨杏审稿放假风流一代\n挤出夏天鱼跃厨师海兽之子\n红桶舀海冰冷卡妙木本水源\n海没变少这也叫冷事物根本\n白昼拖长院长度假最终任务\n等着驯鹿手抛边锋两朵栀子\n再观察下葛城美里落纸云烟\n等你犯错噗哈开饭书法高妙"
 }
