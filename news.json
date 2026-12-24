@@ -1,64 +1,96 @@
 {
- "updated": "2026-12-24T01:23:00Z",
+ "updated": "2026-12-24T02:23:00Z",
  "day_type": "Thursday, Christmas Eve, holiday with family -> home-day rules",
  "health_status": "ok",
  "items": [
   {
-   "title": "明日放晴",
+   "title": "明日易晒",
    "area": 22,
-   "category": "变天",
+   "category": "紫外线",
    "source": "Open-Meteo",
    "url": "",
-   "why": "明天降雨概率很低，最高约十八度"
+   "why": "明天几乎无雨，紫外线指数约九"
   },
   {
-   "title": "风势渐小",
+   "title": "入夜雨停",
    "area": 22,
-   "category": "风",
+   "category": "雨",
    "source": "Open-Meteo",
    "url": "",
-   "why": "阵风午前最强，午后回落到五十多公里"
+   "why": "毛毛雨下到傍晚，入夜后降雨概率降到两成左右"
   },
   {
-   "title": "恢复到位",
+   "title": "心跳省力",
    "area": 19,
    "category": "恢复",
    "source": "intervals.icu",
    "url": "",
-   "why": "压力指数和静息心率都低于四周平均，恢复良好"
+   "why": "静息心率七日均值约六十，低于四周均值约六十四"
   },
   {
-   "title": "水煮胜炸",
+   "title": "深睡占足",
    "area": 19,
-   "category": "饮食",
+   "category": "睡眠",
    "source": "intervals.icu",
    "url": "",
-   "why": "午饭选了水煮饺子而不是油炸"
+   "why": "昨夜约七小时，深睡占比高于他平时"
   },
   {
-   "title": "去酱得分",
+   "title": "炒荷兰豆",
    "area": 19,
    "category": "饮食",
    "source": "今日",
    "url": "",
-   "why": "沙拉的白酱刮掉了"
+   "why": "今天两餐清爽，晚饭加一份绿叶豆荚"
   },
   {
-   "title": "同事等回",
-   "area": 23,
-   "category": "邮件",
-   "source": "Gmail",
+   "title": "非常突然",
+   "area": 27,
+   "category": "电影",
+   "source": "豆瓣",
    "url": "",
-   "why": "一封同事的工作问题还没回复"
+   "why": "银河映像一九九八年冷门犯罪片"
   },
   {
-   "title": "饺像元宝",
-   "area": 20,
-   "category": "怪念头",
-   "source": "今日",
-   "url": "",
-   "why": "午饭饺子的照片"
+   "title": "魍魉之匣",
+   "area": 27,
+   "category": "动画",
+   "source": "MyAnimeList",
+   "url": "https://myanimelist.net/anime/4879",
+   "why": "二〇〇八年推理动画，京极夏彦原著"
+  },
+  {
+   "title": "战斗回路",
+   "area": 27,
+   "category": "游戏",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_Circuit",
+   "why": "卡普空一九九七年街机清版动作"
+  },
+  {
+   "title": "雪中灰烬",
+   "area": 27,
+   "category": "歌曲",
+   "source": "Bandcamp",
+   "url": "https://monoofjapan.bandcamp.com/album/hymn-to-the-immortal-wind",
+   "why": "日本后摇乐队，配下雨的午后"
+  },
+  {
+   "title": "甲贺忍法",
+   "area": 27,
+   "category": "歌曲",
+   "source": "Wikipedia",
+   "url": "https://www.Wikipedia.org/wiki/Onmyo-Za",
+   "why": "日本民谣金属，午后提神"
+  },
+  {
+   "title": "萝卜雕展",
+   "area": 28,
+   "category": "世界此刻",
+   "source": "Smithsonian",
+   "url": "https://www.smithsonianmag.com/travel/why-radish-carving-has-become-popular-holiday-event-oaxaca-180971096/",
+   "why": "瓦哈卡每年十二月二十三日晚的萝卜之夜"
   }
  ],
- "text": "明日放晴约肯视频天将降薪\n恢复到位水煮胜炸刚夸就雨\n去酱得分抱娃踮脚喜多方面\n顺化皇城牛肉粉香布列海疗\n风势渐小卡下周咖岸上加班\n坐扭松背多吃深绿选队最慢\n味噌豆腐夏宜大麦瓜纳华托\n曼谷郑王河船通勤港式茶餐\n雨在玻璃同事等回一场意外\n写了又擦解围翻译跳进水坑\n饺像元宝毁灭公爵陶犬瓦鸡\n一口一锭我即礼物中看无用\n饺子鼓着一信待回影子传说\n一肚子话门线前锋夜泊牛渚\n狼性文化莉霍克爱余妙绕梁\n没有周末雨天我来歌声动听"
+ "text": "明日易晒祝婷平安成功不孝\n炒荷兰豆心跳省力押题不考\n深睡占足跪坐消食龙虎山观\n瓦哈广场萝卜雕展番茄面包\n入夜雨停尼克语音机会内定\n睡法照旧漱口护牙记路就修\n蹲姿陪玩早餐满分波兰原林\n昆明翠湖海鸥抢食罗马咖啡\n豆荚合着阿克催排非常突然\n一排小梦套边保安魍魉之匣\n坚果满墙秃头埼玉语短情长\n松鼠天堂特价才燃话少情深\n灯串缠树同事来信雪中灰烬\n等着天黑扑救前腰甲贺忍法\n买一送一薙切绘里刀过竹解\n价格翻倍饺子及格顺利解决"
 }
