@@ -1,5 +1,203 @@
 [
  {
+  "time": "2026-12-24T03:23:00Z",
+  "day_type": "Thursday, Christmas Eve, holiday with family -> home-day rules",
+  "layout": "rules file 24 Dec 01:00Z",
+  "wake_gate": "up: logs show he got up 08:45; normal mix",
+  "health": {
+   "facets": {
+    "sleep_last_night_h": 6.99,
+    "sleep_score": 80,
+    "rhr_7d": 59.8,
+    "rhr_28d": 64.3,
+    "steps_7d": 5311,
+    "steps_28d": 6697,
+    "ctl": 5.82,
+    "ctl_peak42": 8.6,
+    "days_since_session": 4,
+    "stress_index_today": 5.1
+   },
+   "finding": "afternoon facet: fitness trend dipping (CTL 5.8 vs 42-day peak 8.6, 4 days since last session) -> resume after the holidays, no nagging on a home day; both meals today had vegetables; shower due per self-care log; wrist-free wall sit and side-lying leg raise",
+   "line1_subtopic": "趋势"
+  },
+  "weather": {
+   "source": "Open-Meteo, BOM RSS, CFA RSS",
+   "today": "drizzle, max about 17 (about 6 below December normal), rain chance about 70% to 17:00 easing by 21:00, gusts mid-50s",
+   "tomorrow": "max about 18, rain 0%, UV about 9",
+   "bom": "marine wind warning; flood watch for another region",
+   "cfa": "Central moderate, no TFB"
+  },
+  "calendar": {
+   "personal": "iCal fetched: no events 24-26 Dec",
+   "work": "iCal fetched: no events"
+  },
+  "work": {
+   "gmail_48h": "colleague tutor-allocation question still unanswered; rest notices",
+   "scholar_alerts": "none new"
+  },
+  "festival": "no row for 24 Dec; Christmas not shown the day before",
+  "moment": "no new moment since 12:40 (already used)",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news December 24 2026",
+    "top_results": [
+     "Owlcat Isometric Sale 2026",
+     "Top 10 upcoming isometric RPGs 2027",
+     "Revenge of the Firstborn overview"
+    ],
+    "used": null,
+    "rejected_because": "sales, lists or older than 7 days"
+   },
+   {
+    "area": 5,
+    "query": "Pathfinder Rogue Trader Owlcat Pillars Eternity new RPG announcement December 2026",
+    "top_results": [
+     "Owlcat plans more CRPGs (older)",
+     "Owlcat reveals updates for 2027"
+    ],
+    "used": null,
+    "rejected_because": "older than 7 days; FM cells filled by role names"
+   },
+   {
+    "area": 5,
+    "query": "RPGWatch news Christmas 2026 RPG (site check)",
+    "top_results": [
+     "RPGamer round-up Dec 13-20",
+     "Turn-based RPGs to play Dec 19"
+    ],
+    "used": null,
+    "rejected_because": "round-ups older or not CRPG news"
+   },
+   {
+    "area": 2,
+    "query": "Australia markets oil price RBA news December 24 2026",
+    "top_results": [
+     "CommBank: shares inch lower after RBA hold",
+     "CommBank: oil retreats on peace hopes"
+    ],
+    "used": null,
+    "rejected_because": "no shock this week"
+   },
+   {
+    "area": 27,
+    "query": "Sound of Falling Cannes 2025 jury prize",
+    "top_results": [
+     "Cannes jury prize Sound of Falling"
+    ],
+    "used": null,
+    "rejected_because": "shown within 30 days"
+   },
+   {
+    "area": 27,
+    "query": "Fallen Leaves Kaurismaki Cannes jury prize 2023",
+    "top_results": [
+     "Wikipedia Fallen Leaves",
+     "festival-cannes.com jury prize"
+    ],
+    "used": "枯叶",
+    "rejected_because": null
+   },
+   {
+    "area": 27,
+    "query": "忍者与极道 动画 2025",
+    "top_results": [
+     "natalie.mu",
+     "at-s.com 忍者と極道 第1期"
+    ],
+    "used": "忍者与极道",
+    "rejected_because": null
+   },
+   {
+    "area": 27,
+    "query": "Ghost Cat Anzu Chinese title",
+    "top_results": [
+     "Apple TV 猫妖小杏"
+    ],
+    "used": null,
+    "rejected_because": "mainland title not confirmed; shown within 60 days"
+   },
+   {
+    "area": 27,
+    "query": "Rocket Knight Adventures 1993 Konami",
+    "top_results": [
+     "Wikipedia Rocket Knight Adventures",
+     "Sega Retro"
+    ],
+    "used": "火箭骑士",
+    "rejected_because": null
+   },
+   {
+    "area": 27,
+    "query": "Darker than Black 2007 BONES",
+    "top_results": [
+     "moegirl 黑之契约者"
+    ],
+    "used": null,
+    "rejected_because": "kept for a later run"
+   }
+  ],
+  "thoughts": {
+   "fresh": "two couplets (umbrella dripping, gift ribbon); four humour singles compressed from bank pairs",
+   "library": "humor bank, explore bank, chengyu, corner pools, 47 pool",
+   "live": "not used"
+  },
+  "corner": {
+   "circle": [
+    "吉祥如意",
+    "福满乾坤"
+   ],
+   "corner8": "五福临门/喜气盈门",
+   "corner1": "毅悦",
+   "idioms": [
+    "士饱马腾|兵精粮足",
+    "众川赴海|众力汇聚"
+   ],
+   "pets": [
+    "话痨死侍|四字憋屈",
+    "普雷斯丽|衣品堪忧"
+   ]
+  },
+  "scores": [
+   {
+    "item": "all cells",
+    "score": "4-5",
+    "replaced": [
+     "就是这样 (pointing word)",
+     "空袜挂床, 松针轻落 (stocking and pine images within 7 days)",
+     "桥式提臀, 婴式松背 (within 3 days)",
+     "贝尔海滩, 冒险乐园 (within 10 days)",
+     "秘密特工, 坠落之声, 乒乓, 积雨辋川, 问刘十九 (within windows)",
+     "坂本日常 (seen)"
+    ]
+   }
+  ],
+  "checks": {
+   "grid12": true,
+   "grid12b": true,
+   "grid21": true,
+   "grid21b": true,
+   "grid21_unique": true,
+   "pages_unique_no_cross": true,
+   "corner": true,
+   "corner8": true,
+   "corner1": true,
+   "simplified": true,
+   "no_fillers_pointers": true,
+   "no_24h_repeats": true,
+   "privacy_scan": true,
+   "slot_check": true,
+   "fixed_layout": true,
+   "health_first_subtopic_differs": true,
+   "logs_appended": true,
+   "required_searches": true,
+   "read_all_files": true,
+   "festival_none_today": true,
+   "pet_new_round_member_and_new_line": true,
+   "private_or_secret_in_public_file": false
+  }
+ },
+ {
   "time": "2026-12-24T02:23:00Z",
   "day_type": "Thursday, Christmas Eve, holiday with family -> home-day rules",
   "layout": "rules file 24 Dec 01:00Z",
@@ -11065,227 +11263,6 @@
     "item": "三四二一 (formation, too close to earlier formations)",
     "score": 3,
     "replaced": true
-   }
-  ],
-  "checks": {
-   "lines_12": true,
-   "cjk_only": true,
-   "simplified": true,
-   "cells_4": true,
-   "no_fillers": true,
-   "no_pointing": true,
-   "no_dup_within_run": true,
-   "no_dup_24h": true,
-   "corner_6": true,
-   "layout": true,
-   "searches_logged": true,
-   "privacy": true,
-   "first_health_subtopic_differs": true,
-   "slot_check": true
-  }
- },
- {
-  "time": "2026-12-21T07:23:00Z",
-  "day_type": "holiday at family -> home-day rules",
-  "layout": "revision 21 Dec 14:12 + humor 14:31/14:38 + slot discipline 15:58",
-  "wake_gate": "up",
-  "health": {
-   "facets": {
-    "sleep_last_h": 6.43,
-    "sleep_7d_h": 7.65,
-    "sleep_28d_h": 7.27,
-    "hrv_7d": 28.1,
-    "hrv_28d": 23.9,
-    "rhr_7d": 61.7,
-    "rhr_28d": 65.3,
-    "steps_7d": 6179,
-    "steps_28d": 7417,
-    "ctl": 6.25,
-    "workout_today": false
-   },
-   "finding": "18:23 evening: recovery up this week (HRV 7d above month) as item 1 (subtopic 恢复, differs from 睡眠/压力); week sleep adequate despite two short nights; two days of fried food -> light tomorrow; Yin child's pose; heat -> cool rinse before bed, electrolytes; tips 定时上床, 每周吃鱼; no movement nag (home-day rules, heat)",
-   "line1_subtopic": "恢复"
-  },
-  "weather": {
-   "today": "about 35 now, Heatwave Warning current, tonight min about 25 -> 热夜薄被",
-   "tomorrow": "39, gusts 63"
-  },
-  "calendar": {
-   "personal": "kids outing tomorrow 09:00 -> 木马九点 (18:23 preview)",
-   "work": "no events"
-  },
-  "work": {
-   "gmail_48h": "one prospective research-student enquiry awaiting reply; rest receipts, notices, cc threads",
-   "citations": "no new scholar alerts"
-  },
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG new release announcement December 2026",
-    "top_results": [
-     "Swordhaven full launch December",
-     "Revenge of the Firstborn announced",
-     "Calame Feb 2027 (2026-11)",
-     "Tainted Grail: A King Foretold spring 2027"
-    ],
-    "used": null,
-    "rejected_because": "FM items filled the slot; nothing new this week"
-   },
-   {
-    "area": 5,
-    "query": "RPGWatch news December 21 2026 (site check: RPGWatch)",
-    "top_results": [
-     "RPGamer round-up Dec 6-13",
-     "RPGFan RPGs coming Dec 13-19"
-    ],
-    "used": null,
-    "rejected_because": "not isometric CRPG news"
-   },
-   {
-    "area": 2,
-    "query": "RBA oil price markets news 21 December 2026",
-    "top_results": [
-     "RBA held 4.85% (8 Dec)",
-     "AMP: cuts from Aug 2027"
-    ],
-    "used": null,
-    "rejected_because": "no change this week"
-   },
-   {
-    "area": 32,
-    "query": "Football Manager 26 update patch December 2026",
-    "top_results": [
-     "FM26 confirms December match engine update",
-     "FM26 update 26.1.1"
-    ],
-    "used": null,
-    "rejected_because": "release status unclear; used evergreen tricks"
-   },
-   {
-    "area": 27,
-    "query": "白日之下 2024 电影 金马奖 提名 苦尽柑来 豆瓣",
-    "top_results": [
-     "金像奖赢家《白日之下》",
-     "金像奖2024 白日之下"
-    ],
-    "used": "白日之下; 苦尽柑来",
-    "rejected_because": null
-   }
-  ],
-  "thoughts": "area 20 not shown (rules)",
-  "corner": {
-   "circle": [
-    "岁岁平安",
-    "清静无为"
-   ],
-   "idioms": [
-    {
-     "idiom": "求浆得酒",
-     "explanation": "得过所求"
-    },
-    {
-     "idiom": "东山高卧",
-     "explanation": "隐居安闲"
-    }
-   ],
-   "pets": [
-    {
-     "pet": "雷吉列特",
-     "line": "汗毁发型"
-    },
-    {
-     "pet": "马锡道道",
-     "line": "热浪欠揍"
-    }
-   ]
-  },
-  "contact": "肯",
-  "festival": "冬至 tomorrow; eve field ignored per rules; Yalda already shown today",
-  "scores": [
-   {
-    "item": "replaced poems with repeated images (落日赖在, 蝉, 油桃, 葡萄, 彩虹) and FM 三四三 (shown today)",
-    "score": 2,
-    "replaced": true
-   },
-   {
-    "item": "热夜薄被老肯将睡留句晚安",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "身体回血明天清淡知足常饿",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "婴儿三分定时上床刚坐猫来",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "保加利亚酸奶早餐荷兰骑车",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "木马九点跟肯约聊定个周末",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "一周睡足补电解质吃亏是亏",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "睡前冲凉每周吃鱼最热停电",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "瓷都午后窑火正旺芬兰喝奶",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "毛巾晾在申硕来信白日之下",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "风里变脆半场训话东京钱汤",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "平衡生活雷吉列特求浆得酒",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "两边都欠汗毁发型得过所求",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "冰淇淋在同事冬眠苦尽柑来",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "手心投降角球无敌南翔小笼",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "纯肉香肠马锡道道东山高卧",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "面粉为主热浪欠揍隐居安闲",
-    "score": 4,
-    "replaced": false
    }
   ],
   "checks": {
