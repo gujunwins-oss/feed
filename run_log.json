@@ -1,5 +1,204 @@
 [
 {
+"time": "2026-12-24T23:23:00Z",
+"day_type": "Friday, Christmas Day, public holiday with family -> home-day rules",
+"layout": "rules file 24 Dec 07:44Z",
+"wake_gate": "UP: up since early morning per care and food logs; sleep synced",
+"health": {
+"facets": {
+"sleep_last_h": 7.88,
+"sleep_7d_h": 6.89,
+"sleep_28d_h": 7.12,
+"sleep_debt_7d_h": 0.8,
+"hrv_7d": 39.0,
+"hrv_28d": 26.4,
+"rhr_7d": 59.6,
+"rhr_28d": 64.5,
+"spo2_7d": 96.9,
+"steps_yesterday": 8764,
+"days_since_session": 5,
+"ctl": 5.68,
+"ctl_42d_peak": 8.6,
+"min_ge120_last7d": 7.4
+},
+"finding": "recovery already shown at 08:23; new angle: five days without a session and fitness drifting down from its six-week peak -> child-friendly squats while holding the toddler (home day); week sleep adequate; food: vegetables two days running, only a light breakfast so far and today's coffee already had",
+"line1_subtopic": "趋势"
+},
+"weather": {
+"source": "AccuWeather hourly (Open-Meteo daily limit exceeded); BOM RSS; CFA RSS",
+"today": "sunny, max about 21, UV extreme around 1 pm (already shown today), gusts about 40 km/h, slight shower chance around 6 pm",
+"bom": "marine wind warning, sheep graziers warning and a Gippsland flood watch; nothing for his area",
+"cfa": "no Total Fire Ban",
+"cell": "晴到傍晚 in grid21 TODAY 2"
+},
+"calendar": {
+"personal": "fetched: no events today; kids outings tomorrow (shown on the day)",
+"work": "fetched: no events"
+},
+"work": {
+"gmail_48h": "one colleague staffing question already shown many times -> not repeated; rest notices",
+"scholar_alerts": "none new",
+"cells": [
+"审稿放假",
+"邮箱过节",
+"学院关门"
+]
+},
+"festival": "圣诞 (his own day): page A 圣诞快乐, page B 沙滩圣诞",
+"moment": "09:50 and 10:03 moments lines used: 狐穿毛衣|毛上加毛 (grid12b page A) and 头份礼物|一杯咖啡 (grid21b); timestamps logged",
+"searches": [
+{
+"area": 5,
+"query": "isometric CRPG news announcement late December 2026",
+"top_results": [
+"Calame launches February 2027 (Gematsu, Nov 2026)",
+"Swordhaven: Iron Conspiracy roadmap (Turn Based Lovers)",
+"Tainted Grail: A King Foretold spring 2027"
+],
+"used": null,
+"rejected_because": "nothing new within 7 days; FM cells filled by role names"
+},
+{
+"area": 5,
+"query": "PC Gamer RPG news December 25 2026 (site check PC Gamer)",
+"top_results": [
+"PC Gamer news archive Dec 2026",
+"PC Gamer: December updates and expansions"
+],
+"used": null,
+"rejected_because": "archives and round-ups only"
+},
+{
+"area": 2,
+"query": "oil price markets Fed RBA news Christmas Day 2026",
+"top_results": [
+"RBA holds at 4.85% (8 Dec 2026)",
+"The oil price saves the day (11 Dec 2026)"
+],
+"used": null,
+"rejected_because": "no shock this week"
+},
+{
+"area": 27,
+"query": "先知之歌 保罗·林奇 中文版 布克奖",
+"top_results": [
+"界面新闻: 保罗·林奇凭《先知之歌》获2023布克奖",
+"中国作家网 2024-02-21"
+],
+"used": "先知之歌",
+"rejected_because": null
+},
+{
+"area": 27,
+"query": "家守绮谭 梨木香步 中文版",
+"top_results": [
+"豆瓣读书 家守绮谭",
+"新潮社 家守綺譚"
+],
+"used": "家守绮谭",
+"rejected_because": null
+},
+{
+"area": 27,
+"query": "纪录片 四个春天 陆庆屹 豆瓣",
+"top_results": [
+"澎湃: 《四个春天》",
+"新华网 2019-01-15"
+],
+"used": "四个春天",
+"rejected_because": null
+}
+],
+"thoughts": {
+"fresh": "three couplets; eight new humor singles (single banks used up); two moment 怪念头 pairs; new 冷眼旁观 pair 火鸡上桌|没过过节",
+"library": "humor bank pairs (套话翻译, 魔鬼辞典, 广告真相), explore bank, chengyu, corner pools, 47 pool, dishes library, health core",
+"live": "not used"
+},
+"corner": {
+"circle": [
+"其乐融融",
+"喜气洋洋"
+],
+"corner8": "云在青天/水在瓶中",
+"corner1": "龘和",
+"idioms": [
+"夜雨对床|亲友重逢",
+"云心鹤眼|处世高远",
+"逸兴云飞|豪兴勃发"
+],
+"pets": [
+"磨蹭黄猿|光速抢腿",
+"犟梅丽尔|虾头爆头",
+"磨蹭黄猿|墨镜借你"
+],
+"zhenyan": "行到水穷/坐看云起"
+},
+"contact": [
+"源",
+"肯",
+"丽贝卡"
+],
+"recommend": {
+"grid12": [
+"先知之歌 (novel, 2023 Booker)",
+"四个春天 (documentary 2019)",
+"幽城幻剑 (1999 RPG)",
+"夏日闲放 (poem, 白居易)"
+],
+"grid21b": [
+"家守绮谭 (novel, 梨木香步)",
+"蓝色时期 (anime 2021)",
+"气球大战 (FC 1985)",
+"闲居初夏 (poem, 杨万里)",
+"阳光白酒 (moment: Tim Minchin, White Wine in the Sun)",
+"泰山男孩 (angle 15: Baltimora, Tarzan Boy)"
+]
+},
+"scores": [
+{
+"item": "all 96 cells",
+"score": "4-5",
+"replaced": [
+"日挂中天, 我仍在此, 重启人生, 海的开始, 爱情神话, 白塔之光, 春江水暖 (30 days)",
+"平家物语, 精灵守护, 灰羽联盟, 宝石之国, 春宵苦短 (shown)",
+"月风魔传, 赤影战士 (90 days)",
+"夏日南亭, 渭川田家, 夏夜追凉, 积雨辋川, 初夏睡起, 山亭夏日, 夏昼偶作 (90 days)",
+"波特灵顿 (nearby 10 days)",
+"节餐慢嚼 (same idea as 多嚼慢咽 within 7 days)",
+"鱼跃厨师 (21 days)",
+"彩纸, 南风, 狐 poem images (7 days)",
+"Waitresses, Lou Bega, Macarena, Rainbow already in songs.txt; O-Zone in his library"
+]
+}
+],
+"checks": {
+"grid12": true,
+"grid12b": true,
+"grid21": true,
+"grid21b": true,
+"grid21_unique": true,
+"pages_unique": true,
+"corner": true,
+"corner8": true,
+"corner1": true,
+"simplified": true,
+"no_fillers_pointers": true,
+"privacy_scan": true,
+"slot_check": true,
+"fixed_layout": true,
+"required_searches": true,
+"read_all_files": "changed health files (food, life, care, medication, sleep routine, self-care, eating), moments, interests, roster list, pet table and both pets cards, banks, health core, dishes, festivals, poem guide, music taste and library",
+"wake_gate_up": true,
+"pets_new_round_diff_source": true,
+"idioms_new_30d": true,
+"explore_new_20d": true,
+"recommend_logged": true,
+"songs_new_artists": true,
+"festival_checked": true,
+"logs_appended": true
+}
+},
+{
 "time": "2026-12-24T22:23:00Z",
 "day_type": "Friday, Christmas Day, public holiday with family -> home-day rules",
 "layout": "rules file 24 Dec 07:44Z",
@@ -10181,298 +10380,6 @@
 "poem_images_7d": true,
 "practice_3d": true,
 "songs_txt": true
-}
-},
-{
-"time": "2026-12-22T04:23:00Z",
-"day_type": "Tuesday -> home-day rules (no exercise nag)",
-"wake_gate": "up since about 06:50; not first run after up",
-"health": {
-"facets": {
-"sleep_h_last3": [
-5.99,
-6.42,
-6.0
-],
-"hrv_7d": 28.1,
-"hrv_28d": 23.9,
-"resting_hr_last3": [
-58,
-59,
-59
-],
-"resting_hr_28d": 64.9,
-"stress_index_today": 5.19,
-"steps_7d": 5971,
-"ctl": 6.1,
-"ctl_42d_peak": 8.6,
-"days_since_session": 2,
-"new_activities": 0
-},
-"finding": "recovery holding despite three short nights (HRV up, resting HR down); 39 degrees, solo childcare -> seated acupressure, mint water, tomato snack, early night, light dinner, cold face splash",
-"line1_subtopic": "恢复"
-},
-"weather": {
-"source": "Open-Meteo 39 now; 32 at 22:00, ~21.5 by midnight; tomorrow max 24, rain 100% from 05:00, gusts to 89",
-"bom": "Heatwave Warning current",
-"cfa": "Total Fire Ban Central today (TFB last shown 09:23, >3 h)"
-},
-"calendar": {
-"personal": "kids outing 09:00 already started; none next two days",
-"work": "no events"
-},
-"work": {
-"gmail_48h": "no important unanswered mail (cc threads, cold enquiry, notices, bills)",
-"scholar_alerts": "none new"
-},
-"festival": "冬至 row -> southern 夏至 on page B TODAY (TFB danger takes page A)",
-"moment": "15:13 photo used for page A 怪念头 pair",
-"searches": [
-{
-"area": 5,
-"query": "isometric CRPG announcement release date news this week December 2026",
-"top_results": [
-"Wolcen II 2027 roadmap (Dec 7)",
-"Calame launches February 2027 (Nov)",
-"RPGamer Round-Up Dec 6-13"
-],
-"used": null,
-"rejected_because": "older than 7 days or not isometric; FM slot filled by role names"
-},
-{
-"area": 5,
-"query": "Baldur's Gate Pillars Divinity Larian Obsidian RPG news December 2026",
-"top_results": [
-"Larian promises over an hour of Divinity gameplay in 2027 (Dec 15)"
-],
-"used": null,
-"rejected_because": "FM role names take priority; older than this week"
-},
-{
-"area": 5,
-"query": "site:rockpapershotgun.com RPG December 2026 (site check)",
-"top_results": [
-"PC Gamer December archive",
-"RPGamer Round-Up"
-],
-"used": null,
-"rejected_because": "nothing specific"
-},
-{
-"area": 2,
-"query": "Australia RBA oil markets news 22 December 2026",
-"top_results": [
-"RBA holds at 4.85% (Dec 8)",
-"AMP: cuts from Aug 2027"
-],
-"used": null,
-"rejected_because": "no shock this week"
-},
-{
-"area": 27,
-"query": "情感价值 约阿希姆·提尔 戛纳评审团大奖 Sentimental Value",
-"top_results": [
-"Cannes 2025 Grand Prix",
-"sina 2026-07 article"
-],
-"used": "情感价值 (film, 2025)",
-"rejected_because": null
-},
-{
-"area": 27,
-"query": "Spiritfarer 灵魂旅人 游戏",
-"top_results": [
-"douban: 灵魂旅者 Spiritfarer"
-],
-"used": "灵魂旅者 (game, 2020)",
-"rejected_because": null
-},
-{
-"area": 27,
-"query": "韦应物 夏至避暑北池 全文",
-"top_results": [
-"weather.com.cn 夏至 poems",
-"wikisource 韦江州集"
-],
-"used": "夏至避暑 (poem, 韦应物 夏至避暑北池)",
-"rejected_because": null
-},
-{
-"area": 27,
-"query": "Modena City Ramblers Bella Ciao 啊朋友再见",
-"top_results": [
-"Wikipedia Bella ciao",
-"last.fm MCR Bella ciao"
-],
-"used": "朋友再见 (song, angle 11, artist not in library)",
-"rejected_because": null
-}
-],
-"thoughts": {
-"note": "shower thoughts retired; 怪念头 pair from 15:13 photo moment"
-},
-"corner": {
-"circle": [
-"扎西德勒",
-"寿比南山"
-],
-"idioms": [
-{
-"idiom": "道旁苦李",
-"explanation": "无人看重"
-},
-{
-"idiom": "景星庆云",
-"explanation": "吉祥之兆"
-}
-],
-"pets": [
-{
-"pet": "孤傲宫二",
-"line": "以静制热"
-},
-{
-"pet": "菲瓦伦丁",
-"line": "赌半夜凉"
-}
-]
-},
-"contact": [
-"肯",
-"丽贝卡"
-],
-"recommend": {
-"A": [
-"夏至避暑 (poem)",
-"灵魂旅者 (game)"
-],
-"B": [
-"情感价值 (film)",
-"朋友再见 (song)"
-]
-},
-"scores": [
-{
-"item": "全天禁火约肯周末知足常穷",
-"score": 4,
-"replaced": false
-},
-{
-"item": "恢复稳住承山松腿律师稳赢",
-"score": 4,
-"replaced": false
-},
-{
-"item": "薄荷冰水番茄解馋日本柚浴",
-"score": 4,
-"replaced": false
-},
-{
-"item": "西安钟楼泡馍掰馍梅里达城",
-"score": 4,
-"replaced": false
-},
-{
-"item": "夏至晚霞卡发海照船到桥修",
-"score": 4,
-"replaced": false
-},
-{
-"item": "今晚补觉劳宫安神白衣必脏",
-"score": 4,
-"replaced": false
-},
-{
-"item": "冷水洗脸晚饭清淡克里特菜",
-"score": 4,
-"replaced": false
-},
-{
-"item": "德里红堡冬雾未散槟城煎饼",
-"score": 4,
-"replaced": false
-},
-{
-"item": "冰棍滴答合作失联夏至避暑",
-"score": 4,
-"replaced": false
-},
-{
-"item": "替夏数秒影子前锋灵魂旅者",
-"score": 4,
-"replaced": false
-},
-{
-"item": "林是驯鹿孤傲宫二道旁苦李",
-"score": 4,
-"replaced": false
-},
-{
-"item": "桂是雪橇以静制热无人看重",
-"score": 4,
-"replaced": false
-},
-{
-"item": "黄鸭划过无人催你情感价值",
-"score": 4,
-"replaced": false
-},
-{
-"item": "澡盆小海拦截司机朋友再见",
-"score": 4,
-"replaced": false
-},
-{
-"item": "天气预报菲瓦伦丁景星庆云",
-"score": 4,
-"replaced": false
-},
-{
-"item": "错了照播赌半夜凉吉祥之兆",
-"score": 4,
-"replaced": false
-},
-{
-"item": "法人长午 (法人 reads as legal person)",
-"score": 2,
-"replaced": true
-},
-{
-"item": "节能通宵 (same joke as a pair option)",
-"score": 3,
-"replaced": true
-},
-{
-"item": "说晴就雨 (two forecast jokes on page B)",
-"score": 3,
-"replaced": true
-}
-],
-"checks": {
-"lines_12": true,
-"cjk_only": true,
-"simplified": true,
-"no_fillers": true,
-"no_pointing": true,
-"no_dup_within_run": true,
-"no_dup_24h": true,
-"corner_6": true,
-"layout": true,
-"slot_check": true,
-"searches_logged": true,
-"privacy": true,
-"read_all_files": true,
-"first_health_subtopic_differs": true,
-"pets_new_round": true,
-"idioms_30d": true,
-"recommend_pool_4": true,
-"moment_used": true,
-"explore_20d": true,
-"humor_14d": true,
-"fm_roles_21d": true,
-"corner_daoist_mix": true,
-"poem_images_7d": true,
-"practice_3d": true
 }
 }
 ]

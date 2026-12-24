@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T22:23:00Z",
+ "updated": "2026-12-24T23:23:00Z",
  "day_type": "Friday, Christmas Day, public holiday with family -> home-day rules",
  "health_status": "ok",
  "items": [
@@ -20,125 +20,85 @@
    "why": "圣诞当天 B 页节日格"
   },
   {
-   "title": "午后放晴",
-   "area": 22,
-   "category": "天气",
-   "source": "AccuWeather",
-   "url": "",
-   "why": "上午零星阵雨，午后转晴"
-  },
-  {
-   "title": "先吃早饭",
+   "title": "体能在掉",
    "area": 19,
-   "category": "健康",
-   "source": "今日",
-   "url": "",
-   "why": "起床后还没吃早饭"
-  },
-  {
-   "title": "步数回升",
-   "area": 19,
-   "category": "健康",
+   "category": "趋势",
    "source": "intervals.icu",
    "url": "",
-   "why": "昨天步数高于近七天平均"
+   "why": "五天没有训练，体能指标从六周高点约八点六降到约五点七"
   },
   {
-   "title": "睡点不变",
+   "title": "抱娃深蹲",
    "area": 19,
-   "category": "健康",
-   "source": "10-health-core",
+   "category": "活动",
+   "source": "intervals.icu",
    "url": "",
-   "why": "作息规律（强证据）"
+   "why": "假日在家带娃，只给能抱着孩子做的动作"
   },
   {
-   "title": "饭后推车",
+   "title": "连吃蔬菜",
    "area": 19,
-   "category": "健康",
+   "category": "饮食",
    "source": "今日",
    "url": "",
-   "why": "节日家宴后推车散步"
+   "why": "近两天每餐都有蔬菜，给个肯定"
   },
   {
-   "title": "汽水换水",
+   "title": "咖啡到此",
    "area": 19,
-   "category": "健康",
+   "category": "饮食",
    "source": "今日",
    "url": "",
-   "why": "节日饮料多，换白水"
+   "why": "今天的一杯已喝，下午咖啡容易推迟入睡"
   },
   {
-   "title": "蔬菜先吃",
+   "title": "本周睡够",
    "area": 19,
-   "category": "健康",
-   "source": "10-health-core",
+   "category": "睡眠",
+   "source": "intervals.icu",
    "url": "",
-   "why": "多蔬菜（强证据）"
+   "why": "七天平均约六点九小时，一周睡眠欠账不到一小时"
   },
   {
-   "title": "有用的鬼",
+   "title": "晴到傍晚",
+   "area": 22,
+   "category": "早报",
+   "source": "AccuWeather",
+   "url": "",
+   "why": "今天晴，最高约二十一度，傍晚有阵雨可能"
+  },
+  {
+   "title": "先知之歌",
    "area": 27,
-   "category": "推荐",
-   "source": "Cannes 2025 Critics Week",
-   "url": "",
-   "why": "泰国黑色喜剧，2025 戛纳影评人周大奖"
+   "category": "小说",
+   "source": "界面新闻",
+   "url": "https://m.jiemian.com/article/10450225.html",
+   "why": "二〇二三年布克奖小说"
   },
   {
-   "title": "落语心中",
+   "title": "四个春天",
    "area": 27,
-   "category": "动画",
-   "source": "anime",
-   "url": "",
-   "why": "昭和元禄落语心中，成人向落语故事"
+   "category": "纪录片",
+   "source": "澎湃新闻",
+   "url": "https://m.thepaper.cn/newsDetail_forward_2812147",
+   "why": "温暖的家庭纪录片，适合节日"
   },
   {
-   "title": "成龙踢馆",
+   "title": "家守绮谭",
    "area": 27,
-   "category": "老游戏",
-   "source": "game",
-   "url": "",
-   "why": "1990 年 Hudson 红白机/PCE 动作游戏"
+   "category": "小说",
+   "source": "豆瓣读书",
+   "url": "https://book.douban.com/subject/37462177/",
+   "why": "安静的志怪小说，和虫师同一种气味"
   },
   {
-   "title": "归嵩山作",
-   "area": 27,
-   "category": "诗题",
-   "source": "poem",
+   "title": "狐穿毛衣",
+   "area": 20,
+   "category": "怪念头",
+   "source": "今日",
    "url": "",
-   "why": "王维五律"
-  },
-  {
-   "title": "肉汁做法",
-   "area": 27,
-   "category": "歌",
-   "source": "song",
-   "url": "",
-   "why": "圣诞家宴的澳洲圣诞歌"
-  },
-  {
-   "title": "加州旅馆",
-   "area": 27,
-   "category": "歌",
-   "source": "song",
-   "url": "",
-   "why": "弗拉门戈版加州旅馆"
-  },
-  {
-   "title": "扑救边锋",
-   "area": 32,
-   "category": "足球经理",
-   "source": "fm_roles",
-   "url": "",
-   "why": "反差位置名"
-  },
-  {
-   "title": "盯人厨师",
-   "area": 32,
-   "category": "足球经理",
-   "source": "fm_roles",
-   "url": "",
-   "why": "反差后勤名"
+   "why": "今早拆礼物的照片：穿毛衣的小狐狸"
   }
  ],
- "text": "圣诞快乐短信尼克吃堑长胖\n先吃早饭步数回升果酱朝下\n蝴蝶开胯睡点不变冲绳荞麦\n雅典卫城夜灯照石圣雅各路\n沙滩圣诞婷周日聊好事磨没\n饭后推车汽水换水穿白必脏\n鸽式开臀蔬菜先吃天津煎饼\n重庆洪崖江雾未散白川乡村\n阵雨刚走邮箱无事有用的鬼\n草尖挂灯扑救边锋落语心中\n自助餐里不知火舞旧雨新知\n胃先投降扇火烤鸡老友新朋\n蝉声一响领导放过成龙踢馆\n夏天开门盯人厨师归嵩山作\n健身年卡大崎娜娜纶巾羽扇\n慈善捐款颂歌太乖神态从容"
+ "text": "圣诞快乐源周末聊礼尚往贷\n体能在掉抱娃深蹲合影必眨\n太冲消气酸菜鱼片莫干山居\n宫岛鸟居晨光映海河内河粉\n沙滩圣诞肯周日聊早起多活\n连吃蔬菜咖啡到此拍娃必糊\n午饭吃饱烤肉去肥安提瓜城\n魁城城堡雪夜灯火京都烤饼\n拉炮一响审稿放假先知之歌\n人人称王鱼跃保洁四个春天\n狐穿毛衣磨蹭黄猿夜雨对床\n毛上加毛光速抢腿亲友重逢\n咖啡冒烟邮箱过节幽城幻剑\n写着早安内切翻译夏日闲放\n清仓甩卖犟梅丽尔云心鹤眼\n天天清仓虾头爆头处世高远"
 }
