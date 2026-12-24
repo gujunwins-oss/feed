@@ -1,5 +1,175 @@
 [
 {
+"time": "2026-12-24T22:23:00Z",
+"day_type": "Friday, Christmas Day, public holiday with family -> home-day rules",
+"layout": "rules file 24 Dec 07:44Z",
+"wake_gate": "UP: care log shows him feeding the baby at 08:29 and last night's sleep synced",
+"health": {
+"facets": {
+"sleep_last_h": 7.88,
+"sleep_7d_h": 6.89,
+"sleep_28d_h": 7.16,
+"nights_under_6h_7d": 2,
+"hrv_last": 44,
+"hrv_7d": 39.0,
+"hrv_28d": 26.4,
+"rhr_7d": 59.6,
+"rhr_28d": 64.5,
+"steps_yesterday": 8764,
+"steps_7d": 5804,
+"steps_28d": 6894,
+"respiration_7d": 15.1,
+"days_since_session": 5,
+"ctl": 5.68
+},
+"finding": "same night as the 08:23 run (sleep and recovery already shown) -> new angles: breakfast not yet eaten, steps back above his week average, keep the usual bedtime after the holiday (phone-in-bed delay noted in his own log), Christmas feast habits (pram walk after lunch, water instead of soda, vegetables first); home day so only child-friendly movement",
+"line1_subtopic": "饮食"
+},
+"weather": {
+"source": "AccuWeather hourly and daily (Open-Meteo daily limit exceeded); BOM RSS; CFA RSS",
+"today": "a shower or two early, sunny from late morning, max about 21, UV peak 11 at 1 pm already shown, gusts about 40 km/h",
+"bom": "marine wind warning and a Gippsland flood watch only",
+"cfa": "Central moderate, no Total Fire Ban",
+"cell": "午后放晴 in grid21 TODAY 2"
+},
+"calendar": {
+"personal": "no events today; kids outings tomorrow and Sunday (shown on the day; previews already ran)",
+"work": "fetched, no events"
+},
+"work": {
+"gmail_48h": "one colleague staffing question already shown many times -> not repeated; rest are notices",
+"cell": "all-clear jokes 邮箱无事 / 领导放过"
+},
+"festival": "圣诞 (his own day): page A 圣诞快乐, page B 沙滩圣诞",
+"moment": "no unused moments line in the last 3 hours (08:22 already used)",
+"searches": [
+{
+"area": 5,
+"query": "isometric CRPG news announcement December 2026",
+"top_results": [
+"Swordhaven: Iron Conspiracy roadmap (Turn Based Lovers)",
+"Calame launches February 2027 (Gematsu, Nov 2026)",
+"Tainted Grail: A King Foretold spring 2027"
+],
+"used": null,
+"rejected_because": "nothing new within 7 days; FM cells filled by role names"
+},
+{
+"area": 5,
+"query": "RPGWatch news December 24 2026 RPG (site check RPGWatch)",
+"top_results": [
+"RPGamer Round-Up Dec 13-20 2026",
+"RPGamer New Release Round-Up Dec 17 2026"
+],
+"used": null,
+"rejected_because": "round-ups only"
+},
+{
+"area": 2,
+"query": "oil price stock market RBA news 25 December 2026",
+"top_results": [
+"CommBank: Aussie shares flat, oil retreats on peace hopes",
+"RBA holds at 4.85%"
+],
+"used": null,
+"rejected_because": "no shock this week"
+},
+{
+"area": 27,
+"query": "有用的鬼 A Useful Ghost 泰国 戛纳 影评人周",
+"top_results": [
+"Variety review (Cannes 2025)",
+"Screen Daily review",
+"Yahoo: quirky Cannes winner"
+],
+"used": "有用的鬼",
+"rejected_because": null
+}
+],
+"thoughts": {
+"fresh": "two couplets, four new humor singles (single banks used up), new 冷眼旁观 pair 包装最美|最先扔掉",
+"library": "humor bank pairs, explore bank, chengyu, corner pools, 47 pool, dishes library, health core",
+"live": "not used"
+},
+"corner": {
+"circle": [
+"平安喜乐",
+"五福临门"
+],
+"corner8": "云卷云舒/潮起潮落",
+"corner1": "起福",
+"idioms": [
+"旧雨新知|老友新朋",
+"纶巾羽扇|神态从容"
+],
+"pets": [
+"不知火舞|扇火烤鸡",
+"大崎娜娜|颂歌太乖"
+],
+"zhenyan": "星垂平野/月涌大江"
+},
+"contact": [
+"尼克",
+"婷"
+],
+"recommend": {
+"grid12": [
+"有用的鬼 (Thai film 2025, Cannes Critics Week Grand Prize)",
+"落语心中 (anime 2016)",
+"成龙踢馆 (Hudson 1990)",
+"归嵩山作 (poem, 王维)"
+],
+"grid21b": [
+"肉汁做法 (moment: Paul Kelly, How to Make Gravy)",
+"加州旅馆 (new artist, angle 11: Gipsy Kings)"
+]
+},
+"scores": [
+{
+"item": "all 96 cells",
+"score": "4-5",
+"replaced": [
+"情感价值, 秘密特工, 狂野时代, 哈姆奈特 (30 days)",
+"电脑线圈, 海兽之子 (60 days)",
+"影子传说, 古巴战士, 迷宫组曲 (90 days)",
+"夏日山中, 终南别业 (90 days)",
+"贝尔海滩, 圣伦纳兹, 简朱克滩, 隆斯灯塔 area (nearby 10 days)",
+"纽约洛克, 檀岛威基, 狮城滨海, 杭州西湖, 东京 (city 3 days)",
+"知足常穷, 带伞必晴 (30 days)",
+"午宴八分, 海边加衣, 姜茶暖胃, 少盐少腌 (same idea within 7 days)",
+"清蒸鲈鱼, 番茄虾仁 (30 days / same idea today)",
+"Vince Guaraldi, Altın Gün, Bruce Hornsby picks already in songs.txt"
+]
+}
+],
+"checks": {
+"grid12": true,
+"grid12b": true,
+"grid21": true,
+"grid21b": true,
+"grid21_unique": true,
+"pages_unique": true,
+"corner": true,
+"corner8": true,
+"corner1": true,
+"simplified": true,
+"no_fillers_pointers": true,
+"privacy_scan": true,
+"slot_check": true,
+"fixed_layout": true,
+"required_searches": true,
+"read_all_files": "health folder files changed since last run (care, medication, sleep routine), plus food, life, self-care logs, moments, interests, roster list, pet table and both pets cards, banks, health core, dishes, festivals, poem guide, music taste and library",
+"wake_gate_up": true,
+"pets_new_round_diff_source": true,
+"idioms_new_30d": true,
+"explore_new_20d": true,
+"recommend_logged": true,
+"songs_new_artists": true,
+"festival_checked": true,
+"logs_appended": true
+}
+},
+{
 "time": "2026-12-24T21:23:00Z",
 "day_type": "Friday, Christmas Day, public holiday with family -> home-day rules",
 "layout": "rules file 24 Dec 07:44Z",
@@ -10303,276 +10473,6 @@
 "corner_daoist_mix": true,
 "poem_images_7d": true,
 "practice_3d": true
-}
-},
-{
-"time": "2026-12-22T03:23:00Z",
-"day_type": "Tuesday -> home-day rules (no exercise nag)",
-"wake_gate": "up since about 06:50; not first run after up",
-"health": {
-"facets": {
-"sleep_h_last3": [
-5.99,
-6.42,
-6.0
-],
-"hrv_latest": 31,
-"hrv_28d": 23.9,
-"stress_index_today": 5.19,
-"stress_28d": 7.86,
-"avg_sleeping_hr_today": 59,
-"avg_sleeping_hr_28d": 62.1,
-"steps_7d": 5971,
-"steps_28d": 7160,
-"ctl": 6.1,
-"ctl_2wk_ago": 6.8,
-"days_since_session": 2,
-"new_activities": 0
-},
-"finding": "sleep debt already shown; new angles: low stress index today, fitness drifting down slightly -> tomorrow (daycare day, storm) legs indoors; toddler-friendly squats; supine twist / dragon pose; fruit-veg praise from food log; mung bean drink for heat",
-"line1_subtopic": "活动"
-},
-"weather": {
-"source": "Open-Meteo 38.9 now, max 39; 32 at 22:00 -> 21.5 at midnight; tomorrow max ~19, gusts to 89, rain 100% from 06:00",
-"bom": "Heatwave Warning current",
-"cfa": "Total Fire Ban Central today"
-},
-"calendar": {
-"personal": "kids outing 09:00 already started -> not shown; none next two days",
-"work": "no events"
-},
-"work": {
-"gmail_48h": "no important unanswered mail (cc threads, cold enquiry, notices, bills)",
-"scholar_alerts": "none new"
-},
-"festival": "冬至 row -> southern 夏至 already shown five times today; this run two weather danger items outrank it in both TODAY cells",
-"moment": "12:33 photo (rocking chair) used for page A 怪念头 pair",
-"searches": [
-{
-"area": 5,
-"query": "isometric CRPG news December 2026",
-"top_results": [
-"Owlcat Isometric Sale 2026",
-"Top 10 upcoming isometric RPGs 2027",
-"Wolcen II roadmap (Dec 7)"
-],
-"used": null,
-"rejected_because": "sales or older; FM slot filled by role names"
-},
-{
-"area": 5,
-"query": "Pathfinder Rogue Trader Owlcat new update announcement December 2026",
-"top_results": [
-"Rogue Trader final DLC Processional of the Damned (Dec 8)",
-"Owlcat updates for 2027"
-],
-"used": null,
-"rejected_because": "already known, not this week"
-},
-{
-"area": 5,
-"query": "site:pcgamer.com RPG news December 22 2026 (site check)",
-"top_results": [
-"PC Gamer December archive",
-"RPGamer Round-Up Dec 6-13"
-],
-"used": null,
-"rejected_because": "nothing specific"
-},
-{
-"area": 2,
-"query": "Australia markets oil RBA news today 22 December 2026",
-"top_results": [
-"Aussie shares flat, oil retreats on peace hopes",
-"RBA holds at 4.85%"
-],
-"used": null,
-"rejected_because": "no shock this week"
-},
-{
-"area": 27,
-"query": "日挂中天 蔡尚君 威尼斯",
-"top_results": [
-"gmw review 2025-11",
-"Venice 2025 main competition; best actress"
-],
-"used": "日挂中天",
-"rejected_because": null
-},
-{
-"area": 27,
-"query": "The Black Mages 片翼天使 One-Winged Angel",
-"top_results": [
-"FF wiki The Black Mages (band)"
-],
-"used": "片翼天使 (angle 8, artist not in library)",
-"rejected_because": null
-}
-],
-"thoughts": {
-"note": "shower thoughts retired; 怪念头 pair from 12:33 photo moment"
-},
-"corner": {
-"circle": [
-"无用之用",
-"阖家欢乐"
-],
-"idioms": [
-{
-"idiom": "夏雨雨人",
-"explanation": "及时相助"
-},
-{
-"idiom": "绳锯木断",
-"explanation": "持之以恒"
-}
-],
-"pets": [
-{
-"pet": "艾斯德斯",
-"line": "冻住太阳"
-},
-{
-"pet": "登势婆婆",
-"line": "热也交租"
-}
-]
-},
-"contact": [
-"尼克",
-"源"
-],
-"recommend": {
-"A": [
-"日挂中天 (film, Venice 2025)",
-"天外魔境 (game, PC Engine)"
-],
-"B": [
-"片翼天使 (song, The Black Mages cover)",
-"夜归鹿门 (poem, 孟浩然)"
-]
-},
-"scores": [
-{
-"item": "明天骤冷尼克短信事倍功无",
-"score": 4,
-"replaced": false
-},
-{
-"item": "抱娃深蹲压力偏低如厕来电",
-"score": 4,
-"replaced": false
-},
-{
-"item": "仰卧扭腰果蔬不断京都锦市",
-"score": 4,
-"replaced": false
-},
-{
-"item": "孟买车站饭盒快递春川炒鸡",
-"score": 4,
-"replaced": false
-},
-{
-"item": "明日狂风问源暑假下班为强",
-"score": 4,
-"replaced": false
-},
-{
-"item": "体能微降明日练腿免排最长",
-"score": 4,
-"replaced": false
-},
-{
-"item": "龙式压胯绿豆解暑布鲁日城",
-"score": 4,
-"replaced": false
-},
-{
-"item": "曼谷皇宫游人排队俄式桦浴",
-"score": 4,
-"replaced": false
-},
-{
-"item": "门把发烫审稿冬眠日挂中天",
-"score": 4,
-"replaced": false
-},
-{
-"item": "握住夏天盘带中卫天外魔境",
-"score": 4,
-"replaced": false
-},
-{
-"item": "手指一推艾斯德斯夏雨雨人",
-"score": 4,
-"replaced": false
-},
-{
-"item": "林去航海冻住太阳及时相助",
-"score": 4,
-"replaced": false
-},
-{
-"item": "白昼加班校园空城片翼天使",
-"score": 4,
-"replaced": false
-},
-{
-"item": "睡袋等着飞铲园丁夜归鹿门",
-"score": 4,
-"replaced": false
-},
-{
-"item": "在路上了登势婆婆绳锯木断",
-"score": 4,
-"replaced": false
-},
-{
-"item": "还在床上热也交租持之以恒",
-"score": 4,
-"replaced": false
-},
-{
-"item": "冰块/晾衣/袜子/樱桃/晚霞 poem images (within 7 days)",
-"score": 2,
-"replaced": true
-},
-{
-"item": "白塔之光 (shown 21 Dec)",
-"score": 1,
-"replaced": true
-},
-{
-"item": "洗澡快递 (two 快递 on one page)",
-"score": 3,
-"replaced": true
-}
-],
-"checks": {
-"lines_12": true,
-"cjk_only": true,
-"simplified": true,
-"no_fillers": true,
-"no_pointing": true,
-"no_dup_within_run": true,
-"no_dup_24h": true,
-"layout": true,
-"corner_6": true,
-"slot_check": true,
-"searches_logged": true,
-"privacy": true,
-"read_all_files": true,
-"first_health_subtopic_differs": true,
-"pets_new_round": true,
-"idioms_30d": true,
-"recommend_pool_4": true,
-"moment_used": true,
-"explore_20d": true,
-"humor_14d": true,
-"fm_roles_21d": true,
-"corner_daoist_mix": true,
-"poem_images_7d": true
 }
 }
 ]

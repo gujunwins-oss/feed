@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T21:23:00Z",
+ "updated": "2026-12-24T22:23:00Z",
  "day_type": "Friday, Christmas Day, public holiday with family -> home-day rules",
  "health_status": "ok",
  "items": [
@@ -20,77 +20,125 @@
    "why": "圣诞当天 B 页节日格"
   },
   {
-   "title": "睡足八时",
-   "area": 19,
-   "category": "健康",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "昨夜实睡约七小时五十五分，一周最好"
-  },
-  {
-   "title": "恢复上佳",
-   "area": 19,
-   "category": "健康",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "心率变异远高于四周均值，静息心率偏低"
-  },
-  {
-   "title": "紫外爆表",
+   "title": "午后放晴",
    "area": 22,
    "category": "天气",
    "source": "AccuWeather",
    "url": "",
-   "why": "今天午后紫外线指数到十一，最高约二十一度"
+   "why": "上午零星阵雨，午后转晴"
   },
   {
-   "title": "撒旦探戈",
-   "area": 27,
-   "category": "小说",
-   "source": "克拉斯诺霍尔卡伊 1985",
+   "title": "先吃早饭",
+   "area": 19,
+   "category": "健康",
+   "source": "今日",
    "url": "",
-   "why": "二〇二五诺奖得主的雨中小说"
+   "why": "起床后还没吃早饭"
   },
   {
-   "title": "白银之匙",
+   "title": "步数回升",
+   "area": 19,
+   "category": "健康",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "昨天步数高于近七天平均"
+  },
+  {
+   "title": "睡点不变",
+   "area": 19,
+   "category": "健康",
+   "source": "10-health-core",
+   "url": "",
+   "why": "作息规律（强证据）"
+  },
+  {
+   "title": "饭后推车",
+   "area": 19,
+   "category": "健康",
+   "source": "今日",
+   "url": "",
+   "why": "节日家宴后推车散步"
+  },
+  {
+   "title": "汽水换水",
+   "area": 19,
+   "category": "健康",
+   "source": "今日",
+   "url": "",
+   "why": "节日饮料多，换白水"
+  },
+  {
+   "title": "蔬菜先吃",
+   "area": 19,
+   "category": "健康",
+   "source": "10-health-core",
+   "url": "",
+   "why": "多蔬菜（强证据）"
+  },
+  {
+   "title": "有用的鬼",
+   "area": 27,
+   "category": "推荐",
+   "source": "Cannes 2025 Critics Week",
+   "url": "",
+   "why": "泰国黑色喜剧，2025 戛纳影评人周大奖"
+  },
+  {
+   "title": "落语心中",
    "area": 27,
    "category": "动画",
-   "source": "荒川弘 2013",
+   "source": "anime",
    "url": "",
-   "why": "钢之炼金术师作者的农校日常"
+   "why": "昭和元禄落语心中，成人向落语故事"
   },
   {
-   "title": "南极冒险",
+   "title": "成龙踢馆",
    "area": 27,
    "category": "老游戏",
-   "source": "科乐美 1983",
+   "source": "game",
    "url": "",
-   "why": "企鹅赛跑的老红白机游戏"
+   "why": "1990 年 Hudson 红白机/PCE 动作游戏"
   },
   {
-   "title": "江村晚眺",
+   "title": "归嵩山作",
    "area": 27,
    "category": "诗题",
-   "source": "戴复古",
+   "source": "poem",
    "url": "",
-   "why": "落日潮退白鸟入芦花"
+   "why": "王维五律"
   },
   {
-   "title": "美好一天",
+   "title": "肉汁做法",
    "area": 27,
    "category": "歌",
-   "source": "Bill Withers - Lovely Day",
+   "source": "song",
    "url": "",
-   "why": "圣诞早晨轻快的灵魂乐"
+   "why": "圣诞家宴的澳洲圣诞歌"
   },
   {
-   "title": "晴朗午后",
+   "title": "加州旅馆",
    "area": 27,
    "category": "歌",
-   "source": "The Kinks - Sunny Afternoon",
+   "source": "song",
    "url": "",
-   "why": "完美的日子里的一首"
+   "why": "弗拉门戈版加州旅馆"
+  },
+  {
+   "title": "扑救边锋",
+   "area": 32,
+   "category": "足球经理",
+   "source": "fm_roles",
+   "url": "",
+   "why": "反差位置名"
+  },
+  {
+   "title": "盯人厨师",
+   "area": 32,
+   "category": "足球经理",
+   "source": "fm_roles",
+   "url": "",
+   "why": "反差后勤名"
   }
  ],
- "text": "圣诞快乐祝肯圣诞熟能生忙\n睡足八时恢复上佳玩具缺电\n刷屏少睡抱膝滚背纽约百吉\n利马海崖滑翔伞飞竹富岛上\n沙滩圣诞卡周三咖时间免费\n午睡廿分虾代火腿开会更新\n盯娃踮脚西瓜补水尾道坂道\n莫城红场新年灯饰威城咖啡\n云把阵雨教务装死撒旦探戈\n收进口袋传中门卫白银之匙\n林穿条纹肥羊纲手上和下睦\n像拐杖糖总算赌赢长幼和睦\n海风拆礼邮箱休战南极冒险\n比娃还急门线厨师江村晚眺\n你人很好妖媚小青共挽鹿车\n但是不要脱皮我熟夫妻同心"
+ "text": "圣诞快乐短信尼克吃堑长胖\n先吃早饭步数回升果酱朝下\n蝴蝶开胯睡点不变冲绳荞麦\n雅典卫城夜灯照石圣雅各路\n沙滩圣诞婷周日聊好事磨没\n饭后推车汽水换水穿白必脏\n鸽式开臀蔬菜先吃天津煎饼\n重庆洪崖江雾未散白川乡村\n阵雨刚走邮箱无事有用的鬼\n草尖挂灯扑救边锋落语心中\n自助餐里不知火舞旧雨新知\n胃先投降扇火烤鸡老友新朋\n蝉声一响领导放过成龙踢馆\n夏天开门盯人厨师归嵩山作\n健身年卡大崎娜娜纶巾羽扇\n慈善捐款颂歌太乖神态从容"
 }
