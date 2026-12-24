@@ -1,80 +1,120 @@
 {
-"updated": "2026-12-24T09:23:00Z",
-"day_type": "Thursday, Christmas Eve, holiday with family (home-day rules)",
-"health_status": "ok",
-"items": [
-{
-"title": "明晨阵雨",
-"area": 22,
-"category": "雨",
-"source": "AccuWeather",
-"url": "",
-"why": "明早八点前后阵雨概率约五成半，凌晨可能有雷"
-},
-{
-"title": "刷牙洗脸",
-"area": 21,
-"category": "照顾",
-"source": "",
-"url": "",
-"why": "晚八点半洗漱提示，孩子睡了先洗漱"
-},
-{
-"title": "午后戒咖",
-"area": 19,
-"category": "睡眠",
-"source": "",
-"url": "",
-"why": "午后一小杯咖啡会推迟入睡"
-},
-{
-"title": "身体回血",
-"area": 19,
-"category": "恢复",
-"source": "intervals.icu",
-"url": "",
-"why": "三晚睡眠变好，一周心率变异高于月均，静息心率低于月均"
-},
-{
-"title": "八分就停",
-"area": 19,
-"category": "饮食",
-"source": "10-health-core 强",
-"url": "",
-"why": "明天圣诞大餐，吃到八分饱就停"
-},
-{
-"title": "秘密结晶",
-"area": 27,
-"category": "小说",
-"source": "今日",
-"url": "",
-"why": "小川洋子关于记忆消失的小说"
-},
-{
-"title": "漂流少年",
-"area": 27,
-"category": "动画",
-"source": "今日",
-"url": "",
-"why": "二零二一年原创动画，冷门佳作"
-},
-{
-"title": "无冬之夜",
-"area": 27,
-"category": "游戏",
-"source": "今日",
-"url": "",
-"why": "二零零二年经典美式角色扮演"
-},
-{
-"title": "圣诞前夜",
-"area": 27,
-"category": "诗",
-"source": "今日",
-"url": "",
-"why": "摩尔的圣诞前夜诗，正合今晚"
-}
-],
-"text": "明晨阵雨问尼克课一劳永劳\n刷牙洗脸午后戒咖刷完就饿\n身体回血八分就停赞岐乌冬\n金泽茶屋格窗透灯华欣养老\n后半夜凉约婷散步勤能背锅\n心跳更稳眼罩挡光忘关摄像\n热水泡脚早餐煮蛋圣保市场\n巴黎圣心蛋糕排队西江苗寨\n雷在远处领导失联秘密结晶\n练习敲门盯人门将致阿丽娜\n说就一集贪财丁修云天高谊\n结果天亮牙比钱贵情谊极深\n低云拉来会议冬眠漂流少年\n一床棉被卡位球童无冬之夜\n一毛不拔静泽拉图八面莹澈\n报销流程隐身守夜洞察一切"
+ "updated": "2026-12-24T10:23:00Z",
+ "day_type": "Thursday, Christmas Eve, holiday with family -> home-day rules",
+ "health_status": "ok",
+ "items": [
+  {
+   "title": "半夜雷雨",
+   "area": 22,
+   "category": "雨",
+   "source": "AccuWeather",
+   "url": "",
+   "why": "凌晨两三点雷雨概率约五成，正好是夜里喂奶的时间"
+  },
+  {
+   "title": "晨起加衣",
+   "area": 22,
+   "category": "晚报",
+   "source": "AccuWeather",
+   "url": "",
+   "why": "清晨只有十二度左右"
+  },
+  {
+   "title": "三餐有菜",
+   "area": 19,
+   "category": "饮食",
+   "source": "",
+   "url": "",
+   "why": "今天早中晚三顿都有蔬菜，值得夸一句"
+  },
+  {
+   "title": "放下手机",
+   "area": 21,
+   "category": "照顾",
+   "source": "",
+   "url": "",
+   "why": "晚九点半的放下手机提示"
+  },
+  {
+   "title": "温水暖胃",
+   "area": 19,
+   "category": "饮食",
+   "source": "",
+   "url": "",
+   "why": "晚饭吃得丰盛，睡前一杯温水"
+  },
+  {
+   "title": "侧颈松肩",
+   "area": 19,
+   "category": "练习",
+   "source": "",
+   "url": "",
+   "why": "睡前一分钟的轻柔拉伸"
+  },
+  {
+   "title": "推车散步",
+   "area": 19,
+   "category": "活动",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "四天没有运动记录，假期里不催，只提一个带娃也能做的"
+  },
+  {
+   "title": "少喝一杯",
+   "area": 19,
+   "category": "饮食",
+   "source": "10-health-core",
+   "url": "",
+   "why": "节日大餐前的少喝酒提示（强证据）"
+  },
+  {
+   "title": "椒麻堂会",
+   "area": 27,
+   "category": "电影",
+   "source": "",
+   "url": "",
+   "why": "邱炯炯的川剧题材艺术片，冷门"
+  },
+  {
+   "title": "企鹅公路",
+   "area": 27,
+   "category": "动画",
+   "source": "",
+   "url": "",
+   "why": "二〇一八年动画电影，安静奇幻"
+  },
+  {
+   "title": "山中对酌",
+   "area": 27,
+   "category": "诗",
+   "source": "",
+   "url": "",
+   "why": "李白《山中与幽人对酌》，我醉欲眠卿且去"
+  },
+  {
+   "title": "亚麻少女",
+   "area": 27,
+   "category": "歌",
+   "source": "",
+   "url": "",
+   "why": "德彪西前奏曲，睡前慢钢琴"
+  },
+  {
+   "title": "札幌大通",
+   "area": 20,
+   "category": "WORLD NOW",
+   "source": "sapporo.travel",
+   "url": "https://www.sapporo.travel/event/winter/sapporo_white_illumination/?lang=en",
+   "why": "札幌白色灯会开到三月"
+  },
+  {
+   "title": "慕村广场",
+   "area": 20,
+   "category": "WORLD NOW",
+   "source": "muenchen.de",
+   "url": "https://www.muenchen.de/en/events/munich-christkindlmarkt-info-about-christmas-market",
+   "why": "慕尼黑圣诞市集平安夜下午两点收摊"
+  }
+ ],
+ "text": "半夜雷雨问卡论文礼轻账重\n三餐有菜放下手机哄睡必雷\n温水暖胃侧颈松肩苏梅瑜伽\n札幌大通白色灯会上海粢饭\n晨起加衣婷周末咖人间值钱\n推车散步少喝一杯好看断码\n番茄豆腐风池松颈马笼宿场\n慕村广场集市收尾会安干面\n虾须探头邮件歇业椒麻堂会\n偷听夜话远射理疗亚麻少女\n人类每晚吴勉仁荻星移漏转\n昏迷八时千年不熬夜已深了\n纱窗滤风老板静音企鹅公路\n筛出海声扑救门卫山中对酌\n吃了不胖慈和松阳故剑情深\n不太能吃今日下课旧情不弃"
 }
