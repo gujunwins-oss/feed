@@ -1,26 +1,26 @@
 {
-"updated": "2026-12-24T07:23:00Z",
+"updated": "2026-12-24T08:23:00Z",
 "day_type": "Thursday, Christmas Eve, holiday with family (home-day rules)",
 "health_status": "ok",
 "items": [
 {
-"title": "夜凉加被",
+"title": "海风转弱",
 "area": 22,
-"category": "晚报",
+"category": "风",
 "source": "",
 "url": "",
-"why": "今夜最低约十二度，凌晨有雷雨可能"
+"why": "阵风今晚从近四十公里每小时降到二十左右"
 },
 {
-"title": "发肯海照",
+"title": "约肯跨年",
 "area": 21,
 "category": "联系",
 "source": "",
 "url": "",
-"why": "联系名单轮换"
+"why": "今日"
 },
 {
-"title": "始于堵车",
+"title": "未来烂尾",
 "area": 20,
 "category": "HUMOR",
 "source": "",
@@ -28,23 +28,23 @@
 "why": "库"
 },
 {
-"title": "睡眠回升",
+"title": "越睡越好",
 "area": 19,
 "category": "睡眠",
 "source": "",
 "url": "",
-"why": "近三晚睡眠评分依次上升；傍晚海边受凉"
+"why": "睡眠分数三晚连升，昨晚约七小时"
 },
 {
-"title": "温水润喉",
+"title": "吃得清爽",
 "area": 19,
-"category": "照顾",
+"category": "饮食",
 "source": "",
 "url": "",
-"why": "近三晚睡眠评分依次上升；傍晚海边受凉"
+"why": "今天午饭水饺加豆腐沙拉，晚饭鱼和虾"
 },
 {
-"title": "演示必崩",
+"title": "礼物缺电",
 "area": 20,
 "category": "HUMOR",
 "source": "",
@@ -52,23 +52,23 @@
 "why": "库"
 },
 {
-"title": "早睡防病",
+"title": "束角松髋",
 "area": 19,
 "category": "照顾",
 "source": "",
 "url": "",
-"why": "近三晚睡眠评分依次上升；傍晚海边受凉"
+"why": "今日"
 },
 {
-"title": "甜点小份",
+"title": "明日减盐",
 "area": 19,
-"category": "照顾",
+"category": "饮食",
 "source": "",
 "url": "",
-"why": "近三晚睡眠评分依次上升；傍晚海边受凉"
+"why": "今晚熟虾偏咸"
 },
 {
-"title": "秘鲁烤鸡",
+"title": "悉尼鱼市",
 "area": 28,
 "category": "EXPLORE",
 "source": "",
@@ -76,7 +76,23 @@
 "why": "库"
 },
 {
-"title": "东京铁塔",
+"title": "罗马万神",
+"area": 20,
+"category": "HUMOR",
+"source": "",
+"url": "",
+"why": "库"
+},
+{
+"title": "游人仰头",
+"area": 20,
+"category": "HUMOR",
+"source": "",
+"url": "",
+"why": "库"
+},
+{
+"title": "加那利岛",
 "area": 28,
 "category": "EXPLORE",
 "source": "",
@@ -84,23 +100,7 @@
 "why": "库"
 },
 {
-"title": "情侣约会",
-"area": 28,
-"category": "EXPLORE",
-"source": "",
-"url": "",
-"why": "库"
-},
-{
-"title": "建长寺禅",
-"area": 28,
-"category": "EXPLORE",
-"source": "",
-"url": "",
-"why": "库"
-},
-{
-"title": "李子挨杏",
+"title": "晚霞迟到",
 "area": 30,
 "category": "POEM",
 "source": "",
@@ -108,23 +108,23 @@
 "why": "今日"
 },
 {
-"title": "审稿放假",
+"title": "全院休眠",
 "area": 23,
 "category": "工作",
 "source": "",
 "url": "",
-"why": "没有需要回复的重要邮件"
+"why": "今日"
 },
 {
-"title": "风流一代",
+"title": "夜间飞行",
 "area": 27,
 "category": "RECOMMEND",
 "source": "",
 "url": "",
-"why": "推荐池抽取"
+"why": "库"
 },
 {
-"title": "挤出夏天",
+"title": "海还醒着",
 "area": 30,
 "category": "POEM",
 "source": "",
@@ -132,23 +132,23 @@
 "why": "今日"
 },
 {
-"title": "鱼跃厨师",
-"area": 20,
-"category": "HUMOR",
+"title": "先看性格",
+"area": 32,
+"category": "FM",
 "source": "",
 "url": "",
 "why": "库"
 },
 {
-"title": "海兽之子",
+"title": "近乎忧郁",
 "area": 27,
-"category": "RECOMMEND",
+"category": "SONG",
 "source": "",
 "url": "",
-"why": "推荐池抽取"
+"why": "库"
 },
 {
-"title": "红桶舀海",
+"title": "熟虾变红",
 "area": 20,
 "category": "HUMOR",
 "source": "",
@@ -156,23 +156,23 @@
 "why": "库"
 },
 {
-"title": "冰冷卡妙",
+"title": "牙神幻十",
 "area": 31,
 "category": "PET",
 "source": "",
 "url": "",
-"why": "本小时宠物"
+"why": "今日"
 },
 {
-"title": "木本水源",
+"title": "履霜坚冰",
 "area": 25,
-"category": "IDIOM",
+"category": "idiom",
 "source": "",
 "url": "",
-"why": "成语库"
+"why": "库"
 },
 {
-"title": "海没变少",
+"title": "正配圣诞",
 "area": 20,
 "category": "HUMOR",
 "source": "",
@@ -180,39 +180,39 @@
 "why": "库"
 },
 {
-"title": "这也叫冷",
+"title": "酒比衣暖",
 "area": 31,
 "category": "PET",
 "source": "",
 "url": "",
-"why": "本小时宠物"
+"why": "今日"
 },
 {
-"title": "事物根本",
+"title": "看到苗头",
 "area": 25,
-"category": "IDIOM",
+"category": "idiom",
 "source": "",
 "url": "",
-"why": "成语库"
+"why": "库"
 },
 {
-"title": "凌晨雷雨",
+"title": "今夜转阴",
 "area": 22,
-"category": "晚报",
+"category": "变天",
 "source": "",
 "url": "",
-"why": "今夜最低约十二度，凌晨有雷雨可能"
+"why": "云量今晚升到九成以上"
 },
 {
-"title": "卡年后咖",
+"title": "和源视频",
 "area": 21,
 "category": "联系",
 "source": "",
 "url": "",
-"why": "联系名单轮换"
+"why": "今日"
 },
 {
-"title": "吃亏是亏",
+"title": "稳中没进",
 "area": 20,
 "category": "HUMOR",
 "source": "",
@@ -220,23 +220,23 @@
 "why": "库"
 },
 {
-"title": "热澡驱寒",
+"title": "恢复在涨",
 "area": 19,
-"category": "照顾",
+"category": "恢复",
 "source": "",
 "url": "",
-"why": "近三晚睡眠评分依次上升；傍晚海边受凉"
+"why": "七天心率变异高于四周均值，静息心率低约四下"
 },
 {
-"title": "牙线护龈",
+"title": "节后冲坡",
 "area": 19,
-"category": "照顾",
+"category": "活动",
 "source": "",
 "url": "",
-"why": "近三晚睡眠评分依次上升；傍晚海边受凉"
+"why": "四天没练，体能小幅回落；节后安排冲坡"
 },
 {
-"title": "打扮没约",
+"title": "到院就好",
 "area": 20,
 "category": "HUMOR",
 "source": "",
@@ -244,23 +244,23 @@
 "why": "库"
 },
 {
-"title": "融心开肩",
+"title": "手机出房",
+"area": 19,
+"category": "睡眠",
+"source": "",
+"url": "",
+"why": "今日"
+},
+{
+"title": "三阴助眠",
 "area": 19,
 "category": "照顾",
 "source": "",
 "url": "",
-"why": "近三晚睡眠评分依次上升；傍晚海边受凉"
+"why": "今日"
 },
 {
-"title": "清蒸茄子",
-"area": 29,
-"category": "DISH",
-"source": "",
-"url": "",
-"why": "库"
-},
-{
-"title": "诺邓古村",
+"title": "江岛灯塔",
 "area": 28,
 "category": "EXPLORE",
 "source": "",
@@ -268,7 +268,23 @@
 "why": "库"
 },
 {
-"title": "布城广场",
+"title": "京都鸭川",
+"area": 20,
+"category": "HUMOR",
+"source": "",
+"url": "",
+"why": "库"
+},
+{
+"title": "灯映河水",
+"area": 20,
+"category": "HUMOR",
+"source": "",
+"url": "",
+"why": "库"
+},
+{
+"title": "海南清补",
 "area": 28,
 "category": "EXPLORE",
 "source": "",
@@ -276,23 +292,7 @@
 "why": "库"
 },
 {
-"title": "木桶卖鲤",
-"area": 28,
-"category": "EXPLORE",
-"source": "",
-"url": "",
-"why": "库"
-},
-{
-"title": "岩盘浴场",
-"area": 28,
-"category": "EXPLORE",
-"source": "",
-"url": "",
-"why": "库"
-},
-{
-"title": "白昼拖长",
+"title": "林把哈欠",
 "area": 30,
 "category": "POEM",
 "source": "",
@@ -300,23 +300,23 @@
 "why": "今日"
 },
 {
-"title": "院长度假",
+"title": "例会停摆",
 "area": 23,
 "category": "工作",
 "source": "",
 "url": "",
-"why": "没有需要回复的重要邮件"
+"why": "今日"
 },
 {
-"title": "最终任务",
+"title": "蓝色巨星",
 "area": 27,
-"category": "RECOMMEND",
+"category": "ANIME",
 "source": "",
 "url": "",
-"why": "推荐池抽取"
+"why": "库"
 },
 {
-"title": "等着驯鹿",
+"title": "递给月亮",
 "area": 30,
 "category": "POEM",
 "source": "",
@@ -324,23 +324,23 @@
 "why": "今日"
 },
 {
-"title": "手抛边锋",
-"area": 20,
-"category": "HUMOR",
+"title": "内切中卫",
+"area": 32,
+"category": "FM",
 "source": "",
 "url": "",
 "why": "库"
 },
 {
-"title": "两朵栀子",
+"title": "光明力量",
 "area": 27,
-"category": "RECOMMEND",
+"category": "GAME",
 "source": "",
 "url": "",
-"why": "推荐池抽取"
+"why": "库"
 },
 {
-"title": "再观察下",
+"title": "减肥计划",
 "area": 20,
 "category": "HUMOR",
 "source": "",
@@ -348,23 +348,23 @@
 "why": "库"
 },
 {
-"title": "葛城美里",
+"title": "懒瓦摩斯",
 "area": 31,
 "category": "PET",
 "source": "",
 "url": "",
-"why": "本小时宠物"
+"why": "今日"
 },
 {
-"title": "落纸云烟",
+"title": "游响停云",
 "area": 25,
-"category": "IDIOM",
+"category": "idiom",
 "source": "",
 "url": "",
-"why": "成语库"
+"why": "库"
 },
 {
-"title": "等你犯错",
+"title": "明天开始",
 "area": 20,
 "category": "HUMOR",
 "source": "",
@@ -372,21 +372,21 @@
 "why": "库"
 },
 {
-"title": "噗哈开饭",
+"title": "倒回开饭",
 "area": 31,
 "category": "PET",
 "source": "",
 "url": "",
-"why": "本小时宠物"
+"why": "今日"
 },
 {
-"title": "书法高妙",
+"title": "歌声响亮",
 "area": 25,
-"category": "IDIOM",
+"category": "idiom",
 "source": "",
 "url": "",
-"why": "成语库"
+"why": "库"
 }
 ],
-"text": "夜凉加被发肯海照始于堵车\n甜点小份温水润喉演示必崩\n早睡防病睡眠回升秘鲁烤鸡\n东京铁塔情侣约会建长寺禅\n凌晨雷雨卡年后咖吃亏是亏\n热澡驱寒牙线护龈打扮没约\n融心开肩清蒸茄子诺邓古村\n布城广场木桶卖鲤岩盘浴场\n李子挨杏审稿放假风流一代\n挤出夏天鱼跃厨师海兽之子\n红桶舀海冰冷卡妙木本水源\n海没变少这也叫冷事物根本\n白昼拖长院长度假最终任务\n等着驯鹿手抛边锋两朵栀子\n再观察下葛城美里落纸云烟\n等你犯错噗哈开饭书法高妙"
+"text": "海风转弱约肯跨年未来烂尾\n越睡越好吃得清爽礼物缺电\n束角松髋明日减盐悉尼鱼市\n罗马万神游人仰头加那利岛\n今夜转阴和源视频稳中没进\n恢复在涨节后冲坡到院就好\n手机出房三阴助眠江岛灯塔\n京都鸭川灯映河水海南清补\n晚霞迟到全院休眠夜间飞行\n海还醒着先看性格近乎忧郁\n熟虾变红牙神幻十履霜坚冰\n正配圣诞酒比衣暖看到苗头\n林把哈欠例会停摆蓝色巨星\n递给月亮内切中卫光明力量\n减肥计划懒瓦摩斯游响停云\n明天开始倒回开饭歌声响亮"
 }

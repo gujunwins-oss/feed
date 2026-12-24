@@ -74,3 +74,5 @@
 2026-12-24|铃儿叮当|Jingle Bells|The Brian Setzer Orchestra|5|split-off: Setzer formed this swing big band after Stray Cats; bright, rhythmic for kids and Christmas Eve cooking
 2026-12-24|冬季仙境|Winter Wonderland|Ella Fitzgerald|moment|Christmas Eve family dinner on a cold windy evening: light swinging jazz take on an old melody
 2026-12-24|两朵栀子|Dos Gardenias|Buena Vista Social Club (Ibrahim Ferrer)|7|late-life version: Ferrer recorded this 1940s bolero in his seventies; slow wind-down after dinner
+2026-12-24|近乎忧郁|Almost Blue|Chet Baker|moment|Christmas Eve after dinner, cool windy evening, bedtime cues an hour away -> slow late-night jazz ballad (Chet Baker in Tokyo, 1987)
+2026-12-24|拉斯普京|Rasputin|Turisas|3|folk instruments plugged in: Finnish folk-metal band with violin and accordion covering the Boney M disco hit

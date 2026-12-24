@@ -1,5 +1,175 @@
 [
 {
+"time": "2026-12-24T08:23:00Z",
+"day_type": "Thursday, Christmas Eve, holiday with family -> home-day rules",
+"layout": "rules file 24 Dec 07:44Z",
+"wake_gate": "up (logs since 09:00); normal mix",
+"health": {
+"facets": {
+"sleep_last_h": 6.99,
+"sleep_scores_3n": [
+44,
+68,
+80
+],
+"hrv_7d": 28.7,
+"hrv_28d": 24.4,
+"hrv_today": "84 (outlier, ignored)",
+"rhr_7d": 60.3,
+"rhr_28d": 64.5,
+"ctl": "6.4 -> 5.8 over 5 days",
+"last_activity": "2026-12-20 walk"
+},
+"finding": "evening verdict: sleep three nights improving; recovery markers up; clean eating today (boiled dumplings, tofu salad, salmon, prawns) but prawns salty -> less salt tomorrow; fitness drifting down over the holidays -> plan hill repeats after the break (no nag today); phone out of bedroom for the 21:00 target",
+"line1_subtopic": "睡眠 (越睡越好)"
+},
+"weather": {
+"source": "Open-Meteo refused (daily limit); AccuWeather hourly",
+"tonight": "gusts easing 39->20 km/h, cloud to 99%, thunderstorm about 50% at 2-3 am (below 60% trigger, already shown at 18:23)",
+"bom_cfa": "not re-fetched this hour; nothing new at 18:23"
+},
+"calendar": {
+"personal": "fetched: no events next 3 days",
+"work": "fetched: no events"
+},
+"work": {
+"gmail_48h": "one colleague staffing question still open but shown many times in last 24h -> not repeated; rest notices",
+"scholar_alerts": "none new"
+},
+"festival": "none today; 圣诞 tomorrow (no eve line)",
+"moment": "19:00 and 19:12 prawn/salmon photos -> page-A 怪念头 pair",
+"searches": [
+{
+"area": 5,
+"query": "isometric CRPG announcement release date news December 2026",
+"top_results": [
+"Swordhaven: Iron Conspiracy full launch December (turnbasedlovers)",
+"Calame launches February 2027 (Gematsu, Nov 2026)",
+"Tainted Grail: A King Foretold spring 2027"
+],
+"used": null,
+"rejected_because": "older than 7 days, not isometric, or FM cells filled first"
+},
+{
+"area": 5,
+"query": "RPG Codex news Baldur's Gate Pillars Owlcat Larian December 23 2026 (site check RPG Codex)",
+"top_results": [
+"Larian announces Divinity gameplay reveal for PAX East 2027 (gamespress)",
+"RPG Codex index pages only"
+],
+"used": null,
+"rejected_because": "FM cell priority; game news only third level"
+},
+{
+"area": 2,
+"query": "oil price markets Australia news December 24 2026",
+"top_results": [
+"Brent near four-month lows; pre-Christmas bounce",
+"ACCC watching petrol prices"
+],
+"used": null,
+"rejected_because": "no shock this week"
+},
+{
+"area": 27,
+"query": "2025 Locarno Venice Orizzonti winner film 中文片名",
+"top_results": [
+"Venice 2025 Orizzonti page",
+"BFI Venice discoveries"
+],
+"used": null,
+"rejected_because": "no confirmed mainland title; recent festival picks shown within 30 days"
+},
+{
+"area": 27,
+"query": "Oliver Laxe Sirāt 2025 戛纳评审团奖 中文片名",
+"top_results": [
+"Sirât Cannes Jury Prize 2025"
+],
+"used": null,
+"rejected_because": "mainland title not confirmed"
+},
+{
+"area": 27,
+"query": "冷门 高分 动画电影 2025 2026 豆瓣 推荐",
+"top_results": [
+"smzdm lists",
+"bilibili 0票房动画"
+],
+"used": null,
+"rejected_because": "used 蓝色巨星 (Blue Giant) instead"
+},
+{
+"area": 27,
+"query": "杭盖乐队 酒歌 / Chet Baker Almost Blue",
+"top_results": [
+"Hanggai wiki",
+"Chet Baker in Tokyo (Almost Blue live 1987)"
+],
+"used": "Almost Blue",
+"rejected_because": "Hanggai title could not be fitted to 4 characters"
+}
+],
+"thoughts": {
+"fresh": "poems 晚霞迟到/海还醒着, 林把哈欠/递给月亮; 怪念头 熟虾变红/正配圣诞; 冷眼 新年立志/健身房赚; 鸡汤 未来烂尾, 稳中没进; 墨菲 礼物缺电",
+"library": "humor bank, explore bank, chengyu, corner pools, 47 pool, dishes library, world scenes",
+"live": "not used"
+},
+"corner": {
+"circle": [
+"诸邪退散",
+"致虚守静"
+],
+"corner8": "一觉天明/高枕无忧",
+"corner1": "震宁",
+"idioms": [
+"履霜坚冰|看到苗头",
+"游响停云|歌声响亮"
+],
+"pets": [
+"牙神幻十|酒比衣暖",
+"懒瓦摩斯|倒回开饭"
+]
+},
+"scores": [
+{
+"item": "all cells",
+"score": "4-5",
+"replaced": [
+"宝石之国 (anime within 60 days)",
+"三五二阵 (FM within 60 days)",
+"贝尔斯滩, 安格尔西 (nearby within 10 days)",
+"白鹭觅食 (dark in Kyoto at that hour)",
+"平家物语, 曼波五号, 和平小品, 地球冒险 (already shown)"
+]
+}
+],
+"checks": {
+"grid12": true,
+"grid12b": true,
+"grid21": true,
+"grid21b": true,
+"grid21_unique": true,
+"pages_unique_no_cross": true,
+"corner": true,
+"corner8": true,
+"corner1": true,
+"simplified": true,
+"no_fillers_pointers": true,
+"no_24h_repeats": true,
+"privacy_scan": true,
+"slot_check": true,
+"fixed_layout": true,
+"health_first_subtopic_differs": true,
+"logs_appended": true,
+"required_searches": true,
+"read_all_files": true,
+"festival_none_today": true,
+"pet_new_round_member_and_new_line": true,
+"private_or_secret_in_public_file": false
+}
+},
+{
 "time": "2026-12-24T07:23:00Z",
 "day_type": "Thursday, Christmas Eve, holiday with family -> home-day rules",
 "layout": "rules file 24 Dec 06:22Z",
@@ -10842,244 +11012,6 @@
 "privacy": true,
 "read_all_files": true,
 "cells_4": true,
-"first_health_subtopic_differs": true
-}
-},
-{
-"time": "2026-12-21T18:23:00Z",
-"day_type": "Tuesday, holiday at family -> home-day rules",
-"layout": "revision 21 Dec 19:13",
-"wake_gate": "not up (no log entry dated today, no sleep synced, no steps) -> HEALTH cells are a four-line poem",
-"health": {
-"facets": {
-"sleep_last_h": 6.43,
-"sleep_prev_h": 5.99,
-"sleep_7d_h": 7.65,
-"sleep_28d_h": 7.24,
-"hrv_7d": 28.1,
-"hrv_28d": 23.9,
-"rhr_7d": 61.7,
-"rhr_28d": 65.1,
-"steps_7d": 6179,
-"steps_28d": 7250,
-"ctl": 6.1
-},
-"finding": "computed; not shown before he is up",
-"line1_subtopic": null
-},
-"weather": {
-"now": "Open-Meteo daily limit exceeded (skipped)",
-"bom": "Heatwave Warning current",
-"cfa": "Total Fire Ban today, Central district"
-},
-"calendar": {
-"personal": "kids outing 09:00 today (shown from first run after up)",
-"work": "no events"
-},
-"work": {
-"gmail_48h": "no important unanswered mail (cc threads, a cold enquiry, an invite)"
-},
-"festival": "冬至 (his own day) in TODAY on page B; fire ban takes page A",
-"searches": [
-{
-"area": 5,
-"query": "isometric CRPG news December 2026",
-"top_results": [
-"December 2026's Biggest Turn-Based RPG Releases",
-"Swordhaven: Iron Conspiracy full launch in December",
-"Owlcat 10-year interview"
-],
-"used": null,
-"rejected_because": "FM item available for the slot"
-},
-{
-"area": 5,
-"query": "RPG Codex news new CRPG announcement this week (site check)",
-"top_results": [
-"Kingsvein (Rad Codex)",
-"New Blood Fallout-style RPG"
-],
-"used": null,
-"rejected_because": "not new / FM slot filled"
-},
-{
-"area": 2,
-"query": "oil price Iran markets news 22 December 2026",
-"top_results": [
-"oil near August low as glut outweighs Hormuz (Dec 2026)"
-],
-"used": null,
-"rejected_because": "no shock this week"
-},
-{
-"area": 27,
-"query": "坠落之声 Sound of Falling 戛纳 评审团奖",
-"top_results": [
-"HK01 康城评审团奖《坠落之声》影评"
-],
-"used": "坠落之声",
-"rejected_because": null
-},
-{
-"area": 27,
-"query": "黑鸽 Black Doves 第二季",
-"top_results": [
-"NME Black Doves season 2 review (Nov 2026)"
-],
-"used": "黑鸽二季",
-"rejected_because": null
-},
-{
-"area": 32,
-"query": "Football Manager 26 update patch December 2026",
-"top_results": [
-"FM26 December match engine update"
-],
-"used": null,
-"rejected_because": "evergreen tactic items chosen"
-}
-],
-"thoughts": {
-"note": "shower thoughts retired from the watch"
-},
-"corner": {
-"circle": [
-"紫气东来",
-"鹤千龟万"
-],
-"idioms": [
-{
-"idiom": "斗转参横",
-"explanation": "天快亮了"
-},
-{
-"idiom": "抵足而眠",
-"explanation": "情意深厚"
-}
-],
-"pets": [
-{
-"pet": "佟小湘玉",
-"line": "电费心疼"
-},
-{
-"pet": "峰不二子",
-"line": "冷气归我"
-}
-]
-},
-"contact": [
-"肯",
-"尼克"
-],
-"scores": [
-{
-"item": "全面禁火给肯留言早虫被吃",
-"score": 4,
-"replaced": false
-},
-{
-"item": "趁太阳还没系鞋带刚睡门铃",
-"score": 4,
-"replaced": false
-},
-{
-"item": "海风先跑进了厨房釜山鱼市",
-"score": 4,
-"replaced": false
-},
-{
-"item": "塔林夜晚圣诞树亮盲人推拿",
-"score": 4,
-"replaced": false
-},
-{
-"item": "冬至饺子致电尼克苦尽苦来",
-"score": 4,
-"replaced": false
-},
-{
-"item": "桉树叶尖挂着一滴吐司朝下",
-"score": 4,
-"replaced": false
-},
-{
-"item": "太阳钻进去照镜子西安油泼",
-"score": 4,
-"replaced": false
-},
-{
-"item": "利马正午酸橘鱼生马六甲城",
-"score": 4,
-"replaced": false
-},
-{
-"item": "光脚一踩甲方在睡坠落之声",
-"score": 4,
-"replaced": false
-},
-{
-"item": "瓷砖还凉边锋内切读辛夷坞",
-"score": 4,
-"replaced": false
-},
-{
-"item": "早起打卡佟小湘玉斗转参横",
-"score": 4,
-"replaced": false
-},
-{
-"item": "半月作废电费心疼天快亮了",
-"score": 4,
-"replaced": false
-},
-{
-"item": "蜗牛拖着邮箱冬眠黑鸽二季",
-"score": 4,
-"replaced": false
-},
-{
-"item": "一行银线中卫出球画中世界",
-"score": 4,
-"replaced": false
-},
-{
-"item": "原价千元峰不二子抵足而眠",
-"score": 4,
-"replaced": false
-},
-{
-"item": "从未卖过冷气归我情意深厚",
-"score": 4,
-"replaced": false
-},
-{
-"item": "审稿在睡 (near-repeat of 审稿装睡 within 24 h)",
-"score": 2,
-"replaced": true
-},
-{
-"item": "禁火省柴 (restated TODAY on same page)",
-"score": 3,
-"replaced": true
-}
-],
-"checks": {
-"lines_12": true,
-"cjk_only": true,
-"simplified": true,
-"no_fillers": true,
-"no_pointing": true,
-"no_dup_within_run": true,
-"no_dup_24h": true,
-"corner_6": true,
-"layout": true,
-"slot_check": true,
-"searches_logged": true,
-"privacy": true,
-"read_all_files": true,
-"cells_4": true,
-"wake_gate_quiet": true,
 "first_health_subtopic_differs": true
 }
 }
