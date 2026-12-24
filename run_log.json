@@ -1,5 +1,180 @@
 [
 {
+"time": "2026-12-24T09:23:00Z",
+"day_type": "Thursday, Christmas Eve, holiday with family -> home-day rules",
+"layout": "rules file 24 Dec 07:44Z",
+"wake_gate": "up; normal mix",
+"health": {
+"facets": {
+"sleep_last_h": 6.99,
+"sleep_scores_3n": [
+44,
+68,
+80
+],
+"hrv_7d": 28.7,
+"hrv_28d": 24.4,
+"rhr_7d": 60.3,
+"rhr_28d": 64.5,
+"steps_7d": 5416,
+"steps_28d": 6894,
+"ctl": "6.4 -> 5.8 over 5 days",
+"last_activity": "2026-12-20 walk"
+},
+"finding": "20:23 wash-and-teeth cue first (subtopic 照顾); recovery good (three nights better, HRV up, resting HR down); afternoon coffee delayed sleep last night -> no coffee after lunch; Christmas meal tomorrow -> stop at 80 percent full; cold beach this afternoon -> warm foot bath; no movement nag (holiday)",
+"line1_subtopic": "照顾"
+},
+"weather": {
+"source": "Open-Meteo refused (daily limit); AccuWeather hourly; BOM RSS",
+"tonight": "dry until about 1 am, thunderstorm 28-32% / rain 48-54% at 2-3 am, showers 54% around 8 am; gusts easing to about 20 km/h",
+"bom": "severe weather only NE and East Gippsland; nothing for his area"
+},
+"calendar": {
+"personal": "fetched: kids outings Sat 26 (preview runs only at first run and 18:23)",
+"work": "fetched: no events"
+},
+"work": {
+"gmail_48h": "one colleague staffing question already shown many times in 24h -> not repeated; rest notices",
+"scholar_alerts": "none new"
+},
+"festival": "none today; 圣诞 tomorrow (no eve line)",
+"moment": "no new moments.md line in last 3 hours",
+"searches": [
+{
+"area": 5,
+"query": "isometric CRPG news December 2026",
+"top_results": [
+"Swordhaven: Iron Conspiracy full launch December (turnbasedlovers)",
+"Owlcat Isometric Sale 2026",
+"Top 10 upcoming isometric RPGs 2027"
+],
+"used": null,
+"rejected_because": "FM role names fill the FM cells first"
+},
+{
+"area": 5,
+"query": "Owlcat Larian Obsidian RPG announcement Christmas 2026 Steam sale RPG Codex (site check RPG Codex)",
+"top_results": [
+"Larian Divinity reveal at TGA 2026",
+"Divinity gameplay reveal for PAX East 2027"
+],
+"used": null,
+"rejected_because": "already known; FM cells priority"
+},
+{
+"area": 2,
+"query": "oil prices markets Australia Christmas Eve 2026 news",
+"top_results": [
+"Brent pre-Christmas moves",
+"petrol savings for Christmas travellers"
+],
+"used": null,
+"rejected_because": "no shock"
+},
+{
+"area": 27,
+"query": "小川洋子 秘密结晶 中译本",
+"top_results": [
+"eslite 祕密結晶",
+"Kodansha 密やかな結晶"
+],
+"used": "秘密结晶",
+"rejected_because": null
+},
+{
+"area": 27,
+"query": "漂流少年 Sonny Boy 动画 2021",
+"top_results": [
+"萌娘百科 漂流少年",
+"bilibili 专栏"
+],
+"used": "漂流少年",
+"rejected_because": null
+},
+{
+"area": 27,
+"query": "Arvo Pärt Für Alina Alexander Malter ECM",
+"top_results": [
+"ECM Alina album",
+"DG catalogue"
+],
+"used": "Für Alina",
+"rejected_because": null
+},
+{
+"area": 27,
+"query": "圣诞前夜 克莱门特·摩尔 诗",
+"top_results": [
+"平安夜 THE NIGHT BEFORE CHRISTMAS 英汉双语",
+"poets.org A Visit from St. Nicholas"
+],
+"used": "圣诞前夜",
+"rejected_because": null
+}
+],
+"thoughts": {
+"fresh": "poems 雷在远处/练习敲门, 低云拉来/一床棉被; 鸡汤 一劳永劳, 勤能背锅; 墨菲 刷完就饿; 冷眼 驯鹿出力/老人领功",
+"library": "humor bank, explore bank, chengyu, corner pools, 47 pool, world scenes",
+"live": "not used"
+},
+"corner": {
+"circle": [
+"一夜好眠",
+"道法自然"
+],
+"corner8": "一蓑烟雨/也无风雨",
+"corner1": "悟静",
+"idioms": [
+"云天高谊|情谊极深",
+"八面莹澈|洞察一切"
+],
+"pets": [
+"贪财丁修|牙比钱贵",
+"静泽拉图|隐身守夜"
+]
+},
+"scores": [
+{
+"item": "all cells",
+"score": "4-5",
+"replaced": [
+"情感价值, 狂野时代, 远山淡影, 隔壁房间, 日挂中天 (within 30 days)",
+"落语心中, 奇诺之旅, 灰羽联盟 (within windows)",
+"哥特王朝, 异兽魔都 (in interests)",
+"吉诺佩蒂, 圣诞时光, 圣诞之歌 (songs already shown)",
+"邮箱过节 (WORK line shown today)",
+"沙堡/红桶 poem images (within 7 days)",
+"摊尸放松, 倒箭消肿, 抱膝松腰 (practice within 3 days)",
+"U盘三插 (Latin letter)"
+]
+}
+],
+"checks": {
+"grid12": true,
+"grid12b": true,
+"grid21": true,
+"grid21b": true,
+"grid21_unique": true,
+"pages_unique_no_cross": true,
+"corner": true,
+"corner8": true,
+"corner1": true,
+"simplified": true,
+"no_fillers_pointers": true,
+"no_24h_repeats": true,
+"privacy_scan": true,
+"slot_check": true,
+"fixed_layout": true,
+"health_first_subtopic_differs": true,
+"logs_appended": true,
+"required_searches": true,
+"read_all_files": true,
+"festival_none_today": true,
+"pet_new_round_member_and_new_line": true,
+"private_or_secret_in_public_file": false
+}
+},
+{
 "time": "2026-12-24T08:23:00Z",
 "day_type": "Thursday, Christmas Eve, holiday with family -> home-day rules",
 "layout": "rules file 24 Dec 07:44Z",
@@ -10738,261 +10913,6 @@
 },
 {
 "item": "开车去跑 (could read as aimed at him)",
-"score": 3,
-"replaced": true
-}
-],
-"checks": {
-"lines_12": true,
-"cjk_only": true,
-"simplified": true,
-"no_fillers": true,
-"no_pointing": true,
-"no_dup_within_run": true,
-"no_dup_24h": true,
-"corner_6": true,
-"layout": true,
-"slot_check": true,
-"searches_logged": true,
-"privacy": true,
-"read_all_files": true,
-"cells_4": true,
-"first_health_subtopic_differs": true
-}
-},
-{
-"time": "2026-12-21T21:23:00Z",
-"day_type": "Tuesday, holiday at family -> home-day rules",
-"layout": "revision 21 Dec 19:13 + 22 Dec rules",
-"wake_gate": "up (life-log and care-log entries from 06:50; last night's sleep synced) -> first run after up: sleep verdict, weather in TODAY",
-"health": {
-"facets": {
-"sleep_h_last3": [
-6.0,
-6.4,
-6.0
-],
-"sleep_28d_h": 7.24,
-"hrv_7d": 29.0,
-"hrv_28d": 23.9,
-"rhr_7d": 60.3,
-"rhr_28d": 64.9,
-"steps_7d": 5839,
-"steps_28d": 7160,
-"min_ge120_7d": 16.5,
-"ctl": 6.1
-},
-"finding": "three short nights in a row but recovery markers good; home day, no exercise nag; heat advice",
-"line1_subtopic": "睡眠"
-},
-"weather": {
-"source": "Open-Meteo daily limit exceeded; AccuWeather used: max 41, UV 11, storm tonight, 19 tomorrow",
-"bom": "Heatwave Warning",
-"cfa": "Total Fire Ban Central today (dropped: only one TODAY slot per page)"
-},
-"calendar": {
-"personal": "kids outing 09:00 (page A TODAY; page B would be after start)",
-"work": "no events"
-},
-"work": {
-"gmail_48h": "no important unanswered mail (cc threads, cold enquiry, notifications)",
-"scholar_alerts": "none new"
-},
-"festival": "冬至 row -> southern 夏至; dropped this run: TODAY slots taken by event within 75 min and heat danger",
-"searches": [
-{
-"area": 5,
-"query": "isometric CRPG news this week December 2026",
-"top_results": [
-"December 2026's Biggest Turn-Based RPG Releases",
-"New Turn-Based RPGs to Play – December 12, 2026",
-"RPGamer Round-Up Dec 6-13 2026"
-],
-"used": null,
-"rejected_because": "FM item available for the slot"
-},
-{
-"area": 5,
-"query": "Pillars of Eternity OR Pathfinder OR Rogue Trader update announcement December 2026",
-"top_results": [
-"Rogue Trader final DLC December date",
-"Owlcat Games reveals updates for 2027"
-],
-"used": null,
-"rejected_because": "FM slot filled; not new"
-},
-{
-"area": 5,
-"query": "site:rockpapershotgun.com RPG December 2026 (site check)",
-"top_results": [
-"PC Gamer December 2026 archive"
-],
-"used": null,
-"rejected_because": "nothing fitting"
-},
-{
-"area": 2,
-"query": "RBA interest rate oil price markets news 22 December 2026",
-"top_results": [
-"RBA holds at 4.85% (8 Dec 2026)"
-],
-"used": null,
-"rejected_because": "no shock this week"
-},
-{
-"area": 27,
-"query": "2026 威尼斯电影节 金狮奖 获奖影片 中文片名",
-"top_results": [
-"新华网 第83届威尼斯电影节闭幕"
-],
-"used": "陌生女人",
-"rejected_because": null
-},
-{
-"area": 27,
-"query": "2026年布克奖 获奖小说 中文译名",
-"top_results": [
-"中国作家网 布克奖 万物终结"
-],
-"used": "万物终结",
-"rejected_because": null
-},
-{
-"area": 27,
-"query": "underrated anime 2025 2026 slow healing iyashikei",
-"top_results": [
-"Kotaku: Journal with Witch best of 2026"
-],
-"used": "异国日记",
-"rejected_because": null
-}
-],
-"thoughts": {
-"note": "shower thoughts retired from the watch"
-},
-"corner": {
-"circle": [
-"百无禁忌",
-"无病息灾"
-],
-"idioms": [
-{
-"idiom": "广陵散绝",
-"explanation": "绝学失传"
-},
-{
-"idiom": "钱可通神",
-"explanation": "钱力无边"
-}
-],
-"pets": [
-{
-"pet": "金镶玉玉",
-"line": "蒸成包子"
-},
-{
-"pet": "嚣恩尼路",
-"line": "雷是我放"
-}
-]
-},
-"contact": [
-"肯",
-"尼克"
-],
-"scores": [
-{
-"item": "九点木马约肯视频梦醒更累",
-"score": 4,
-"replaced": false
-},
-{
-"item": "缺觉三晚空调午睡排队选错",
-"score": 4,
-"replaced": false
-},
-{
-"item": "正午躲晒补电解质奥入濑溪",
-"score": 4,
-"replaced": false
-},
-{
-"item": "多伦多塔湖上日落萨赫蛋糕",
-"score": 4,
-"replaced": false
-},
-{
-"item": "四十一度请尼克饭一劳永累",
-"score": 4,
-"replaced": false
-},
-{
-"item": "身体回血晚饭多菜买扇就凉",
-"score": 4,
-"replaced": false
-},
-{
-"item": "猫牛活脊少吃加工高野宿坊",
-"score": 4,
-"replaced": false
-},
-{
-"item": "罗马斗兽灯照拱门开罗蚕豆",
-"score": 4,
-"replaced": false
-},
-{
-"item": "木马转着系里全休陌生女人",
-"score": 4,
-"replaced": false
-},
-{
-"item": "甩出笑声菱形中场异国日记",
-"score": 4,
-"replaced": false
-},
-{
-"item": "有空再约金镶玉玉广陵散绝",
-"score": 4,
-"replaced": false
-},
-{
-"item": "永远没空蒸成包子绝学失传",
-"score": 4,
-"replaced": false
-},
-{
-"item": "雷声远远审稿休假万物终结",
-"score": 4,
-"replaced": false
-},
-{
-"item": "搬来凉风翼卫插上夏夜追凉",
-"score": 4,
-"replaced": false
-},
-{
-"item": "画蛇添足嚣恩尼路钱可通神",
-"score": 4,
-"replaced": false
-},
-{
-"item": "改第八版雷是我放钱力无边",
-"score": 4,
-"replaced": false
-},
-{
-"item": "午饭清淡 (near-repeat within 24 h)",
-"score": 2,
-"replaced": true
-},
-{
-"item": "巴黎铁塔 (city within 3 days)",
-"score": 2,
-"replaced": true
-},
-{
-"item": "少吃油炸 (too close to 少吃加工 on same page)",
 "score": 3,
 "replaced": true
 }

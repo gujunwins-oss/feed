@@ -1,392 +1,80 @@
 {
-"updated": "2026-12-24T08:23:00Z",
+"updated": "2026-12-24T09:23:00Z",
 "day_type": "Thursday, Christmas Eve, holiday with family (home-day rules)",
 "health_status": "ok",
 "items": [
 {
-"title": "海风转弱",
+"title": "明晨阵雨",
 "area": 22,
-"category": "风",
-"source": "",
+"category": "雨",
+"source": "AccuWeather",
 "url": "",
-"why": "阵风今晚从近四十公里每小时降到二十左右"
+"why": "明早八点前后阵雨概率约五成半，凌晨可能有雷"
 },
 {
-"title": "约肯跨年",
+"title": "刷牙洗脸",
 "area": 21,
-"category": "联系",
+"category": "照顾",
 "source": "",
 "url": "",
-"why": "今日"
+"why": "晚八点半洗漱提示，孩子睡了先洗漱"
 },
 {
-"title": "未来烂尾",
-"area": 20,
-"category": "HUMOR",
-"source": "",
-"url": "",
-"why": "库"
-},
-{
-"title": "越睡越好",
+"title": "午后戒咖",
 "area": 19,
 "category": "睡眠",
 "source": "",
 "url": "",
-"why": "睡眠分数三晚连升，昨晚约七小时"
+"why": "午后一小杯咖啡会推迟入睡"
 },
 {
-"title": "吃得清爽",
-"area": 19,
-"category": "饮食",
-"source": "",
-"url": "",
-"why": "今天午饭水饺加豆腐沙拉，晚饭鱼和虾"
-},
-{
-"title": "礼物缺电",
-"area": 20,
-"category": "HUMOR",
-"source": "",
-"url": "",
-"why": "库"
-},
-{
-"title": "束角松髋",
-"area": 19,
-"category": "照顾",
-"source": "",
-"url": "",
-"why": "今日"
-},
-{
-"title": "明日减盐",
-"area": 19,
-"category": "饮食",
-"source": "",
-"url": "",
-"why": "今晚熟虾偏咸"
-},
-{
-"title": "悉尼鱼市",
-"area": 28,
-"category": "EXPLORE",
-"source": "",
-"url": "",
-"why": "库"
-},
-{
-"title": "罗马万神",
-"area": 20,
-"category": "HUMOR",
-"source": "",
-"url": "",
-"why": "库"
-},
-{
-"title": "游人仰头",
-"area": 20,
-"category": "HUMOR",
-"source": "",
-"url": "",
-"why": "库"
-},
-{
-"title": "加那利岛",
-"area": 28,
-"category": "EXPLORE",
-"source": "",
-"url": "",
-"why": "库"
-},
-{
-"title": "晚霞迟到",
-"area": 30,
-"category": "POEM",
-"source": "",
-"url": "",
-"why": "今日"
-},
-{
-"title": "全院休眠",
-"area": 23,
-"category": "工作",
-"source": "",
-"url": "",
-"why": "今日"
-},
-{
-"title": "夜间飞行",
-"area": 27,
-"category": "RECOMMEND",
-"source": "",
-"url": "",
-"why": "库"
-},
-{
-"title": "海还醒着",
-"area": 30,
-"category": "POEM",
-"source": "",
-"url": "",
-"why": "今日"
-},
-{
-"title": "先看性格",
-"area": 32,
-"category": "FM",
-"source": "",
-"url": "",
-"why": "库"
-},
-{
-"title": "近乎忧郁",
-"area": 27,
-"category": "SONG",
-"source": "",
-"url": "",
-"why": "库"
-},
-{
-"title": "熟虾变红",
-"area": 20,
-"category": "HUMOR",
-"source": "",
-"url": "",
-"why": "库"
-},
-{
-"title": "牙神幻十",
-"area": 31,
-"category": "PET",
-"source": "",
-"url": "",
-"why": "今日"
-},
-{
-"title": "履霜坚冰",
-"area": 25,
-"category": "idiom",
-"source": "",
-"url": "",
-"why": "库"
-},
-{
-"title": "正配圣诞",
-"area": 20,
-"category": "HUMOR",
-"source": "",
-"url": "",
-"why": "库"
-},
-{
-"title": "酒比衣暖",
-"area": 31,
-"category": "PET",
-"source": "",
-"url": "",
-"why": "今日"
-},
-{
-"title": "看到苗头",
-"area": 25,
-"category": "idiom",
-"source": "",
-"url": "",
-"why": "库"
-},
-{
-"title": "今夜转阴",
-"area": 22,
-"category": "变天",
-"source": "",
-"url": "",
-"why": "云量今晚升到九成以上"
-},
-{
-"title": "和源视频",
-"area": 21,
-"category": "联系",
-"source": "",
-"url": "",
-"why": "今日"
-},
-{
-"title": "稳中没进",
-"area": 20,
-"category": "HUMOR",
-"source": "",
-"url": "",
-"why": "库"
-},
-{
-"title": "恢复在涨",
+"title": "身体回血",
 "area": 19,
 "category": "恢复",
-"source": "",
+"source": "intervals.icu",
 "url": "",
-"why": "七天心率变异高于四周均值，静息心率低约四下"
+"why": "三晚睡眠变好，一周心率变异高于月均，静息心率低于月均"
 },
 {
-"title": "节后冲坡",
+"title": "八分就停",
 "area": 19,
-"category": "活动",
-"source": "",
+"category": "饮食",
+"source": "10-health-core 强",
 "url": "",
-"why": "四天没练，体能小幅回落；节后安排冲坡"
+"why": "明天圣诞大餐，吃到八分饱就停"
 },
 {
-"title": "到院就好",
-"area": 20,
-"category": "HUMOR",
-"source": "",
-"url": "",
-"why": "库"
-},
-{
-"title": "手机出房",
-"area": 19,
-"category": "睡眠",
-"source": "",
-"url": "",
-"why": "今日"
-},
-{
-"title": "三阴助眠",
-"area": 19,
-"category": "照顾",
-"source": "",
-"url": "",
-"why": "今日"
-},
-{
-"title": "江岛灯塔",
-"area": 28,
-"category": "EXPLORE",
-"source": "",
-"url": "",
-"why": "库"
-},
-{
-"title": "京都鸭川",
-"area": 20,
-"category": "HUMOR",
-"source": "",
-"url": "",
-"why": "库"
-},
-{
-"title": "灯映河水",
-"area": 20,
-"category": "HUMOR",
-"source": "",
-"url": "",
-"why": "库"
-},
-{
-"title": "海南清补",
-"area": 28,
-"category": "EXPLORE",
-"source": "",
-"url": "",
-"why": "库"
-},
-{
-"title": "林把哈欠",
-"area": 30,
-"category": "POEM",
-"source": "",
-"url": "",
-"why": "今日"
-},
-{
-"title": "例会停摆",
-"area": 23,
-"category": "工作",
-"source": "",
-"url": "",
-"why": "今日"
-},
-{
-"title": "蓝色巨星",
+"title": "秘密结晶",
 "area": 27,
-"category": "ANIME",
-"source": "",
+"category": "小说",
+"source": "今日",
 "url": "",
-"why": "库"
+"why": "小川洋子关于记忆消失的小说"
 },
 {
-"title": "递给月亮",
-"area": 30,
-"category": "POEM",
-"source": "",
-"url": "",
-"why": "今日"
-},
-{
-"title": "内切中卫",
-"area": 32,
-"category": "FM",
-"source": "",
-"url": "",
-"why": "库"
-},
-{
-"title": "光明力量",
+"title": "漂流少年",
 "area": 27,
-"category": "GAME",
-"source": "",
+"category": "动画",
+"source": "今日",
 "url": "",
-"why": "库"
+"why": "二零二一年原创动画，冷门佳作"
 },
 {
-"title": "减肥计划",
-"area": 20,
-"category": "HUMOR",
-"source": "",
+"title": "无冬之夜",
+"area": 27,
+"category": "游戏",
+"source": "今日",
 "url": "",
-"why": "库"
+"why": "二零零二年经典美式角色扮演"
 },
 {
-"title": "懒瓦摩斯",
-"area": 31,
-"category": "PET",
-"source": "",
+"title": "圣诞前夜",
+"area": 27,
+"category": "诗",
+"source": "今日",
 "url": "",
-"why": "今日"
-},
-{
-"title": "游响停云",
-"area": 25,
-"category": "idiom",
-"source": "",
-"url": "",
-"why": "库"
-},
-{
-"title": "明天开始",
-"area": 20,
-"category": "HUMOR",
-"source": "",
-"url": "",
-"why": "库"
-},
-{
-"title": "倒回开饭",
-"area": 31,
-"category": "PET",
-"source": "",
-"url": "",
-"why": "今日"
-},
-{
-"title": "歌声响亮",
-"area": 25,
-"category": "idiom",
-"source": "",
-"url": "",
-"why": "库"
+"why": "摩尔的圣诞前夜诗，正合今晚"
 }
 ],
-"text": "海风转弱约肯跨年未来烂尾\n越睡越好吃得清爽礼物缺电\n束角松髋明日减盐悉尼鱼市\n罗马万神游人仰头加那利岛\n今夜转阴和源视频稳中没进\n恢复在涨节后冲坡到院就好\n手机出房三阴助眠江岛灯塔\n京都鸭川灯映河水海南清补\n晚霞迟到全院休眠夜间飞行\n海还醒着先看性格近乎忧郁\n熟虾变红牙神幻十履霜坚冰\n正配圣诞酒比衣暖看到苗头\n林把哈欠例会停摆蓝色巨星\n递给月亮内切中卫光明力量\n减肥计划懒瓦摩斯游响停云\n明天开始倒回开饭歌声响亮"
+"text": "明晨阵雨问尼克课一劳永劳\n刷牙洗脸午后戒咖刷完就饿\n身体回血八分就停赞岐乌冬\n金泽茶屋格窗透灯华欣养老\n后半夜凉约婷散步勤能背锅\n心跳更稳眼罩挡光忘关摄像\n热水泡脚早餐煮蛋圣保市场\n巴黎圣心蛋糕排队西江苗寨\n雷在远处领导失联秘密结晶\n练习敲门盯人门将致阿丽娜\n说就一集贪财丁修云天高谊\n结果天亮牙比钱贵情谊极深\n低云拉来会议冬眠漂流少年\n一床棉被卡位球童无冬之夜\n一毛不拔静泽拉图八面莹澈\n报销流程隐身守夜洞察一切"
 }
