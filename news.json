@@ -1,120 +1,200 @@
 {
- "updated": "2026-12-24T10:23:00Z",
- "day_type": "Thursday, Christmas Eve, holiday with family -> home-day rules",
+ "updated": "2026-12-24T18:23:00Z",
+ "day_type": "Friday, Christmas Day, public holiday with family -> home-day rules",
  "health_status": "ok",
  "items": [
   {
-   "title": "半夜雷雨",
-   "area": 22,
-   "category": "雨",
-   "source": "AccuWeather",
+   "title": "圣诞快乐",
+   "area": 25,
+   "category": "节日",
+   "source": "festivals.md",
    "url": "",
-   "why": "凌晨两三点雷雨概率约五成，正好是夜里喂奶的时间"
+   "why": "圣诞当天 A 页节日格"
   },
   {
-   "title": "晨起加衣",
-   "area": 22,
-   "category": "晚报",
-   "source": "AccuWeather",
+   "title": "沙滩圣诞",
+   "area": 25,
+   "category": "节日",
+   "source": "festivals.md",
    "url": "",
-   "why": "清晨只有十二度左右"
+   "why": "圣诞当天 B 页节日格"
   },
   {
-   "title": "三餐有菜",
-   "area": 19,
-   "category": "饮食",
-   "source": "",
-   "url": "",
-   "why": "今天早中晚三顿都有蔬菜，值得夸一句"
-  },
-  {
-   "title": "放下手机",
+   "title": "给肯语音",
    "area": 21,
-   "category": "照顾",
+   "category": "联系",
    "source": "",
    "url": "",
-   "why": "晚九点半的放下手机提示"
+   "why": "圣诞清晨给远方老友发条语音"
   },
   {
-   "title": "温水暖胃",
-   "area": 19,
-   "category": "饮食",
+   "title": "约源烧烤",
+   "area": 21,
+   "category": "联系",
    "source": "",
    "url": "",
-   "why": "晚饭吃得丰盛，睡前一杯温水"
+   "why": "夏天约朋友烧烤"
   },
   {
-   "title": "侧颈松肩",
-   "area": 19,
-   "category": "练习",
+   "title": "蟋蟀收声",
+   "area": 30,
+   "category": "诗",
+   "source": "今日",
+   "url": "",
+   "why": "他还没起，健康格换成四言小诗"
+  },
+  {
+   "title": "斑鸠咕咕",
+   "area": 30,
+   "category": "诗",
+   "source": "今日",
+   "url": "",
+   "why": "他还没起，健康格换成四言小诗"
+  },
+  {
+   "title": "天生我裁",
+   "area": 20,
+   "category": "反向鸡汤",
+   "source": "库",
+   "url": "",
+   "why": "毒舌库单格"
+  },
+  {
+   "title": "收衣就晴",
+   "area": 20,
+   "category": "墨菲定律",
+   "source": "库",
+   "url": "",
+   "why": "早上有阵雨、午后转晴"
+  },
+  {
+   "title": "免排最长",
+   "area": 20,
+   "category": "冷眼旁观",
+   "source": "库",
+   "url": "",
+   "why": "毒舌库单格"
+  },
+  {
+   "title": "躺平也累",
+   "area": 20,
+   "category": "反向鸡汤",
+   "source": "库",
+   "url": "",
+   "why": "毒舌库单格"
+  },
+  {
+   "title": "奥丹汤豆",
+   "area": 28,
+   "category": "百年老店",
+   "source": "explore-bank",
+   "url": "",
+   "why": "京都三百多年的汤豆腐老店"
+  },
+  {
+   "title": "爱奥那岛",
+   "area": 28,
+   "category": "静修住宿",
+   "source": "explore-bank",
+   "url": "",
+   "why": "苏格兰的静修小岛"
+  },
+  {
+   "title": "墨式早餐",
+   "area": 28,
+   "category": "世界早餐",
+   "source": "explore-bank",
+   "url": "",
+   "why": "墨西哥早餐"
+  },
+  {
+   "title": "鼎湖山林",
+   "area": 28,
+   "category": "森林疗法",
+   "source": "explore-bank",
+   "url": "",
+   "why": "广东鼎湖山森林"
+  },
+  {
+   "title": "三藩金门",
+   "area": 20,
+   "category": "世界此地",
    "source": "",
    "url": "",
-   "why": "睡前一分钟的轻柔拉伸"
+   "why": "旧金山上午十点半，游客骑车过金门桥"
   },
   {
-   "title": "推车散步",
-   "area": 19,
-   "category": "活动",
-   "source": "intervals.icu",
+   "title": "里约科帕",
+   "area": 20,
+   "category": "世界此地",
+   "source": "",
    "url": "",
-   "why": "四天没有运动记录，假期里不催，只提一个带娃也能做的"
+   "why": "里约盛夏下午四点，科帕卡巴纳海滩人满"
   },
   {
-   "title": "少喝一杯",
-   "area": 19,
-   "category": "饮食",
-   "source": "10-health-core",
-   "url": "",
-   "why": "节日大餐前的少喝酒提示（强证据）"
-  },
-  {
-   "title": "椒麻堂会",
+   "title": "坠落之声",
    "area": 27,
    "category": "电影",
-   "source": "",
+   "source": "festival-cannes.com",
    "url": "",
-   "why": "邱炯炯的川剧题材艺术片，冷门"
+   "why": "二零二五年戛纳评审团奖"
   },
   {
-   "title": "企鹅公路",
+   "title": "新晴野望",
+   "area": 27,
+   "category": "诗题",
+   "source": "库",
+   "url": "",
+   "why": "王维的诗，雨后初晴，正合今天天气"
+  },
+  {
+   "title": "雪人兄弟",
+   "area": 27,
+   "category": "老游戏",
+   "source": "",
+   "url": "",
+   "why": "一九九零年街机，圣诞应景"
+  },
+  {
+   "title": "三月狮子",
    "area": 27,
    "category": "动画",
    "source": "",
    "url": "",
-   "why": "二〇一八年动画电影，安静奇幻"
+   "why": "三月的狮子，安静的成长故事"
   },
   {
-   "title": "山中对酌",
-   "area": 27,
-   "category": "诗",
-   "source": "",
+   "title": "老板放假",
+   "area": 23,
+   "category": "工作",
+   "source": "Gmail",
    "url": "",
-   "why": "李白《山中与幽人对酌》，我醉欲眠卿且去"
+   "why": "近两天没有新的要紧邮件"
   },
   {
-   "title": "亚麻少女",
-   "area": 27,
-   "category": "歌",
-   "source": "",
+   "title": "审稿过节",
+   "area": 23,
+   "category": "工作",
+   "source": "Gmail",
    "url": "",
-   "why": "德彪西前奏曲，睡前慢钢琴"
+   "why": "近两天没有新的要紧邮件"
   },
   {
-   "title": "札幌大通",
-   "area": 20,
-   "category": "WORLD NOW",
-   "source": "sapporo.travel",
-   "url": "https://www.sapporo.travel/event/winter/sapporo_white_illumination/?lang=en",
-   "why": "札幌白色灯会开到三月"
+   "title": "躺平青雉",
+   "area": 31,
+   "category": "宠物",
+   "source": "宠物名表",
+   "url": "",
+   "why": "本小时宠物：懒懒的冰冻大将"
   },
   {
-   "title": "慕村广场",
-   "area": 20,
-   "category": "WORLD NOW",
-   "source": "muenchen.de",
-   "url": "https://www.muenchen.de/en/events/munich-christkindlmarkt-info-about-christmas-market",
-   "why": "慕尼黑圣诞市集平安夜下午两点收摊"
+   "title": "楚云飞飞",
+   "area": 31,
+   "category": "宠物",
+   "source": "宠物名表",
+   "url": "",
+   "why": "半点宠物：亮剑里的儒将"
   }
  ],
- "text": "半夜雷雨问卡论文礼轻账重\n三餐有菜放下手机哄睡必雷\n温水暖胃侧颈松肩苏梅瑜伽\n札幌大通白色灯会上海粢饭\n晨起加衣婷周末咖人间值钱\n推车散步少喝一杯好看断码\n番茄豆腐风池松颈马笼宿场\n慕村广场集市收尾会安干面\n虾须探头邮件歇业椒麻堂会\n偷听夜话远射理疗亚麻少女\n人类每晚吴勉仁荻星移漏转\n昏迷八时千年不熬夜已深了\n纱窗滤风老板静音企鹅公路\n筛出海声扑救门卫山中对酌\n吃了不胖慈和松阳故剑情深\n不太能吃今日下课旧情不弃"
+ "text": "圣诞快乐给肯语音天生我裁\n蟋蟀收声百叶渗白收衣就晴\n海雾上岸轻叩后门奥丹汤豆\n三藩金门单车过桥爱奥那岛\n沙滩圣诞约源烧烤免排最长\n斑鸠咕咕瓦上踱步躺平也累\n薄荷沾露指尖生香墨式早餐\n里约科帕海滩爆满鼎湖山林\n糖果手杖老板放假坠落之声\n挂成问号挑射保洁雪人兄弟\n年终奖金躺平青雉十光五色\n传说之物冻住闹钟色彩缤纷\n火鸡未醒审稿过节新晴野望\n烤箱眨眼凌空厨师三月狮子\n头顶星光楚云飞飞鹅行鸭步\n多是旧光楚某贺节慢慢踱步"
 }
