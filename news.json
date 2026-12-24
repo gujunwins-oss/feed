@@ -1,72 +1,64 @@
 {
- "updated": "2026-12-24T04:23:00Z",
+ "updated": "2026-12-24T05:23:00Z",
  "day_type": "Thursday, Christmas Eve, holiday with family -> home-day rules",
  "health_status": "ok",
  "items": [
   {
-   "title": "雨到八点",
+   "title": "今夜放晴",
    "area": 22,
    "category": "雨",
    "source": "Open-Meteo",
    "url": "",
-   "why": "毛毛雨，降雨概率约七成，晚上八点后降到三成五以下"
+   "why": "毛毛雨还在，降雨概率傍晚约六七成，九点后降到三成五以下，半夜归零"
   },
   {
-   "title": "圣诞无雨",
+   "title": "海边风大",
    "area": 22,
-   "category": "晚报",
-   "source": "Open-Meteo",
+   "category": "风",
+   "source": "Open-Meteo, BOM",
    "url": "",
-   "why": "明天降雨概率零，最高约十八度，紫外线约九"
+   "why": "阵风约五十公里，气象局发布海上大风警报"
   },
   {
-   "title": "睡得最香",
-   "area": 19,
-   "category": "睡眠",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "昨夜睡眠评分八十，是近八晚最高；睡了约七小时"
-  },
-  {
-   "title": "备好防晒",
+   "title": "停车伸腰",
    "area": 19,
    "category": "照顾",
-   "source": "Open-Meteo",
+   "source": "life-log",
    "url": "",
-   "why": "明天紫外线指数约九"
+   "why": "计划分三天开车回去，长途开车每段停下伸展腰背"
   },
   {
-   "title": "零食选果",
+   "title": "备果上路",
    "area": 19,
    "category": "饮食",
-   "source": "今日",
+   "source": "food-log",
    "url": "",
-   "why": "下午在超市，水果区正当季"
+   "why": "担心路上服务区吃不健康，水果和坚果先备好"
   },
   {
-   "title": "排课待复",
-   "area": 23,
-   "category": "WORK",
-   "source": "Gmail",
+   "title": "烤鱼卷饼",
+   "area": 29,
+   "category": "DISH",
+   "source": "库",
    "url": "",
-   "why": "一封同事来信问课程安排，尚未回复"
+   "why": "晚饭新菜：烤鱼加卷心菜丝和牛油果，比牛肉卷饼轻"
   },
   {
-   "title": "浩荡之旅",
+   "title": "旅与日子",
    "area": 27,
-   "category": "电影",
-   "source": "festival-cannes.com",
-   "url": "https://www.festival-cannes.com/en/medialibrary/award-for-best-director-miguel-gomes-for-grand-tour/",
-   "why": "二零二四年戛纳最佳导演"
+   "category": "film",
+   "source": "Locarno 2025 Golden Leopard",
+   "url": "https://hollywoodreporter.jp/fest/locarno/130566/",
+   "why": "三宅唱新片，二零二五年洛迦诺金豹奖，日常诗意"
   },
   {
-   "title": "芒果堆山",
-   "area": 20,
-   "category": "怪念头",
-   "source": "今日",
+   "title": "萨拉热窝",
+   "area": 27,
+   "category": "song",
+   "source": "Trans-Siberian Orchestra",
    "url": "",
-   "why": "照片：水果台芒果堆成小山"
+   "why": "平安夜摇滚管弦版圣诞老歌"
   }
  ],
- "text": "雨到八点尼克贺节常乐难足\n睡得最香零食选果出店想起\n开弓展胸备好防晒法式可颂\n拉萨布宫阳光晒背乌镇水乡\n圣诞无雨问肯行程十月圣诞\n姜茶暖身菜占半盘静音漏事\n同桌慢吃盐减半勺伊城糖铺\n马尼王城马车载客阿西西城\n雨刷来回排课待复浩荡之旅\n打着拍子吊射中卫精灵守护\n芒果堆山老成童虎求马唐肆\n不敢抽底百年都等找错地方\n狗追着球邮箱过节圣诞包装\n风追着狗卡位厨师享受宁静\n网红爆款神乃木庄雪胎梅骨\n拍照好看咖啡归我品格高洁"
+ "text": "今夜放晴问源近况学费无涯\n停车伸腰备果上路不备必坏\n烤鱼卷饼屈膝护腰黎巴嫩饼\n卢克王谷热气球飘鞆之浦港\n海边风大问婷跨年稳中求稳\n热敷后腰委中松腰学会改版\n车上备水鲷鱼正肥爪哇草药\n桑岛石城渔船归港格雷韦镇\n彩灯数雨节前无会旅与日子\n数到天黑鱼跃翻译空之境界\n会员积分喷火队长范张鸡黍\n锁住你钱返程作战友情守信\n松树戴星期刊歇业萨拉热窝\n守着礼物直塞司机铃儿叮当\n普莱斯律张之维维读书三余\n少数干活金光挡雨抓闲读书"
 }
