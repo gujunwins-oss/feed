@@ -1,5 +1,191 @@
 [
  {
+  "time": "2026-12-24T01:23:00Z",
+  "day_type": "Thursday, Christmas Eve, holiday with family -> home-day rules",
+  "layout": "rules file 24 Dec 01:00Z (adds 情场术 cell 7)",
+  "wake_gate": "up: logs show he got up 08:45; normal mix",
+  "health": {
+   "facets": {
+    "sleep_last_night_h": 6.99,
+    "hrv_7d": 28.7,
+    "hrv_28d": 24.4,
+    "rhr_7d": 60.3,
+    "rhr_28d": 64.5,
+    "stress_index_today": 5.1,
+    "stress_index_28d": 7.83,
+    "strain": -0.56,
+    "steps_7d": 5416,
+    "ctl": 5.82,
+    "ctl_peak42": 8.6,
+    "days_since_session": 4,
+    "min_ge_120_last7d": 16.5
+   },
+   "finding": "recovery good (low strain, resting HR below baseline); home day so no movement nag, only a toddler-friendly calf move; lunch boiled dumplings and dressing scraped off -> praise",
+   "line1_subtopic": "恢复"
+  },
+  "weather": {
+   "source": "Open-Meteo, BOM RSS, CFA RSS",
+   "today": "drizzle, max about 17, rain chance up to 59% at 14:00, gusts easing from about 74 to mid-50s",
+   "tomorrow": "max about 18, rain 2%",
+   "bom": "marine wind warning only",
+   "cfa": "Central no TFB"
+  },
+  "calendar": {
+   "personal": "iCal fetched: no events 24-26 Dec",
+   "work": "iCal fetched: no events"
+  },
+  "work": {
+   "gmail_48h": "colleague tutor-allocation question still unanswered; rest notices",
+   "scholar_alerts": "none new"
+  },
+  "festival": "no row for 24 Dec; Christmas not shown the day before",
+  "moment": "12:18 dumpling lunch photo used for the 怪念头 pair",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG announcement December 2026",
+    "top_results": [
+     "Swordhaven full launch December",
+     "Calame Feb 2027 (Nov)",
+     "Tainted Grail: A King Foretold spring 2027"
+    ],
+    "used": null,
+    "rejected_because": "nothing new within 7 days; FM cells filled by role names"
+   },
+   {
+    "area": 5,
+    "query": "Rock Paper Shotgun RPG news this week Christmas 2026 (site check)",
+    "top_results": [
+     "Turn-based RPGs to play Dec 19",
+     "RPGamer round-up Dec 6-13"
+    ],
+    "used": null,
+    "rejected_because": "older than 7 days or not CRPG news"
+   },
+   {
+    "area": 2,
+    "query": "Australia markets oil RBA news 24 December 2026",
+    "top_results": [
+     "CommBank: shares flat, oil retreats on peace hopes",
+     "RBA holds at 4.85%"
+    ],
+    "used": null,
+    "rejected_because": "no shock this week"
+   },
+   {
+    "area": 27,
+    "query": "2025 戛纳 获奖 影片 中文片名",
+    "top_results": [
+     "豆瓣 第78届戛纳获奖名单",
+     "毕赣《狂野时代》特别奖"
+    ],
+    "used": "一场意外",
+    "rejected_because": null
+   },
+   {
+    "area": 27,
+    "query": "2025 金马奖 最佳剧情片",
+    "top_results": [
+     "星岛 金马奖2025完整得奖名单",
+     "HK01 金马2026 善男信女"
+    ],
+    "used": null,
+    "rejected_because": "titles shown within 30 days"
+   },
+   {
+    "area": 27,
+    "query": "Sigur Rós Hoppípolla 中文 跳进水坑",
+    "top_results": [
+     "Wikipedia Hoppípolla"
+    ],
+    "used": "跳进水坑",
+    "rejected_because": null
+   },
+   {
+    "area": 27,
+    "query": "影子传说 Legend of Kage 1985",
+    "top_results": [
+     "Wikipedia The Legend of Kage",
+     "萌娘百科 影子传说"
+    ],
+    "used": "影子传说",
+    "rejected_because": null
+   },
+   {
+    "area": 28,
+    "query": "Jirrahlinga Koala Wildlife Sanctuary Barwon Heads",
+    "top_results": [
+     "Time Out Jirrahlinga",
+     "Weekend Notes"
+    ],
+    "used": "巴望考拉",
+    "rejected_because": null
+   }
+  ],
+  "thoughts": {
+   "fresh": "two couplets (rain on glass, dumplings); 怪念头 pair from the dumpling photo; four fresh humour singles",
+   "library": "humor bank, explore bank, chengyu, corner pools, 47 pool",
+   "live": "not used"
+  },
+  "corner": {
+   "circle": [
+    "万事大吉",
+    "合家安康"
+   ],
+   "corner8": "顺风顺水/出入平安",
+   "corner1": "霆甜",
+   "idioms": [
+    "陶犬瓦鸡|中看无用",
+    "余妙绕梁|歌声动听"
+   ],
+   "pets": [
+    "毁灭公爵|我即礼物",
+    "莉霍克爱|雨天我来"
+   ]
+  },
+  "scores": [
+   {
+    "item": "all cells",
+    "score": "4-5",
+    "replaced": [
+     "白日之下, 情感价值, 狂野时代, 善男信女, 隔壁房间 (within 30 days)",
+     "宝石之国, 海兽之子 (within 60 days)",
+     "The Black Mages (song used)",
+     "托基冲浪, 吉朗植园 (within 10 days)",
+     "猫牛活脊 (within 3 days)",
+     "新鞋踩坑 (within 14 days)",
+     "卡节后聊, 拍娃剪影, 阿克来信 (24h repeats)",
+     "护眠断咖, 饭后慢走 (near-repeat tips)"
+    ]
+   }
+  ],
+  "checks": {
+   "grid21_24x4": true,
+   "grid21b_24x4": true,
+   "grid21_unique": true,
+   "grid12_8x12": true,
+   "grid12b_8x12": true,
+   "pages_24_unique_no_cross": true,
+   "corner_6": true,
+   "corner8_2": true,
+   "corner1_2": true,
+   "simplified_t2s": true,
+   "no_fillers_pointers": true,
+   "no_24h_repeats": true,
+   "corner_only_pool_phrases": true,
+   "privacy_scan": true,
+   "slot_check": true,
+   "fixed_layout": true,
+   "health_first_subtopic_differs": true,
+   "logs_appended": true,
+   "required_searches": true,
+   "read_all_files": true,
+   "festival_none_today": true,
+   "pet_new_round_member_and_new_line": true,
+   "private_or_secret_in_public_file": false
+  }
+ },
+ {
   "time": "2026-12-24T00:23:00Z",
   "day_type": "Thursday, Christmas Eve, holiday with family -> home-day rules",
   "layout": "rules file 23 Dec 23:10Z",
@@ -11138,397 +11324,6 @@
    },
    {
     "item": "客人干活肉身过热笔势飘逸",
-    "score": 4,
-    "replaced": false
-   }
-  ],
-  "checks": {
-   "lines_12": true,
-   "cjk_only": true,
-   "simplified": true,
-   "cells_4": true,
-   "no_fillers": true,
-   "no_pointing": true,
-   "no_dup_within_run": true,
-   "no_dup_24h": true,
-   "corner_6": true,
-   "layout": true,
-   "searches_logged": true,
-   "privacy": true,
-   "first_health_subtopic_differs": true,
-   "slot_check": true
-  }
- },
- {
-  "time": "2026-12-21T05:23:00Z",
-  "day_type": "Monday holiday at family -> home-day rules",
-  "layout": "revision 21 Dec 14:12 + humor 14:31/14:38 + slot discipline 15:58",
-  "wake_gate": "up",
-  "health": {
-   "facets": {
-    "sleep_last_h": 6.43,
-    "sleep_prev_h": 5.99,
-    "hrv_last": 31,
-    "hrv_28d": 23.9,
-    "stress_index_last": 7.45,
-    "ctl": 6.25,
-    "ctl_42d_peak": 8.5,
-    "deep_share_last": 0.067
-   },
-   "finding": "stress index steady (good news); dinner dish (16:23 DISH); veg-first at the gathering; long standing holding the baby -> acupressure behind knee; hot night -> cool shower before bed, sole rub; whole grains tip; electrolytes in heat; no movement nag (home-day rules); hill repeats skipped (35.9 now, early-cool reminder shown within 24h)",
-   "line1_subtopic": "压力"
-  },
-  "weather": {
-   "today": "35.9 now, Heatwave Warning current (shown 13:23), UV past peak",
-   "tomorrow": "38.9, TFB Central (shown 15:23)",
-   "tonight_min": "about 25 (for 18:23)",
-   "sky": "full moon Thu 24 Dec 12:28; Venus rises 03:24"
-  },
-  "calendar": {
-   "personal": "kids outing tomorrow 09:00 (preview hours: first run and 18:23 only)",
-   "work": "no events"
-  },
-  "work": {
-   "gmail_48h": "land tax reminder, statements, held-mail notice, a cc thread on a staffing matter (sensitive), a non-work session invite: nothing important",
-   "citations": "no new scholar alerts"
-  },
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG announcement news December 2026",
-    "top_results": [
-     "Swordhaven full launch December",
-     "Revenge of the Firstborn announced",
-     "Calame launches Feb 2027 (2026-11)"
-    ],
-    "used": null,
-    "rejected_because": "FM slot filled; nothing new beyond backlog"
-   },
-   {
-    "area": 5,
-    "query": "Baldur's Gate OR Pillars of Eternity OR Shadowrun OR Wasteland new update mod December 2026",
-    "top_results": [
-     "BG3 modders campaign-sized expansions",
-     "Beamdog BG1/2 patch (2026-06)"
-    ],
-    "used": null,
-    "rejected_because": "not new"
-   },
-   {
-    "area": 5,
-    "query": "Steam news isometric RPG release this week December 21 2026 (site check: Steam news)",
-    "top_results": [
-     "RPGamer round-up Dec 17 2026",
-     "Steam isometric RPG sale 2026"
-    ],
-    "used": null,
-    "rejected_because": "sales excluded; nothing new"
-   },
-   {
-    "area": 2,
-    "query": "RBA interest rate oil price ASX market news 21 December 2026",
-    "top_results": [
-     "RBA held 4.85% (Dec)",
-     "oil retreats on peace hopes"
-    ],
-    "used": null,
-    "rejected_because": "no change this week"
-   },
-   {
-    "area": 27,
-    "query": "朴赞郁 别无选择 / No Other Choice 中文片名",
-    "top_results": [
-     "無可奈何 (cnyes)"
-    ],
-    "used": null,
-    "rejected_because": "already in recommended.txt within 30 days"
-   },
-   {
-    "area": 27,
-    "query": "繁城之下 2025; 草木人间 顾晓刚 2024",
-    "top_results": [
-     "澎湃 2024 影视佳作",
-     "豆瓣小组"
-    ],
-    "used": "草木人间; 繁城之下",
-    "rejected_because": null
-   },
-   {
-    "area": 32,
-    "query": "Mongolian salty milk tea suutei tsai; Iceland has no mosquitoes",
-    "top_results": [
-     "Wikipedia Suutei tsai"
-    ],
-    "used": "蒙古咸茶",
-    "rejected_because": "Iceland no-mosquito claim outdated (mosquitoes found 2025)"
-   }
-  ],
-  "thoughts": "area 20 not shown (rules)",
-  "corner": {
-   "circle": [
-    "后会有期",
-    "家内安全"
-   ],
-   "idioms": [
-    {
-     "idiom": "驿寄梅花",
-     "explanation": "遥寄思念"
-    },
-    {
-     "idiom": "遁世无闷",
-     "explanation": "避世不愁"
-    }
-   ],
-   "pets": [
-    {
-     "pet": "馋比鲁斯",
-     "line": "饿我者毁"
-    },
-    {
-     "pet": "常守朱朱",
-     "line": "无聊无罪"
-    }
-   ]
-  },
-  "contact": "肯",
-  "scores": [
-   {
-    "item": "周四满月",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "联系肯哥",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "约跨年聊",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "压力平稳",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "凉拌木耳",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "迎难而躺",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "先吃蔬菜",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "按委中穴",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "计划必变",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "狮城午间",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "小贩中心",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "荷兰生鲱",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "凌晨金星",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "给肯发图",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "拍张月亮",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "睡前冲凉",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "搓涌泉穴",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "未雨先淋",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "多吃全谷",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "补电解质",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "刷牙想糖",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "开罗晨光",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "金字塔影",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "蒙古咸茶",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "狗尾扫地",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "期刊歇业",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "草木人间",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "把热扫开",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "回购条款",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "马泰拉城",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "家庭聚会",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "馋比鲁斯",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "驿寄梅花",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "收入盘问",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "饿我者毁",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "遥寄思念",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "冰在杯里",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "教务打烊",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "繁城之下",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "叮叮唱歌",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "截止抄底",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "撒马尔罕",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "一线海景",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "常守朱朱",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "遁世无闷",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "侧身才见",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "无聊无罪",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "避世不愁",
     "score": 4,
     "replaced": false
    }
