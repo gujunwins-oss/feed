@@ -1,80 +1,72 @@
 {
- "updated": "2026-12-24T03:23:00Z",
+ "updated": "2026-12-24T04:23:00Z",
  "day_type": "Thursday, Christmas Eve, holiday with family -> home-day rules",
  "health_status": "ok",
  "items": [
   {
-   "title": "夏天偏凉",
+   "title": "雨到八点",
    "area": 22,
-   "category": "早报",
+   "category": "雨",
    "source": "Open-Meteo",
    "url": "",
-   "why": "今天最高约十七度，比十二月常年低六度左右"
+   "why": "毛毛雨，降雨概率约七成，晚上八点后降到三成五以下"
   },
   {
-   "title": "夜里偏凉",
+   "title": "圣诞无雨",
    "area": 22,
    "category": "晚报",
    "source": "Open-Meteo",
    "url": "",
-   "why": "今夜最低约十三度"
+   "why": "明天降雨概率零，最高约十八度，紫外线约九"
   },
   {
-   "title": "体能略降",
+   "title": "睡得最香",
    "area": 19,
-   "category": "趋势",
+   "category": "睡眠",
    "source": "intervals.icu",
    "url": "",
-   "why": "体能值约五点八，低于六周高点八点六；上次训练在四天前"
+   "why": "昨夜睡眠评分八十，是近八晚最高；睡了约七小时"
   },
   {
-   "title": "两餐见绿",
+   "title": "备好防晒",
+   "area": 19,
+   "category": "照顾",
+   "source": "Open-Meteo",
+   "url": "",
+   "why": "明天紫外线指数约九"
+  },
+  {
+   "title": "零食选果",
    "area": 19,
    "category": "饮食",
-   "source": "food log",
+   "source": "今日",
    "url": "",
-   "why": "早餐有黄瓜番茄，午餐有沙拉"
+   "why": "下午在超市，水果区正当季"
   },
   {
-   "title": "定助教名",
+   "title": "排课待复",
    "area": 23,
-   "category": "提醒",
+   "category": "WORK",
    "source": "Gmail",
    "url": "",
-   "why": "一位同事问下学期助教安排，尚未回复"
+   "why": "一封同事来信问课程安排，尚未回复"
   },
   {
-   "title": "枯叶枯叶",
+   "title": "浩荡之旅",
    "area": 27,
-   "category": "film",
-   "source": "Cannes 2023",
-   "url": "",
-   "why": "考里斯马基，戛纳评审团奖"
+   "category": "电影",
+   "source": "festival-cannes.com",
+   "url": "https://www.festival-cannes.com/en/medialibrary/award-for-best-director-miguel-gomes-for-grand-tour/",
+   "why": "二零二四年戛纳最佳导演"
   },
   {
-   "title": "忍者极道",
-   "area": 27,
-   "category": "anime",
-   "source": "anime 2025",
+   "title": "芒果堆山",
+   "area": 20,
+   "category": "怪念头",
+   "source": "今日",
    "url": "",
-   "why": "二零二五年十月开播"
-  },
-  {
-   "title": "糖果仙子",
-   "area": 27,
-   "category": "song",
-   "source": "Duke Ellington",
-   "url": "",
-   "why": "胡桃夹子组曲爵士版"
-  },
-  {
-   "title": "世事如此",
-   "area": 27,
-   "category": "song",
-   "source": "Bruce Hornsby",
-   "url": "",
-   "why": "二Pac的Changes采样来源"
+   "why": "照片：水果台芒果堆成小山"
   }
  ],
- "text": "夏天偏凉节后约源房贷方长\n体能略降两餐见绿带伞必晴\n墙蹲练腿睡前快澡崂山道观\n香港天星小轮过海狮城鸡饭\n夜里偏凉问卡假期稳中不进\n节后开练茶碗蒸蛋截止必卡\n侧抬强臀望远护眼仓敷美观\n开普桌山清晨登山莲香楼饼\n伞靠门边定助教名枯叶枯叶\n滴出小湖背身门将忍者极道\n挑西瓜时话痨死侍士饱马腾\n人人专家四字憋屈兵精粮足\n丝带打结领导休假糖果仙子\n系住下午手抛中锋世事如此\n年度总结普雷斯丽众川赴海\n自夸大会衣品堪忧众力汇聚"
+ "text": "雨到八点尼克贺节常乐难足\n睡得最香零食选果出店想起\n开弓展胸备好防晒法式可颂\n拉萨布宫阳光晒背乌镇水乡\n圣诞无雨问肯行程十月圣诞\n姜茶暖身菜占半盘静音漏事\n同桌慢吃盐减半勺伊城糖铺\n马尼王城马车载客阿西西城\n雨刷来回排课待复浩荡之旅\n打着拍子吊射中卫精灵守护\n芒果堆山老成童虎求马唐肆\n不敢抽底百年都等找错地方\n狗追着球邮箱过节圣诞包装\n风追着狗卡位厨师享受宁静\n网红爆款神乃木庄雪胎梅骨\n拍照好看咖啡归我品格高洁"
 }

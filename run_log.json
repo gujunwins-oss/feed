@@ -1,5 +1,169 @@
 [
  {
+  "time": "2026-12-24T04:23:00Z",
+  "day_type": "Thursday, Christmas Eve, holiday with family -> home-day rules",
+  "layout": "rules file 24 Dec 01:00Z",
+  "wake_gate": "up: logs show he got up 08:45; normal mix",
+  "health": {
+   "facets": {
+    "sleep_last_night_h": 6.99,
+    "sleep_score": 80,
+    "sleep_score_rank_8d": 1,
+    "deep_pct": 14.4,
+    "hrv_7d": 28.7,
+    "hrv_28d": 24.4,
+    "hrv_today_84_treated_as_artifact": true,
+    "rhr_7d": 60.3,
+    "rhr_28d": 64.5,
+    "steps_7d": 5416,
+    "steps_28d": 6894,
+    "ctl": 5.82,
+    "ctl_peak42": 8.6,
+    "days_since_session": 4,
+    "min_ge_100_120_130_last7d": [
+     31.6,
+     16.5,
+     7.8
+    ],
+    "stress_index_today": 5.1,
+    "stress_index_28d": 7.8
+   },
+   "finding": "no new data since morning; afternoon facet: last night's sleep was the best of the past 8 nights (score 80) -> first HEALTH item, subtopic 睡眠 (last two runs 趋势, 饮食); supermarket now -> fruit as snack; tomorrow UV about 9 -> sunscreen; family dinner tonight -> half plate veg, less salt, eat together slowly; ginger tea in cool drizzle; home day so only a gentle 八段锦 move",
+   "line1_subtopic": "睡眠"
+  },
+  "weather": {
+   "source": "Open-Meteo, BOM RSS, CFA RSS",
+   "today": "drizzle now, rain chance about 70% easing below 35% after 20:00, max about 17, gusts low 50s",
+   "tomorrow": "max about 18, rain 0%, UV about 9",
+   "bom": "marine wind warning; heatwave warning issued 23rd (not this area per today's forecast); flood watch Gippsland",
+   "cfa": "Central moderate, no TFB"
+  },
+  "calendar": {
+   "personal": "iCal fetched: no events next 3 days",
+   "work": "iCal fetched: no events"
+  },
+  "work": {
+   "gmail_48h": "one colleague course-staffing question still unanswered; rest notices/updates",
+   "scholar_alerts": "none new"
+  },
+  "festival": "no row for 24 Dec; Christmas not shown the day before",
+  "moment": "15:05 supermarket fruit-table photo used for the page-A 怪念头 pair",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news this week December 2026",
+    "top_results": [
+     "December 2026's Biggest Turn-Based RPG Releases",
+     "New Turn-Based RPGs to Play – Dec 12, 2026",
+     "RPGamer Round-Up Dec 6-13"
+    ],
+    "used": null,
+    "rejected_because": "round-ups older than 7 days or already shown; FM cells filled by role names"
+   },
+   {
+    "area": 5,
+    "query": "Rock Paper Shotgun RPG news Christmas 2026 Pillars Pathfinder Wasteland (site check)",
+    "top_results": [
+     "PC Gamer: December updates and expansions",
+     "GamesRadar: Owlcat 10 years (older)"
+    ],
+    "used": null,
+    "rejected_because": "older than 7 days"
+   },
+   {
+    "area": 2,
+    "query": "Australia news RBA oil price markets December 24 2026",
+    "top_results": [
+     "AMP: RBA holds at 4.85%",
+     "CommBank: shares inch lower after RBA hold"
+    ],
+    "used": null,
+    "rejected_because": "no shock this week"
+   },
+   {
+    "area": 27,
+    "query": "空音央 Happyend 快乐结局 威尼斯 地平线 2024",
+    "top_results": [
+     "labiennale.org Orizzonti Happyend",
+     "natalie.mu"
+    ],
+    "used": null,
+    "rejected_because": "teen-prank plot risks his reckless-kids dislike"
+   },
+   {
+    "area": 27,
+    "query": "浩荡之旅 米格尔·戈麦斯 戛纳 最佳导演 Grand Tour",
+    "top_results": [
+     "festival-cannes.com Best Director Grand Tour",
+     "filmlinc.org"
+    ],
+    "used": "浩荡之旅",
+    "rejected_because": null
+   }
+  ],
+  "thoughts": {
+   "fresh": "two couplets (wipers in drizzle, dog chasing ball); 怪念头 pair from the fruit-table photo; fresh singles 常乐难足, 出店想起, 十月圣诞, 多劳多累",
+   "library": "humor bank, explore bank, world scenes, chengyu, corner pools, 47 pool, dishes library",
+   "live": "not used"
+  },
+  "corner": {
+   "circle": [
+    "家和事兴",
+    "万家灯火"
+   ],
+   "corner8": "星垂平野/月涌大江",
+   "corner1": "焱圆",
+   "idioms": [
+    "求马唐肆|找错地方",
+    "雪胎梅骨|品格高洁"
+   ],
+   "pets": [
+    "老成童虎|百年都等",
+    "神乃木庄|咖啡归我"
+   ]
+  },
+  "scores": [
+   {
+    "item": "all cells",
+    "score": "4-5",
+    "replaced": [
+     "推车必歪 (推车跑偏 within 14 days)",
+     "风流一代, 狂野时代, 蓦然回首, 甜蜜之家, 平家物语, 末日酒店, 你的颜色, 灰羽联盟 (within windows)",
+     "天使之卵 (Oshii works seen)",
+     "大桥决斗 (Black Mages already used)",
+     "倒箭消肿, 婴式松背, 承山松腿, 蝴蝶开胯, 风池松颈 (within 3 days)",
+     "纽约洛克, 札幌, 西安, 成都, 狮城, 西贡 (city within 3 days)",
+     "剁椒蒸鱼 (within 30 days)",
+     "杏子上市 (shown today)"
+    ]
+   }
+  ],
+  "checks": {
+   "grid12": true,
+   "grid12b": true,
+   "grid21": true,
+   "grid21b": true,
+   "grid21_unique": true,
+   "pages_unique_no_cross": true,
+   "corner": true,
+   "corner8": true,
+   "corner1": true,
+   "simplified": true,
+   "no_fillers_pointers": true,
+   "no_24h_repeats": true,
+   "privacy_scan": true,
+   "slot_check": true,
+   "fixed_layout": true,
+   "health_first_subtopic_differs": true,
+   "logs_appended": true,
+   "required_searches": true,
+   "read_all_files": true,
+   "festival_none_today": true,
+   "pet_new_round_member_and_new_line": true,
+   "private_or_secret_in_public_file": false
+  }
+ },
+ {
   "time": "2026-12-24T03:23:00Z",
   "day_type": "Thursday, Christmas Eve, holiday with family -> home-day rules",
   "layout": "rules file 24 Dec 01:00Z",
@@ -11056,230 +11220,6 @@
    "first_health_subtopic_differs": true,
    "slot_check": true,
    "read_all_files": true
-  }
- },
- {
-  "time": "2026-12-21T08:23:00Z",
-  "day_type": "holiday at family -> home-day rules",
-  "layout": "revision 21 Dec 19:13",
-  "wake_gate": "up",
-  "health": {
-   "facets": {
-    "sleep_last_h": 6.42,
-    "sleep_7d_h": 7.65,
-    "sleep_28d_h": 7.07,
-    "hrv_7d": 28.1,
-    "hrv_28d": 26.3,
-    "rhr_7d": 61.9,
-    "rhr_28d": 65.7,
-    "steps_7d": 5702,
-    "steps_28d": 8367,
-    "min_ge120_7d": 16.5,
-    "ctl": 6.25,
-    "workout_today": false
-   },
-   "finding": "evening verdict: food choices good today (fish and salad, batter stripped) -> 今天吃对/剥掉面衣 (subtopic 饮食, differs from 恢复/睡眠); sleep debt already shown in last 3 runs, not restated; tomorrow ~39 and Total Fire Ban -> 明午避晒; Yin caterpillar and swan; no movement nag (home-day rules, heat)",
-   "line1_subtopic": "饮食"
-  },
-  "weather": {
-   "now": "about 33, Heatwave Warning current",
-   "tomorrow": "max 39, gusts 63, Total Fire Ban Central district (CFA)"
-  },
-  "calendar": {
-   "personal": "kids outing tomorrow 09:00 (shown at 18:23; on-the-day items tomorrow)",
-   "work": "no events"
-  },
-  "work": {
-   "gmail_48h": "student enquiry already shown within 24h; nothing else important",
-   "citations": "no new scholar alerts"
-  },
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news announcement release date December 2026",
-    "top_results": [
-     "Swordhaven full launch December",
-     "Calame Feb 2027 (2026-11)",
-     "Tainted Grail: A King Foretold spring 2027"
-    ],
-    "used": null,
-    "rejected_because": "FM item available; nothing new this week"
-   },
-   {
-    "area": 5,
-    "query": "Rock Paper Shotgun CRPG Pillars Pathfinder Owlcat news this week (site check)",
-    "top_results": [
-     "Owlcat 10 years interview",
-     "Pillars turn-based mode (old)"
-    ],
-    "used": null,
-    "rejected_because": "not new this week"
-   },
-   {
-    "area": 2,
-    "query": "RBA Fed oil price markets news 22 December 2026",
-    "top_results": [
-     "RBA held 4.85% (8 Dec)",
-     "RBA December minutes Tuesday"
-    ],
-    "used": null,
-    "rejected_because": "no change this week"
-   },
-   {
-    "area": 27,
-    "query": "2025 金马奖 入围 最佳剧情片 片单 (+ 2026 nominee list fetched)",
-    "top_results": [
-     "金马62得奖名单",
-     "金马63提名名单"
-    ],
-    "used": null,
-    "rejected_because": "all 4-character titles already shown within 30 days"
-   },
-   {
-    "area": 27,
-    "query": "白衣苍狗 金马奖 2024 电影",
-    "top_results": [
-     "白衣苍狗 获金马最佳新导演"
-    ],
-    "used": null,
-    "rejected_because": "migrant-worker theme near blacklist"
-   }
-  ],
-  "recommend_note": "白塔之光 (2023 Berlin competition) and 不虚此行 (2023); no unseen, verified 2024-2026 four-character title found this run",
-  "thoughts": "area 20 not shown (rules)",
-  "corner": {
-   "circle": [
-    "平安喜乐",
-    "庄周梦蝶"
-   ],
-   "idioms": [
-    {
-     "idiom": "盛宴难再",
-     "explanation": "好景难留"
-    },
-    {
-     "idiom": "无何有乡",
-     "explanation": "理想国度"
-    }
-   ],
-   "pets": [
-    {
-     "pet": "弗罗斯特",
-     "line": "心里喊撤"
-    },
-    {
-     "pet": "哥尔罗杰",
-     "line": "明早启航"
-    }
-   ]
-  },
-  "contact": [
-   "婷",
-   "源"
-  ],
-  "festival": "Yalda already shown in WORLD NOW at 12:23; 冬至 tomorrow not shown the day before",
-  "scores": [
-   {
-    "item": "明日禁火给婷发图一帆风停",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "今天吃对剥掉面衣空调就凉",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "毛虫三分睡前关屏兰州牛肉",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "罗瓦涅米驯鹿拉橇函馆朝市",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "月亮渐圆问源近况远方很贵",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "明午避晒天鹅三分越困越醒",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "宵夜不吃床头放水荷兰无帘",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "夏日开普酒庄品酒贝伦蛋挞",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "盘里鱼骨期刊放假白塔之光",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "还记得海别乱承诺种种可能",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "稍等一下弗罗斯特盛宴难再",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "半个小时心里喊撤好景难留",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "晚风推门审稿装睡不虚此行",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "进来乘凉主场加宽奥伯拉丁",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "掩耳盗铃哥尔罗杰无何有乡",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "开会静音明早启航理想国度",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "三四二一 (formation, too close to earlier formations)",
-    "score": 3,
-    "replaced": true
-   }
-  ],
-  "checks": {
-   "lines_12": true,
-   "cjk_only": true,
-   "simplified": true,
-   "cells_4": true,
-   "no_fillers": true,
-   "no_pointing": true,
-   "no_dup_within_run": true,
-   "no_dup_24h": true,
-   "corner_6": true,
-   "layout": true,
-   "searches_logged": true,
-   "privacy": true,
-   "first_health_subtopic_differs": true,
-   "slot_check": true
   }
  }
 ]
