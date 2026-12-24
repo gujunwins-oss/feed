@@ -1,5 +1,164 @@
 [
  {
+  "time": "2026-12-24T00:23:00Z",
+  "day_type": "Thursday, Christmas Eve, holiday with family -> home-day rules",
+  "layout": "rules file 23 Dec 23:10Z",
+  "wake_gate": "up: logs show he got up 08:45; normal mix",
+  "health": {
+   "facets": {
+    "sleep_last_night_h": 6.99,
+    "sleep_score": 80,
+    "deep_pct": 14.4,
+    "sleep_7d_h": 7.07,
+    "sleep_28d_h": 7.16,
+    "hrv_7d": 28.7,
+    "hrv_28d": 24.4,
+    "hrv_today": "84 (outlier, ignored)",
+    "rhr_7d": 60.3,
+    "rhr_28d": 64.5,
+    "stress_index_today": 5.1,
+    "stress_index_28d": 7.83,
+    "steps_7d": 5416,
+    "steps_28d": 6894,
+    "ctl": 5.82,
+    "days_since_session": 4,
+    "min_ge_120_last7d": 16.5,
+    "min_ge_100_last7d": 31.6
+   },
+   "finding": "stress index well below baseline; new sleeping arrangement gave a solid night with high deep share; home-day so no movement nag, only short wrist-free floor core (bird dog, dead bug); savoury craving -> edamame / unsalted nuts, not extra salt (cool day)",
+   "line1_subtopic": "压力"
+  },
+  "weather": {
+   "source": "Open-Meteo, BOM RSS, CFA RSS",
+   "today": "max about 17, drizzle now, rain chance up to about 60% mid-afternoon, gusts 60-68 km/h late morning, UV 8 at 13:00 (shown earlier)",
+   "bom": "marine wind warning; heatwave warning not for his district",
+   "cfa": "Central moderate, no TFB",
+   "note": "gusts above 60 -> TODAY"
+  },
+  "calendar": {
+   "personal": "iCal fetched: no events 24-26 Dec",
+   "work": "iCal fetched: no events"
+  },
+  "work": {
+   "gmail_48h": "colleague tutor-allocation question still unanswered; collaborator thread cc only; rest notices",
+   "scholar_alerts": "none new"
+  },
+  "festival": "no row for 24 Dec; Christmas not shown the day before",
+  "moment": "10:45 almonds moment used for the 怪念头 pair",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news announcement this week",
+    "top_results": [
+     "Owlcat Isometric Sale 2026",
+     "Swordhaven full launch December",
+     "Revenge of the Firstborn (older)"
+    ],
+    "used": null,
+    "rejected_because": "sales or older than 7 days; FM cells filled by role names"
+   },
+   {
+    "area": 5,
+    "query": "RPGWatch news Owlcat Larian inXile Obsidian December 2026 (site check)",
+    "top_results": [
+     "PC Gamer Dec 2026 archive",
+     "GamesRadar Owlcat 10 years (older)"
+    ],
+    "used": null,
+    "rejected_because": "nothing new within 7 days"
+   },
+   {
+    "area": 2,
+    "query": "Australia news markets oil RBA Christmas Eve 2026",
+    "top_results": [
+     "CommBank: shares flat, oil retreats on peace hopes",
+     "AMP weekly report"
+    ],
+    "used": null,
+    "rejected_because": "no shock this week"
+   },
+   {
+    "area": 27,
+    "query": "年少日记 卓亦谦 金马奖 最佳新导演",
+    "top_results": [
+     "星岛: 金马奖2023得奖",
+     "HK01 年少日记"
+    ],
+    "used": "年少日记",
+    "rejected_because": null
+   },
+   {
+    "area": 27,
+    "query": "古巴战士 FC SNK Guerrilla War 1987",
+    "top_results": [
+     "Wikipedia Guerrilla War",
+     "豆瓣游戏"
+    ],
+    "used": "古巴战士",
+    "rejected_because": null
+   }
+  ],
+  "thoughts": {
+   "fresh": "two couplets (drizzle, wind and clouds); 怪念头 pair from the almonds photo; two new 反向鸡汤 singles",
+   "library": "humor bank, explore bank, chengyu, corner pools",
+   "live": "not used"
+  },
+  "corner": {
+   "circle": [
+    "八方威神",
+    "好运连连"
+   ],
+   "corner8": "淡泊明志/宁静致远",
+   "corner1": "敕定",
+   "idioms": [
+    "拄颊看山|忙中闲情",
+    "门不夜关|治安极好"
+   ],
+   "pets": [
+    "静绫波丽|不懂圣诞",
+    "冷彻鬼灯|地狱无假"
+   ]
+  },
+  "scores": [
+   {
+    "item": "all cells",
+    "score": "4-5",
+    "replaced": [
+     "秘密特工, 落语心中, 生息之地, 奇诺之旅, 乒乓, 平家物语, 夏日南亭 (within window)",
+     "知足常穷 (used)",
+     "北京故宫, 狮城滨海, 吉隆双塔, 香港 (city within 3 days)",
+     "午觉半时 (clashes with protected car nap)",
+     "夏饮麦茶 (same idea as a recent tip)",
+     "看看腊尽 (contains 看看)",
+     "贝尔斯滩, 安格尔西 (within 10 days)"
+    ]
+   }
+  ],
+  "checks": {
+   "grid12_8x12": true,
+   "grid12b_8x12": true,
+   "grid21_24x4": true,
+   "grid21b_24x4": true,
+   "grid21_unique": true,
+   "corner_6": true,
+   "corner8_2": true,
+   "corner1_2": true,
+   "simplified_t2s": true,
+   "no_fillers_pointers": true,
+   "pages_24_unique_no_cross": true,
+   "privacy_scan": true,
+   "slot_check": true,
+   "fixed_layout": true,
+   "health_first_subtopic_differs": true,
+   "no_24h_repeats": true,
+   "logs_appended": true,
+   "required_searches": true,
+   "read_all_files": true,
+   "festival_none_today": true,
+   "private_or_secret_in_public_file": false
+  }
+ },
+ {
   "time": "2026-12-23T23:23:00Z",
   "day_type": "Thursday, Christmas Eve, holiday with family -> home-day rules",
   "layout": "rules file 23 Dec 23:10Z (adds FENGYUE names-only cells 7-8, richer FM contrast roles, old-game cheats)",
@@ -11389,411 +11548,6 @@
    "privacy": true,
    "first_health_subtopic_differs": true,
    "slot_check": true
-  }
- },
- {
-  "time": "2026-12-21T04:23:00Z",
-  "day_type": "Monday holiday at family -> home-day rules",
-  "layout": "revision 21 Dec 14:12 + humor revision 14:31/14:38",
-  "wake_gate": "up",
-  "health": {
-   "facets": {
-    "sleep_last_h": 6.43,
-    "sleep_prev_h": 5.99,
-    "sleep_28d_h": 7.27,
-    "hrv_last": 31,
-    "hrv_28d": 23.9,
-    "rhr_7d": 61.9,
-    "rhr_28d": 65.3,
-    "steps_7d": 5702,
-    "steps_28d": 7417,
-    "min_ge_120_7d": 16.5,
-    "ctl": 6.25,
-    "atl": 3.48
-   },
-   "finding": "recovery good (HRV above month) -> small toddler-friendly movement; new food-log notes (fresh chili preferred, hotpot upsets gut) -> clear broth, fresh chili less salt; heat at a house without cooling -> watermelon, sip often, acupressure, long exhale; no movement nag",
-   "line1_subtopic": "活动"
-  },
-  "weather": {
-   "today": "35.9 max ~16h, UV 9 (shown), no rain; Heatwave Warning reissued 14:41 (heat shown 13:23, within 3h)",
-   "tomorrow": "38.9, gusts 62; Total Fire Ban Central declared (new) -> 明天禁火",
-   "cfa_central": "today no TFB; tomorrow TFB"
-  },
-  "calendar": {
-   "personal": "nothing today; kids outing tomorrow 09:00 (preview only first run and 18:23)",
-   "work": "no events"
-  },
-  "work": {
-   "gmail_48h": "receipts, land tax reminder, held-mail notice, a cc thread on a staffing matter (sensitive), a non-work session invite; nothing important",
-   "citations": "no new scholar alerts"
-  },
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news December 2026",
-    "top_results": [
-     "Swordhaven full launch December",
-     "Owlcat Isometric Sale 2026",
-     "Revenge of the Firstborn announced"
-    ],
-    "used": null,
-    "rejected_because": "FM slot filled; sales excluded; nothing new beyond backlog"
-   },
-   {
-    "area": 5,
-    "query": "Underrail OR Wasteland OR Pathfinder OR Tides of Numenera OR Encased announcement December 2026",
-    "top_results": [
-     "UnderRail 2 Infusion Steam page",
-     "Underrail 1.3 anniversary update"
-    ],
-    "used": null,
-    "rejected_because": "not new"
-   },
-   {
-    "area": 5,
-    "query": "PC Gamer RPG news this week December 21 2026 (site check: PC Gamer)",
-    "top_results": [
-     "PC Gamer December updates and expansions 2026",
-     "RPGamer round-up Dec 6-13"
-    ],
-    "used": null,
-    "rejected_because": "nothing new"
-   },
-   {
-    "area": 2,
-    "query": "RBA Fed rate oil price markets news 21 December 2026",
-    "top_results": [
-     "RBA held 4.85% on 8 Dec"
-    ],
-    "used": null,
-    "rejected_because": "no change this week"
-   },
-   {
-    "area": 27,
-    "query": "Douban Cannes 78 award list (2-character titles)",
-    "top_results": [
-     "密探 best director/actor",
-     "后座",
-     "诗人",
-     "国宝"
-    ],
-    "used": "密探",
-    "rejected_because": null
-   },
-   {
-    "area": 27,
-    "query": "电视剧 新生 2024 井柏然",
-    "top_results": [
-     "澎湃 2024-05 新生收官"
-    ],
-    "used": "新生",
-    "rejected_because": null
-   },
-   {
-    "area": 32,
-    "query": "Chile once evening tea; Vietnam plastic stools",
-    "top_results": [
-     "Atlas Obscura la once",
-     "Vietcetera plastic stool"
-    ],
-    "used": "智利晚茶; 越南矮凳",
-    "rejected_because": null
-   },
-   {
-    "area": 35,
-    "query": "FM26 Chinese Super League foreign limit; FM26 26.3 update",
-    "top_results": [
-     "FM26 26.3 (March 2026)"
-    ],
-    "used": null,
-    "rejected_because": "not news; used evergreen formation and CSL save items"
-   }
-  ],
-  "thoughts": "area 20 not shown (rules)",
-  "corner": {
-   "circle": [
-    "一念放下",
-    "知足常乐"
-   ],
-   "idioms": [
-    {
-     "idiom": "笑傲风月",
-     "explanation": "心情悠闲"
-    },
-    {
-     "idiom": "倾柯卫足",
-     "explanation": "善于自保"
-    }
-   ],
-   "pets": [
-    {
-     "pet": "怪力能井",
-     "line": "揍完我治"
-    },
-    {
-     "pet": "高启强强",
-     "line": "鱼我包了"
-    }
-   ]
-  },
-  "contact": "肯",
-  "world_now_note": "Yalda (festivals kind 2) already shown several times today; skipped to avoid repeat",
-  "scores": [
-   {
-    "item": "明天禁火",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "肯周日晚",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "问他晚饭",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "抱娃十蹲",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "清汤火锅",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "勤能补觉",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "按内关穴",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "西瓜补水",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "越饿越晚",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "巴黎凌晨",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "面包店香",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "智利晚茶",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "周五圣诞",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "节前问肯",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "寄电子卡",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "鲜椒少盐",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "揉风池穴",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "安居乐贷",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "小口勤喝",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "长呼静心",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "到你售罄",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "加德满都",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "鸽群广场",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "越南矮凳",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "彩灯白天",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "系里打盹",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "电影密探",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "假装睡着",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "五四一守",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "甘号列车",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "马上就走",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "怪力能井",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "笑傲风月",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "天都黑了",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "揍完我治",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "心情悠闲",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "晚风还在",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "邮件休战",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "剧集新生",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "路上堵车",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "中超挖宝",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "插花一课",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "望梅止渴",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "高启强强",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "倾柯卫足",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "年终奖金",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "鱼我包了",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "善于自保",
-    "score": 4,
-    "replaced": false
-   }
-  ],
-  "checks": {
-   "lines_12": true,
-   "cjk_only": true,
-   "simplified": true,
-   "cells_4": true,
-   "no_fillers": true,
-   "no_pointing": true,
-   "no_dup_within_run": true,
-   "no_dup_24h": true,
-   "corner_6": true,
-   "layout": true,
-   "searches_logged": true,
-   "privacy": true,
-   "first_health_subtopic_differs": true
   }
  }
 ]
