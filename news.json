@@ -1,1 +1,64 @@
-{"updated": "2026-12-25T10:23:00Z", "day_type": "Friday, Christmas Day -> home-day rules", "health_status": "ok", "items": [{"title": "洗漱满分", "area": 21, "category": "self-care", "source": "self-care log", "url": "", "why": "Teeth and floss done before bed."}, {"title": "手机放远", "area": 21, "category": "bedtime", "source": "rule", "url": "", "why": "21:23 phone-down cue."}, {"title": "身体回血", "area": 19, "category": "health", "source": "intervals.icu", "url": "", "why": "Last night about eight hours; recovery markers above his four-week baseline."}, {"title": "心跳放缓", "area": 19, "category": "health", "source": "intervals.icu", "url": "", "why": "Resting heart rate this week lower than his four-week average."}], "text": "圣诞快乐约卡跨年三思不行\n洗漱满分手机放远插头必反\n戴上眼罩身体回血希腊烤肉\n福冈中洲屋台开张九华禅修\n沙滩圣诞尼克聊球闹钟无休\n心跳放缓鹿式转髋伞在车里\n原味坚果手机静音美式松饼\n非斯染坊工匠踩缸黟县宏村\n被子涨潮吉朗东滩乘船而去\n漫过肩膀偷猎门将国王排名\n考拉每天嘴馋小忍目牛无全\n睡二十时夜班归我技艺纯熟\n海风推窗朗斯灯塔哥特王朝\n吹熄白天硬朗翻译秋夜独坐\n坐井观天佛系王也朱弦三叹\n只刷手机躺平即道音乐美妙"}
+{
+ "updated": "2026-12-26T05:23:00+11:00",
+ "day_type": "Saturday, Boxing Day -> home day",
+ "health_status": "ok",
+ "items": [
+  {
+   "title": "节礼懒觉",
+   "area": 23,
+   "category": "festival",
+   "source": "festivals.md",
+   "url": "",
+   "why": "Boxing Day, one of his own days; table line compressed to four characters."
+  },
+  {
+   "title": "迪拜高塔 喷泉夜舞",
+   "area": 28,
+   "category": "world now",
+   "source": "world-scenes / local time",
+   "url": "",
+   "why": "About 22:30 in Dubai on 25 Dec; the fountain show runs every half hour in the evening."
+  },
+  {
+   "title": "阿城运河 桥灯倒影",
+   "area": 28,
+   "category": "world now",
+   "source": "world-scenes / local time",
+   "url": "",
+   "why": "Evening in Amsterdam; the canal bridges are strung with lights."
+  },
+  {
+   "title": "隐入尘烟",
+   "area": 27,
+   "category": "film",
+   "source": "Berlinale 2022 competition",
+   "url": "",
+   "why": "Quiet rural art-house film; not shown in 30 days."
+  },
+  {
+   "title": "虫师续章",
+   "area": 27,
+   "category": "anime",
+   "source": "Anime News Network: Mushishi The Next Chapter",
+   "url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=15895",
+   "why": "Sequel season of a show he loves."
+  },
+  {
+   "title": "天使帝国",
+   "area": 27,
+   "category": "game",
+   "source": "1993 Softstar SRPG",
+   "url": "",
+   "why": "Old PC strategy RPG for the nostalgia cell."
+  },
+  {
+   "title": "读竹里馆",
+   "area": 27,
+   "category": "poem",
+   "source": "王维",
+   "url": "",
+   "why": "Short night poem for the quiet hour."
+  }
+ ],
+ "text": "节礼懒觉问婷节礼天道酬眠\n晨雾含盐木栅渗光一买就降\n狐狸布偶守着小床赤福饼铺\n迪拜高塔喷泉夜舞西双雨林\n节礼快乐源周日聊越买越省\n蜗牛出门背着清晨假日早醒\n豆藤打卷勾住晨风哥斯养老\n阿城运河桥灯倒影潜江龙虾\n海盖灰云托基前滩隐入尘烟\n还在赖床长传司机虫师续章\n包邮门槛露西哈特解衣推食\n差两块钱星灵守夜热情关怀\n鸟声探路科伦迪纳天使帝国\n钻进窗缝拖延球童读竹里馆\n指鹿为马山中井野咳珠唾玉\n数据美化附身替班措辞优美"
+}

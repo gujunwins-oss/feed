@@ -8,3 +8,6 @@
 2026-12-25|a|遛娃爸群|dads' playgroup|爸爸带娃聚会小组|待核（首次展示前核实）
 2026-12-25|a|摄影外拍|photo walk|摄影爱好者结伴外拍|待核（首次展示前核实）
 2026-12-25|a|露天电影|outdoor cinema|夏夜露天电影可带伴侣|待核（首次展示前核实）
+2026-12-26|c|固定露面|repeated unplanned interaction|参加固定重复的活动最易交友|NYT 2012 Friends of a Certain Age (Rebecca G. Adams)
+2026-12-26|c|五十小时|about 50 hours to casual friend|约五十小时从熟人到朋友|Hall 2019, Journal of Social and Personal Relationships
+2026-12-26|c|默认讨喜|the liking gap|聊完对方比你想的更喜欢你|Boothby et al. 2018, Psychological Science

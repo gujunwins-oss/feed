@@ -27,3 +27,7 @@
 2026-12-25|b|斯特鲁普|Stroop effect|读字自动压过认颜色|MacLeod 1991 review; replicated in Many Labs-style tasks
 2026-12-25|b|变化盲视|Change blindness|画面大改动也看不见|Simons & Rensink 2005 review
 2026-12-25|c|沙克尔顿|Shackleton's Endurance expedition|绝境中先保全员再求成功|HBS Working Knowledge: Shackleton, an entrepreneur of survival
+2026-12-26|c|泰诺召回|Tylenol recall 1982|全面召回胶囊重建公众信任|HBS case; Wikipedia: 1982 Chicago Tylenol murders
+2026-12-26|c|挑战者号|Challenger launch decision 1986|明知密封圈风险仍拍板发射|Rogers Commission report (1986)
+2026-12-26|c|曼恩峡谷|Mann Gulch fire 1949|险境中团队意义感崩塌|Weick 1993, Administrative Science Quarterly
+2026-12-26|c|特内里费|Tenerife airport disaster 1977|层级压住质疑酿成空难|Wikipedia: Tenerife airport disaster; CRM history

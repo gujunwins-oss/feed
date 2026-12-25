@@ -5,3 +5,6 @@
 2026-12-25|让它先想|让它先写思路再给答案|Anthropic docs: let Claude think (chain of thought)
 2026-12-25|设定角色|开头给它一个专家身份|Anthropic docs: system prompts / role prompting
 2026-12-25|贴图提问|直接贴截图或照片让它看着答|Anthropic docs: vision, ask Claude about images
+2026-12-26|让它反问|先让它问清你的需求再动手|Anthropic docs: prompt engineering (let Claude ask clarifying questions)
+2026-12-26|口述代打|用语音口述代替打字输入|Claude apps: voice dictation
+2026-12-26|定时任务|重复的事交给定时任务自动跑|Claude: scheduled tasks
