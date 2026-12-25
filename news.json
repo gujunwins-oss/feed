@@ -1,64 +1,64 @@
 {
- "updated": "2026-12-25T06:23:00Z",
+ "updated": "2026-12-25T08:23:00Z",
  "day_type": "Friday, Christmas Day (home-day rules)",
  "health_status": "ok",
  "items": [
   {
-   "title": "明日清淡",
-   "area": 19,
-   "category": "health",
-   "source": "food-log trend",
-   "url": "",
-   "why": "圣诞午餐偏油腻，明天吃清淡些"
-  },
-  {
-   "title": "两晚睡好",
+   "title": "精力回升",
    "area": 19,
    "category": "health",
    "source": "intervals.icu",
    "url": "",
-   "why": "连续两晚睡眠约七至八小时，好于前几晚的六小时出头"
+   "why": "近一周静息心率比四周均值低约四下，心率变异偏高，连续两晚睡七至八小时"
   },
   {
-   "title": "强光护眼",
-   "area": 22,
-   "category": "weather",
-   "source": "Open-Meteo",
+   "title": "饿久慢吃",
+   "area": 19,
+   "category": "health",
+   "source": "food-log trend",
    "url": "",
-   "why": "傍晚直射光强、晴空无云"
+   "why": "下午到晚上几乎没吃东西，晚饭先慢吃免得吃撑"
   },
   {
-   "title": "圣诞快乐",
-   "area": 23,
-   "category": "festival",
-   "source": "festivals.md",
+   "title": "少吃咸肉",
+   "area": 19,
+   "category": "health",
+   "source": "10-health-core",
    "url": "",
-   "why": "今天圣诞"
+   "why": "减盐少腌制，节日剩火腿适量"
   },
   {
-   "title": "林被举高|全屋最高",
-   "area": 20,
-   "category": "thought",
-   "source": "今日",
+   "title": "九点前睡",
+   "area": 19,
+   "category": "health",
+   "source": "sleep routine",
    "url": "",
-   "why": "今日照片一刻"
+   "why": "睡前那段最要紧，冲第三个好觉"
   },
   {
-   "title": "宝水",
-   "area": 27,
-   "category": "novel",
-   "source": "茅盾文学奖2023",
+   "title": "明早燕麦",
+   "area": 19,
+   "category": "health",
+   "source": "10-health-core",
    "url": "",
-   "why": "乔叶的乡村疗愈长篇"
+   "why": "燕麦当早餐是强证据的饮食习惯"
   },
   {
-   "title": "让雪落下",
-   "area": 27,
-   "category": "song",
-   "source": "Diana Krall, Christmas Songs",
+   "title": "设定角色",
+   "area": "ai",
+   "category": "ai tip",
+   "source": "Anthropic docs",
    "url": "",
-   "why": "圣诞傍晚的温暖爵士"
+   "why": "48小时内无确认的AI新闻，改用技巧"
+  },
+  {
+   "title": "函馆五棱",
+   "area": "world",
+   "category": "world now",
+   "source": "world-scenes",
+   "url": "",
+   "why": "函馆傍晚五棱郭冬季星形点灯"
   }
  ],
- "text": "圣诞快乐问卡礼物一举两失\n明日清淡两晚睡好进度九九\n姜茶暖胃腹式呼吸妙心寺禅\n伦敦塔桥晨街空荡以式早餐\n沙滩圣诞婷周末聊否极更否\n晚饭少盐半蝶拉腿提前没人\n强光护眼冬瓜豆腐西递古村\n开普桌山缆车上山旭山动物\n冰块碰杯东滩泳池宝水宝水\n响成铃铛造越门将让雪落下\n林被举高凯莉弗莱惊蛇入草\n全屋最高车我修好草书矫健\n落日进门十三号滩物怪物怪\n彩球镀金游荡司机梦幻之星\n自驱力强雄辩贝恩洪炉点雪\n没人管你面罩守夜领会极快"
+ "text": "圣诞快乐约源跨年好聚难散\n精力回升饿久慢吃起身又聊\n涌泉助眠少吃咸肉热那青酱\n函馆五棱星形亮灯维也甜点\n沙滩圣诞尼克语音娃不放假\n九点前睡快乐婴儿停完就空\n陪米说话明早燕麦崇明森林\n哥本新港彩屋倒影须贺阶梯\n彩灯眨眼巴望断崖咖啡时光\n替星值班铁锚球童不知为何\n大虾鞠躬悍拉格莎长乐未央\n欢迎回家虾是战利快乐不尽\n钥匙一转贝拉铁路安妮雪莉\n屋子醒了冲吊厨师泪洒天堂\n下次再聚野心加隆解发佯狂\n明年圣诞替身道别披发装疯"
 }
