@@ -1,5 +1,206 @@
 [
  {
+  "time": "2026-12-25T02:23:00Z (13:23 run; page B 13:53)",
+  "day_type": "Friday, Christmas Day, public holiday with family -> home-day rules",
+  "layout": "rules file 25 Dec 02:09Z, read whole (ends with END OF RULES)",
+  "wake_gate": "UP (care, food and life logs since 08:29; sleep synced)",
+  "health": {
+   "facets": {
+    "sleep_last_h": 7.88,
+    "sleep_7d_h": 6.8,
+    "sleep_28d_h": 7.16,
+    "hrv_7d": 36.7,
+    "hrv_28d": 26.4,
+    "rhr_7d": 59.6,
+    "rhr_28d": 64.1,
+    "steps_7d": 5804,
+    "days_since_session": 5,
+    "ctl": 5.68,
+    "readiness": 91
+   },
+   "finding": "wellness unchanged since last run; first health cell on a new subtopic (恢复): resting HR well below baseline and HRV above it -> 恢复满格; food log praise (vegetables at every meal today); after the rich lunch warm water and a Baduanjin stomach move; tonight asleep by nine; home day so no exercise nagging, only heel raises",
+   "line1_subtopic": "恢复"
+  },
+  "weather": {
+   "source": "Open-Meteo; BOM RSS; CFA RSS",
+   "today": "sunny, max 18, UV 9 (shown 11:23, inside 3-hour window), gusts about 47, no rain; tomorrow rain 80% (shown earlier)",
+   "bom": "nothing for his area (marine wind, Gippsland floods)",
+   "cfa": "no Total Fire Ban, Central moderate",
+   "cell": "none"
+  },
+  "calendar": {
+   "personal": "nothing today; kids outings tomorrow (day-of items tomorrow morning)",
+   "work": "no events"
+  },
+  "work": {
+   "gmail_48h": "one colleague staffing question already shown earlier; rest notices and account alerts",
+   "scholar_alerts": "none",
+   "cells": "no real work item -> nearby places 波特磨坊 (Portarlington Mill), 拉拉鸸鹋 (Serendip Sanctuary, Lara)"
+  },
+  "festival": "圣诞 (his own day): 圣诞快乐 / 沙滩圣诞",
+  "moment": "no new moment since 12:46 (already used)",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news December 2026",
+    "top_results": [
+     "Swordhaven: Iron Conspiracy full launch roadmap",
+     "Owlcat Isometric Sale 2026",
+     "RPGamer Round-Up Dec 6-13"
+    ],
+    "used": null,
+    "rejected_because": "nothing new within 7 days; FM cells filled by role names"
+   },
+   {
+    "area": 5,
+    "query": "Pathfinder Owlcat Larian Obsidian RPG announcement Christmas week 2026 (site check PC Gamer)",
+    "top_results": [
+     "Larian Divinity gameplay reveal at PAX East 2027 (Dec 14)",
+     "GamesRadar: Owlcat first 10 years"
+    ],
+    "used": null,
+    "rejected_because": "older than 7 days"
+   },
+   {
+    "area": 2,
+    "query": "Australia RBA oil markets news 25 December 2026",
+    "top_results": [
+     "RBA holds at 4.85%",
+     "RBA December minutes"
+    ],
+    "used": null,
+    "rejected_because": "no shock this week"
+   },
+   {
+    "area": 27,
+    "query": "第61届金马奖 最佳剧情片 我家的事 潘客印",
+    "top_results": [
+     "金马62 最佳改编剧本《我家的事》"
+    ],
+    "used": null,
+    "rejected_because": "shown within 30 days"
+   },
+   {
+    "area": 27,
+    "query": "2025 洛迦诺 金豹奖 旅与日",
+    "top_results": [
+     "Locarno Golden Leopard: Two Seasons, Two Strangers"
+    ],
+    "used": null,
+    "rejected_because": "shown within 30 days"
+   },
+   {
+    "area": 27,
+    "query": "电影 平原上的火焰 上映 双雪涛 改编",
+    "top_results": [
+     "chinawriter 2025-03: 大银幕 东北文学",
+     "Review: Fire on the Plain"
+    ],
+    "used": "平原火焰",
+    "rejected_because": null
+   },
+   {
+    "area": "nearby",
+    "query": "Portarlington Mill National Trust; Serendip Sanctuary Lara",
+    "top_results": [
+     "National Trust: Portarlington Mill",
+     "Parks Victoria: Serendip Sanctuary"
+    ],
+    "used": "波特磨坊, 拉拉鸸鹋",
+    "rejected_because": null
+   }
+  ],
+  "thoughts": {
+   "fresh": "two couplets (quiet afternoon house and the wind counting fence pickets; eucalyptus sifting light), 冷眼旁观 pair 导航避堵|全城同路, four single dark-humour cells (single-cell bank sections used up)",
+   "library": "humor bank, explore bank, chengyu, corner pools, 47 pool, dishes library, health core, youth bank, mind bank",
+   "live": "not used"
+  },
+  "corner": {
+   "circle": [
+    "百无禁忌",
+    "颐养天年"
+   ],
+   "corner8": "大音希声/大象无形",
+   "corner1": "喝满",
+   "idioms": [
+    "水到鱼行|条件具备",
+    "寝丘之志|知足知止"
+   ],
+   "pets": [
+    "奥利维耶|火鸡太弱",
+    "撩人夏禾|风比我撩"
+   ],
+   "zhenyan": "炼精化气/炼气化神"
+  },
+  "contact": [
+   "肯",
+   "尼克",
+   "肯"
+  ],
+  "youth": {
+   "cell16": "潜水舞步 (C)"
+  },
+  "mind": {
+   "cell15": "变化盲视 (b)"
+  },
+  "recommend": {
+   "grid12": [
+    "平原火焰",
+    "星界之纹",
+    "电神魔傀",
+    "读钓鱼湾"
+   ],
+   "grid21b": [
+    "same four",
+    "雷达之爱 (moment)",
+    "成吉思汗 (angle 15)"
+   ]
+  },
+  "scores": [
+   {
+    "item": "all cells",
+    "score": "4-5",
+    "replaced": [
+     "卡新年聊, 问卡假期, 卡下周咖 (contact repeats) -> 尼克聊课",
+     "纽约/伦敦/京都/迪拜/曼谷/狮城/香港 world-now cities used within 3 days -> 清迈, 河内",
+     "情感价值, 一场意外, 隔壁房间, 我家的事, 旅与日, 生息之地, 黄色之家, 九龙浪漫 (30-day window), 天使之卵 (Oshii seen) -> 平原火焰, 星界之纹",
+     "放假就病 -> 出游必雨 (fits tomorrow's rain)",
+     "Hansel pet line too grim -> 撩人夏禾"
+    ]
+   }
+  ],
+  "checks": {
+   "grid12": true,
+   "grid12b": true,
+   "corner": true,
+   "grid21": true,
+   "grid21b": true,
+   "grid21_unique": true,
+   "corner8": true,
+   "corner1": true,
+   "pages_unique": true,
+   "simplified": true,
+   "no_fillers_pointers": true,
+   "no_24h_repeat": true,
+   "privacy_scan": true,
+   "slot_check": true,
+   "fixed_layout": true,
+   "required_searches": true,
+   "read_all_files": "rules file whole; every health-folder file; moments, interests, roster list, pet table and both pets' cards, humor bank, explore bank, world scenes, health core, dishes and experiences libraries, poem guide, festivals, music taste and library",
+   "wake_gate_up": true,
+   "pets_round_diff_source": true,
+   "idioms_new_30d": true,
+   "recommend_logged": true,
+   "songs_new_artists": true,
+   "festival_checked": true,
+   "logs_appended": true,
+   "first_health_subtopic_differs": true,
+   "youth_cell16_in_bank": true,
+   "mind_cell15_in_bank_no_xiaoying": true,
+   "cell4_real_work_or_place": true
+  }
+ },
+ {
   "time": "2026-12-25T02:23:00Z",
   "day_type": "Friday, Christmas Day, public holiday with family -> home-day rules",
   "layout": "rules file 25 Dec 02:09Z (adds MIND TOOLS cell 15 and CELL 4 fallback)",
@@ -9800,272 +10001,6 @@
    "read_all_files": true,
    "recommend_pool_4": true,
    "songs_new_artist": true
-  }
- },
- {
-  "time": "2026-12-22T09:23:00Z",
-  "day_type": "Tuesday -> home-day rules",
-  "wake_gate": "up since about 06:50",
-  "health": {
-   "facets": {
-    "sleep_h_last3": [
-     6.4,
-     6.0,
-     6.0
-    ],
-    "deep_share_last": 0.12,
-    "hrv_last": 31,
-    "hrv_28d_mean": 23.9,
-    "rhr_last": 59,
-    "rhr_28d_mean": 64.9,
-    "steps_7d_mean": 5971,
-    "ctl": 6.1
-   },
-   "finding": "recovery markers good despite three short nights (HRV above, resting HR below baseline); deep sleep normal share; heat day then cool change after 23:00 -> blanket, window, cooling neck; bedtime wash cue; earplugs and a calming point for sleep",
-   "line1_subtopic": "照顾"
-  },
-  "weather": {
-   "source": "Open-Meteo 35 now, 23 by 23:00, rain from about 03:00, gusts to about 88 tomorrow",
-   "bom": "Heatwave Warning still current (shown 19:53); cool change is the new item",
-   "cfa": "not rechecked",
-   "asthma": "skipped"
-  },
-  "calendar": {
-   "personal": "only the 09:00 kids outing (past); nothing upcoming in 4 days",
-   "work": "no events"
-  },
-  "work": {
-   "gmail_48h": "no important unanswered mail (cc threads, cold supervision enquiry, notices)",
-   "scholar_alerts": "none new"
-  },
-  "festival": "冬至 row -> southern 夏至, page A TODAY (最短一夜)",
-  "moment": "no unused moment within 3 hours",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news December 22 2026",
-    "top_results": [
-     "Owlcat isometric sale 2026",
-     "Swordhaven roadmap",
-     "Wolcen II 2027 roadmap (Dec 7)"
-    ],
-    "used": null,
-    "rejected_because": "sales banned, nothing new qualifying; FM slot filled by role names"
-   },
-   {
-    "area": 5,
-    "query": "Pillars of Eternity Wasteland Shadowrun new RPG announcement December 2026",
-    "top_results": [
-     "Obsidian next RPG at TGA (older)",
-     "Roadless text RPG (2028)"
-    ],
-    "used": null,
-    "rejected_because": "older than 7 days or not isometric CRPG"
-   },
-   {
-    "area": 5,
-    "query": "site check: RPG Codex results within the two searches above",
-    "top_results": [
-     "rpgcodex member pages only"
-    ],
-    "used": null,
-    "rejected_because": "no article"
-   },
-   {
-    "area": 2,
-    "query": "RBA oil price Iran markets news December 22 2026",
-    "top_results": [
-     "CommBank: oil stabilises (Dec)",
-     "older Iran-war items"
-    ],
-    "used": null,
-    "rejected_because": "no shock this week"
-   },
-   {
-    "area": 27,
-    "query": "生息之地 霍猛 柏林 最佳导演 豆瓣",
-    "top_results": [
-     "霍猛获柏林最佳导演"
-    ],
-    "used": null,
-    "rejected_because": "shown 2026-12-18 (<30 days); swapped for 家庭简史"
-   },
-   {
-    "area": 27,
-    "query": "The Case of the Golden Idol 中文名",
-    "top_results": [
-     "Golden Idol: best successor to Obra Dinn (GamesRadar)"
-    ],
-    "used": "金色偶像",
-    "rejected_because": null
-   }
-  ],
-  "thoughts": {
-   "note": "bottom-left pairs from bank: 魔鬼辞典 (A), 怪念头 tooth-brushing (B, fits wash cue)"
-  },
-  "corner": {
-   "circle": [
-    "安时处顺",
-    "心神安宁"
-   ],
-   "idioms": [
-    {
-     "idiom": "鸡虫得失",
-     "explanation": "得失甚微"
-    },
-    {
-     "idiom": "齐烟九点",
-     "explanation": "九州如烟"
-    }
-   ],
-   "pets": [
-    {
-     "pet": "倔金刚狼",
-     "line": "借你自愈"
-    },
-    {
-     "pet": "凛艾露莎",
-     "line": "秒换睡衣"
-    }
-   ]
-  },
-  "contact": [
-   "丽贝卡",
-   "尼克"
-  ],
-  "recommend": {
-   "A": [
-    "家庭简史 (film, 2024)",
-    "乒乓乒乓 (anime, 2014, Yuasa)"
-   ],
-   "B": [
-    "金色偶像 (game, Golden Idol)",
-    "白色手套 (song, Khruangbin, angle 13, artist not in library, wind-down)"
-   ]
-  },
-  "scores": [
-   {
-    "item": "最短一夜给卡贺年云开又阴",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "该去洗漱恢复见好雨天窗开",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "凉巾敷颈睛明护眼罗腾堡城",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "大阪道顿巨蟹挥钳武汉藕汤",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "半夜转凉问尼克好明天更贵",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "备条薄被深睡没少收衣就晴",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "耳塞防吵印堂助眠美功铁道",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "爱丁城堡风笛迎客比隆乐高",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "蝉在树上系里打烊家庭简史",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "唱圣诞歌远射保洁乒乓乒乓",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "智能手表倔金刚狼鸡虫得失",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "焦虑仪器借你自愈得失甚微",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "初尝果泥学院空城金色偶像",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "绿上眉梢回防九号白色手套",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "刷牙两分凛艾露莎齐烟九点",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "像两小时秒换睡衣九州如烟",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "生息之地/风流一代 (shown 12-18)",
-    "score": 1,
-    "replaced": true
-   },
-   {
-    "item": "河内还剑/首尔南山/香港 (shown recently)",
-    "score": 1,
-    "replaced": true
-   },
-   {
-    "item": "坐凳护腰 (near 坐椅护腰), 补水消暑 (near 淡盐补水), wind/sea poem images (used today)",
-    "score": 2,
-    "replaced": true
-   }
-  ],
-  "checks": {
-   "lines_12": true,
-   "cjk_only": true,
-   "simplified": true,
-   "no_fillers": true,
-   "no_pointing": true,
-   "no_dup_within_run": true,
-   "no_dup_24h": true,
-   "layout": true,
-   "slot_check": true,
-   "first_health_subtopic_differs": true,
-   "privacy": true,
-   "corner_6": true,
-   "searches_logged": true,
-   "read_all_files": true,
-   "pets_new_round": true,
-   "idioms_30d": true,
-   "recommend_pool_4": true,
-   "explore_20d": true,
-   "humor_14d": true,
-   "fm_roles_21d": true,
-   "corner_daoist_mix": true,
-   "poem_images_7d": true,
-   "practice_3d": true,
-   "songs_new_artist": true,
-   "world_now_city_3d": true
   }
  }
 ]
