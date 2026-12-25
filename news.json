@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T23:23:00Z",
+ "updated": "2026-12-25T00:23:00Z",
  "day_type": "Friday, Christmas Day, public holiday with family -> home-day rules",
  "health_status": "ok",
  "items": [
@@ -20,85 +20,69 @@
    "why": "圣诞当天 B 页节日格"
   },
   {
-   "title": "体能在掉",
+   "title": "压力很低",
    "area": 19,
-   "category": "趋势",
+   "category": "压力",
    "source": "intervals.icu",
    "url": "",
-   "why": "五天没有训练，体能指标从六周高点约八点六降到约五点七"
+   "why": "压力和恢复指标都比自己四周平均放松"
   },
   {
-   "title": "抱娃深蹲",
+   "title": "心跳更稳",
    "area": 19,
-   "category": "活动",
+   "category": "恢复",
    "source": "intervals.icu",
    "url": "",
-   "why": "假日在家带娃，只给能抱着孩子做的动作"
+   "why": "一周静息心率约六十，比四周平均低四下"
   },
   {
-   "title": "连吃蔬菜",
+   "title": "呼吸平稳",
+   "area": 19,
+   "category": "恢复",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "睡眠呼吸频率在自己常态范围"
+  },
+  {
+   "title": "黄瓜当零",
    "area": 19,
    "category": "饮食",
    "source": "今日",
    "url": "",
-   "why": "近两天每餐都有蔬菜，给个肯定"
+   "why": "上午零食是生黄瓜和胡萝卜，值得表扬"
   },
   {
-   "title": "咖啡到此",
+   "title": "正午躲荫",
    "area": 19,
-   "category": "饮食",
-   "source": "今日",
+   "category": "照顾",
+   "source": "open-meteo",
    "url": "",
-   "why": "今天的一杯已喝，下午咖啡容易推迟入睡"
+   "why": "午后紫外线很强"
   },
   {
-   "title": "本周睡够",
-   "area": 19,
-   "category": "睡眠",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "七天平均约六点九小时，一周睡眠欠账不到一小时"
-  },
-  {
-   "title": "晴到傍晚",
+   "title": "明天有雨",
    "area": 22,
-   "category": "早报",
-   "source": "AccuWeather",
+   "category": "变天",
+   "source": "open-meteo",
    "url": "",
-   "why": "今天晴，最高约二十一度，傍晚有阵雨可能"
+   "why": "明天降雨概率高、阵风大"
   },
   {
-   "title": "先知之歌",
+   "title": "偶然想象",
    "area": 27,
-   "category": "小说",
-   "source": "界面新闻",
-   "url": "https://m.jiemian.com/article/10450225.html",
-   "why": "二〇二三年布克奖小说"
-  },
-  {
-   "title": "四个春天",
-   "area": 27,
-   "category": "纪录片",
-   "source": "澎湃新闻",
-   "url": "https://m.thepaper.cn/newsDetail_forward_2812147",
-   "why": "温暖的家庭纪录片，适合节日"
-  },
-  {
-   "title": "家守绮谭",
-   "area": 27,
-   "category": "小说",
-   "source": "豆瓣读书",
-   "url": "https://book.douban.com/subject/37462177/",
-   "why": "安静的志怪小说，和虫师同一种气味"
-  },
-  {
-   "title": "狐穿毛衣",
-   "area": 20,
-   "category": "怪念头",
-   "source": "今日",
+   "category": "RECOMMEND",
+   "source": "柏林评审团大奖",
    "url": "",
-   "why": "今早拆礼物的照片：穿毛衣的小狐狸"
+   "why": "艺术片推荐"
+  },
+  {
+   "title": "宝贝回家",
+   "area": 27,
+   "category": "SONG",
+   "source": "Darlene Love",
+   "url": "",
+   "why": "圣诞午饭前的明快老摇滚"
   }
  ],
- "text": "圣诞快乐源周末聊礼尚往贷\n体能在掉抱娃深蹲合影必眨\n太冲消气酸菜鱼片莫干山居\n宫岛鸟居晨光映海河内河粉\n沙滩圣诞肯周日聊早起多活\n连吃蔬菜咖啡到此拍娃必糊\n午饭吃饱烤肉去肥安提瓜城\n魁城城堡雪夜灯火京都烤饼\n拉炮一响审稿放假先知之歌\n人人称王鱼跃保洁四个春天\n狐穿毛衣磨蹭黄猿夜雨对床\n毛上加毛光速抢腿亲友重逢\n咖啡冒烟邮箱过节幽城幻剑\n写着早安内切翻译夏日闲放\n清仓甩卖犟梅丽尔云心鹤眼\n天天清仓虾头爆头处世高远"
+ "text": "圣诞快乐问婷近况来日房长\n压力很低心跳更稳忙时请假\n黄瓜当零幻椅强腿扬州早茶\n澳门三巴圣诞灯饰比叡山寺\n沙滩圣诞尼克约咖掌勺吃剩\n正午躲荫呼吸平稳勤劳致负\n火鸡选胸三角侧拉奎元馆面\n威城叹息运河夜静吉卜力馆\n风鼓餐巾期刊打烊偶然想象\n阳光入座插上门将猫猫漂流\n大根归桂冷黑寡妇不腆之仪\n小根归我先看出口薄礼谦称\n蜡笔睡倒系里冬眠希魔复活\n画里开花吊射球童一见钟情\n史氏效应孤狼阿二总角之好\n越压越火机械休战儿时好友"
 }
