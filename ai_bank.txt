@@ -1,0 +1,6 @@
+2026-12-25|先给范例|给几个想要的输出样例，结果更准|Anthropic docs: prompt engineering, use examples (multishot prompting)
+2026-12-25|分步再做|大任务拆成几步串起来做|Anthropic docs: prompt engineering, chain complex prompts
+2026-12-25|让它自查|让它回头检查自己的答案|Anthropic docs: chain prompts for self-correction
+2026-12-25|说明受众|讲清给谁看、用来做什么|Anthropic docs: be clear, direct and give context
+2026-12-25|让它先想|让它先写思路再给答案|Anthropic docs: let Claude think (chain of thought)
+2026-12-25|设定角色|开头给它一个专家身份|Anthropic docs: system prompts / role prompting

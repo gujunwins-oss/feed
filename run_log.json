@@ -1,5 +1,245 @@
 [
  {
+  "time": "2026-12-25T03:44:00Z (14:44 extra firing after the 14:34 rules update; page B 15:14)",
+  "day_type": "Friday, Christmas Day -> home-day rules",
+  "layout": "rules file 25 Dec 03:34Z, read whole (ends with END OF RULES); adds cell 2 管钱窍门 (investing items removed from money_bank.txt, hacks_bank.txt seeded), weather actions in cell 18, bottom cell 3 AI与科技",
+  "wake_gate": "UP",
+  "health": {
+   "facets": {
+    "sleep_last_h": 7.88,
+    "sleep_7d_h": 6.89,
+    "hrv_7d": 39.0,
+    "hrv_28d": 26.4,
+    "stress_index_last": 7.98,
+    "stress_28d": 7.8,
+    "steps_yesterday": 8764,
+    "steps_7d": 5996,
+    "days_since_session": 5,
+    "ctl": 5.68
+   },
+   "finding": "wellness unchanged since 14:23; first health cell on a new subtopic 压力 (stress index at his normal, HRV high -> 压力偏低); his own note at 14:05 (no more holding it in) -> 便意别忍; his 14:03 note on lentils -> canned lentils need no cooking; rich lunch -> lighter dinner; page B: yesterday's steps above his week, lime water, avocado dip as his hummus swap (his 13:45 question), shoulder shrugs; home day so no exercise nagging",
+   "line1_subtopic": "压力"
+  },
+  "weather": {
+   "today": "sunny, max 18, UV 9.3, direct radiation ~990 W/m2 with cloud under 5% (glare ON), AQI ~53, gusts ~47, no rain",
+   "pollen": "Melbourne Pollen 25 Dec: Melbourne Low/Moderate (page ambiguous), South West Low -> no trigger",
+   "bom": "nothing for his area",
+   "cfa": "no Total Fire Ban, Central moderate",
+   "cell18": "带上墨镜 (glare outranks UV)"
+  },
+  "calendar": {
+   "personal": "nothing today; kids outings Sat and Sun (no preview at this hour)",
+   "work": "no events"
+  },
+  "work": {
+   "gmail_48h": "one colleague staffing question already shown earlier, not repeated; rest notices and account alerts",
+   "cell4": "nearby place 第十三滩 (page B 冒险公园)"
+  },
+  "money": {
+   "rate_decision": "none today or yesterday",
+   "deal": "耳机打折 (confirmed today in deals.txt; same item is the 等打折 line of shopping-list.md)",
+   "banks": "investing items deleted from money_bank.txt; hacks_bank.txt seeded with 18 unconfirmed items (待核)"
+  },
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news December 24 2026",
+    "top_results": [
+     "Owlcat Isometric Sale 2026",
+     "Top 10 upcoming isometric RPGs 2027 (TurnBasedLovers)"
+    ],
+    "used": null,
+    "rejected_because": "nothing new within 7 days; FM cells filled by role names"
+   },
+   {
+    "area": 5,
+    "query": "RPGWatch news Christmas 2026 RPG update patch announcement (site check: RPGWatch)",
+    "top_results": [
+     "RPGamer Round-Up Dec 13-20",
+     "PC Gamer: big patch in February"
+    ],
+    "used": null,
+    "rejected_because": "older than 7 days or not CRPG"
+   },
+   {
+    "area": 2,
+    "query": "oil price RBA markets news 25 December 2026",
+    "top_results": [
+     "CommBank: shares flat, oil retreats on peace hopes",
+     "RBA December minutes"
+    ],
+    "used": null,
+    "rejected_because": "no shock this week"
+   },
+   {
+    "area": "pollen",
+    "query": "Melbourne pollen forecast 25 December 2026",
+    "top_results": [
+     "melbournepollen.com.au (updated 25 Dec 05:15)"
+    ],
+    "used": null,
+    "rejected_because": "not High or Extreme"
+   },
+   {
+    "area": "ai",
+    "query": "AI model release announcement December 24 2026",
+    "top_results": [
+     "No Code MBA tracker (latest 22 Dec)",
+     "ThursdAI Dec 2026",
+     "FourWeekMBA: seven models in 11 days"
+    ],
+    "used": null,
+    "rejected_because": "nothing dated within 48 hours -> AI tip"
+   },
+   {
+    "area": 27,
+    "query": "第62届金马奖 入围 最佳剧情片 名单",
+    "top_results": [
+     "星岛: 金马奖2026完整提名名单 (63rd, 1 Oct 2026)"
+    ],
+    "used": "告别的年代",
+    "rejected_because": null
+   },
+   {
+    "area": 27,
+    "query": "Gunstar Heroes 火枪英雄 世嘉 MD 1993 Treasure",
+    "top_results": [
+     "Wikipedia: Gunstar Heroes",
+     "gcores article"
+    ],
+    "used": "火枪英雄",
+    "rejected_because": null
+   },
+   {
+    "area": "anime",
+    "query": "乒乓 汤浅政明 2014 动画",
+    "top_results": [
+     "moegirl: 乒乓"
+    ],
+    "used": null,
+    "rejected_because": "shown within 60 days"
+   },
+   {
+    "area": "song",
+    "query": "Tarja Turunen I Walk Alone 2007",
+    "top_results": [
+     "Wikipedia: I Walk Alone (Tarja song)"
+    ],
+    "used": "独自前行",
+    "rejected_because": null
+   },
+   {
+    "area": "song",
+    "query": "FM-84 Running in the Night Ollie Wride Atlas",
+    "top_results": [
+     "newretrowave 2017",
+     "vehlinggo: Atlas"
+    ],
+    "used": "夜里奔跑",
+    "rejected_because": null
+   }
+  ],
+  "thoughts": {
+   "fresh": "two couplets (sweet wrapper held to the light, a paper party crown worn askew through a nap); cold-eye pair 全家过节|火鸡没过; single cells 知足常贷, 优盘三插, 刚拖就洒, 健身乘梯",
+   "library": "humor bank pairs, explore bank, chengyu, corner pools, 47 pool, dishes library, youth/mind/friends banks",
+   "live": "not used"
+  },
+  "corner": {
+   "circle": [
+    "知足常乐",
+    "天伦之乐"
+   ],
+   "corner8": "采菊东篱/悠然见山",
+   "corner1": "刚茶",
+   "idioms": [
+    "齿颊生香|谈起就美",
+    "两部鼓吹|专指蛙鸣"
+   ],
+   "pets": [
+    "五条悟悟|最强先吃",
+    "高冷露露|太阳火系"
+   ],
+   "zhenyan": "晴空万里/天高云淡"
+  },
+  "contact": [
+   "肯",
+   "婷"
+  ],
+  "youth": {
+   "cell16": "艳压旁人 (B)"
+  },
+  "mind": {
+   "cell15": "间隔重复 (b)"
+  },
+  "friends": {
+   "cell6": "香肠烧烤 (b)"
+  },
+  "world": {
+   "cell5": "秦淮画舫",
+   "grid12": [
+    "南京夫子|秦淮游船",
+    "长沙坡子|臭豆腐香"
+   ]
+  },
+  "recommend": {
+   "grid21b": [
+    "告别年代",
+    "无限住人",
+    "火枪英雄",
+    "读采莲曲",
+    "夜里奔跑 (moment)",
+    "独自前行 (angle 5)"
+   ]
+  },
+  "scores": [
+   {
+    "item": "all cells",
+    "score": "4-5",
+    "replaced": [
+     "风翻桌布 (tablecloth image used today) -> 糖纸透光",
+     "睡过午后 -> 一觉未摘",
+     "U盘 (Latin letter) -> 优盘三插",
+     "带伞不雨 (used 22 Dec) -> 刚拖就洒",
+     "乒乓/灰羽联盟/妄想代理/宇宙兄弟 (all within 60 days) -> 无限住人",
+     "夏日山中/夏昼偶作/积雨辋川 (90 days) -> 读采莲曲",
+     "赤影战士 (90 days) -> 火枪英雄",
+     "狮城/澳门/成都 (within 3 days) -> 南京, 长沙",
+     "穿针松肩/毛虫松背 (within 3 days) -> 三里健胃"
+    ]
+   }
+  ],
+  "checks": {
+   "grid12": true,
+   "grid12b": true,
+   "grid21": true,
+   "grid21b": true,
+   "grid21_unique": true,
+   "corner": true,
+   "corner8": true,
+   "corner1": true,
+   "simplified": true,
+   "no_fillers_pointers": true,
+   "no_digits_latin": true,
+   "youth_in_bank": true,
+   "mind_in_bank": true,
+   "friends_in_bank": true,
+   "money_cell": true,
+   "ai_cell": true,
+   "weather_cell18": true,
+   "no_24h_repeat": "true except festival (allowed) and deal label (shown every run by rule)",
+   "privacy_scan": true,
+   "fixed_layout": true,
+   "slot_check": true,
+   "required_searches": true,
+   "pets_round_diff_source": true,
+   "idioms_new_30d": true,
+   "recommend_logged": true,
+   "songs_new_artists": true,
+   "festival_checked": true,
+   "read_all_files": "rules file whole; health-folder logs changed today (mood, self-care, eating habits, care, food, life), moments, shopping list, interests, music taste and library, pet table, member list, both pets' cards, humor bank, explore bank, world scenes, health core, dishes library, poem guide, festivals"
+  }
+ },
+ {
   "time": "2026-12-25T03:23:00Z (14:23 run; page B 14:53)",
   "day_type": "Friday, Christmas Day, family holiday -> home-day rules",
   "layout": "rules file 25 Dec 02:47Z (unchanged since 13:47 run)",
@@ -1376,9 +1616,9 @@
    },
    {
     "area": 28,
-    "query": "Ocean Grove Nature Reserve walking tracks; Edwards Point Wildlife Reserve St Leonards",
+    "query": "nearby nature reserves (place names removed)",
     "top_results": [
-     "Parks Victoria: Ocean Grove Nature Conservation Reserve",
+     "Parks Victoria: nature reserve page",
      "Parks Victoria: Edwards Point walk"
     ],
     "used": "海林步道, 爱德华角",
@@ -9706,257 +9946,6 @@
    "explore_new_20d": true,
    "recommend_logged": true,
    "songs_new_artists": true
-  }
- },
- {
-  "time": "2026-12-22T19:23:00Z",
-  "day_type": "Wednesday, holiday at family -> home-day rules",
-  "layout": "revision 21 Dec 19:13 + 22 Dec rules",
-  "wake_gate": "not up (no log entry dated today, no sleep synced for today, no steps) -> HEALTH cells are a four-line poem",
-  "health": {
-   "facets": {
-    "sleep_last3_h": [
-     6.0,
-     6.4,
-     6.0
-    ],
-    "sleep_7d_h": 7.24,
-    "sleep_28d_h": 7.19,
-    "hrv_last": 31.0,
-    "hrv_7d": 29.0,
-    "hrv_28d": 24.1,
-    "rhr_7d": 60.3,
-    "rhr_28d": 64.9,
-    "steps_7d": 5839,
-    "steps_28d": 7192,
-    "ctl": 5.96,
-    "ctl_42d_peak": 8.6,
-    "days_since_session": 3
-   },
-   "finding": "computed; not shown before he is up (short nights, recovery markers above baseline, no session for three days)",
-   "line1_subtopic": null
-  },
-  "weather": {
-   "now": "Open-Meteo daily limit exceeded; AccuWeather: morning showers, cooler, afternoon gusts above 60 km/h",
-   "bom": "heatwave warning covers other districts only; marine wind warning",
-   "cfa": "no fire ban, moderate",
-   "asthma": "skipped"
-  },
-  "calendar": {
-   "personal": "no events in next 4 days",
-   "work": "no events"
-  },
-  "work": {
-   "gmail_48h": "no important unanswered mail (holiday thank-you threads, cc threads, a cold enquiry, notices)",
-   "scholar_alerts": "none new"
-  },
-  "festival": "no row for today (Christmas Eve tomorrow, not shown the day before)",
-  "moment": "no unused moment within 3 hours",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news December 22 2026",
-    "top_results": [
-     "Wolcen II 2027 roadmap (Dec 7)",
-     "Owlcat isometric sale",
-     "Swordhaven launch target"
-    ],
-    "used": null,
-    "rejected_because": "nothing new within 7 days; FM slot uses role names"
-   },
-   {
-    "area": 5,
-    "query": "RPG Codex news Owlcat Larian Obsidian inXile announcement December 2026 (site check RPG Codex)",
-    "top_results": [
-     "Owlcat 10-year interview (GamesRadar)",
-     "Larian Divinity (Dec 2025)"
-    ],
-    "used": null,
-    "rejected_because": "older than 7 days"
-   },
-   {
-    "area": 2,
-    "query": "RBA oil price markets news 23 December 2026",
-    "top_results": [
-     "RBA holds at 4.85% (Dec)",
-     "AMP Oliver insights Dec 2026"
-    ],
-    "used": null,
-    "rejected_because": "no shock this week"
-   },
-   {
-    "area": 27,
-    "query": "风林火山 电影 2025",
-    "top_results": [
-     "hk01 2025 review",
-     "guancha 2025-10-07"
-    ],
-    "used": null,
-    "rejected_because": "shown 12-20"
-   },
-   {
-    "area": 27,
-    "query": "豺狼之日 2024 剧集",
-    "top_results": [
-     "Apple TV The Day of the Jackal",
-     "sina 2026-11-29"
-    ],
-    "used": "豺狼之日",
-    "rejected_because": null
-   }
-  ],
-  "thoughts": {
-   "note": "bottom-left pairs from bank: 怪念头 raindrop shape (A, rainy morning), 魔鬼辞典 new-year plan (B)"
-  },
-  "corner": {
-   "circle": [
-    "体有金光",
-    "春眠不觉"
-   ],
-   "idioms": [
-    {
-     "idiom": "蒹葭之思",
-     "explanation": "思念恋人"
-    },
-    {
-     "idiom": "为人说项",
-     "explanation": "替人美言"
-    }
-   ],
-   "pets": [
-    {
-     "pet": "麦克莱恩",
-     "line": "圣诞必乱"
-    },
-    {
-     "pet": "御坂美琴",
-     "line": "电你起床"
-    }
-   ]
-  },
-  "contact": [
-   "肯",
-   "婷"
-  ],
-  "recommend": {
-   "A": [
-    "豺狼之日 (series, 2024)",
-    "盖亚幻想 (game, Illusion of Gaia 1993)"
-   ],
-   "B": [
-    "东京教父 (anime film, 2003)",
-    "雨过山村 (poem, 王建)"
-   ]
-  },
-  "scores": [
-   {
-    "item": "早晨阵雨问肯假期风雨无休",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "雨敲窗棂花圃喝饱晴天找伞",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "草地返青被窝还暖韩国汗蒸",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "东京铁塔塔灯已眠云南菌锅",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "下午起风问婷近况长风破产",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "风赶云跑浪拍堤岸新鞋水坑",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "沙滩空着等人来踩除夕荞麦",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "罗马许愿硬币落池拜伯里村",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "门口彩灯邮箱打盹豺狼之日",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "雨里眨眼抢球中场盖亚幻想",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "雨滴其实麦克莱恩蒹葭之思",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "不是泪形圣诞必乱思念恋人",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "林打哈欠全校躺平东京教父",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "圆过满月远射球童雨过山村",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "新年计划御坂美琴为人说项",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "二月作废电你起床替人美言",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "蜗牛/草尖/海鸥/小鞋 poem drafts (images used within 7 days)",
-    "score": 2,
-    "replaced": true
-   }
-  ],
-  "checks": {
-   "lines_12": true,
-   "cjk_only": true,
-   "simplified": true,
-   "no_fillers": true,
-   "no_pointing": true,
-   "no_dup_within_run": true,
-   "no_dup_24h": true,
-   "corner_6": true,
-   "privacy": true,
-   "poems_new": true,
-   "layout": true,
-   "slot_check": true,
-   "searches_logged": true,
-   "read_all_files": true,
-   "cells_4": true,
-   "wake_gate_quiet": true,
-   "first_health_subtopic_differs": true,
-   "pets_new_round_diff_source": true,
-   "idioms_new_30d": true,
-   "explore_new_20d": true,
-   "recommend_logged": true
   }
  }
 ]
