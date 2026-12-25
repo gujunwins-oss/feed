@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-25T20:23:00Z",
+ "updated": "2026-12-25T21:23:00Z",
  "day_type": "home (Saturday, Boxing Day)",
  "health_status": "ok",
  "items": [
   {
-   "title": "八点潮池",
+   "title": "十点木马",
    "area": "23",
    "category": "calendar",
    "source": "calendar",
    "url": "",
-   "why": "带娃活动八点开始，在七十五分钟内"
+   "why": "带娃活动十点开始，今天首选，开始前一直显示"
   },
   {
    "title": "今日节礼",
@@ -20,69 +20,53 @@
    "why": "节礼日，他自己的节日"
   },
   {
-   "title": "深入北方",
+   "title": "耳机打折",
+   "area": "money",
+   "category": "deal",
+   "source": "OzBargain",
+   "url": "https://www.ozbargain.com.au/product/apple-airpods-pro-3",
+   "why": "购物单上等打折的一项今天达到他定的价格线，只显示这一轮"
+  },
+  {
+   "title": "昨晚略短",
+   "area": "19",
+   "category": "health",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "昨晚睡了约六点七小时，比他四周平均约七点一小时略少"
+  },
+  {
+   "title": "恢复满格",
+   "area": "19",
+   "category": "health",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "心率变异明显高于他四周平均，恢复很好"
+  },
+  {
+   "title": "睡债不大",
+   "area": "19",
+   "category": "health",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "七天平均睡眠只比四周平均少一点"
+  },
+  {
+   "title": "从今以后",
    "area": "27",
    "category": "recommend",
-   "source": "Prime Video",
+   "source": "Berlinale 2024",
    "url": "",
-   "why": "布克奖小说改编的澳洲限定剧，2025年"
+   "why": "2024 年港片，柏林泰迪熊奖"
   },
   {
-   "title": "金属风暴",
-   "area": "27",
-   "category": "game",
-   "source": "Irem",
-   "url": "",
-   "why": "一九九一年红白机重力翻转射击佳作"
-  },
-  {
-   "title": "初夏绝句",
-   "area": "27",
-   "category": "poem",
-   "source": "陆游",
-   "url": "",
-   "why": "写初夏桑麻的宋诗"
-  },
-  {
-   "title": "摇曳露营",
-   "area": "27",
-   "category": "anime",
-   "source": "C-Station",
-   "url": "",
-   "why": "治愈露营动画"
-  },
-  {
-   "title": "裘宾波浪",
+   "title": "爱人错过",
    "area": "27",
    "category": "song",
-   "source": "Jobim",
+   "source": "告五人",
    "url": "",
-   "why": "清晨出门前的巴萨诺瓦器乐"
-  },
-  {
-   "title": "旅行旅行",
-   "area": "27",
-   "category": "song",
-   "source": "Desireless",
-   "url": "",
-   "why": "法国八十年代一曲成名"
-  },
-  {
-   "title": "等一天买",
-   "area": "21",
-   "category": "hack",
-   "source": "Bankrate",
-   "url": "",
-   "why": "二十四小时规则防冲动消费"
-  },
-  {
-   "title": "资料放前",
-   "area": "ai",
-   "category": "ai_tip",
-   "source": "Anthropic docs",
-   "url": "",
-   "why": "长文资料放在问题前面"
+   "why": "节礼日早上带娃出门，轻快的歌"
   }
  ],
- "text": "八点潮池问卡假期回报待批\n桉叶滴露海鸥衔光一拍就眨\n壶在轻哼屋还睡着西安泡馍\n里约基督斜阳镀身富良野花\n今日节礼约尼克聊伞店盼雨\n蝉试新嗓风翻彩纸排到就关\n狗追尾巴门缝漏蓝伦敦菜市\n巴塞圣家灯照尖塔南岳禅修\n豆藤卷着涟漪公园深入北方\n一小截夏扑救前锋裘宾波浪\n海边散步刁蛮赵敏旧燕归巢\n鞋里有沙偏要赖床游子还乡\n早班渡轮汽船花园金属风暴\n拖着金线古典司机初夏绝句\n盲人摸象尼麦考利奔走之友\n跨部门会涨潮前撤相助挚友"
+ "text": "十点木马问源节礼知足长胖\n昨晚略短恢复满格刚擦就脏\n午睡补觉趾蹲松足荷兰鲱鱼\n东京筑地年末采买永定土楼\n今日节礼问婷新年店庆天天\n睡债不大毛豆加餐知易行懒\n约友吃饭跪坐伸踝普陀禅修\n巴黎铁塔整点闪灯大阪海游\n勺子舀起海事博物入若耶溪\n一小朵云龟缩中锋爱人错过\n早饭对我阴星期三抱瓮灌园\n先笑一个阴天万岁安守淳朴\n雨在半路吉朗码头三目童子\n伞先探头造越翻译从今以后\n卧薪尝胆冷峻诺娃合浦还珠\n每天加班锁定木马失而复得"
 }
