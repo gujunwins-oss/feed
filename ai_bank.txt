@@ -4,3 +4,4 @@
 2026-12-25|说明受众|讲清给谁看、用来做什么|Anthropic docs: be clear, direct and give context
 2026-12-25|让它先想|让它先写思路再给答案|Anthropic docs: let Claude think (chain of thought)
 2026-12-25|设定角色|开头给它一个专家身份|Anthropic docs: system prompts / role prompting
+2026-12-25|贴图提问|直接贴截图或照片让它看着答|Anthropic docs: vision, ask Claude about images

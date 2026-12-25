@@ -116,3 +116,5 @@
 2026-12-25|放克小镇|Funkytown|Lipps Inc.|15|one-hit wonder from abroad (1980), new artist; bright lift
 2026-12-25|不知为何|Don't Know Why|Norah Jones|moment|Christmas evening home, family dinner, winding down toward bed -> soft piano jazz pop
 2026-12-25|泪洒天堂|Tears in Heaven|Eric Clapton|12|unplugged acoustic live set (MTV Unplugged 1992), new artist; calm evening
+2026-12-25|夏日童谣|Comptine d'un autre été, l'après-midi|Yann Tiersen|moment|Christmas night, bedtime near -> slow solo piano, no lyrics
+2026-12-25|伴我同行|Stand by Me|Ben E. King|19|film moment: the title song of the film Stand by Me (1986); new artist

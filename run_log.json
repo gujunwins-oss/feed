@@ -1,5 +1,170 @@
 [
  {
+  "time": "2026-12-25T09:23:00Z (20:23 run; page B 20:53)",
+  "day_type": "Friday, Christmas Day -> home-day rules",
+  "wake_gate": "UP",
+  "health": {
+   "facets": {
+    "sleep_last_h": 7.88,
+    "sleep_prev_h": 6.99,
+    "sleep_28d_h": 7.16,
+    "hrv_7d": 36.7,
+    "hrv_28d": 26.4,
+    "rhr_7d": 59.6,
+    "rhr_28d": 64.1,
+    "days_since_session": 5
+   },
+   "finding": "evening: two good nights in a row, keep the streak before the night feed; 20:23 wash cue; plenty of vegetables at dinner (praise); home day so no exercise nagging, only a gentle yin pose",
+   "line1_subtopic": "睡眠"
+  },
+  "weather": {
+   "open_meteo": "ok, no danger",
+   "bom": "no warning for his area",
+   "cfa": "Central Moderate, no Total Fire Ban",
+   "cell18": "after 19:00 -> health core tip 卧室凉暗"
+  },
+  "calendar": {
+   "personal": "kids outings tomorrow; Saturday preview runs Thursday per rule -> nothing shown",
+   "work": "no events"
+  },
+  "work": {
+   "gmail_48h": "no important mail",
+   "cell4": "nearby place 安格西河 (page B 巴旺河环)"
+  },
+  "money": {
+   "cell2": "耳机打折 (today's confirmed deal in deals.txt)",
+   "rate_decision": "none"
+  },
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG announcement December 2026",
+    "top_results": [
+     "Swordhaven roadmap",
+     "Calame Feb 2027 (Nov 2026)",
+     "Tainted Grail: A King Foretold"
+    ],
+    "used": null,
+    "rejected_because": "older than 7 days or not CRPG news; FM cells use role names"
+   },
+   {
+    "area": 5,
+    "query": "Owlcat Larian inXile Obsidian RPG news Christmas week 2026",
+    "top_results": [
+     "PC Gamer December 2026 archive",
+     "Owlcat 10 years interview (older)"
+    ],
+    "used": null,
+    "rejected_because": "nothing new within 7 days"
+   },
+   {
+    "area": 5,
+    "query": "site check: Rock Paper Shotgun RPG news December 25 2026",
+    "top_results": [
+     "RPGamer Round-Up Dec 6-13",
+     "RPG Site news pages"
+    ],
+    "used": null,
+    "rejected_because": "older than 7 days"
+   },
+   {
+    "area": 2,
+    "query": "Australia markets oil price news December 25 2026",
+    "top_results": [
+     "CommBank: Aussie shares trade flat, oil retreats on peace hopes"
+    ],
+    "used": null,
+    "rejected_because": "no shock for his money or safety"
+   },
+   {
+    "area": "ai",
+    "query": "AI model launch OR iOS update news December 24 2026",
+    "top_results": [
+     "Apple newsroom pages (older)"
+    ],
+    "used": null,
+    "rejected_because": "nothing within 48 hours -> new AI tip 贴图提问 added to ai_bank"
+   },
+   {
+    "area": "world",
+    "query": "Serpentine Christmas Day swim Peter Pan Cup; Sapporo White Illumination end date",
+    "top_results": [
+     "Time Out: Peter Pan Cup Christmas morning race",
+     "sapporo.travel White Illumination"
+    ],
+    "used": "海德冬泳",
+    "rejected_because": "Sapporo shown 24 Dec (3-day city rule) -> Singapore and Marrakech instead"
+   }
+  ],
+  "thoughts": {
+   "fresh": "couplets 夕阳磨蹭/海浪押韵 and 奶瓶温着/星子排队; photo moment 19:44 -> 剩下土豆|陪到最后; new 冷眼 pair 火鸡到场|没有座位; new 魔鬼辞典 圣诞剩菜|节礼正餐; new singles 熬出白头, 坚持见底, 刚躺就哭, 拍完才笑 (bank singles all inside the 14-day window)",
+   "library": "humor bank, explore bank, chengyu, corner pools, 47 pool, youth/mind/friends banks",
+   "live": "not used"
+  },
+  "corner": {
+   "circle": [
+    "月白风清",
+    "愿你平安"
+   ],
+   "corner8": "一觉天明/高枕无忧",
+   "corner1": "咄安",
+   "idioms": [
+    "芝兰之室|良好环境",
+    "东墙处子|邻家美女"
+   ],
+   "pets": [
+    "说教竖锯|刷牙游戏",
+    "凉宫春日|外星人呢"
+   ],
+   "zhenyan": "心斋坐忘/虚室生白"
+  },
+  "contact": [
+   "肯",
+   "婷"
+  ],
+  "scores": [
+   {
+    "item": "all cells",
+    "score": "4-5",
+    "replaced": [
+     "情感价值, 平家物语, 古巴战士, 赤色要塞 (inside repeat windows) -> 里斯本丸, 天国魔境, 热血物语",
+     "札幌大通, 香港维港 (city within 3 days) -> 狮城鱼尾, 马城广场",
+     "圣诞老人|一年一班, 家人闲坐 (shown today) -> 火鸡到场|没有座位, 一觉天明",
+     "Nightwish cover (artist in library) -> Ben E. King"
+    ]
+   }
+  ],
+  "checks": {
+   "grid21": true,
+   "grid21b": true,
+   "grid21_unique": true,
+   "grid12": true,
+   "grid12b": true,
+   "pages_unique": true,
+   "corner": true,
+   "corner8": true,
+   "corner1": true,
+   "simplified": true,
+   "no_fillers_pointers": true,
+   "mind_no_xiaoying": true,
+   "youth_in_bank": true,
+   "mind_in_bank": true,
+   "friends_in_bank": true,
+   "money_cell": true,
+   "fixed_layout": true,
+   "slot_check": true,
+   "required_searches": true,
+   "pets_round_diff_source": true,
+   "idioms_new_30d": true,
+   "recommend_logged": true,
+   "songs_new_artists": true,
+   "festival_checked": "圣诞 his own day -> TODAY cell both pages",
+   "privacy_scan": true,
+   "no_24h_repeat": true,
+   "read_all_files": "rules file whole (05:49Z version, unchanged since last run); health-folder files changed since last run (life, care, food, mood, medication), moments (19:44 used), pet table, both pets' cards (档案-05, 档案-03), humor bank, explore bank, world scenes, music library"
+  }
+ },
+ {
   "time": "2026-12-25T08:23:00Z (19:23 run; page B 19:53)",
   "day_type": "Friday, Christmas Day -> home-day rules",
   "wake_gate": "UP",
@@ -9450,280 +9615,6 @@
    "required_searches": true,
    "logs_appended": true,
    "read_all_files": true
-  }
- },
- {
-  "time": "2026-12-22T22:45:00Z",
-  "day_type": "Wednesday, holiday at family -> home-day rules",
-  "layout": "rules file as of 23 Dec 09:43 upload incl. 48-CELL LAYOUT (first run with own grid21/grid21b items), CORNER1",
-  "wake_gate": "up since about 05:50 per logs; sleep synced -> normal mix",
-  "health": {
-   "facets": {
-    "sleep_last4_h": [
-     5.99,
-     6.42,
-     6.0,
-     6.38
-    ],
-    "sleep_28d_h": 7.19,
-    "deep_share_last_night": 0.153,
-    "hrv_today": 25,
-    "hrv_7d": 29.0,
-    "hrv_28d": 24.1,
-    "stress_index_today": 9.88,
-    "stress_index_28d": 7.8,
-    "rhr_7d": 60.7,
-    "steps_7d": 5665,
-    "steps_28d": 7100,
-    "ctl": 5.96,
-    "days_since_session": 3
-   },
-   "finding": "data unchanged since 09:23; sleep depth, stress and resting HR already shown in last 3 runs -> new facets only: four short nights in a row (sleep debt) with a 21:00 lights-out move, HRV dipping below last week; rest are habits (back-safe lifting, fresh air, eye mask, standing up, water), home-day rules: no exercise nagging",
-   "line1_subtopic": "睡眠"
-  },
-  "weather": {
-   "source": "AccuWeather (Open-Meteo daily limit exceeded)",
-   "today": "showers 70-78% to about 11:00 then cloudy, max about 19, 14 by evening, gusts 61-63 km/h from 14:00",
-   "rain_item": "rain last shown 06:39 (>3 h) -> shown again",
-   "gust": "shown 07:23 (<3 h) -> not repeated"
-  },
-  "calendar": {
-   "personal": "no events next 3 days",
-   "work": "no events"
-  },
-  "work": {
-   "gmail_48h": "no important unanswered mail (holiday cc threads, cc on a role thread, a cold supervision enquiry, notices)",
-   "scholar_alerts": "none new"
-  },
-  "festival": "none today (Christmas Eve not shown the day before); southern solar term 夏至",
-  "moment": "no new moments since 08:58 (already used)",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news announcement December 23 2026",
-    "top_results": [
-     "Swordhaven: Iron Conspiracy December launch",
-     "Calame launches February 2027 (Nov)",
-     "Wolcen II 2027 roadmap (Dec 7)"
-    ],
-    "used": null,
-    "rejected_because": "nothing new within 7 days; FM slots filled first"
-   },
-   {
-    "area": 5,
-    "query": "Steam news CRPG update patch December 2026 Pathfinder Rogue Trader Pillars (site check Steam/PC Gamer)",
-    "top_results": [
-     "PC Gamer December updates roundup",
-     "steamdb patch note pages (undated)"
-    ],
-    "used": null,
-    "rejected_because": "no dated isometric CRPG item this week"
-   },
-   {
-    "area": 2,
-    "query": "Australia markets oil RBA news December 23 2026",
-    "top_results": [
-     "Aussie shares inch lower after RBA hold",
-     "oil retreats on peace hopes"
-    ],
-    "used": null,
-    "rejected_because": "no shock this week"
-   },
-   {
-    "area": "TODAY",
-    "query": "best family friendly cafe bakery Barwon Heads Queenscliff Drysdale",
-    "top_results": [
-     "Searoad: 7 best cafes in Queenscliff",
-     "AGFG Barwon Heads child friendly"
-    ],
-    "used": "Le Fleur Cafe, Annie's Provedore",
-    "rejected_because": "Queenscliff General Store closed Wednesdays"
-   },
-   {
-    "area": 27,
-    "query": "2025 威尼斯 戛纳 柏林 获奖影片 中文片名",
-    "top_results": [
-     "Venice 2025 awards (gmw)",
-     "Douban Cannes 78"
-    ],
-    "used": null,
-    "rejected_because": "winners already recommended within 30 days"
-   },
-   {
-    "area": 27,
-    "query": "豆瓣2025年度电影榜单",
-    "top_results": [
-     "ithome Douban 2025 lists"
-    ],
-    "used": "一战再战, 四海中医",
-    "rejected_because": null
-   },
-   {
-    "area": 27,
-    "query": "Earthbound Papas Dancing Mad Octave Theory",
-    "top_results": [
-     "Wikipedia Earthbound Papas",
-     "Octave Theory reviews"
-    ],
-    "used": "疯狂之舞",
-    "rejected_because": null
-   }
-  ],
-  "corner": {
-   "circle": [
-    "阖家欢乐",
-    "无病息灾"
-   ],
-   "corner8": [
-    "云在青天/水在瓶中",
-    "一蓑烟雨/也无风雨"
-   ],
-   "corner1": [
-    "雷福",
-    "犇淼"
-   ],
-   "idioms": [
-    {
-     "idiom": "浮一大白",
-     "explanation": "满饮一杯"
-    },
-    {
-     "idiom": "低唱浅酌",
-     "explanation": "轻歌小酌"
-    }
-   ],
-   "pet": "严父短笛",
-   "pet_lines": [
-    "雨中站岗",
-    "披风给娃"
-   ]
-  },
-  "contact": [
-   "源",
-   "丽贝卡"
-  ],
-  "recommend": {
-   "A": [
-    "一战再战 (film 2025)",
-    "向山进发 (anime)",
-    "机械迷城 (game)",
-    "终南别业 (poem)",
-    "圣诞时光 (song, moment)",
-    "抓住彩虹 (song, angle 5)"
-   ],
-   "B": [
-    "四海中医 (documentary series 2025)",
-    "小城日常 (anime 2025)",
-    "时空幻境 (game)",
-    "雪夜林边 (poem)",
-    "一二三四 (song, moment)",
-    "疯狂之舞 (song, angle 8)"
-   ]
-  },
-  "scores": [
-   {
-    "item": "近午雨停问源圣诞天生我裁",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "欠觉四晚九点熄灯遥控失踪",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "抱娃屈膝开窗换气越式滴滤",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "北京鼓楼胡同早点舍夫沙万",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "晚添外套节后约卡业荒于会",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "恢复略降眼罩助眠擦窗鸟拉",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "久坐起身温水常喝狮城小贩",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "曼谷郑王僧人化缘伦敦炸鱼",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "雨在窗上工作睡了一战再战",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "画出小河压高防线向山进发",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "程门立雪严父短笛浮一大白",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "等领导签雨中站岗满饮一杯",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "娃数雨点全员下线四海中医",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "数成儿歌前插后腰小城日常",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "汉隆剃刀严父短笛低唱浅酌",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "蠢比坏多披风给娃轻歌小酌",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "first picks 姜茶暖胃, 早餐吃对, 催稿暂停, 扬州早茶, 点球厨师, 猫牛活脊, 闭上眼睛 (repeats or ambiguous)",
-    "score": 2,
-    "replaced": true
-   }
-  ],
-  "checks": {
-   "rules_read_whole": true,
-   "grid12_shape": true,
-   "grid21_48x4": true,
-   "grid21b_48x4": true,
-   "no_dup_page_across_blocks": true,
-   "ab_differ": true,
-   "corner_order": true,
-   "corner1": true,
-   "simplified": true,
-   "no_fillers": true,
-   "no_pointing": true,
-   "no_repeat_24h": true,
-   "slot_check": true,
-   "searches_logged": true,
-   "privacy": true,
-   "first_health_subtopic_new": true
   }
  }
 ]
