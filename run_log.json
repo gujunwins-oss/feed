@@ -1,5 +1,227 @@
 [
  {
+  "time": "2026-12-25T02:47:00Z (13:47 extra firing after the 13:46 rules update; page B 14:17)",
+  "day_type": "Friday, Christmas Day, public holiday with family -> home-day rules",
+  "layout": "rules file 25 Dec 02:47Z (adds MONEY cell 2, MEET PEOPLE cell 6, WORLD CELL MERGED cell 5, MIND TOOLS pool c)",
+  "wake_gate": "UP",
+  "health": {
+   "facets": {
+    "sleep_last_h": 7.88,
+    "sleep_7d_h": 6.8,
+    "sleep_28d_h": 7.16,
+    "hrv_7d": 36.7,
+    "hrv_28d": 26.4,
+    "rhr_7d": 59.6,
+    "rhr_28d": 64.1,
+    "steps_7d": 5804,
+    "days_since_session": 5,
+    "ctl": 5.68
+   },
+   "finding": "wellness unchanged since 13:23; new first-cell subtopic 睡眠 (7-day sleep below baseline, last night long -> 睡债在还); long mid-night wake; food habits from his own notes today (spices instead of salty blends, yoghurt dip instead of rich sauces, quinoa as rice swap, oven-crisp pita without oil); home day so no exercise nagging",
+   "line1_subtopic": "睡眠"
+  },
+  "weather": {
+   "today": "sunny max 18, UV 9 (shown 11:23), gusts ~47, no rain; tomorrow rain 80% (shown earlier)",
+   "bom": "nothing for his area",
+   "cell": "none"
+  },
+  "calendar": {
+   "personal": "nothing today; kids outings tomorrow (day-of items tomorrow)",
+   "work": "no events"
+  },
+  "work": {
+   "gmail_48h": "one colleague staffing question (already shown, not repeated); rest notices/alerts",
+   "cell4": "nearby place 昆城炮台"
+  },
+  "money": {
+   "wishlist": "1 line",
+   "deal": "JB Hi-Fi page (copy 24 Dec) A$318 vs Apple AU A$429: 429*0.8=343.2, 318<=343.2 -> yes; cell 2 耳机打折",
+   "banks": "money_bank.txt and friends_bank.txt created (10 items each, unconfirmed items marked 待核); below 40/30 -> refresh still due"
+  },
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news this week December 2026",
+    "top_results": [
+     "RPGamer Round-Up Dec 6-13",
+     "TurnBasedLovers Dec 12 2026"
+    ],
+    "used": null,
+    "rejected_because": "nothing new within 7 days"
+   },
+   {
+    "area": 5,
+    "query": "Rock Paper Shotgun RPG Christmas 2026 Owlcat news (site check)",
+    "top_results": [
+     "GamesRadar Owlcat 10 years"
+    ],
+    "used": null,
+    "rejected_because": "older than 7 days"
+   },
+   {
+    "area": 2,
+    "query": "Australia economy markets oil news 25 December 2026",
+    "top_results": [
+     "CommBank: shares flat, oil retreats on peace hopes"
+    ],
+    "used": null,
+    "rejected_because": "no shock"
+   },
+   {
+    "area": "deal",
+    "query": "AirPods Pro 3 price Australia Boxing Day sale",
+    "top_results": [
+     "JB Hi-Fi product page",
+     "Apple AU product page"
+    ],
+    "used": "耳机打折",
+    "rejected_because": null
+   },
+   {
+    "area": 27,
+    "query": "坠落之声 戛纳 评审团奖 2025",
+    "top_results": [
+     "HK01 review"
+    ],
+    "used": null,
+    "rejected_because": "shown within 30 days"
+   },
+   {
+    "area": "song",
+    "query": "Kikagaku Moyo Dripping Sun",
+    "top_results": [
+     "Stereogum, NPR live session"
+    ],
+    "used": "滴落太阳",
+    "rejected_because": null
+   },
+   {
+    "area": "friends",
+    "query": "Australian etiquette bring a plate shout sausage sizzle BYO",
+    "top_results": [
+     "SBS Food: bring a plate",
+     "Wikipedia etiquette"
+    ],
+    "used": "带盘菜来",
+    "rejected_because": null
+   },
+   {
+    "area": "money",
+    "query": "rule of 72, 4% rule, sequence risk explained",
+    "top_results": [
+     "Morningstar AU rule of 72",
+     "SuperGuide compounding"
+    ],
+    "used": "bank seeds",
+    "rejected_because": null
+   },
+   {
+    "area": "mind",
+    "query": "Shackleton Endurance leadership case study",
+    "top_results": [
+     "HBS Working Knowledge"
+    ],
+    "used": "沙克尔顿",
+    "rejected_because": null
+   }
+  ],
+  "thoughts": {
+   "fresh": "three couplets (leftover wrapping paper dozing, wind swinging on the clothesline, afternoon light on the table corner), four single dark-humour cells (bank singles all used within 14 days), 冷眼 pair 圣诞老人|一年一班",
+   "library": "humor bank, explore bank, chengyu, corner pools, 47 pool, dishes, health core, youth bank, mind bank",
+   "live": "not used"
+  },
+  "corner": {
+   "circle": [
+    "笑语满堂",
+    "儿孙绕膝"
+   ],
+   "corner8": "福如东海/寿比南山",
+   "corner1": "破宁",
+   "idioms": [
+    "淡水交情|不图势利",
+    "蚌病成珠|苦出佳作"
+   ],
+   "pets": [
+    "莎拉康纳|尿布当弹",
+    "马斯坦古|响指烤鸡"
+   ],
+   "zhenyan": "春满人间/福满乾坤"
+  },
+  "contact": [
+   "婷",
+   "丽贝卡",
+   "婷"
+  ],
+  "youth": {
+   "cell16": "幽灵岗位 (E)"
+  },
+  "mind": {
+   "cell15": "沙克尔顿 (c)"
+  },
+  "friends": {
+   "cell6": "带盘菜来 (b)"
+  },
+  "world": {
+   "cell5": "富士戴雪",
+   "grid12": [
+    "巴厘海神|游人看蛇",
+    "镰仓大佛|钻进佛肚"
+   ]
+  },
+  "recommend": {
+   "grid12": [
+    "河边错误",
+    "夏日重现",
+    "绿色兵团",
+    "夜行黄沙"
+   ],
+   "grid21b": [
+    "same four",
+    "迪恩小镇 (moment)",
+    "滴落太阳 (angle 13)"
+   ]
+  },
+  "scores": [
+   {
+    "item": "all cells",
+    "score": "4-5",
+    "replaced": [
+     "many book/anime/game/poem candidates inside their windows -> 河边错误, 夏日重现, 绿色兵团, 夜行黄沙",
+     "解围翻译 (21-day) -> 鱼跃司机",
+     "浪拍岩庙 (scene near-repeat) -> 游人看蛇",
+     "门前洒水 (near 傍晚洒水) -> 夜卧早起",
+     "全家合影 (clashed with 合影闭眼) -> 圣诞老人|一年一班",
+     "手机睡厅 (near 手机出房) -> 夜醒偏久"
+    ]
+   }
+  ],
+  "checks": {
+   "grid12": true,
+   "grid12b": true,
+   "grid21": true,
+   "grid21b": true,
+   "grid21_unique": true,
+   "corner": true,
+   "corner8": true,
+   "corner1": true,
+   "pages_unique": true,
+   "simplified": true,
+   "no_fillers_pointers": true,
+   "no_24h_repeat": true,
+   "privacy_scan": true,
+   "fixed_layout": true,
+   "slot_check": true,
+   "required_searches": true,
+   "wake_gate_up": true,
+   "pets_round_diff_source": true,
+   "idioms_new_30d": true,
+   "recommend_logged": true,
+   "songs_new_artists": true,
+   "festival_checked": true,
+   "read_all_files": "rules file whole; health-folder logs (today's entries), moments, wishlist, interests, music taste and library, pet table and both pets' cards, humor bank, explore bank, world scenes, health core, dishes library, poem guide"
+  }
+ },
+ {
   "time": "2026-12-25T02:23:00Z (13:23 run; page B 13:53)",
   "day_type": "Friday, Christmas Day, public holiday with family -> home-day rules",
   "layout": "rules file 25 Dec 02:09Z, read whole (ends with END OF RULES)",
@@ -9733,274 +9955,6 @@
    "idioms_new_30d": true,
    "explore_new_20d": true,
    "recommend_logged": true
-  }
- },
- {
-  "time": "2026-12-22T10:23:00Z",
-  "day_type": "Tuesday -> home-day rules",
-  "wake_gate": "up since about 06:50",
-  "health": {
-   "facets": {
-    "sleep_h_last3": [
-     6.0,
-     6.4,
-     6.0
-    ],
-    "deep_share_last": 0.12,
-    "rem_min_last": 25,
-    "hrv_last": 31,
-    "hrv_28d_mean": 23.9,
-    "rhr_last": 59,
-    "rhr_28d_mean": 64.9,
-    "steps_7d_mean": 5971,
-    "steps_28d_mean": 7160,
-    "ctl": 6.1,
-    "days_since_session": 2,
-    "min_ge120_7d": 15.0
-   },
-   "finding": "three short nights but recovery markers above baseline -> 缺觉没垮; bedtime phone-down cue; calming acupressure; rainy-day squats tomorrow (wrist-free); page B: eye mask, short nap tomorrow for sleep debt, gentle prone back release for sore back, warm ginger tea for the cool wet morning",
-   "line1_subtopic": "恢复"
-  },
-  "weather": {
-   "source": "Open-Meteo 33.6 now, ~23 by 23:00, rain 48-100% from 03:00, gusts ~88 tomorrow",
-   "bom": "Heatwave Warning (14:35) and marine wind warning listed; heat already shown today",
-   "cfa": "not rechecked",
-   "asthma": "skipped"
-  },
-  "calendar": {
-   "personal": "no events in next 4 days",
-   "work": "no events"
-  },
-  "work": {
-   "gmail_48h": "no important unanswered mail (cc threads, cold enquiry, notices)",
-   "scholar_alerts": "none new"
-  },
-  "festival": "冬至 row -> southern 夏至, page A TODAY (夏至夜雨)",
-  "moment": "20:40 cucumber and tomatoes in a wet palm -> fresh 怪念头 pair on page A",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG announcement news December 2026",
-    "top_results": [
-     "Wolcen II 2027 roadmap (Dec 7)",
-     "Swordhaven full launch target",
-     "Calame launches Feb 2027 (Nov)"
-    ],
-    "used": null,
-    "rejected_because": "nothing new within 7 days or not isometric CRPG; FM slot filled by role names"
-   },
-   {
-    "area": 5,
-    "query": "Divinity Larian Tyranny Underrail Encased new RPG update December 2026",
-    "top_results": [
-     "Larian Divinity PAX East 2027 gameplay reveal press release",
-     "Divinity guide (PC Gamer)"
-    ],
-    "used": null,
-    "rejected_because": "not dated within 7 days"
-   },
-   {
-    "area": 5,
-    "query": "site check: Turn Based Lovers / Gematsu results within the searches above",
-    "top_results": [
-     "turnbasedlovers lists"
-    ],
-    "used": null,
-    "rejected_because": "lists, no fresh item"
-   },
-   {
-    "area": 2,
-    "query": "RBA oil price markets Iran news 23 December 2026",
-    "top_results": [
-     "CommBank: oil stabilises (Dec)",
-     "older Iran-war items"
-    ],
-    "used": null,
-    "rejected_because": "no shock this week"
-   },
-   {
-    "area": 27,
-    "query": "我仍在此 / 星空清理者 / 笼中窥梦 title checks",
-    "top_results": [
-     "I'm Still Here wins best international film Oscar",
-     "moegirl 星空清理者",
-     "douban 笼中窥梦 Moncage"
-    ],
-    "used": "我仍在此, 星空清理, 笼中窥梦",
-    "rejected_because": null
-   }
-  ],
-  "thoughts": {
-   "note": "page A pair fresh from moment; page B 冷眼旁观·配对 from bank"
-  },
-  "corner": {
-   "circle": [
-    "一觉天明",
-    "高枕无忧"
-   ],
-   "idioms": [
-    {
-     "idiom": "旷若发蒙",
-     "explanation": "豁然开窍"
-    },
-    {
-     "idiom": "跳丸日月",
-     "explanation": "光阴飞快"
-    }
-   ],
-   "pets": [
-    {
-     "pet": "汉斯兰达",
-     "line": "再来杯奶"
-    },
-    {
-     "pet": "妮娜威廉",
-     "line": "一枪熄灯"
-    }
-   ]
-  },
-  "contact": [
-   "肯",
-   "婷"
-  ],
-  "recommend": {
-   "A": [
-    "我仍在此 (film, 2024)",
-    "完美一天 (song, Lou Reed Perfect Day, angle 19, artist not in library, wind-down)"
-   ],
-   "B": [
-    "星空清理 (anime, Planetes 2003)",
-    "笼中窥梦 (game, Moncage 2021)"
-   ]
-  },
-  "scores": [
-   {
-    "item": "夏至夜雨肯圣诞聊风雨无伞",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "缺觉没垮放下手机买被回暖",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "百会安神雨天深蹲终南隐居",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "小樽运河煤灯点亮南印米糕",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "明早风雨给婷语音顾问先撤",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "戴好眼罩补个午觉赶时红灯",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "鳄式松腰明早姜茶科尔马城",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "米兰教堂屋顶漫步瑞典肉丸",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "屋顶咔哒教务关灯我仍在此",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "吐出热气自由中卫完美一天",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "手心捧着汉斯兰达旷若发蒙",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "一座菜园再来杯奶豁然开窍",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "枕头翻面日历清零星空清理",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "凉在背面铲断园丁笼中窥梦",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "球员伤停妮娜威廉跳丸日月",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "队医健康一枪熄灯光阴飞快",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "情感价值/平家物语/灰羽联盟/宝石之国/秘密特工 (shown within window)",
-    "score": 1,
-    "replaced": true
-   },
-   {
-    "item": "电脑线圈 (kid-driven story)",
-    "score": 2,
-    "replaced": true
-   },
-   {
-    "item": "窗帘鼓起 (curtain image within 7 days)",
-    "score": 2,
-    "replaced": true
-   },
-   {
-    "item": "明天跳绳 (rain all morning)",
-    "score": 3,
-    "replaced": true
-   }
-  ],
-  "checks": {
-   "lines_12": true,
-   "cjk_only": true,
-   "simplified": true,
-   "no_fillers_pointing": true,
-   "no_dup_within_run": true,
-   "no_dup_24h": true,
-   "idioms_in_lib": true,
-   "idioms_30d": true,
-   "pet_lines_new": true,
-   "fm_roles_21d": true,
-   "explore_20d": true,
-   "poems_new": true,
-   "humor_14d": true,
-   "world_now_new": true,
-   "practice_3d": true,
-   "corner_new_today": true,
-   "privacy": true,
-   "layout": true,
-   "slot_check": true,
-   "first_health_subtopic_differs": true,
-   "corner_6": true,
-   "searches_logged": true,
-   "read_all_files": true,
-   "recommend_pool_4": true,
-   "songs_new_artist": true
   }
  }
 ]

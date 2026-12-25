@@ -1,0 +1,10 @@
+2026-12-25|七二法则|rule of 72|七十二除以收益率约等翻倍年数|Morningstar AU: Lessons from the rule of 72
+2026-12-25|复利滚雪|compounding|收益再投资越滚越大|SuperGuide: compounding interest and super
+2026-12-25|顺序风险|sequence-of-returns risk|退休初期遇大跌伤害最大|ChooseFI: sequence of returns risk
+2026-12-25|四趴法则|4% rule|首年取百分之四再按通胀调|待核（首次展示前核实）
+2026-12-25|先付自己|pay yourself first|发薪先存再花|待核（首次展示前核实）
+2026-12-25|应急储备|emergency fund|留几个月生活费备急|待核（首次展示前核实）
+2026-12-25|费率吞利|fees eat returns|小费率长期吃掉大收益|待核（首次展示前核实）
+2026-12-25|定期再平|rebalancing|定期把配置拉回目标比例|待核（首次展示前核实）
+2026-12-25|指数定投|dollar-cost averaging into index funds|定期定额买指数|待核（首次展示前核实）
+2026-12-25|对冲账户|offset account|存款抵房贷利息|待核（首次展示前核实）
