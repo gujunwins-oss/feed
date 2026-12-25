@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T21:23:00Z",
+ "updated": "2026-12-25T22:23:00Z",
  "day_type": "home (Saturday, Boxing Day)",
  "health_status": "ok",
  "items": [
@@ -9,7 +9,7 @@
    "category": "calendar",
    "source": "calendar",
    "url": "",
-   "why": "带娃活动十点开始，今天首选，开始前一直显示"
+   "why": "带娃活动十点开始，开始前一直显示"
   },
   {
    "title": "今日节礼",
@@ -20,53 +20,77 @@
    "why": "节礼日，他自己的节日"
   },
   {
-   "title": "耳机打折",
+   "title": "心跳平稳",
+   "area": "19",
+   "category": "health",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "静息心率七天均值约六十，低于四周均值约六十四"
+  },
+  {
+   "title": "午饭清淡",
+   "area": "19",
+   "category": "health",
+   "source": "food log",
+   "url": "",
+   "why": "昨天烤猪肉和猪皮脆偏油，今天午饭清淡些"
+  },
+  {
+   "title": "今晚早躺",
+   "area": "19",
+   "category": "health",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "昨晚睡了约六小时四十分，略低于平常"
+  },
+  {
+   "title": "午睡半时",
+   "area": "19",
+   "category": "health",
+   "source": "10-health-core",
+   "url": "",
+   "why": "带娃日中午车上午睡，短午睡更好"
+  },
+  {
+   "title": "两分钟办",
    "area": "money",
-   "category": "deal",
-   "source": "OzBargain",
-   "url": "https://www.ozbargain.com.au/product/apple-airpods-pro-3",
-   "why": "购物单上等打折的一项今天达到他定的价格线，只显示这一轮"
+   "category": "hack",
+   "source": "gettingthingsdone.com",
+   "url": "https://gettingthingsdone.com/2020/05/the-two-minute-rule-2/",
+   "why": "两分钟能完的事马上做"
   },
   {
-   "title": "昨晚略短",
-   "area": "19",
-   "category": "health",
-   "source": "intervals.icu",
+   "title": "先摘引文",
+   "area": "ai",
+   "category": "ai_tip",
+   "source": "Anthropic docs",
    "url": "",
-   "why": "昨晚睡了约六点七小时，比他四周平均约七点一小时略少"
+   "why": "没有四十八小时内的新信号，用AI窍门"
   },
   {
-   "title": "恢复满格",
-   "area": "19",
-   "category": "health",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "心率变异明显高于他四周平均，恢复很好"
-  },
-  {
-   "title": "睡债不大",
-   "area": "19",
-   "category": "health",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "七天平均睡眠只比四周平均少一点"
-  },
-  {
-   "title": "从今以后",
+   "title": "男人四十",
    "area": "27",
    "category": "recommend",
-   "source": "Berlinale 2024",
+   "source": "film 2002",
    "url": "",
-   "why": "2024 年港片，柏林泰迪熊奖"
+   "why": "许鞍华的中年题材冷门片"
   },
   {
-   "title": "爱人错过",
+   "title": "回春鲜花",
    "area": "27",
    "category": "song",
-   "source": "告五人",
+   "source": "回春丹",
    "url": "",
-   "why": "节礼日早上带娃出门，轻快的歌"
+   "why": "出门去旋转木马前的轻快独立摇滚"
+  },
+  {
+   "title": "像块石头",
+   "area": "27",
+   "category": "song",
+   "source": "Audioslave",
+   "url": "",
+   "why": "分支乐队角度的新歌手"
   }
  ],
- "text": "十点木马问源节礼知足长胖\n昨晚略短恢复满格刚擦就脏\n午睡补觉趾蹲松足荷兰鲱鱼\n东京筑地年末采买永定土楼\n今日节礼问婷新年店庆天天\n睡债不大毛豆加餐知易行懒\n约友吃饭跪坐伸踝普陀禅修\n巴黎铁塔整点闪灯大阪海游\n勺子舀起海事博物入若耶溪\n一小朵云龟缩中锋爱人错过\n早饭对我阴星期三抱瓮灌园\n先笑一个阴天万岁安守淳朴\n雨在半路吉朗码头三目童子\n伞先探头造越翻译从今以后\n卧薪尝胆冷峻诺娃合浦还珠\n每天加班锁定木马失而复得"
+ "text": "十点木马问肯下雪量力而停\n心跳平稳午饭清淡洗澡门铃\n今晚早躺午睡半时毕包小吃\n香港维港晨跑沿岸镇远古镇\n今日节礼尼克聊书锁匠爱忘\n侧向弓步水果上桌越赶越红\n酸汤牛肉玉米正甜库斯菜市\n布城查理桥灯夜照藤子博物\n海风推云塞伦迪普男人四十\n推过屋顶倒钩保洁回春鲜花\n旋转木马宇宙大帝风行水上\n追不上谁星球太淡自然流畅\n番茄滚过维瑞比园极主夫道\n一块晨光节拍保安像块石头\n自相矛盾嚣张迪奥梦笔生花\n领导要求时停留影文笔大进"
 }

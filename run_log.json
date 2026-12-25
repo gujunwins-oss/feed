@@ -1,5 +1,209 @@
 [
  {
+  "time": "2026-12-25T22:23:00Z (09:23 run; page B 09:53)",
+  "day_type": "Saturday, Boxing Day -> home-day rules",
+  "wake_gate": "UP: medication 08:05 and breakfast 08:16 logged today; sleep synced",
+  "health": {
+   "facets": {
+    "sleep_last_h": 6.67,
+    "sleep_28d_mean_h": 7.12,
+    "deep_share_last": 0.086,
+    "hrv_7d": 39.0,
+    "hrv_28d": 26.9,
+    "rhr_7d": 60.1,
+    "rhr_28d": 63.9,
+    "resp_7d": 15.13,
+    "days_since_session": 6,
+    "ctl": 5.55
+   },
+   "finding": "resting heart rate lower than his month; recovery fine; sleep slightly short; home day -> no movement nag; lighter lunch after rich Christmas food",
+   "line1_subtopic": "恢复"
+  },
+  "weather": {
+   "source": "Open-Meteo forecast refused (daily limit) -> AccuWeather hourly; Open-Meteo air quality; BOM RSS; CFA RSS",
+   "today": "about 19-22, cloudy, showers from late morning, rain 59-80% from 16:00, gusts under 50, UV low",
+   "air": "US AQI 53-54",
+   "bom": "severe weather East Gippsland/North East, marine wind, sheep graziers, Gippsland floods: nothing for his area",
+   "cfa": "Central: no Total Fire Ban, Moderate",
+   "note": "no official danger; no cell-18 trigger in next two hours"
+  },
+  "calendar": {
+   "personal": "kids outing 10:00 (首选) within 75 min -> TODAY page A and grid21 cell 1; festival 节礼日 on page B",
+   "work": "fetched: no events"
+  },
+  "work": {
+   "gmail_48h": "login and account notices, IT held-mail notice, travel advisory: nothing important; no scholar alerts",
+   "cell4": "nearby place 塞伦迪普 (page B 维瑞比园)"
+  },
+  "money": {
+   "cell2": "deal already shown at 08:23 -> HACKS 两分钟办 (confirmed this run)",
+   "rate_decision": "none"
+  },
+  "festival": "节礼日 (own day) on page B TODAY; Junkanoo not yet its day in Nassau",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news December 2026",
+    "top_results": [
+     "Owlcat ten-year interview",
+     "Owlcat isometric sale",
+     "RPGamer round-up Dec 6-13"
+    ],
+    "used": null,
+    "rejected_because": "nothing new within 7 days; FM cells filled by role names"
+   },
+   {
+    "area": 5,
+    "query": "Pathfinder OR Rogue Trader OR Owlcat OR Pillars of Eternity announcement this week",
+    "top_results": [
+     "older Owlcat publishing news"
+    ],
+    "used": null,
+    "rejected_because": "old"
+   },
+   {
+    "area": 5,
+    "query": "site check: RPG Codex news December 2026",
+    "top_results": [
+     "RPG Codex profile pages, GOTY vote"
+    ],
+    "used": null,
+    "rejected_because": "nothing new"
+   },
+   {
+    "area": 2,
+    "query": "Australia news December 26 2026 oil markets interest rates",
+    "top_results": [
+     "RBA on hold 8 Dec",
+     "markets slightly lower"
+    ],
+    "used": null,
+    "rejected_because": "no shock"
+   },
+   {
+    "area": "ai",
+    "query": "new AI model release OR iOS update OR watchOS update December 26 2026",
+    "top_results": [
+     "Apple 27.3 updates (19 Dec)"
+    ],
+    "used": null,
+    "rejected_because": "older than 48 h -> AI tip 先摘引文 (bank exhausted in 21 days; new sourced tip added)"
+   },
+   {
+    "area": 27,
+    "query": "2026 第63届金马奖 得奖名单",
+    "top_results": [
+     "HK01 2026 winners list"
+    ],
+    "used": null,
+    "rejected_because": "winners already shown or titles too long -> 男人四十 (2002 deep cut)"
+   },
+   {
+    "area": "hacks",
+    "query": "two-minute rule David Allen",
+    "top_results": [
+     "gettingthingsdone.com episode 79"
+    ],
+    "used": "两分钟办",
+    "rejected_because": null
+   },
+   {
+    "area": "nearby",
+    "query": "Serendip Sanctuary Lara opening hours",
+    "top_results": [
+     "Parks Victoria Serendip page",
+     "sensory garden opened 2026"
+    ],
+    "used": "塞伦迪普",
+    "rejected_because": null
+   }
+  ],
+  "thoughts": {
+   "fresh": "couplets 海风推云/推过屋顶, 番茄滚过/一块晨光, 海鸥贴着/灰云滑行; singles 量力而停 洗澡门铃 锁匠爱忘 越赶越红 稳中无进 穿白必溅 扫码没电 (bank singles all inside 14 days); pairs 旋转木马|追不上谁, 亲戚问候|年度审计, 全家度假|洗衣机忙",
+   "library": "humor, explore, chengyu, corner pools, 47 pool, health core, dishes, banks",
+   "live": "not used",
+   "moment": "no unused moment in last 3 hours"
+  },
+  "corner": {
+   "circle": [
+    "八方威神",
+    "笑门来福"
+   ],
+   "corner8": "朝辞白帝/轻舟已过",
+   "corner1": "冲泰",
+   "idioms": [
+    "风行水上|自然流畅",
+    "梦笔生花|文笔大进"
+   ],
+   "pets": [
+    "宇宙大帝|星球太淡",
+    "嚣张迪奥|时停留影"
+   ],
+   "zhenyan": "一帆风顺/万事亨通"
+  },
+  "contact": [
+   "肯",
+   "尼克"
+  ],
+  "recommend": {
+   "grid12": [
+    "男人四十 (film 2002)",
+    "回春鲜花 (song, moment)",
+    "极主夫道 (anime 2021)",
+    "像块石头 (song, angle 5)"
+   ],
+   "grid21b": [
+    "男人四十",
+    "极主夫道",
+    "魔眼杀机 (game 1991)",
+    "读桃花溪 (张旭)",
+    "回春鲜花",
+    "像块石头"
+   ]
+  },
+  "scores": [
+   {
+    "item": "all cells",
+    "score": "4-5",
+    "replaced": [
+     "来日房长/果酱朝下/不备必坏 (14-day) -> 量力而停/洗澡门铃/扫码没电",
+     "新年决心|健身房赚 (near 30-day pair) -> 全家度假|洗衣机忙",
+     "吉朗植园/冒险乐园 (10-day) -> 维瑞比园",
+     "澳洲效应 (meaning unverified) -> 灵气养成",
+     "午饭加豆 (near 多吃豆类) -> 午睡半时",
+     "提踵 (3-day) -> 侧向弓步"
+    ]
+   }
+  ],
+  "checks": {
+   "grid12": true,
+   "grid12b": true,
+   "grid21": true,
+   "grid21b": true,
+   "grid21_unique": true,
+   "pages_unique": true,
+   "corner": true,
+   "corner8": true,
+   "corner1": true,
+   "no_fillers": true,
+   "simplified": true,
+   "privacy_scan": true,
+   "slot_check": true,
+   "fixed_layout": true,
+   "required_searches": true,
+   "pets_round_diff_source": true,
+   "idioms_new_30d": true,
+   "recommend_logged": true,
+   "songs_new_artists": true,
+   "festival_table_ok": true,
+   "wake_gate": true,
+   "corner_pools": true,
+   "deal_once": true,
+   "no_24h_repeats": true,
+   "no_24h_repeats_note": "十点木马 and 今日节礼 repeat by rule (event before start, festival day)"
+  }
+ },
+ {
   "time": "2026-12-25T21:23:00Z (08:23 run; page B 08:53)",
   "day_type": "Saturday, Boxing Day -> home-day rules",
   "wake_gate": "UP: medication and food logs dated today from 08:05; last night sleep synced -> normal mix, morning items",
@@ -9363,178 +9567,6 @@
    "no_page_b_files": true,
    "logs_appended": true,
    "wake_gate": true
-  }
- },
- {
-  "time": "2026-12-23T04:23:00Z",
-  "day_type": "Wednesday, holiday with family -> home-day rules",
-  "layout": "rules file 23 Dec 00:33Z (NO PAGE B for grid21/grid21b/corner8/corner1)",
-  "wake_gate": "up since about 05:50 (logs) -> normal mix",
-  "health": {
-   "facets": {
-    "sleep_last_night_h": 6.38,
-    "nights_under_6_5h_in_row": 4,
-    "hrv_7d": 28.7,
-    "hrv_28d": 24.1,
-    "rhr_7d": 60.3,
-    "rhr_28d": 64.9,
-    "stress_index_today": 9.9,
-    "stress_index_28d": 7.8,
-    "ctl": 5.96,
-    "days_since_session": 3
-   },
-   "finding": "no new upload; afternoon facet: recovery (HRV 7-day mean above baseline, resting HR low) -> 恢复见好 and 明天可练; rich lunch -> light tea, light dinner dish; home-day: no movement nag",
-   "line1_subtopic": "恢复"
-  },
-  "weather": {
-   "source": "AccuWeather (Open-Meteo daily limit exceeded)",
-   "today": "cloudy 15 falling to 13, gusts about 60 km/h into the evening (shown 14:23), showers about 23:00 (53%)",
-   "bom": "severe thunderstorm warning for northern districts, not his area",
-   "cfa": "not checked"
-  },
-  "calendar": {
-   "personal": "no events next 4 days",
-   "work": "no events next 4 days"
-  },
-  "work": {
-   "gmail_48h": "no important unanswered mail (holiday cc threads, notices, one unsolicited enquiry)",
-   "scholar_alerts": "none new"
-  },
-  "festival": "none today",
-  "moment": "13:30 moment used for page A 怪念头 pair",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news December 23 2026",
-    "top_results": [
-     "Owlcat Isometric Sale 2026 live",
-     "Swordhaven: Iron Conspiracy December launch",
-     "Wolcen II 2027 roadmap (Dec 7)"
-    ],
-    "used": null,
-    "rejected_because": "sales and older news only; FM slot filled"
-   },
-   {
-    "area": 5,
-    "query": "PC Gamer RPG news this week (site check PC Gamer)",
-    "top_results": [
-     "PC Gamer news archive December 2026"
-    ],
-    "used": null,
-    "rejected_because": "no dated isometric CRPG item within 7 days"
-   },
-   {
-    "area": 2,
-    "query": "Australia markets oil RBA news December 23 2026",
-    "top_results": [
-     "Aussie shares trade flat, oil retreats on peace hopes (CommBank)",
-     "RBA holds at 4.85%"
-    ],
-    "used": null,
-    "rejected_because": "no shock this week"
-   },
-   {
-    "area": 27,
-    "query": "Sentimental Value Chinese title / 2026 Cannes winners Chinese titles",
-    "top_results": [
-     "Cannes 2026: Fjord wins Palme (RTE)",
-     "Douban Cannes 78 awards"
-    ],
-    "used": null,
-    "rejected_because": "情感价值 shown within 30 days; 2026 Chinese titles not confirmed"
-   }
-  ],
-  "thoughts": {
-   "fresh": "poems written fresh; 怪念头 pair from the 13:30 moment",
-   "library": "humor bank"
-  },
-  "corner": {
-   "circle": [
-    "无用之用",
-    "颐养天年"
-   ],
-   "corner8": [
-    "落霞孤鹜/秋水长天"
-   ],
-   "corner1": [
-    "起茶"
-   ],
-   "idioms": [
-    {
-     "idiom": "破颜微笑",
-     "explanation": "心领神会"
-    },
-    {
-     "idiom": "拨草瞻风",
-     "explanation": "善于观察"
-    }
-   ],
-   "pets": [
-    {
-     "pet": "美伊蕾娜",
-     "line": "扫帚停飞"
-    },
-    {
-     "pet": "随和十七",
-     "line": "我去巡林"
-    }
-   ]
-  },
-  "contact": [
-   "肯",
-   "婷"
-  ],
-  "recommend": {
-   "grid12": [
-    "里斯本丸沉没 (documentary 2024)",
-    "Kansas - Dust in the Wind (moment)",
-    "大欺诈师 Great Pretender (anime)",
-    "山中问答 (poem, 李白)"
-   ],
-   "grid21b": [
-    "银河历险记 Samorost (game)",
-    "Whitesnake - Here I Go Again (angle 5)"
-   ]
-  },
-  "scores": [
-   {
-    "item": "all 96 cells",
-    "score": "4-5",
-    "replaced": [
-     "奥伯拉丁 (game 90d)",
-     "夏日山中 (poem 90d)",
-     "情感价值/风流一代/雪山大地/不做告别 (recommended 30d)",
-     "平家物语/蓦然回首 (recent)",
-     "白鹤亮翅 (guocui 30d)",
-     "东京/上海/开普/首尔/河内/加德满都 (city within 3 days)",
-     "巴黎铁塔 (3 days)",
-     "Final Countdown (covers in library)"
-    ]
-   }
-  ],
-  "checks": {
-   "grid12_8x12": true,
-   "grid12b_8x12": true,
-   "grid21_24x4": true,
-   "grid21b_24x4": true,
-   "no_dup_grid21_blocks": true,
-   "no_dup_grid12_pages": true,
-   "corner_6": true,
-   "corner8_2x4": true,
-   "corner1_2x1": true,
-   "t2s_unchanged": true,
-   "no_fillers_pointers": true,
-   "repeat_24h_item_check": true,
-   "searches_area5_2_area2_1": true,
-   "privacy_scan": true,
-   "slot_check": true,
-   "read_health_folder_interests_roster_libraries": true,
-   "fixed_layout": true,
-   "first_health_subtopic_differs": true,
-   "no_page_b_files": true,
-   "logs_appended": true,
-   "wake_gate": true,
-   "corner1_no_same_position": true
   }
  }
 ]
