@@ -1,0 +1,28 @@
+2026-12-25|a|中文房间|Chinese Room|只会摆符号不等于懂意思|SEP: The Chinese Room Argument
+2026-12-25|a|玛丽房间|Mary's Room (knowledge argument)|全懂色彩物理仍要亲见才知红|SEP: Qualia: The Knowledge Argument
+2026-12-25|a|睡美人题|Sleeping Beauty problem|醒来时该信硬币几成正面|SEP: Self-locating belief
+2026-12-25|a|无知之幕|Veil of ignorance|不知自己是谁时再定规则|SEP: John Rawls
+2026-12-25|a|缸中之脑|Brain in a vat|怎么证明自己不在缸里|SEP: Brains in a vat
+2026-12-25|a|忒修斯船|Ship of Theseus|零件全换还是同一条船吗|SEP: Identity over time
+2026-12-25|a|哲学僵尸|Philosophical zombie|言行同人却毫无内在体验|SEP: Zombies
+2026-12-25|a|孪生地球|Twin Earth|词义不全装在脑子里|SEP: Thought Experiments; Putnam 1975
+2026-12-25|a|经验机器|Experience machine|快乐体验够不够算好人生|SEP: Hedonism (Nozick 1974)
+2026-12-25|a|洞穴寓言|Allegory of the cave|只见墙上影子当成真相|Plato, Republic VII
+2026-12-25|a|布里丹驴|Buridan's ass|两堆一样的草间饿死|SEP: Buridan
+2026-12-25|a|芝诺悖论|Zeno's paradoxes|快跑者追不上先走的龟|SEP: Zeno's Paradoxes
+2026-12-25|a|祖父悖论|Grandfather paradox|回到过去杀祖父自相矛盾|SEP: Time Travel
+2026-12-25|a|费米悖论|Fermi paradox|宇宙这么大外星人在哪|Fermi 1950; Webb 2015
+2026-12-25|a|生日悖论|Birthday problem|二十三人里同生日过半|standard probability result
+2026-12-25|a|蒙提霍尔|Monty Hall problem|换门赢面是三分之二|Selvin 1975; vos Savant 1990
+2026-12-25|a|薛定谔猫|Schrödinger's cat|叠加态放大到猫的荒谬|Schrödinger 1935
+2026-12-25|a|双缝实验|Double-slit experiment|单个粒子也出干涉条纹|Tonomura et al. 1989
+2026-12-25|a|最后通牒|Ultimatum game|太少的分成宁可都不要|Güth et al. 1982; Oosterbeek et al. 2004 meta-analysis
+2026-12-25|a|公地悲剧|Tragedy of the commons|人人理性共同毁了草场|Hardin 1968
+2026-12-25|a|猎鹿博弈|Stag hunt|合作收益大但要信对方|SEP: Game Theory
+2026-12-25|a|懦夫博弈|Chicken game|谁先打方向盘谁输|SEP: Game Theory
+2026-12-25|a|柠檬市场|Market for lemons|信息不对称坏货赶走好货|Akerlof 1970
+2026-12-25|a|谢林聚点|Schelling point|不商量也能想到同一处|Schelling 1960
+2026-12-25|b|间隔重复|Spacing effect|分散复习比集中记得牢|Carpenter et al. 2022 Nat Rev Psychol; Cepeda et al. 2006 meta-analysis
+2026-12-25|b|提取练习|Retrieval practice (testing effect)|自测比重读记得更牢|Carpenter et al. 2022 Nat Rev Psychol; Adesope et al. 2017 meta-analysis
+2026-12-25|b|斯特鲁普|Stroop effect|读字自动压过认颜色|MacLeod 1991 review; replicated in Many Labs-style tasks
+2026-12-25|b|变化盲视|Change blindness|画面大改动也看不见|Simons & Rensink 2005 review
