@@ -1,5 +1,258 @@
 [
  {
+  "time": "2026-12-25T03:23:00Z (14:23 run; page B 14:53)",
+  "day_type": "Friday, Christmas Day, family holiday -> home-day rules",
+  "layout": "rules file 25 Dec 02:47Z (unchanged since 13:47 run)",
+  "wake_gate": "UP",
+  "health": {
+   "facets": {
+    "sleep_last_h": 7.88,
+    "sleep_7d_h": 6.89,
+    "sleep_28d_h": 7.16,
+    "deep_share_last3": [
+     15,
+     14,
+     12
+    ],
+    "rem_share_last": 24,
+    "hrv_7d": 39.0,
+    "hrv_28d": 26.4,
+    "rhr_7d": 59.5,
+    "rhr_28d": 64.1,
+    "stress_index_last": 7.98,
+    "stress_28d": 7.8,
+    "steps_7d": 5996,
+    "days_since_session": 5,
+    "ctl": 5.68
+   },
+   "finding": "wellness unchanged; deep-sleep angle already shown within 24h, recovery shown 13:23 -> no new data conclusion to state; first health cell on new subtopic 照顾 from his own note today (先顾自己); body and food habits from today's notes (phone at eye level for the neck, leftover turkey into a cold salad, cold-water face splash for the afternoon slump, praise that his food changes are paying off); home day: no exercise nagging, child's pose and down dog only",
+   "line1_subtopic": "照顾"
+  },
+  "weather": {
+   "today": "sunny max 18, UV 9 (shown 11:23), gusts ~47, no rain; nothing new",
+   "bom": "nothing for his area",
+   "cfa": "no fire ban",
+   "cell": "none"
+  },
+  "calendar": {
+   "personal": "nothing today; kids outings Sat and Sun (no preview due at this hour)",
+   "work": "no events"
+  },
+  "work": {
+   "gmail_48h": "one colleague staffing question already shown earlier, not repeated; rest notices",
+   "cell4": "nearby place 瑟伦迪普"
+  },
+  "money": {
+   "cell2": "耳机打折 (deal confirmed today in deals.txt)",
+   "banks": "confirmed sources for 先付自己 and 应急储备; money bank still under 40, friends under 30, mind under 40 -> refresh still due"
+  },
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news announcement December 2026",
+    "top_results": [
+     "Swordhaven roadmap (TurnBasedLovers)",
+     "Calame launches Feb 2027 (Gematsu, Nov 2026)",
+     "RPGamer Round-Up Dec 6-13"
+    ],
+    "used": null,
+    "rejected_because": "nothing new within 7 days and not already shown"
+   },
+   {
+    "area": 5,
+    "query": "Owlcat Larian inXile Obsidian RPG update patch Christmas 2026 (site check: PC Gamer)",
+    "top_results": [
+     "BG3 surprise hotfixes 2026",
+     "Pillars of Eternity surprise update"
+    ],
+    "used": null,
+    "rejected_because": "older than 7 days"
+   },
+   {
+    "area": 2,
+    "query": "markets oil Iran news 25 December 2026",
+    "top_results": [
+     "Oil near 4-month lows despite Hormuz attacks (Ship & Bunker)",
+     "Oil steadies after two-day jump (Dec 2026)"
+    ],
+    "used": null,
+    "rejected_because": "no shock this week for his money or safety"
+   },
+   {
+    "area": "world",
+    "query": "哈尔滨冰雪大世界 2026 开园 超级冰滑梯 排队",
+    "top_results": [
+     "第二十八届哈尔滨冰雪大世界开园 (新华网 2026-12-16)"
+    ],
+    "used": null,
+    "rejected_because": "Harbin shown within 3 days"
+   },
+   {
+    "area": 27,
+    "query": "鬼才之道 Dead Talents Society 台湾电影 金马奖提名",
+    "top_results": [
+     "Wikipedia: Dead Talents Society",
+     "HIFF listing"
+    ],
+    "used": "鬼才之道",
+    "rejected_because": null
+   },
+   {
+    "area": 27,
+    "query": "冰城传奇 The Bard's Tale 1985 RPG 中文名",
+    "top_results": [
+     "bangumi: 冰城传奇",
+     "indienova CRPG"
+    ],
+    "used": "冰城传奇",
+    "rejected_because": null
+   },
+   {
+    "area": "song",
+    "query": "Mr. Blue Sky Electric Light Orchestra 1977",
+    "top_results": [
+     "Wikipedia: Mr. Blue Sky"
+    ],
+    "used": "蓝天先生",
+    "rejected_because": null
+   },
+   {
+    "area": "song",
+    "query": "Myrath Tales of the Sands",
+    "top_results": [
+     "Wikipedia: Tales of the Sands",
+     "Discogs"
+    ],
+    "used": "沙之传说",
+    "rejected_because": null
+   },
+   {
+    "area": "friends",
+    "query": "parkrun Australia free weekly 5km Saturday",
+    "top_results": [
+     "Medibank: parkrunning into friends",
+     "NSW Gov parkrun"
+    ],
+    "used": "周六晨跑",
+    "rejected_because": null
+   },
+   {
+    "area": "money",
+    "query": "pay yourself first, emergency fund (Moneysmart)",
+    "top_results": [
+     "Moneysmart: save for an emergency fund",
+     "NerdWallet AU: pay yourself first"
+    ],
+    "used": "bank confirmation",
+    "rejected_because": null
+   }
+  ],
+  "thoughts": {
+   "fresh": "two couplets (gull pacing by the plates, ice cubes singing as they shrink), cold-eye pair 全家福里|缺摄影师 (he spent the morning taking the photos)",
+   "library": "humor bank, explore bank, world scenes, chengyu, corner pools, 47 pool, dishes library, youth/mind/friends banks",
+   "live": "not used"
+  },
+  "corner": {
+   "circle": [
+    "道炁长存",
+    "合家安康"
+   ],
+   "corner8": "炼神还虚/还虚合道 (continuing the 炼精化气 sequence)",
+   "corner1": "剑朴",
+   "idioms": [
+    "如登春台|幸福太平",
+    "梅妻鹤子|隐逸生活"
+   ],
+   "pets": [
+    "风韵书婷|主位归我",
+    "独行雷彻|礼物累赘"
+   ],
+   "zhenyan": "身强体健/鹤发童颜"
+  },
+  "contact": [
+   "尼克",
+   "源",
+   "尼克"
+  ],
+  "youth": {
+   "cell16": "吃谷过年 (G)"
+  },
+  "mind": {
+   "cell15": "谢林聚点 (a)"
+  },
+  "friends": {
+   "cell6": "周六晨跑 (a)"
+  },
+  "world": {
+   "cell5": "鼓浪轮渡",
+   "grid12": [
+    "厦门鼓浪|轮渡上岛",
+    "加都猴庙|猴群抢食"
+   ]
+  },
+  "recommend": {
+   "grid12": [
+    "鬼才之道",
+    "蓝天先生",
+    "黄金神威",
+    "冰城传奇"
+   ],
+   "grid21b": [
+    "鬼才之道",
+    "黄金神威",
+    "冰城传奇",
+    "夏日夏日",
+    "蓝天先生 (moment)",
+    "沙之传说 (angle 2)"
+   ]
+  },
+  "scores": [
+   {
+    "item": "all cells",
+    "score": "4-5",
+    "replaced": [
+     "深睡充足 (深睡占足 shown within 24h) -> 抬机护颈",
+     "康尼瓦湖 / 艾尔斯湾 (shown within 24h under other spellings) -> 瑟伦迪普 / 昆城黑塔",
+     "狮城叻沙 (near 槟城叻沙) -> 京都汤豆",
+     "哈市冰雪 and 布宜方尖 (cities within 3 days) -> 厦门鼓浪, 加都猴庙",
+     "云趴屋顶 (cloud image within 7 days) -> 海鸥踱步",
+     "常备毛豆 (毛豆解馋 within 7 days) -> 火鸡沙拉",
+     "扁豆汤 (扁豆浓汤 within 30 days) -> 烤鹰嘴豆"
+    ]
+   }
+  ],
+  "checks": {
+   "grid12": true,
+   "grid12b": true,
+   "grid21": true,
+   "grid21b": true,
+   "grid21_unique": true,
+   "corner": true,
+   "corner8": true,
+   "corner1": true,
+   "simplified": true,
+   "pages_unique": true,
+   "no_fillers_pointers": true,
+   "no_digits_latin": true,
+   "wellness_sleep_synced_up": true,
+   "youth_in_bank": true,
+   "mind_in_bank": true,
+   "friends_in_bank": true,
+   "money_cell": true,
+   "no_24h_repeat": true,
+   "privacy_scan": true,
+   "fixed_layout": true,
+   "slot_check": true,
+   "required_searches": true,
+   "pets_round_diff_source": true,
+   "idioms_new_30d": true,
+   "recommend_logged": true,
+   "songs_new_artists": true,
+   "festival_checked": true,
+   "read_all_files": "rules file whole; health-folder logs and routines (today's entries), moments, interests, music taste and library, pet table, member list and both pets' profiles, humor bank, explore bank, world scenes, health core, dishes library, poem guide, festivals"
+  }
+ },
+ {
   "time": "2026-12-25T02:47:00Z (13:47 extra firing after the 13:46 rules update; page B 14:17)",
   "day_type": "Friday, Christmas Day, public holiday with family -> home-day rules",
   "layout": "rules file 25 Dec 02:47Z (adds MONEY cell 2, MEET PEOPLE cell 6, WORLD CELL MERGED cell 5, MIND TOOLS pool c)",
@@ -9693,257 +9946,6 @@
    "corner_6": true,
    "privacy": true,
    "poems_new": true,
-   "layout": true,
-   "slot_check": true,
-   "searches_logged": true,
-   "read_all_files": true,
-   "cells_4": true,
-   "wake_gate_quiet": true,
-   "first_health_subtopic_differs": true,
-   "pets_new_round_diff_source": true,
-   "idioms_new_30d": true,
-   "explore_new_20d": true,
-   "recommend_logged": true
-  }
- },
- {
-  "time": "2026-12-22T18:23:00Z",
-  "day_type": "Wednesday, holiday at family -> home-day rules",
-  "layout": "revision 21 Dec 19:13 + 22 Dec rules",
-  "wake_gate": "not up (no log entry dated today, no sleep synced for today, no steps) -> HEALTH cells are a four-line poem",
-  "health": {
-   "facets": {
-    "sleep_last3_h": [
-     6.0,
-     6.4,
-     6.0
-    ],
-    "sleep_7d_h": 7.24,
-    "hrv_last": 31,
-    "hrv_7d": 29.0,
-    "hrv_28d": 23.9,
-    "rhr_7d": 61.3,
-    "rhr_28d": 65.2,
-    "steps_7d": 5971,
-    "steps_28d": 7417,
-    "ctl": 5.96,
-    "ctl_42d_peak": 8.6,
-    "min_ge120_7d": 16.6,
-    "days_since_session": 3
-   },
-   "finding": "computed; not shown before he is up (three short nights, recovery markers still above baseline; three days without a session)",
-   "line1_subtopic": null
-  },
-  "weather": {
-   "now": "Open-Meteo daily limit exceeded (skipped)",
-   "bom": "heatwave warning from yesterday, marine wind warning, sheep graziers warning (cool, wet, windy) - no danger item before he is up",
-   "cfa": "no fire ban today, moderate",
-   "asthma": "skipped"
-  },
-  "calendar": {
-   "personal": "no events in next 4 days",
-   "work": "no events"
-  },
-  "work": {
-   "gmail_48h": "no important unanswered mail (cc threads, a cold enquiry, notices)",
-   "scholar_alerts": "none new"
-  },
-  "festival": "no row for today; Christmas row on 25th; TODAY uses countdown (A) and moon fact (B, full moon 24 Dec 12:28 AEDT computed)",
-  "moment": "no unused moment within 3 hours",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news announcement this week December 2026",
-    "top_results": [
-     "Wolcen II 2027 roadmap (Dec 7)",
-     "Swordhaven full launch target",
-     "Tainted Grail: A King Foretold spring 2027"
-    ],
-    "used": null,
-    "rejected_because": "nothing new within 7 days qualifying; FM slot filled by role names"
-   },
-   {
-    "area": 5,
-    "query": "Pathfinder Rogue Trader Owlcat Baldur's Gate new RPG update December 22 2026 (site check PC Gamer tag pages)",
-    "top_results": [
-     "PC Gamer Owlcat tag",
-     "Owlcat updates for 2027 (noobfeed)"
-    ],
-    "used": null,
-    "rejected_because": "older than 7 days"
-   },
-   {
-    "area": 2,
-    "query": "RBA oil price markets Iran news 23 December 2026",
-    "top_results": [
-     "CommBank: oil stabilises (Dec)",
-     "older Iran-war items"
-    ],
-    "used": null,
-    "rejected_because": "no shock this week"
-   },
-   {
-    "area": 27,
-    "query": "夜明けのすべて 三宅唱 豆瓣 中文片名",
-    "top_results": [
-     "eiga.com",
-     "bunshun"
-    ],
-    "used": null,
-    "rejected_because": "mainland title not confirmed"
-   },
-   {
-    "area": 27,
-    "query": "Spiritfarer / Florence Chinese titles",
-    "top_results": [
-     "GOG zh Spiritfarer",
-     "moegirl 佛罗伦萨"
-    ],
-    "used": null,
-    "rejected_because": "灵魂旅者 shown 12-22; 佛罗伦萨 reads as the city (ambiguous)"
-   }
-  ],
-  "thoughts": {
-   "note": "bottom-left pairs from bank: 怪念头 morning height (A), 套话翻译 (B)"
-  },
-  "corner": {
-   "circle": [
-    "紫气东来",
-    "东方既白"
-   ],
-   "idioms": [
-    {
-     "idiom": "心闲手敏",
-     "explanation": "手艺纯熟"
-    },
-    {
-     "idiom": "峨峨汤汤",
-     "explanation": "乐声高亢"
-    }
-   ],
-   "pets": [
-    {
-     "pet": "闷声起灵",
-     "line": "门我守着"
-    },
-    {
-     "pet": "铁腿桑尼",
-     "line": "先扎马步"
-    }
-   ]
-  },
-  "contact": [
-   "源",
-   "尼克"
-  ],
-  "recommend": {
-   "A": [
-    "商山早行 (poem, 温庭筠)",
-    "妄想代理 (anime, 2004)"
-   ],
-   "B": [
-    "冥界狂想 (game, Grim Fandango 1998)",
-    "旅夜书怀 (poem, 杜甫)"
-   ]
-  },
-  "scores": [
-   {
-    "item": "后天圣诞源周末聊有志竟穷",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "夜雨洗瓦桉叶滴答说晴就雨",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "窗缝透蓝壶还在睡瑞诗凯诗",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "科隆教堂圣诞市集派克市场",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "明日满月尼克发图券商稳赚",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "奶瓶已空小手握拳耳机必缠",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "雨声变细海在翻身呼子鱿鱼",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "奈良公园群鹿未醒南昌拌粉",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "凉风进门审稿放假商山早行",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "替夏擦汗组织后腰妄想代理",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "早上的你闷声起灵心闲手敏",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "比晚上高门我守着手艺纯熟",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "鸟踩电线领导度假冥界狂想",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "抖落雨珠长传厨师旅夜书怀",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "看看情况铁腿桑尼峨峨汤汤",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "看我心情先扎马步乐声高亢",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "问卡假期 / 给源电话 (repeat within 24 h)",
-    "score": 2,
-    "replaced": true
-   }
-  ],
-  "checks": {
-   "lines_12": true,
-   "cjk_only": true,
-   "simplified": true,
-   "no_fillers": true,
-   "no_pointing": true,
-   "no_dup_within_run": true,
-   "no_dup_24h": true,
-   "poems_new": true,
-   "corner_6": true,
-   "privacy": true,
    "layout": true,
    "slot_check": true,
    "searches_logged": true,

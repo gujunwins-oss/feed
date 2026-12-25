@@ -1,40 +1,64 @@
 {
- "updated": "2026-12-25T02:47:00Z",
- "day_type": "Friday, Christmas Day public holiday with family -> home-day rules",
+ "updated": "2026-12-25T03:23:00Z",
+ "day_type": "Friday, Christmas Day, family holiday (home-day rules)",
  "health_status": "ok",
  "items": [
   {
-   "title": "睡债在还",
-   "area": 19,
-   "category": "health",
-   "source": "intervals.icu",
+   "title": "厦门鼓浪屿轮渡",
+   "area": "world_now",
+   "category": "world",
+   "source": "world-scenes library",
    "url": "",
-   "why": "昨晚睡了将近八小时，七天均值六点八小时低于平时，正在补回"
+   "why": "鼓浪屿白天轮渡往返，中午正是上岛时段"
   },
   {
-   "title": "耳机打折",
-   "area": "money",
-   "category": "deal",
-   "source": "大型零售商页面",
+   "title": "加德满都猴庙猴群",
+   "area": "world_now",
+   "category": "world",
+   "source": "world-scenes library",
    "url": "",
-   "why": "心愿单里的耳机在大型零售商的价格低于官方价两成"
+   "why": "斯瓦扬布寺的猴群清晨在台阶上抢食"
   },
   {
-   "title": "河边错误",
+   "title": "鬼才之道",
    "area": 27,
-   "category": "film",
-   "source": "Cannes Un Certain Regard 2023",
-   "url": "",
-   "why": "推荐"
+   "category": "recommend",
+   "source": "Wikipedia: Dead Talents Society",
+   "url": "https://wikipedia.com/wiki/Dead_Talents_Society",
+   "why": "2024 年台湾黑色喜剧鬼片，金马多项提名"
   },
   {
-   "title": "滴落太阳",
-   "area": "song",
-   "category": "song",
-   "source": "Kikagaku Moyo",
+   "title": "黄金神威",
+   "area": 27,
+   "category": "anime",
+   "source": "库",
    "url": "",
-   "why": "新乐队，午后放松"
+   "why": "冒险加美食加兄弟情的北海道寻宝动画"
+  },
+  {
+   "title": "冰城传奇",
+   "area": 27,
+   "category": "game",
+   "source": "indienova CRPG 条目",
+   "url": "https://indienova.com/crpg/page/72",
+   "why": "1985 年 Interplay 的老派地牢 RPG"
+  },
+  {
+   "title": "Mr. Blue Sky",
+   "area": 27,
+   "category": "song",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mr._Blue_Sky",
+   "why": "节日午后提神的明亮管弦摇滚"
+  },
+  {
+   "title": "Tales of the Sands",
+   "area": 27,
+   "category": "song",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tales_of_the_Sands",
+   "why": "突尼斯东方金属乐队的同名曲"
   }
  ],
- "text": "圣诞快乐约婷元旦勤能补位\n睡债在还香料替盐合影闭眼\n酸奶替酱蜥蜴开髋柏林咖喱\n巴厘海神游人看蛇建水古城\n沙滩圣诞卡周末聊好事多拖\n夜醒偏久藜麦代饭新衣溅汁\n干烤皮塔猫尾扭腰天台禅修\n镰仓大佛钻进佛肚境港妖怪\n拆剩彩纸昆城炮台河边错误\n满地打盹套边门将夏日重现\n包装盒比莎拉康纳淡水交情\n东西还大尿布当弹不图势利\n风在晾绳吉朗植园绿色兵团\n荡起秋千鱼跃司机夜行黄沙\n康威定律马斯坦古蚌病成珠\n系统随人响指烤鸡苦出佳作"
+ "text": "圣诞快乐尼克通话长一智齿\n先顾自己抬机护颈拉链必卡\n火鸡沙拉婴式松背京都汤豆\n厦门鼓浪轮渡上岛和顺古镇\n沙滩圣诞约源喝茶没钱万万\n饮食见效洗脸提神擦窗鸟拉\n烤鹰嘴豆下犬拉腿藏药浴疗\n加都猴庙猴群抢食秩父圣地\n海鸥踱步瑟伦迪普鬼才之道\n盯着餐盘铲断球童蓝天先生\n多元成长风韵书婷如登春台\n一人多岗主位归我幸福太平\n杯里冰块昆城黑塔黄金神威\n唱着变小长传翻译冰城传奇\n潮水每天独行雷彻梅妻鹤子\n准时上班礼物累赘隐逸生活"
 }
