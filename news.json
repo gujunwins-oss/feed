@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T00:23:00Z",
+ "updated": "2026-12-25T00:43:00Z",
  "day_type": "Friday, Christmas Day, public holiday with family -> home-day rules",
  "health_status": "ok",
  "items": [
@@ -20,69 +20,125 @@
    "why": "圣诞当天 B 页节日格"
   },
   {
-   "title": "压力很低",
-   "area": 19,
-   "category": "压力",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "压力和恢复指标都比自己四周平均放松"
-  },
-  {
-   "title": "心跳更稳",
+   "title": "一周回血",
    "area": 19,
    "category": "恢复",
    "source": "intervals.icu",
    "url": "",
-   "why": "一周静息心率约六十，比四周平均低四下"
+   "why": "心率变异一周均值约三十九，高于自己四周均值约二十六"
   },
   {
-   "title": "呼吸平稳",
-   "area": 19,
-   "category": "恢复",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "睡眠呼吸频率在自己常态范围"
-  },
-  {
-   "title": "黄瓜当零",
-   "area": 19,
-   "category": "饮食",
-   "source": "今日",
-   "url": "",
-   "why": "上午零食是生黄瓜和胡萝卜，值得表扬"
-  },
-  {
-   "title": "正午躲荫",
+   "title": "娃睡你睡",
    "area": 19,
    "category": "照顾",
-   "source": "open-meteo",
+   "source": "habit",
    "url": "",
-   "why": "午后紫外线很强"
+   "why": "假日午间跟着孩子一起小睡"
   },
   {
-   "title": "明天有雨",
-   "area": 22,
-   "category": "变天",
-   "source": "open-meteo",
+   "title": "仰卧扭腰",
+   "area": 19,
+   "category": "练习",
+   "source": "practice",
    "url": "",
-   "why": "明天降雨概率高、阵风大"
+   "why": "饭前饭后一两分钟的放松扭转"
   },
   {
-   "title": "偶然想象",
+   "title": "有个盼头",
+   "area": 19,
+   "category": "贴士",
+   "source": "10-health-core 强",
+   "url": "",
+   "why": "目标感与长寿相关的强证据"
+  },
+  {
+   "title": "剩菜冷藏",
+   "area": 19,
+   "category": "饮食",
+   "source": "habit",
+   "url": "",
+   "why": "节日大餐剩菜两小时内进冰箱"
+  },
+  {
+   "title": "明早黑麦",
+   "area": 19,
+   "category": "贴士",
+   "source": "10-health-core 强",
+   "url": "",
+   "why": "全谷早餐，降低饱和脂肪"
+  },
+  {
+   "title": "陪长辈聊",
+   "area": 19,
+   "category": "贴士",
+   "source": "10-health-core 强",
+   "url": "",
+   "why": "社会联系"
+  },
+  {
+   "title": "倒箭消肿",
+   "area": 19,
+   "category": "练习",
+   "source": "practice",
+   "url": "",
+   "why": "厨房站久后靠墙抬腿"
+  },
+  {
+   "title": "仰光金塔|赤脚绕塔",
+   "area": 33,
+   "category": "world_now",
+   "source": "world-scenes.md",
+   "url": "",
+   "why": "仰光清晨七点多，信众赤脚顺时针绕塔"
+  },
+  {
+   "title": "箱根芦湖|海盗船开",
+   "area": 33,
+   "category": "world_now",
+   "source": "world-scenes.md",
+   "url": "",
+   "why": "箱根上午九点多，芦之湖观光海盗船开航"
+  },
+  {
+   "title": "郊区的鸟",
    "area": 27,
-   "category": "RECOMMEND",
-   "source": "柏林评审团大奖",
+   "category": "电影",
+   "source": "WebSearch",
    "url": "",
-   "why": "艺术片推荐"
+   "why": "2018 年洛迦诺主竞赛片，冷门作者电影"
   },
   {
-   "title": "宝贝回家",
+   "title": "霸王大陆",
    "area": 27,
-   "category": "SONG",
-   "source": "Darlene Love",
+   "category": "游戏",
+   "source": "game",
    "url": "",
-   "why": "圣诞午饭前的明快老摇滚"
+   "why": "1990 年红白机三国策略老游戏"
+  },
+  {
+   "title": "犬王犬王",
+   "area": 27,
+   "category": "动画",
+   "source": "anime",
+   "url": "",
+   "why": "2021 年汤浅政明动画电影《犬王》"
+  },
+  {
+   "title": "西湖晚归",
+   "area": 27,
+   "category": "诗",
+   "source": "poem",
+   "url": "",
+   "why": "白居易《西湖晚归回望孤山寺赠诸客》"
+  },
+  {
+   "title": "好友糙游",
+   "area": 34,
+   "category": "年轻风向",
+   "source": "youth_bank.txt",
+   "url": "",
+   "why": "friendslop"
   }
  ],
- "text": "圣诞快乐问婷近况来日房长\n压力很低心跳更稳忙时请假\n黄瓜当零幻椅强腿扬州早茶\n澳门三巴圣诞灯饰比叡山寺\n沙滩圣诞尼克约咖掌勺吃剩\n正午躲荫呼吸平稳勤劳致负\n火鸡选胸三角侧拉奎元馆面\n威城叹息运河夜静吉卜力馆\n风鼓餐巾期刊打烊偶然想象\n阳光入座插上门将猫猫漂流\n大根归桂冷黑寡妇不腆之仪\n小根归我先看出口薄礼谦称\n蜡笔睡倒系里冬眠希魔复活\n画里开花吊射球童一见钟情\n史氏效应孤狼阿二总角之好\n越压越火机械休战儿时好友"
+ "text": "圣诞快乐给肯发图云开又阴\n一周回血娃睡你睡越急越慢\n仰卧扭腰有个盼头郑州烩面\n仰光金塔赤脚绕塔飞驒古川\n沙滩圣诞源元旦聊庄家不输\n剩菜冷藏陪长辈聊下班为强\n倒箭消肿明早黑麦伊春森林\n箱根芦湖海盗船开布拉加城\n红白睡衣审稿人醉郊区的鸟\n一屋同色远射装备霸王大陆\n抛砖引玉清冷露西饮醇自醉\n你先挨骂家比月暖厚交心醉\n退潮写字教务失联犬王犬王\n螃蟹签名组织门卫西湖晚归\n跨部门会睿智加拉闲情逸志\n互相甩锅赠你星光悠然自得"
 }
