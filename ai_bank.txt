@@ -8,3 +8,4 @@
 2026-12-26|让它反问|先让它问清你的需求再动手|Anthropic docs: prompt engineering (let Claude ask clarifying questions)
 2026-12-26|口述代打|用语音口述代替打字输入|Claude apps: voice dictation
 2026-12-26|定时任务|重复的事交给定时任务自动跑|Claude: scheduled tasks
+2026-12-26|资料放前|长文资料放在问题前面|Anthropic docs: long context prompting tips

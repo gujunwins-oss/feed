@@ -1,5 +1,252 @@
 [
  {
+  "time": "2026-12-25T20:23:00Z (07:23 run; page B 07:53)",
+  "day_type": "Saturday, Boxing Day -> home-day rules",
+  "wake_gate": "not up (no log entry dated today; no sleep or steps synced for today) -> HEALTH cells are four-cell poems on both pages and grid21 cells 9-12",
+  "health": {
+   "facets": {
+    "sleep_last_h": 7.88,
+    "sleep_28d_mean_h": 7.18,
+    "hrv_last": 44.0,
+    "hrv_28d_mean": 26.97,
+    "rhr_last_full": 58,
+    "rhr_28d_mean": 64.07,
+    "steps_last_full_day": 8764,
+    "ctl": 5.55,
+    "atl": 1.71,
+    "days_since_session": 6,
+    "activities_28d": 21
+   },
+   "finding": "computed; not shown before he is up (last night's sleep not yet synced; previous night above his baseline; no session since 20 Dec; home day, no movement nag)",
+   "line1_subtopic": null
+  },
+  "weather": {
+   "source": "Open-Meteo refused (daily limit); BOM RSS; CFA RSS",
+   "bom": "marine wind summary and Gippsland flood items; nothing for his area",
+   "cfa": "Central: no Total Fire Ban, Moderate",
+   "note": "no danger; nothing on the watch before he is up"
+  },
+  "calendar": {
+   "personal": "two kids outings today (8:00 and 10:00); the 8:00 one starts within 75 minutes -> TODAY page A and grid21 cell 1 (time plus generic kind); festival line on page B",
+   "work": "fetched: no events"
+  },
+  "work": {
+   "gmail_48h": "only account notices, an IT notice and a travel advisory; no important mail; no scholar alerts",
+   "cell4": "nearby place 涟漪公园 (page B 汽船花园), both confirmed by search"
+  },
+  "money": {
+   "cell2": "HACKS 等一天买 (shopping; 24-hour rule confirmed by several money sites)",
+   "rate_decision": "none",
+   "deals": "not checked before he is up"
+  },
+  "festival": "节礼日 (his own day) -> TODAY page B 今日节礼; Junkanoo not yet its day in Nassau (25 Dec afternoon there)",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news late December 2026",
+    "top_results": [
+     "Turn Based Lovers upcoming isometric RPGs 2027",
+     "Owlcat ten years interview",
+     "RPGamer round-up Dec 6-13"
+    ],
+    "used": null,
+    "rejected_because": "nothing new within 7 days; FM cells filled by role names"
+   },
+   {
+    "area": 5,
+    "query": "Pillars Pathfinder Rogue Trader Baldur's Gate announcement December 2026",
+    "top_results": [
+     "Owlcat updates for 2027 (older)",
+     "Pillars turn-based mode (older)"
+    ],
+    "used": null,
+    "rejected_because": "older than 7 days"
+   },
+   {
+    "area": 5,
+    "query": "site check: RPG Codex news December 2026",
+    "top_results": [
+     "RPG Codex GOTY vote page",
+     "RPG Site news archive"
+    ],
+    "used": null,
+    "rejected_because": "nothing new"
+   },
+   {
+    "area": 2,
+    "query": "markets oil interest rates news 26 December 2026",
+    "top_results": [
+     "MNI WTI end of day",
+     "TMGM daily brief 21 Dec"
+    ],
+    "used": null,
+    "rejected_because": "no shock for his money or safety"
+   },
+   {
+    "area": "ai",
+    "query": "AI model release iOS watchOS update December 25 2026",
+    "top_results": [
+     "Apple newsroom 27.3 updates (earlier in December)"
+    ],
+    "used": null,
+    "rejected_because": "nothing within 48 hours -> AI tip 资料放前 (new, Anthropic long-context tips)"
+   },
+   {
+    "area": 27,
+    "query": "深入北方的小路 剧集 2025",
+    "top_results": [
+     "Sortir a Paris: The Narrow Road (2025)",
+     "TMDB series 238339"
+    ],
+    "used": "深入北方",
+    "rejected_because": null
+   },
+   {
+    "area": 27,
+    "query": "金属风暴 FC Metal Storm Irem 1991",
+    "top_results": [
+     "Wikipedia Metal Storm (video game)",
+     "Hardcore Gaming 101"
+    ],
+    "used": "金属风暴",
+    "rejected_because": null
+   },
+   {
+    "area": 27,
+    "query": "陆游 初夏绝句",
+    "top_results": [
+     "The Paper: summer poems list",
+     "Sohu: Lu You 60 poems"
+    ],
+    "used": "初夏绝句",
+    "rejected_because": null
+   },
+   {
+    "area": 27,
+    "query": "Desireless Voyage voyage 1986",
+    "top_results": [
+     "Wikipedia Voyage, voyage",
+     "Last.fm Desireless"
+    ],
+    "used": "旅行旅行",
+    "rejected_because": null
+   },
+   {
+    "area": 27,
+    "query": "摇曳露营 动画 2018",
+    "top_results": [
+     "Moegirl 摇曳露营"
+    ],
+    "used": "摇曳露营",
+    "rejected_because": null
+   },
+   {
+    "area": "nearby",
+    "query": "Rippleside Park Geelong playground; Steampacket Gardens Geelong",
+    "top_results": [
+     "City of Greater Geelong: Rippleside Park",
+     "Only Melbourne: Steampacket Gardens"
+    ],
+    "used": "涟漪公园 / 汽船花园",
+    "rejected_because": null
+   },
+   {
+    "area": "banks",
+    "query": "impulse buying 24 hour rule; tall poppy fair go mateship; Anthropic long-context tips",
+    "top_results": [
+     "Bankrate",
+     "SBS Cultural Atlas",
+     "Anthropic docs"
+    ],
+    "used": "等一天买 / friends bank +3 / ai bank +1",
+    "rejected_because": null
+   }
+  ],
+  "thoughts": {
+   "fresh": "two pre-wake four-cell poems, two couplets, dark singles 回报待批/一拍就眨/伞店盼雨/排到就关 (single-cell bank used up within 14 days), cold-eye pair 度假旺季|房东过年",
+   "library": "humor bank pairs, explore bank, world scenes, chengyu, corner pools, 47 pool, dishes library, health core, youth/mind/friends/ai/hacks banks",
+   "live": "not used",
+   "moment": "no unused moment within 3 hours"
+  },
+  "corner": {
+   "circle": [
+    "旭日东升",
+    "百无禁忌"
+   ],
+   "corner8": "体有金光/覆映吾身",
+   "corner1": "令定",
+   "idioms": [
+    "旧燕归巢|游子还乡",
+    "奔走之友|相助挚友"
+   ],
+   "pets": [
+    "刁蛮赵敏|偏要赖床",
+    "尼麦考利|涨潮前撤"
+   ],
+   "zhenyan": "正气存内/邪不可干"
+  },
+  "contact": [
+   "丽贝卡",
+   "尼克"
+  ],
+  "recommend": {
+   "grid12": [
+    "深入北方 (series 2025)",
+    "裘宾波浪 (song, moment)",
+    "金属风暴 (game 1991)",
+    "初夏绝句 (poem)"
+   ],
+   "grid21b": [
+    "深入北方",
+    "摇曳露营 (anime 2018)",
+    "金属风暴",
+    "初夏绝句",
+    "裘宾波浪",
+    "旅行旅行 (angle 15)"
+   ]
+  },
+  "scores": [
+   {
+    "item": "all cells",
+    "score": "4-5",
+    "replaced": [
+     "节礼懒觉 (shown within 24h) -> 今日节礼",
+     "乾 (changed by t2s) -> 令",
+     "刚买就降 (30-day window) -> 一拍就眨",
+     "many recommend candidates (logged within their windows) -> 深入北方/摇曳露营/金属风暴/初夏绝句",
+     "晚霞镀身 (too early for sunset in Rio) -> 斜阳镀身",
+     "门前洒水 (near 傍晚洒水) -> 凉面开卖",
+     "抱娃深蹲 (3-day window) -> 相扑深蹲"
+    ]
+   }
+  ],
+  "checks": {
+   "grid12": true,
+   "grid12b": true,
+   "grid21": true,
+   "grid21b": true,
+   "grid21_unique": true,
+   "pages_unique": true,
+   "corner": true,
+   "corner8": true,
+   "corner1": true,
+   "simplified": true,
+   "no_fillers_pointers": true,
+   "no_xiaoying": true,
+   "no_24h_repeats": true,
+   "privacy_scan": true,
+   "slot_check": true,
+   "fixed_layout": true,
+   "required_searches": true,
+   "wake_gate_quiet": true,
+   "pets_round_diff_source": true,
+   "idioms_new_30d": true,
+   "recommend_logged": true,
+   "songs_new_artists": true,
+   "bank_refresh": "partial: friends +3, ai +1; mind/hacks below target, not refreshed this run"
+  }
+ },
+ {
   "time": "2026-12-25T19:23:00Z (06:23 run; page B 06:53)",
   "day_type": "Saturday, Boxing Day -> home-day rules",
   "wake_gate": "not up (no log entry dated today; no sleep or steps synced for today) -> HEALTH cells are four-cell poems on both pages and grid21 cells 9-12",
@@ -9244,258 +9491,6 @@
    "slot_check": true,
    "read_health_folder_interests_roster_libraries": true,
    "fixed_layout": true
-  }
- },
- {
-  "time": "2026-12-23T02:23:00Z",
-  "day_type": "Wednesday, holiday with family -> home-day rules",
-  "layout": "rules file 23 Dec 00:33Z (NO PAGE B for grid21/grid21b/corner8/corner1)",
-  "wake_gate": "up since about 05:50 (logs), sleep synced -> normal mix",
-  "health": {
-   "facets": {
-    "sleep_last_night_h": 6.38,
-    "deep_min": 58,
-    "rem_h": 1.67,
-    "hrv_today": 25,
-    "rhr_7d": 60.7,
-    "rhr_28d": 64.9,
-    "stress_index_today": 9.9,
-    "stress_index_28d": 7.8,
-    "nights_under_6_5h_in_row": 4,
-    "ctl": 6.0,
-    "ctl_42d_peak": 8.6,
-    "days_since_session": 3,
-    "min_ge120_7d": 16.5
-   },
-   "finding": "short nights continue but last night's deep and dream sleep recovered; resting HR below baseline; stress index up today -> calm practice; home-day: no movement nag; lunch out now -> grilled over fried",
-   "line1_subtopic": "饮食"
-  },
-  "weather": {
-   "source": "AccuWeather (Open-Meteo daily limit exceeded)",
-   "today": "cloudy 17 falling to 13, gusts 61-63 km/h, showers about 23:00 (53%)",
-   "shown": "tonight's showers; gusts already shown within 3 h",
-   "bom": "not checked separately; no AccuWeather alerts",
-   "cfa": "not checked"
-  },
-  "calendar": {
-   "personal": "no events next 4 days",
-   "work": "no events next 4 days"
-  },
-  "work": {
-   "gmail_48h": "no important unanswered mail (cc holiday threads, notices, one unsolicited enquiry)",
-   "scholar_alerts": "none new"
-  },
-  "festival": "none today",
-  "moment": "12:44 moment used for page A 怪念头 pair",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news this week December 2026",
-    "top_results": [
-     "New Turn-Based RPGs to Play - Dec 12 2026",
-     "December 2026's Biggest Turn-Based RPG Releases (Dec 2)"
-    ],
-    "used": null,
-    "rejected_because": "Rogue Trader DLC (Dec 8) older than 7 days; nothing new this week; FM slot filled"
-   },
-   {
-    "area": 5,
-    "query": "RPG Codex news December 2026 CRPG (site check RPG Codex / RPGamer)",
-    "top_results": [
-     "RPGamer Round-Up Dec 6-13 (Glasshouse trailer)",
-     "RPG Site: RPGs of 2026"
-    ],
-    "used": null,
-    "rejected_because": "no dated isometric CRPG item within 7 days"
-   },
-   {
-    "area": 2,
-    "query": "Australia RBA interest rates oil price markets news 23 December 2026",
-    "top_results": [
-     "RBA holds at 4.85% (Dec 8)",
-     "RBA December minutes: upside inflation risks"
-    ],
-    "used": null,
-    "rejected_because": "no shock this week"
-   },
-   {
-    "area": 27,
-    "query": "2025 Golden Horse Awards best feature film / 想飞的女孩 柏林 2025 / 椒麻堂会",
-    "top_results": [
-     "63rd Golden Horse winners (Nov 22 2026)",
-     "想飞的女孩 Berlin premiere",
-     "椒麻堂会 Locarno jury prize"
-    ],
-    "used": "想飞女孩",
-    "rejected_because": "Golden Horse winners already recommended within 30 days"
-   },
-   {
-    "area": 27,
-    "query": "杀手旅馆 动画 2025 Hotel Inhumans",
-    "top_results": [
-     "Hotel Inhumans (Netflix)"
-    ],
-    "used": null,
-    "rejected_because": "mainland title not confirmed"
-   }
-  ],
-  "thoughts": {
-   "fresh": "poems written fresh; 怪念头 pair from the 12:44 moment",
-   "library": "humor bank"
-  },
-  "corner": {
-   "circle": [
-    "吉星高照",
-    "福寿安康"
-   ],
-   "corner8": [
-    "否极泰来/时来运转"
-   ],
-   "corner1": [
-    "勇暖"
-   ],
-   "idioms": [
-    {
-     "idiom": "鹭约鸥盟",
-     "explanation": "与鸥为友"
-    },
-    {
-     "idiom": "天保九如",
-     "explanation": "福寿绵长"
-    }
-   ],
-   "pets": [
-    {
-     "pet": "傲娇龙卷",
-     "line": "哼风我挡"
-    },
-    {
-     "pet": "坂田银时",
-     "line": "甜点你付"
-    }
-   ]
-  },
-  "contact": [
-   "婷",
-   "尼克"
-  ],
-  "recommend": {
-   "grid12": [
-    "想飞的女孩 Girls on Wire (film 2025)",
-    "混沌武士 Samurai Champloo (anime)",
-    "古堡迷踪 ICO (game)",
-    "渭川田家 (poem, 王维)"
-   ],
-   "songs": [
-    "Mariya Takeuchi - Plastic Love (moment)",
-    "Rainbow - The Temple of the King (angle 5)"
-   ]
-  },
-  "scores": [
-   {
-    "item": "后天圣诞问婷假期前程似贷",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "选烤别炸深睡回血车位最远",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "狮身伸腰姜茶暖身京都朝粥",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "冲绳万座海如果冻成都采耳",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "今夜阵雨尼克发图长一智齿",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "心跳沉稳睡短质好钥匙最后",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "狮式松脸洗澡刮胡巴塞菜市",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "会安古桥裁缝开铺参鸡汤馆",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "云把天空领导放过想飞女孩",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "叠成棉被预签合同混沌武士",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "菜单再厚傲娇龙卷鹭约鸥盟",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "照点老样哼风我挡与鸥为友",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "夜雨赶来合作失联古堡迷踪",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "替我哄睡倒钩保安渭川田家",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "霍氏定律坂田银时天保九如",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "永远超时甜点你付福寿绵长",
-    "score": 4,
-    "replaced": false
-   }
-  ],
-  "checks": {
-   "grid12": true,
-   "grid12b": true,
-   "grid21": true,
-   "grid21b": true,
-   "grid21_unique": true,
-   "corner": true,
-   "corner8": true,
-   "corner1": true,
-   "no_traditional": true,
-   "no_fillers": true,
-   "pages_unique_12": true,
-   "no_repeat_24h": true,
-   "fixed_layout": true,
-   "health_4_per_page": true,
-   "privacy_scan": true,
-   "required_searches": true,
-   "logs_appended": true,
-   "read_all_files": true,
-   "first_health_subtopic_differs": true,
-   "corner1_no_same_position": true,
-   "wake_gate": true,
-   "no_page_b_files": true
   }
  }
 ]

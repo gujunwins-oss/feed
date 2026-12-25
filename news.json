@@ -1,10 +1,18 @@
 {
- "updated": "2026-12-25T19:23:00Z",
+ "updated": "2026-12-25T20:23:00Z",
  "day_type": "home (Saturday, Boxing Day)",
  "health_status": "ok",
  "items": [
   {
-   "title": "节礼补觉",
+   "title": "八点潮池",
+   "area": "23",
+   "category": "calendar",
+   "source": "calendar",
+   "url": "",
+   "why": "带娃活动八点开始，在七十五分钟内"
+  },
+  {
+   "title": "今日节礼",
    "area": "23",
    "category": "festival",
    "source": "festivals.md",
@@ -12,21 +20,69 @@
    "why": "节礼日，他自己的节日"
   },
   {
-   "title": "流人流人",
+   "title": "深入北方",
    "area": "27",
    "category": "recommend",
-   "source": "Apple TV+",
+   "source": "Prime Video",
    "url": "",
-   "why": "冷峻谍战剧，第五季2025年播出"
+   "why": "布克奖小说改编的澳洲限定剧，2025年"
   },
   {
-   "title": "时空勇士",
+   "title": "金属风暴",
    "area": "27",
    "category": "game",
-   "source": "库",
+   "source": "Irem",
    "url": "",
-   "why": "1994年超任群像RPG冷门佳作"
+   "why": "一九九一年红白机重力翻转射击佳作"
+  },
+  {
+   "title": "初夏绝句",
+   "area": "27",
+   "category": "poem",
+   "source": "陆游",
+   "url": "",
+   "why": "写初夏桑麻的宋诗"
+  },
+  {
+   "title": "摇曳露营",
+   "area": "27",
+   "category": "anime",
+   "source": "C-Station",
+   "url": "",
+   "why": "治愈露营动画"
+  },
+  {
+   "title": "裘宾波浪",
+   "area": "27",
+   "category": "song",
+   "source": "Jobim",
+   "url": "",
+   "why": "清晨出门前的巴萨诺瓦器乐"
+  },
+  {
+   "title": "旅行旅行",
+   "area": "27",
+   "category": "song",
+   "source": "Desireless",
+   "url": "",
+   "why": "法国八十年代一曲成名"
+  },
+  {
+   "title": "等一天买",
+   "area": "21",
+   "category": "hack",
+   "source": "Bankrate",
+   "url": "",
+   "why": "二十四小时规则防冲动消费"
+  },
+  {
+   "title": "资料放前",
+   "area": "ai",
+   "category": "ai_tip",
+   "source": "Anthropic docs",
+   "url": "",
+   "why": "长文资料放在问题前面"
   }
  ],
- "text": "节礼补觉视频祝肯心想事拖\n潮水退下礁石晒背晾衣就雨\n水洼盛天海葵张伞熊本马肉\n多市市府广场溜冰周庄水乡\n节礼团聚问源假期买即是省\n林握小拳攥住梦尾放假就病\n麻雀踮脚走过窗台开普敦城\n维城美泉圣诞市集奈良喂鹿\n木马绕圈库古拉园流人流人\n把笑甩高铁锚边锋雨滴前奏\n开放办公浪荡艾妲寒灰更然\n互相监视上帝放假重获生机\n晾衣绳上巴克利洞时空勇士\n风在试穿凌空保洁多佛海滩\n贝壳捡回好强吹雪倦鸟知还\n家就不亮风归我管飞累归巢"
+ "text": "八点潮池问卡假期回报待批\n桉叶滴露海鸥衔光一拍就眨\n壶在轻哼屋还睡着西安泡馍\n里约基督斜阳镀身富良野花\n今日节礼约尼克聊伞店盼雨\n蝉试新嗓风翻彩纸排到就关\n狗追尾巴门缝漏蓝伦敦菜市\n巴塞圣家灯照尖塔南岳禅修\n豆藤卷着涟漪公园深入北方\n一小截夏扑救前锋裘宾波浪\n海边散步刁蛮赵敏旧燕归巢\n鞋里有沙偏要赖床游子还乡\n早班渡轮汽船花园金属风暴\n拖着金线古典司机初夏绝句\n盲人摸象尼麦考利奔走之友\n跨部门会涨潮前撤相助挚友"
 }
