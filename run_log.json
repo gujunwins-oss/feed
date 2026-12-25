@@ -1,5 +1,248 @@
 [
  {
+  "time": "2026-12-25T04:23:00Z (15:23 run; page B 15:53)",
+  "day_type": "Friday, Christmas Day -> home-day rules",
+  "wake_gate": "UP",
+  "health": {
+   "facets": {
+    "sleep_last_h": 7.88,
+    "sleep_7d_h": 6.89,
+    "sleep_28d_h": 7.16,
+    "hrv_7d": 39.0,
+    "hrv_28d": 26.4,
+    "rhr_7d": 59.6,
+    "rhr_28d": 64.5,
+    "stress_index_last": 7.98,
+    "steps_7d": 5804,
+    "days_since_session": 5,
+    "ctl": 5.68
+   },
+   "finding": "wellness unchanged since 14:23; first health cell on subtopic 恢复 (resting HR well under his 4-week mean) since 压力 and 照顾 led the last two runs; page B leads with the week's slight sleep shortfall; home day so no exercise nagging; tips: fish three times a week, water for thirst, afternoon daylight for sleep, floss at night; Yin caterpillar and cobra",
+   "line1_subtopic": "恢复"
+  },
+  "weather": {
+   "source": "Open-Meteo forecast refused (daily limit) -> AccuWeather hourly; air quality from Open-Meteo",
+   "today": "sunny ~20, rain chance up to 49% around 18:00 (<60), UV 4.9 at 16:00, gusts ~43, AQI ~54",
+   "bom": "nothing for his area",
+   "cfa": "no Total Fire Ban, Central moderate",
+   "cell18": "no trigger (glare shown last run, not repeated) -> tip 晒光助眠"
+  },
+  "calendar": {
+   "personal": "nothing today; kids outings Sat and Sun (no preview due on a Friday)",
+   "work": "no events"
+  },
+  "work": {
+   "gmail_48h": "one colleague staffing question already shown earlier; rest notices and account alerts",
+   "cell4": "nearby place"
+  },
+  "money": {
+   "cell2": "耳机打折 (deal confirmed today in deals.txt)",
+   "rate_decision": "none"
+  },
+  "searches": [
+   {
+    "area": 5,
+    "query": "CRPG isometric RPG news December 25 2026",
+    "top_results": [
+     "Owlcat 10 years interview (GamesRadar)",
+     "Top 10 upcoming isometric RPGs 2027 (TurnBasedLovers)",
+     "Steam isometric RPG sale 2026"
+    ],
+    "used": null,
+    "rejected_because": "nothing new within 7 days; FM cells filled by role names"
+   },
+   {
+    "area": 5,
+    "query": "Rock Paper Shotgun RPG Christmas 2026 Pathfinder Pillars Wasteland update (site check: Rock Paper Shotgun / PC Gamer)",
+    "top_results": [
+     "PC Gamer: December updates and expansions",
+     "Pillars of Eternity turn-based mode out in full (older)"
+    ],
+    "used": null,
+    "rejected_because": "older than 7 days or sales"
+   },
+   {
+    "area": 2,
+    "query": "oil prices markets Australia news December 25 2026",
+    "top_results": [
+     "CommBank: shares flat, oil retreats on peace hopes",
+     "Oilprice: Brent pre-Christmas rally"
+    ],
+    "used": null,
+    "rejected_because": "no shock this week for his money or safety"
+   },
+   {
+    "area": "ai",
+    "query": "new AI model release announced December 24/25 2026",
+    "top_results": [
+     "FourWeekMBA: seven models in 11 days",
+     "No Code MBA tracker Dec 2026"
+    ],
+    "used": null,
+    "rejected_because": "nothing dated within 48 hours -> AI tip 让它先想"
+   },
+   {
+    "area": 27,
+    "query": "坠落之声 Sound of Falling 2025 戛纳",
+    "top_results": [
+     "HK01 review",
+     "Cannes jury prize page"
+    ],
+    "used": null,
+    "rejected_because": "shown within 30 days"
+   },
+   {
+    "area": 27,
+    "query": "第63届金马奖 2026 得奖名单",
+    "top_results": [
+     "HK01: 《善男信女》夺剧情片"
+    ],
+    "used": null,
+    "rejected_because": "title reads as a common idiom on the watch (ambiguous)"
+   },
+   {
+    "area": 27,
+    "query": "三宅唱 旅と日々 中文片名",
+    "top_results": [
+     "Hollywood Reporter Japan: Golden Leopard",
+     "CommonWealth: 《旅與日子》"
+    ],
+    "used": null,
+    "rejected_because": "no confirmed mainland title"
+   },
+   {
+    "area": "season",
+    "query": "Port Phillip Bay snapper season (VFA)",
+    "top_results": [
+     "VFA: water temperature a big cue to snapper migration",
+     "VFA: tracking snapper in Port Phillip Bay"
+    ],
+    "used": "真鲷当季",
+    "rejected_because": null
+   },
+   {
+    "area": "song",
+    "query": "和楽器バンド 起死回生",
+    "top_results": [
+     "last.fm track page",
+     "Metal Music Archives single page"
+    ],
+    "used": "起死回生",
+    "rejected_because": null
+   },
+   {
+    "area": "game",
+    "query": "Shadowgate 1987/1989",
+    "top_results": [
+     "Wikipedia: Shadowgate",
+     "MobyGames"
+    ],
+    "used": "暗影之门",
+    "rejected_because": null
+   }
+  ],
+  "thoughts": {
+   "fresh": "two couplets (the unicorn plush waking with a cloud on its horn; Christmas paper plates stacking into a snow mountain); cold-eye pair 银行借伞|下雨收回; single cells 书中无屋, 站高腿软, 刚换就拉, 刚坐娃喊 (single-cell bank exhausted within 14 days)",
+   "library": "humor bank pairs (套话翻译, 定律, 怪念头), explore bank, chengyu, corner pools, 47 pool, dishes library, youth/mind/friends/ai banks",
+   "live": "not used"
+  },
+  "corner": {
+   "circle": [
+    "无病息灾",
+    "心想事成"
+   ],
+   "corner8": "落霞孤鹜/秋水长天",
+   "corner1": "棒寿",
+   "idioms": [
+    "坐拥百城|藏书极多",
+    "响遏行云|歌声嘹亮"
+   ],
+   "pets": [
+    "马克佩恩|阳光太吵",
+    "萨菲罗斯|片翼守娃"
+   ],
+   "zhenyan": "天地玄宗/万炁本根"
+  },
+  "contact": [
+   "丽贝卡",
+   "尼克"
+  ],
+  "youth": {
+   "cell16": "笔友回潮 (F)"
+  },
+  "mind": {
+   "cell15": "忒修斯船 (a)"
+  },
+  "friends": {
+   "cell6": "轮流请客 (b)"
+  },
+  "world": {
+   "cell5": "圣诞村雪 (Europe)",
+   "grid12": [
+    "三藩缆车|叮当上坡 (Americas)",
+    "开罗金字|晨光染沙 (Africa)"
+   ]
+  },
+  "recommend": {
+   "grid21b": [
+    "托尼瀑布",
+    "冥王冥王",
+    "暗影之门",
+    "美景易逝",
+    "十字玛丽 (moment)",
+    "起死回生 (angle 3)"
+   ]
+  },
+  "scores": [
+   {
+    "item": "all cells",
+    "score": "4-5",
+    "replaced": [
+     "多劳多派 (near 多劳多累) -> 书中无屋",
+     "娃睡门铃 (near 刚睡门铃) -> 刚坐娃喊",
+     "百炼成精 (near 百炼成渣) -> 站高腿软",
+     "坠落之声/风流一代/生息之地/日挂中天 (30 days) -> 托尼瀑布",
+     "末日酒店/平家物语/心理游戏 (60 days) -> 冥王冥王",
+     "地球冒险/甜蜜之家 (90 days) -> 暗影之门",
+     "读夏夜叹 (90 days) -> 美景易逝",
+     "荒海银河/万物皆流 (30 days) -> 且坐吃茶",
+     "全家同桌/少吃加工/少盐少腌 (7 days) -> 一周三鱼, 白水解渴, 睡前牙线",
+     "NY, London, Rio, Vancouver (within 3 days) -> San Francisco, Cairo"
+    ]
+   }
+  ],
+  "checks": {
+   "grid12": true,
+   "grid12b": true,
+   "grid21": true,
+   "grid21b": true,
+   "grid21_unique": true,
+   "corner": true,
+   "corner8": true,
+   "corner1": true,
+   "simplified": true,
+   "no_fillers_pointers": true,
+   "pages_unique": true,
+   "no_24h_repeat": true,
+   "privacy_scan": true,
+   "fixed_layout": true,
+   "slot_check": true,
+   "required_searches": true,
+   "pets_round_diff_source": true,
+   "idioms_new_30d": true,
+   "recommend_logged": true,
+   "songs_new_artists": true,
+   "festival_checked": true,
+   "youth_in_bank": true,
+   "mind_in_bank": true,
+   "friends_in_bank": true,
+   "money_cell": true,
+   "ai_cell": true,
+   "weather_cell18": true,
+   "read_all_files": "rules file whole (03:56Z version, adds life-hack sources and OzBargain deals); health-folder logs (no entries after 14:07), moments (none new in 3h), interests, music taste and library, pet table, member list and both pets' cards, humor bank, explore bank, world scenes, health core, dishes library, poem guide, festivals"
+  }
+ },
+ {
   "time": "2026-12-25T03:44:00Z (14:44 extra firing after the 14:34 rules update; page B 15:14)",
   "day_type": "Friday, Christmas Day -> home-day rules",
   "layout": "rules file 25 Dec 03:34Z, read whole (ends with END OF RULES); adds cell 2 管钱窍门 (investing items removed from money_bank.txt, hacks_bank.txt seeded), weather actions in cell 18, bottom cell 3 AI与科技",
@@ -9687,265 +9930,6 @@
    "searches_logged": true,
    "privacy": true,
    "privacy_note": "scan hit only the explore category word 药膳 (cuisine) in news.json"
-  }
- },
- {
-  "time": "2026-12-22T19:39:00Z",
-  "day_type": "Wednesday, holiday at family -> home-day rules",
-  "layout": "22 Dec revisions",
-  "note": "second firing of the 06:23 slot; rebuilt both pages after he was up",
-  "wake_gate": "up: logs show him up about 06:00 and making breakfast -> normal mix with morning items",
-  "health": {
-   "facets": {
-    "sleep_last3_h": [
-     6.0,
-     6.4,
-     6.0
-    ],
-    "sleep_7d_debt_h": 2.6,
-    "hrv_last": 31,
-    "hrv_7d": 29.0,
-    "hrv_28d": 24.1,
-    "rhr_7d": 60.3,
-    "rhr_28d": 64.9,
-    "steps_7d": 5839,
-    "steps_28d": 7192,
-    "ctl": 5.96,
-    "ctl_42d_peak": 8.6,
-    "days_since_session": 3,
-    "last_night": "not yet synced"
-   },
-   "finding": "short nights but recovery markers above baseline -> 欠觉但稳; food log shows a vegetable-heavy dinner -> praise",
-   "line1_subtopic": "恢复"
-  },
-  "weather": {
-   "source": "AccuWeather (Open-Meteo daily limit exceeded)",
-   "today": "showers to midday, max about 20, gusts about 60 km/h afternoon",
-   "bom": "marine wind warning; heatwave warning not for this area",
-   "cfa": "no fire ban, moderate"
-  },
-  "calendar": {
-   "personal": "no events in next 4 days",
-   "work": "no events"
-  },
-  "work": {
-   "gmail_48h": "no important unanswered mail (holiday cc threads, a cold enquiry, notices)",
-   "scholar_alerts": "none new"
-  },
-  "festival": "none today (Christmas Eve not shown the day before)",
-  "moment": "no unused moment within 3 hours",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news December 2026",
-    "top_results": [
-     "Wolcen II 2027 roadmap (Dec 7)",
-     "Owlcat isometric sale",
-     "Swordhaven launch target"
-    ],
-    "used": null,
-    "rejected_because": "nothing new within 7 days; FM slot filled"
-   },
-   {
-    "area": 5,
-    "query": "Rock Paper Shotgun RPG announcement December 2026 (site check RPS)",
-    "top_results": [
-     "Roadless text RPG announced",
-     "RPGamer round-up Dec 6-13"
-    ],
-    "used": null,
-    "rejected_because": "not isometric CRPG or older than 7 days"
-   },
-   {
-    "area": 2,
-    "query": "Australia markets oil RBA news 23 December 2026",
-    "top_results": [
-     "RBA holds at 4.85%",
-     "oil retreats on peace hopes"
-    ],
-    "used": null,
-    "rejected_because": "no shock this week"
-   },
-   {
-    "area": 27,
-    "query": "韩江 希腊语课 中文版 出版",
-    "top_results": [
-     "Greek Lessons (Korea Times 2024)"
-    ],
-    "used": "希腊语课",
-    "rejected_because": null
-   },
-   {
-    "area": 27,
-    "query": "Still Got the Blues / Spirit in the Sky",
-    "top_results": [
-     "Wikipedia: Still Got the Blues",
-     "Wikipedia: Spirit in the Sky"
-    ],
-    "used": "依然忧郁; 天空之灵",
-    "rejected_because": null
-   }
-  ],
-  "corner": {
-   "circle": [
-    "福生无量",
-    "雨过天晴"
-   ],
-   "idioms": [
-    {
-     "idiom": "正冠李下",
-     "explanation": "易招嫌疑"
-    },
-    {
-     "idiom": "穿云裂石",
-     "explanation": "歌声嘹亮"
-    }
-   ],
-   "pets": [
-    {
-     "pet": "睡神威利",
-     "line": "补觉上策"
-    },
-    {
-     "pet": "泰勒德顿",
-     "line": "买了更空"
-    }
-   ]
-  },
-  "contact": [
-   "丽贝卡",
-   "源"
-  ],
-  "recommend": {
-   "A": [
-    "悠悠岁月 (novel)",
-    "天空之灵 (song, angle 15)"
-   ],
-   "B": [
-    "希腊语课 (novel)",
-    "依然忧郁 (song, angle 5)"
-   ]
-  },
-  "scores": [
-   {
-    "item": "雨到中午祝卡圣诞磨刀被催",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "欠觉但稳昨晚吃对导航封路",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "黄瓜泡水桥式提臀土式早餐",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "纽约时代游客如潮乌布瑜伽",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "雨歇散步小睡一刻人工难转",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "合谷解乏咖啡放温日本泡澡",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "里约耶稣张臂迎客老火靓汤",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "煎蛋滋滋全系休眠悠悠岁月",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "学着雨声边卫套边天空之灵",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "雨后泥香睡神威利正冠李下",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "有个名字补觉上策易招嫌疑",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "桂先醒来期刊打烊希腊语课",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "叫醒太阳盘带司机依然忧郁",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "我们考虑泰勒德顿穿云裂石",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "已经否了买了更空歌声嘹亮",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "抱娃深蹲 (back sore yesterday)",
-    "score": 3,
-    "replaced": true
-   },
-   {
-    "item": "难得清醒 (could read as aimed at him)",
-    "score": 3,
-    "replaced": true
-   },
-   {
-    "item": "午后风大 (near-repeat of 午后大风 within 24h)",
-    "score": 2,
-    "replaced": true
-   },
-   {
-    "item": "今天凉快给源发照风口会停",
-    "score": 4,
-    "replaced": false
-   }
-  ],
-  "checks": {
-   "lines_12": true,
-   "cjk_only": true,
-   "simplified": true,
-   "cells_4": true,
-   "no_fillers": true,
-   "no_pointing": true,
-   "no_dup_within_run": true,
-   "no_dup_24h": true,
-   "corner_6": true,
-   "privacy": true,
-   "poems_new": true,
-   "layout": true,
-   "slot_check": true,
-   "searches_logged": true,
-   "read_all_files": true,
-   "wake_gate_up_morning_items": true,
-   "first_health_subtopic_differs": true,
-   "pets_new_diff_source": true,
-   "idioms_new_30d": true,
-   "explore_new_20d": true,
-   "recommend_logged": true,
-   "songs_new_artists": true
   }
  }
 ]
