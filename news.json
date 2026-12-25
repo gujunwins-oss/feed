@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T00:43:00Z",
+ "updated": "2026-12-25T01:23:00Z",
  "day_type": "Friday, Christmas Day, public holiday with family -> home-day rules",
  "health_status": "ok",
  "items": [
@@ -20,125 +20,109 @@
    "why": "圣诞当天 B 页节日格"
   },
   {
-   "title": "一周回血",
+   "title": "昨夜睡饱",
    "area": 19,
-   "category": "恢复",
+   "category": "睡眠",
    "source": "intervals.icu",
    "url": "",
-   "why": "心率变异一周均值约三十九，高于自己四周均值约二十六"
+   "why": "昨夜睡了将近八小时，高于四周平均约七小时"
   },
   {
-   "title": "娃睡你睡",
+   "title": "午睡补觉",
    "area": 19,
    "category": "照顾",
-   "source": "habit",
+   "source": "routine",
    "url": "",
-   "why": "假日午间跟着孩子一起小睡"
+   "why": "带娃日中午跟着孩子一起午睡"
   },
   {
-   "title": "仰卧扭腰",
-   "area": 19,
-   "category": "练习",
-   "source": "practice",
-   "url": "",
-   "why": "饭前饭后一两分钟的放松扭转"
-  },
-  {
-   "title": "有个盼头",
-   "area": 19,
-   "category": "贴士",
-   "source": "10-health-core 强",
-   "url": "",
-   "why": "目标感与长寿相关的强证据"
-  },
-  {
-   "title": "剩菜冷藏",
+   "title": "酸奶加餐",
    "area": 19,
    "category": "饮食",
-   "source": "habit",
+   "source": "今日",
    "url": "",
-   "why": "节日大餐剩菜两小时内进冰箱"
+   "why": "上午只吃了零食，午饭前先垫一点"
   },
   {
-   "title": "明早黑麦",
+   "title": "饭后慢行",
    "area": 19,
-   "category": "贴士",
-   "source": "10-health-core 强",
+   "category": "习惯",
+   "source": "10-health-core",
    "url": "",
-   "why": "全谷早餐，降低饱和脂肪"
+   "why": "饭后轻走几分钟"
   },
   {
-   "title": "陪长辈聊",
-   "area": 19,
-   "category": "贴士",
-   "source": "10-health-core 强",
-   "url": "",
-   "why": "社会联系"
-  },
-  {
-   "title": "倒箭消肿",
-   "area": 19,
-   "category": "练习",
-   "source": "practice",
-   "url": "",
-   "why": "厨房站久后靠墙抬腿"
-  },
-  {
-   "title": "仰光金塔|赤脚绕塔",
+   "title": "京都伏见|鸟居人潮",
    "area": 33,
-   "category": "world_now",
+   "category": "世界此刻",
    "source": "world-scenes.md",
    "url": "",
-   "why": "仰光清晨七点多，信众赤脚顺时针绕塔"
+   "why": "京都上午十点多，伏见稻荷游人多"
   },
   {
-   "title": "箱根芦湖|海盗船开",
+   "title": "檀岛威基|圣诞冲浪",
    "area": 33,
-   "category": "world_now",
+   "category": "世界此刻",
    "source": "world-scenes.md",
    "url": "",
-   "why": "箱根上午九点多，芦之湖观光海盗船开航"
+   "why": "檀香山平安夜下午，威基基海滩冲浪"
   },
   {
-   "title": "郊区的鸟",
+   "title": "男爵返乡",
    "area": 27,
-   "category": "电影",
-   "source": "WebSearch",
-   "url": "",
-   "why": "2018 年洛迦诺主竞赛片，冷门作者电影"
+   "category": "小说",
+   "source": "bjnews",
+   "url": "https://www.bjnews.com.cn/detail/1760016290168267.html",
+   "why": "2025 诺奖得主的长篇《温克海姆男爵返乡》"
   },
   {
-   "title": "霸王大陆",
-   "area": 27,
-   "category": "游戏",
-   "source": "game",
-   "url": "",
-   "why": "1990 年红白机三国策略老游戏"
-  },
-  {
-   "title": "犬王犬王",
+   "title": "十二国记",
    "area": 27,
    "category": "动画",
-   "source": "anime",
+   "source": "库",
    "url": "",
-   "why": "2021 年汤浅政明动画电影《犬王》"
+   "why": "2002 年奇幻动画，冷门佳作"
   },
   {
-   "title": "西湖晚归",
+   "title": "龙之陷阱",
+   "area": 27,
+   "category": "游戏",
+   "source": "库",
+   "url": "",
+   "why": "1989 年世嘉主机横版冒险《神奇男孩3》"
+  },
+  {
+   "title": "读致云雀",
    "area": 27,
    "category": "诗",
-   "source": "poem",
+   "source": "库",
    "url": "",
-   "why": "白居易《西湖晚归回望孤山寺赠诸客》"
+   "why": "雪莱《致云雀》"
   },
   {
-   "title": "好友糙游",
+   "title": "纽约童话",
+   "area": 27,
+   "category": "歌",
+   "source": "songs.txt",
+   "url": "",
+   "why": "The Pogues 圣诞经典，配家庭午餐"
+  },
+  {
+   "title": "拉巴姆巴",
+   "area": 27,
+   "category": "歌",
+   "source": "songs.txt",
+   "url": "",
+   "why": "Los Lobos 1987 年版本"
+  },
+  {
+   "title": "家务恋爱",
    "area": 34,
    "category": "年轻风向",
    "source": "youth_bank.txt",
    "url": "",
-   "why": "friendslop"
+   "why": "choremance"
   }
  ],
- "text": "圣诞快乐给肯发图云开又阴\n一周回血娃睡你睡越急越慢\n仰卧扭腰有个盼头郑州烩面\n仰光金塔赤脚绕塔飞驒古川\n沙滩圣诞源元旦聊庄家不输\n剩菜冷藏陪长辈聊下班为强\n倒箭消肿明早黑麦伊春森林\n箱根芦湖海盗船开布拉加城\n红白睡衣审稿人醉郊区的鸟\n一屋同色远射装备霸王大陆\n抛砖引玉清冷露西饮醇自醉\n你先挨骂家比月暖厚交心醉\n退潮写字教务失联犬王犬王\n螃蟹签名组织门卫西湖晚归\n跨部门会睿智加拉闲情逸志\n互相甩锅赠你星光悠然自得"
+ "text": "圣诞快乐尼克发图早到等人\n昨夜睡饱午睡补觉吐司朝下\n酸奶加餐饭后慢行南非烤肉\n京都伏见鸟居人潮塞浦路斯\n沙滩圣诞卡视频聊迎难而躺\n先涂防晒柠檬泡水收冬就冷\n骆驼开胸午饭加豆朱家角镇\n檀岛威基圣诞冲浪美丽海馆\n风把桌布同事全醉男爵返乡\n吹成海浪直塞门将十二国记\n叫火龙果狡芙兰梅十日之饮\n从不喷火变花哄人连日欢聚\n林啃狐狸院长出海龙之陷阱\n狐狸不恼拼抢厨师读致云雀\n我们是家坚冰雷霆阳煦山立\n无偿加班枪刃入鞘温和端正"
 }

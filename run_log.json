@@ -1,5 +1,201 @@
 [
  {
+  "time": "2026-12-25T01:23:00Z",
+  "day_type": "Friday, Christmas Day, public holiday with family -> home-day rules",
+  "layout": "rules file 25 Dec 00:41Z",
+  "wake_gate": "UP: food, care and life logs since 08:29, sleep synced",
+  "health": {
+   "facets": {
+    "sleep_last_h": 7.88,
+    "sleep_7d_h": 6.89,
+    "sleep_28d_h": 7.16,
+    "hrv_today": 44,
+    "hrv_7d": 39.0,
+    "hrv_28d": 26.4,
+    "rhr_latest": 58,
+    "rhr_28d": 64.1,
+    "steps_7d": 5804,
+    "days_since_session": 5,
+    "ctl": 5.68,
+    "ctl_42d_peak": 8.6,
+    "min_ge120_last7d": 7.4
+   },
+   "finding": "data unchanged; new angle = last night near eight hours, above his usual -> 昨夜睡饱; home day: protect the midday nap, a snack before the late lunch, a short walk after lunch; page B sunscreen before an afternoon outing (UV 9), lemon water, camel pose, legumes at lunch",
+   "line1_subtopic": "睡眠"
+  },
+  "weather": {
+   "source": "Open-Meteo; BOM RSS; CFA RSS",
+   "today": "sunny, max 18, UV 9 at 14:00 (shown 11:23, 3-hour rule), gusts about 47, no rain; tomorrow rain likely (shown within 24 h)",
+   "bom": "nothing for his area",
+   "cfa": "no Total Fire Ban, Central moderate",
+   "cell": "none this run"
+  },
+  "calendar": {
+   "personal": "nothing today; kids outings tomorrow (preview already ran Thursday)",
+   "work": "no events"
+  },
+  "work": {
+   "gmail_48h": "one colleague staffing question already shown earlier; rest are notices and account alerts",
+   "scholar_alerts": "none",
+   "cells": [
+    "同事全醉",
+    "院长出海"
+   ]
+  },
+  "festival": "圣诞 (his own day): 圣诞快乐 / 沙滩圣诞",
+  "moment": "11:55 moment used -> fresh 怪念头 pair 叫火龙果|从不喷火",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news this week December 2026",
+    "top_results": [
+     "Turn Based Lovers: New Turn-Based RPGs to Play Dec 12 2026",
+     "December 2026 biggest turn-based RPG releases",
+     "RPGamer Round-Up Dec 6-13"
+    ],
+    "used": null,
+    "rejected_because": "round-ups only, nothing new within 7 days; FM cells filled by role names"
+   },
+   {
+    "area": 5,
+    "query": "Rock Paper Shotgun RPG Christmas 2026 announcement Pillars Pathfinder Owlcat (site check RPS)",
+    "top_results": [
+     "GamesRadar: Owlcat on its first 10 years",
+     "PC Gamer: December updates and expansions",
+     "RPGamer Round-Up Dec 13-20"
+    ],
+    "used": null,
+    "rejected_because": "older than 7 days or business news"
+   },
+   {
+    "area": 2,
+    "query": "RBA oil price markets news 25 December 2026",
+    "top_results": [
+     "RBA holds at 4.85%",
+     "AMP Oliver insights Dec 2026"
+    ],
+    "used": null,
+    "rejected_because": "no shock this week"
+   },
+   {
+    "area": 27,
+    "query": "2025 第62届金马奖 最佳剧情片 获奖名单",
+    "top_results": [
+     "星岛: 金马奖2025完整得奖名单",
+     "HK01: 大濛夺最佳电影"
+    ],
+    "used": null,
+    "rejected_because": "大濛, 地母, 幸福之路 shown within 30 days"
+   },
+   {
+    "area": 27,
+    "query": "克拉斯诺霍尔卡伊 温克海姆男爵返乡 中文版",
+    "top_results": [
+     "新京报: 《温克海姆男爵返乡》(暂定)"
+    ],
+    "used": "男爵返乡",
+    "rejected_because": null
+   },
+   {
+    "area": 27,
+    "query": "蓝色小径 柏林 评审团大奖 2025",
+    "top_results": [
+     "Berlinale: O último azul",
+     "Euronews film of the week"
+    ],
+    "used": null,
+    "rejected_because": "no confirmed mainland Chinese title"
+   }
+  ],
+  "thoughts": {
+   "fresh": "two couplets (tablecloth in the wind; the baby chewing the fox plush); moment pair; pet lines",
+   "library": "humor bank, explore bank, chengyu, corner pools, 47 pool, dishes library, health core, youth bank",
+   "live": "not used"
+  },
+  "corner": {
+   "circle": [
+    "家和事兴",
+    "福寿双全"
+   ],
+   "corner8": "风和日丽/万里无云",
+   "corner1": "诚香",
+   "idioms": [
+    "十日之饮|连日欢聚",
+    "阳煦山立|温和端正"
+   ],
+   "pets": [
+    "狡芙兰梅|变花哄人",
+    "坚冰雷霆|枪刃入鞘"
+   ],
+   "zhenyan": "心宽体健/安步当车"
+  },
+  "contact": [
+   "尼克",
+   "丽贝卡",
+   "尼克"
+  ],
+  "youth": {
+   "cell16": "家务恋爱 (E)",
+   "cell15": "朗角灯塔"
+  },
+  "recommend": {
+   "grid12": [
+    "男爵返乡",
+    "十二国记",
+    "龙之陷阱",
+    "读致云雀"
+   ],
+   "grid21b": [
+    "same four",
+    "纽约童话 (moment)",
+    "拉巴姆巴 (angle 11)"
+   ]
+  },
+  "scores": [
+   {
+    "item": "all 96 cells",
+    "score": "4-5",
+    "replaced": [
+     "卡节后聊, 尼克语音, 尼克通话, 尼克约茶, 院长度假, 天伦之乐, 雪菜毛豆, 计划必变 (24 h repeats)",
+     "明天转雨, 海风偏凉 (weather already shown) -> 沙滩圣诞",
+     "火龙果里 / 四只红袋 couplets (image repeats) -> 林啃狐狸|狐狸不恼",
+     "body practices used within 3 days -> 骆驼开胸",
+     "幸福之路, 宝石之国, 灰羽联盟, 风流一代 and others (repeat windows)"
+    ]
+   }
+  ],
+  "checks": {
+   "grid12": true,
+   "grid12b": true,
+   "corner": true,
+   "grid21": true,
+   "grid21b": true,
+   "grid21_unique": true,
+   "corner8": true,
+   "corner1": true,
+   "pages_unique": true,
+   "simplified": true,
+   "no_fillers_pointers": true,
+   "no_24h_repeat": true,
+   "privacy_scan": true,
+   "slot_check": true,
+   "fixed_layout": true,
+   "required_searches": true,
+   "read_all_files": "rules file whole; every health-folder file; moments, interests, roster list, pet table and both pets' cards, humor bank, explore bank, world scenes, health core, dishes and experiences libraries, poem guide, festivals, music taste and library",
+   "wake_gate_up": true,
+   "pets_round_diff_source": true,
+   "idioms_new_30d": true,
+   "explore_new_20d": true,
+   "recommend_logged": true,
+   "songs_new_artists": true,
+   "festival_checked": true,
+   "logs_appended": true,
+   "first_health_subtopic_differs": true,
+   "youth_cell16_in_bank": true,
+   "youth_cell15_place": true
+  }
+ },
+ {
   "time": "2026-12-25T00:43:00Z",
   "day_type": "Friday, Christmas Day, public holiday with family -> home-day rules",
   "layout": "rules file 25 Dec 00:41Z (adds YOUTH PULSE cells 15-16)",
@@ -9925,307 +10121,6 @@
    "corner_6": true,
    "searches_logged": true,
    "read_all_files": true,
-   "pets_new_round": true,
-   "idioms_30d": true,
-   "recommend_pool_4": true,
-   "explore_20d": true,
-   "humor_14d": true,
-   "fm_roles_21d": true,
-   "corner_daoist_mix": true,
-   "poem_images_7d": true,
-   "practice_3d": true,
-   "songs_new_artist": true
-  }
- },
- {
-  "time": "2026-12-22T07:23:00Z",
-  "day_type": "Tuesday -> home-day rules (no exercise nag)",
-  "wake_gate": "up since about 06:50",
-  "health": {
-   "facets": {
-    "sleep_h_last3": [
-     6.0,
-     6.4,
-     6.0
-    ],
-    "sleep_score_last3": [
-     51,
-     55,
-     44
-    ],
-    "rem_min_last2": [
-     31,
-     25
-    ],
-    "deep_share_last": 0.12,
-    "hrv_7d": 28.1,
-    "hrv_28d": 23.9,
-    "resting_hr_7d": 61.3,
-    "resting_hr_28d": 64.9,
-    "steps_7d": 5971,
-    "min_ge120_7d": 16.5,
-    "ctl": 6.1,
-    "days_since_session": 2
-   },
-   "finding": "REM very low two nights (early waking cuts late-night dreaming sleep); recovery markers fine; hot evening -> cooling habits; back sore -> gentle back stretch and knee-bent lifting; dinner salad with beans praised",
-   "line1_subtopic": "睡眠"
-  },
-  "weather": {
-   "source": "Open-Meteo 37.9 now, 33 at 21:00, ~21.5 at midnight, cool change with rain 100% from 05:00, gusts to ~89 tomorrow",
-   "bom": "Heatwave Warning current (shown 16:23, not repeated <3h); marine wind only",
-   "cfa": "Total Fire Ban Central today (shown earlier)",
-   "asthma": "forecast page unreadable as text; skipped"
-  },
-  "calendar": {
-   "personal": "one kids outing at 09:00 already past; none upcoming, none on 24th",
-   "work": "no events"
-  },
-  "work": {
-   "gmail_48h": "no important unanswered mail (cc threads on a hiring matter, cold enquiry, notices)",
-   "scholar_alerts": "none new"
-  },
-  "festival": "冬至 row -> southern 夏至 on page A TODAY; page B TODAY = tonight dressing advice (18:23 evening item)",
-  "moment": "18:18 salad-bowl photo -> fresh 怪念头 pair on page A (avocado is botanically a berry)",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news December 22 2026",
-    "top_results": [
-     "Owlcat Isometric Sale 2026",
-     "Swordhaven Iron Conspiracy roadmap",
-     "Top 10 upcoming isometric RPGs 2027"
-    ],
-    "used": null,
-    "rejected_because": "sales or older than 7 days; FM slot filled by role names"
-   },
-   {
-    "area": 5,
-    "query": "Pillars of Eternity Pathfinder Wasteland Underrail new RPG announcement this week",
-    "top_results": [
-     "inXile has 2 new RPGs (old)",
-     "Pillars turn-based mode (old)"
-    ],
-    "used": null,
-    "rejected_because": "not within 7 days"
-   },
-   {
-    "area": 5,
-    "query": "site check RPGWatch news December 2026",
-    "top_results": [
-     "RPGamer Round-Up Dec 6-13",
-     "RPGs coming this week Dec 13-19"
-    ],
-    "used": null,
-    "rejected_because": "nothing new this week"
-   },
-   {
-    "area": 2,
-    "query": "markets oil RBA news December 22 2026",
-    "top_results": [
-     "Aussie shares flat, oil retreats on peace hopes",
-     "RBA holds 4.85% (Dec 8)"
-    ],
-    "used": null,
-    "rejected_because": "no shock this week"
-   },
-   {
-    "area": 27,
-    "query": "2026 戛纳电影节 主竞赛 获奖名单",
-    "top_results": [
-     "Fjord wins Palme d Or"
-    ],
-    "used": null,
-    "rejected_because": "mainland title not confirmed"
-   },
-   {
-    "area": 27,
-    "query": "2026年 新番 高分 冷门 动画",
-    "top_results": [
-     "Slashfilm 15 best anime 2026"
-    ],
-    "used": "日本三国 (Nippon Sangoku, 2026)",
-    "rejected_because": null
-   },
-   {
-    "area": 27,
-    "query": "第62届金马奖 最佳剧情长片 入围",
-    "top_results": [
-     "幸福之路",
-     "地母"
-    ],
-    "used": null,
-    "rejected_because": "both shown within 30 days"
-   },
-   {
-    "area": 27,
-    "query": "《日本三国》 动画 2026 播出",
-    "top_results": [
-     "abema, anibase 日本三国"
-    ],
-    "used": "日本三国",
-    "rejected_because": null
-   }
-  ],
-  "thoughts": {
-   "note": "怪念头 pair fresh from moments (salad bowl); page B 定律 pair from bank"
-  },
-  "corner": {
-   "circle": [
-    "心无挂碍",
-    "虚室生白"
-   ],
-   "idioms": [
-    {
-     "idiom": "山长水阔",
-     "explanation": "山高路远"
-    },
-    {
-     "idiom": "清心少欲",
-     "explanation": "心净欲少"
-    }
-   ],
-   "pets": [
-    {
-     "pet": "白胡老爹",
-     "line": "老爹也歇"
-    },
-    {
-     "pet": "芙莉小莲",
-     "line": "凉风魔法"
-    }
-   ]
-  },
-  "contact": [
-   "源",
-   "尼克"
-  ],
-  "recommend": {
-   "A": [
-    "天地创造 (game, Terranigma SNES 1995)",
-    "夏日时光 (song, Mungo Jerry In the Summertime, angle 15)"
-   ],
-   "B": [
-    "日本三国 (anime 2026)",
-    "夏意夏意 (poem, 苏舜钦《夏意》)"
-   ]
-  },
-  "scores": [
-   {
-    "item": "夏至晚风给源电话自强不歇",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "两晚少梦黑豆护心外卖撒汤",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "扇前放冰毛虫松背广州肠粉",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "巴塞圣家晨光上塔马德拉岛",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "薄衣哄睡尼克聊课平台抽成",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "屈膝护腰脚露被外时不我贷",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "摊尸放松慢嚼知饱钟水饺子",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "上海外滩江上游船康提禅修",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "青柠一挤邮箱长草天地创造",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "酸醒晚饭压迫前锋夏日时光",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "牛油果是白胡老爹山长水阔",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "大号浆果老爹也歇山高路远",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "娃直直倒学生蒸发日本三国",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "落成笑声盘带厨师夏意夏意",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "杰文悖论芙莉小莲清心少欲",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "越省越用凉风魔法心净欲少",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "午夜降温/半夜转凉 (restates 半夜变天)",
-    "score": 2,
-    "replaced": true
-   },
-   {
-    "item": "猫牛活脊 (practice used today)",
-    "score": 2,
-    "replaced": true
-   },
-   {
-    "item": "狂野时代/落语心中/灰羽联盟/不做告别/幸福之路 (shown within 30 days)",
-    "score": 1,
-    "replaced": true
-   },
-   {
-    "item": "天末凉风 (wind image repeated across page)",
-    "score": 3,
-    "replaced": true
-   }
-  ],
-  "checks": {
-   "lines_12": true,
-   "cjk_only": true,
-   "simplified": true,
-   "no_fillers": true,
-   "no_pointing": true,
-   "no_dup_within_run": true,
-   "no_dup_24h": true,
-   "corner_6": true,
-   "layout": true,
-   "slot_check": true,
-   "searches_logged": true,
-   "privacy": true,
-   "read_all_files": true,
-   "first_health_subtopic_differs": true,
    "pets_new_round": true,
    "idioms_30d": true,
    "recommend_pool_4": true,
