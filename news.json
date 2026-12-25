@@ -1,23 +1,31 @@
 {
- "updated": "2026-12-25T04:23:00Z",
+ "updated": "2026-12-25T05:23:00Z",
  "day_type": "Friday, Christmas Day (family holiday, home-day rules)",
  "health_status": "ok",
  "items": [
   {
-   "title": "心率回落",
+   "title": "昨夜睡足",
    "area": 19,
    "category": "health",
    "source": "intervals.icu",
    "url": "",
-   "why": "静息心率近七天均值约六十，低于四周均值约六十四"
+   "why": "昨夜睡了约七点九小时，高于近七天均值约六点八小时"
   },
   {
-   "title": "本周缺觉",
+   "title": "入睡偏晚",
    "area": 19,
    "category": "health",
-   "source": "intervals.icu",
+   "source": "他的睡眠记录",
    "url": "",
-   "why": "近七天平均睡眠约六点九小时，略低于四周均值"
+   "why": "近五晚多在十点后才睡着，晚于九点的目标"
+  },
+  {
+   "title": "节瓜虾米",
+   "area": 29,
+   "category": "dish",
+   "source": "库",
+   "url": "",
+   "why": "午饭偏油，晚饭换一道清淡的节瓜粉丝虾米"
   },
   {
    "title": "圣诞",
@@ -28,53 +36,69 @@
    "why": "今天圣诞节"
   },
   {
-   "title": "三藩缆车",
+   "title": "罗马斗兽场",
    "area": "world_now",
    "category": "world",
-   "source": "general knowledge, local time 20:23 Dec 24",
-   "url": "",
-   "why": "平安夜晚上旧金山缆车照常叮当上坡"
+   "source": "colosseo.it",
+   "url": "https://colosseo.it/en/visit/opening-times-and-tickets/",
+   "why": "斗兽场十二月二十五日闭馆，罗马此时是圣诞清晨"
   },
   {
-   "title": "开罗金字塔",
+   "title": "北野天满宫终天神",
    "area": "world_now",
    "category": "world",
-   "source": "general knowledge, local time 06:53",
-   "url": "",
-   "why": "开罗日出约六点四十，晨光照在吉萨沙地上"
+   "source": "京都观光官网",
+   "url": "https://ja.kyoto.travel/event/single.php?event_id=2338",
+   "why": "每年十二月二十五日北野天满宫办一年最后一场天神市"
   },
   {
-   "title": "托尼瀑布",
+   "title": "树大招风",
    "area": 27,
    "category": "recommend",
-   "source": "Douban",
+   "source": "金马奖",
    "url": "",
-   "why": "2004年日本电影，孤独与记忆"
+   "why": "二〇一六年银河映像系港片，金马最佳影片"
   },
   {
-   "title": "Mary on a Cross",
+   "title": "跃动青春",
    "area": 27,
-   "category": "song",
-   "source": "库外新乐队",
+   "category": "anime",
+   "source": "",
    "url": "",
-   "why": "午后提神的复古硬摇滚"
+   "why": "二〇二三年温暖的校园日常动画"
   },
   {
-   "title": "起死回生",
-   "area": 27,
-   "category": "song",
-   "source": "last.fm",
-   "url": "https://www.last.fm/music/%E5%92%8C%E6%A5%BD%E5%99%A8%E3%83%90%E3%83%B3%E3%83%89/%E8%B5%B7%E6%AD%BB%E5%9B%9E%E7%94%9F",
-   "why": "和乐器乐队，民族乐器加电吉他"
-  },
-  {
-   "title": "暗影之门",
+   "title": "浪漫沙加",
    "area": 27,
    "category": "game",
-   "source": "MobyGames",
-   "url": "https://www.mobygames.com/game/1070/",
-   "why": "一九八七年点选冒险老游戏，适合看通关录像"
+   "source": "",
+   "url": "",
+   "why": "一九九二年超任角色扮演老游戏"
+  },
+  {
+   "title": "栾家濑",
+   "area": 27,
+   "category": "poem",
+   "source": "王维辋川集",
+   "url": "",
+   "why": "王维写溪滩白鹭的五绝"
+  },
+  {
+   "title": "Run Rudolph Run",
+   "area": 27,
+   "category": "song",
+   "source": "Chuck Berry",
+   "url": "",
+   "why": "午后提神的圣诞摇滚"
+  },
+  {
+   "title": "Pale Blue Eyes",
+   "area": 27,
+   "category": "song",
+   "source": "The Velvet Underground",
+   "url": "",
+   "why": "完美的日子里出现过的歌"
   }
  ],
- "text": "圣诞快乐给卡语音书中无屋\n心率回落一周三鱼刚换就拉\n白水解渴毛虫松背内子古町\n三藩缆车叮当上坡意式早点\n沙滩圣诞约尼克走站高腿软\n本周缺觉晒光助眠刚坐娃喊\n睡前牙线蛇式伸背青城道观\n开罗金字晨光染沙夏威按摩\n独角兽醒朗角栈桥托尼瀑布\n角尖挂云花式门将十字玛丽\n等候通知马克佩恩坐拥百城\n不会通知阳光太吵藏书极多\n纸盘叠起吉朗花钟暗影之门\n长成雪山补位厨师起死回生\n午觉醒来萨菲罗斯响遏行云\n不知何年片翼守娃歌声嘹亮"
+ "text": "圣诞快乐肯明早聊散尽不来\n昨夜睡足节瓜虾米迟到全到\n开窗凉睡蜻蜓开腿福冈明太\n罗马斗兽圣诞闭门神农架林\n沙滩圣诞给源发图自由很贵\n入睡偏晚温澡助眠袜子单只\n火鸡菜汤承山松腿中央咖啡\n京都北野年末古市大理养老\n阳光上床皇后崖港跃动青春\n掖好毯角节拍门将驯鹿快跑\n最小的人梅花十三今月古月\n睡最大床谁敢吵娃月同人换\n阵雨路过费尔黑文浪漫沙加\n只敲三下偷猎保安淡蓝眼睛\n大平层宅聂隐娘娘丰亨豫大\n卫生间大人多我隐富足兴盛"
 }
