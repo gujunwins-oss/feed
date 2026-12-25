@@ -1,104 +1,64 @@
 {
- "updated": "2026-12-25T05:23:00Z",
- "day_type": "Friday, Christmas Day (family holiday, home-day rules)",
+ "updated": "2026-12-25T06:23:00Z",
+ "day_type": "Friday, Christmas Day (home-day rules)",
  "health_status": "ok",
  "items": [
   {
-   "title": "昨夜睡足",
+   "title": "明日清淡",
+   "area": 19,
+   "category": "health",
+   "source": "food-log trend",
+   "url": "",
+   "why": "圣诞午餐偏油腻，明天吃清淡些"
+  },
+  {
+   "title": "两晚睡好",
    "area": 19,
    "category": "health",
    "source": "intervals.icu",
    "url": "",
-   "why": "昨夜睡了约七点九小时，高于近七天均值约六点八小时"
+   "why": "连续两晚睡眠约七至八小时，好于前几晚的六小时出头"
   },
   {
-   "title": "入睡偏晚",
-   "area": 19,
-   "category": "health",
-   "source": "他的睡眠记录",
+   "title": "强光护眼",
+   "area": 22,
+   "category": "weather",
+   "source": "Open-Meteo",
    "url": "",
-   "why": "近五晚多在十点后才睡着，晚于九点的目标"
+   "why": "傍晚直射光强、晴空无云"
   },
   {
-   "title": "节瓜虾米",
-   "area": 29,
-   "category": "dish",
-   "source": "库",
-   "url": "",
-   "why": "午饭偏油，晚饭换一道清淡的节瓜粉丝虾米"
-  },
-  {
-   "title": "圣诞",
-   "area": "festival",
-   "category": "today",
+   "title": "圣诞快乐",
+   "area": 23,
+   "category": "festival",
    "source": "festivals.md",
    "url": "",
-   "why": "今天圣诞节"
+   "why": "今天圣诞"
   },
   {
-   "title": "罗马斗兽场",
-   "area": "world_now",
-   "category": "world",
-   "source": "colosseo.it",
-   "url": "https://colosseo.it/en/visit/opening-times-and-tickets/",
-   "why": "斗兽场十二月二十五日闭馆，罗马此时是圣诞清晨"
-  },
-  {
-   "title": "北野天满宫终天神",
-   "area": "world_now",
-   "category": "world",
-   "source": "京都观光官网",
-   "url": "https://ja.kyoto.travel/event/single.php?event_id=2338",
-   "why": "每年十二月二十五日北野天满宫办一年最后一场天神市"
-  },
-  {
-   "title": "树大招风",
-   "area": 27,
-   "category": "recommend",
-   "source": "金马奖",
+   "title": "林被举高|全屋最高",
+   "area": 20,
+   "category": "thought",
+   "source": "今日",
    "url": "",
-   "why": "二〇一六年银河映像系港片，金马最佳影片"
+   "why": "今日照片一刻"
   },
   {
-   "title": "跃动青春",
+   "title": "宝水",
    "area": 27,
-   "category": "anime",
-   "source": "",
+   "category": "novel",
+   "source": "茅盾文学奖2023",
    "url": "",
-   "why": "二〇二三年温暖的校园日常动画"
+   "why": "乔叶的乡村疗愈长篇"
   },
   {
-   "title": "浪漫沙加",
-   "area": 27,
-   "category": "game",
-   "source": "",
-   "url": "",
-   "why": "一九九二年超任角色扮演老游戏"
-  },
-  {
-   "title": "栾家濑",
-   "area": 27,
-   "category": "poem",
-   "source": "王维辋川集",
-   "url": "",
-   "why": "王维写溪滩白鹭的五绝"
-  },
-  {
-   "title": "Run Rudolph Run",
+   "title": "让雪落下",
    "area": 27,
    "category": "song",
-   "source": "Chuck Berry",
+   "source": "Diana Krall, Christmas Songs",
    "url": "",
-   "why": "午后提神的圣诞摇滚"
-  },
-  {
-   "title": "Pale Blue Eyes",
-   "area": 27,
-   "category": "song",
-   "source": "The Velvet Underground",
-   "url": "",
-   "why": "完美的日子里出现过的歌"
+   "why": "圣诞傍晚的温暖爵士"
   }
  ],
- "text": "圣诞快乐肯明早聊散尽不来\n昨夜睡足节瓜虾米迟到全到\n开窗凉睡蜻蜓开腿福冈明太\n罗马斗兽圣诞闭门神农架林\n沙滩圣诞给源发图自由很贵\n入睡偏晚温澡助眠袜子单只\n火鸡菜汤承山松腿中央咖啡\n京都北野年末古市大理养老\n阳光上床皇后崖港跃动青春\n掖好毯角节拍门将驯鹿快跑\n最小的人梅花十三今月古月\n睡最大床谁敢吵娃月同人换\n阵雨路过费尔黑文浪漫沙加\n只敲三下偷猎保安淡蓝眼睛\n大平层宅聂隐娘娘丰亨豫大\n卫生间大人多我隐富足兴盛"
+ "text": "圣诞快乐问卡礼物一举两失\n明日清淡两晚睡好进度九九\n姜茶暖胃腹式呼吸妙心寺禅\n伦敦塔桥晨街空荡以式早餐\n沙滩圣诞婷周末聊否极更否\n晚饭少盐半蝶拉腿提前没人\n强光护眼冬瓜豆腐西递古村\n开普桌山缆车上山旭山动物\n冰块碰杯东滩泳池宝水宝水\n响成铃铛造越门将让雪落下\n林被举高凯莉弗莱惊蛇入草\n全屋最高车我修好草书矫健\n落日进门十三号滩物怪物怪\n彩球镀金游荡司机梦幻之星\n自驱力强雄辩贝恩洪炉点雪\n没人管你面罩守夜领会极快"
 }

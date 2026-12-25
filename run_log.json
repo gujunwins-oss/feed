@@ -1,5 +1,197 @@
 [
  {
+  "time": "2026-12-25T06:23:00Z (17:23 run; page B 17:53)",
+  "day_type": "Friday, Christmas Day -> home-day rules",
+  "wake_gate": "UP",
+  "health": {
+   "facets": {
+    "sleep_last_h": 7.88,
+    "sleep_7d_h": 6.79,
+    "sleep_28d_h": 7.16,
+    "hrv_7d": 36.7,
+    "hrv_28d": 26.4,
+    "rhr_7d": 59.6,
+    "rhr_28d": 64.1,
+    "stress_index_last": 7.98,
+    "days_since_session": 5,
+    "ctl": 5.68
+   },
+   "finding": "evening verdict: two better nights in a row; rich Christmas lunch -> lighter food tomorrow (first cell 饮食, differs from 睡眠 and 恢复 of the last two runs); home day so no exercise nagging; yin pose for the evening; glare on (sunny, cloudless) -> eye protection in cell 18",
+   "line1_subtopic": "饮食"
+  },
+  "weather": {
+   "source": "Open-Meteo forecast and air quality",
+   "today": "max 18, clear, rain 0%, gusts ~45, AQI 54; tomorrow rain chance 69%",
+   "bom": "nothing for his area",
+   "cfa": "no Total Fire Ban",
+   "thunderstorm_asthma": "forecast page not read; skipped",
+   "pollen": "no readable day forecast; skipped",
+   "cell18": "glare (DNI ~910, cloud ~1%) -> 强光护眼 (second glare cue today, not consecutive)"
+  },
+  "calendar": {
+   "personal": "nothing today; kids outings tomorrow (no preview on a Friday per rule)",
+   "work": "no events"
+  },
+  "work": {
+   "gmail_48h": "only notifications and alerts; no important mail",
+   "cell4": "nearby place"
+  },
+  "money": {
+   "cell2": "耳机打折 (today's confirmed shopping-list deal in deals.txt)",
+   "rate_decision": "none"
+  },
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news December 25 2026",
+    "top_results": [
+     "Owlcat isometric sale 2026 (sale)",
+     "Revenge of the Firstborn announcement (older)",
+     "Top 10 upcoming isometric RPGs 2027"
+    ],
+    "used": null,
+    "rejected_because": "sales or older than 7 days; FM cells filled by role names"
+   },
+   {
+    "area": 5,
+    "query": "Baldur's Gate / Pathfinder / Rogue Trader / Disco Elysium successor news this week",
+    "top_results": [
+     "Larian Divinity interviews (older)",
+     "Baldur's Gate 4 rumours"
+    ],
+    "used": null,
+    "rejected_because": "rumours or older than 7 days"
+   },
+   {
+    "area": 5,
+    "query": "site check: Rock Paper Shotgun RPG news December 2026",
+    "top_results": [
+     "RPGamer round-up Dec 6-13",
+     "PC Gamer December archive"
+    ],
+    "used": null,
+    "rejected_because": "nothing new"
+   },
+   {
+    "area": 2,
+    "query": "Australia news oil price interest rates markets 25 December 2026",
+    "top_results": [
+     "CommBank: Aussie shares flat, oil retreats on peace hopes"
+    ],
+    "used": null,
+    "rejected_because": "no shock for his money or safety"
+   },
+   {
+    "area": "ai",
+    "query": "AI model release / iOS / watchOS news December 24 2026",
+    "top_results": [
+     "Apple 27.3 updates (19 Dec)"
+    ],
+    "used": null,
+    "rejected_because": "older than 48 hours -> AI tip 让它自查"
+   },
+   {
+    "area": 27,
+    "query": "The Secret Agent 2025 Chinese title",
+    "top_results": [
+     "Cannes 2025 best director (cinematropical)",
+     "IMDb"
+    ],
+    "used": null,
+    "rejected_because": "mainland Chinese title not confirmed; picked 宝水 (2023 Mao Dun Prize) instead"
+   },
+   {
+    "area": "world",
+    "query": "Table Mountain Aerial Cableway hours festive season",
+    "top_results": [
+     "tablemountain.net: what time do you open; festive season hints"
+    ],
+    "used": "开普桌山|缆车上山",
+    "rejected_because": null
+   },
+   {
+    "area": 22,
+    "query": "Melbourne pollen forecast / thunderstorm asthma 25 Dec 2026",
+    "top_results": [
+     "melbournepollen.com.au",
+     "health.vic.gov.au forecast page"
+    ],
+    "used": null,
+    "rejected_because": "day forecast not readable from results; skipped, never guessed"
+   }
+  ],
+  "thoughts": {
+   "fresh": "two couplets (ice in the pink sparkling water ringing like a bell; sunset gilding the gold baubles); photo moment 16:05 -> 林被举高|全屋最高; new cold-eye pair 导航绕路|全城同绕 (bank section used up)",
+   "library": "humor bank, explore bank, chengyu, corner pools, 47 pool, dishes library, youth/mind/friends/ai banks",
+   "live": "not used"
+  },
+  "corner": {
+   "circle": [
+    "恬淡虚无",
+    "物我两忘"
+   ],
+   "corner8": "明月松间/清泉石上",
+   "corner1": "真圆",
+   "idioms": [
+    "惊蛇入草|草书矫健",
+    "洪炉点雪|领会极快"
+   ],
+   "pets": [
+    "凯莉弗莱|车我修好",
+    "雄辩贝恩|面罩守夜"
+   ],
+   "zhenyan": "大道无形/生育天地"
+  },
+  "contact": [
+   "丽贝卡",
+   "婷"
+  ],
+  "scores": [
+   {
+    "item": "all cells",
+    "score": "4-5",
+    "replaced": [
+     "先顾自己-like 自己先吃 (same idea 13:23) -> 明日清淡",
+     "恢复很好 (data unchanged, same idea earlier) -> 晚饭少盐",
+     "吃到八分 (7-day tip window) -> 腹式呼吸",
+     "带上墨镜 (exact repeat) -> 强光护眼",
+     "家务恋爱/孪生地球 (24h) -> 黑猫女友/布里丹驴",
+     "风流一代, 生息之地, 狂野时代, 宝石之国, 蓦然回首, 我仍在此 (repeat windows) -> 宝水宝水, 物怪物怪"
+    ]
+   }
+  ],
+  "checks": {
+   "grid12": true,
+   "grid12b": true,
+   "grid21": true,
+   "grid21b": true,
+   "grid21_unique": true,
+   "corner": true,
+   "corner8": true,
+   "corner1": true,
+   "simplified": true,
+   "no_fillers_pointers": true,
+   "pages_unique": true,
+   "no_24h_repeat": true,
+   "youth_in_bank": true,
+   "mind_in_bank": true,
+   "friends_in_bank": true,
+   "ai_cell": true,
+   "money_cell": true,
+   "privacy_scan": true,
+   "fixed_layout": true,
+   "slot_check": true,
+   "required_searches": true,
+   "pets_round_diff_source": true,
+   "idioms_new_30d": true,
+   "recommend_logged": true,
+   "songs_new_artists": true,
+   "festival_checked": true,
+   "weather_cell18": true,
+   "read_all_files": "rules file whole (05:49Z version, cell 17 pools); health folder logs and routines (latest 16:09), moments (16:05 used), interests, music taste and library, member list, pet table, both pets cards (档案-05), humor bank, explore bank, world scenes, health core, dishes library, poem guide, festivals, shopping list, recipes"
+  }
+ },
+ {
   "time": "2026-12-25T05:23:00Z (16:23 run; page B 16:53)",
   "day_type": "Friday, Christmas Day -> home-day rules",
   "wake_gate": "UP",
@@ -9602,267 +9794,6 @@
    "searches_logged": true,
    "privacy": true,
    "first_health_subtopic_new": true
-  }
- },
- {
-  "time": "2026-12-22T21:23:00Z",
-  "day_type": "Wednesday, holiday at family -> home-day rules",
-  "layout": "rules file as of 22 Dec 21:19 incl. GRID21 and GRID21B test files",
-  "wake_gate": "up: up about 06:00 per logs, sleep synced; morning overview already shown at 06:39/07:23",
-  "health": {
-   "facets": {
-    "sleep_last5_h": [
-     8.54,
-     5.99,
-     6.42,
-     6.0,
-     6.38
-    ],
-    "sleep_28d_h": 7.19,
-    "deep_share_last_night": 0.153,
-    "hrv_today": 25,
-    "hrv_7d": 29.0,
-    "hrv_28d": 24.1,
-    "stress_index_today": 9.88,
-    "stress_index_28d": 7.8,
-    "stress_index_sd": 1.4,
-    "rhr_7d": 60.7,
-    "rhr_28d": 64.9,
-    "steps_7d": 5665,
-    "steps_28d": 7100,
-    "ctl": 5.96,
-    "ctl_42d_peak": 8.6,
-    "days_since_session": 3,
-    "min_ge120_7d": 16.5
-   },
-   "finding": "stress index about 1.5 SD above his norm and HRV down from last week -> 身体偏紧 plus a calm breath habit; back sore after floor sitting -> 肾俞松腰 and his own cross-legged observation; good oat breakfast praised; home-day rules: no movement nagging",
-   "line1_subtopic": "压力"
-  },
-  "weather": {
-   "source": "AccuWeather (Open-Meteo daily limit exceeded)",
-   "today": "showers to about 11:00 (70-78%), cooling from 20 to about 14 by evening, gusts about 61-63 km/h from 14:00",
-   "rain_and_gusts": "already shown at 06:39 and 07:23 (within 3 h), not repeated",
-   "bom": "marine wind warning, heatwave warning not for this area",
-   "cfa": "no total fire ban"
-  },
-  "calendar": {
-   "personal": "no events in next 5 days",
-   "work": "no events"
-  },
-  "work": {
-   "gmail_48h": "no important unanswered mail (holiday cc threads, a cold enquiry, notices)",
-   "scholar_alerts": "none new"
-  },
-  "festival": "none today (Christmas Eve not shown the day before)",
-  "moment": "07:43 photo -> fresh 怪念头 pair on page A",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG announcement news December 2026",
-    "top_results": [
-     "Calame launches February 2027 (Nov)",
-     "Wolcen II roadmap (Dec 7)",
-     "Tainted Grail: A King Foretold spring 2027"
-    ],
-    "used": null,
-    "rejected_because": "nothing new within 7 days or not isometric story CRPG; FM slot uses role names"
-   },
-   {
-    "area": 5,
-    "query": "RPG Codex news December 22 2026 (site check RPG Codex)",
-    "top_results": [
-     "only forum index pages"
-    ],
-    "used": null,
-    "rejected_because": "no dated news found"
-   },
-   {
-    "area": 2,
-    "query": "Australia RBA oil price stock market news December 23 2026",
-    "top_results": [
-     "RBA holds at 4.85% (Dec)",
-     "Aussie shares flat, oil retreats on peace hopes"
-    ],
-    "used": null,
-    "rejected_because": "no shock this week"
-   },
-   {
-    "area": 27,
-    "query": "金马奖 2025 最佳剧情片 获奖名单",
-    "top_results": [
-     "金马奖2026得奖名单 善男信女",
-     "金马奖2025 大蒙"
-    ],
-    "used": null,
-    "rejected_because": "both shown in the last 30 days"
-   },
-   {
-    "area": 27,
-    "query": "Goran Bregović Bella Ciao Champagne for Gypsies",
-    "top_results": [
-     "Bregović artist pages",
-     "Bella ciao wiki"
-    ],
-    "used": null,
-    "rejected_because": "cell 朋友再见 shown within 24 h"
-   },
-   {
-    "area": 27,
-    "query": "《蓝眼武士》动画 Netflix 豆瓣",
-    "top_results": [
-     "gcores article",
-     "Empire review",
-     "JustWatch"
-    ],
-    "used": "蓝眼武士",
-    "rejected_because": null
-   }
-  ],
-  "corner": {
-   "circle": [
-    "心平气和",
-    "风调雨顺"
-   ],
-   "idioms": [
-    {
-     "idiom": "掘井及泉",
-     "explanation": "善始善终"
-    },
-    {
-     "idiom": "不愧屋漏",
-     "explanation": "人后守正"
-    }
-   ],
-   "pets": [
-    {
-     "pet": "冷面二号",
-     "line": "心软违规"
-    },
-    {
-     "pet": "狠朱尔斯",
-     "line": "做牧羊人"
-    }
-   ]
-  },
-  "contact": [
-   "婷",
-   "源"
-  ],
-  "recommend": {
-   "A": [
-    "老鹰之歌 (song, angle 11)",
-    "临安春雨 (poem)"
-   ],
-   "B": [
-    "蓝眼武士 (anime 2023)",
-    "短途旅行 (game)"
-   ]
-  },
-  "scores": [
-   {
-    "item": "午后转凉给婷语音天道酬薪",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "身体偏紧肾俞松腰一来三辆",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "盘腿护腰慢吃防撑奥尔维托",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "布达链桥灯映多瑙印度姜奶",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "年尾八天电话问源白手起债",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "燕麦吃对长呼减压周末急事",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "午饭加菜节餐选鱼台北足底",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "惠灵海港风吹人歪昆卡古城",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "姜饼小人全员休假老鹰之歌",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "满盘赛跑防守边锋临安春雨",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "俊的大腿冷面二号掘井及泉",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "桂头等舱心软违规善始善终",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "林抱奶瓶期刊打烊蓝眼武士",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "像抱月亮滑铲保安短途旅行",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "家用跑步狠朱尔斯不愧屋漏",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "晾衣架子做牧羊人人后守正",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "朋友再见/上海外滩",
-    "score": 2,
-    "replaced": true
-   },
-   {
-    "item": "仰卧扭腰/鸽式开臀/海豹伸腰 (practice within 3 days)",
-    "score": 2,
-    "replaced": true
-   }
-  ],
-  "checks": {
-   "grid_shape": true,
-   "simplified": true,
-   "no_fillers": true,
-   "no_pointing": true,
-   "no_dup_in_run": true,
-   "no_repeat_24h": true,
-   "grid21": true,
-   "corner_order": true,
-   "fixed_layout": true,
-   "searches_logged": true,
-   "privacy": true,
-   "slot_check": true
   }
  }
 ]
