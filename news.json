@@ -1,80 +1,40 @@
 {
- "updated": "2026-12-26T15:23:00+11:00",
- "day_type": "Saturday (Boxing Day) home day",
+ "updated": "2026-12-26T05:23:00Z",
+ "day_type": "home",
  "health_status": "ok",
  "items": [
   {
-   "title": "节礼懒觉",
-   "area": 23,
-   "category": "festival",
-   "source": "festivals.md",
+   "title": "无人直升",
+   "area": 2,
+   "category": "big news",
+   "source": "YouTube 听风的蚕 (video 1 h old)",
    "url": "",
-   "why": "节礼日，表里当天一行压成四字"
+   "why": "当天视频主题：航展上的高速无人直升机"
   },
   {
-   "title": "早餐满分",
-   "area": 19,
-   "category": "饮食",
-   "source": "food-log",
-   "url": "",
-   "why": "早餐坚果配酸奶小黄瓜番茄，原样食物"
-  },
-  {
-   "title": "晚饭少酱",
-   "area": 19,
-   "category": "饮食",
-   "source": "food-log",
-   "url": "",
-   "why": "午饭酱料偏油，晚饭清一点"
-  },
-  {
-   "title": "睡眠渐短",
-   "area": 19,
-   "category": "趋势",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "近七晚平均约六点六小时，比前一周约八小时少约百分之十七"
-  },
-  {
-   "title": "拿骚湾街",
-   "area": 28,
-   "category": "world",
-   "source": "festivals.md + search",
-   "url": "",
-   "why": "巴哈马节礼日狂欢游行凌晨开始，当地此刻深夜鼓队集结"
-  },
-  {
-   "title": "波塔灵顿",
-   "area": 28,
-   "category": "nearby",
-   "source": "visitgeelongbellarine.com.au",
-   "url": "",
-   "why": "十二月三十一日晚九点半海滨家庭烟花，无酒精"
-  },
-  {
-   "title": "谷歌新模",
-   "area": 41,
-   "category": "ai",
-   "source": "TechTarget",
-   "url": "",
-   "why": "双子座氦模型十二月十八日发布"
-  },
-  {
-   "title": "手表预警",
-   "area": 41,
-   "category": "tech",
-   "source": "Android Headlines",
-   "url": "",
-   "why": "手表系统新版加入带地图的安全预警"
-  },
-  {
-   "title": "圣杯终章",
+   "title": "黑暗异端",
    "area": 5,
    "category": "game",
-   "source": "InvenGlobal",
-   "url": "",
-   "why": "污痕圣杯独立终章十二月十五日公布，明年春季上电脑"
+   "source": "turnbasedlovers.com",
+   "url": "https://turnbasedlovers.com/lists/top-10-upcoming-isometric-turn-based-rpgs-to-watch-in-2027/",
+   "why": "Owlcat 新等距角色扮演，未定档"
+  },
+  {
+   "title": "腾讯新模",
+   "area": 40,
+   "category": "ai",
+   "source": "nocode.mba",
+   "url": "https://www.nocode.mba/ai-release-tracker/2026/12",
+   "why": "十二月二十四日开源新模型"
+  },
+  {
+   "title": "百森换帅",
+   "area": 41,
+   "category": "work",
+   "source": "AACSB",
+   "url": "https://www.aacsb.edu/insights/articles/2026/12/people-and-places-december-2026",
+   "why": "商学院新校长任命"
   }
  ],
- "text": "节礼懒觉卡年后约爱拼才贷\n早餐满分晚饭少酱关机就来\n带瓶水走饭后慢走太湖三白\n拿骚湾街鼓手集结蒙特修院\n五天跨年约源下周学海无岸\n提踵练腿家人同桌拖完就洒\n姜葱蒸鱼番茄正红巴黎古馆\n维港天星渡轮穿梭成都药膳\n床单鼓帆心理安全普世语言\n院子出海补位司机读渡汉江\n不限流量槙岛圣护坎止流行\n超量限速纸书胜屏顺势进退\n海先变灰美校裁员惑星奇航\n雨还没到高位压迫上上下下\n回头再说冲动哪吒心坚石穿\n再也不提火轮送货志坚事成"
+ "text": "周六廿六满天阴云无人直升\n阵风不小重庆武隆吉朗海滨\n宜栽花草伏见稻荷散步打卡\n恢复到位睡眠欠账黑豆加分\n步数持平溶洞火锅跨年烟花\n忌去捕鱼大大吉签超人挺背\n融心开肩坡道冲刺鞋放门口\n噘嘴慢呼贼遗窗月风在屋檐\n年中买电电费比价睡前备衣\n帕金森律走进房间收银断网\n星垂平野熟能生懒约尼克走\n带把椅子挨光十分身段妖娆\n攀树而上时多活慢忘了干啥\n现金复活月涌大江轮到就崩\n百森换帅抽查口试柠檬市场\n精确报价放任最差本日公休"
 }

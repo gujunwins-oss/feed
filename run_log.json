@@ -1,5 +1,174 @@
 [
  {
+  "time": "2026-12-26T05:23:00Z",
+  "day_type": "Saturday after Boxing Day -> home-day rules",
+  "wake_gate": "UP (care log 07:45, sleep synced)",
+  "rules_file": "watch-face-rules.md (modified 05:21Z) read whole, ends with END OF RULES; first run on TODAY ROW (calendar rotation, sky, big news, outdoor, almanac, temple lot) and money cells",
+  "health": {
+   "facets": {
+    "sleep_last_h": 6.67,
+    "sleep_7d_vs_prev7_pct": -12.2,
+    "hrv_last": 50,
+    "hrv_7d": 39.0,
+    "hrv_prev7": 25.6,
+    "rhr_7d_vs_prev7_pct": -6.4,
+    "steps_7d_vs_prev7_pct": 0.5,
+    "walk_today_min": 26
+   },
+   "finding": "26-min walk logged 15:20 after 6 quiet days (praise, no more movement nagging); HRV well above baseline -> recovered; sleep 6.7 h and 7-day mean down 12% -> sleep debt; lunch bowl with black beans praised; trend rotates to steps (flat)",
+   "line1_subtopic": "活动"
+  },
+  "weather": {
+   "now": "overcast 100%, wind 27 km/h gusts 54, 19C",
+   "rain": "46-55% 19:00-21:00 (<60)",
+   "uv_now": 2,
+   "aqi": 52,
+   "bom": "no warning for his area (marine wind, Gippsland floods only)",
+   "cfa": "Central Moderate, no TFB",
+   "pollen": "not read this run",
+   "cell2": "满天阴云",
+   "cell4": "阵风不小 (gusts 45-59 band)",
+   "cell34": "趁干出门"
+  },
+  "calendar": {
+   "personal": "tomorrow two kids outings (first choice 10:00); line 1 alternates -> this run Gregorian calendar 周六廿六",
+   "work": "fetched: no events"
+  },
+  "work": {
+   "gmail_48h": "no important unreplied mail",
+   "cell25": "leadership finding 放任最差 (Skogstad et al. 2007)"
+  },
+  "almanac": {
+   "cnlunar_good": "栽种 etc",
+   "shown": "宜栽花草/忌去捕鱼 (matches check values)"
+  },
+  "temple_lot": "inari 伏见稻荷/大大吉签 (matches check value)",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news December 26 2026",
+    "top_results": [
+     "Owlcat isometric sale (sale, excluded)",
+     "Top 10 upcoming isometric RPGs 2027 (5 Nov 2026)"
+    ],
+    "used": "黑暗异端 (nearest announcement)",
+    "rejected_because": "nothing within 3 days"
+   },
+   {
+    "area": 5,
+    "query": "PC RPG strategy game announcement this week December 2026",
+    "top_results": [
+     "Turn Based Lovers 12 Dec 2026 list",
+     "RPGamer round-up 6-13 Dec 2026"
+    ],
+    "used": null,
+    "rejected_because": "older than 3 days or already shown"
+   },
+   {
+    "area": 2,
+    "query": "world news December 26 2026 biggest story",
+    "top_results": [
+     "Nhan Dan brief (2025 page, stale)"
+    ],
+    "used": null,
+    "rejected_because": "no qualifying 2026 story; line 3 took the 听风的蚕 video subject"
+   },
+   {
+    "area": "ai",
+    "query": "AI model release news December 25 26 2026",
+    "top_results": [
+     "nocode.mba tracker: Tencent Hy4.1 flash 24 Dec, Kimi K3.2 Flash 22 Dec"
+    ],
+    "used": "腾讯新模",
+    "rejected_because": null
+   },
+   {
+    "area": "deals",
+    "query": "best time of year to buy in Australia EOFY CHOICE",
+    "top_results": [
+     "CHOICE: EOFY sales 2026"
+    ],
+    "used": "年中买电",
+    "rejected_because": null
+   },
+   {
+    "area": "work",
+    "query": "university professor management OB job cuts OR hiring December 2026",
+    "top_results": [
+     "Cambridge Judge OB post (no dates, stale)",
+     "AACSB People and Places 21 Dec 2026"
+    ],
+    "used": "百森换帅",
+    "rejected_because": null
+   },
+   {
+    "area": "ai-games",
+    "query": "AI NPC game feature December 2026",
+    "top_results": [
+     "Computer Weekly: AI teammates will actually listen",
+     "Ubisoft Teammates (Nov 2025, too old)"
+    ],
+    "used": "智能队友",
+    "rejected_because": null
+   }
+  ],
+  "thoughts": {
+   "fresh": "poem 风在屋檐/学吹口哨; singles 熟能生懒, 轮到就崩 (bank singles used up); 冷眼 收银断网/现金复活; 定律 帕金森律/时多活慢",
+   "library": "chengyu, humor bank 怪念头, guocui pool, corner pools, banks",
+   "live": "not used"
+  },
+  "corner": {
+   "circle": [
+    "清静无为",
+    "诸邪退散"
+   ],
+   "corner8": "心无挂碍/无有恐怖",
+   "corner1": "毅宁",
+   "idiom": "鸿案鹿车|夫妻相敬",
+   "pet": "修普诺斯",
+   "pet_line": "眼皮归我 (the god of sleep claims his eyelids tonight)",
+   "zhenyan": "星垂平野/月涌大江"
+  },
+  "contact": [
+   "尼克"
+  ],
+  "recommend": {
+   "grid21b": [
+    "本日公休 (Day Off, 2023)",
+    "春江花月",
+    "昏迷初醒 (Explosions in the Sky)",
+    "拆除拆除 (Los Saicos, Demolición)",
+    "日本沉没 (Japan Sinks: 2020, Yuasa)",
+    "银河战士 (Metroid)"
+   ]
+  },
+  "notes": "nearby candidates near home used within 10 days, so the NYE fireworks event (2nd showing) took lines 7/17; TRAINING pool and eating-trick bank still small; first entries of yiji_log, air_log, dinner_log, updates_log, when_to_buy_bank",
+  "scores": [
+   {
+    "item": "all cells",
+    "score": "4-5",
+    "replaced": [
+     "双吸长叹 (shown today)",
+     "靠墙静蹲, 臀桥练臀, 承山松腿 (recent)",
+     "贝尔斯滩 (within 10 days)",
+     "走走停停 (contains 走走 filler)",
+     "情感价值, 边水往事, 日挂中天 (within 30 days)"
+    ]
+   }
+  ],
+  "checks": {
+   "grid21_40x4": true,
+   "grid21b_40x4": true,
+   "placeholders": true,
+   "no_dup_cells": true,
+   "simplified": true,
+   "no_fillers": true,
+   "guocui_differ": true,
+   "grid12_8x12": true,
+   "corner_shapes": true
+  }
+ },
+ {
   "time": "2026-12-26T04:23:00Z",
   "day_type": "Saturday, Boxing Day -> home-day rules",
   "wake_gate": "UP (care log 07:45, sleep synced)",
@@ -9457,219 +9626,6 @@
    "grid12_8x12": true,
    "grid21_24x4": true,
    "corner_files": true,
-   "simplified": true,
-   "no_fillers_pointing": true,
-   "no_dup_within_pages": true,
-   "no_dup_24h": true,
-   "privacy": true,
-   "layout": true,
-   "slot_check": true,
-   "searches_logged": true,
-   "read_all_files": true,
-   "wake_gate_quiet": true,
-   "pets_new_round_diff_source": true,
-   "idioms_new_30d": true,
-   "explore_new_20d": true,
-   "recommend_logged": true,
-   "songs_new_artists": true,
-   "festival_checked": true,
-   "pre_wake_cells_whole": true
-  }
- },
- {
-  "time": "2026-12-23T19:23:00Z",
-  "day_type": "Thursday, Christmas Eve, holiday with family -> home-day rules",
-  "layout": "rules file 23 Dec 10:00Z",
-  "wake_gate": "not up (no log entry dated today, no sleep or steps synced for today) -> HEALTH cells are a four-cell poem on both pages and grid21 cells 9-12",
-  "health": {
-   "facets": {
-    "sleep_last3_h": [
-     6.4,
-     6.0,
-     6.4
-    ],
-    "sleep_7d_h": 7.07,
-    "sleep_28d_h": 7.16,
-    "hrv_last": 25,
-    "hrv_7d": 28.7,
-    "hrv_28d": 24.4,
-    "rhr_7d": 60.3,
-    "rhr_28d": 64.6,
-    "steps_7d": 5612,
-    "steps_28d": 6992,
-    "stress_index_last": 9.9,
-    "ctl": 5.82,
-    "ctl_42d_peak": 8.6,
-    "days_since_session": 4
-   },
-   "finding": "computed; not shown before he is up (short nights, recovery still above baseline, no session since 20 Dec)",
-   "line1_subtopic": null
-  },
-  "weather": {
-   "source": "AccuWeather (Open-Meteo daily limit exceeded)",
-   "today": "cloudy 13 now, max about 19, gusts to 56 km/h, UV extreme around midday, no rain",
-   "bom": "marine wind warning; heatwave warning not for his district",
-   "cfa": "Central moderate, no Total Fire Ban",
-   "note": "no danger item before he is up"
-  },
-  "calendar": {
-   "personal": "Google Calendar connector: no events 24-26 Dec (iCal address refused automated request)",
-   "work": "no events"
-  },
-  "work": {
-   "gmail_48h": "tutor allocation question from a colleague still unanswered -> 助教待定 (A) / 阿克来信 (B); rest newsletters and notices",
-   "scholar_alerts": "none new"
-  },
-  "festival": "no row for 24 Dec; TODAY uses New Year countdown (A) and post-solstice daylight fact (B)",
-  "moment": "no unused moment within 3 hours",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news December 2026",
-    "top_results": [
-     "Swordhaven full launch target December",
-     "Owlcat isometric sale 2026",
-     "Top 10 upcoming isometric RPGs 2027"
-    ],
-    "used": null,
-    "rejected_because": "nothing new within 7 days; FM slot filled by role names"
-   },
-   {
-    "area": 5,
-    "query": "Pillars of Eternity / Pathfinder / Rogue Trader / Baldur's Gate update this week (site check PC Gamer)",
-    "top_results": [
-     "PC Gamer: December updates and expansions 2026",
-     "Rogue Trader final DLC release date",
-     "Owlcat updates for 2027"
-    ],
-    "used": null,
-    "rejected_because": "older than 7 days or business news"
-   },
-   {
-    "area": 2,
-    "query": "RBA oil price Iran markets news 24 December 2026",
-    "top_results": [
-     "CommBank commodity view Dec 2026: oil stabilises"
-    ],
-    "used": null,
-    "rejected_because": "no shock this week"
-   },
-   {
-    "area": 27,
-    "query": "2025 金马奖 最佳剧情片 得主",
-    "top_results": [
-     "hk01: 金马奖2026《善男信女》夺剧情片",
-     "hk01: 金马奖2025《大濛》夺最佳电影"
-    ],
-    "used": "善男信女",
-    "rejected_because": null
-   },
-   {
-    "area": 27,
-    "query": "2026 戛纳 金棕榈 中文片名",
-    "top_results": [
-     "蒙吉《峡湾》二封金棕榈 (2026-05-24)"
-    ],
-    "used": null,
-    "rejected_because": "峡湾 shown 21 Dec (30-day window)"
-   },
-   {
-    "area": 27,
-    "query": "所罗门之钥 / 沙罗曼蛇 FC Konami 1986",
-    "top_results": [
-     "Wikipedia Solomon's Key",
-     "zhwiki 所罗门之匙"
-    ],
-    "used": "沙罗曼蛇",
-    "rejected_because": null
-   },
-   {
-    "area": 27,
-    "query": "Corelli Christmas Concerto Op 6 No 8 I Musici",
-    "top_results": [
-     "Wikipedia Christmas Concerto",
-     "Apple Music Concerto Grosso No. 8"
-    ],
-    "used": "圣诞协奏",
-    "rejected_because": null
-   }
-  ],
-  "thoughts": {
-   "fresh": "two pre-wake four-cell poems, two couplets",
-   "library": "humor bank, explore bank, chengyu, corner pools",
-   "live": "not used"
-  },
-  "corner": {
-   "circle": [
-    "天地自然",
-    "平安喜乐"
-   ],
-   "corner8": [
-    "金光速现/覆护真人"
-   ],
-   "corner1": [
-    "露和"
-   ],
-   "idioms": [
-    {
-     "idiom": "浮瓜沉李",
-     "explanation": "暑天消夏"
-    },
-    {
-     "idiom": "拨云睹日",
-     "explanation": "豁然开朗"
-    }
-   ],
-   "pets": [
-    {
-     "pet": "约翰威克",
-     "line": "狗我罩着"
-    },
-    {
-     "pet": "丧波杰克",
-     "line": "酒都归我"
-    }
-   ]
-  },
-  "contact": [
-   "源",
-   "丽贝卡"
-  ],
-  "recommend": {
-   "grid12": [
-    "善男信女 (film 2026)",
-    "电脑线圈 (anime 2007)",
-    "沙罗曼蛇 (game 1986)",
-    "酬张少府 (poem, 王维)"
-   ],
-   "grid21b": [
-    "圣诞协奏 (moment)",
-    "黑水河畔 (new artist, angle 16)"
-   ]
-  },
-  "scores": [
-   {
-    "item": "all 96 cells",
-    "score": "4-5",
-    "replaced": [
-     "一信待回 (shown within 24h)",
-     "幸福之路, 峡湾 (recommended within 30 days)",
-     "落语心中 (anime within 60 days)",
-     "辋川闲居 (poem within 90 days)",
-     "天堂阶梯 (already in songs.txt)",
-     "奶瓶, 叠, 南风 images (within 7 days)",
-     "婴式松背, 鸽式开臀 and other practices (within 3 days)",
-     "影子前锋 and other roles (within 21 days)",
-     "乾 (t2s converts it)",
-     "赛场输球 (unsure true)"
-    ]
-   }
-  ],
-  "checks": {
-   "grid12_8x12": true,
-   "grid21_24x4": true,
-   "corner_6_BBAAAB": true,
-   "corner8_corner1": true,
    "simplified": true,
    "no_fillers_pointing": true,
    "no_dup_within_pages": true,

@@ -1,2 +1,3 @@
 2026-12-26|生成世界|OpenAI GPT-Ada (Voyager programme) builds editable 3D game worlds, 21 Dec 2026|Wccftech, 21 Dec 2026
 2026-12-26|燕云智聊|Where Winds Meet (燕云十六声) open-ended AI chat with NPCs; page updated 1 Dec 2026|Notebookcheck (updated 2026-12-01)
+2026-12-26|智能队友|AI teammates that follow voice commands in games|Computer Weekly news 366642940 (date not confirmed)

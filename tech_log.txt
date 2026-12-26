@@ -1,2 +1,3 @@
 2026-12-26|健康年龄|iOS 27.3 (14 Dec 2026) revamped Health app with Health Age|Macworld, 14 Dec 2026
 2026-12-26|手表预警|watchOS 27.3 (15 Dec 2026) adds Enhanced Safety Alerts with a map of the area at risk|Android Headlines 15 Dec 2026
+2026-12-26|克隆嗓音|AI voice-cloning scam warning (no fresh device news within 48 h)|Scamwatch AI scams guidance
