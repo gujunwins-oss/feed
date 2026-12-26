@@ -1,5 +1,164 @@
 [
  {
+  "time": "2026-12-26T21:23:00Z (08:23 run)",
+  "day_type": "Sunday -> home-day rules",
+  "wake_gate": "UP (care-log and sleep-routine entries dated today 08:19 say he just woke; last night's sleep synced to intervals.icu) -> first run after he is up: normal mix, sleep verdict in health cells",
+  "rules_file": "watch-face-rules.md (modified 2026-12-26 07:04Z) downloaded whole, ends with END OF RULES",
+  "health": {
+   "facets": {
+    "sleep_last_night_h": 7.25,
+    "sleep_7d_vs_prev7_pct": -13.1,
+    "hrv_7d": 43.6,
+    "hrv_28d": 28.0,
+    "rhr_7d": 61.3,
+    "rhr_28d": 64.1,
+    "baevsky_7d_vs_prev7_pct": -11.8,
+    "steps_7d": 5635,
+    "min_ge_120_last7d": "6 (run 19 Dec), 1.4 (strength 19 Dec), 0 (walks 20 and 26 Dec)"
+   },
+   "finding": "sleep verdict 睡足七时; recovery high (HRV well above own baseline) 恢复满格; resting HR at or below baseline 心率安稳; vegetables logged at every meal yesterday 蔬菜够数; trend cell rotates to stress index (down 11.8 percent) 压力渐降; home day so no movement nagging",
+   "line1_subtopic": "睡眠"
+  },
+  "weather": {
+   "source": "Open-Meteo daily limit exceeded after two retries -> met.no; Open-Meteo air API us_aqi about 30",
+   "bom": "no warning for his area (Gippsland floods only)",
+   "cfa": "Central no TFB, Moderate",
+   "cell2": "午前小雨 (light rain 10-11, within 3 h)",
+   "cell34": "出门带伞"
+  },
+  "calendar": {
+   "personal": "two kids outings today; first run after up -> line 1 shows the preferred one, 十点木马",
+   "work": "fetched; no events"
+  },
+  "work": {
+   "gmail_48h": "no important unreplied mail (only account notices); no scholar alerts",
+   "cell25": "leadership 辱虐管理 (bank exhausted in 21-day window; longest ago)"
+  },
+  "line3": "hour 8 -> TODAY IN HISTORY: 巴斯德生 (Louis Pasteur born 27 Dec 1822; en and zh Wikipedia agree); Wikimedia API rate-limited, en.wikipedia REST feed used",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news December 27 2026",
+    "top_results": [
+     "Owlcat Isometric Sale 2026 (undated)",
+     "Turn Based Lovers upcoming 2027 list"
+    ],
+    "used": null,
+    "rejected_because": "nothing within 3 days"
+   },
+   {
+    "area": 5,
+    "query": "PC RPG game announced news December 26 2026",
+    "top_results": [
+     "Roadless text RPG (rpgsite, 4 Dec 2026)",
+     "Tactics Wanderer strategy RPG announced for PC (VGChartz, date not stated)"
+    ],
+    "used": "浪人战棋",
+    "rejected_because": null
+   },
+   {
+    "area": 2,
+    "query": "world news December 27 2026",
+    "top_results": [
+     "undated bulletins and 2025 pages"
+    ],
+    "used": null,
+    "rejected_because": "nothing verified within 24 h that hits his money or safety"
+   },
+   {
+    "area": "ai",
+    "query": "AI model release announced December 26 2026",
+    "top_results": [
+     "nocode.mba tracker: Ling-3.3-flash 26 Dec 2026",
+     "FourWeekMBA 7 models 11-21 Dec"
+    ],
+    "used": "百灵新版",
+    "rejected_because": null
+   },
+   {
+    "area": "tech",
+    "query": "iOS watchOS update released December 2026 new feature",
+    "top_results": [
+     "Android Headlines 15 Dec 2026 watchOS 27.3",
+     "Macworld iOS 27.3 feature drop"
+    ],
+    "used": "一句多控",
+    "rejected_because": null
+   },
+   {
+    "area": "fm",
+    "query": "FM27 tactic download December 2026 fmscout",
+    "top_results": [
+     "The Central Lock strikerless 4-2-2-2 (1 Dec 2026)"
+    ],
+    "used": "无锋阵型 (classic term fallback)",
+    "rejected_because": "post older than 14 days"
+   },
+   {
+    "area": "work",
+    "query": "university professor hiring OR job cuts news December 2026 higher education",
+    "top_results": [
+     "Higher Ed Dive faculty topic pages",
+     "THE November cuts piece (date unknown)"
+    ],
+    "used": "暂无新讯",
+    "rejected_because": "nothing dated within 14 days"
+   },
+   {
+    "area": "deals",
+    "query": "ozbargain top deals 27 December 2026 headphones laptop half price",
+    "top_results": [
+     "TechRadar Boxing Day live pages"
+    ],
+    "used": null,
+    "rejected_because": "no OzBargain post with confirmed votes and half price in his kinds"
+   }
+  ],
+  "thoughts": {
+   "fresh": "poem 云攒着雨/先让鸟唱; 冷眼 雨伞护人/自己全湿; singles 积少成少, 到场就雨 (bank singles all used within 14 days); pet line 云当阳伞",
+   "library": "humor-bank 魔鬼辞典 静音模式/全场尴尬, 怪念头 菜谱上的/适量最难; chengyu 黄绢幼妇; guocui; corner pools; banks",
+   "live": "no new moments.md line within 3 h"
+  },
+  "corner": {
+   "circle": [
+    "笑门来福",
+    "阖家欢乐"
+   ],
+   "corner8": "家人闲坐/灯火可亲",
+   "corner1": "醒暖",
+   "idiom": "黄绢幼妇|绝妙隐语",
+   "explanation": "曹娥碑隐语，黄绢幼妇即绝妙二字",
+   "pet": "娇夏提雅",
+   "pet_line": "云当阳伞 (a vampire who shuns the sun welcomes a cloudy morning)",
+   "zhenyan": "风调雨顺/五谷丰登"
+  },
+  "scores": [
+   {
+    "item": "all cells",
+    "score": "4-5",
+    "replaced": [
+     "several bank cells (when-to-buy, hacks, ai, jobs, leadership, friends) exhausted in their windows -> longest ago used, one new jobs item 改写邮件 added",
+     "guocui, seduction, fengyue, beauty picked from items never shown",
+     "反向鸡汤 and 墨菲 singles written fresh"
+    ]
+   }
+  ],
+  "checks": {
+   "grid21_40x4": true,
+   "grid21b_40x4": true,
+   "corner_shapes": true,
+   "simplified": true,
+   "no_fillers": true,
+   "no_dup_cells": true,
+   "guocui_differ": true,
+   "grid12_8x12": true,
+   "pairs_10_apart": true,
+   "privacy_scan": true,
+   "searches_logged": true,
+   "no_24h_repeats": "true except persistent cells by rule, 年末买车 (bank exhausted) and 暂无新讯"
+  }
+ },
+ {
   "time": "2026-12-26T20:23:00Z (07:23 run)",
   "day_type": "Sunday -> home-day rules",
   "wake_gate": "NOT UP (no health-folder file changed since yesterday, no sleep or steps for today in intervals.icu) -> top lines 11-14 are a four-cell poem",
@@ -9187,204 +9346,6 @@
      "纽约洛克, 札幌, 西安, 成都, 狮城, 西贡 (city within 3 days)",
      "剁椒蒸鱼 (within 30 days)",
      "杏子上市 (shown today)"
-    ]
-   }
-  ],
-  "checks": {
-   "grid12": true,
-   "grid12b": true,
-   "grid21": true,
-   "grid21b": true,
-   "grid21_unique": true,
-   "pages_unique_no_cross": true,
-   "corner": true,
-   "corner8": true,
-   "corner1": true,
-   "simplified": true,
-   "no_fillers_pointers": true,
-   "no_24h_repeats": true,
-   "privacy_scan": true,
-   "slot_check": true,
-   "fixed_layout": true,
-   "health_first_subtopic_differs": true,
-   "logs_appended": true,
-   "required_searches": true,
-   "read_all_files": true,
-   "festival_none_today": true,
-   "pet_new_round_member_and_new_line": true,
-   "private_or_secret_in_public_file": false
-  }
- },
- {
-  "time": "2026-12-24T03:23:00Z",
-  "day_type": "Thursday, Christmas Eve, holiday with family -> home-day rules",
-  "layout": "rules file 24 Dec 01:00Z",
-  "wake_gate": "up: logs show he got up 08:45; normal mix",
-  "health": {
-   "facets": {
-    "sleep_last_night_h": 6.99,
-    "sleep_score": 80,
-    "rhr_7d": 59.8,
-    "rhr_28d": 64.3,
-    "steps_7d": 5311,
-    "steps_28d": 6697,
-    "ctl": 5.82,
-    "ctl_peak42": 8.6,
-    "days_since_session": 4,
-    "stress_index_today": 5.1
-   },
-   "finding": "afternoon facet: fitness trend dipping (CTL 5.8 vs 42-day peak 8.6, 4 days since last session) -> resume after the holidays, no nagging on a home day; both meals today had vegetables; shower due per self-care log; wrist-free wall sit and side-lying leg raise",
-   "line1_subtopic": "趋势"
-  },
-  "weather": {
-   "source": "Open-Meteo, BOM RSS, CFA RSS",
-   "today": "drizzle, max about 17 (about 6 below December normal), rain chance about 70% to 17:00 easing by 21:00, gusts mid-50s",
-   "tomorrow": "max about 18, rain 0%, UV about 9",
-   "bom": "marine wind warning; flood watch for another region",
-   "cfa": "Central moderate, no TFB"
-  },
-  "calendar": {
-   "personal": "iCal fetched: no events 24-26 Dec",
-   "work": "iCal fetched: no events"
-  },
-  "work": {
-   "gmail_48h": "colleague tutor-allocation question still unanswered; rest notices",
-   "scholar_alerts": "none new"
-  },
-  "festival": "no row for 24 Dec; Christmas not shown the day before",
-  "moment": "no new moment since 12:40 (already used)",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news December 24 2026",
-    "top_results": [
-     "Owlcat Isometric Sale 2026",
-     "Top 10 upcoming isometric RPGs 2027",
-     "Revenge of the Firstborn overview"
-    ],
-    "used": null,
-    "rejected_because": "sales, lists or older than 7 days"
-   },
-   {
-    "area": 5,
-    "query": "Pathfinder Rogue Trader Owlcat Pillars Eternity new RPG announcement December 2026",
-    "top_results": [
-     "Owlcat plans more CRPGs (older)",
-     "Owlcat reveals updates for 2027"
-    ],
-    "used": null,
-    "rejected_because": "older than 7 days; FM cells filled by role names"
-   },
-   {
-    "area": 5,
-    "query": "RPGWatch news Christmas 2026 RPG (site check)",
-    "top_results": [
-     "RPGamer round-up Dec 13-20",
-     "Turn-based RPGs to play Dec 19"
-    ],
-    "used": null,
-    "rejected_because": "round-ups older or not CRPG news"
-   },
-   {
-    "area": 2,
-    "query": "Australia markets oil price RBA news December 24 2026",
-    "top_results": [
-     "CommBank: shares inch lower after RBA hold",
-     "CommBank: oil retreats on peace hopes"
-    ],
-    "used": null,
-    "rejected_because": "no shock this week"
-   },
-   {
-    "area": 27,
-    "query": "Sound of Falling Cannes 2025 jury prize",
-    "top_results": [
-     "Cannes jury prize Sound of Falling"
-    ],
-    "used": null,
-    "rejected_because": "shown within 30 days"
-   },
-   {
-    "area": 27,
-    "query": "Fallen Leaves Kaurismaki Cannes jury prize 2023",
-    "top_results": [
-     "Wikipedia Fallen Leaves",
-     "festival-cannes.com jury prize"
-    ],
-    "used": "枯叶",
-    "rejected_because": null
-   },
-   {
-    "area": 27,
-    "query": "忍者与极道 动画 2025",
-    "top_results": [
-     "natalie.mu",
-     "at-s.com 忍者と極道 第1期"
-    ],
-    "used": "忍者与极道",
-    "rejected_because": null
-   },
-   {
-    "area": 27,
-    "query": "Ghost Cat Anzu Chinese title",
-    "top_results": [
-     "Apple TV 猫妖小杏"
-    ],
-    "used": null,
-    "rejected_because": "mainland title not confirmed; shown within 60 days"
-   },
-   {
-    "area": 27,
-    "query": "Rocket Knight Adventures 1993 Konami",
-    "top_results": [
-     "Wikipedia Rocket Knight Adventures",
-     "Sega Retro"
-    ],
-    "used": "火箭骑士",
-    "rejected_because": null
-   },
-   {
-    "area": 27,
-    "query": "Darker than Black 2007 BONES",
-    "top_results": [
-     "moegirl 黑之契约者"
-    ],
-    "used": null,
-    "rejected_because": "kept for a later run"
-   }
-  ],
-  "thoughts": {
-   "fresh": "two couplets (umbrella dripping, gift ribbon); four humour singles compressed from bank pairs",
-   "library": "humor bank, explore bank, chengyu, corner pools, 47 pool",
-   "live": "not used"
-  },
-  "corner": {
-   "circle": [
-    "吉祥如意",
-    "福满乾坤"
-   ],
-   "corner8": "五福临门/喜气盈门",
-   "corner1": "毅悦",
-   "idioms": [
-    "士饱马腾|兵精粮足",
-    "众川赴海|众力汇聚"
-   ],
-   "pets": [
-    "话痨死侍|四字憋屈",
-    "普雷斯丽|衣品堪忧"
-   ]
-  },
-  "scores": [
-   {
-    "item": "all cells",
-    "score": "4-5",
-    "replaced": [
-     "就是这样 (pointing word)",
-     "空袜挂床, 松针轻落 (stocking and pine images within 7 days)",
-     "桥式提臀, 婴式松背 (within 3 days)",
-     "贝尔海滩, 冒险乐园 (within 10 days)",
-     "秘密特工, 坠落之声, 乒乓, 积雨辋川, 问刘十九 (within windows)",
-     "坂本日常 (seen)"
     ]
    }
   ],

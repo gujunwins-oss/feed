@@ -1,56 +1,64 @@
 {
- "updated": "2026-12-26T20:23:00Z",
- "day_type": "Sunday -> home-day rules; before he is up (wake gate)",
+ "updated": "2026-12-26T21:23:00Z",
+ "day_type": "Sunday (home day)",
  "health_status": "ok",
  "items": [
   {
-   "title": "圣杯新作",
-   "area": 5,
-   "category": "game news",
-   "source": "KeenGamer",
-   "url": "https://www.keengamer.com/articles/news/tainted-grail-a-king-foretold-is-the-series-final-big-adventure-coming-spring-2027/",
-   "why": "圣杯系列新作定于明年春季登陆电脑"
-  },
-  {
-   "title": "达尔文航",
+   "title": "巴斯德生",
    "area": 0,
    "category": "today in history",
-   "source": "general knowledge, HMS Beagle sailed 27 Dec 1831",
-   "url": "",
-   "why": "一八三一年今天小猎犬号载达尔文启航"
+   "source": "Wikipedia On this day (en, zh)",
+   "url": "https://en.wikipedia.org/wiki/Louis_Pasteur",
+   "why": "一八二二年今天巴斯德出生"
   },
   {
-   "title": "深求新版",
+   "title": "浪人战棋",
+   "area": 5,
+   "category": "game news",
+   "source": "VGChartz",
+   "url": "https://www.vgchartz.com/article/467890/strategy-rpg-tactics-wanderer-announced-for-pc/",
+   "why": "经典风格战棋角色扮演新作公布登陆电脑"
+  },
+  {
+   "title": "百灵新版",
    "area": 0,
    "category": "AI news",
-   "source": "FourWeekMBA",
-   "url": "https://fourweekmba.com/ai-model-releases-december-2026-seven-in-11-days/",
-   "why": "深度求索十二月十四日更新模型"
+   "source": "nocode.mba AI release tracker",
+   "url": "https://www.nocode.mba/ai-release-tracker/2026/12",
+   "why": "蚂蚁百灵模型发布新版开放权重"
   },
   {
-   "title": "星际机胜",
+   "title": "一句多控",
    "area": 0,
-   "category": "AI and games",
-   "source": "Nature",
-   "url": "https://doi.org/10.1038/s41586-019-1724-z",
-   "why": "人工智能在星际争霸二达到宗师水平"
+   "category": "tech",
+   "source": "Android Headlines",
+   "url": "https://www.androidheadlines.com/2026/12/watchos-27-3-is-here-minus-the-two-features-everyone-was-talking-about.html",
+   "why": "手表新系统一句话可控制多个家电"
   },
   {
-   "title": "步数持平",
+   "title": "睡足七时",
    "area": 19,
-   "category": "health trend",
+   "category": "health",
    "source": "intervals.icu",
    "url": "",
-   "why": "近七天步数与前七天相差不到百分之五"
+   "why": "昨晚睡了约七小时十五分"
   },
   {
-   "title": "上午小雨",
+   "title": "午前小雨",
    "area": 22,
    "category": "weather",
-   "source": "met.no",
+   "source": "met.no (Open-Meteo over limit)",
    "url": "",
-   "why": "上午十点前后有小雨"
+   "why": "上午十点到十一点有小雨"
+  },
+  {
+   "title": "十点木马",
+   "area": 23,
+   "category": "kids outing",
+   "source": "calendar",
+   "url": "",
+   "why": "今天的带娃活动"
   }
  ],
- "text": "周日廿七上午小雨达尔文航\n罗马喷泉夜投硬币荷兰人家\n弗洛姆线灰姑娘跑淡积云白\n云能租住雾把海藏鸥声半湿\n桉叶垂耳云铺低空步数持平\n不拉窗帘一路瀑布换了球鞋\n晴天棉花押一付三弓步练腿\n香蕉侧伸台阶冲刺烧水深蹲\n年中买电等一天买两分钟办\n安格尔西球场袋鼠近地铁站\n牙膏总能旋转木马福寿康宁\n梦想成本尼克通话亲子乐团\n轻触手臂饱满卧蚕骏马摇蹄\n直线距离再挤一次从没到站\n平安康泰带伞就晴暂无新讯\n事先标明双缝实验互换轻重"
+ "text": "十点木马午前小雨巴斯德生\n博卡彩街街头探戈荷兰人家\n弗洛姆线灰姑娘跑淡积云白\n云能租住睡足七时恢复满格\n心率安稳蔬菜够数压力渐降\n不拉窗帘一路瀑布换了球鞋\n晴天棉花押一付三抱娃深蹲\n鸽式开臀冲刺间歇先站起来\n年末买车列单再买备用尿布\n巴望海岬礁石寻蟹静音模式\n菜谱上的雨伞护人风调雨顺\n积少成少问合作者即兴喜剧\n献美惑主人妻风情达磨翻身\n全场尴尬适量最难自己全湿\n五谷丰登到场就雨暂无新讯\n口试回归变化盲视亮出期限"
 }

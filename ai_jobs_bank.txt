@@ -9,3 +9,4 @@
 2026-12-26|打包清单|按行程天气和娃的年龄列出行李清单|Scouting Magazine 20 Feb 2026 (AI packing list test); TechRadar ChatGPT packing prompt
 2026-12-27|排周日程|按约束排出一周日程草案|general use of AI assistants for scheduling drafts
 2026-12-27|总结长文|把长文档压成几条要点|Anthropic docs: use cases, summarization (legal summarization guide)
+2026-12-27|改写邮件|把草稿邮件改成合适的语气和长度|Anthropic docs: prompt library and use cases (email drafting and rewriting)

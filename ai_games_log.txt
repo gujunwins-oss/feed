@@ -9,3 +9,4 @@
 2026-12-27|德扑机胜|lasting fact: Pluribus AI beat top professionals at six-player no-limit poker (Brown & Sandholm 2019, Science); nothing current not shown|doi 10.1126/science.aay2400
 2026-12-27|刀塔机胜|lasting fact: OpenAI Five beat world champions OG at Dota 2, April 2019; nothing current not shown|openai.com/research/openai-five-defeats-dota-2-world-champions
 2026-12-27|星际机胜|lasting fact: DeepMind AlphaStar reached Grandmaster level in StarCraft II (Vinyals et al. 2019, Nature 575:350)|doi 10.1038/s41586-019-1724-z
+2026-12-27|围棋机胜|lasting fact: DeepMind AlphaGo beat Lee Sedol 4-1 in March 2016 (Silver et al. 2016, Nature 529:484); nothing current not shown|doi 10.1038/nature16961

@@ -10,3 +10,4 @@
 2026-12-27|高位防线|classic tactic term (high defensive line); no FM tactic post within 14 days readable this run (footballmanagerblog page refused)|fallback
 2026-12-27|高位逼抢|classic tactic term (high press); no FM tactic post within 14 days found this run|fallback
 2026-12-27|三中卫制|classic tactic term (three centre-backs); no FM tactic post within 14 days found, TheDeepLyingPlaymaker newest video 8 days old|fallback
+2026-12-27|无锋阵型|classic tactic term (strikerless shape); newest forum tactic found, The Central Lock strikerless 4-2-2-2, dated 1 Dec 2026, older than 14 days|footballmanagerblog.org/2026/12/fm27-central-lock-tactic-4-2-2-2.html
