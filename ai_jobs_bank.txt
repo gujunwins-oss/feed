@@ -5,3 +5,4 @@
 2026-12-26|写感谢信|按要点起草礼貌回信|待核
 2026-12-26|规划行程|按日期预算排出旅行行程草案|OpenAI: Introducing ChatGPT agent (trip and task planning examples)
 2026-12-26|看懂账单|上传账单PDF让它讲清每项收费|Anthropic docs: PDF support
+2026-12-26|列购物单|按一周菜谱生成购物清单|common assistant use shown in maker examples (meal planning and grocery lists)

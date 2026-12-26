@@ -1,5 +1,177 @@
 [
  {
+  "time": "2026-12-26T09:23:00Z",
+  "day_type": "Saturday (Boxing Day) -> home-day rules",
+  "wake_gate": "UP (care, food, life logs today from 07:45; sleep synced)",
+  "rules_file": "watch-face-rules.md (modified 07:04Z) read whole, ends with END OF RULES",
+  "health": {
+   "facets": {
+    "sleep_last_h": 6.67,
+    "deep_share_last": 0.086,
+    "sleep_7d_vs_prev7_pct": -17.3,
+    "hrv_7d": 42.6,
+    "hrv_prev7": 25.6,
+    "rhr_7d_vs_prev7_pct": -4.4,
+    "respiration_7d_vs_prev7_pct": -1.3,
+    "walk_today_min": 26,
+    "min_ge_120_today": 0
+   },
+   "finding": "evening home day: deep sleep share a little low last night (new facet); 20:23 wash-and-teeth cue; window ajar for a humid night; dinner praise (lean turkey and prawns); trend rotates to respiration (flat)",
+   "line1_subtopic": "睡眠"
+  },
+  "weather": {
+   "source": "Open-Meteo daily limit exceeded (two retries) -> met.no; air from Open-Meteo air API (us_aqi 52)",
+   "bom": "no land warning for his area (marine wind summary, Gippsland floods)",
+   "cfa": "Central no TFB, Moderate",
+   "pollen": "airmine not readable",
+   "cell2": "夜里转晴 (plain sky words; pollen not read)",
+   "cell34": "明早带伞 (light rain 09:00-12:00 tomorrow; trigger still true)"
+  },
+  "calendar": {
+   "personal": "kids outing tomorrow 10:00 shown last run -> this run a world calendar (日本旧名 师走廿六)",
+   "work": "fetched; no events"
+  },
+  "work": {
+   "gmail_48h": "no important unreplied mail; no scholar alerts",
+   "cell25": "leadership 授权赋能 (Lee et al. 2018 meta-analysis)"
+  },
+  "line3": "hour 20 -> TODAY IN HISTORY: 居里得镭 (1898, Wikipedia On this day; second attempt after a rate limit)",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news December 2026",
+    "top_results": [
+     "Owlcat isometric sale (sale)",
+     "Swordhaven roadmap",
+     "Top 10 upcoming isometric RPGs 2027"
+    ],
+    "used": null,
+    "rejected_because": "sales or older than 7 days"
+   },
+   {
+    "area": 5,
+    "query": "RPG announced release date PC late December 2026 + Gematsu Dec 2026 listing",
+    "top_results": [
+     "Wizardry VI remake details 23 Dec",
+     "Arisen Force Vonimir 18 Jan 2027"
+    ],
+    "used": "巫术六代",
+    "rejected_because": null
+   },
+   {
+    "area": 5,
+    "query": "site check: RPGWatch news December 2026",
+    "top_results": [
+     "RPGamer round-ups Dec 6-20"
+    ],
+    "used": null,
+    "rejected_because": "nothing new within 3 days"
+   },
+   {
+    "area": 2,
+    "query": "world news December 26 2026",
+    "top_results": [
+     "no qualifying 2026 story"
+    ],
+    "used": null,
+    "rejected_because": "nothing hits his money or safety"
+   },
+   {
+    "area": "work",
+    "query": "university business school redundancies OR hiring December 2026; Australian university job cuts December 2026",
+    "top_results": [
+     "THE tracker last updated 19 Nov",
+     "THE Australian cuts 26 Oct"
+    ],
+    "used": "暂无新讯",
+    "rejected_because": "nothing new within 14 days"
+   },
+   {
+    "area": "ai",
+    "query": "AI model release announcement December 26 2026",
+    "top_results": [
+     "nocode.mba tracker: Tencent Hy4.1 flash 24 Dec (shown today), Kimi K3.2 Flash 22 Dec, Claude Opus/Sonnet 5.6 21 Dec, GPT-Ada 21 Dec"
+    ],
+    "used": "新克劳德; 游戏专模",
+    "rejected_because": null
+   },
+   {
+    "area": "fm",
+    "query": "Football Manager 27 tactic December 2026 FM Scout",
+    "top_results": [
+     "fmscout FM26 tactic pages (old)"
+    ],
+    "used": "边路过载 (fallback)",
+    "rejected_because": "no post within 14 days"
+   },
+   {
+    "area": "recommend",
+    "query": "Golden Horse Awards 2026 best feature film winner",
+    "top_results": [
+     "Joseph Hsu best director for Double Happiness 雙囍 (22 Nov 2026)"
+    ],
+    "used": "双喜双喜",
+    "rejected_because": null
+   },
+   {
+    "area": "deals/hacks",
+    "query": "CHOICE best time to buy laptops Australia; Moneysmart ask lender lower rate",
+    "top_results": [
+     "ShopBack: EOFY best laptop sale",
+     "savings.com.au rate reduction guide"
+    ],
+    "used": "六月买本; 房贷议价",
+    "rejected_because": null
+   }
+  ],
+  "thoughts": {
+   "fresh": "poem 云松开手/星掉下来; 冷眼 超市大促/货架先空; 成语新解 按图索骥/网购退货; plot 龟兔赛跑/兔子直播; singles 开卷有息, 九九就卡",
+   "library": "humor bank 怪念头 淋浴时想/全是金句; chengyu; guocui; corner pools; banks",
+   "live": "not used"
+  },
+  "corner": {
+   "circle": [
+    "清风明月",
+    "竹报平安"
+   ],
+   "corner8": "高枕无忧/一觉天明",
+   "corner1": "敕安",
+   "idiom": "高情厚谊|情深谊厚",
+   "pet": "田所惠惠",
+   "pet_line": "虾壳熬汤 (fishing-village cook would turn tonight's prawn shells into stock)",
+   "zhenyan": "儿女双全/合家安康"
+  },
+  "scores": [
+   {
+    "item": "all cells",
+    "score": "4-5",
+    "replaced": [
+     "涩谷, 迪拜, 布城, 里约 (city within 3 days) -> 伊城巴扎",
+     "问刘十九, 山中问答, 夏日南亭 (90-day) -> 北固山下",
+     "海兽之子, 千年女优, 东京教父, 飞翔魔女 (60-day) -> 海潮之声",
+     "薪往低流, 知足常贷, 学费无涯 (14-day) -> 开卷有息",
+     "蒜蓉芥兰, 雪菜毛豆 (30-day) -> 凉拌秋葵",
+     "吉朗东滩 (10-day) -> 昆斯小镇",
+     "香蕉侧伸 (today) -> 卧蝶开胯"
+    ]
+   }
+  ],
+  "checks": {
+   "grid21_40x4": true,
+   "grid21b_40x4": true,
+   "no_dup_cells": true,
+   "simplified": true,
+   "no_fillers": true,
+   "guocui_differ": true,
+   "grid12_8x12": true,
+   "corner_shapes": true,
+   "no_24h_repeats": true,
+   "pairs_10_apart": true,
+   "privacy_scan": true,
+   "searches_logged": true
+  }
+ },
+ {
   "time": "2026-12-26T08:23:00Z",
   "day_type": "Saturday after Boxing Day -> home-day rules",
   "wake_gate": "UP",
@@ -9340,208 +9512,6 @@
    "logs_appended": true,
    "required_searches": true,
    "read_all_files": true,
-   "festival_none_today": true,
-   "private_or_secret_in_public_file": false
-  }
- },
- {
-  "time": "2026-12-23T22:24:00Z",
-  "day_type": "Thursday, Christmas Eve, holiday with family -> home-day rules",
-  "layout": "rules file 23 Dec 10:00Z",
-  "note": "09:23 firing; an earlier run committed at 09:14 already logged itself as 09:23, so this run logs 09:24",
-  "wake_gate": "up: life-log and medication log show he got up 08:45; sleep synced; normal mix (morning items already shown by previous run)",
-  "health": {
-   "facets": {
-    "sleep_last_night_h": 6.99,
-    "deep_pct": 14.4,
-    "rem_pct": 21.8,
-    "sleep_7d_h": 6.79,
-    "sleep_28d_h": 7.16,
-    "nights_under_6_7d": 2,
-    "hrv_7d": 28.7,
-    "hrv_28d": 24.4,
-    "rhr_7d": 60.3,
-    "rhr_28d": 64.5,
-    "stress_index_today": 5.1,
-    "stress_index_28d": 7.83,
-    "steps_7d": 5416,
-    "steps_28d": 6894,
-    "ctl": 5.82,
-    "ctl_42d_peak": 8.6,
-    "days_since_session": 4,
-    "min_ge_120_last7d": 16.5
-   },
-   "finding": "recovery above baseline, deep sleep share high; food log shows cheese-heavy meals last two days -> lighter day; home-day rules so only kid-compatible movement",
-   "line1_subtopic": "饮食"
-  },
-  "weather": {
-   "source": "AccuWeather (Open-Meteo daily limit exceeded)",
-   "today": "max about 19, rain near 0%, south gusts to 56 km/h, UV extreme around 13:00 (already shown today)",
-   "bom": "marine wind, heatwave (not his district), sheep graziers",
-   "cfa": "Central moderate, no TFB",
-   "note": "no danger"
-  },
-  "calendar": {
-   "personal": "iCal fetched: no events 24-26 Dec",
-   "work": "iCal fetched: no events"
-  },
-  "work": {
-   "gmail_48h": "colleague tutor-allocation question still unanswered -> 回阿克信 (A) / 该排助教 (B); collaborator thread cc only; rest notices",
-   "scholar_alerts": "none new"
-  },
-  "festival": "no row for 24 Dec; Christmas row tomorrow (not shown the day before)",
-  "moment": "no unused moment within 3 hours",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news this week December 2026",
-    "top_results": [
-     "Revenge of the Firstborn announcement (older)",
-     "RPGamer round-up Dec 6-13",
-     "New Turn-Based RPGs to Play Dec 12 2026"
-    ],
-    "used": null,
-    "rejected_because": "older than 7 days or already shown; FM slot filled by role names"
-   },
-   {
-    "area": 5,
-    "query": "Pathfinder Rogue Trader Pillars Wasteland update December 2026 (site check PC Gamer)",
-    "top_results": [
-     "PC Gamer: December updates and expansions",
-     "Rogue Trader final DLC launched 8 Dec"
-    ],
-    "used": null,
-    "rejected_because": "older than 7 days"
-   },
-   {
-    "area": 2,
-    "query": "Australia RBA interest rate oil price ASX news December 24 2026",
-    "top_results": [
-     "CommBank: shares inch lower after RBA hold",
-     "AMP: RBA holds at 4.85%",
-     "CommBank: oil retreats on peace hopes"
-    ],
-    "used": null,
-    "rejected_because": "no shock this week"
-   },
-   {
-    "area": 27,
-    "query": "春江水暖 顾晓刚 2019 戛纳影评人周 闭幕片",
-    "top_results": [
-     "澎湃: 《春江水暖》致敬之外的野心"
-    ],
-    "used": "春江水暖",
-    "rejected_because": null
-   },
-   {
-    "area": 27,
-    "query": "水星领航员 ARIA 动画 2005 / 月风魔传 1987 FC",
-    "top_results": [
-     "萌娘百科 水星领航员"
-    ],
-    "used": "月风魔传",
-    "rejected_because": "水星领航员 is in his interests file -> swapped for 飞翔的魔女"
-   }
-  ],
-  "thoughts": {
-   "fresh": "poem couplets from life-log (three breakfasts, baby slept through)",
-   "library": "humor-bank pairs",
-   "live_source": "not used (shower thoughts retired from watch)"
-  },
-  "corner": {
-   "circle": "无病息灾 / 岁岁平安",
-   "corner8": "正气存内/邪不可干",
-   "corner1": "喝/泰",
-   "idioms": [
-    "竹苞松茂|家门兴盛",
-    "山中宰相|隐居高贤"
-   ],
-   "pets": [
-    "莱因哈特|朕令休战",
-    "宇智波鼬|定是幻术"
-   ]
-  },
-  "scores": [
-   {
-    "item": "全天无雨",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "清淡一天",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "深睡回血",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "恢复满格",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "盯娃提踵",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "朕令休战",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "定是幻术",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "春江水暖",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "飞翔魔女",
-    "score": 4,
-    "replaced": false
-   },
-   {
-    "item": "最高十九",
-    "score": 2,
-    "replaced": true
-   },
-   {
-    "item": "阿克待回",
-    "score": 3,
-    "replaced": true
-   },
-   {
-    "item": "水星领航",
-    "score": 1,
-    "replaced": true
-   }
-  ],
-  "checks": {
-   "grid12_8x12": true,
-   "grid12b_8x12": true,
-   "grid21_24x4": true,
-   "grid21b_24x4": true,
-   "grid21_unique": true,
-   "corner_6": true,
-   "corner8_2": true,
-   "corner1_2": true,
-   "simplified_t2s": true,
-   "no_fillers_pointers": true,
-   "pages_24_unique_no_cross": true,
-   "privacy_scan": true,
-   "required_searches": true,
-   "slot_check": true,
-   "fixed_layout": true,
-   "health_first_subtopic_differs": true,
-   "no_24h_repeats": true,
-   "logs_appended": true,
    "festival_none_today": true,
    "private_or_secret_in_public_file": false
   }

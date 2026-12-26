@@ -1,7 +1,7 @@
 2026-12-25|money|清理订阅|退掉不用的订阅|NAB news: How to save money on subscriptions; MoneyHelper: do not forget to cancel subscriptions
 2026-12-25|money|保险比价|续保前比几家报价|CHOICE: how to save money on car insurance (13 Dec 2026)
 2026-12-25|money|电费比价|用政府比价网换电费计划|待核（首次展示前核实）
-2026-12-25|money|房贷议价|打电话要更低利率|待核（首次展示前核实）
+2026-12-25|money|房贷议价|打电话要更低利率|savings.com.au how to ask your lender for a rate reduction; Moneysmart switching home loans (confirmed 2026-12-26)
 2026-12-25|shopping|比单位价|看价签上的每百克价|CHOICE: how unit pricing can help save you money
 2026-12-25|shopping|自有品牌|超市自有牌常更便宜|待核（首次展示前核实）
 2026-12-25|shopping|列单再买|照清单买少冲动消费|MoneyHelper five ways to save at the supermarket; ANZ ways to save on your grocery shop (confirmed 2026-12-26)
@@ -10,7 +10,7 @@
 2026-12-25|kitchen|批量备餐|一次做几顿分装冷冻|待核（首次展示前核实）
 2026-12-25|kitchen|冷冻剩饭|剩饭分袋冷冻防浪费|healthdirect / NSW Food Authority: cool and refrigerate or freeze leftovers promptly (confirmed 2026-12-26)
 2026-12-25|home|两分钟办|两分钟能完的事马上做|David Allen GTD two-minute rule: gettingthingsdone.com (confirmed 2026-12-26)
-2026-12-25|home|物归原位|用完放回原处省找|待核（首次展示前核实）
+2026-12-25|home|物归原位|用完放回原处省找|crowd (common sense, confirmed 2026-12-26)
 2026-12-25|time|睡前备衣|前晚备好明天衣物|待核（首次展示前核实）
 2026-12-25|digital|密码管家|用密码管理器存密码|待核（首次展示前核实）
 2026-12-25|digital|双重验证|重要账号开两步验证|待核（首次展示前核实）

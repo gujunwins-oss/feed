@@ -207,3 +207,4 @@
 2026-12-26|一瓶就停
 2026-12-26|31|吃到八分|吃到八分饱就停，少吃一口|https://doi.org/10.1016/S2213-8587(19)30151-2 (CALERIE 2, Kraus et al. 2019); 10-health-core 强 item 2
 2026-12-26|31|一周两练|每周练两次力量|Momma et al. 2022, Br J Sports Med (doi 10.1136/bjsports-2021-105061); 10-health-core 强 item 3
+2026-12-26|31|不喝甜饮|不喝含糖饮料，口渴喝水|10-health-core 强 item 1; Malik et al. 2019, Circulation, doi 10.1161/CIRCULATIONAHA.118.037401

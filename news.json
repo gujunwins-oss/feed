@@ -1,56 +1,46 @@
 {
- "updated": "2026-12-26T08:23:00Z",
+ "updated": "2026-12-26T09:23:00Z",
  "day_type": "home",
  "health_status": "ok",
  "items": [
   {
-   "title": "珠海航展",
-   "area": 2,
-   "category": "big news",
-   "source": "YouTube @zhuweiyi",
-   "url": "https://www.youtube.com/@zhuweiyi/videos",
-   "why": "听风的蚕最新视频的主题（珠海航展高速无人直升机）"
+   "title": "居里得镭",
+   "area": 24,
+   "category": "today in history",
+   "source": "Wikipedia On this day",
+   "url": "https://api.wikimedia.org/feed/v1/wikipedia/en/onthisday/selected/12/26",
+   "why": "1898年12月26日居里夫妇宣布发现镭"
   },
   {
-   "title": "轨迹续作",
+   "title": "巫术六代",
    "area": 5,
    "category": "game news",
-   "source": "RPGamer",
-   "url": "https://rpgamer.com/2026/12/rpgamer-round-up-december-13-december-20-2/",
-   "why": "Falcom 公布轨迹系列新续作，二〇二七年推出"
+   "source": "Gematsu",
+   "url": "https://www.gematsu.com/2026/12",
+   "why": "巫术精选集公布《巫术六》新功能，PC 平台"
   },
   {
-   "title": "英校缓裁",
-   "area": "work",
-   "category": "academic jobs",
-   "source": "University of Nottingham",
-   "url": "https://www.nottingham.ac.uk/currentstudents/news/an-update-on-staff-changes-as-a-result-of-future-nottingham-2-1",
-   "why": "诺丁汉大学裁员风险人数大幅下降"
-  },
-  {
-   "title": "谷歌语音",
+   "title": "新克劳德",
    "area": "ai",
-   "category": "AI news",
-   "source": "ThursdAI",
-   "url": "https://thursdai.news/releases/2026-12",
-   "why": "谷歌发布实时双工语音模型（十二月十六日）"
+   "category": "ai news",
+   "source": "Anthropic",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "why": "十二月二十一日发布新一代克劳德模型"
   },
   {
-   "title": "身体回血",
+   "title": "深睡偏少",
    "area": 19,
    "category": "health",
    "source": "intervals.icu",
-   "url": "",
-   "why": "近七天心率变异明显高于前七天，静息心率回落"
+   "why": "昨夜深睡占比约百分之九，略低于他平时"
   },
   {
-   "title": "一周欠觉",
-   "area": 19,
-   "category": "health",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "近七天平均睡眠比前一周少约一成七"
+   "title": "夜里转晴",
+   "area": 22,
+   "category": "weather",
+   "source": "met.no",
+   "why": "云层夜里散开，无预警"
   }
  ],
- "text": "明早木马雨停云散珠海航展\n吉萨狮身骆驼候客埃塞咖啡\n槟城海边后羿射日荚状云现\n影子值班身体回血一周欠觉\n零食选菜酒后喝水压力持平\n一煮三轮暖和热闹留个备用\n像艘飞碟人去睡觉分腿深蹲\n仰卧扭腰金字塔组听书才走\n年末买车话费降档钥匙定位\n波塔灵顿跨年烟花最后一天\n虾壳堆山节礼抢购笑语满堂\n寸土寸贷约同事咖周六晨跑\n吊桥心动丰满大腿燕子回翻\n明天还有盘里退潮退货再排\n其乐融融排队必慢英校缓裁\n人审定分沙克尔顿一次多议"
+ "text": "师走廿六夜里转晴居里得镭\n伊城巴扎地毯摊开埃塞咖啡\n槟城海边龟兔赛跑荚状云现\n影子值班深睡偏少刷牙洗脸\n窗开一缝蛋白吃足呼吸持平\n一煮三轮暖和热闹兔子直播\n像艘飞碟人去睡觉靠墙俯卧\n卧蝶开胯每分一组起来倒水\n六月买本房贷议价物归原位\n昆斯小镇看灯塔群按图索骥\n淋浴时想超市大促儿女双全\n开卷有息问卡跨年重复见面\n边走边聊酥胸如雪翻个筋斗\n网购退货全是金句货架先空\n合家安康九九就卡暂无新讯\n检测不准费米悖论想他底线"
 }

@@ -4,3 +4,4 @@
 2026-12-26|末日概率|term of the trade: P(doom), estimated chance AI ends badly for humanity (youth_bank group H)|youth_bank.txt
 2026-12-26|智谱开源|Z.ai (Zhipu) released GLM-5.4 as open weights, 1M-token context; covered 25 Dec 2026|Real Python AI news weekly 2026-12-25; huggingface.co/zai-org/GLM-5.4
 2026-12-26|谷歌语音|Google DeepMind Gemini Live 1 and Gemini Live Duplex 1 voice models, 16 Dec 2026 (nothing within 48 h; most recent sourced not shown)|thursdai.news/releases/2026-12
+2026-12-26|新克劳德|Anthropic released Claude Opus 5.6 and Sonnet 5.6 on 21 Dec 2026 (nothing new within 48 h not already shown; most recent sourced)|anthropic.com/claude-opus-5-6-and-sonnet-5-6 via nocode.mba AI release tracker 2026-12

@@ -4,3 +4,4 @@
 2026-12-26|吃鸡队友|PUBG AI squadmates (PUBG Ally) powered by NVIDIA ACE (most recent sourced item outside the repeat window; nothing within 60 days found this run)|Windows Central
 2026-12-26|玩家反弹|how AI is changing game development and why gamers are pushing back, 23 Dec 2026|Business Standard 23 Dec 2026
 2026-12-26|阿尔法星|lasting fact: DeepMind AlphaStar reached Grandmaster level in StarCraft II (Nature, 2019); nothing current not shown in window|Vinyals et al. 2019, Nature
+2026-12-26|游戏专模|OpenAI GPT-Ada, a model for game development, limited access via Voyager programme, 21 Dec 2026|openai.com/index/next-generation-game-development/

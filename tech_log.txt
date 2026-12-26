@@ -4,3 +4,4 @@
 2026-12-26|假快递信|warning: fake parcel-delivery texts around the holiday sales (named as a warning)|Scamwatch delivery scams guidance
 2026-12-26|手表记组|watchOS 27.3: Fitness+ Gym Strength logs exercises, sets and load from the wrist (14 Dec 2026)|Apple Newsroom, 14 Dec 2026
 2026-12-26|更新系统|keep phone and computer updated (no fresh device news within 48 h)|ACSC cyber.gov.au
+2026-12-26|长句密码|use long passphrases for accounts (no fresh device news within 48 h)|ACSC cyber.gov.au: passphrases
