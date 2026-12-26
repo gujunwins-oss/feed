@@ -14,3 +14,4 @@
 2026-12-26|标签分块|用XML标签把资料和指令分块|Anthropic docs: use XML tags to structure prompts
 2026-12-26|定好格式|讲清要表格清单还是段落|Anthropic docs: prompt engineering, be clear and direct about the output format
 2026-12-26|允许不知|明说不确定时可以答不知道|Anthropic docs: Reduce hallucinations (allow Claude to say I don't know)
+2026-12-26|讲明缘由|说明为什么要这样做，结果更贴合|Anthropic docs: Claude prompting best practices, add context to improve performance

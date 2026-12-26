@@ -1,696 +1,88 @@
 {
- "updated": "2026-12-26T01:55:00Z",
- "day_type": "Saturday, Boxing Day: home day",
+ "updated": "2026-12-26T13:23:00+11:00",
+ "day_type": "Saturday (Boxing Day) home day",
  "health_status": "ok",
  "items": [
   {
    "title": "节礼懒觉",
-   "area": "23",
+   "area": 23,
    "category": "festival",
-   "source": "",
+   "source": "festivals.md",
    "url": "",
-   "why": "节礼日，他自己的节日（festivals.md）"
+   "why": "节礼日，表里的当天一行"
   },
   {
-   "title": "约婷晨走",
-   "area": "21",
-   "category": "contact",
-   "source": "",
+   "title": "恢复很足",
+   "area": 19,
+   "category": "恢复",
+   "source": "intervals.icu",
    "url": "",
-   "why": "库"
+   "why": "心率变异近一周明显高于四周均值，身体在回血"
   },
   {
-   "title": "失败多产",
-   "area": "20",
-   "category": "反向鸡汤",
-   "source": "",
-   "url": "",
-   "why": "库"
-  },
-  {
-   "title": "主食别省",
-   "area": "19",
+   "title": "午饭补上",
+   "area": 19,
    "category": "饮食",
-   "source": "",
+   "source": "日志",
    "url": "",
-   "why": "早餐几乎没有碳水，十一点就饿了（今日饮食记录）"
+   "why": "上午只吃了一点，饿了两个多小时，蛋白棒不顶一顿饭"
   },
   {
-   "title": "涂防晒霜",
-   "area": "22",
-   "category": "紫外线",
-   "source": "",
+   "title": "压力回落",
+   "area": 19,
+   "category": "压力",
+   "source": "intervals.icu",
    "url": "",
-   "why": "一点到两点紫外线八以上，他正在外面买东西"
+   "why": "压力指标低于四周均值"
   },
   {
-   "title": "要买就缺",
-   "area": "20",
-   "category": "墨菲定律",
-   "source": "",
-   "url": "",
-   "why": "库"
-  },
-  {
-   "title": "先看配料",
-   "area": "19",
-   "category": "饮食",
-   "source": "",
-   "url": "",
-   "why": "今日"
-  },
-  {
-   "title": "肘撑平板",
-   "area": "19",
-   "category": "活动",
-   "source": "",
-   "url": "",
-   "why": "今日"
-  },
-  {
-   "title": "加利章鱼",
-   "area": "28",
-   "category": "explore",
-   "source": "",
-   "url": "",
-   "why": "库"
-  },
-  {
-   "title": "九份老街",
-   "area": "28",
-   "category": "world now",
-   "source": "",
-   "url": "",
-   "why": "库"
-  },
-  {
-   "title": "芋圆开卖",
-   "area": "28",
-   "category": "world now",
-   "source": "",
-   "url": "",
-   "why": "库"
-  },
-  {
-   "title": "五台禅修",
-   "area": "28",
-   "category": "explore",
-   "source": "",
-   "url": "",
-   "why": "库"
-  },
-  {
-   "title": "黄油融化",
-   "area": "30",
-   "category": "poem",
-   "source": "",
-   "url": "",
-   "why": "今日"
-  },
-  {
-   "title": "吉朗图书",
-   "area": "28",
-   "category": "nearby",
-   "source": "",
-   "url": "",
-   "why": "库"
-  },
-  {
-   "title": "海上女王",
-   "area": "27",
-   "category": "film",
-   "source": "CNA",
-   "url": "https://www.cna.com.tw/news/amov/202602220092.aspx",
-   "why": "2026柏林电影节获银熊奖"
-  },
-  {
-   "title": "厨房变甜",
-   "area": "30",
-   "category": "poem",
-   "source": "",
-   "url": "",
-   "why": "今日"
-  },
-  {
-   "title": "拖延保安",
-   "area": "32",
-   "category": "fm role",
-   "source": "",
-   "url": "",
-   "why": "库"
-  },
-  {
-   "title": "放克小虫",
-   "area": "27",
-   "category": "song",
-   "source": "",
-   "url": "",
-   "why": "午间跑腿的轻快放克，新歌手"
-  },
-  {
-   "title": "面粉见底",
-   "area": "20",
-   "category": "怪念头",
-   "source": "",
-   "url": "",
-   "why": "今日照片：超市面粉货架有点空"
-  },
-  {
-   "title": "冷幽伊芙",
-   "area": "31",
-   "category": "pet",
-   "source": "",
-   "url": "",
-   "why": "今日"
-  },
-  {
-   "title": "心逸日休",
-   "area": "25",
-   "category": "idiom",
-   "source": "",
-   "url": "",
-   "why": "库"
-  },
-  {
-   "title": "全城在烤",
-   "area": "20",
-   "category": "怪念头",
-   "source": "",
-   "url": "",
-   "why": "库"
-  },
-  {
-   "title": "空降超市",
-   "area": "31",
-   "category": "pet",
-   "source": "",
-   "url": "",
-   "why": "今日"
-  },
-  {
-   "title": "省心更好",
-   "area": "25",
-   "category": "idiom",
-   "source": "",
-   "url": "",
-   "why": "库"
-  },
-  {
-   "title": "年尾五天",
-   "area": "23",
-   "category": "countdown",
-   "source": "",
-   "url": "",
-   "why": "离年底还有五天"
-  },
-  {
-   "title": "问卡荐书",
-   "area": "21",
-   "category": "contact",
-   "source": "",
-   "url": "",
-   "why": "库"
-  },
-  {
-   "title": "推车必歪",
-   "area": "20",
-   "category": "墨菲定律",
-   "source": "",
-   "url": "",
-   "why": "库"
-  },
-  {
-   "title": "番茄意面",
-   "area": "29",
-   "category": "dish",
-   "source": "",
-   "url": "",
-   "why": "今日"
-  },
-  {
-   "title": "椰水补水",
-   "area": "19",
-   "category": "饮食",
-   "source": "",
-   "url": "",
-   "why": "今日"
-  },
-  {
-   "title": "先涨后减",
-   "area": "20",
-   "category": "冷眼旁观",
-   "source": "",
-   "url": "",
-   "why": "库"
-  },
-  {
-   "title": "推车挺背",
-   "area": "19",
-   "category": "照顾",
-   "source": "",
-   "url": "",
-   "why": "今日"
-  },
-  {
-   "title": "侧撑练腰",
-   "area": "19",
-   "category": "活动",
-   "source": "",
-   "url": "",
-   "why": "今日"
-  },
-  {
-   "title": "哥斯米豆",
-   "area": "28",
-   "category": "explore",
-   "source": "",
-   "url": "",
-   "why": "库"
-  },
-  {
-   "title": "日光东照",
-   "area": "28",
-   "category": "world now",
-   "source": "",
-   "url": "",
-   "why": "库"
-  },
-  {
-   "title": "三猿合影",
-   "area": "28",
-   "category": "world now",
-   "source": "",
-   "url": "",
-   "why": "库"
-  },
-  {
-   "title": "丽江束河",
-   "area": "28",
-   "category": "explore",
-   "source": "",
-   "url": "",
-   "why": "库"
-  },
-  {
-   "title": "云压低头",
-   "area": "30",
-   "category": "poem",
-   "source": "",
-   "url": "",
-   "why": "今日"
-  },
-  {
-   "title": "巴克瀑布",
-   "area": "28",
-   "category": "nearby",
-   "source": "",
-   "url": "",
-   "why": "库"
-  },
-  {
-   "title": "东之伊甸",
-   "area": "27",
+   "title": "心灵游戏",
+   "area": 27,
    "category": "anime",
-   "source": "",
-   "url": "",
-   "why": "今日"
+   "source": "Studio 4°C / Wikipedia",
+   "url": "https://en.wikipedia.com/wiki/Mind_Game_(film)",
+   "why": "汤浅政明二〇〇四年动画电影"
   },
   {
-   "title": "雨在排队",
-   "area": "30",
-   "category": "poem",
-   "source": "",
-   "url": "",
-   "why": "今日"
+   "title": "奈义日记",
+   "area": 27,
+   "category": "film",
+   "source": "豆瓣 第79届戛纳主竞赛片单",
+   "url": "https://www.douban.com/doulist/163580214/",
+   "why": "二〇二六年戛纳主竞赛日本片"
   },
   {
-   "title": "倒钩球童",
-   "area": "32",
-   "category": "fm role",
-   "source": "",
-   "url": "",
-   "why": "库"
-  },
-  {
-   "title": "龙王战士",
-   "area": "27",
-   "category": "game",
-   "source": "",
-   "url": "",
-   "why": "今日"
-  },
-  {
-   "title": "我先逛逛",
-   "area": "20",
-   "category": "套话翻译",
-   "source": "",
-   "url": "",
-   "why": "库"
-  },
-  {
-   "title": "实诚开曼",
-   "area": "31",
-   "category": "pet",
-   "source": "",
-   "url": "",
-   "why": "今日"
-  },
-  {
-   "title": "再作冯妇",
-   "area": "25",
-   "category": "idiom",
-   "source": "",
-   "url": "",
-   "why": "库"
-  },
-  {
-   "title": "不会再来",
-   "area": "20",
-   "category": "套话翻译",
-   "source": "",
-   "url": "",
-   "why": "库"
-  },
-  {
-   "title": "饺子顶饿",
-   "area": "31",
-   "category": "pet",
-   "source": "",
-   "url": "",
-   "why": "今日"
-  },
-  {
-   "title": "重操旧业",
-   "area": "25",
-   "category": "idiom",
-   "source": "",
-   "url": "",
-   "why": "库"
-  },
-  {
-   "title": "比单位价",
-   "area": "21",
-   "category": "hacks",
-   "source": "CHOICE",
-   "url": "https://www.choice.com.au/shopping/everyday-shopping/supermarkets/articles/how-unit-pricing-can-help-save-you-money",
-   "why": "CHOICE：看每百克单价省钱"
-  },
-  {
-   "title": "漓江竹筏",
-   "area": "28",
-   "category": "world now",
-   "source": "",
-   "url": "",
-   "why": "库"
-  },
-  {
-   "title": "高罂粟花",
-   "area": "21",
-   "category": "friends",
-   "source": "",
-   "url": "",
-   "why": "澳洲门道：冒尖者易被打压"
-  },
-  {
-   "title": "街头凑近",
-   "area": "21",
-   "category": "seduction",
-   "source": "",
-   "url": "",
-   "why": "库"
-  },
-  {
-   "title": "野马腾跃",
-   "area": "21",
-   "category": "fengyue",
-   "source": "",
-   "url": "",
-   "why": "库"
-  },
-  {
-   "title": "原价划掉",
-   "area": "20",
-   "category": "广告真相",
-   "source": "",
-   "url": "",
-   "why": "库"
-  },
-  {
-   "title": "欢若平生",
-   "area": "25",
-   "category": "idiom",
-   "source": "",
-   "url": "",
-   "why": "库"
-  },
-  {
-   "title": "单车卷腹",
-   "area": "19",
-   "category": "活动",
-   "source": "",
-   "url": "",
-   "why": "今日"
-  },
-  {
-   "title": "烤地三鲜",
-   "area": "29",
-   "category": "dish",
-   "source": "",
-   "url": "",
-   "why": "今日"
-  },
-  {
-   "title": "甜椒当季",
-   "area": "19",
-   "category": "时令",
-   "source": "",
-   "url": "",
-   "why": "今日"
-  },
-  {
-   "title": "从没卖过",
-   "area": "20",
-   "category": "广告真相",
-   "source": "",
-   "url": "",
-   "why": "库"
-  },
-  {
-   "title": "一见如故",
-   "area": "25",
-   "category": "idiom",
-   "source": "",
-   "url": "",
-   "why": "库"
-  },
-  {
-   "title": "快乐可租",
-   "area": "20",
-   "category": "反向鸡汤",
-   "source": "",
-   "url": "",
-   "why": "库"
-  },
-  {
-   "title": "急时宕机",
-   "area": "20",
-   "category": "墨菲定律",
-   "source": "",
-   "url": "",
-   "why": "库"
-  },
-  {
-   "title": "允许不知",
-   "area": "21",
-   "category": "ai tip",
-   "source": "Anthropic docs",
-   "url": "https://docs.claude.com/en/docs/test-and-evaluate/strengthen-guardrails/reduce-hallucinations",
-   "why": "Anthropic 文档：允许它说不知道以减少编造"
-  },
-  {
-   "title": "没存就崩",
-   "area": "20",
-   "category": "墨菲定律",
-   "source": "",
-   "url": "",
-   "why": "库"
-  },
-  {
-   "title": "盆池五首",
-   "area": "27",
-   "category": "poem title",
-   "source": "",
-   "url": "",
-   "why": "今日"
-  },
-  {
-   "title": "自助收银",
-   "area": "20",
-   "category": "魔鬼辞典",
-   "source": "",
-   "url": "",
-   "why": "库"
-  },
-  {
-   "title": "白糖货架",
-   "area": "20",
-   "category": "怪念头",
-   "source": "",
-   "url": "",
-   "why": "今日照片：超市糖货架"
-  },
-  {
-   "title": "超市断网",
-   "area": "20",
-   "category": "冷眼旁观",
-   "source": "",
-   "url": "",
-   "why": "库"
-  },
-  {
-   "title": "心平气和",
-   "area": "25",
-   "category": "真言",
-   "source": "",
-   "url": "",
-   "why": "库"
-  },
-  {
-   "title": "进入方舟",
-   "area": "27",
+   "title": "胜利之舞",
+   "area": 27,
    "category": "song",
-   "source": "",
-   "url": "",
-   "why": "东方金属，新歌手"
+   "source": "The Line of Best Fit",
+   "url": "https://thelineofbestfit.com/news/latest-news/ezra-collective-sign-to-partisan-and-share-new-single-victory-dance",
+   "why": "轻快的爵士非洲节拍，配午后出门办事"
   },
   {
-   "title": "特内里费",
-   "area": "21",
-   "category": "mind tools",
-   "source": "",
-   "url": "",
-   "why": "领导力教学案例：层级压住质疑"
+   "title": "密码管家",
+   "area": 21,
+   "category": "hacks",
+   "source": "cyber.gov.au",
+   "url": "https://www.cyber.gov.au/protect-yourself/securing-your-accounts/password-managers",
+   "why": "澳洲网络安全中心推荐用密码管理器"
   },
   {
-   "title": "结果文学",
-   "area": "21",
-   "category": "youth",
-   "source": "",
+   "title": "神界新作",
+   "area": 5,
+   "category": "game news",
+   "source": "Worthplaying",
    "url": "",
-   "why": "库"
+   "why": "近三天无合口味的新消息，用最近的大作公告"
   },
   {
-   "title": "免费打工",
-   "area": "20",
-   "category": "魔鬼辞典",
-   "source": "",
+   "title": "全攻全守",
+   "area": 32,
+   "category": "fm tactic",
+   "source": "fallback",
    "url": "",
-   "why": "库"
-  },
-  {
-   "title": "蚂蚁天堂",
-   "area": "20",
-   "category": "怪念头",
-   "source": "",
-   "url": "",
-   "why": "库"
-  },
-  {
-   "title": "现金翻身",
-   "area": "20",
-   "category": "冷眼旁观",
-   "source": "",
-   "url": "",
-   "why": "库"
-  },
-  {
-   "title": "气定神闲",
-   "area": "25",
-   "category": "真言",
-   "source": "",
-   "url": "",
-   "why": "库"
-  },
-  {
-   "title": "冲吊司机",
-   "area": "32",
-   "category": "fm role",
-   "source": "",
-   "url": "",
-   "why": "库"
-  },
-  {
-   "title": "手抛前锋",
-   "area": "32",
-   "category": "fm role",
-   "source": "",
-   "url": "",
-   "why": "库"
-  },
-  {
-   "title": "蜗牛登富",
-   "area": "21",
-   "category": "47 pool",
-   "source": "",
-   "url": "",
-   "why": "库"
-  },
-  {
-   "title": "狐媚眼神",
-   "area": "21",
-   "category": "beauty",
-   "source": "",
-   "url": "",
-   "why": "库"
-  },
-  {
-   "title": "化险为夷",
-   "area": "25",
-   "category": "corner",
-   "source": "",
-   "url": "",
-   "why": "库"
-  },
-  {
-   "title": "智慧明净",
-   "area": "25",
-   "category": "corner",
-   "source": "",
-   "url": "",
-   "why": "库"
-  },
-  {
-   "title": "炼神还虚",
-   "area": "25",
-   "category": "corner",
-   "source": "",
-   "url": "",
-   "why": "库"
-  },
-  {
-   "title": "还虚合道",
-   "area": "25",
-   "category": "corner",
-   "source": "",
-   "url": "",
-   "why": "库"
-  },
-  {
-   "title": "破",
-   "area": "25",
-   "category": "corner",
-   "source": "",
-   "url": "",
-   "why": "库"
-  },
-  {
-   "title": "松",
-   "area": "25",
-   "category": "corner",
-   "source": "",
-   "url": "",
-   "why": "库"
+   "why": "十四天内没找到新的论坛战术，用经典战术名"
   }
  ],
- "text": "节礼懒觉约婷晨走失败多产\n主食别省涂防晒霜要买就缺\n先看配料肘撑平板加利章鱼\n九份老街芋圆开卖五台禅修\n年尾五天问卡荐书推车必歪\n番茄意面椰水补水先涨后减\n推车挺背侧撑练腰哥斯米豆\n日光东照三猿合影丽江束河\n黄油融化吉朗图书海上女王\n厨房变甜拖延保安放克小虫\n面粉见底冷幽伊芙心逸日休\n全城在烤空降超市省心更好\n云压低头巴克瀑布东之伊甸\n雨在排队倒钩球童龙王战士\n我先逛逛实诚开曼再作冯妇\n不会再来饺子顶饿重操旧业"
+ "text": "节礼懒觉约尼克饭昨礼今退\n恢复很足午饭补上一到就满\n凉拌木耳高抬腿跑呼市烧卖\n惠灵缆车红车爬坡手冢纪念\n午后阵风给源电话有贷乃大\n压力回落摩洛哥鸡急用就丢\n握拳俯卧追娃也练羽黑山伏\n三藩渔人海狮夜吼缅因龙虾\n旗子拍手贝拉林道奈义日记\n风在谢幕站桩门将胜利之舞\n货架半空提米两牙积羽沉舟\n面包放假超市我罩小积成灾\n后备箱里吉朗球场心灵游戏\n塞满节日古典队医前线任务\n弹性工作狠超杀女松枝挂剑\n随时加班插队就揍重信守诺"
 }
