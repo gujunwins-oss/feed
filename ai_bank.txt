@@ -11,3 +11,4 @@
 2026-12-26|资料放前|长文资料放在问题前面|Anthropic docs: long context prompting tips
 先摘引文|让它先摘出相关原文再作答|Anthropic docs: long context prompting tips, ground responses in quotes
 2026-12-26|给它角色|在系统提示里给它一个专家角色|Anthropic docs: giving Claude a role with a system prompt
+2026-12-26|标签分块|用XML标签把资料和指令分块|Anthropic docs: use XML tags to structure prompts

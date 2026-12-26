@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T23:23:00Z",
+ "updated": "2026-12-26T00:23:00Z",
  "day_type": "home (Saturday, Boxing Day)",
  "health_status": "ok",
  "items": [
@@ -12,85 +12,77 @@
    "why": "节礼日，他自己的节日"
   },
   {
-   "title": "傍晚有雨",
-   "area": "22",
-   "category": "weather",
-   "source": "AccuWeather hourly",
-   "url": "",
-   "why": "傍晚五点到七点下雨概率七到八成"
+   "title": "澳新板球",
+   "area": "23",
+   "category": "today",
+   "source": "cricket.com.au",
+   "url": "https://www.cricket.com.au/news/4627469/australia-v-new-zealand-third-test-match-preview-guide-ayntkg-melbourne-boxing-day-mcg-broadcast-details-how-to-watch-team-news-session-start-times-2026",
+   "why": "节礼日板球测试赛今天在墨尔本板球场开打"
   },
   {
-   "title": "顿顿有菜",
+   "title": "午后防晒",
+   "area": "19",
+   "category": "health",
+   "source": "Open-Meteo",
+   "url": "",
+   "why": "午后一点紫外线约八点五"
+  },
+  {
+   "title": "车里补觉",
+   "area": "19",
+   "category": "health",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "昨晚睡约六点七小时，做梦睡眠比四周均值少，中午车里小睡补一补"
+  },
+  {
+   "title": "早餐有菜",
    "area": "19",
    "category": "health",
    "source": "food log",
    "url": "",
-   "why": "这三天每顿都有蔬菜，夸一夸"
+   "why": "今天早餐有黄瓜番茄和酸奶坚果"
   },
   {
-   "title": "恢复一流",
-   "area": "19",
-   "category": "health",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "心率变异七天均值约三十九，高于四周均值约二十七"
-  },
-  {
-   "title": "压力偏低",
-   "area": "19",
-   "category": "health",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "今早压力指数约五，处在他近期的低位"
-  },
-  {
-   "title": "好男好女",
+   "title": "白雪乌鸦",
    "area": "27",
    "category": "recommend",
-   "source": "search",
+   "source": "库",
    "url": "",
-   "why": "一九九五年戛纳主竞赛的冷门台湾片"
+   "why": "冷峻诗意的长篇小说，冷门深挖"
   },
   {
-   "title": "败犬女主",
+   "title": "黑之契约",
    "area": "27",
    "category": "anime",
-   "source": "search",
+   "source": "库",
    "url": "",
-   "why": "二零二四年口碑动画"
+   "why": "冷峻都市异能动画，有搭档情谊"
   },
   {
-   "title": "一次散步",
+   "title": "翡翠帝国",
+   "area": "27",
+   "category": "game",
+   "source": "库",
+   "url": "",
+   "why": "剧情丰富的经典角色扮演游戏"
+  },
+  {
+   "title": "夜间来电",
    "area": "27",
    "category": "song",
-   "source": "Tycho",
+   "source": "song pick",
    "url": "",
-   "why": "雨前散步的轻快器乐"
+   "why": "轻快合成器浪潮，配带娃的上午"
   },
   {
-   "title": "读竹枝词",
-   "area": "27",
-   "category": "poem",
-   "source": "刘禹锡",
+   "title": "标签分块",
+   "area": "ai",
+   "category": "ai_tip",
+   "source": "Anthropic docs",
    "url": "",
-   "why": "读一首竹枝词"
-  },
-  {
-   "title": "执念灭霸",
-   "area": "31",
-   "category": "pet",
-   "source": "roster",
-   "url": "",
-   "why": "本小时宠物，A页"
-  },
-  {
-   "title": "勇阿丽塔",
-   "area": "31",
-   "category": "pet",
-   "source": "roster",
-   "url": "",
-   "why": "本小时宠物，B页"
+   "why": "用标签把资料和指令分开，结果更准"
   }
  ],
- "text": "节礼懒觉卡发近照光阴贬值\n顿顿有菜恢复一流买完降价\n小份装盘香蕉侧伸金泽炖鸭\n上海外滩晨练打拳阳朔遇龙\n傍晚有雨约源咖啡心诚则零\n压力偏低原样食物闹钟不困\n饭前喝水深蹲开髋兰州早面\n奥克天塔高空跳塔意大泥疗\n雨在云里吉朗美术好男好女\n练习落下铁锚门将败犬女主\n西兰花是执念灭霸分甘绝少\n一束花蕾剩菜减半苦己厚人\n奶瓶见底克利夫泉一次散步\n鸟鸣漫出清道厨师读竹枝词\n限量抢购勇阿丽塔凤协鸾和\n仓库堆满雨点我接夫妻和睦"
+ "text": "节礼懒觉问尼克娃勤能补税\n午后防晒车里补觉带伞不雨\n弓步练腿午饭吃虾蔡林记面\n西安城墙单车绕城泰泽修院\n澳新板球给婷海照成功靠爹\n早餐有菜百会提神静音必急\n番茄加餐洗澡刮胡鸟取柯南\n华府林肯石阶夜游怡保芽菜\n潮退一步贝尔海滩白雪乌鸦\n海星晒背站桩翻译黑之契约\n遛狗的人莉莎兰德汗血盐车\n只记狗名黑掉限时人才埋没\n海鸥逆风冲浪博物翡翠帝国\n悬成风筝吊射边卫夜间来电\n塞翁失马机灵黄蓉倚马可待\n被裁转行剩菜变宴文思极快"
 }

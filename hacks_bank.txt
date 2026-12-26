@@ -4,7 +4,7 @@
 2026-12-25|money|房贷议价|打电话要更低利率|待核（首次展示前核实）
 2026-12-25|shopping|比单位价|看价签上的每百克价|待核（首次展示前核实）
 2026-12-25|shopping|自有品牌|超市自有牌常更便宜|待核（首次展示前核实）
-2026-12-25|shopping|列单再买|照清单买少冲动消费|待核（首次展示前核实）
+2026-12-25|shopping|列单再买|照清单买少冲动消费|MoneyHelper five ways to save at the supermarket; ANZ ways to save on your grocery shop (confirmed 2026-12-26)
 2026-12-25|shopping|吃饱再逛|饿着逛超市买更多|待核（首次展示前核实）
 2026-12-25|shopping|等一天买|想买的东西隔天再定|24-hour rule against impulse buying: Bankrate, Motley Fool, Zurich AU money-mindset (confirmed 2026-12-26)
 2026-12-25|kitchen|批量备餐|一次做几顿分装冷冻|待核（首次展示前核实）
