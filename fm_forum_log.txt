@@ -1,2 +1,3 @@
 2026-12-26|全攻全守|classic tactic term (Total Football); no FM tactic post found within 14 days|fallback
 2026-12-26|链式防守|classic tactic term (catenaccio); newest FM27 tactic post found (The Central Lock, footballmanagerblog) dated 1 Dec 2026, older than 14 days|fallback
+2026-12-26|高位压迫|classic tactic term (high press); no FM tactic post within 14 days found|fallback

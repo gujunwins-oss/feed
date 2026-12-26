@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T14:23:00+11:00",
+ "updated": "2026-12-26T15:23:00+11:00",
  "day_type": "Saturday (Boxing Day) home day",
  "health_status": "ok",
  "items": [
@@ -12,101 +12,69 @@
    "why": "节礼日，表里当天一行压成四字"
   },
   {
-   "title": "静息回落",
+   "title": "早餐满分",
+   "area": 19,
+   "category": "饮食",
+   "source": "food-log",
+   "url": "",
+   "why": "早餐坚果配酸奶小黄瓜番茄，原样食物"
+  },
+  {
+   "title": "晚饭少酱",
+   "area": 19,
+   "category": "饮食",
+   "source": "food-log",
+   "url": "",
+   "why": "午饭酱料偏油，晚饭清一点"
+  },
+  {
+   "title": "睡眠渐短",
    "area": 19,
    "category": "趋势",
    "source": "intervals.icu",
    "url": "",
-   "why": "近一周静息心率约六十，比四周均值约六十四低"
+   "why": "近七晚平均约六点六小时，比前一周约八小时少约百分之十七"
   },
   {
-   "title": "黑豆加分",
-   "area": 19,
-   "category": "饮食",
-   "source": "日志",
+   "title": "拿骚湾街",
+   "area": 28,
+   "category": "world",
+   "source": "festivals.md + search",
    "url": "",
-   "why": "午饭碗里有黑豆和蔬菜，值得表扬"
+   "why": "巴哈马节礼日狂欢游行凌晨开始，当地此刻深夜鼓队集结"
   },
   {
-   "title": "改点莎莎",
-   "area": 19,
-   "category": "饮食",
-   "source": "日志",
+   "title": "波塔灵顿",
+   "area": 28,
+   "category": "nearby",
+   "source": "visitgeelongbellarine.com.au",
    "url": "",
-   "why": "下次酱料换番茄莎莎，少点蛋黄酱底的酱"
+   "why": "十二月三十一日晚九点半海滨家庭烟花，无酒精"
   },
   {
-   "title": "盯娃踮脚",
-   "area": 19,
-   "category": "活动",
-   "source": "规则",
-   "url": "",
-   "why": "带娃日，只给盯娃时能做的小动作"
-  },
-  {
-   "title": "自有品牌",
-   "area": 21,
-   "category": "hacks",
-   "source": "CHOICE",
-   "url": "https://www.choice.com.au/shopping/everyday-shopping/supermarkets/articles/cheaper-home-brand-products-that-top-our-testing",
-   "why": "消费者组织测评：不少超市自有品牌又便宜又好"
-  },
-  {
-   "title": "美校裁员",
+   "title": "谷歌新模",
    "area": 41,
-   "category": "教授职场",
-   "source": "Higher Ed Dive",
-   "url": "https://www.highereddive.com/topic/faculty-and-staff/",
-   "why": "纽约新学院12月17日称准备再裁教职员"
-  },
-  {
-   "title": "健康年龄",
-   "area": 42,
-   "category": "科技硬件",
-   "source": "Macworld",
-   "url": "https://www.macworld.com/article/3313014/unwrapping-the-ios-27-3-feature-drop-6-iphone-upgrades-youll-want-to-try-today.html",
-   "why": "iOS 27.3 健康应用新增健康年龄"
-  },
-  {
-   "title": "生成世界",
-   "area": 43,
-   "category": "AI与游戏",
-   "source": "Wccftech",
-   "url": "https://wccftech.com/epic-games-coo-says-game-development-will-never-be-the-same-as-openai-gpt-ada-builds-a-3d-platformer-in-2-weeks/",
-   "why": "开放人工智能的模型能生成可编辑的三维游戏世界"
-  },
-  {
-   "title": "法国新模",
-   "area": 44,
-   "category": "AI新闻",
-   "source": "ThursdAI",
-   "url": "https://thursdai.news/releases/2026-12",
-   "why": "米斯特拉尔12月17日发布新快模型；近两天无新发布"
-  },
-  {
-   "title": "行商扩展",
-   "area": 5,
-   "category": "game news",
-   "source": "Turn Based Lovers",
-   "url": "https://turnbasedlovers.com/news/december-2026s-biggest-turn-based-rpg-releases/",
-   "why": "近三天无合口味新消息，用最近的行商浪人扩展"
-  },
-  {
-   "title": "链式防守",
-   "area": 32,
-   "category": "fm tactic",
-   "source": "fallback",
+   "category": "ai",
+   "source": "TechTarget",
    "url": "",
-   "why": "十四天内没找到新的论坛战术，用经典战术名"
+   "why": "双子座氦模型十二月十八日发布"
   },
   {
-   "title": "妮娜罗莎",
-   "area": 27,
-   "category": "recommend",
-   "source": "CNA / Outlook India",
-   "url": "https://www.cna.com.tw/news/amov/202602220092.aspx",
-   "why": "2026柏林电影节最佳编剧，加拿大电影"
+   "title": "手表预警",
+   "area": 41,
+   "category": "tech",
+   "source": "Android Headlines",
+   "url": "",
+   "why": "手表系统新版加入带地图的安全预警"
+  },
+  {
+   "title": "圣杯终章",
+   "area": 5,
+   "category": "game",
+   "source": "InvenGlobal",
+   "url": "",
+   "why": "污痕圣杯独立终章十二月十五日公布，明年春季上电脑"
   }
  ],
- "text": "节礼懒觉请婷荐剧皇天不付\n静息回落黑豆加分就缺一样\n盯娃踮脚改点莎莎拉萨糌粑\n东京阿美年货叫卖北京炒肝\n六天跨年肯周末约好人好用\n双吸长叹走路护心一洗就脏\n酸辣蕨粉夏至吃面运城盐湖\n曼谷乍都周末开市高淳慢城\n海鸥不动谦逊领导妮娜罗莎\n风在托它偷猎厨师超然台作\n积分兑换光头四七浇瓜之惠\n永远差点饼干除名以德报怨\n外婆擀面美校裁员中国奇谭\n桂在偷看链式防守沙丘魔堡\n免费停车斯特阿彻投木报琼\n算进菜价妈令难违相爱互赠"
+ "text": "节礼懒觉卡年后约爱拼才贷\n早餐满分晚饭少酱关机就来\n带瓶水走饭后慢走太湖三白\n拿骚湾街鼓手集结蒙特修院\n五天跨年约源下周学海无岸\n提踵练腿家人同桌拖完就洒\n姜葱蒸鱼番茄正红巴黎古馆\n维港天星渡轮穿梭成都药膳\n床单鼓帆心理安全普世语言\n院子出海补位司机读渡汉江\n不限流量槙岛圣护坎止流行\n超量限速纸书胜屏顺势进退\n海先变灰美校裁员惑星奇航\n雨还没到高位压迫上上下下\n回头再说冲动哪吒心坚石穿\n再也不提火轮送货志坚事成"
 }

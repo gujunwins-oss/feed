@@ -16,3 +16,4 @@
 2026-12-26|允许不知|明说不确定时可以答不知道|Anthropic docs: Reduce hallucinations (allow Claude to say I don't know)
 2026-12-26|讲明缘由|说明为什么要这样做，结果更贴合|Anthropic docs: Claude prompting best practices, add context to improve performance
 2026-12-26|多给背景|讲清背景和用途，答得更准|Anthropic docs: prompt engineering, be clear, direct and detailed (give contextual information)
+2026-12-26|先摘原文|长文档先让它摘出相关原文再回答|Anthropic docs: long context prompting tips (ground responses in quotes)
