@@ -1,0 +1,100 @@
+2026-12-26|备好退路|Harvard PON|想好谈不成去哪|Harvard PON|准备|B
+2026-12-26|先定底线|Harvard PON|开谈前写下离场点|Harvard PON|准备|B
+2026-12-26|目标定高|Zetik & Stuhlmacher 2002|难一点的目标赚更多|Zetik & Stuhlmacher 2002|准备|M
+2026-12-26|目标具体|Zetik & Stuhlmacher 2002|写成数字别写尽量|Zetik & Stuhlmacher 2002|准备|M
+2026-12-26|估他退路|Negotiation Genius|想清对方谈崩怎么办|Negotiation Genius|准备|T
+2026-12-26|想他底线|Galinsky & Mussweiler 2001|盯对方底线能抵住锚|Galinsky & Mussweiler 2001|准备|S
+2026-12-26|换位思考|Galinsky et al. 2008|想他怎么想不是同情|Galinsky et al. 2008|准备|S
+2026-12-26|列全议题|standard textbook|价格之外全写下来|standard textbook|准备|T
+2026-12-26|排好轻重|standard textbook|每项打分知哪项可换|standard textbook|准备|T
+2026-12-26|提前演练|standard textbook|找人扮对方先过一遍|standard textbook|准备|T
+2026-12-26|备好选项|Getting to Yes|进门前想三种方案|Getting to Yes|准备|T
+2026-12-26|查清权限|Harvard PON|先问对方能不能拍板|Harvard PON|准备|B
+2026-12-26|查证疑点|Harvard PON|可疑说法要书面证据|Harvard PON|准备|B
+2026-12-26|请对人来|3-D Negotiation|少了关键人谈也白谈|3-D Negotiation|准备|T
+2026-12-26|先手锚定|Galinsky & Mussweiler 2001|先报价者常占便宜|Galinsky & Mussweiler 2001|开局|S
+2026-12-26|精确报价|Mason et al. 2013|有零有整压得住还价|Mason et al. 2013|开局|S
+2026-12-26|区间报价|Ames & Mason 2015|报一段价客气又锚定|Ames & Mason 2015|开局|S
+2026-12-26|别开天价|Schweinsberg et al. 2011|太狠会把人气走|Schweinsberg et al. 2011|开局|S
+2026-12-26|弱理由免|Maaravi et al. 2011|理由易驳不如不说|Maaravi et al. 2011|开局|S
+2026-12-26|先提我给|Trotschel et al. 2015|先说我给什么再要|Trotschel et al. 2015|开局|S
+2026-12-26|客气请求|Maaravi et al. 2019|用请求别用要求|Maaravi et al. 2019|开局|S
+2026-12-26|先聊几句|Kim & Park 2017|报价前先聊出信息|Kim & Park 2017|开局|S
+2026-12-26|先建信任|Kong et al. 2014|有信任结果更好|Kong et al. 2014|开局|M
+2026-12-26|先约诚实|Harvard PON|开场约定都说实话|Harvard PON|开局|B
+2026-12-26|先谈规矩|standard textbook|先定议程再谈内容|standard textbook|开局|T
+2026-12-26|不明别先|Loschelder et al. 2016|先报价也会漏底细|Loschelder et al. 2016|开局|S
+2026-12-26|亮出期限|Moore 2004; Gino & Moore 2008|说明截止日反而有利|Moore 2004; Gino & Moore 2008|开局|S
+2026-12-26|递减让步|Tey et al. 2020|越让越小示意到底|Tey et al. 2020|让步|S
+2026-12-26|有条件让|Harvard PON|给一样就要一样|Harvard PON|让步|B
+2026-12-26|别自己降|Harvard PON|没等还价别再让|Harvard PON|让步|B
+2026-12-26|单项可硬|Huffmeier et al. 2011|只争一项硬些赚更多|Huffmeier et al. 2011|让步|M
+2026-12-26|重情则软|Huffmeier et al. 2011|要长久关系就软些|Huffmeier et al. 2011|让步|M
+2026-12-26|慢点松口|standard textbook|第一次让步别太快|standard textbook|让步|T
+2026-12-26|说明让步|Negotiation Genius|让了要让对方知道|Negotiation Genius|让步|T
+2026-12-26|拆开好处|Negotiation Genius|好消息分几次给|Negotiation Genius|让步|T
+2026-12-26|合并坏事|Negotiation Genius|坏消息一次讲完|Negotiation Genius|让步|T
+2026-12-26|阶梯加价|Never Split the Difference|六五八五九五再到顶|Never Split the Difference|让步|B
+2026-12-26|别取中间|Never Split the Difference|对半分常两头不讨好|Never Split the Difference|让步|B
+2026-12-26|留个小礼|standard textbook|收尾前留一样可让|standard textbook|让步|T
+2026-12-26|多案并抛|Leonardelli, Gu et al. 2019|几套等值方案任他挑|Leonardelli, Gu et al. 2019|做大|S
+2026-12-26|一次多议|Harvard PON|几项一起谈别逐条|Harvard PON|做大|B
+2026-12-26|互换轻重|Moran & Ritov 2002|拿小事换大事|Moran & Ritov 2002|做大|S
+2026-12-26|增加议题|Negotiation Genius|多放几样才有得换|Negotiation Genius|做大|B
+2026-12-26|对赌条款|Harvard PON; Negotiation Genius|看法不同就写进条件|Harvard PON; Negotiation Genius|做大|B
+2026-12-26|签后再谈|Negotiation Genius|签完再找更好的版本|Negotiation Genius|做大|B
+2026-12-26|追问为何|Negotiation Genius|问背后图什么|Negotiation Genius|做大|B
+2026-12-26|先透一点|HBR article summary (EBSCO)|给点信息换点信息|HBR article summary (EBSCO)|做大|B
+2026-12-26|讲清偏好|Van Boven et al. 2003|你以为说清了其实没有|Van Boven et al. 2003|做大|S
+2026-12-26|合作不软|De Dreu et al. 2000|为双赢但不轻易退|De Dreu et al. 2000|做大|M
+2026-12-26|停顿三秒|Curhan et al. 2022|沉默让人想出好方案|Curhan et al. 2022|做大|S
+2026-12-26|别赶时间|Stuhlmacher et al. 1998|赶时间会让得更多|Stuhlmacher et al. 1998|做大|M
+2026-12-26|换种付法|standard textbook|分期预付也是筹码|standard textbook|做大|T
+2026-12-26|先求原则|standard textbook|先同意原则再填细节|standard textbook|做大|T
+2026-12-26|找第三方|3-D Negotiation|卡住时拉外人添价值|3-D Negotiation|做大|T
+2026-12-26|说出情绪|Never Split the Difference|替他说出心里感受|Never Split the Difference|沟通|B
+2026-12-26|重复末词|Never Split the Difference|重复他最后几个字|Never Split the Difference|沟通|B
+2026-12-26|只问怎么|Never Split the Difference|用怎么和什么提问|Never Split the Difference|沟通|B
+2026-12-26|先认坏话|Never Split the Difference|先把他会骂的说出来|Never Split the Difference|沟通|B
+2026-12-26|等他说对|Never Split the Difference|复述到他说没错|Never Split the Difference|沟通|B
+2026-12-26|让他说不|Never Split the Difference|能拒绝人才放松|Never Split the Difference|沟通|B
+2026-12-26|复述对方|standard textbook|用你的话说一遍他的|standard textbook|沟通|T
+2026-12-26|多听少讲|standard textbook|听的时间多过说|standard textbook|沟通|T
+2026-12-26|问完闭嘴|standard textbook|提问后等他答|standard textbook|沟通|T
+2026-12-26|旁敲侧问|Harvard PON|敏感事绕着问|Harvard PON|沟通|B
+2026-12-26|问已知事|Harvard PON|问你知道答案的试他|Harvard PON|沟通|B
+2026-12-26|追问空白|Harvard PON|答非所问就再问|Harvard PON|沟通|B
+2026-12-26|对事不人|Getting to Yes|人和问题分开谈|Getting to Yes|沟通|T
+2026-12-26|多讲所得|Harvard PON|说能得到别说会失去|Harvard PON|沟通|B
+2026-12-26|给他时间|Harvard PON|别突袭让他想好再答|Harvard PON|沟通|B
+2026-12-26|少用怒气|Wang et al. 2012|发火当场赢日后赔|Wang et al. 2012|情绪|S
+2026-12-26|离桌冷静|Harinck & De Dreu 2007|歇一歇想合作再回来|Harinck & De Dreu 2007|情绪|S
+2026-12-26|自选还价|Savani & Wadhwa 2024|提醒自己还什么价随你|Savani & Wadhwa 2024|情绪|S
+2026-12-26|还有选择|Ma et al. 2019|别把通牒当真没得选|Ma et al. 2019|情绪|S
+2026-12-26|上阳台看|Getting Past No|想象站高处看自己|Getting Past No|情绪|T
+2026-12-26|给他台阶|Getting Past No|让他能体面答应|Getting Past No|情绪|T
+2026-12-26|谈完看底|Negotiation Genius|谈时看目标谈完看底线|Negotiation Genius|情绪|B
+2026-12-26|记下感受|subjective value research|双方感受也算结果|subjective value research|情绪|T
+2026-12-26|识破双簧|Harvard PON|红脸白脸是一伙的|Harvard PON|识破|B
+2026-12-26|防他天价|Harvard PON|开口吓人先看自己底|Harvard PON|识破|B
+2026-12-26|看穿手绑|Harvard PON|说没权就请有权的来|Harvard PON|识破|B
+2026-12-26|无视通牒|Harvard PON|别理口气只看内容|Harvard PON|识破|B
+2026-12-26|点破加码|Harvard PON|说出他在一再加价|Harvard PON|识破|B
+2026-12-26|不接侮辱|Harvard PON|歇一下划出界线|Harvard PON|识破|B
+2026-12-26|拆穿虚张|Harvard PON|太好太坏都要核实|Harvard PON|识破|B
+2026-12-26|冷对威胁|Harvard PON|点名或淡定略过|Harvard PON|识破|B
+2026-12-26|别信贬低|Harvard PON|你的退路你自己估|Harvard PON|识破|B
+2026-12-26|防半真话|Rogers et al. 2017|句句是真拼起来骗人|Rogers et al. 2017|识破|S
+2026-12-26|识破虚锚|Bhatia & Gunia 2018|我本想出某价也是锚|Bhatia & Gunia 2018|识破|S
+2026-12-26|防临门咬|standard textbook|签字前的小要求要换|standard textbook|识破|T
+2026-12-26|拆限时价|Harvard PON (confirm wording)|催你快签先要宽限|Harvard PON (confirm wording)|识破|T
+2026-12-26|防假期限|standard textbook|截止日真假先问清|standard textbook|识破|T
+2026-12-26|识破转移|standard textbook|盯住被匆匆带过的项|standard textbook|识破|T
+2026-12-26|核对代理|Harvard PON|代理的话找本主核实|Harvard PON|识破|B
+2026-12-26|还价也锚|Lipp et al. 2023|还价跟首价一样能锚|Lipp et al. 2023|收尾|S
+2026-12-26|反锚重开|standard textbook|不争他的价另报一个|standard textbook|收尾|T
+2026-12-26|白纸黑字|standard textbook|口头谈妥马上写下|standard textbook|收尾|T
+2026-12-26|写明违约|standard textbook|说好不照办怎么算|standard textbook|收尾|T
+2026-12-26|当天复盘|standard textbook|记下哪步有用|standard textbook|收尾|T
+2026-12-26|设好复议|standard textbook|约定日后再看条款|standard textbook|收尾|T
+2026-12-26|答应就停|standard textbook|对方点头别再推销|standard textbook|收尾|T

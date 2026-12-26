@@ -1,5 +1,246 @@
 [
  {
+  "time": "2026-12-26T03:23:00Z",
+  "day_type": "Saturday, Boxing Day -> home-day rules",
+  "wake_gate": "UP (care log 07:45, sleep synced)",
+  "rules_file": "watch-face-rules.md (modified 03:21Z) read whole, ends with END OF RULES; HEALTH CORNER AND NEARBY CELL tables (14:04), CULTURE CORNER, PEOPLE ROW, AI ROW, GAME CORNER, WORK cells, HEALTH TRUTHS (14:08), EXERCISE-HABIT BANK (14:14) applied for the first time",
+  "health": {
+   "facets": {
+    "sleep_last_h": 6.67,
+    "deep_share": 0.086,
+    "hrv_last": 50,
+    "hrv_7d": 42.6,
+    "hrv_28d": 26.9,
+    "rhr_7d": 60.1,
+    "rhr_28d": 64.1,
+    "baevsky_last": 5.08,
+    "steps_yesterday": 4163,
+    "ctl": 5.55,
+    "days_since_session": 6
+   },
+   "finding": "item 1 subtopic 趋势 (last two runs 恢复, 饮食): resting HR 7-day mean ~60 vs 28-day ~64 -> 静息回落; lunch bowl had black beans and vegetables -> 黑豆加分; mayo-based sauce on a bowl twice in 4 days (he said once is fine) -> 改点莎莎 for next time, no shaming; home day -> only child-minding movement 盯娃踮脚; sleep/recovery/stress shown in last 3 runs, not restated",
+   "line1_subtopic": "趋势"
+  },
+  "weather": {
+   "today": "max 20, overcast, gusts mid-50s, rain chance rises to 55% by 20:00",
+   "uv": "8.0 at 14:00 but UV action already shown twice today -> no weather action",
+   "glare": "DNI < 300",
+   "air": "US AQI 52",
+   "pollen": "not read this run -> skipped",
+   "bom": "no warning for his area",
+   "cfa": "Central: no TFB, Moderate",
+   "cell34": "no due weather action -> southern solar-term tip 夏至吃面"
+  },
+  "calendar": {
+   "personal": "today's kids outings already started; tomorrow's not previewed (Sat/Sun previews run on Thursday)",
+   "work": "fetched: no events"
+  },
+  "work": {
+   "gmail_48h": "no important unreplied mail",
+   "cell25": "no real work item -> leadership finding 谦逊领导 (meta-analysis 2022)"
+  },
+  "money": {
+   "cell2": "deal already shown today; HACKS 自有品牌 (shopping kind; previous digital) confirmed on CHOICE",
+   "rate_decision": "none"
+  },
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news this week December 2026",
+    "top_results": [
+     "Turn Based Lovers: December 2026's biggest turn-based RPG releases (2 Dec)",
+     "RPGamer round-up Dec 13-20"
+    ],
+    "used": "行商扩展 (fallback, Rogue Trader expansion 8 Dec)",
+    "rejected_because": "nothing fitting within 3 days"
+   },
+   {
+    "area": 5,
+    "query": "RPG game announcement release date news December 26 2026",
+    "top_results": [
+     "RPGamer Round-Up Dec 13-20 (20 Dec)",
+     "rpgsite RPGs of 2026"
+    ],
+    "used": null,
+    "rejected_because": "no PC CRPG news within 3 days"
+   },
+   {
+    "area": 2,
+    "query": "markets oil interest rates news 26 December 2026",
+    "top_results": [
+     "MNI: WTI drops (26 Dec)",
+     "TMGM brief 21 Dec: BoJ raises rates"
+    ],
+    "used": null,
+    "rejected_because": "no shock for him"
+   },
+   {
+    "area": "ai",
+    "query": "AI model release news December 25 26 2026",
+    "top_results": [
+     "ThursdAI December 2026 releases (latest 17 Dec)"
+    ],
+    "used": "法国新模",
+    "rejected_because": "nothing within 48 h -> most recent sourced"
+   },
+   {
+    "area": "tech",
+    "query": "iOS watchOS update December 2026 new feature",
+    "top_results": [
+     "Macworld: iOS 27.3 feature drop (14 Dec)",
+     "Macworld: Siri Recap and Live Rewind pulled (14 Dec)"
+    ],
+    "used": "健康年龄",
+    "rejected_because": null
+   },
+   {
+    "area": "ai-games",
+    "query": "generative AI game feature announced December 2026",
+    "top_results": [
+     "Wccftech: GPT-Ada builds a 3D platformer (21 Dec)"
+    ],
+    "used": "生成世界",
+    "rejected_because": null
+   },
+   {
+    "area": "work",
+    "query": "university job cuts OR hiring professors news week of 14-24 December 2026",
+    "top_results": [
+     "Higher Ed Dive: The New School braces for more layoffs (17 Dec)",
+     "THE: new wave of redundancy schemes (2 Dec, too old)"
+    ],
+    "used": "美校裁员",
+    "rejected_because": null
+   },
+   {
+    "area": "ai-prof",
+    "query": "universities generative AI assessment policy oral exams 2026 study",
+    "top_results": [
+     "Glasgow GenAI assessment guidance 2026-27",
+     "eWeek oral exams (Dec 2025)"
+    ],
+    "used": "考场禁用",
+    "rejected_because": null
+   },
+   {
+    "area": "fm",
+    "query": "FM27 tactic download December 2026 FM Scout",
+    "top_results": [
+     "footballmanagerblog: The Central Lock 4-2-2-2 (1 Dec)"
+    ],
+    "used": "链式防守 (fallback)",
+    "rejected_because": "post older than 14 days"
+   },
+   {
+    "area": 27,
+    "query": "2026 柏林电影节 金熊奖 / 2026 威尼斯电影节 金狮奖",
+    "top_results": [
+     "Outlook India Berlinale 2026 winners",
+     "Xinhua 83rd Venice winners"
+    ],
+    "used": "妮娜罗莎",
+    "rejected_because": "陌生女人 and 海上女王 shown within 30 days"
+   },
+   {
+    "area": "hacks",
+    "query": "CHOICE supermarket home brand cheaper",
+    "top_results": [
+     "CHOICE: cheaper home brand products that top our testing"
+    ],
+    "used": "自有品牌",
+    "rejected_because": null
+   },
+   {
+    "area": "leadership",
+    "query": "humble leadership meta-analysis",
+    "top_results": [
+     "Humble leadership and its outcomes: a meta-analysis (Frontiers 2022)"
+    ],
+    "used": "谦逊领导",
+    "rejected_because": null
+   }
+  ],
+  "thoughts": {
+   "fresh": "poems 海鸥不动/风在托它, 外婆擀面/桂在偷看; singles 皇天不付 就缺一样 好人好用 一洗就脏 (single-cell banks exhausted for 14 days); pairs 积分兑换|永远差点, 白酱铺满|豆子潜水 (13:55 moment), 免费停车|算进菜价",
+   "library": "chengyu, explore bank, corner pools, 47 pool, negotiation and exercise-habit seeds copied into new banks",
+   "live": "not used"
+  },
+  "corner": {
+   "circle": [
+    "安居乐业",
+    "知足常乐"
+   ],
+   "corner8": "随遇而安/怡然自得",
+   "corner1": "威素",
+   "idioms": [
+    "浇瓜之惠|以德报怨 (grid21, grid12 A)",
+    "投木报琼|相爱互赠 (grid12 B)"
+   ],
+   "pets": [
+    "光头四七|饼干除名 (Hitman's Agent 47 striking the shortbread he will not eat off the target list)",
+    "斯特阿彻|妈令难违 (Archer, ruled by his mother, on the urgent shopping errand)"
+   ],
+   "zhenyan": "落霞孤鹜/秋水长天"
+  },
+  "contact": [
+   "婷",
+   "肯"
+  ],
+  "recommend": {
+   "grid21b": [
+    "妮娜罗莎 (Berlinale 2026 screenplay)",
+    "超然台作 (Su Shi)",
+    "中国奇谭 (2023 anthology)",
+    "沙丘魔堡 (Dune II, 1992)",
+    "不止感觉 (Boston, moment)",
+    "学会飞翔 (Foo Fighters, angle 5)"
+   ]
+  },
+  "new_banks": "exercise_habit_bank.txt (113 from seeds), negotiation_bank.txt (100 from seeds), leadership_bank.txt (8, building), ai_prof_bank.txt (6), ai_jobs_bank.txt (5); friends, mind, hacks banks topped up (new items marked 待核 until confirmed)",
+  "grid21_files": "40 lines each; grid21 by HEALTH CORNER AND NEARBY CELL table; grid21b by the same section's table",
+  "scores": [
+   {
+    "item": "all cells",
+    "score": "4-5",
+    "replaced": [
+     "情感价值, 陌生女人, 坠落之声 and other picks shown within 30 days -> 妮娜罗莎",
+     "Desireless, Stealers Wheel, Bella Ciao already picked -> Foo Fighters",
+     "nearby places within 10 days -> 巴望大桥",
+     "poem images 窗帘, 彩纸, 贝壳 within 7 days -> 海鸥/风, 外婆擀面",
+     "越急越堵, 刚走就来 near repeats -> 一洗就脏",
+     "京都锦市 scene shown 22 Dec -> 东京阿美"
+    ]
+   }
+  ],
+  "checks": {
+   "grid21_40": true,
+   "grid21b_40": true,
+   "grid12": true,
+   "grid12b": true,
+   "corner": true,
+   "corner8": true,
+   "corner1": true,
+   "simplified": true,
+   "no_fillers": true,
+   "pairs_offset_10": true,
+   "unique_cells": true,
+   "guocui_diff": true,
+   "no_latin_digits": true,
+   "placeholders": true,
+   "no_24h_repeats": true,
+   "no_24h_repeats_note": "节礼懒觉 repeats by rule (festival day)",
+   "privacy_scan": true,
+   "required_searches": true,
+   "pets_round_diff_source": true,
+   "idioms_new_30d": true,
+   "recommend_logged": true,
+   "songs_new_artists": true,
+   "wake_gate": true,
+   "deal_once": true,
+   "slot_check": true
+  }
+ },
+ {
   "time": "2026-12-26T02:23:00Z",
   "day_type": "Saturday, Boxing Day -> home-day rules",
   "wake_gate": "UP (care log 07:45, sleep synced)",
@@ -9487,183 +9728,6 @@
    "recommend_logged": true,
    "songs_new_artists": true,
    "festival_checked": true
-  }
- },
- {
-  "time": "2026-12-23T10:23:00Z",
-  "day_type": "Wednesday, holiday with family -> home-day rules",
-  "wake_gate": "up since about 05:50 -> normal mix",
-  "health": {
-   "facets": {
-    "sleep_last_night_h": 6.38,
-    "hrv_today": 25,
-    "hrv_28d": 24.1,
-    "rhr_7d": 60.7,
-    "stress_index_today": 9.88,
-    "stress_index_28d": 7.8,
-    "days_since_session": 3,
-    "min_at_or_above_120_last7d": 16.5,
-    "ctl": 5.96
-   },
-   "finding": "stress index high today (about 1.5 SD) -> tense day; HRV at baseline -> base steady; home day acknowledged; 21:23 phone-down cue; food praise for skipping bacon/cheese at lunch; tomorrow UV extreme -> sunscreen in TODAY",
-   "line1_subtopic": "压力"
-  },
-  "weather": {
-   "source": "AccuWeather (Open-Meteo daily limit exceeded)",
-   "tonight": "showers around 23:00 (55%), gusts to 54 km/h",
-   "tomorrow": "19 max, intervals of sunshine, UV 11",
-   "warnings": "none"
-  },
-  "calendar": {
-   "personal": "no events",
-   "work": "no events"
-  },
-  "work": {
-   "gmail_48h": "tutor allocation question still unanswered; rest newsletters/cc",
-   "scholar_alerts": "none"
-  },
-  "festival": "none today",
-  "moment": "20:45 moment used for the page-A 怪念头 pair",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news this week December 2026",
-    "top_results": [
-     "December 2026's Biggest Turn-Based RPG Releases",
-     "New Turn-Based RPGs to Play - December 12, 2026",
-     "RPGamer Round-Up Dec 6-13"
-    ],
-    "used": null,
-    "rejected_because": "nothing new and clear in 4 characters; FM slot filled by role names"
-   },
-   {
-    "area": 5,
-    "query": "Baldur's Gate Pillars of Eternity Pathfinder Rogue Trader update mod news December 2026 (site check PC Gamer)",
-    "top_results": [
-     "Pillars of Eternity surprise update (older)",
-     "BG3 modders campaign-sized expansions"
-    ],
-    "used": null,
-    "rejected_because": "not within 7 days"
-   },
-   {
-    "area": 2,
-    "query": "Australia RBA interest rate oil price market news December 23 2026",
-    "top_results": [
-     "RBA holds at 4.85%",
-     "Aussie shares inch lower after RBA hold"
-    ],
-    "used": null,
-    "rejected_because": "no shock this week"
-   },
-   {
-    "area": 27,
-    "query": "王牌酒保 动画 2006 豆瓣 Bartender 惠子，凝视 三宅唱",
-    "top_results": [
-     "anibase 王牌酒保",
-     "ANN Bartender"
-    ],
-    "used": "王牌酒保",
-    "rejected_because": null
-   }
-  ],
-  "thoughts": {
-   "fresh": "three two-line poems and one 怪念头 pair from the 20:45 moment",
-   "library": "humor bank, explore bank, chengyu, corner pools",
-   "live": "not used"
-  },
-  "corner": {
-   "circle": [
-    "一觉天明",
-    "高枕无忧"
-   ],
-   "corner8": [
-    "大道无形/生育天地"
-   ],
-   "corner1": [
-    "关止"
-   ],
-   "idioms": [
-    {
-     "idiom": "回文织锦",
-     "explanation": "相思妙诗"
-    },
-    {
-     "idiom": "舍策追羊",
-     "explanation": "有错就补"
-    },
-    {
-     "idiom": "十步芳草",
-     "explanation": "处处人才"
-    }
-   ],
-   "pets": [
-    {
-     "pet": "暴烈大友",
-     "line": "手机缴械"
-    },
-    {
-     "pet": "全能塞巴",
-     "line": "被褥已暖"
-    }
-   ]
-  },
-  "contact": [
-   "尼克",
-   "源"
-  ],
-  "recommend": {
-   "grid12": [
-    "惠子凝视 (film 2022)",
-    "王牌酒保 (anime)",
-    "赤影战士 (NES 1990)",
-    "日光本质 (moment song)"
-   ],
-   "grid21b": [
-    "初夏睡起 (poem)",
-    "和平小品 (Bill Evans, angle 16)"
-   ]
-  },
-  "scores": [
-   {
-    "item": "all 96 cells",
-    "score": "4-5",
-    "replaced": [
-     "刚加就降 (near 刚买就降 within 24h)",
-     "助教未排 (near 助教待排)",
-     "源圣诞聊 (near 肯圣诞聊)",
-     "看看腊尽 (filler 看看)",
-     "末日酒店, 终南别业, 问刘十九, 奇巧计程, 落语心中, 旅夜书怀 (repeat windows)",
-     "东京, 布城, 京都, 罗马, 维城 (city within 3 days)",
-     "all approved yin poses (3-day window) -> 安眠助睡, 卧蝶松髋 new"
-    ]
-   }
-  ],
-  "checks": {
-   "grid12": true,
-   "grid12b": true,
-   "grid21": true,
-   "grid21b": true,
-   "no_dup_21": true,
-   "no_dup_pages": true,
-   "corner": true,
-   "corner8": true,
-   "corner1": true,
-   "t2s": true,
-   "fillers": true,
-   "pointing": true,
-   "repeat_24h_item_check": true,
-   "corner1_24h": true,
-   "searches_area5_2_area2_1": true,
-   "slot_check": true,
-   "read_health_folder_interests_roster_libraries": true,
-   "fixed_layout": true,
-   "first_health_subtopic_differs": true,
-   "no_page_b_files": true,
-   "logs_appended": true,
-   "wake_gate": true,
-   "privacy_scan": true,
-   "bedtime_cue_21_23": true
   }
  }
 ]

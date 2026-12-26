@@ -1,0 +1,113 @@
+2026-12-26|鞋放门口|起步容易|跑鞋摆在出门必经处|Hinge Health; TAMU Howdy Health|B
+2026-12-26|衣服先摆|起步容易|前一晚把运动衣摆好|Singh et al. 2024 (UniSA release)|B
+2026-12-26|垫子铺着|起步容易|垫子不收看见就想练|Hinge Health|B
+2026-12-26|绳挂门边|起步容易|跳绳放在一伸手的地方|environment cue, general|T
+2026-12-26|穿鞋就算|起步容易|穿上鞋今天就不算零|zenhabits|B
+2026-12-26|只做两分|起步容易|先答应自己只动两分钟|James Clear, 2-Minute Rule|B
+2026-12-26|一组也行|起步容易|做一组就能收工|small start, general|T
+2026-12-26|在家就练|起步容易|省掉路上那段最容易坚持|Verywell Mind via AOL|B
+2026-12-26|练啥先定|起步容易|别等开练才想做什么|planning trials, Hohai Univ. 2022|M
+2026-12-26|小到好笑|起步容易|目标小到没法拒绝|James Clear citing Babauta|B
+2026-12-26|烧水深蹲|顺手绑定|等水开时蹲几个|Singh et al. 2024 (link to an existing habit)|B
+2026-12-26|刷牙踮脚|顺手绑定|刷牙时提踵|Singh et al. 2024 (link to an existing habit)|B
+2026-12-26|洗碗提踵|顺手绑定|站着洗碗顺便练小腿|habit stacking, general|T
+2026-12-26|咖啡后练|顺手绑定|喝完早咖啡就动|habit stacking, general|T
+2026-12-26|洗澡前练|顺手绑定|反正要洗先出点汗|habit stacking, general|T
+2026-12-26|边聊边走|顺手绑定|打电话就站起来走|general|T
+2026-12-26|加载深蹲|顺手绑定|游戏读条时蹲几个|general|T
+2026-12-26|赛后起身|顺手绑定|踢完一场比赛日就活动|general|T
+2026-12-26|集间拉伸|顺手绑定|一集放完先拉伸再看|general|T
+2026-12-26|会后走动|顺手绑定|开完会先走一圈|general|T
+2026-12-26|饭后遛弯|顺手绑定|放下碗就出门走走|general|T
+2026-12-26|推车快走|顺手绑定|推婴儿车时走快一点|general|T
+2026-12-26|写进日历|提前安排|当成约会占住时间|ADDRC; planning trials 2022|M
+2026-12-26|定时定点|提前安排|同一时间同一地方|ACE on Singh et al. 2024|B
+2026-12-26|放在早晨|提前安排|早上养成的习惯更牢|Singh et al. 2024|M
+2026-12-26|雨天备案|提前安排|先想好下雨在家练什么|coping planning, trials 2022|M
+2026-12-26|没空改短|提前安排|三十分没有就做十分|Tonal, if-then plans|B
+2026-12-26|想好拦路|提前安排|先猜什么会拦住你再拆掉|Ma et al. 2023 (problem solving)|M
+2026-12-26|设个闹钟|提前安排|到点提醒别靠记性|Milkman et al. 2021 (reminders in the package)|S
+2026-12-26|备用时段|提前安排|错过早上还有晚上|ADDitude (backup workouts)|B
+2026-12-26|漏了就回|断了再来|漏一次下次照常去|Milkman et al. 2021|S
+2026-12-26|别漏两次|断了再来|漏一天正常漏两天危险|never miss twice, several coaches|B
+2026-12-26|断了不骂|断了再来|骂自己不会多练一次|Breines & Chen 2012 (self-compassion)|P
+2026-12-26|减量不停|断了再来|忙的时候做一半|general|T
+2026-12-26|累就散步|断了再来|没劲就换成走路|simpledailyworkouts|B
+2026-12-26|随时重开|断了再来|不必等下周一|general|T
+2026-12-26|挑喜欢的|好玩才久|喜欢的才坚持得下去|Singh et al. 2024|M
+2026-12-26|自己来挑|好玩才久|自己选的比别人派的牢|Singh et al. 2024|M
+2026-12-26|配歌开练|好玩才久|有音乐更爽也觉得更省力|Terry et al. 2020|M
+2026-12-26|练时追剧|好玩才久|好剧只留到运动时看|Milkman et al. 2014; Kirgios et al. 2020 (temptation bundling)|S
+2026-12-26|听书才走|好玩才久|播客留到走路才听|temptation bundling, Hinge Health|B
+2026-12-26|换着花样|好玩才久|腻了就换一种|Healthline (variety)|B
+2026-12-26|学个新招|好玩才久|练一个没练过的动作|Healthline (new skills)|B
+2026-12-26|当游戏玩|好玩才久|自己设关卡打怪升级|ADDRC (gamify)|B
+2026-12-26|去海边练|好玩才久|换个好看的地方|general|T
+2026-12-26|走条新路|好玩才久|拐进没走过的街|general|T
+2026-12-26|陪娃疯跑|好玩才久|跟孩子追着玩也算|general|T
+2026-12-26|留点余力|好玩才久|没练够就停明天还想来|general|T
+2026-12-26|舒服就好|好玩才久|强度自己觉得舒服|general|T
+2026-12-26|约人同练|找人一起|有伴更有意思|ADDA|B
+2026-12-26|视频同练|找人一起|隔着屏幕一起动|mindcrate (body doubling)|B
+2026-12-26|有人等你|找人一起|约好了就不好意思不去|ADDRC (accountability)|B
+2026-12-26|叫上家人|找人一起|饭后一家子出去走|general|T
+2026-12-26|报个小课|找人一起|有老师有点名|general|T
+2026-12-26|看表数步|看得见它|戴表看步数会多走|Ferguson et al. 2022|M
+2026-12-26|合上圆环|看得见它|睡前把手表的环补满|Ferguson et al. 2022 (trackers)|M
+2026-12-26|日历打叉|看得见它|练一天画一个叉|Confluent Health|B
+2026-12-26|比上周多|看得见它|只跟上周的自己比|Harkin et al. 2016 (monitoring progress)|P
+2026-12-26|记练后爽|看得见它|写一句练完什么感觉|general|T
+2026-12-26|目标写数|看得见它|写次数别写多运动|Epton 2017; McEwan 2016 (goal setting)|P
+2026-12-26|一天拆三|拆成碎片|三个十分钟凑一次|ADDA (short, frequent)|B
+2026-12-26|十分也算|拆成碎片|短的比没有强|ADDRC|B
+2026-12-26|走楼梯上|拆成碎片|不等电梯|general|T
+2026-12-26|停远一点|拆成碎片|车停远处多走几步|general|T
+2026-12-26|走着办事|拆成碎片|近的地方用腿去|general|T
+2026-12-26|坐久起身|拆成碎片|坐满一阵就站起来|general|T
+2026-12-26|空档就练|拆成碎片|娃一睡就动几分钟|general|T
+2026-12-26|先熬俩月|心里有数|习惯约两个月才起头|Singh et al. 2024 (median 59 to 66 days)|M
+2026-12-26|动了再想|心里有数|别等有动力才开始|NeuroLaunch (starting is the barrier)|B
+2026-12-26|习惯在先|心里有数|先保次数再谈强度|James Clear|B
+2026-12-26|自认练家|心里有数|把自己当成爱运动的人|Rhodes et al. 2016 (exercise identity)|P
+2026-12-26|练完犒劳|心里有数|练完马上给点小甜头|ADDRC (immediate rewards)|B
+2026-12-26|先坐直身|沙发起身|瘫着先坐直别的不想|smallest next step, Psyche guide on task paralysis|B
+2026-12-26|脚先落地|沙发起身|两只脚踩到地上再说|smallest next step, Cleveland Clinic|B
+2026-12-26|先站起来|沙发起身|站起来就赢了一半|small steps, UBC behavioural activation sheet|B
+2026-12-26|倒数就起|沙发起身|倒数完身子就动|countdown timer, Simply Psychology|B
+2026-12-26|放歌就起|沙发起身|一首歌响就离开沙发|Psychology Today on getting started|B
+2026-12-26|手机放远|沙发起身|沙发上够不着手机|Duckworth et al. 2016 (change the situation)|P
+2026-12-26|不等心情|沙发起身|先动心情后面跟上|behavioural activation, The Conversation|B
+2026-12-26|反着来做|沙发起身|越想躺越去做相反的事|opposite action from DBT, cogbtherapy|B
+2026-12-26|越懒越动|沙发起身|特别想瘫就是该动的信号|RAND commentary 2020|B
+2026-12-26|不想也动|沙发起身|带着不想动的念头照样动|Pears & Sutton 2020 (ACT)|P
+2026-12-26|懒是本能|沙发起身|身体天生爱省力不是你差|Cheval & Boisgontier 2021 (effort minimisation theory)|B
+2026-12-26|懒劲会过|沙发起身|懒劲像浪涨完会退|urge surfing, NPR Life Kit|B
+2026-12-26|只干五分|沙发起身|跟自己说就五分钟|Psychology Today on getting started|B
+2026-12-26|只管出门|沙发起身|只管开头后面自己会走|Phillips & Gardner 2016 (instigation habit)|S
+2026-12-26|起来倒水|沙发起身|借喝水把自己拉起来|general|T
+2026-12-26|出门站站|沙发起身|到门口站一会儿就算|general|T
+2026-12-26|拉开窗帘|沙发起身|先让光进来|general|T
+2026-12-26|只留三样|选不出来|家里只留三种练法|Chernev et al. 2015 (choice overload)|P
+2026-12-26|抽签决定|选不出来|练什么让签来定|general|T
+2026-12-26|默认一套|选不出来|不知道练啥就做那一套|general|T
+2026-12-26|别查攻略|选不出来|查够了现在就动|general|T
+2026-12-26|不求最好|选不出来|随便哪个都比没有强|general|T
+2026-12-26|先开个头|选不出来|开了头就不那么难|procrastination research, general|T
+2026-12-26|新周新始|心理机关|借周一月初重新出发|Dai, Milkman & Riis 2014 (fresh start)|P
+2026-12-26|留张免练|心理机关|每周给自己留一次缺席额度|Sharif & Shu 2017 (emergency reserve)|P
+2026-12-26|押点小钱|心理机关|没做到就输一笔小钱|Royer, Stehr & Sydnor 2015 (commitment contract)|P
+2026-12-26|先数做完|心理机关|刚开始盯着已经做了多少|Koo & Fishbach 2012 (small area)|P
+2026-12-26|快完数剩|心理机关|快结束时盯着还剩多少|Koo & Fishbach 2012 (small area)|P
+2026-12-26|其实挺爽|心理机关|人总低估运动的快乐|Ruby et al. 2011|P
+2026-12-26|先难后易|心理机关|越练越轻松记忆更美好|Zenko et al. 2016 (ramping down)|S
+2026-12-26|我不缺席|心理机关|说我不逃练别说我不能逃|Patrick & Hagtvedt 2012|P
+2026-12-26|叫名打气|心理机关|用自己名字跟自己说话|Kross et al. 2014|P
+2026-12-26|想象过程|心理机关|想怎么练别只想练成啥样|Pham & Taylor 1999|P
+2026-12-26|眼前甜头|心理机关|挑当下就舒服的练法|Woolley & Fishbach 2017 (immediate rewards)|P
+2026-12-26|换地重来|心理机关|换了地方正好换习惯|Verplanken et al. 2008 (habit discontinuity)|P
+2026-12-26|找人比赛|心理机关|跟朋友比谁动得多|Zhang et al. 2016 (competition)|P
+2026-12-26|别拖后腿|心理机关|跟比你强一点的人搭档|Feltz et al. 2011 (Kohler effect)|P
+2026-12-26|错过也练|心理机关|错过点也去别死守时间|Beshears et al. 2021|S
+2026-12-26|断链不怕|心理机关|连续断了不等于白练|Silverman & Barasch 2023 (broken streaks)|S
+2026-12-26|打怪升级|心理机关|攒分升级让运动像游戏|Mazeas et al. 2022 (gamification)|P
+2026-12-26|动前动后|心理机关|动完看看心情变没变|activity and mood monitoring, The Conversation|B

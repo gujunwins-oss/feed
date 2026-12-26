@@ -1,0 +1,5 @@
+2026-12-26|整理收据|拍收据照片让它列成报销表|Anthropic docs: vision (images and receipts/forms extraction)
+2026-12-26|会议纪要|把录音转写整理成要点和待办|Claude apps: file upload and summaries; 待核
+2026-12-26|排日程|按约束排出一周日程草案|待核
+2026-12-26|比价清单|把几家报价整理成对比表|待核
+2026-12-26|写感谢信|按要点起草礼貌回信|待核

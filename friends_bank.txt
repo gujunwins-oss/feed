@@ -18,3 +18,14 @@
 2026-12-26|a|亲子乐团|playgroup|家长带娃定期聚会|Playgroup Australia
 2026-12-26|c|记住名字|remember names|再见时叫出对方名字|Science of People
 2026-12-26|c|主动约人|initiate: assume people want to connect|别等人约你，先开口约|NPR Life Kit: how to make friends anywhere you move (Marisa Franco)
+2026-12-26|a|亲子小组|playgroup|家长带娃定期一起玩|Playgroup Australia (playgroupaustralia.org.au)
+2026-12-26|c|主动先问|ask follow-up questions|多问对方追问一句|Huang et al. 2017 JPSP (follow-up questions increase liking); 待核
+2026-12-26|c|重复见面|mere exposure / proximity|常在同一处碰面|Festinger et al. 1950; 待核
+2026-12-26|a|跑步小组|parkrun-style run club|周六晨跑认识人|parkrun Australia; 待核
+2026-12-26|a|摄影外拍|photo walk group|一起出去拍照|Meetup photo walks; 待核
+2026-12-26|a|桌游之夜|board game night|桌游店固定局|待核
+2026-12-26|b|带把椅子|BYO chair|露天活动自带折叠椅|待核
+2026-12-26|b|轮流开车|carpool turns|家长轮流接送|待核
+2026-12-26|c|先给小忙|Ben Franklin effect|请人帮小忙反更亲近|待核
+2026-12-26|c|共同经历|shared activity|一起做事比闲聊亲|待核
+2026-12-26|a|公园遛娃|playground regulars|固定时段去同一公园|待核
