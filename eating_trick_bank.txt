@@ -8,3 +8,4 @@
 2026-12-26|水放眼前|饮用水摆在最显眼处更常喝|Thorndike et al. 2012, Am J Public Health (choice architecture: water placement raised water sales)
 2026-12-26|健康放前|健康食物放在最前最顺手处|Bucher et al. 2016, Br J Nutr 115:2252 (positional influences on food choice, systematic review)
 2026-12-26|先吃蔬菜|开饭先上蔬菜先吃|Spill et al. 2010, Am J Clin Nutr 91:1237 (serving vegetables first raised vegetable intake)
+2026-12-27|饿就吃果|先定好饿了就吃水果的如果就计划|Adriaanse et al. 2011, Appetite 56(1):183-193 (implementation intentions and healthy eating meta-analysis)

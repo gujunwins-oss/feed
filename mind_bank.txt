@@ -39,3 +39,4 @@
 2026-12-26|c|诺基亚衰落|Nokia decline|恐惧氛围让坏消息上不去|Vuori & Huy 2016 ASQ; 待核
 2026-12-26|a|纽康悖论|Newcomb problem|预测者与自由选择|SEP; 已在库
 2026-12-26|b|自己想出|generation effect|自己想出的比读到的记得牢|Bertsch et al. 2007 Memory & Cognition meta-analysis (PMID 17645161); McCurdy et al. 2020 PB&R meta-analysis
+2026-12-27|c|古巴危机|Cuban missile crisis deliberations 1962|多方案推演避开群体盲从|Allison 1971, Essence of Decision; Janis 1972 Victims of Groupthink

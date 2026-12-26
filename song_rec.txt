@@ -156,3 +156,5 @@
 2026-12-26|奔放旋律|Unchained Melody|The Righteous Brothers|19|film moment: the pottery-wheel scene song of Ghost (1990); artist not in library
 2026-12-26|雨滴前奏|24 Préludes, Op. 28: No. 15 'Raindrop' (Chopin)|Martha Argerich|moment|21:23 bedtime, light rain due tomorrow -> slow solo piano, no lyrics; performer not in library
 2026-12-26|你想更暗|You Want It Darker|Leonard Cohen|7|late-life version: title track of the album released weeks before his death (2016); artist not in library
+2026-12-27|云雀高飞|The Lark Ascending (Vaughan Williams)|Hilary Hahn, LSO, Colin Davis|moment|05:23 before he is up, dawn -> slow violin, no lyrics; artist not in library
+2026-12-27|妖星乱舞|Dancing Mad (妖星乱舞, Final Fantasy VI)|The Black Mages|8|game composer Nobuo Uematsu's band; artist not in library

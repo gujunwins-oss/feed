@@ -1,56 +1,40 @@
 {
- "updated": "2026-12-26T10:23:00Z",
- "day_type": "home",
+ "updated": "2026-12-26T18:23:00Z",
+ "day_type": "Sunday -> home-day rules; before he is up (wake gate)",
  "health_status": "ok",
  "items": [
   {
-   "title": "澳新板球",
+   "title": "中美芯片",
    "area": 2,
-   "category": "big news",
-   "source": "MCG event page (Boxing Day Test)",
-   "url": "https://www.mcg.org.au",
-   "why": "节礼日澳新板球对抗赛（当天大事，搜索未见更大的世界新闻）"
+   "category": "big news (听风的蚕 subject)",
+   "source": "YouTube @zhuweiyi",
+   "url": "https://www.youtube.com/@zhuweiyi/videos",
+   "why": "听风的蚕八小时前谈中美芯片性能差距"
   },
   {
-   "title": "乱射减少",
-   "area": 32,
-   "category": "fm update",
-   "source": "FM27 Patch 27.2.0 notes",
-   "url": "https://footballgpt.co/fm/fm27/patch-check",
-   "why": "足球经理二七代补丁让球员没指令时少远射"
-  },
-  {
-   "title": "二月战棋",
+   "title": "亚瑟新作",
    "area": 5,
    "category": "game news",
-   "source": "Gematsu",
-   "url": "https://www.gematsu.com/2026/11/calame-launches-in-february-2027",
-   "why": "回合制战术角色扮演 Calame 二〇二七年二月登陆电脑"
+   "source": "RPG Site",
+   "url": "https://www.rpgsite.net/news/21854-wardens-avalon-releases-on-february-9-2027-for-pc",
+   "why": "暗黑亚瑟王题材角色扮演游戏明年二月上电脑"
   },
   {
-   "title": "日历改版",
-   "area": "tech",
-   "category": "tech",
-   "source": "Macworld",
-   "url": "https://www.macworld.com/article/3313014/",
-   "why": "iOS 27.3 更新了日历界面"
+   "title": "法国开源",
+   "area": "ai",
+   "category": "ai news",
+   "source": "ThursdAI",
+   "url": "https://thursdai.news/releases/2026-12",
+   "why": "法国米斯特拉尔开源两款新模型（十二月十七日）"
   },
   {
-   "title": "深睡渐长",
-   "area": 19,
-   "category": "health trend",
-   "source": "intervals.icu",
+   "title": "四月四月",
+   "area": 27,
+   "category": "recommend",
+   "source": "Venice 2024",
    "url": "",
-   "why": "近七天深睡比前七天多约六成"
-  },
-  {
-   "title": "明早带伞",
-   "area": 22,
-   "category": "weather",
-   "source": "met.no",
-   "url": "",
-   "why": "明早九点到中午有小雨"
+   "why": "格鲁吉亚电影四月，威尼斯评审团特别奖"
   }
  ],
- "text": "明早木马仍会转晴澳新板球\n台北士林夜市开张埃塞咖啡\n槟城海边龟兔赛跑荚状云现\n梦能存档放下手机番茄收尾\n夜奶先备醒来见光深睡渐长\n一煮三轮暖和热闹兔子直播\n像艘飞碟明晚续看臀桥练臀\n婴式松背变速跑法衣服先摆\n黑五床垫薪后扣款胎压常查\n托基海滩学冲浪课布兰多律\n暗里番茄助眠视频物我两忘\n来日方忙给源发图社区桌游\n连环之计红唇微启观音坐莲\n辟谣更累像小红灯广告吵醒\n心如止水刷牙就饿暂无新讯\n机写评语芝诺悖论有条件让"
+ "text": "今日大安上午小雨中美芯片\n重庆武隆溶洞火锅荷兰人家\n弗洛姆线龟兔赛跑淡积云白\n梦能存档海雾未散雨在赶路\n被角微凉树影变淡睡眠渐短\n不拉窗帘一路瀑布兔子直播\n晴天棉花明晚续看死虫练腹\n龙式压胯循环训练放在早晨\n九月买旧不买新物多备充电\n吉朗海滨跨年烟花仅供参考\n闹钟响前免税商店一蓑烟雨\n材必被用给肯视频互称伙计\n假装要走眉眼含春织机往返\n出事别找一分最香价没免掉\n也无风雨周末必雨暂无新讯\n写明可用古巴危机只问怎么"
 }

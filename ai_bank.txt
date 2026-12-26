@@ -22,3 +22,4 @@
 2026-12-26|标签分段|用标签把资料和要求分开写|Anthropic docs: prompt engineering, use XML tags to structure prompts
 2026-12-26|先给标准|先讲清好结果长什么样|Anthropic docs: be clear and direct (tell Claude what success looks like)
 2026-12-26|替它开头|先替它写好回答的开头锁定格式|Anthropic docs: Prefill Claude's response for greater output control
+准说不知|允许它说不知道，减少编造|Anthropic docs: reduce hallucinations, allow Claude to say I don't know

@@ -209,3 +209,4 @@
 2026-12-26|31|一周两练|每周练两次力量|Momma et al. 2022, Br J Sports Med (doi 10.1136/bjsports-2021-105061); 10-health-core 强 item 3
 2026-12-26|31|不喝甜饮|不喝含糖饮料，口渴喝水|10-health-core 强 item 1; Malik et al. 2019, Circulation, doi 10.1161/CIRCULATIONAHA.118.037401
 2026-12-26|31|定时起床|每天同一时间起床，周末也一样|Windred et al. 2024, Sleep 47(1):zsad253 (UK Biobank sleep regularity and mortality); 10-health-core 强 item 4
+2026-12-27|31|豆代红肉|用豆类代替部分红肉|10-health-core 强 item 1 (beans); Song et al. 2016 JAMA Intern Med, doi 10.1001/jamainternmed.2016.4182

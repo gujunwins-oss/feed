@@ -6,3 +6,4 @@
 2026-12-26|阿尔法星|lasting fact: DeepMind AlphaStar reached Grandmaster level in StarCraft II (Nature, 2019); nothing current not shown in window|Vinyals et al. 2019, Nature
 2026-12-26|游戏专模|OpenAI GPT-Ada, a model for game development, limited access via Voyager programme, 21 Dec 2026|openai.com/index/next-generation-game-development/
 2026-12-26|深蓝胜棋|lasting fact: IBM Deep Blue beat Garry Kasparov in a 1997 chess match; nothing current not shown in window|IBM history: Deep Blue
+2026-12-27|德扑机胜|lasting fact: Pluribus AI beat top professionals at six-player no-limit poker (Brown & Sandholm 2019, Science); nothing current not shown|doi 10.1126/science.aay2400

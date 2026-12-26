@@ -7,3 +7,4 @@
 2026-12-26|领导性别|gender and leadership effectiveness|女性领导被评效能不低|Paustian-Underdahl et al. 2014 meta-analysis; 待核
 2026-12-26|放任最差|laissez-faire leadership|什么都不管比管错更伤|Skogstad et al. 2007; 待核
 2026-12-26|权变奖赏|contingent reward leadership|按绩给奖几乎与变革型同效|Judge & Piccolo 2004, J Applied Psychology 89:755 meta-analysis
+2026-12-27|女帅不输|gender and leadership effectiveness|女性领导被评效能不输男性|Paustian-Underdahl, Walker & Woehr 2014, J Applied Psychology meta-analysis (APA press release 30 Apr 2014)
