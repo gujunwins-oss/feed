@@ -2,7 +2,7 @@
 2026-12-25|money|保险比价|续保前比几家报价|待核（首次展示前核实）
 2026-12-25|money|电费比价|用政府比价网换电费计划|待核（首次展示前核实）
 2026-12-25|money|房贷议价|打电话要更低利率|待核（首次展示前核实）
-2026-12-25|shopping|比单位价|看价签上的每百克价|待核（首次展示前核实）
+2026-12-25|shopping|比单位价|看价签上的每百克价|CHOICE: how unit pricing can help save you money
 2026-12-25|shopping|自有品牌|超市自有牌常更便宜|待核（首次展示前核实）
 2026-12-25|shopping|列单再买|照清单买少冲动消费|MoneyHelper five ways to save at the supermarket; ANZ ways to save on your grocery shop (confirmed 2026-12-26)
 2026-12-25|shopping|吃饱再逛|饿着逛超市买更多|待核（首次展示前核实）
