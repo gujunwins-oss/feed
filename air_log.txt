@@ -9,3 +9,4 @@
 2026-12-27|07|rain-within-3h|上午小雨
 2026-12-27|08|rain-within-3h|午前小雨
 2026-12-27|09|rain-within-3h|午前小雨
+2026-12-27|10|rain-within-3h|细雨午停

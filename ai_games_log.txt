@@ -11,3 +11,4 @@
 2026-12-27|星际机胜|lasting fact: DeepMind AlphaStar reached Grandmaster level in StarCraft II (Vinyals et al. 2019, Nature 575:350)|doi 10.1038/s41586-019-1724-z
 2026-12-27|围棋机胜|lasting fact: DeepMind AlphaGo beat Lee Sedol 4-1 in March 2016 (Silver et al. 2016, Nature 529:484); nothing current not shown|doi 10.1038/nature16961
 2026-12-27|赛车机胜|lasting fact: Sony AI GT Sophy beat top Gran Turismo Sport drivers (Wurman et al. 2022, Nature 602:223); nothing current not shown|doi 10.1038/s41586-021-04357-7
+2026-12-27|跳棋已解|lasting fact: Chinook project proved checkers is a draw with perfect play (Schaeffer et al. 2007, Science 317:1518)|doi 10.1126/science.1144079

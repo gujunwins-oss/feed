@@ -1,72 +1,48 @@
 {
- "updated": "2026-12-26T22:23:00Z",
+ "updated": "2026-12-26T23:23:00Z",
  "day_type": "Sunday (home day)",
  "health_status": "ok",
  "items": [
   {
-   "title": "无人直升",
-   "area": 0,
-   "category": "big news (video subject)",
-   "source": "听风的蚕 YouTube",
-   "url": "https://www.youtube.com/@zhuweiyi/videos",
-   "why": "珠海航展高速无人直升机，视频十八小时前"
-  },
-  {
-   "title": "泰坦之旅",
+   "title": "黎明行者",
    "area": 5,
    "category": "game news",
-   "source": "RPGamer round-up 20 Dec 2026",
-   "url": "https://rpgamer.com/2026/12/rpgamer-round-up-december-13-december-20-2/",
-   "why": "泰坦之旅二正式版排在一月十九日"
+   "source": "Wccftech",
+   "url": "https://wccftech.com/wccftechs-best-role-playing-games-of-2026-a-stellar-year-for-turn-based-tactical-and-action-rpgs/amp/",
+   "why": "年度角色扮演游戏榜单给了九分"
   },
   {
-   "title": "月暗新版",
-   "area": 0,
+   "title": "混元新版",
+   "area": "ai",
    "category": "AI news",
-   "source": "nocode.mba AI release tracker",
+   "source": "nocode.mba",
    "url": "https://www.nocode.mba/ai-release-tracker/2026/12",
-   "why": "月之暗面十二月二十二日发布新版快速模型"
+   "why": "腾讯十二月二十四日发布开源新模型"
   },
   {
-   "title": "暗色网页",
-   "area": 0,
-   "category": "tech",
-   "source": "MacRumors",
-   "url": "https://www.macrumors.com/2026/12/18/new-things-iphone-can-do-ios-27-3/",
-   "why": "苹果系统新版浏览器可自动把网页变暗色"
-  },
-  {
-   "title": "深睡偏少",
+   "title": "恢复不错",
    "area": 19,
    "category": "health",
    "source": "intervals.icu",
    "url": "",
-   "why": "昨晚深睡约二十五分钟，低于平时"
+   "why": "心率变异四十，高于近四周均值二十八"
   },
   {
-   "title": "今晚早睡",
-   "area": 19,
-   "category": "health",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "近七天睡眠比前七天少约一成三"
-  },
-  {
-   "title": "午前小雨",
+   "title": "细雨午停",
    "area": 22,
    "category": "weather",
-   "source": "met.no (Open-Meteo over limit)",
+   "source": "met.no",
    "url": "",
-   "why": "上午十点到中午有小雨，午后转晴"
+   "why": "上午小雨，中午后转晴"
   },
   {
-   "title": "波塔灵顿",
-   "area": 28,
-   "category": "nearby event",
-   "source": "Visit Geelong & the Bellarine",
-   "url": "https://www.visitgeelongbellarine.com.au/blog/whats-on-new-years-eve-in-geelong-and-the-bellarine",
-   "why": "跨年夜海边家庭烟花"
+   "title": "今雨新知",
+   "area": 25,
+   "category": "idiom",
+   "source": "库",
+   "url": "",
+   "why": "比喻新近结交的朋友"
   }
  ],
- "text": "师走廿七午前小雨无人直升\n北京天坛晨练踢毽荷兰人家\n弗洛姆线夸父追日淡积云白\n云能租住深睡偏少早餐有菜\n烧烤多菜今晚早睡呼吸持平\n不拉窗帘一路瀑布买了墨镜\n晴天棉花押一付三靠墙静蹲\n快乐婴儿健身竞速刷牙踮脚\n黑五电视账单同日睡前备衣\n波塔灵顿跨年烟花杯水车薪\n林抓脚丫烤肉的人逢凶化吉\n三人甩锅婷周末聊跑步小组\n起请誓文丰乳肥臀山羊之姿\n年终加薪初次见面最后吃上\n遇难呈祥换队更慢暂无新讯\n抽查口试洞穴寓言查清权限"
+ "text": "正午火车细雨午停三千半吉\n里约基督夜里发光荷兰人家\n弗洛姆线夸父追日淡积云白\n时间可退恢复不错睡足七时\n坚果达标焦肉剪掉步数持平\n不拉窗帘一路瀑布买了墨镜\n晴天棉花七天无理仰卧抬腿\n鞋带松臀单车冲刺不等心情\n六月买本比单位价门口挂钩\n十三海滩看冲浪手满减活动\n燕麦下雪救生员们云在青天\n发家致负给卡发图轮流请客\n海量撒网抬眼看人缱绻相申\n先涨再减落满番茄很少下水\n水在瓶中肉熟雨来暂无新讯\n用须声明公地悲剧不明别先"
 }

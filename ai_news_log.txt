@@ -11,3 +11,4 @@
 2026-12-27|深求新版|DeepSeek V4.1 Flash update, 14 Dec 2026 (nothing within 48 h; most recent sourced item not yet shown)|fourweekmba.com/ai-model-releases-december-2026-seven-in-11-days/
 2026-12-27|百灵新版|Ant Group Ling-3.3-flash open-weight multimodal model, 26 Dec 2026 (one tracker source; nothing with two reports in 48 h, most recent sourced not shown)|nocode.mba/ai-release-tracker/2026/12
 2026-12-27|月暗新版|Moonshot AI Kimi K3.2 Flash, 22 Dec 2026 (nothing within 48 h not shown; most recent sourced not shown)|nocode.mba/ai-release-tracker/2026/12
+2026-12-27|混元新版|Tencent Hy4.1 flash open-weight model, 24 Dec 2026 (nothing within 48 h not shown; most recent sourced not shown)|nocode.mba/ai-release-tracker/2026/12; hy.tencent.com/model/hy-model/update-log
