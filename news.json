@@ -1,80 +1,56 @@
 {
- "updated": "2026-12-26T07:23:00Z",
- "day_type": "Saturday (home day, Boxing Day)",
+ "updated": "2026-12-26T08:23:00Z",
+ "day_type": "home",
  "health_status": "ok",
  "items": [
   {
-   "title": "仙剑定档",
+   "title": "珠海航展",
+   "area": 2,
+   "category": "big news",
+   "source": "YouTube @zhuweiyi",
+   "url": "https://www.youtube.com/@zhuweiyi/videos",
+   "why": "听风的蚕最新视频的主题（珠海航展高速无人直升机）"
+  },
+  {
+   "title": "轨迹续作",
    "area": 5,
-   "category": "游戏新闻",
-   "source": "RPG Site",
-   "url": "https://www.rpgsite.net/news/21920-sword-fairy-the-twin-blades-set-to-release-on-may-28-2027-for-playstation-5-pc",
-   "why": "仙剑四重制版回合制RPG定于2027年5月28日登陆PC和PS5"
+   "category": "game news",
+   "source": "RPGamer",
+   "url": "https://rpgamer.com/2026/12/rpgamer-round-up-december-13-december-20-2/",
+   "why": "Falcom 公布轨迹系列新续作，二〇二七年推出"
   },
   {
-   "title": "智谱开源",
-   "area": 33,
-   "category": "AI新闻",
-   "source": "Real Python",
-   "url": "https://realpython.com/ai-news-weekly-2026-12-25",
-   "why": "智谱以开放权重发布GLM-5.4"
-  },
-  {
-   "title": "手表记组",
-   "area": 34,
-   "category": "科技硬件",
-   "source": "Apple Newsroom",
-   "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
-   "why": "watchOS 27.3 起可在手表上记录力量训练的组数和重量"
-  },
-  {
-   "title": "美校换帅",
+   "title": "英校缓裁",
    "area": "work",
-   "category": "教授职场",
-   "source": "AACSB",
-   "url": "https://www.aacsb.edu/insights/articles/2026/12/people-and-places-december-2026",
-   "why": "美国多所商学院年底更换院长"
+   "category": "academic jobs",
+   "source": "University of Nottingham",
+   "url": "https://www.nottingham.ac.uk/currentstudents/news/an-update-on-staff-changes-as-a-result-of-future-nottingham-2-1",
+   "why": "诺丁汉大学裁员风险人数大幅下降"
   },
   {
-   "title": "口试回归",
-   "area": "work",
-   "category": "AI与教授",
-   "source": "EdTech Innovation Hub",
-   "url": "https://www.edtechinnovationhub.com/news/radboud-asks-course-teams-to-spell-out-what-students-must-do-without-ai",
-   "why": "荷兰拉德堡德大学要求课程改用口试和分段作业"
+   "title": "谷歌语音",
+   "area": "ai",
+   "category": "AI news",
+   "source": "ThursdAI",
+   "url": "https://thursdai.news/releases/2026-12",
+   "why": "谷歌发布实时双工语音模型（十二月十六日）"
   },
   {
-   "title": "玩家反弹",
-   "area": 35,
-   "category": "AI与游戏",
-   "source": "Business Standard",
-   "url": "https://www.business-standard.com/technology/artificial-intelligence/how-ai-is-changing-game-development-and-why-gamers-are-pushing-back-126122300812_1.html",
-   "why": "AI改变游戏开发，玩家出现抵触"
-  },
-  {
-   "title": "心跳更稳",
+   "title": "身体回血",
    "area": 19,
-   "category": "健康",
+   "category": "health",
    "source": "intervals.icu",
    "url": "",
-   "why": "本周静息心率均值比上周低约百分之六"
+   "why": "近七天心率变异明显高于前七天，静息心率回落"
   },
   {
-   "title": "小雨转晴",
-   "area": 22,
-   "category": "天气",
-   "source": "met.no",
+   "title": "一周欠觉",
+   "area": 19,
+   "category": "health",
+   "source": "intervals.icu",
    "url": "",
-   "why": "傍晚有点小雨，入夜转晴"
-  },
-  {
-   "title": "剩的火鸡",
-   "area": 20,
-   "category": "怪念头",
-   "source": "今日",
-   "url": "",
-   "why": "今日照片时刻"
+   "why": "近七天平均睡眠比前一周少约一成七"
   }
  ],
- "text": "冬月十八小雨转晴宜装石磨\n尼斯花市摊主摆花埃塞咖啡\n槟城海边后羿射日荚状云现\n影子值班心跳更稳今天走了\n今晚补觉少蛋黄酱血氧持平\n一煮三轮暖和热闹留个备用\n像艘飞碟人去睡觉剪刀踢腿\n蝴蝶开胯挪威四四放歌就起\n黑五电视保险比价备用尿布\n吉朗海滨跨年烟花扫码点餐\n剩的火鸡全家合影一身轻松\n精益求薪问婷假期带盘菜来\n孔雀开屏外柔内媚吟猿抱树\n顾客打工圣诞续集少个拍的\n优哉游哉刚拖就踩美校换帅\n口试回归自己想出先定底线"
+ "text": "明早木马雨停云散珠海航展\n吉萨狮身骆驼候客埃塞咖啡\n槟城海边后羿射日荚状云现\n影子值班身体回血一周欠觉\n零食选菜酒后喝水压力持平\n一煮三轮暖和热闹留个备用\n像艘飞碟人去睡觉分腿深蹲\n仰卧扭腰金字塔组听书才走\n年末买车话费降档钥匙定位\n波塔灵顿跨年烟花最后一天\n虾壳堆山节礼抢购笑语满堂\n寸土寸贷约同事咖周六晨跑\n吊桥心动丰满大腿燕子回翻\n明天还有盘里退潮退货再排\n其乐融融排队必慢英校缓裁\n人审定分沙克尔顿一次多议"
 }

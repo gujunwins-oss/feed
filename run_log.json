@@ -1,5 +1,177 @@
 [
  {
+  "time": "2026-12-26T08:23:00Z",
+  "day_type": "Saturday after Boxing Day -> home-day rules",
+  "wake_gate": "UP",
+  "rules_file": "watch-face-rules.md (modified 07:04Z) read whole, ends with END OF RULES",
+  "health": {
+   "facets": {
+    "sleep_7d_vs_prev7_pct": -17.3,
+    "hrv_7d": 39.0,
+    "hrv_prev7": 25.6,
+    "rhr_7d_vs_prev7_pct": -6.5,
+    "stress_index_7d_vs_prev7_pct": -3.0,
+    "steps_7d_vs_prev7_pct": 0.5,
+    "walk_today_min": 26
+   },
+   "finding": "evening verdict: recovery strong (HRV up, resting HR down); week of short sleep -> rest; vegetable snacks praised; water after a drink; trend rotates to stress index (flat)",
+   "line1_subtopic": "恢复"
+  },
+  "weather": {
+   "source": "Open-Meteo daily limit exceeded -> met.no; air from Open-Meteo air API",
+   "now": "rain stopped, cloud ~70% clearing to ~30% by 22:00, wind ~30 km/h, humid",
+   "aqi": 52,
+   "bom": "no warning for his area",
+   "cfa": "Central no TFB",
+   "pollen": "not read",
+   "cell2": "雨停云散 (plain sky words; pollen not read so no all-clear)",
+   "cell34": "明早带伞 (light rain 09:00-12:00 tomorrow)"
+  },
+  "calendar": {
+   "personal": "tomorrow 10:00 kids outing (首选) -> line 1 every second run",
+   "work": "fetched: no events"
+  },
+  "work": {
+   "gmail_48h": "no important unreplied mail; no scholar alerts",
+   "cell25": "leadership 服务领导 (Hoch et al. 2018 J Management meta-analysis, confirmed by search)"
+  },
+  "line3": "hour 19 odd -> BIG NEWS alternating: 听风的蚕 subject this run (珠海航展, video 4 h old)",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news December 26 2026",
+    "top_results": [
+     "Owlcat isometric sale (sale, excluded)",
+     "Revenge of the Firstborn overview (undated)",
+     "Top 10 upcoming isometric RPGs 2027"
+    ],
+    "used": null,
+    "rejected_because": "nothing fresh; sales excluded"
+   },
+   {
+    "area": 5,
+    "query": "PC RPG strategy game announced release date December 2026 / RPG news Dec 23 2026",
+    "top_results": [
+     "RPGamer round-up 13-20 Dec 2026: Trails Beyond the Horizon II announced, Titan Quest II 19 Jan",
+     "Wardens of Avalon 9 Feb 2027 (4 Dec)"
+    ],
+    "used": "轨迹续作",
+    "rejected_because": null
+   },
+   {
+    "area": 5,
+    "query": "site check: FM Scout FM27 tactic December 2026",
+    "top_results": [
+     "fmscout FM26 tactics pages (old)"
+    ],
+    "used": "区域联防 (fallback)",
+    "rejected_because": "no post within 14 days"
+   },
+   {
+    "area": 2,
+    "query": "world news December 26 2026",
+    "top_results": [
+     "no qualifying 2026 story"
+    ],
+    "used": null,
+    "rejected_because": "nothing hits his money or safety"
+   },
+   {
+    "area": "ai",
+    "query": "AI model release news December 26 2026",
+    "top_results": [
+     "ThursdAI Dec 2026: nothing 20-26 Dec; Gemini Live Duplex 16 Dec"
+    ],
+    "used": "谷歌语音",
+    "rejected_because": null
+   },
+   {
+    "area": "work",
+    "query": "university business school professor hiring OR redundancies December 2026",
+    "top_results": [
+     "Nottingham staff changes update 9 Dec 2026",
+     "THE Salford piece (2020, stale)"
+    ],
+    "used": "英校缓裁",
+    "rejected_because": null
+   },
+   {
+    "area": "deals",
+    "query": "best time to buy a new car Australia December",
+    "top_results": [
+     "CarAdvice: why December is the perfect time",
+     "RateCity: 5 reasons to buy in December"
+    ],
+    "used": "年末买车",
+    "rejected_because": null
+   },
+   {
+    "area": "ai-prof",
+    "query": "university AI marking feedback policy",
+    "top_results": [
+     "KCL AI-assisted marking guidance",
+     "Birmingham principles on AI grading"
+    ],
+    "used": "人审定分",
+    "rejected_because": null
+   },
+   {
+    "area": "checks",
+    "query": "Hoch 2018 servant leadership meta-analysis; 雾山五行 豆瓣; Moneysmart phone plan",
+    "top_results": [
+     "confirmed"
+    ],
+    "used": "服务领导, 雾山五行, 话费降档",
+    "rejected_because": null
+   }
+  ],
+  "thoughts": {
+   "fresh": "poem 雨脚刚走/风来擦窗; 怪念头 from 18:29 moment 虾壳堆山/盘里退潮; 广告真相 最后一天/明天还有; 冷眼 节礼抢购/退货再排; singles 寸土寸贷, 排队必慢",
+   "library": "chengyu, guocui pool, corner pools, banks, story/parallel/plot/cloud banks",
+   "live": "not used"
+  },
+  "corner": {
+   "circle": [
+    "万家灯火",
+    "清心寡欲"
+   ],
+   "corner8": "天朗气清/惠风和畅",
+   "corner1": "普闲",
+   "idiom": "海不波溢|平安无事",
+   "pet": "新田雏雏",
+   "pet_line": "念力剥虾 (Hina: telekinesis, food-first, lazy; prawns at dinner)",
+   "zhenyan": "笑语满堂/其乐融融"
+  },
+  "scores": [
+   {
+    "item": "all cells",
+    "score": "4-5",
+    "replaced": [
+     "开普桌山 (shown 25 Dec)",
+     "望梅止渴 (30-day window)",
+     "带伞必晴 (14-day window)",
+     "家人闲坐 pair (shown today)",
+     "靠墙静蹲, 相扑深蹲 (practice log today)",
+     "年中买电, 清理订阅, 冷冻剩饭, 考场禁用, 整理收据, 照片备份 (shown within 24 h) -> new sourced bank items"
+    ]
+   }
+  ],
+  "checks": {
+   "grid21_40x4": true,
+   "grid21b_40x4": true,
+   "no_dup_cells": true,
+   "simplified": true,
+   "no_fillers": true,
+   "guocui_differ": true,
+   "grid12_8x12": true,
+   "corner_shapes": true,
+   "no_24h_repeats": true,
+   "pairs_10_apart": true,
+   "privacy_scan": true,
+   "searches_logged": true
+  }
+ },
+ {
   "time": "2026-12-26T07:23:00Z",
   "day_type": "Boxing Day (Saturday) -> home-day rules",
   "wake_gate": "UP",
@@ -9372,221 +9544,6 @@
    "logs_appended": true,
    "festival_none_today": true,
    "private_or_secret_in_public_file": false
-  }
- },
- {
-  "time": "2026-12-23T22:23:00Z",
-  "day_type": "Thursday, Christmas Eve, holiday with family -> home-day rules",
-  "layout": "rules file 23 Dec 10:00Z",
-  "wake_gate": "up: life-log and sleep log show he got up 08:45 today and last night sleep synced -> normal mix; second run after up",
-  "health": {
-   "facets": {
-    "sleep_last_night_h": 6.99,
-    "sleep_score": 80,
-    "sleep_7d_h": 7.07,
-    "sleep_28d_h": 7.16,
-    "hrv_today": "84 (artifact, ignored)",
-    "hrv_7d": 28.7,
-    "hrv_28d": 24.4,
-    "rhr_7d": 60.3,
-    "rhr_28d": 64.5,
-    "stress_index_today": 5.1,
-    "stress_index_28d": 7.83,
-    "steps_7d": 5416,
-    "steps_28d": 6894,
-    "ctl": 5.82,
-    "days_since_session": 4,
-    "min_at_or_above_120_last7d": 9.4
-   },
-   "finding": "best night of the week (about 7 h, score 80) despite a late sleep onset he blames on an afternoon coffee; stress index well below baseline; home-day rules so movement only as things doable with kids",
-   "line1_subtopic": "睡眠"
-  },
-  "weather": {
-   "source": "AccuWeather (Open-Meteo daily limit exceeded)",
-   "today": "max about 19, south wind gusts to 56 km/h, UV 11 around 13:00, thunderstorm possible late tonight",
-   "tomorrow": "showers likely (84%)",
-   "bom": "marine wind warning only for his area",
-   "cfa": "Central moderate, no Total Fire Ban",
-   "note": "no danger"
-  },
-  "calendar": {
-   "personal": "iCal fetched: no events 24-27 Dec",
-   "work": "iCal fetched: no events"
-  },
-  "work": {
-   "gmail_48h": "tutor allocation question from a colleague still unanswered -> 助教待排 (A) / 阿克盼复 (B); rest newsletters and notices",
-   "scholar_alerts": "none new"
-  },
-  "festival": "no row for 24 Dec; Christmas row is tomorrow (not shown the day before)",
-  "moment": "no unused moment within 3 hours",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news December 24 2026",
-    "top_results": [
-     "Owlcat Isometric Sale 2026",
-     "Revenge of the Firstborn announcement",
-     "Top 10 upcoming isometric RPGs 2027"
-    ],
-    "used": null,
-    "rejected_because": "sale or older than 7 days; FM slot filled by role names"
-   },
-   {
-    "area": 5,
-    "query": "Underrail Encased Wasteland Pillars update Christmas 2026 (site check Rock Paper Shotgun)",
-    "top_results": [
-     "Underrail dev log 75 (older)",
-     "Underrail 10-year anniversary update (older)"
-    ],
-    "used": null,
-    "rejected_because": "older than 7 days"
-   },
-   {
-    "area": 2,
-    "query": "Australia RBA oil price market news 24 December 2026",
-    "top_results": [
-     "AMP: RBA holds at 4.85%",
-     "RBA media release"
-    ],
-    "used": null,
-    "rejected_because": "no shock this week"
-   },
-   {
-    "area": 27,
-    "query": "第62届金马奖 最佳剧情长片 2025",
-    "top_results": [
-     "星岛: 2025金马奖完整得奖名单"
-    ],
-    "used": null,
-    "rejected_because": "winners shown within 30 days, ambiguous titles or blacklist topic"
-   },
-   {
-    "area": 27,
-    "query": "日落日出 菅田将暉 2025 电影 宫藤官九郎",
-    "top_results": [
-     "eiga.com サンセット・サンライズ"
-    ],
-    "used": "日落日出",
-    "rejected_because": null
-   },
-   {
-    "area": 27,
-    "query": "奇奇怪界 KiKi KaiKai Taito 1986",
-    "top_results": [
-     "Wikipedia Kiki Kaikai"
-    ],
-    "used": "奇奇怪界",
-    "rejected_because": null
-   },
-   {
-    "area": 27,
-    "query": "Goran Bregović Bella Ciao",
-    "top_results": [
-     "letras.com Goran Bregović Bella Ciao",
-     "ultimate-guitar tab"
-    ],
-    "used": "朋友再见",
-    "rejected_because": null
-   },
-   {
-    "area": 27,
-    "query": "流人 第五季 / 异兽魔都 第二季",
-    "top_results": [
-     "Slow Horses S5 reviews",
-     "Dorohedoro S2 review"
-    ],
-    "used": null,
-    "rejected_because": "both series listed in the interests file"
-   }
-  ],
-  "thoughts": {
-   "fresh": "two couplets (south wind, toddler spoon at breakfast)",
-   "library": "humor bank (怪念头 about caffeine fits his coffee note), explore bank, chengyu, corner pools",
-   "live": "not used"
-  },
-  "corner": {
-   "circle": [
-    "心想事成",
-    "万事如意"
-   ],
-   "corner8": [
-    "长风破浪/直挂云帆"
-   ],
-   "corner1": [
-    "啸福"
-   ],
-   "idioms": [
-    {
-     "idiom": "临风对月",
-     "explanation": "触景生情"
-    },
-    {
-     "idiom": "曲终奏雅",
-     "explanation": "结局很好"
-    }
-   ],
-   "pets": [
-    {
-     "pet": "快枪雷兰",
-     "line": "咖啡上铐"
-    },
-    {
-     "pet": "倔红莉栖",
-     "line": "假说成立"
-    }
-   ]
-  },
-  "contact": [
-   "源",
-   "丽贝卡"
-  ],
-  "recommend": {
-   "grid12": [
-    "日落日出 (film 2025)",
-    "奇奇怪界 (game 1986)",
-    "道子哈金 (anime 2008)",
-    "客至客至 (poem, 杜甫)"
-   ],
-   "grid21b": [
-    "伊帕内玛 (moment)",
-    "朋友再见 (new artist, angle 11)"
-   ]
-  },
-  "scores": [
-   {
-    "item": "all 96 cells",
-    "score": "4-5",
-    "replaced": [
-     "加那利岛 (contains 那, swapped for 西西里岛)",
-     "流人五季, 异兽魔都 (in interests file)",
-     "风流一代, 奇诺之旅, 大濛, 蓦然回首 (within 30 days)",
-     "紫外极强, 今夜有雷 (shown within 3 h)",
-     "且坐吃茶, 晴耕雨读 (within 30 days)",
-     "盘带厨师, 清道门将 (within 21 days)",
-     "阿迪斯角, 东滩泳场 (within 10 days)"
-    ]
-   }
-  ],
-  "checks": {
-   "grid12_8x12": true,
-   "grid21_24x4": true,
-   "corner_files": true,
-   "simplified": true,
-   "no_fillers_pointing": true,
-   "no_dup_within_pages": true,
-   "no_dup_24h": true,
-   "privacy": true,
-   "layout": true,
-   "slot_check": true,
-   "searches_logged": true,
-   "read_all_files": true,
-   "pets_new_round_diff_source": true,
-   "idioms_new_30d": true,
-   "explore_new_20d": true,
-   "recommend_logged": true,
-   "songs_new_artists": true,
-   "festival_checked": true,
-   "first_health_subtopic_differs": true
   }
  }
 ]

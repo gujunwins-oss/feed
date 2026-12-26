@@ -25,3 +25,6 @@
 2026-12-26|digital|关掉自动续|订阅关掉自动续费|CHOICE subscriptions; 待核
 2026-12-26|travel|胎压常查|加油时顺手查胎压|RACV; 待核
 2026-12-26|kids|备用尿布|车里常备一包尿布|common sense; crowd
+2026-12-26|money|话费降档|按实际用量换便宜的话费套餐|Moneysmart: choosing a mobile phone plan
+2026-12-26|home|钥匙定位|钥匙固定放一处出门不用找|crowd (common sense)
+2026-12-26|phone|更新系统|手机电脑及时装系统更新|ACSC cyber.gov.au: update your devices
