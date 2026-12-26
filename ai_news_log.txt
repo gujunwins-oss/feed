@@ -2,3 +2,4 @@
 2026-12-26|谷歌新模|Google Gemini Helium released 18 Dec 2026 for fast scoped edits and bug fixes (nothing within 48 h; most recent sourced not yet shown)|TechTarget 21 Dec 2026
 2026-12-26|腾讯新模|Tencent Hy4.1 flash, open-weight model for office tasks and computer use, 24 Dec 2026 (most recent sourced not shown)|nocode.mba AI release tracker 2026/12
 2026-12-26|末日概率|term of the trade: P(doom), estimated chance AI ends badly for humanity (youth_bank group H)|youth_bank.txt
+2026-12-26|智谱开源|Z.ai (Zhipu) released GLM-5.4 as open weights, 1M-token context; covered 25 Dec 2026|Real Python AI news weekly 2026-12-25; huggingface.co/zai-org/GLM-5.4

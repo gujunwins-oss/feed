@@ -2,3 +2,4 @@
 2026-12-26|手表预警|watchOS 27.3 (15 Dec 2026) adds Enhanced Safety Alerts with a map of the area at risk|Android Headlines 15 Dec 2026
 2026-12-26|克隆嗓音|AI voice-cloning scam warning (no fresh device news within 48 h)|Scamwatch AI scams guidance
 2026-12-26|假快递信|warning: fake parcel-delivery texts around the holiday sales (named as a warning)|Scamwatch delivery scams guidance
+2026-12-26|手表记组|watchOS 27.3: Fitness+ Gym Strength logs exercises, sets and load from the wrist (14 Dec 2026)|Apple Newsroom, 14 Dec 2026

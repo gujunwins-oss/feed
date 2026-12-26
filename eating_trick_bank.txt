@@ -4,3 +4,4 @@
 2026-12-26|饿前备餐|饿之前先把健康的备好|hacks_bank.txt (moved); 待核
 2026-12-26|切好蔬菜|蔬菜洗切好放冰箱前排|common meal-prep advice (Nutrition Australia); 待核
 2026-12-26|洗好果蔬|果蔬先洗好放眼前顺手拿|common sense; crowd
+2026-12-26|一周定餐|提前把一周的饭定下来|Ducrot et al. 2017 IJBNPA (PMID 28153017): meal planning linked to better diet quality

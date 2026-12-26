@@ -1,6 +1,6 @@
 2026-12-26|谦逊领导|humble leadership|领导承认不足下属更投入|Humble leadership and its outcomes: a meta-analysis, Frontiers in Psychology 2022 (PMC9811147)
 2026-12-26|自恋易选|narcissism and leader emergence|自恋者易当选但不更有效|Grijalva et al. 2015 Personnel Psychology meta-analysis; 待核
-2026-12-26|辱虐管理|abusive supervision|上司辱骂拖垮绩效和健康|Mackey et al. 2017 meta-analysis; 待核
+2026-12-26|辱虐管理|abusive supervision|上司辱骂拖垮绩效和健康|Mackey et al. 2017 Journal of Management meta-analysis (doi 10.1177/0149206315573997)
 2026-12-26|心理安全|psychological safety|敢说话的团队学得快|Frazier et al. 2017 meta-analysis; 待核
 2026-12-26|服务领导|servant leadership|先服务下属的领导效果好|Hoch et al. 2018 meta-analysis; 待核
 2026-12-26|授权赋能|empowering leadership|放权提升主动性不稳绩效|Lee et al. 2018 meta-analysis; 待核
