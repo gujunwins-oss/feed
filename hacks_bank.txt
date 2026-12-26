@@ -17,3 +17,4 @@
 2026-12-25|digital|照片备份|手机照片自动云备份|ACSC cyber.gov.au: back up your files regularly
 2026-12-25|home|一进一出|买一件新的就清一件旧的|待核（首次展示前核实）
 2026-12-26|food|水果上桌|水果摆在显眼处更常吃|common sense; The Kitchn-style behaviour trick (cell 18 only)
+2026-12-26|food|饿前备餐|饿之前先备好健康的吃的|common sense behaviour trick (cell 18 only)

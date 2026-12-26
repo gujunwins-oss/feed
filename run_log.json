@@ -1,5 +1,204 @@
 [
  {
+  "time": "2026-12-25T23:23:00Z (run fired 10:57 local after his 10:56 rule change; page B 10:53 content)",
+  "day_type": "Saturday, Boxing Day -> home-day rules",
+  "wake_gate": "UP: medication 08:05, breakfast 08:16, baby fed 07:45; sleep synced",
+  "health": {
+   "facets": {
+    "sleep_last_h": 6.67,
+    "deep_share_last": 0.086,
+    "hrv_last": 50,
+    "hrv_7d": 39.0,
+    "hrv_28d": 26.9,
+    "rhr_7d": 60.1,
+    "rhr_28d": 63.9,
+    "baevsky_last": 5.08,
+    "days_since_session": 6,
+    "ctl": 5.55,
+    "min_ge120_last7d": "run 19 Dec 6.0, strength 19 Dec 1.4, walk 20 Dec 0"
+   },
+   "finding": "vegetables at every meal for three days (praise); recovery well above his month; stress index low; home day -> no movement nag; sleep shortish already covered at 08:23-09:23",
+   "line1_subtopic": "饮食"
+  },
+  "weather": {
+   "source": "Open-Meteo forecast refused (daily limit) -> AccuWeather hourly; Open-Meteo air quality; BOM RSS; CFA RSS",
+   "today": "about 20-22, cloudy, rain 59-80% from 16:00 to 19:00, gusts under 50, UV low",
+   "air": "US AQI 52-53",
+   "bom": "East Gippsland severe weather, marine wind, sheep graziers, Gippsland floods: nothing for his area",
+   "cfa": "Central: no TFB, Moderate",
+   "cell18": "no trigger in next two hours (rain 48-52%)"
+  },
+  "calendar": {
+   "personal": "kids outing started 10:00 -> not shown; tomorrow's outings: no preview at this hour",
+   "work": "fetched: no events"
+  },
+  "work": {
+   "gmail_48h": "security notices, IT held-mail notice, travel advisory: nothing important; no scholar alerts",
+   "cell4": "nearby place 吉朗美术 (page B 克利夫泉)"
+  },
+  "money": {
+   "cell2": "deal already shown today -> HACKS 双重验证 (ACSC two-factor advice; digital kind)",
+   "rate_decision": "none"
+  },
+  "festival": "节礼日 own day in TODAY page A and grid21 cell 1; Junkanoo not yet 26 Dec in Nassau",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news this week December 2026",
+    "top_results": [
+     "RPGamer round-up Dec 6-13",
+     "Turn Based Lovers Dec 12 list",
+     "Owlcat 10-year interview"
+    ],
+    "used": null,
+    "rejected_because": "nothing new within 7 days; FM cells filled by role names"
+   },
+   {
+    "area": 5,
+    "query": "Baldur's Gate OR Pillars of Eternity OR Wasteland OR Divinity new announcement December 2026",
+    "top_results": [
+     "Larian: Divinity gameplay at PAX East 2027 (14 Dec)"
+    ],
+    "used": null,
+    "rejected_because": "older than 7 days"
+   },
+   {
+    "area": 5,
+    "query": "site check: RPGWatch news December 2026",
+    "top_results": [
+     "RPGamer round-up Dec 13-20",
+     "RPGFan Dec 13-19"
+    ],
+    "used": null,
+    "rejected_because": "nothing new"
+   },
+   {
+    "area": 2,
+    "query": "Australia news 26 December 2026 markets oil interest rates",
+    "top_results": [
+     "Aussie shares flat, oil retreats on peace hopes",
+     "Westpac outlook Dec 2026"
+    ],
+    "used": null,
+    "rejected_because": "no shock"
+   },
+   {
+    "area": "ai",
+    "query": "AI model release OR iOS update OR watchOS update December 25 2026",
+    "top_results": [
+     "Apple 27.3 updates (Dec)"
+    ],
+    "used": null,
+    "rejected_because": "older than 48 h -> new AI tip 给它角色 (bank exhausted; added from Anthropic docs)"
+   },
+   {
+    "area": 27,
+    "query": "The Blue Trail 2025 Berlin Chinese title",
+    "top_results": [
+     "Berlinale page",
+     "MIFF page"
+    ],
+    "used": null,
+    "rejected_because": "no confirmed mainland title"
+   },
+   {
+    "area": 27,
+    "query": "第62届金马奖 得奖名单",
+    "top_results": [
+     "星岛 2025 winners list",
+     "HK01 大蒙"
+    ],
+    "used": null,
+    "rejected_because": "winners all shown within 30 days -> 好男好女 (1995 deep cut)"
+   }
+  ],
+  "thoughts": {
+   "fresh": "couplets 雨在云里/练习落下, 奶瓶见底/鸟鸣漫出; singles 光阴贬值 心诚则零 买完降价 闹钟不困 刚收就晴 (single-cell bank all inside 14 days); pairs 限量抢购|仓库堆满, 三顾茅庐|三轮面试, 烟花满天|狗在床底",
+   "library": "怪念头 西兰花是|一束花蕾; explore, chengyu, corner pools, 47 pool, health core, dishes, banks",
+   "live": "not used",
+   "moment": "08:16 and 08:18 moments already used"
+  },
+  "corner": {
+   "circle": [
+    "逍遥自在",
+    "风调雨顺"
+   ],
+   "corner8": "家人闲坐/灯火可亲",
+   "corner1": "觉和",
+   "idioms": [
+    "分甘绝少|苦己厚人",
+    "凤协鸾和|夫妻和睦"
+   ],
+   "pets": [
+    "执念灭霸|剩菜减半",
+    "勇阿丽塔|雨点我接"
+   ],
+   "zhenyan": "长风破浪/直挂云帆"
+  },
+  "contact": [
+   "丽贝卡",
+   "源"
+  ],
+  "recommend": {
+   "grid12": [
+    "好男好女 (film 1995)",
+    "败犬女主 (anime 2024)",
+    "一次散步 (song, moment)",
+    "读竹枝词 (poem)"
+   ],
+   "grid21b": [
+    "好男好女",
+    "败犬女主",
+    "战场之狼 (arcade 1985)",
+    "读竹枝词",
+    "一次散步",
+    "我的女孩 (song, angle 13)"
+   ]
+  },
+  "grid21_files": "40 lines each: 24 composed cells + fixed placeholders 25-40 per his 10:56 rule",
+  "scores": [
+   {
+    "item": "all cells",
+    "score": "4-5",
+    "replaced": [
+     "晾衣必雨/刚到就关 (24h near-repeat) -> 买完降价/刚收就晴",
+     "恢复满格 (24h) -> 恢复一流",
+     "京都清水, 纽约洛克, 墨城, 里约基督 (city within 3 days) -> 上海外滩, 奥克天塔",
+     "吃到八分/同点起床/饭后百步/少盐少腌 (7-day) -> 小份装盘/原样食物/饭前喝水",
+     "节礼大促 (30-day) -> 限量抢购|仓库堆满"
+    ]
+   }
+  ],
+  "checks": {
+   "grid12": true,
+   "grid12b": true,
+   "grid21_40": true,
+   "grid21b_40": true,
+   "placeholders": true,
+   "grid21_unique": true,
+   "pages_unique": true,
+   "corner": true,
+   "corner8": true,
+   "corner1": true,
+   "no_fillers": true,
+   "simplified": true,
+   "privacy_scan": true,
+   "slot_check": true,
+   "fixed_layout": true,
+   "required_searches": true,
+   "pets_round_diff_source": true,
+   "idioms_new_30d": true,
+   "recommend_logged": true,
+   "songs_new_artists": true,
+   "festival_table_ok": true,
+   "wake_gate": true,
+   "corner_pools": true,
+   "deal_once": true,
+   "no_24h_repeats": true,
+   "no_24h_repeats_note": "节礼懒觉 repeats by rule (festival day)"
+  }
+ },
+ {
   "time": "2026-12-25T22:23:00Z (09:23 run; page B 09:53)",
   "day_type": "Saturday, Boxing Day -> home-day rules",
   "wake_gate": "UP: medication 08:05 and breakfast 08:16 logged today; sleep synced",
@@ -9340,208 +9539,6 @@
      "情感价值/风流一代/平家物语/妄想代理/夏日南亭 (repeat windows)",
      "天使之卵 (Oshii works seen)",
      "local dinner place (hours unconfirmed)"
-    ]
-   }
-  ],
-  "checks": {
-   "grid12": true,
-   "grid12b": true,
-   "grid21": true,
-   "grid21b": true,
-   "no_dup_21": true,
-   "no_dup_pages": true,
-   "corner": true,
-   "corner8": true,
-   "corner1": true,
-   "t2s": true,
-   "fillers": true,
-   "repeat_24h_item_check": true,
-   "searches_area5_2_area2_1": true,
-   "privacy_scan": true,
-   "slot_check": true,
-   "read_health_folder_interests_roster_libraries": true,
-   "fixed_layout": true,
-   "first_health_subtopic_differs": true,
-   "no_page_b_files": true,
-   "logs_appended": true,
-   "wake_gate": true
-  }
- },
- {
-  "time": "2026-12-23T05:23:00Z",
-  "day_type": "Wednesday, holiday with family -> home-day rules",
-  "layout": "rules file 23 Dec 00:33Z",
-  "wake_gate": "up since about 05:50 -> normal mix",
-  "health": {
-   "facets": {
-    "sleep_last_night_h": 6.38,
-    "nights_under_6_5h_in_row": 4,
-    "hrv_today": 25,
-    "hrv_7d": 29.0,
-    "hrv_28d": 24.1,
-    "rhr_7d": 60.7,
-    "rhr_28d": 64.9,
-    "stress_index_today": 9.9,
-    "stress_index_28d": 7.8,
-    "steps_7d": 5665,
-    "ctl": 5.96,
-    "days_since_session": 3
-   },
-   "finding": "no new upload; late-afternoon facet food and evening plan: rich lunch (cheese bread, beer) -> half plate veg, less oil, early dinner; four short nights -> lights out 21:00; today's stress up -> belly breathing; home day -> no movement nag",
-   "line1_subtopic": "饮食"
-  },
-  "weather": {
-   "source": "AccuWeather (Open-Meteo daily limit exceeded)",
-   "today": "cloudy 14 falling to 12, realfeel 7-9 tonight, gusts 56-63 km/h until about midnight, showers ~23:00 (53%)",
-   "bom": "heatwave and marine wind warnings, not his district",
-   "cfa": "not checked"
-  },
-  "calendar": {
-   "personal": "no events next 4 days",
-   "work": "no events next 4 days"
-  },
-  "work": {
-   "gmail_48h": "no important unanswered mail (cc threads, notices, one unsolicited enquiry)",
-   "scholar_alerts": "none new"
-  },
-  "festival": "none today",
-  "moment": "no unused moment within 3 h",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news December 2026",
-    "top_results": [
-     "Owlcat Isometric Sale 2026 live",
-     "Swordhaven: Iron Conspiracy December launch",
-     "Wolcen II 2027 roadmap (Dec 7)"
-    ],
-    "used": null,
-    "rejected_because": "sales and older news; FM slot filled by roles"
-   },
-   {
-    "area": 5,
-    "query": "Rock Paper Shotgun RPG news this week December 2026 (site check RPS)",
-    "top_results": [
-     "RPGamer round-up Dec 6-13",
-     "Turn Based Lovers new RPGs Dec 12"
-    ],
-    "used": null,
-    "rejected_because": "nothing dated within 7 days worth showing"
-   },
-   {
-    "area": 2,
-    "query": "Australia economy news December 23 2026 RBA oil markets",
-    "top_results": [
-     "RBA holds at 4.85% (Dec)",
-     "RBA minutes upside inflation risks"
-    ],
-    "used": null,
-    "rejected_because": "no shock this week"
-   },
-   {
-    "area": 27,
-    "query": "Happyend 2024 Chinese title",
-    "top_results": [
-     "Biennale Cinema 2024 Happyend"
-    ],
-    "used": null,
-    "rejected_because": "no clear mainland title"
-   },
-   {
-    "area": 27,
-    "query": "2026 金马奖 最佳剧情片",
-    "top_results": [
-     "《善男信女》夺剧情片"
-    ],
-    "used": null,
-    "rejected_because": "shown within 30 days"
-   },
-   {
-    "area": 27,
-    "query": "Mdou Moctar Afrique Victime",
-    "top_results": [
-     "Afrique Victime (Apple Music)",
-     "Rolling Stone review"
-    ],
-    "used": "Afrique Victime",
-    "rejected_because": null
-   },
-   {
-    "area": "TODAY",
-    "query": "best cafe (nearby) family breakfast",
-    "top_results": [
-     "Hello Birdie Cafe (closes 14:00)",
-     "Beach Terrace Cafe (closes 16:00)"
-    ],
-    "used": null,
-    "rejected_because": "closed by this hour"
-   }
-  ],
-  "thoughts": {
-   "fresh": "poems written fresh",
-   "library": "humor bank",
-   "live": "not used (shower thoughts retired)"
-  },
-  "corner": {
-   "circle": [
-    "恬淡虚无",
-    "家和事兴"
-   ],
-   "corner8": [
-    "星垂平野/月涌大江"
-   ],
-   "corner1": [
-    "罡宁"
-   ],
-   "idioms": [
-    {
-     "idiom": "千万买邻",
-     "explanation": "邻居难得"
-    },
-    {
-     "idiom": "妙手偶得",
-     "explanation": "灵感偶来"
-    }
-   ],
-   "pets": [
-    {
-     "pet": "龙文章章",
-     "line": "抢占床铺"
-    },
-    {
-     "pet": "神力希瑞",
-     "line": "举娃变身"
-    }
-   ]
-  },
-  "contact": [
-   "尼克",
-   "源"
-  ],
-  "recommend": {
-   "grid12": [
-    "暴雪将至 (film 2017)",
-    "Mac DeMarco - Chamber of Reflection (moment)",
-    "心理游戏 Mind Game (anime 2004)",
-    "夜归临皋 (poem, 苏轼)"
-   ],
-   "grid21b": [
-    "植物精灵 Botanicula (game)",
-    "Mdou Moctar - Afrique Victime (angle 13)"
-   ]
-  },
-  "scores": [
-   {
-    "item": "all 96 cells",
-    "score": "4-5",
-    "replaced": [
-     "泡脚助眠 (shown within 24h)",
-     "尼克语音 (today)",
-     "毛虫松背/穿针/桥式 (practice within 3 days)",
-     "德里/雅典/西安/开罗 (city within 3 days)",
-     "路灯/锅/门 poem images (7 days)",
-     "local cafe (closed now)",
-     "many recommend titles shown within 30 days"
     ]
    }
   ],

@@ -31,3 +31,5 @@
 2026-12-26|c|挑战者号|Challenger launch decision 1986|明知密封圈风险仍拍板发射|Rogers Commission report (1986)
 2026-12-26|c|曼恩峡谷|Mann Gulch fire 1949|险境中团队意义感崩塌|Weick 1993, Administrative Science Quarterly
 2026-12-26|c|特内里费|Tenerife airport disaster 1977|层级压住质疑酿成空难|Wikipedia: Tenerife airport disaster; CRM history
+2026-12-26|a|纽康悖论|Newcomb's paradox|预测者已猜中你选一盒还两盒|Stanford Encyclopedia of Philosophy
+2026-12-26|a|沙堆悖论|Sorites paradox|拿掉几粒沙才不算一堆|Stanford Encyclopedia of Philosophy

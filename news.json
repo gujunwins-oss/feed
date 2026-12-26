@@ -1,18 +1,10 @@
 {
- "updated": "2026-12-25T22:23:00Z",
+ "updated": "2026-12-25T23:23:00Z",
  "day_type": "home (Saturday, Boxing Day)",
  "health_status": "ok",
  "items": [
   {
-   "title": "十点木马",
-   "area": "23",
-   "category": "calendar",
-   "source": "calendar",
-   "url": "",
-   "why": "带娃活动十点开始，开始前一直显示"
-  },
-  {
-   "title": "今日节礼",
+   "title": "节礼懒觉",
    "area": "23",
    "category": "festival",
    "source": "festivals.md",
@@ -20,77 +12,85 @@
    "why": "节礼日，他自己的节日"
   },
   {
-   "title": "心跳平稳",
-   "area": "19",
-   "category": "health",
-   "source": "intervals.icu",
+   "title": "傍晚有雨",
+   "area": "22",
+   "category": "weather",
+   "source": "AccuWeather hourly",
    "url": "",
-   "why": "静息心率七天均值约六十，低于四周均值约六十四"
+   "why": "傍晚五点到七点下雨概率七到八成"
   },
   {
-   "title": "午饭清淡",
+   "title": "顿顿有菜",
    "area": "19",
    "category": "health",
    "source": "food log",
    "url": "",
-   "why": "昨天烤猪肉和猪皮脆偏油，今天午饭清淡些"
+   "why": "这三天每顿都有蔬菜，夸一夸"
   },
   {
-   "title": "今晚早躺",
+   "title": "恢复一流",
    "area": "19",
    "category": "health",
    "source": "intervals.icu",
    "url": "",
-   "why": "昨晚睡了约六小时四十分，略低于平常"
+   "why": "心率变异七天均值约三十九，高于四周均值约二十七"
   },
   {
-   "title": "午睡半时",
+   "title": "压力偏低",
    "area": "19",
    "category": "health",
-   "source": "10-health-core",
+   "source": "intervals.icu",
    "url": "",
-   "why": "带娃日中午车上午睡，短午睡更好"
+   "why": "今早压力指数约五，处在他近期的低位"
   },
   {
-   "title": "两分钟办",
-   "area": "money",
-   "category": "hack",
-   "source": "gettingthingsdone.com",
-   "url": "https://gettingthingsdone.com/2020/05/the-two-minute-rule-2/",
-   "why": "两分钟能完的事马上做"
-  },
-  {
-   "title": "先摘引文",
-   "area": "ai",
-   "category": "ai_tip",
-   "source": "Anthropic docs",
-   "url": "",
-   "why": "没有四十八小时内的新信号，用AI窍门"
-  },
-  {
-   "title": "男人四十",
+   "title": "好男好女",
    "area": "27",
    "category": "recommend",
-   "source": "film 2002",
+   "source": "search",
    "url": "",
-   "why": "许鞍华的中年题材冷门片"
+   "why": "一九九五年戛纳主竞赛的冷门台湾片"
   },
   {
-   "title": "回春鲜花",
+   "title": "败犬女主",
    "area": "27",
-   "category": "song",
-   "source": "回春丹",
+   "category": "anime",
+   "source": "search",
    "url": "",
-   "why": "出门去旋转木马前的轻快独立摇滚"
+   "why": "二零二四年口碑动画"
   },
   {
-   "title": "像块石头",
+   "title": "一次散步",
    "area": "27",
    "category": "song",
-   "source": "Audioslave",
+   "source": "Tycho",
    "url": "",
-   "why": "分支乐队角度的新歌手"
+   "why": "雨前散步的轻快器乐"
+  },
+  {
+   "title": "读竹枝词",
+   "area": "27",
+   "category": "poem",
+   "source": "刘禹锡",
+   "url": "",
+   "why": "读一首竹枝词"
+  },
+  {
+   "title": "执念灭霸",
+   "area": "31",
+   "category": "pet",
+   "source": "roster",
+   "url": "",
+   "why": "本小时宠物，A页"
+  },
+  {
+   "title": "勇阿丽塔",
+   "area": "31",
+   "category": "pet",
+   "source": "roster",
+   "url": "",
+   "why": "本小时宠物，B页"
   }
  ],
- "text": "十点木马问肯下雪量力而停\n心跳平稳午饭清淡洗澡门铃\n今晚早躺午睡半时毕包小吃\n香港维港晨跑沿岸镇远古镇\n今日节礼尼克聊书锁匠爱忘\n侧向弓步水果上桌越赶越红\n酸汤牛肉玉米正甜库斯菜市\n布城查理桥灯夜照藤子博物\n海风推云塞伦迪普男人四十\n推过屋顶倒钩保洁回春鲜花\n旋转木马宇宙大帝风行水上\n追不上谁星球太淡自然流畅\n番茄滚过维瑞比园极主夫道\n一块晨光节拍保安像块石头\n自相矛盾嚣张迪奥梦笔生花\n领导要求时停留影文笔大进"
+ "text": "节礼懒觉卡发近照光阴贬值\n顿顿有菜恢复一流买完降价\n小份装盘香蕉侧伸金泽炖鸭\n上海外滩晨练打拳阳朔遇龙\n傍晚有雨约源咖啡心诚则零\n压力偏低原样食物闹钟不困\n饭前喝水深蹲开髋兰州早面\n奥克天塔高空跳塔意大泥疗\n雨在云里吉朗美术好男好女\n练习落下铁锚门将败犬女主\n西兰花是执念灭霸分甘绝少\n一束花蕾剩菜减半苦己厚人\n奶瓶见底克利夫泉一次散步\n鸟鸣漫出清道厨师读竹枝词\n限量抢购勇阿丽塔凤协鸾和\n仓库堆满雨点我接夫妻和睦"
 }

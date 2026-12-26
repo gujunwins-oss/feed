@@ -10,3 +10,4 @@
 2026-12-26|定时任务|重复的事交给定时任务自动跑|Claude: scheduled tasks
 2026-12-26|资料放前|长文资料放在问题前面|Anthropic docs: long context prompting tips
 先摘引文|让它先摘出相关原文再作答|Anthropic docs: long context prompting tips, ground responses in quotes
+2026-12-26|给它角色|在系统提示里给它一个专家角色|Anthropic docs: giving Claude a role with a system prompt
