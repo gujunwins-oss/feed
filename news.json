@@ -1,40 +1,40 @@
 {
- "updated": "2026-12-26T18:23:00Z",
+ "updated": "2026-12-26T19:23:00Z",
  "day_type": "Sunday -> home-day rules; before he is up (wake gate)",
  "health_status": "ok",
  "items": [
   {
-   "title": "中美芯片",
-   "area": 2,
-   "category": "big news (听风的蚕 subject)",
-   "source": "YouTube @zhuweiyi",
-   "url": "https://www.youtube.com/@zhuweiyi/videos",
-   "why": "听风的蚕八小时前谈中美芯片性能差距"
-  },
-  {
-   "title": "亚瑟新作",
+   "title": "五月仙剑",
    "area": 5,
    "category": "game news",
    "source": "RPG Site",
-   "url": "https://www.rpgsite.net/news/21854-wardens-avalon-releases-on-february-9-2027-for-pc",
-   "why": "暗黑亚瑟王题材角色扮演游戏明年二月上电脑"
+   "url": "https://www.rpgsite.net/news/21920-sword-fairy-the-twin-blades-set-to-release-on-may-28-2027-for-playstation-5-pc",
+   "why": "仙剑新作定于明年五月登陆电脑"
   },
   {
-   "title": "法国开源",
-   "area": "ai",
-   "category": "ai news",
-   "source": "ThursdAI",
-   "url": "https://thursdai.news/releases/2026-12",
-   "why": "法国米斯特拉尔开源两款新模型（十二月十七日）"
-  },
-  {
-   "title": "四月四月",
-   "area": 27,
-   "category": "recommend",
-   "source": "Venice 2024",
+   "title": "宜泡个澡",
+   "area": 0,
+   "category": "almanac",
+   "source": "cnlunar",
    "url": "",
-   "why": "格鲁吉亚电影四月，威尼斯评审团特别奖"
+   "why": "老黄历今日宜沐浴"
+  },
+  {
+   "title": "刀塔机胜",
+   "area": 0,
+   "category": "AI and games",
+   "source": "OpenAI",
+   "url": "https://openai.com/research/openai-five-defeats-dota-2-world-champions",
+   "why": "二〇一九年人工智能战胜刀塔世界冠军"
+  },
+  {
+   "title": "这是蒙古",
+   "area": 0,
+   "category": "song",
+   "source": "Bandcamp",
+   "url": "https://thehu.bandcamp.com/track/this-is-mongol-warrior-souls-feat-william-duvall-of-alice-in-chains-1",
+   "why": "马头琴加呼麦的蒙古金属"
   }
  ],
- "text": "今日大安上午小雨中美芯片\n重庆武隆溶洞火锅荷兰人家\n弗洛姆线龟兔赛跑淡积云白\n梦能存档海雾未散雨在赶路\n被角微凉树影变淡睡眠渐短\n不拉窗帘一路瀑布兔子直播\n晴天棉花明晚续看死虫练腹\n龙式压胯循环训练放在早晨\n九月买旧不买新物多备充电\n吉朗海滨跨年烟花仅供参考\n闹钟响前免税商店一蓑烟雨\n材必被用给肯视频互称伙计\n假装要走眉眼含春织机往返\n出事别找一分最香价没免掉\n也无风雨周末必雨暂无新讯\n写明可用古巴危机只问怎么"
+ "text": "冬月十九依旧阴天宜泡个澡\n纽约洛克巨树人潮荷兰人家\n弗洛姆线灰姑娘跑淡积云白\n梦能存档天色泛白鸟声先醒\n窗帘轻晃小手攥梦心率持平\n不拉窗帘一路瀑布换了球鞋\n晴天棉花明晚续看反向卷腹\n毛虫松背限时多轮脚先落地\n节礼买电清理订阅冷冻剩饭\n吉朗海滨跨年烟花团建活动\n枕头一生儿童乐园朝辞白帝\n早起无虫问婷近况香肠烧烤\n借泪动人浑圆饱满赛马骑姿\n周末上班只听梦话家长最累\n轻舟已过晾衣必雨暂无新讯\n考场禁用蒙提霍尔换位思考"
 }

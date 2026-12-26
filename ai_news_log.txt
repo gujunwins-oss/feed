@@ -7,3 +7,4 @@
 2026-12-26|新克劳德|Anthropic released Claude Opus 5.6 and Sonnet 5.6 on 21 Dec 2026 (nothing new within 48 h not already shown; most recent sourced)|anthropic.com/claude-opus-5-6-and-sonnet-5-6 via nocode.mba AI release tracker 2026-12
 2026-12-26|万事问机|term of the trade: asking an AI about everything (youth_bank group H); no AI story within 48 h not already shown|youth_bank.txt
 2026-12-27|法国开源|Mistral AI released Mistral 5 Flash and Mistral 5 Nano as open weights, 17 Dec 2026 (nothing within 48 h; most recent sourced not shown)|thursdai.news/releases/2026-12
+2026-12-27|表演过剩|term of the trade (youth_bank group H: content feels staged); no AI release dated 24-27 Dec 2026 found (thursdai.news latest 17 Dec)|youth_bank.txt
