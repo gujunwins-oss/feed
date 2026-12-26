@@ -160,3 +160,5 @@
 2026-12-27|妖星乱舞|Dancing Mad (妖星乱舞, Final Fantasy VI)|The Black Mages|8|game composer Nobuo Uematsu's band; artist not in library
 2026-12-27|爱的礼赞|Salut d'amour, Op. 12 (Elgar)|Itzhak Perlman, Samuel Sanders|moment|06:23 before he is up, dawn -> gentle violin, no lyrics; artist not in library
 2026-12-27|这是蒙古|This Is Mongol (Warrior Souls)|The HU feat. William DuVall|3|folk instruments plugged in: Mongolian morin khuur and throat singing with metal; artist not in library
+2026-12-27|友友天鹅|The Swan (Le cygne, Saint-Saëns)|Yo-Yo Ma & Kathryn Stott|moment|07:23 before he is up, overcast dawn, rain later -> slow cello, no lyrics
+2026-12-27|你是我的|Yegle Nesh|Hailu Mergia|13|Ethiopian electric groove from an unusual country; artist not in library

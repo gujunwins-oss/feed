@@ -8,3 +8,4 @@
 2026-12-26|深蓝胜棋|lasting fact: IBM Deep Blue beat Garry Kasparov in a 1997 chess match; nothing current not shown in window|IBM history: Deep Blue
 2026-12-27|德扑机胜|lasting fact: Pluribus AI beat top professionals at six-player no-limit poker (Brown & Sandholm 2019, Science); nothing current not shown|doi 10.1126/science.aay2400
 2026-12-27|刀塔机胜|lasting fact: OpenAI Five beat world champions OG at Dota 2, April 2019; nothing current not shown|openai.com/research/openai-five-defeats-dota-2-world-champions
+2026-12-27|星际机胜|lasting fact: DeepMind AlphaStar reached Grandmaster level in StarCraft II (Vinyals et al. 2019, Nature 575:350)|doi 10.1038/s41586-019-1724-z

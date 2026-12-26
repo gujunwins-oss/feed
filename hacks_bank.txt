@@ -13,7 +13,7 @@
 2026-12-25|home|物归原位|用完放回原处省找|crowd (common sense, confirmed 2026-12-26)
 2026-12-25|time|睡前备衣|前晚备好明天衣物|待核（首次展示前核实）
 2026-12-25|digital|密码管家|用密码管理器存密码|待核（首次展示前核实）
-2026-12-25|digital|双重验证|重要账号开两步验证|待核（首次展示前核实）
+2026-12-25|digital|双重验证|重要账号开两步验证|ACSC cyber.gov.au: turn on multi-factor authentication (confirmed 2026-12-27)
 2026-12-25|digital|照片备份|手机照片自动云备份|ACSC cyber.gov.au: back up your files regularly
 2026-12-25|home|一进一出|买一件新的就清一件旧的|待核（首次展示前核实）
 2026-12-26|food|水果上桌|水果摆在显眼处更常吃|common sense; The Kitchn-style behaviour trick (cell 18 only)

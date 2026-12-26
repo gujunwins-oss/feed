@@ -1,40 +1,56 @@
 {
- "updated": "2026-12-26T19:23:00Z",
+ "updated": "2026-12-26T20:23:00Z",
  "day_type": "Sunday -> home-day rules; before he is up (wake gate)",
  "health_status": "ok",
  "items": [
   {
-   "title": "五月仙剑",
+   "title": "圣杯新作",
    "area": 5,
    "category": "game news",
-   "source": "RPG Site",
-   "url": "https://www.rpgsite.net/news/21920-sword-fairy-the-twin-blades-set-to-release-on-may-28-2027-for-playstation-5-pc",
-   "why": "仙剑新作定于明年五月登陆电脑"
+   "source": "KeenGamer",
+   "url": "https://www.keengamer.com/articles/news/tainted-grail-a-king-foretold-is-the-series-final-big-adventure-coming-spring-2027/",
+   "why": "圣杯系列新作定于明年春季登陆电脑"
   },
   {
-   "title": "宜泡个澡",
+   "title": "达尔文航",
    "area": 0,
-   "category": "almanac",
-   "source": "cnlunar",
+   "category": "today in history",
+   "source": "general knowledge, HMS Beagle sailed 27 Dec 1831",
    "url": "",
-   "why": "老黄历今日宜沐浴"
+   "why": "一八三一年今天小猎犬号载达尔文启航"
   },
   {
-   "title": "刀塔机胜",
+   "title": "深求新版",
+   "area": 0,
+   "category": "AI news",
+   "source": "FourWeekMBA",
+   "url": "https://fourweekmba.com/ai-model-releases-december-2026-seven-in-11-days/",
+   "why": "深度求索十二月十四日更新模型"
+  },
+  {
+   "title": "星际机胜",
    "area": 0,
    "category": "AI and games",
-   "source": "OpenAI",
-   "url": "https://openai.com/research/openai-five-defeats-dota-2-world-champions",
-   "why": "二〇一九年人工智能战胜刀塔世界冠军"
+   "source": "Nature",
+   "url": "https://doi.org/10.1038/s41586-019-1724-z",
+   "why": "人工智能在星际争霸二达到宗师水平"
   },
   {
-   "title": "这是蒙古",
-   "area": 0,
-   "category": "song",
-   "source": "Bandcamp",
-   "url": "https://thehu.bandcamp.com/track/this-is-mongol-warrior-souls-feat-william-duvall-of-alice-in-chains-1",
-   "why": "马头琴加呼麦的蒙古金属"
+   "title": "步数持平",
+   "area": 19,
+   "category": "health trend",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "近七天步数与前七天相差不到百分之五"
+  },
+  {
+   "title": "上午小雨",
+   "area": 22,
+   "category": "weather",
+   "source": "met.no",
+   "url": "",
+   "why": "上午十点前后有小雨"
   }
  ],
- "text": "冬月十九依旧阴天宜泡个澡\n纽约洛克巨树人潮荷兰人家\n弗洛姆线灰姑娘跑淡积云白\n梦能存档天色泛白鸟声先醒\n窗帘轻晃小手攥梦心率持平\n不拉窗帘一路瀑布换了球鞋\n晴天棉花明晚续看反向卷腹\n毛虫松背限时多轮脚先落地\n节礼买电清理订阅冷冻剩饭\n吉朗海滨跨年烟花团建活动\n枕头一生儿童乐园朝辞白帝\n早起无虫问婷近况香肠烧烤\n借泪动人浑圆饱满赛马骑姿\n周末上班只听梦话家长最累\n轻舟已过晾衣必雨暂无新讯\n考场禁用蒙提霍尔换位思考"
+ "text": "周日廿七上午小雨达尔文航\n罗马喷泉夜投硬币荷兰人家\n弗洛姆线灰姑娘跑淡积云白\n云能租住雾把海藏鸥声半湿\n桉叶垂耳云铺低空步数持平\n不拉窗帘一路瀑布换了球鞋\n晴天棉花押一付三弓步练腿\n香蕉侧伸台阶冲刺烧水深蹲\n年中买电等一天买两分钟办\n安格尔西球场袋鼠近地铁站\n牙膏总能旋转木马福寿康宁\n梦想成本尼克通话亲子乐团\n轻触手臂饱满卧蚕骏马摇蹄\n直线距离再挤一次从没到站\n平安康泰带伞就晴暂无新讯\n事先标明双缝实验互换轻重"
 }
