@@ -1,5 +1,181 @@
 [
  {
+  "time": "2026-12-26T10:23:00Z (21:23 run)",
+  "day_type": "Saturday after Boxing Day -> home-day rules",
+  "wake_gate": "UP",
+  "rules_file": "watch-face-rules.md (modified 07:04Z) read whole, ends with END OF RULES",
+  "health": {
+   "facets": {
+    "sleep_last_h": 6.67,
+    "sleep_7d_vs_prev7_pct": -17.3,
+    "hrv_7d": 42.6,
+    "hrv_prev7": 25.6,
+    "rhr_7d_vs_prev7_pct": -6.4,
+    "deep_7d_vs_prev7_pct": 62.1,
+    "rem_7d_vs_prev7_pct": -33.1,
+    "walk_today_min": 26,
+    "min_ge_120_today": 0
+   },
+   "finding": "21:23 phone-down cue (放下手机); praise tomato snack; prep night bottle so the sleep block before the night feed is protected; morning light on waking; trend rotates to deep sleep (up)",
+   "line1_subtopic": "照顾"
+  },
+  "weather": {
+   "source": "Open-Meteo daily limit exceeded -> met.no; air from Open-Meteo air API (us_aqi 47)",
+   "bom": "no warning for his area (marine wind, Gippsland floods)",
+   "cfa": "Central no TFB, Moderate",
+   "pollen": "airmine not readable",
+   "cell2": "仍会转晴 (plain sky words; pollen not read)",
+   "cell34": "明早带伞 (light rain 09:00-12:00 tomorrow; trigger still true)"
+  },
+  "calendar": {
+   "personal": "kids outing tomorrow 10:00 (首选) -> line 1 due item this run (every second run)",
+   "work": "fetched; no events"
+  },
+  "work": {
+   "gmail_48h": "no important unreplied mail; no scholar alerts",
+   "cell25": "leadership 权变奖赏 (Judge & Piccolo 2004 meta-analysis, confirmed by search)"
+  },
+  "line3": "hour 21 odd -> BIG NEWS, day story this run (alternating after 听风的蚕 at 19): no larger world story found in searches -> Boxing Day Test (same story, same day)",
+  "searches": [
+   {
+    "area": 2,
+    "query": "top world news December 26 2026; Boxing Day 2026 news headlines world",
+    "top_results": [
+     "no qualifying 2026 story"
+    ],
+    "used": "澳新板球",
+    "rejected_because": null
+   },
+   {
+    "area": 5,
+    "query": "isometric CRPG news announcement late December 2026",
+    "top_results": [
+     "Swordhaven roadmap",
+     "Calame Feb 2027 (Gematsu Nov 2026)",
+     "Top 10 upcoming isometric RPGs 2027"
+    ],
+    "used": "二月战棋",
+    "rejected_because": null
+   },
+   {
+    "area": 5,
+    "query": "RPG PC game news December 26 2026 release date announced",
+    "top_results": [
+     "RPGamer Round-Up 13-20 Dec",
+     "Wardens of Avalon 9 Feb 2027",
+     "Arisen Force Vonimir 18 Jan 2027"
+    ],
+    "used": null,
+    "rejected_because": "action RPG or older; nothing within 3 days"
+   },
+   {
+    "area": 5,
+    "query": "site check: FM27 tactic December 2026 fmscout OR footballmanagerblog",
+    "top_results": [
+     "The Central Lock (1 Dec)",
+     "FM27 Patch 27.2.0 (9 Dec 2026)"
+    ],
+    "used": "乱射减少",
+    "rejected_because": null
+   },
+   {
+    "area": "ai",
+    "query": "AI announced December 24 OR 25 2026; AI news December 26 2026",
+    "top_results": [
+     "Micro Center This Week in AI 25 Dec (Claude 5.6 already shown)",
+     "nocode.mba tracker"
+    ],
+    "used": "万事问机 (term)",
+    "rejected_because": "nothing new within 48 h not already shown"
+   },
+   {
+    "area": "tech",
+    "query": "iPhone Apple Watch new feature December 2026 iOS 27.3",
+    "top_results": [
+     "Macworld iOS 27.3 feature drop 14 Dec 2026"
+    ],
+    "used": "日历改版",
+    "rejected_because": null
+   },
+   {
+    "area": "ai-games",
+    "query": "AI NPC game feature announced December 2026",
+    "top_results": [
+     "Ubisoft Teammates (2025)",
+     "PUBG Ally (shown)"
+    ],
+    "used": "深蓝胜棋 (lasting fact)",
+    "rejected_because": "nothing current not shown"
+   },
+   {
+    "area": "work",
+    "query": "university job cuts OR hiring professors business school December 2026",
+    "top_results": [
+     "THE November cuts",
+     "Higher Ed Dive pages (undated)"
+    ],
+    "used": "暂无新讯",
+    "rejected_because": "nothing dated within 14 days not already shown"
+   },
+   {
+    "area": "checks",
+    "query": "Hoan Kiem walking street hours; Moneysmart direct debits; RACV tyre pressure; ShopBack mattresses; Judge Piccolo 2004; Anthropic prefill docs; Geelong board game nights; university AI feedback guidance; AI packing list",
+    "top_results": [
+     "confirmed"
+    ],
+    "used": "薪后扣款, 胎压常查, 黑五床垫, 权变奖赏, 替它开头, 社区桌游, 打包清单",
+    "rejected_because": "Hanoi shown 25 Dec (3-day city rule) -> 台北士林"
+   }
+  ],
+  "thoughts": {
+   "fresh": "poem 木马睡了/梦里还转; 怪念头 from 21:05 moment 暗里番茄/像小红灯; 冷眼 助眠视频/广告吵醒; law 布兰多律/辟谣更累; singles 来日方忙, 刷牙就饿; parallel 梦能存档/明晚续看",
+   "library": "chengyu, guocui, corner pools, banks",
+   "live": "not used"
+  },
+  "corner": {
+   "circle": [
+    "心神安宁",
+    "月白风清"
+   ],
+   "corner8": "天人合一/返璞归真",
+   "corner1": "关梦",
+   "idiom": "移步换形|一步一景",
+   "pet": "更木剑八",
+   "pet_line": "睡饱再砍 (Kenpachi lives for a good fight; rest first, then fight)",
+   "zhenyan": "物我两忘/心如止水"
+  },
+  "scores": [
+   {
+    "item": "all cells",
+    "score": "4-5",
+    "replaced": [
+     "河内还剑 (city within 3 days) -> 台北士林",
+     "古德哈特 (30-day) -> 布兰多律",
+     "关灯就想 (near 关灯就渴) -> 刷牙就饿",
+     "采莲曲, 终南别业, 定风波 (90-day) -> 读咏水仙",
+     "日挂中天, 情感价值, 隔壁房间 (30-day) -> 回响回响",
+     "平家物语, 落语心中 (60-day) -> 海盗战记",
+     "家人闲坐, 云在青天 pairs (shown today) -> 天人合一/返璞归真, 物我两忘/心如止水",
+     "蔬菜管够 (same idea as 先吃蔬菜 on page) -> 定时起床"
+    ]
+   }
+  ],
+  "checks": {
+   "grid21_40x4": true,
+   "grid21b_40x4": true,
+   "no_dup_cells": true,
+   "simplified": true,
+   "no_fillers": true,
+   "guocui_differ": true,
+   "grid12_8x12": true,
+   "corner_shapes": true,
+   "no_24h_repeats": "true except persistent cells by rule and 暂无新讯 (no new work item)",
+   "pairs_10_apart": true,
+   "privacy_scan": true,
+   "searches_logged": true
+  }
+ },
+ {
   "time": "2026-12-26T09:23:00Z",
   "day_type": "Saturday (Boxing Day) -> home-day rules",
   "wake_gate": "UP (care, food, life logs today from 07:45; sleep synced)",
@@ -9322,173 +9498,6 @@
      "夏饮麦茶 (same idea as a recent tip)",
      "看看腊尽 (contains 看看)",
      "贝尔斯滩, 安格尔西 (within 10 days)"
-    ]
-   }
-  ],
-  "checks": {
-   "grid12_8x12": true,
-   "grid12b_8x12": true,
-   "grid21_24x4": true,
-   "grid21b_24x4": true,
-   "grid21_unique": true,
-   "corner_6": true,
-   "corner8_2": true,
-   "corner1_2": true,
-   "simplified_t2s": true,
-   "no_fillers_pointers": true,
-   "pages_24_unique_no_cross": true,
-   "privacy_scan": true,
-   "slot_check": true,
-   "fixed_layout": true,
-   "health_first_subtopic_differs": true,
-   "no_24h_repeats": true,
-   "logs_appended": true,
-   "required_searches": true,
-   "read_all_files": true,
-   "festival_none_today": true,
-   "private_or_secret_in_public_file": false
-  }
- },
- {
-  "time": "2026-12-23T23:23:00Z",
-  "day_type": "Thursday, Christmas Eve, holiday with family -> home-day rules",
-  "layout": "rules file 23 Dec 23:10Z (adds FENGYUE names-only cells 7-8, richer FM contrast roles, old-game cheats)",
-  "wake_gate": "up: logs show he got up 08:45, sleep synced; normal mix; morning items already shown by earlier runs",
-  "health": {
-   "facets": {
-    "sleep_last_night_h": 6.99,
-    "sleep_score": 80,
-    "deep_pct": 14.4,
-    "sleep_7d_h": 7.07,
-    "sleep_28d_h": 7.16,
-    "hrv_7d": 28.7,
-    "hrv_28d": 24.4,
-    "rhr_7d": 60.3,
-    "rhr_28d": 64.5,
-    "stress_index_today": 5.1,
-    "stress_index_28d": 7.8,
-    "steps_7d": 5416,
-    "steps_28d": 6894,
-    "ctl": 5.82,
-    "days_since_session": 4,
-    "min_ge_120_last7d": 16.5,
-    "min_ge_100_last7d": 31.6
-   },
-   "finding": "recovery good (resting HR below baseline); late sleep onset blamed on afternoon coffee -> keep coffee before noon; home-day so movement only with the toddler; DISH at 10:23",
-   "line1_subtopic": "睡眠"
-  },
-  "weather": {
-   "source": "AccuWeather (Open-Meteo daily limit exceeded)",
-   "today": "max about 19, no rain, south wind gusts about 50, UV extreme near 13:00 (already shown today)",
-   "bom": "marine wind warning, heatwave (other districts), sheep graziers",
-   "cfa": "Central moderate, no TFB",
-   "note": "no danger"
-  },
-  "calendar": {
-   "personal": "iCal fetched: no events 24-26 Dec",
-   "work": "iCal fetched: no events"
-  },
-  "work": {
-   "gmail_48h": "one colleague question about tutor allocation still unanswered; rest notices and newsletters; collaborator thread cc only",
-   "scholar_alerts": "none new"
-  },
-  "festival": "no row for 24 Dec; Christmas tomorrow not shown the day before",
-  "moment": "09:30 breakfast moment used for the 怪念头 pair",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news December 2026",
-    "top_results": [
-     "Owlcat Isometric Sale 2026",
-     "Swordhaven full launch December",
-     "RPGamer round-up Dec 6-13"
-    ],
-    "used": null,
-    "rejected_because": "sales or older than 7 days; FM cells filled by role names"
-   },
-   {
-    "area": 5,
-    "query": "Baldur's Gate Pillars Owlcat Underrail announcement Christmas 2026 (site check Steam news)",
-    "top_results": [
-     "GamesRadar Owlcat 10 years interview (older)",
-     "PC Gaming Show announcements (older)"
-    ],
-    "used": null,
-    "rejected_because": "older than 7 days"
-   },
-   {
-    "area": 2,
-    "query": "Australia RBA oil price markets news 24 December 2026",
-    "top_results": [
-     "AMP: RBA holds at 4.85%",
-     "RBA media release"
-    ],
-    "used": null,
-    "rejected_because": "no shock this week"
-   },
-   {
-    "area": 27,
-    "query": "2025 Cannes Un Certain Regard winners Chinese titles (douban)",
-    "top_results": [
-     "douban Cannes 78 awards"
-    ],
-    "used": "街头顽童 (Urchin, 2025, UCR best actor)",
-    "rejected_because": null
-   },
-   {
-    "area": 27,
-    "query": "白居易 池上早夏 / 王立宇宙军 1987 / 所罗门之钥 FC 1986 / The HU This Is Mongol",
-    "top_results": [
-     "tangshi baijuyi",
-     "moegirl 王立宇宙军",
-     "Wikipedia Solomon's Key"
-    ],
-    "used": "池上早夏, 王立宇宙, 所罗门钥",
-    "rejected_because": "The HU already recommended -> Macarena"
-   },
-   {
-    "area": 0,
-    "query": "nearby cafe open Christmas Eve (town omitted)",
-    "top_results": [
-     "OpenTable lists",
-     "AGFG"
-    ],
-    "used": null,
-    "rejected_because": "could not confirm open today -> TODAY used weather fact and countdown"
-   }
-  ],
-  "thoughts": {
-   "fresh": "two couplets (cicadas, waves); 怪念头 pair from breakfast photo; four new single-cell jokes (bank 反向鸡汤 and 冷眼 singles used up)",
-   "library": "humor bank, explore bank, chengyu, corner pools",
-   "live": "not used"
-  },
-  "corner": {
-   "circle": [
-    "其乐融融",
-    "福寿安康"
-   ],
-   "corner8": "随处作主/立处皆真",
-   "corner1": "骉乐",
-   "idioms": [
-    "食甘寝安|吃香睡稳",
-    "青鞋布袜|平民装束"
-   ],
-   "pets": [
-    "铁拳蒂法|本店禁酒",
-    "鲍贝尔彻|平安夜堡"
-   ]
-  },
-  "scores": [
-   {
-    "item": "all cells",
-    "score": "4-5",
-    "replaced": [
-     "桥式提臀, 毛虫松背, 抱膝松腰 (practice within 3 days)",
-     "小盘装菜, 每周两练, 主食全谷 (tips within 7 days)",
-     "天坛, 外滩, 天星, 檀岛, 芝城 (scene or city too recent)",
-     "宝石之国, 我仍在此, 情感价值, 积雨辋川 (within 30 days)",
-     "single-cell jokes already used within 14 days",
-     "LOCAL FOOD (open today unverified)"
     ]
    }
   ],

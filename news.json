@@ -1,46 +1,56 @@
 {
- "updated": "2026-12-26T09:23:00Z",
+ "updated": "2026-12-26T10:23:00Z",
  "day_type": "home",
  "health_status": "ok",
  "items": [
   {
-   "title": "居里得镭",
-   "area": 24,
-   "category": "today in history",
-   "source": "Wikipedia On this day",
-   "url": "https://api.wikimedia.org/feed/v1/wikipedia/en/onthisday/selected/12/26",
-   "why": "1898年12月26日居里夫妇宣布发现镭"
+   "title": "澳新板球",
+   "area": 2,
+   "category": "big news",
+   "source": "MCG event page (Boxing Day Test)",
+   "url": "https://www.mcg.org.au",
+   "why": "节礼日澳新板球对抗赛（当天大事，搜索未见更大的世界新闻）"
   },
   {
-   "title": "巫术六代",
+   "title": "乱射减少",
+   "area": 32,
+   "category": "fm update",
+   "source": "FM27 Patch 27.2.0 notes",
+   "url": "https://footballgpt.co/fm/fm27/patch-check",
+   "why": "足球经理二七代补丁让球员没指令时少远射"
+  },
+  {
+   "title": "二月战棋",
    "area": 5,
    "category": "game news",
    "source": "Gematsu",
-   "url": "https://www.gematsu.com/2026/12",
-   "why": "巫术精选集公布《巫术六》新功能，PC 平台"
+   "url": "https://www.gematsu.com/2026/11/calame-launches-in-february-2027",
+   "why": "回合制战术角色扮演 Calame 二〇二七年二月登陆电脑"
   },
   {
-   "title": "新克劳德",
-   "area": "ai",
-   "category": "ai news",
-   "source": "Anthropic",
-   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-   "why": "十二月二十一日发布新一代克劳德模型"
+   "title": "日历改版",
+   "area": "tech",
+   "category": "tech",
+   "source": "Macworld",
+   "url": "https://www.macworld.com/article/3313014/",
+   "why": "iOS 27.3 更新了日历界面"
   },
   {
-   "title": "深睡偏少",
+   "title": "深睡渐长",
    "area": 19,
-   "category": "health",
+   "category": "health trend",
    "source": "intervals.icu",
-   "why": "昨夜深睡占比约百分之九，略低于他平时"
+   "url": "",
+   "why": "近七天深睡比前七天多约六成"
   },
   {
-   "title": "夜里转晴",
+   "title": "明早带伞",
    "area": 22,
    "category": "weather",
    "source": "met.no",
-   "why": "云层夜里散开，无预警"
+   "url": "",
+   "why": "明早九点到中午有小雨"
   }
  ],
- "text": "师走廿六夜里转晴居里得镭\n伊城巴扎地毯摊开埃塞咖啡\n槟城海边龟兔赛跑荚状云现\n影子值班深睡偏少刷牙洗脸\n窗开一缝蛋白吃足呼吸持平\n一煮三轮暖和热闹兔子直播\n像艘飞碟人去睡觉靠墙俯卧\n卧蝶开胯每分一组起来倒水\n六月买本房贷议价物归原位\n昆斯小镇看灯塔群按图索骥\n淋浴时想超市大促儿女双全\n开卷有息问卡跨年重复见面\n边走边聊酥胸如雪翻个筋斗\n网购退货全是金句货架先空\n合家安康九九就卡暂无新讯\n检测不准费米悖论想他底线"
+ "text": "明早木马仍会转晴澳新板球\n台北士林夜市开张埃塞咖啡\n槟城海边龟兔赛跑荚状云现\n梦能存档放下手机番茄收尾\n夜奶先备醒来见光深睡渐长\n一煮三轮暖和热闹兔子直播\n像艘飞碟明晚续看臀桥练臀\n婴式松背变速跑法衣服先摆\n黑五床垫薪后扣款胎压常查\n托基海滩学冲浪课布兰多律\n暗里番茄助眠视频物我两忘\n来日方忙给源发图社区桌游\n连环之计红唇微启观音坐莲\n辟谣更累像小红灯广告吵醒\n心如止水刷牙就饿暂无新讯\n机写评语芝诺悖论有条件让"
 }

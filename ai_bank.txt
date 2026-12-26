@@ -21,3 +21,4 @@
 2026-12-26|长文在前|长文档放在提示最前面问题放最后|Anthropic docs: long context prompting tips (put longform data at the top)
 2026-12-26|标签分段|用标签把资料和要求分开写|Anthropic docs: prompt engineering, use XML tags to structure prompts
 2026-12-26|先给标准|先讲清好结果长什么样|Anthropic docs: be clear and direct (tell Claude what success looks like)
+2026-12-26|替它开头|先替它写好回答的开头锁定格式|Anthropic docs: Prefill Claude's response for greater output control

@@ -28,3 +28,5 @@
 2026-12-26|money|话费降档|按实际用量换便宜的话费套餐|Moneysmart: choosing a mobile phone plan
 2026-12-26|home|钥匙定位|钥匙固定放一处出门不用找|crowd (common sense)
 2026-12-26|phone|更新系统|手机电脑及时装系统更新|ACSC cyber.gov.au: update your devices
+2026-12-26|money|薪后扣款|账单自动扣款排在发薪日之后|Moneysmart: direct debits; Newcastle Permanent: avoiding direct debit fees (confirmed 2026-12-26)
+2026-12-26|travel|胎压常查|每月和长途前查胎压（冷胎时）|RACV: how to check your car tyre pressure (confirmed 2026-12-26)

@@ -154,3 +154,5 @@
 2026-12-26|我的回忆|Yègellé Tezeta|Mulatu Astatke|10|sample source: the Ethio-jazz track under Nas & Damian Marley's As We Enter (Nas is in his library); artist not in library
 2026-12-26|月光奏鸣|Piano Sonata No. 14 'Moonlight': I. Adagio sostenuto (Beethoven)|Claudio Arrau|moment|20:23 bedtime near, relatives over -> slow solo piano, no lyrics; performer not in library
 2026-12-26|奔放旋律|Unchained Melody|The Righteous Brothers|19|film moment: the pottery-wheel scene song of Ghost (1990); artist not in library
+2026-12-26|雨滴前奏|24 Préludes, Op. 28: No. 15 'Raindrop' (Chopin)|Martha Argerich|moment|21:23 bedtime, light rain due tomorrow -> slow solo piano, no lyrics; performer not in library
+2026-12-26|你想更暗|You Want It Darker|Leonard Cohen|7|late-life version: title track of the album released weeks before his death (2016); artist not in library

@@ -6,3 +6,4 @@
 2026-12-26|口试回归|口头考核重新普及|Radboud University guidance, EdTech Innovation Hub 18 Dec 2026
 2026-12-26|人审定分|AI辅助批改但最终分数由人定|King's College London guidance on AI-assisted marking and feedback; University of Birmingham principles on AI in grading
 2026-12-26|检测不准|AI写作检测工具不准也不稳|Weber-Wulff et al. 2023, Int J Educational Integrity 19:26 (testing of detection tools)
+2026-12-26|机写评语|AI写的作文反馈学习效果与人工相当|Escalante, Pack & Barrett 2023, Int J Educ Technol High Educ 20:57

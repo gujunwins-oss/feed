@@ -6,3 +6,4 @@
 2026-12-26|授权赋能|empowering leadership|放权提升主动性不稳绩效|Lee et al. 2018 meta-analysis; 待核
 2026-12-26|领导性别|gender and leadership effectiveness|女性领导被评效能不低|Paustian-Underdahl et al. 2014 meta-analysis; 待核
 2026-12-26|放任最差|laissez-faire leadership|什么都不管比管错更伤|Skogstad et al. 2007; 待核
+2026-12-26|权变奖赏|contingent reward leadership|按绩给奖几乎与变革型同效|Judge & Piccolo 2004, J Applied Psychology 89:755 meta-analysis

@@ -6,3 +6,4 @@
 2026-12-26|规划行程|按日期预算排出旅行行程草案|OpenAI: Introducing ChatGPT agent (trip and task planning examples)
 2026-12-26|看懂账单|上传账单PDF让它讲清每项收费|Anthropic docs: PDF support
 2026-12-26|列购物单|按一周菜谱生成购物清单|common assistant use shown in maker examples (meal planning and grocery lists)
+2026-12-26|打包清单|按行程天气和娃的年龄列出行李清单|Scouting Magazine 20 Feb 2026 (AI packing list test); TechRadar ChatGPT packing prompt

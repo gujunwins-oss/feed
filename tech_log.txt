@@ -5,3 +5,4 @@
 2026-12-26|手表记组|watchOS 27.3: Fitness+ Gym Strength logs exercises, sets and load from the wrist (14 Dec 2026)|Apple Newsroom, 14 Dec 2026
 2026-12-26|更新系统|keep phone and computer updated (no fresh device news within 48 h)|ACSC cyber.gov.au
 2026-12-26|长句密码|use long passphrases for accounts (no fresh device news within 48 h)|ACSC cyber.gov.au: passphrases
+2026-12-26|日历改版|iOS 27.3 (released Dec 2026) updates the Calendar interface|Macworld, 14 Dec 2026
