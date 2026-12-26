@@ -10,3 +10,4 @@
 2026-12-27|照片备份|back up phone photos (safety item; no fresh device news within 48 h)|hacks_bank.txt (digital)
 2026-12-27|双重验证|turn on two-step verification for important accounts (no fresh device news within 48 h)|ACSC cyber.gov.au: turn on multi-factor authentication
 2026-12-27|一句多控|watchOS 27.3 (Dec 2026): several smart-home devices in one Siri request|androidheadlines.com 15 Dec 2026 (watchOS 27.3 is here)
+2026-12-27|暗色网页|iOS 27.3 (released 14 Dec 2026): Safari Adaptive Dark Mode darkens pages without their own dark theme|macrumors.com/2026/12/18/new-things-iphone-can-do-ios-27-3/

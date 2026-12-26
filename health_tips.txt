@@ -213,3 +213,4 @@
 2026-12-27|31|改橄榄油|炒菜用橄榄油代替黄油猪油|10-health-core 强 item 1 (olive oil; PREDIMED, Estruch et al. 2018 NEJM, doi 10.1056/NEJMoa1800389)
 2026-12-27|31|全谷早餐|早餐选全谷物（燕麦、全麦），少吃精制白面包|10-health-core 强 item 1 (whole grains); Aune et al. 2016 BMJ 353:i2716, doi 10.1136/bmj.i2716
 2026-12-27|31|定时入睡|每天同一时间上床入睡，周末也一样|10-health-core 强 item 4 (regular sleep timing); Windred et al. 2024, Sleep 47(1):zsad253, https://doi.org/10.1093/sleep/zsad253
+2026-12-27|31|少喝点酒|喝酒越少越好，能不喝就不喝|10-health-core 强 item 6 (no smoking, little or no alcohol); GBD 2016 Alcohol Collaborators, Lancet 2018, doi 10.1016/S0140-6736(18)31310-2

@@ -1,47 +1,55 @@
 {
- "updated": "2026-12-26T21:23:00Z",
+ "updated": "2026-12-26T22:23:00Z",
  "day_type": "Sunday (home day)",
  "health_status": "ok",
  "items": [
   {
-   "title": "巴斯德生",
+   "title": "无人直升",
    "area": 0,
-   "category": "today in history",
-   "source": "Wikipedia On this day (en, zh)",
-   "url": "https://en.wikipedia.org/wiki/Louis_Pasteur",
-   "why": "一八二二年今天巴斯德出生"
+   "category": "big news (video subject)",
+   "source": "听风的蚕 YouTube",
+   "url": "https://www.youtube.com/@zhuweiyi/videos",
+   "why": "珠海航展高速无人直升机，视频十八小时前"
   },
   {
-   "title": "浪人战棋",
+   "title": "泰坦之旅",
    "area": 5,
    "category": "game news",
-   "source": "VGChartz",
-   "url": "https://www.vgchartz.com/article/467890/strategy-rpg-tactics-wanderer-announced-for-pc/",
-   "why": "经典风格战棋角色扮演新作公布登陆电脑"
+   "source": "RPGamer round-up 20 Dec 2026",
+   "url": "https://rpgamer.com/2026/12/rpgamer-round-up-december-13-december-20-2/",
+   "why": "泰坦之旅二正式版排在一月十九日"
   },
   {
-   "title": "百灵新版",
+   "title": "月暗新版",
    "area": 0,
    "category": "AI news",
    "source": "nocode.mba AI release tracker",
    "url": "https://www.nocode.mba/ai-release-tracker/2026/12",
-   "why": "蚂蚁百灵模型发布新版开放权重"
+   "why": "月之暗面十二月二十二日发布新版快速模型"
   },
   {
-   "title": "一句多控",
+   "title": "暗色网页",
    "area": 0,
    "category": "tech",
-   "source": "Android Headlines",
-   "url": "https://www.androidheadlines.com/2026/12/watchos-27-3-is-here-minus-the-two-features-everyone-was-talking-about.html",
-   "why": "手表新系统一句话可控制多个家电"
+   "source": "MacRumors",
+   "url": "https://www.macrumors.com/2026/12/18/new-things-iphone-can-do-ios-27-3/",
+   "why": "苹果系统新版浏览器可自动把网页变暗色"
   },
   {
-   "title": "睡足七时",
+   "title": "深睡偏少",
    "area": 19,
    "category": "health",
    "source": "intervals.icu",
    "url": "",
-   "why": "昨晚睡了约七小时十五分"
+   "why": "昨晚深睡约二十五分钟，低于平时"
+  },
+  {
+   "title": "今晚早睡",
+   "area": 19,
+   "category": "health",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "近七天睡眠比前七天少约一成三"
   },
   {
    "title": "午前小雨",
@@ -49,16 +57,16 @@
    "category": "weather",
    "source": "met.no (Open-Meteo over limit)",
    "url": "",
-   "why": "上午十点到十一点有小雨"
+   "why": "上午十点到中午有小雨，午后转晴"
   },
   {
-   "title": "十点木马",
-   "area": 23,
-   "category": "kids outing",
-   "source": "calendar",
-   "url": "",
-   "why": "今天的带娃活动"
+   "title": "波塔灵顿",
+   "area": 28,
+   "category": "nearby event",
+   "source": "Visit Geelong & the Bellarine",
+   "url": "https://www.visitgeelongbellarine.com.au/blog/whats-on-new-years-eve-in-geelong-and-the-bellarine",
+   "why": "跨年夜海边家庭烟花"
   }
  ],
- "text": "十点木马午前小雨巴斯德生\n博卡彩街街头探戈荷兰人家\n弗洛姆线灰姑娘跑淡积云白\n云能租住睡足七时恢复满格\n心率安稳蔬菜够数压力渐降\n不拉窗帘一路瀑布换了球鞋\n晴天棉花押一付三抱娃深蹲\n鸽式开臀冲刺间歇先站起来\n年末买车列单再买备用尿布\n巴望海岬礁石寻蟹静音模式\n菜谱上的雨伞护人风调雨顺\n积少成少问合作者即兴喜剧\n献美惑主人妻风情达磨翻身\n全场尴尬适量最难自己全湿\n五谷丰登到场就雨暂无新讯\n口试回归变化盲视亮出期限"
+ "text": "师走廿七午前小雨无人直升\n北京天坛晨练踢毽荷兰人家\n弗洛姆线夸父追日淡积云白\n云能租住深睡偏少早餐有菜\n烧烤多菜今晚早睡呼吸持平\n不拉窗帘一路瀑布买了墨镜\n晴天棉花押一付三靠墙静蹲\n快乐婴儿健身竞速刷牙踮脚\n黑五电视账单同日睡前备衣\n波塔灵顿跨年烟花杯水车薪\n林抓脚丫烤肉的人逢凶化吉\n三人甩锅婷周末聊跑步小组\n起请誓文丰乳肥臀山羊之姿\n年终加薪初次见面最后吃上\n遇难呈祥换队更慢暂无新讯\n抽查口试洞穴寓言查清权限"
 }
