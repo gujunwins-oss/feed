@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T00:23:00Z",
+ "updated": "2026-12-26T01:23:00Z",
  "day_type": "home (Saturday, Boxing Day)",
  "health_status": "ok",
  "items": [
@@ -12,77 +12,69 @@
    "why": "节礼日，他自己的节日"
   },
   {
-   "title": "澳新板球",
+   "title": "悉尼帆赛",
    "area": "23",
    "category": "today",
-   "source": "cricket.com.au",
-   "url": "https://www.cricket.com.au/news/4627469/australia-v-new-zealand-third-test-match-preview-guide-ayntkg-melbourne-boxing-day-mcg-broadcast-details-how-to-watch-team-news-session-start-times-2026",
-   "why": "节礼日板球测试赛今天在墨尔本板球场开打"
+   "source": "nsw.gov.au",
+   "url": "https://www.nsw.gov.au/visiting-and-exploring-nsw/nsw-events/rolex-sydney-hobart-yacht-race-2026",
+   "why": "悉尼至霍巴特帆船赛今天下午一点起航"
   },
   {
-   "title": "午后防晒",
-   "area": "19",
-   "category": "health",
-   "source": "Open-Meteo",
-   "url": "",
-   "why": "午后一点紫外线约八点五"
-  },
-  {
-   "title": "车里补觉",
+   "title": "九点前睡",
    "area": "19",
    "category": "health",
    "source": "intervals.icu",
    "url": "",
-   "why": "昨晚睡约六点七小时，做梦睡眠比四周均值少，中午车里小睡补一补"
+   "why": "昨晚又过了十点才睡着，今晚九点前躺下"
   },
   {
-   "title": "早餐有菜",
+   "title": "停咖护眠",
    "area": "19",
    "category": "health",
-   "source": "food log",
+   "source": "今日",
    "url": "",
-   "why": "今天早餐有黄瓜番茄和酸奶坚果"
+   "why": "早上已喝一杯咖啡，午后不再喝，保护今晚入睡"
   },
   {
-   "title": "白雪乌鸦",
-   "area": "27",
-   "category": "recommend",
+   "title": "海獭睡觉",
+   "area": "20",
+   "category": "怪念头",
    "source": "库",
    "url": "",
-   "why": "冷峻诗意的长篇小说，冷门深挖"
+   "why": "海獭睡觉时会牵手防止漂散"
   },
   {
-   "title": "黑之契约",
+   "title": "极恶女王",
+   "area": "27",
+   "category": "series",
+   "source": "Netflix 2024",
+   "url": "",
+   "why": "日本女子摔角题材剧集，冷峻又讲姐妹情"
+  },
+  {
+   "title": "鬼人幻灯",
    "area": "27",
    "category": "anime",
-   "source": "库",
-   "url": "",
-   "why": "冷峻都市异能动画，有搭档情谊"
+   "source": "moegirl / anime.eiga.com",
+   "url": "https://mzh.moegirl.org.cn/%E9%AC%BC%E4%BA%BA%E5%B9%BB%E7%81%AF%E6%8A%84",
+   "why": "2025 年新番，江户时代鬼与刀客的漫长故事"
   },
   {
-   "title": "翡翠帝国",
+   "title": "天使之翼",
    "area": "27",
    "category": "game",
-   "source": "库",
+   "source": "FC 1988",
    "url": "",
-   "why": "剧情丰富的经典角色扮演游戏"
+   "why": "红白机足球角色扮演游戏"
   },
   {
-   "title": "夜间来电",
+   "title": "永动之曲",
    "area": "27",
    "category": "song",
-   "source": "song pick",
+   "source": "Penguin Cafe Orchestra",
    "url": "",
-   "why": "轻快合成器浪潮，配带娃的上午"
-  },
-  {
-   "title": "标签分块",
-   "area": "ai",
-   "category": "ai_tip",
-   "source": "Anthropic docs",
-   "url": "",
-   "why": "用标签把资料和指令分开，结果更准"
+   "why": "午睡时段，轻柔的器乐"
   }
  ],
- "text": "节礼懒觉问尼克娃勤能补税\n午后防晒车里补觉带伞不雨\n弓步练腿午饭吃虾蔡林记面\n西安城墙单车绕城泰泽修院\n澳新板球给婷海照成功靠爹\n早餐有菜百会提神静音必急\n番茄加餐洗澡刮胡鸟取柯南\n华府林肯石阶夜游怡保芽菜\n潮退一步贝尔海滩白雪乌鸦\n海星晒背站桩翻译黑之契约\n遛狗的人莉莎兰德汗血盐车\n只记狗名黑掉限时人才埋没\n海鸥逆风冲浪博物翡翠帝国\n悬成风筝吊射边卫夜间来电\n塞翁失马机灵黄蓉倚马可待\n被裁转行剩菜变宴文思极快"
+ "text": "节礼懒觉问肯圣诞山前必堵\n九点前睡吃完再睡发完见错\n减盐少腌停咖护眠梵净禅修\n成都宽窄盖碗早茶三丽鸥园\n悉尼帆赛问源跨年牙医盼糖\n醋蒜黄瓜周末同起早起早困\n鞍式拉腿换手护腰下关河豚\n洛城圣莫码头灯亮狗不理包\n车窗留缝波塔灵顿极恶女王\n风在哼歌游荡门将鬼人幻灯\n海獭睡觉严厉幻海删华就素\n手牵着手灵力靠睡去繁从简\n丝带缠住巴望河道天使之翼\n椅子的脚凶狠球童永动之曲\n稍后阅读阿塔尼斯芝兰玉树\n永不阅读灵刃护娃子弟出众"
 }
