@@ -1,40 +1,40 @@
 {
- "updated": "2026-12-26T05:23:00Z",
+ "updated": "2026-12-26T06:23:00Z",
  "day_type": "home",
  "health_status": "ok",
  "items": [
   {
-   "title": "无人直升",
+   "title": "澳新板球",
    "area": 2,
    "category": "big news",
-   "source": "YouTube 听风的蚕 (video 1 h old)",
-   "url": "",
-   "why": "当天视频主题：航展上的高速无人直升机"
+   "source": "MCG event page",
+   "url": "https://www.mcg.org.au/events/2026/december/boxing-day-test-day-2-australia-v-new-zealand",
+   "why": "节礼日澳新板球测试赛在墨尔本板球场开打"
   },
   {
-   "title": "黑暗异端",
+   "title": "影之刃零",
    "area": 5,
    "category": "game",
-   "source": "turnbasedlovers.com",
-   "url": "https://turnbasedlovers.com/lists/top-10-upcoming-isometric-turn-based-rpgs-to-watch-in-2027/",
-   "why": "Owlcat 新等距角色扮演，未定档"
+   "source": "YouTube 疯猫",
+   "url": "https://www.youtube.com/@madcatclan/videos",
+   "why": "疯猫最新视频评测影之刃零"
   },
   {
-   "title": "腾讯新模",
-   "area": 40,
-   "category": "ai",
-   "source": "nocode.mba",
-   "url": "https://www.nocode.mba/ai-release-tracker/2026/12",
-   "why": "十二月二十四日开源新模型"
+   "title": "破解高压",
+   "area": 32,
+   "category": "FM",
+   "source": "YouTube TheDeepLyingPlaymaker",
+   "url": "https://www.youtube.com/@TheDeepLyingPlaymaker/videos",
+   "why": "FM27 战术视频：如何破解对手高位压迫"
   },
   {
-   "title": "百森换帅",
-   "area": 41,
-   "category": "work",
-   "source": "AACSB",
-   "url": "https://www.aacsb.edu/insights/articles/2026/12/people-and-places-december-2026",
-   "why": "商学院新校长任命"
+   "title": "英校裁员",
+   "area": "work",
+   "category": "work news",
+   "source": "Times Higher Education",
+   "url": "https://www.timeshighereducation.com/node/746372",
+   "why": "英国多所大学圣诞前公布新一轮裁员计划"
   }
  ],
- "text": "周六廿六满天阴云无人直升\n阵风不小重庆武隆吉朗海滨\n宜栽花草伏见稻荷散步打卡\n恢复到位睡眠欠账黑豆加分\n步数持平溶洞火锅跨年烟花\n忌去捕鱼大大吉签超人挺背\n融心开肩坡道冲刺鞋放门口\n噘嘴慢呼贼遗窗月风在屋檐\n年中买电电费比价睡前备衣\n帕金森律走进房间收银断网\n星垂平野熟能生懒约尼克走\n带把椅子挨光十分身段妖娆\n攀树而上时多活慢忘了干啥\n现金复活月涌大江轮到就崩\n百森换帅抽查口试柠檬市场\n精确报价放任最差本日公休"
+ "text": "明早木马阴天有风澳新板球\n京都锦市年货人潮埃塞咖啡\n槟城海边后羿射日荚状云现\n深睡变多呼吸平稳蔬菜没断\n多喝白水心率持平一煮三轮\n暖和热闹留个备用像艘飞碟\n宽距深蹲天鹅开髋塔巴塔式\n叫上家人听浪呼吸机长广播\n节礼买电吃饱再逛批量备餐\n波塔灵顿跨年烟花我在路上\n瓶盖一响路况播报海上明月\n加班倒贴问肯年假公园遛娃\n制造醋意桃花媚眼玉兔吮毫\n刚刚起床假期开张主播不堵\n天涯共此结账就崩英校裁员\n用须声明玛丽房间识破双簧"
 }
