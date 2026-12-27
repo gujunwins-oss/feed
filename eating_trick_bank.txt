@@ -11,3 +11,23 @@
 2026-12-27|饿就吃果|先定好饿了就吃水果的如果就计划|Adriaanse et al. 2011, Appetite 56(1):183-193 (implementation intentions and healthy eating meta-analysis)
 2026-12-27|随身带果|出门带上水果，饿了先吃它|Bucher et al. 2016, Br J Nutr 115:2252 (availability and position of food); crowd (common sense)
 2026-12-27|吃饭关屏|吃饭时关掉屏幕专心吃|Robinson et al. 2013, Am J Clin Nutr 97(4):728-742 (meta-analysis: distraction while eating increases intake)
+2026-12-28|与人同吃|能和人一起吃就一起吃|betterhealth.vic.gov.au healthy cooking tips
+2026-12-28|细嚼慢咽|慢慢吃尝出味道|betterhealth.vic.gov.au healthy cooking tips
+2026-12-28|零食藏远|不健康的零食放看不见处|nsw.gov.au getting started with healthy eating
+2026-12-28|冻菜也行|冷冻蔬菜一样算数|Heart Foundation blog, 15 Mar 2021
+2026-12-28|酱里擦菜|胡萝卜西葫芦擦丝进肉酱|Heart Foundation blog: eat more fruit and vegetables
+2026-12-28|零食先备|提前备好健康零食|nsw.gov.au getting started with healthy eating
+2026-12-28|白换全麦|白面包换成全麦|Heart Foundation: Eating well to protect your heart
+2026-12-28|坚果替片|薯片换成无盐坚果|Heart Foundation: Eating well to protect your heart
+2026-12-28|水果配奶|水果配原味酸奶|Heart Foundation: Eating well to protect your heart
+2026-12-28|加把豆子|菜里加一把豆子|nsw.gov.au getting started with healthy eating
+2026-12-28|香料替盐|用香草香料代替盐|Heart Foundation: Eating well to protect your heart
+2026-12-28|在家多做|多在家做饭|health.gov.au healthy eating at home and out
+2026-12-28|蒸菜代煮|蔬菜蒸比煮更留营养|betterhealth.vic.gov.au
+2026-12-28|看懂标签|买包装食品先看标签|health.gov.au healthy eating at home and out
+2026-12-28|彩虹配菜|一周吃遍各种颜色|Heart Foundation: fruit, vegetables and heart health
+2026-12-28|菜条蘸酱|蔬菜条配健康蘸酱当零食|Heart Foundation: Eating well to protect your heart
+2026-12-28|常备食材|橱柜常备快手食材|betterhealth.vic.gov.au healthy cooking tips
+2026-12-28|应季买菜|买当季的蔬菜水果|betterhealth.vic.gov.au healthy cooking tips
+2026-12-28|三餐按点|按顿吃不饿过头|Heart Foundation: Eating well for a healthy weight
+2026-12-28|白水当饮|口渴先喝白水|Heart Foundation: Eating well to protect your heart

@@ -1,40 +1,40 @@
 {
- "updated": "2026-12-27T21:23:00Z",
- "day_type": "Monday (holiday week), daycare-day rules",
+ "updated": "2026-12-27T22:23:00Z",
+ "day_type": "Monday (holiday week), daycare-day rules; he is up",
  "health_status": "ok",
  "items": [
   {
-   "title": "西敏寺成",
+   "title": "口胶专利",
    "area": "2",
    "category": "today_in_history",
-   "source": "History Today; Wikipedia",
-   "url": "https://www.historytoday.com/archive/consecration-westminster-abbey",
-   "why": "1065年12月28日威斯敏斯特教堂祝圣落成"
+   "source": "Google Patents US98304",
+   "url": "https://patents.google.com/patent/US98304",
+   "why": "1869年12月28日美国授出第一份口香糖专利"
   },
   {
-   "title": "文字新作",
-   "area": "5",
-   "category": "game_news",
-   "source": "RPG Site",
-   "url": "https://www.rpgsite.net/news/21852-open-world-text-rpg-roadless-announced-for-pc-slated-to-release-in-2028",
-   "why": "Roadwarden团队的新文字角色扮演游戏，计划二〇二八年上PC"
-  },
-  {
-   "title": "九天未练",
-   "area": "19",
-   "category": "health",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "上次力量练习是十二月十九日；心率变异这周均值高于上周"
-  },
-  {
-   "title": "紫外爆表",
+   "title": "明日禁火",
    "area": "22",
    "category": "weather",
-   "source": "met.no",
-   "url": "",
-   "why": "午后晴空紫外线指数约十二"
+   "source": "CFA",
+   "url": "https://www.cfa.vic.gov.au/",
+   "why": "明天全面禁火，火险极端"
+  },
+  {
+   "title": "神鬼新作",
+   "area": "5",
+   "category": "game_news",
+   "source": "PC Gamer",
+   "url": "https://www.pcgamer.com/uk/games/new-pc-games-2027/",
+   "why": "神鬼寓言新作列入2027年电脑游戏"
+  },
+  {
+   "title": "智能代理",
+   "area": "33",
+   "category": "ai_term",
+   "source": "ITV/Cambridge Dictionary",
+   "url": "https://www.itv.com/news/2026-11-18/cambridge-dictionary-names-human-as-2026-word-of-the-year",
+   "why": "剑桥词典年度词候选：能自己做决定的AI系统"
   }
  ],
- "text": "明日火险紫外爆表西敏寺成\n圣莫码头摩天轮转丹麦跨年\n锡兰火车刻舟求剑桉叶竖挂\n雨是咖啡九天未练恢复不错\n可以加练午后避晒变异渐升\n门口摔盘穿过茶山打开定位\n躲正午晒全城失眠无绳跳绳\n天鹅开髋每分一组越懒越动\n呼比吸长快递到了揽雀尾式\n灰云卷帘苦命新田拿云攫石\n吃到八分冬瓜虾汤李子正甜\n上午出门随身带果寄自明天\n饥来吃饭海探出蓝花瓶收高\n古树参天九月买旧清理订阅\n物归原位贝尔斯滩崖上观浪\n随便都行酸奶下雪原价标签"
+ "text": "明日禁火紫外爆表口胶专利\n惠灵顿港码头跳水希腊新年\n丰沙尔城豌豆公主楔尾雕飞\n海是甜的早餐满分推车正好\n今晚早睡走完补水压力渐降\n蛋糕藏币花多冬暖换了床垫\n尾巴像楔鱼有蛀牙箭步后蹲\n承山松腿塔巴塔式只做两分\n松开牙关雪人开口冲浪里图\n树影横路卯之花烈屠门大嚼\n常和人聚柠檬烤鱼沙梭当季\n戴帽防晒坚果替片求关暖气\n夸了掺水车轮轻跨练伤我治\n空想解馋二月泳衣等一天买\n同款袜子冒险公园玩滑水道\n述职报告推车出门电梯坏了"
 }

@@ -1,0 +1,23 @@
+2026-12-28|假路费信|警示:假路费欠款短信|SBS News; ACMA
+2026-12-28|假扮孩子|警示:冒充孩子换号要钱|Scamwatch Hi Mum alert
+2026-12-28|远程骗局|警示:来电要求远程控制电脑|CHOICE 10 online scams
+2026-12-28|恋爱骗局|警示:网恋后开口要钱|CHOICE 10 online scams
+2026-12-28|假招聘信|警示:天上掉下的高薪工作|Scamwatch via ACM
+2026-12-28|假卖宠物|警示:网上假卖小狗|Scamwatch via ACM
+2026-12-28|假投资客|警示:假投资平台|CHOICE 10 online scams
+2026-12-28|假发票单|警示:改过账号的假发票|Scamwatch / cyber.gov.au types of scams
+2026-12-28|假冒政府|警示:政府不会要求远程控制|Scamwatch via ACM
+2026-12-28|每天重启|手机每天关机重开一次|cyber.gov.au practical tips for business leaders
+2026-12-28|蓝牙常关|不用时关蓝牙|cyber.gov.au secure your mobile phone
+2026-12-28|公网别登|公共网络别登账户付款|cyber.gov.au personal cyber security handbook
+2026-12-28|关自动连|别自动连公共网络|cyber.gov.au secure your mobile phone
+2026-12-28|陌生线缆|捡来的线别插手机|cyber.gov.au secure your mobile phone
+2026-12-28|旧机清空|卖旧手机前恢复出厂|cyber.gov.au secure your mobile phone
+2026-12-28|二手先清|买二手设备先恢复出厂|cyber.gov.au personal cyber security handbook
+2026-12-28|权限少给|软件要的权限能少就少|cyber.gov.au practical tips for business leaders
+2026-12-28|官店下载|只从官方商店装软件|cyber.gov.au secure your mobile phone
+2026-12-28|删闲软件|不用的软件删掉|cyber.gov.au secure your mobile phone
+2026-12-28|旧号注销|删软件不等于注销账号|cyber.gov.au personal cyber security handbook
+2026-12-28|通行密钥|邮箱优先用通行密钥|cyber.gov.au personal cyber security handbook
+2026-12-28|私信别点|朋友私信的链接也别点|cyber.gov.au personal cyber security handbook
+2026-12-28|邮图不载|关掉邮件自动载图|cyber.gov.au personal cyber security handbook

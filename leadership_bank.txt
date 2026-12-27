@@ -16,3 +16,26 @@
 2026-12-27|伦理领导|ethical leadership|讲道德的领导下属更满意更尽力|Bedi, Alpaslan & Green 2016, Journal of Business Ethics 139(3):517-536 (meta-analysis)
 2026-12-28|道德领导|ethical leadership|讲道德的领导效果超出变革型|Hoch, Bommer, Dulebohn & Wu 2018, Journal of Management 44(2):501-529 meta-analysis
 2026-12-28|家长领导|paternalistic leadership|仁慈与德行面效果正面，威权面负面|Hiller, Sin, Ponnapalli & Ozgen 2019, Journal of Management 45(1):165-184 (meta-analysis)
+2026-12-28|关怀见效|consideration|关心下属与满意度绩效都有关|Judge, Piccolo & Ilies 2004 JAP 10.1037/0021-9010.89.1.36
+2026-12-28|外向当头|extraversion and leadership|外向者更易成为领导|Judge et al. 2002 JAP 10.1037/0021-9010.87.4.765
+2026-12-28|聪明不够|intelligence and leadership|智力与领导力的关联比想的弱|Judge, Colbert & Ilies 2004 JAP 10.1037/0021-9010.89.3.542
+2026-12-28|个高吃香|height and leadership|身高与职场成功收入相关|Judge & Cable 2004 JAP 10.1037/0021-9010.89.3.428
+2026-12-28|过智减分|too-smart leaders|太聪明反而评价下降|Antonakis, House & Simonton 2017 JAP 10.1037/apl0000221
+2026-12-28|培训有效|leadership training|领导力培训的元分析支持有效|Lacerenza et al. 2017 JAP 10.1037/apl0000241
+2026-12-28|领导像男|leader stereotypes|人们心中的领导偏男性形象|Koenig et al. 2011 Psych Bulletin 10.1037/a0023557
+2026-12-28|情绪传染|mood contagion|领导的心情会传给整组人|Sy, Cote & Saavedra 2005 JAP 10.1037/0021-9010.90.2.295
+2026-12-28|功归领导|romance of leadership|人们高估领导对成败的作用|Meindl, Ehrlich & Dukerich 1985 ASQ 10.2307/2392813
+2026-12-28|领导可替|substitutes for leadership|有些任务和制度能代替领导|Kerr & Jermier 1978 10.1016/0030-5073(78)90023-5
+2026-12-28|愿景成画|vision imagery|愿景说成画面效果更好|Carton, Murphy & Clark 2014 AMJ 10.5465/amj.2012.0101
+2026-12-28|晨想长处|leader self-reflection|早上写下自己的长处更有劲|Lanaj, Foulk & Erez 2019 JAP 10.1037/apl0000350
+2026-12-28|缺觉骂人|leader sleep|没睡好的上司当天更易骂人|Barnes et al. 2015 AMJ 10.5465/amj.2013.1063
+2026-12-28|公平耗神|cost of being fair|按程序公平待人会耗精力|Johnson, Lanaj & Barnes 2014 JAP 10.1037/a0035647
+2026-12-28|骂声下传|trickle-down abuse|高层骂中层中层骂基层|Mawritz et al. 2012 Personnel Psych 10.1111/j.1744-6570.2012.01246.x
+2026-12-28|反馈反伤|feedback interventions|三分之一以上反馈让表现变差|Kluger & DeNisi 1996 Psych Bulletin 10.1037/0033-2909.119.2.254
+2026-12-28|偏心伤团|LMX differentiation|亲疏有别会伤团队和气|Yu, Matta & Cornfield 2018 AMJ 10.5465/amj.2016.1212
+2026-12-28|门开有话|leader openness and voice|上司越开放下属越敢说|Detert & Burris 2007 AMJ 10.5465/amj.2007.26279183
+2026-12-28|魅力过头|curvilinear charisma|魅力太高效能反而下降|Vergauwe et al. 2018 JPSP 10.1037/pspp0000147
+2026-12-28|话多当头|babble hypothesis|小组里话多的易被当领导|MacLaren et al. 2020 LQ 10.1016/j.leaqua.2020.101409
+2026-12-28|看脸选人|face-based voting|孩子只看脸也能猜中选举|Antonakis & Dalgas 2009 Science 10.1126/science.1167748
+2026-12-28|关系出活|leader-member exchange|上下级关系好绩效也好|Dulebohn et al. 2012 J Management 10.1177/0149206311415280
+2026-12-28|师带升职|mentoring|有人带的人升得多挣得多|Allen et al. 2004 JAP 10.1037/0021-9010.89.1.127

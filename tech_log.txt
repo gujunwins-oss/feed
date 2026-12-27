@@ -27,3 +27,4 @@
 2026-12-28|更新系统|phone safety item: install system updates (no fresh device news within 48 h)|ACSC cyber.gov.au: update your devices
 2026-12-28|锁屏密码|phone safety item: set a strong screen-lock passcode (no fresh device news within 48 h)|ACSC cyber.gov.au: secure your mobile phone
 2026-12-28|家庭暗号|AI voice-clone scam warning: agree a family safe word (no fresh device news within 48 h)|FBI IC3 PSA I-120324-PSA (3 Dec 2024)
+2026-12-28|假路费信|scam warning: fake road-toll debt texts (no fresh device news within 48 h)|SBS News; ACMA (tech_safety_bank)

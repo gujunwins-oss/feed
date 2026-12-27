@@ -230,3 +230,4 @@
 2026-12-28|31|一周两练|每周练两次力量|10-health-core 强 item 3; WHO 2020 physical activity guidelines (muscle-strengthening on 2+ days a week), https://www.who.int/publications/i/item/9789240015128
 2026-12-28|31|今天少盐|今天饭菜少放盐，少吃腌制咸食|10-health-core 强 item 7; DASH-Sodium trial, Sacks et al. 2001, NEJM 344:3-10, https://doi.org/10.1056/NEJM200101043440101
 2026-12-28|31|吃到八分|吃到八分饱就停，小份量|10-health-core 强 item 2; CALERIE trial (Kraus et al. 2019, Lancet Diabetes Endocrinol 7:673), https://doi.org/10.1016/S2213-8587(19)30151-2
+2026-12-28|31|常和人聚|和家人朋友常聚、常联系|10-health-core 强 item 5; Holt-Lunstad et al. 2010, PLoS Medicine 7(7):e1000316

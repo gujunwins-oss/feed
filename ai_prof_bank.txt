@@ -11,3 +11,19 @@
 2026-12-27|模拟口试|用大模型模拟口试帮学生练答辩|Using LLMs to support assessment of student work in higher education: a viva voce simulator, arXiv 2511.05530
 2026-12-27|机器助教|AI辅导课后自学胜过课堂主动学习|Kestin et al. 2025, Scientific Reports 15:17458 (Harvard physics RCT)
 2026-12-28|答卷混过|AI考卷九成多没被阅卷人认出且得分更高|Scarfe et al. 2024, PLOS ONE 19(6):e0305354 (University of Reading real-world test)
+2026-12-28|幻引入刊|顶会论文里查出假参考文献|Phantom References, arXiv 2607.00738
+2026-12-28|两成机审|顶会约两成审稿被判全由机器写|Pangram Labs on ICLR 2026 (detector estimate)
+2026-12-28|科学禁审|科学杂志禁止用大模型审稿|PMC11077838
+2026-12-28|审稿勿传|待审稿件不许传给外部工具|PMC11077838
+2026-12-28|澳基禁审|澳研究理事会禁用生成式工具评审|PMC11077838
+2026-12-28|会计刊禁|会计顶刊禁审稿人用生成式工具|arXiv 2610.18435 Table (Acc. Research 2026)
+2026-12-28|师用要说|老师用了也该告诉学生|MIT ad hoc committee report, Aug 2026
+2026-12-28|改卷须明|改卷用了要写明|UTSA AI Task Force report, May 2026
+2026-12-28|人担全责|每个分数每句评语由老师负责|mainms.org higher-education AI policy template 2026
+2026-12-28|六成已用|跨国调查六成教师教学用过|Digital Education Council faculty survey 2025
+2026-12-28|先试考题|老师先用它试自己的题|detectiondrama.com 2026 statistics (43 percent)
+2026-12-28|学生索赔|学生发现老师用它要求退学费|Northeastern University case, 2025
+2026-12-28|会议机审|学会试点机器辅助审稿|AAAI-26 AI review pilot
+2026-12-28|培训没跟|多数教师说学校没教会他们用|AAC&U and Elon University survey, Jan 2026 (non-scientific sample)
+2026-12-28|坦白吃亏|机器审稿会扣坦白者的分|Disclosure Bias in AI Reviewers, arXiv 2611.30410
+2026-12-28|查引四步|查引用真伪准确相关对应|SARA framework trial NCT07844746

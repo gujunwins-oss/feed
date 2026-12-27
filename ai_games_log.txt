@@ -27,3 +27,4 @@
 2026-12-28|自学象棋|lasting fact: DeepMind AlphaZero learned chess from self-play alone and beat Stockfish (Silver et al. 2018, Science 362:1140); nothing current|Science doi:10.1126/science.aar6404
 2026-12-28|外交前列|lasting fact: Meta CICERO played online Diplomacy at human level, ranking in the top 10% of players who played more than one game|Meta FAIR et al. 2022, Science 378:1067
 2026-12-28|宝可通关|lasting fact: Google Gemini 2.5 Pro finished Pokémon Blue in a livestreamed run (May 2025)|TechCrunch, 3 May 2025
+2026-12-28|阿尔法狗|lasting fact: DeepMind AlphaGo Master won all three games against world number one Ke Jie (May 2017)|deepmind.google AlphaGo

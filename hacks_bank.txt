@@ -41,3 +41,23 @@
 2026-12-27|kids|备好娃包|前一晚收好托儿所的包|common sense (crowd); logistics with small children
 2026-12-28|money|记账一月|记一个月开销看钱去哪|Moneysmart: track your spending (budgeting)
 2026-12-28|time|只碰一次|信件杂物拿起就处理不再放回|Apartment Therapy: the one-touch rule
+2026-12-28|time|脱衣翻正|脏衣入筐前先翻正|care.com 9 time-saving hacks
+2026-12-28|time|裤兜先掏|洗衣前各自掏空口袋|care.com 9 time-saving hacks
+2026-12-28|time|衣按天叠|按每天一套叠进抽屉|care.com; Busy Bees Childcare
+2026-12-28|time|一天一洗|每天一桶当天洗完收好|Mumsnet family life hacks
+2026-12-28|time|同款袜子|孩子袜子只买一种免配对|UMass Memorial Health: saving time at home
+2026-12-28|time|夜装饭盒|饭盒前一晚装好|Babyology; Fatherly
+2026-12-28|time|夜摆早餐|睡前摆好早餐碗勺|SheKnows time-saving tips
+2026-12-28|time|碗直进机|脏碗直接进洗碗机|Babyology time-saving tactics
+2026-12-28|time|下车清空|每次到家清空车里东西|Babyology time-saving tactics
+2026-12-28|time|出门前收|出门前先收玩具|Babyology time-saving tactics
+2026-12-28|time|玩具分筐|每类玩具一个筐|Mumsnet family life hacks
+2026-12-28|time|车备急包|车里常备湿巾纸袋急救包|Fatherly organization tips
+2026-12-28|time|包里玩具|包里放一小袋应急玩具|Mumsnet family life hacks
+2026-12-28|time|共享日历|家人共用一个日历|The Bump life hacks
+2026-12-28|time|每日一处|每天只打扫一处|Today's Parent time-wasters
+2026-12-28|time|前夜切菜|晚上切好第二天的菜|Michigan Parent summer 2023
+2026-12-28|time|慢锅晚饭|早上下锅晚上开饭|Michigan Parent summer 2023
+2026-12-28|time|冷冻成餐|做好的饭成份冷冻|Michigan Parent summer 2023
+2026-12-28|time|食材分箱|按用途分箱找得快|Geek Mamas via Goodreads
+2026-12-28|time|午休办事|用午休付账理发|ParentMap

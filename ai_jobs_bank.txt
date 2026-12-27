@@ -13,3 +13,23 @@
 2026-12-27|整理相册|按人和事把照片整理进相册|Apple Newsroom 14 Dec 2026: Siri AI in 27.3 organizes photos into albums
 2026-12-27|翻译菜单|拍下外文菜单让它翻译讲解|Anthropic docs: vision (image understanding and text in images)
 2026-12-28|拍照翻译|拍下菜单路牌让它即时翻译|Google Translate camera (instant camera translation) help page
+2026-12-28|校讯入历|把学校邮件里的日期列进日历|thesolocreators.com AI use cases daily life
+2026-12-28|传单入历|拍活动传单直接加进日历|thesolocreators.com AI use cases daily life
+2026-12-28|写申诉信|账单出错时起草申诉信|targa.com everyday AI automation
+2026-12-28|写投诉信|起草客气又坚定的投诉信|howtoai.com what AI can do today
+2026-12-28|一周菜单|按口味和时间排一周菜单|beginnersinai.org 50 things
+2026-12-28|剩菜配餐|报冰箱食材让它配菜|beginnersinai.org 50 things
+2026-12-28|写表公式|用大白话要表格公式|webcoursesbangkok.com work tasks
+2026-12-28|读懂租约|用白话讲合同条款|Campbell Works AI toolbox
+2026-12-28|速读报告|长报告压成五点|webcoursesbangkok.com work tasks
+2026-12-28|邻里告示|写给邻居的施工告示|targa.com everyday AI automation
+2026-12-28|看家说明|写给看家人的说明书|targa.com everyday AI automation
+2026-12-28|幻灯大纲|列十页幻灯片大纲|beginnersinai.org 50 things
+2026-12-28|笔记成表|乱笔记整理成表格|targa.com everyday AI automation
+2026-12-28|家长会问|备好见老师的五个问题|learneasyai.substack.com 100 prompts
+2026-12-28|会后邮件|会后总结邮件|learneasyai.substack.com 100 prompts
+2026-12-28|决定留档|会议决定记成日志|learneasyai.substack.com 100 prompts
+2026-12-28|难开口信|起草难开口的信|howtoai.com what AI can do today
+2026-12-28|照片配文|给照片写几条配文|beginnersinai.org 50 things
+2026-12-28|旅行预算|按天排行程和花费|whizi.io practical tasks
+2026-12-28|解释公式|贴旧公式问它在算啥|targa.com everyday AI automation

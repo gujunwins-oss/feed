@@ -1,5 +1,156 @@
 [
  {
+  "time": "2026-12-27T22:23:00Z (09:23 run)",
+  "day_type": "Monday (holiday week) -> daycare-day rules; he is up (out on a pram walk)",
+  "rules_file": "watch-face-rules.md (modified 2026-12-27 22:07Z) downloaded whole, ends with END OF RULES; bank-additions.txt imported once (bank_additions_done.txt written)",
+  "health": {
+   "facets": {
+    "last_night_h": 7.29,
+    "deep_share": 0.11,
+    "sleep_7d_vs_prev7_pct": -13.1,
+    "hrv_7d_vs_prev7_pct": 61.4,
+    "stress_index_7d_vs_prev7_pct": -11.8,
+    "steps_7d_vs_prev7_pct": 3.0,
+    "avg_sleeping_hr_vs_28d": "+1.1 SD",
+    "ctl": 5.4
+   },
+   "finding": "food log praise (whole-food breakfast) -> 早餐满分; walking now -> 推车正好; sleep week shorter -> 今晚早睡; heat to about 32 -> 走完补水; trend rotates to stress index -> 压力渐降",
+   "line1_subtopic": "饮食"
+  },
+  "weather": {
+   "source": "Open-Meteo forecast rate-limited (retried twice) -> api.met.no; air Open-Meteo us_aqi 42-52; pollen airmine Geelong moderate (not shown); CFA: Total Fire Ban declared for Central on Tue 29 Dec, rating EXTREME; BOM: marine wind and Gippsland floods only",
+   "cell1": "明日禁火",
+   "cell2": "紫外爆表 (clear-sky UV 11-12 at 12-13h with cloud 10-34%; glare not computable without radiation data)",
+   "cell34": "戴帽防晒"
+  },
+  "calendar": {
+   "personal": "nothing today; Tue kids items lose cell 1 to official danger",
+   "work": "fetched; no events"
+  },
+  "work": {
+   "gmail_48h": "no important mail",
+   "cell25": "leadership 情绪传染",
+   "cell21": "德教公职 (how professors work elsewhere)"
+  },
+  "line3": "hour 9 odd -> BIG NEWS: nothing passes; 听风的蚕 newest (12.27) already shown -> TODAY IN HISTORY 口胶专利 (US patent 98304, 28 Dec 1869)",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news December 28 2026",
+    "top_results": [
+     "Owlcat Isometric Sale 2026 (sale)",
+     "Revenge of the Firstborn (shown)",
+     "Top 10 upcoming isometric RPGs 2027"
+    ],
+    "used": null,
+    "rejected_because": "nothing new within 3 days"
+   },
+   {
+    "area": 5,
+    "query": "RPG PC game announced release date December 2026 Steam news",
+    "top_results": [
+     "Edenfall (8 Dec)",
+     "Mightmancer (18 Dec)",
+     "Tainted Grail: A King Foretold (shown)"
+    ],
+    "used": null,
+    "rejected_because": "older or shown"
+   },
+   {
+    "area": 5,
+    "query": "RPG news December 27/28 2026 announced PC",
+    "top_results": [
+     "PC Gamer: New games in 2027 (Fable on PC)",
+     "RPGamer round-up 13-20 Dec"
+    ],
+    "used": "神鬼新作",
+    "rejected_because": null
+   },
+   {
+    "area": 2,
+    "query": "Australia news December 28 2026",
+    "top_results": [
+     "SBS world briefs",
+     "AAP misc"
+    ],
+    "used": null,
+    "rejected_because": "fails ONLY NEWS THAT TOUCHES HIS LIFE"
+   },
+   {
+    "area": "history",
+    "query": "December 28 1869 William Semple chewing gum patent",
+    "top_results": [
+     "Google Patents US98304A"
+    ],
+    "used": "口胶专利",
+    "rejected_because": null
+   },
+   {
+    "area": "youth",
+    "query": "word of the year 2026 Collins Oxford Cambridge",
+    "top_results": [
+     "Smithsonian 7 Dec 2026",
+     "ITV 18 Nov 2026 Cambridge human"
+    ],
+    "used": "补水暂停 (+2 bank items, 智能代理 for AI news)",
+    "rejected_because": null
+   },
+   {
+    "area": "season",
+    "query": "King George whiting best season Port Phillip Bay summer",
+    "top_results": [
+     "VFA how to catch King George whiting"
+    ],
+    "used": "沙梭当季",
+    "rejected_because": null
+   },
+   {
+    "area": "nearby",
+    "query": "Adventure Park Geelong December 2026",
+    "top_results": [
+     "ausleisure 2026/27 season",
+     "ellaslist Thunder Falls"
+    ],
+    "used": "冒险公园|玩滑水道",
+    "rejected_because": null
+   }
+  ],
+  "thoughts": {
+   "fresh": "photo moment 09:08 pram walk -> 推车出门/娃先拐弯; couplet 树影横路/车轮轻跨",
+   "library": "others 希腊新年 (New Year window), good place 丰沙尔城, plot 豌豆公主, sky 楔尾雕飞, parallel 海是甜的, story 雪人开口"
+  },
+  "corner": {
+   "circle": [
+    "百无禁忌",
+    "阖家欢乐"
+   ],
+   "corner8": "正气存内/邪不可干",
+   "corner1": "起暖",
+   "idiom": "屠门大嚼",
+   "explanation": "空想解馋 (gloss: 比喻心里想而得不到手)",
+   "pet": "卯之花烈",
+   "pet_line": "练伤我治 (Unohana, the healer who learned healing to keep fights going: go train hard, I will patch you up)",
+   "zhenyan": "随处作主/立处皆真"
+  },
+  "notes": "Many windows exhausted for small pools; least recently shown items used. Youth bank refreshed (+3). bank-additions imported: when_to_buy+20, hacks+20, ai_jobs+20, ai_prof+16, tech_safety 23 new, leadership+23, eating_trick+20, work_facts 15 new.",
+  "checks": {
+   "grid21_40x4": true,
+   "grid21b_40x4": true,
+   "grid12_8x12": true,
+   "corner_shapes": true,
+   "simplified": true,
+   "no_fillers": true,
+   "no_dup_cells": true,
+   "no_same_day_repeat": true,
+   "guocui_differ": true,
+   "no_latin_digits_secrets": true,
+   "privacy_scan": true,
+   "searches_logged": true,
+   "pairs_10_apart": true,
+   "bank_additions_done": true
+  }
+ },
+ {
   "time": "2026-12-27T21:23:00Z (08:23 run)",
   "day_type": "Monday (holiday week) -> daycare-day rules; he is up",
   "wake_gate": "UP (sleep synced; logs 07:19-08:18)",
@@ -8753,228 +8904,6 @@
    "songs_new_artists": true,
    "festival_checked": true,
    "read_all_files": "rules file whole; health-folder logs and routines (today's entries), moments, interests, music taste and library, pet table, member list and both pets' profiles, humor bank, explore bank, world scenes, health core, dishes library, poem guide, festivals"
-  }
- },
- {
-  "time": "2026-12-25T02:47:00Z (13:47 extra firing after the 13:46 rules update; page B 14:17)",
-  "day_type": "Friday, Christmas Day, public holiday with family -> home-day rules",
-  "layout": "rules file 25 Dec 02:47Z (adds MONEY cell 2, MEET PEOPLE cell 6, WORLD CELL MERGED cell 5, MIND TOOLS pool c)",
-  "wake_gate": "UP",
-  "health": {
-   "facets": {
-    "sleep_last_h": 7.88,
-    "sleep_7d_h": 6.8,
-    "sleep_28d_h": 7.16,
-    "hrv_7d": 36.7,
-    "hrv_28d": 26.4,
-    "rhr_7d": 59.6,
-    "rhr_28d": 64.1,
-    "steps_7d": 5804,
-    "days_since_session": 5,
-    "ctl": 5.68
-   },
-   "finding": "wellness unchanged since 13:23; new first-cell subtopic 睡眠 (7-day sleep below baseline, last night long -> 睡债在还); long mid-night wake; food habits from his own notes today (spices instead of salty blends, yoghurt dip instead of rich sauces, quinoa as rice swap, oven-crisp pita without oil); home day so no exercise nagging",
-   "line1_subtopic": "睡眠"
-  },
-  "weather": {
-   "today": "sunny max 18, UV 9 (shown 11:23), gusts ~47, no rain; tomorrow rain 80% (shown earlier)",
-   "bom": "nothing for his area",
-   "cell": "none"
-  },
-  "calendar": {
-   "personal": "nothing today; kids outings tomorrow (day-of items tomorrow)",
-   "work": "no events"
-  },
-  "work": {
-   "gmail_48h": "one colleague staffing question (already shown, not repeated); rest notices/alerts",
-   "cell4": "nearby place 昆城炮台"
-  },
-  "money": {
-   "wishlist": "1 line",
-   "deal": "JB Hi-Fi page (copy 24 Dec) A$318 vs Apple AU A$429: 429*0.8=343.2, 318<=343.2 -> yes; cell 2 耳机打折",
-   "banks": "money_bank.txt and friends_bank.txt created (10 items each, unconfirmed items marked 待核); below 40/30 -> refresh still due"
-  },
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news this week December 2026",
-    "top_results": [
-     "RPGamer Round-Up Dec 6-13",
-     "TurnBasedLovers Dec 12 2026"
-    ],
-    "used": null,
-    "rejected_because": "nothing new within 7 days"
-   },
-   {
-    "area": 5,
-    "query": "Rock Paper Shotgun RPG Christmas 2026 Owlcat news (site check)",
-    "top_results": [
-     "GamesRadar Owlcat 10 years"
-    ],
-    "used": null,
-    "rejected_because": "older than 7 days"
-   },
-   {
-    "area": 2,
-    "query": "Australia economy markets oil news 25 December 2026",
-    "top_results": [
-     "CommBank: shares flat, oil retreats on peace hopes"
-    ],
-    "used": null,
-    "rejected_because": "no shock"
-   },
-   {
-    "area": "deal",
-    "query": "AirPods Pro 3 price Australia Boxing Day sale",
-    "top_results": [
-     "JB Hi-Fi product page",
-     "Apple AU product page"
-    ],
-    "used": "耳机打折",
-    "rejected_because": null
-   },
-   {
-    "area": 27,
-    "query": "坠落之声 戛纳 评审团奖 2025",
-    "top_results": [
-     "HK01 review"
-    ],
-    "used": null,
-    "rejected_because": "shown within 30 days"
-   },
-   {
-    "area": "song",
-    "query": "Kikagaku Moyo Dripping Sun",
-    "top_results": [
-     "Stereogum, NPR live session"
-    ],
-    "used": "滴落太阳",
-    "rejected_because": null
-   },
-   {
-    "area": "friends",
-    "query": "Australian etiquette bring a plate shout sausage sizzle BYO",
-    "top_results": [
-     "SBS Food: bring a plate",
-     "Wikipedia etiquette"
-    ],
-    "used": "带盘菜来",
-    "rejected_because": null
-   },
-   {
-    "area": "money",
-    "query": "rule of 72, 4% rule, sequence risk explained",
-    "top_results": [
-     "Morningstar AU rule of 72",
-     "SuperGuide compounding"
-    ],
-    "used": "bank seeds",
-    "rejected_because": null
-   },
-   {
-    "area": "mind",
-    "query": "Shackleton Endurance leadership case study",
-    "top_results": [
-     "HBS Working Knowledge"
-    ],
-    "used": "沙克尔顿",
-    "rejected_because": null
-   }
-  ],
-  "thoughts": {
-   "fresh": "three couplets (leftover wrapping paper dozing, wind swinging on the clothesline, afternoon light on the table corner), four single dark-humour cells (bank singles all used within 14 days), 冷眼 pair 圣诞老人|一年一班",
-   "library": "humor bank, explore bank, chengyu, corner pools, 47 pool, dishes, health core, youth bank, mind bank",
-   "live": "not used"
-  },
-  "corner": {
-   "circle": [
-    "笑语满堂",
-    "儿孙绕膝"
-   ],
-   "corner8": "福如东海/寿比南山",
-   "corner1": "破宁",
-   "idioms": [
-    "淡水交情|不图势利",
-    "蚌病成珠|苦出佳作"
-   ],
-   "pets": [
-    "莎拉康纳|尿布当弹",
-    "马斯坦古|响指烤鸡"
-   ],
-   "zhenyan": "春满人间/福满乾坤"
-  },
-  "contact": [
-   "婷",
-   "丽贝卡",
-   "婷"
-  ],
-  "youth": {
-   "cell16": "幽灵岗位 (E)"
-  },
-  "mind": {
-   "cell15": "沙克尔顿 (c)"
-  },
-  "friends": {
-   "cell6": "带盘菜来 (b)"
-  },
-  "world": {
-   "cell5": "富士戴雪",
-   "grid12": [
-    "巴厘海神|游人看蛇",
-    "镰仓大佛|钻进佛肚"
-   ]
-  },
-  "recommend": {
-   "grid12": [
-    "河边错误",
-    "夏日重现",
-    "绿色兵团",
-    "夜行黄沙"
-   ],
-   "grid21b": [
-    "same four",
-    "迪恩小镇 (moment)",
-    "滴落太阳 (angle 13)"
-   ]
-  },
-  "scores": [
-   {
-    "item": "all cells",
-    "score": "4-5",
-    "replaced": [
-     "many book/anime/game/poem candidates inside their windows -> 河边错误, 夏日重现, 绿色兵团, 夜行黄沙",
-     "解围翻译 (21-day) -> 鱼跃司机",
-     "浪拍岩庙 (scene near-repeat) -> 游人看蛇",
-     "门前洒水 (near 傍晚洒水) -> 夜卧早起",
-     "全家合影 (clashed with 合影闭眼) -> 圣诞老人|一年一班",
-     "手机睡厅 (near 手机出房) -> 夜醒偏久"
-    ]
-   }
-  ],
-  "checks": {
-   "grid12": true,
-   "grid12b": true,
-   "grid21": true,
-   "grid21b": true,
-   "grid21_unique": true,
-   "corner": true,
-   "corner8": true,
-   "corner1": true,
-   "pages_unique": true,
-   "simplified": true,
-   "no_fillers_pointers": true,
-   "no_24h_repeat": true,
-   "privacy_scan": true,
-   "fixed_layout": true,
-   "slot_check": true,
-   "required_searches": true,
-   "wake_gate_up": true,
-   "pets_round_diff_source": true,
-   "idioms_new_30d": true,
-   "recommend_logged": true,
-   "songs_new_artists": true,
-   "festival_checked": true,
-   "read_all_files": "rules file whole; health-folder logs (today's entries), moments, wishlist, interests, music taste and library, pet table and both pets' cards, humor bank, explore bank, world scenes, health core, dishes library, poem guide"
   }
  }
 ]
