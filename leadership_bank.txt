@@ -15,3 +15,4 @@
 2026-12-27|仆人领导|servant leadership|仆人式领导在变革型之外仍有解释力|Hoch, Bommer, Dulebohn & Wu 2018, Journal of Management 44(2):501-529 (meta-analysis)
 2026-12-27|伦理领导|ethical leadership|讲道德的领导下属更满意更尽力|Bedi, Alpaslan & Green 2016, Journal of Business Ethics 139(3):517-536 (meta-analysis)
 2026-12-28|道德领导|ethical leadership|讲道德的领导效果超出变革型|Hoch, Bommer, Dulebohn & Wu 2018, Journal of Management 44(2):501-529 meta-analysis
+2026-12-28|家长领导|paternalistic leadership|仁慈与德行面效果正面，威权面负面|Hiller, Sin, Ponnapalli & Ozgen 2019, Journal of Management 45(1):165-184 (meta-analysis)

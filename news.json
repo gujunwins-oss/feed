@@ -1,40 +1,40 @@
 {
- "updated": "2026-12-27T20:23:00Z",
- "day_type": "Monday (holiday week), first run after he is up",
+ "updated": "2026-12-27T21:23:00Z",
+ "day_type": "Monday (holiday week), daycare-day rules",
  "health_status": "ok",
  "items": [
   {
-   "title": "南澳建立",
+   "title": "西敏寺成",
    "area": "2",
    "category": "today_in_history",
-   "source": "Wikipedia On This Day",
-   "url": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/events/12/28",
-   "why": "1836年12月28日南澳和阿德莱德建立"
+   "source": "History Today; Wikipedia",
+   "url": "https://www.historytoday.com/archive/consecration-westminster-abbey",
+   "why": "1065年12月28日威斯敏斯特教堂祝圣落成"
   },
   {
-   "title": "英雄更新",
+   "title": "文字新作",
    "area": "5",
    "category": "game_news",
-   "source": "Turn Based Lovers",
-   "url": "https://turnbasedlovers.com/news/new-turn-based-rpgs-to-play-december-19-2026/",
-   "why": "英雄无敌新作十二月中推出年度大更新"
+   "source": "RPG Site",
+   "url": "https://www.rpgsite.net/news/21852-open-world-text-rpg-roadless-announced-for-pc-slated-to-release-in-2028",
+   "why": "Roadwarden团队的新文字角色扮演游戏，计划二〇二八年上PC"
   },
   {
-   "title": "睡足七时",
+   "title": "九天未练",
    "area": "19",
    "category": "health",
    "source": "intervals.icu",
    "url": "",
-   "why": "昨夜睡了七小时出头，深睡占比正常"
+   "why": "上次力量练习是十二月十九日；心率变异这周均值高于上周"
   },
   {
-   "title": "康奈换帅",
-   "area": "24",
-   "category": "work",
-   "source": "AACSB",
-   "url": "https://www.aacsb.edu/insights/articles/2026/12/people-and-places-december-2026",
-   "why": "康奈尔商学院院长学年末卸任"
+   "title": "紫外爆表",
+   "area": "22",
+   "category": "weather",
+   "source": "met.no",
+   "url": "",
+   "why": "午后晴空紫外线指数约十二"
   }
  ],
- "text": "明日火险阳光刺眼南澳建立\n中央公园冰场溜冰西班牙人\n威尼斯冬伊卡洛斯日光下澈\n风能存着睡足七时压力回落\n体能下滑趁凉推车心率持平\n九点晚饭雾里人少涂了防晒\n影布石上夏天取用深蹲练腿\n桥式提臀循环训练垫子铺着\n叹气松肩数羊百只偷梁换柱\n云叠好被甜葛丽特名从主人\n今天少盐豆豉蒸鱼喝绿豆汤\n涂防晒霜列单再买一只回头\n蝉声入岩天光赤脚换我喂奶\n主人定名六月买鞋买丑果蔬\n合并出行波塔灵顿坐船进城\n收到收到林做闹钟节日放假"
+ "text": "明日火险紫外爆表西敏寺成\n圣莫码头摩天轮转丹麦跨年\n锡兰火车刻舟求剑桉叶竖挂\n雨是咖啡九天未练恢复不错\n可以加练午后避晒变异渐升\n门口摔盘穿过茶山打开定位\n躲正午晒全城失眠无绳跳绳\n天鹅开髋每分一组越懒越动\n呼比吸长快递到了揽雀尾式\n灰云卷帘苦命新田拿云攫石\n吃到八分冬瓜虾汤李子正甜\n上午出门随身带果寄自明天\n饥来吃饭海探出蓝花瓶收高\n古树参天九月买旧清理订阅\n物归原位贝尔斯滩崖上观浪\n随便都行酸奶下雪原价标签"
 }

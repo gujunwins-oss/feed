@@ -1,5 +1,136 @@
 [
  {
+  "time": "2026-12-27T21:23:00Z (08:23 run)",
+  "day_type": "Monday (holiday week) -> daycare-day rules; he is up",
+  "wake_gate": "UP (sleep synced; logs 07:19-08:18)",
+  "rules_file": "watch-face-rules.md (modified 2026-12-27 20:56Z) downloaded whole, ends with END OF RULES",
+  "health": {
+   "facets": {
+    "hrv_7d_vs_prev7_pct": 54.3,
+    "restingHR_7d": 62.7,
+    "steps_7d_vs_prev7_pct": 1.5,
+    "sleep_7d_vs_prev7_pct": -9.5,
+    "ctl": 5.4,
+    "days_since_strength": 9
+   },
+   "finding": "activity first (not sleep, last item 1 was sleep): 九天未练 / 恢复不错 / 可以加练; heat after noon -> 午后避晒; trend rotates to HRV (+54%) -> 变异渐升",
+   "line1_subtopic": "活动"
+  },
+  "weather": {
+   "source": "Open-Meteo forecast rate-limited -> api.met.no; air Open-Meteo us_aqi 39-50; CFA Central today MODERATE, Tue EXTREME, no TFB; BOM Vic: marine wind, Gippsland floods only",
+   "cell1": "明日火险",
+   "cell2": "紫外爆表 (clear-sky UV about 12 at 13:00, cloud clears by noon; turn after glare)",
+   "cell34": "上午出门 (no trigger in next 2 h; afternoon about 32)"
+  },
+  "calendar": {
+   "personal": "Tue kids items and a personal session; official danger keeps cell 1",
+   "work": "fetched; no events"
+  },
+  "work": {
+   "gmail_48h": "no important mail",
+   "cell25": "leadership 家长领导 (new bank item)",
+   "cell21": "七年一休 (how professors work elsewhere; no unshown news within 90 days)"
+  },
+  "line3": "hour 8 even -> TODAY IN HISTORY; wikimedia feeds unreadable -> verified by search: Westminster Abbey consecrated 28 Dec 1065 -> 西敏寺成",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news December 28 2026",
+    "top_results": [
+     "Owlcat Isometric Sale 2026 (sale)",
+     "Top 10 upcoming isometric RPGs 2027",
+     "Revenge of the Firstborn (shown)"
+    ],
+    "used": null,
+    "rejected_because": "nothing new within 3 days"
+   },
+   {
+    "area": 5,
+    "query": "PC RPG game announced news December 27 2026",
+    "top_results": [
+     "Roadless (4 Dec 2026)",
+     "Tactics Wanderer (shown)",
+     "Tainted Grail: A King Foretold (shown)"
+    ],
+    "used": "文字新作 (Roadless)",
+    "rejected_because": null
+   },
+   {
+    "area": 2,
+    "query": "Australia news December 28 2026 major",
+    "top_results": [
+     "cyber attacks follow-up",
+     "misc world items"
+    ],
+    "used": null,
+    "rejected_because": "fails ONLY NEWS THAT TOUCHES HIS LIFE; hour 8 is history turn"
+   },
+   {
+    "area": "history",
+    "query": "Westminster Abbey consecrated 28 December 1065",
+    "top_results": [
+     "History Today: The consecration of Westminster Abbey",
+     "Westminster Abbey official history"
+    ],
+    "used": "西敏寺成",
+    "rejected_because": null
+   },
+   {
+    "area": "work",
+    "query": "university business school job cuts OR redundancies announced December 2026",
+    "top_results": [
+     "THE pre-Christmas redundancy wave (older)",
+     "THE tracker updated 19 Nov"
+    ],
+    "used": null,
+    "rejected_because": "nothing unshown within 14 days"
+   },
+   {
+    "area": "ai",
+    "query": "AI model release announced December 27 2026",
+    "top_results": [
+     "thursdai December page (newest 17 Dec, shown)",
+     "fourweekmba December round-up"
+    ],
+    "used": null,
+    "rejected_because": "no unshown story within 48 h -> term 氛围编程"
+   }
+  ],
+  "thoughts": {
+   "fresh": "photo moment 08:11 breakfast bowl -> 酸奶下雪/麦片过冬; couplet 灰云卷帘/海探出蓝; 套话 随便都行/别选那个; 冷眼 原价标签/没人付过",
+   "library": "every pair cell changed per the 07:55 rule: others 丹麦跨年 (New Year window), slow train 锡兰火车, plot 刻舟求剑, sky 桉叶竖挂, parallel 雨是咖啡, story 快递到了"
+  },
+  "corner": {
+   "circle": [
+    "万事大吉",
+    "精神抖擞"
+   ],
+   "corner8": "行到水穷/坐看云起",
+   "corner1": "刚圆",
+   "idiom": "拿云攫石",
+   "explanation": "古树参天 (gloss: 形容古树高耸入云)",
+   "pet": "苦命新田",
+   "pet_line": "花瓶收高 (Nitta of Hinamatsuri, the yakuza who collects vases that his kid keeps breaking, at the start of a day with a toddler loose)",
+   "zhenyan": "长风破浪/直挂云帆"
+  },
+  "notes": "Many 30-day windows are exhausted for small pools (seduction, 国粹, health truth, eating tricks); least recently shown item used. Thin bank grown: leadership_bank +1.",
+  "checks": {
+   "grid21_40x4": true,
+   "grid21b_40x4": true,
+   "grid12_8x12": true,
+   "corner_shapes": true,
+   "simplified": true,
+   "no_fillers": true,
+   "no_dup_cells": true,
+   "no_same_day_repeat": true,
+   "guocui_differ": true,
+   "no_latin_digits_secrets": true,
+   "privacy_scan": true,
+   "searches_logged": true,
+   "pairs_10_apart": true
+  }
+ },
+ {
   "time": "2026-12-27T20:23:00Z (07:23 run)",
   "day_type": "Monday (holiday week) -> daycare-day rules; FIRST RUN AFTER HE IS UP",
   "wake_gate": "UP: today's wellness has last night's sleep (sleepSecs present); health-folder logs updated 07:19-07:20",
@@ -8844,207 +8975,6 @@
    "songs_new_artists": true,
    "festival_checked": true,
    "read_all_files": "rules file whole; health-folder logs (today's entries), moments, wishlist, interests, music taste and library, pet table and both pets' cards, humor bank, explore bank, world scenes, health core, dishes library, poem guide"
-  }
- },
- {
-  "time": "2026-12-25T02:23:00Z (13:23 run; page B 13:53)",
-  "day_type": "Friday, Christmas Day, public holiday with family -> home-day rules",
-  "layout": "rules file 25 Dec 02:09Z, read whole (ends with END OF RULES)",
-  "wake_gate": "UP (care, food and life logs since 08:29; sleep synced)",
-  "health": {
-   "facets": {
-    "sleep_last_h": 7.88,
-    "sleep_7d_h": 6.8,
-    "sleep_28d_h": 7.16,
-    "hrv_7d": 36.7,
-    "hrv_28d": 26.4,
-    "rhr_7d": 59.6,
-    "rhr_28d": 64.1,
-    "steps_7d": 5804,
-    "days_since_session": 5,
-    "ctl": 5.68,
-    "readiness": 91
-   },
-   "finding": "wellness unchanged since last run; first health cell on a new subtopic (恢复): resting HR well below baseline and HRV above it -> 恢复满格; food log praise (vegetables at every meal today); after the rich lunch warm water and a Baduanjin stomach move; tonight asleep by nine; home day so no exercise nagging, only heel raises",
-   "line1_subtopic": "恢复"
-  },
-  "weather": {
-   "source": "Open-Meteo; BOM RSS; CFA RSS",
-   "today": "sunny, max 18, UV 9 (shown 11:23, inside 3-hour window), gusts about 47, no rain; tomorrow rain 80% (shown earlier)",
-   "bom": "nothing for his area (marine wind, Gippsland floods)",
-   "cfa": "no Total Fire Ban, Central moderate",
-   "cell": "none"
-  },
-  "calendar": {
-   "personal": "nothing today; kids outings tomorrow (day-of items tomorrow morning)",
-   "work": "no events"
-  },
-  "work": {
-   "gmail_48h": "one colleague staffing question already shown earlier; rest notices and account alerts",
-   "scholar_alerts": "none",
-   "cells": "no real work item -> nearby places 波特磨坊 (Portarlington Mill), 拉拉鸸鹋 (Serendip Sanctuary, Lara)"
-  },
-  "festival": "圣诞 (his own day): 圣诞快乐 / 沙滩圣诞",
-  "moment": "no new moment since 12:46 (already used)",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news December 2026",
-    "top_results": [
-     "Swordhaven: Iron Conspiracy full launch roadmap",
-     "Owlcat Isometric Sale 2026",
-     "RPGamer Round-Up Dec 6-13"
-    ],
-    "used": null,
-    "rejected_because": "nothing new within 7 days; FM cells filled by role names"
-   },
-   {
-    "area": 5,
-    "query": "Pathfinder Owlcat Larian Obsidian RPG announcement Christmas week 2026 (site check PC Gamer)",
-    "top_results": [
-     "Larian Divinity gameplay reveal at PAX East 2027 (Dec 14)",
-     "GamesRadar: Owlcat first 10 years"
-    ],
-    "used": null,
-    "rejected_because": "older than 7 days"
-   },
-   {
-    "area": 2,
-    "query": "Australia RBA oil markets news 25 December 2026",
-    "top_results": [
-     "RBA holds at 4.85%",
-     "RBA December minutes"
-    ],
-    "used": null,
-    "rejected_because": "no shock this week"
-   },
-   {
-    "area": 27,
-    "query": "第61届金马奖 最佳剧情片 我家的事 潘客印",
-    "top_results": [
-     "金马62 最佳改编剧本《我家的事》"
-    ],
-    "used": null,
-    "rejected_because": "shown within 30 days"
-   },
-   {
-    "area": 27,
-    "query": "2025 洛迦诺 金豹奖 旅与日",
-    "top_results": [
-     "Locarno Golden Leopard: Two Seasons, Two Strangers"
-    ],
-    "used": null,
-    "rejected_because": "shown within 30 days"
-   },
-   {
-    "area": 27,
-    "query": "电影 平原上的火焰 上映 双雪涛 改编",
-    "top_results": [
-     "chinawriter 2025-03: 大银幕 东北文学",
-     "Review: Fire on the Plain"
-    ],
-    "used": "平原火焰",
-    "rejected_because": null
-   },
-   {
-    "area": "nearby",
-    "query": "Portarlington Mill National Trust; Serendip Sanctuary Lara",
-    "top_results": [
-     "National Trust: Portarlington Mill",
-     "Parks Victoria: Serendip Sanctuary"
-    ],
-    "used": "波特磨坊, 拉拉鸸鹋",
-    "rejected_because": null
-   }
-  ],
-  "thoughts": {
-   "fresh": "two couplets (quiet afternoon house and the wind counting fence pickets; eucalyptus sifting light), 冷眼旁观 pair 导航避堵|全城同路, four single dark-humour cells (single-cell bank sections used up)",
-   "library": "humor bank, explore bank, chengyu, corner pools, 47 pool, dishes library, health core, youth bank, mind bank",
-   "live": "not used"
-  },
-  "corner": {
-   "circle": [
-    "百无禁忌",
-    "颐养天年"
-   ],
-   "corner8": "大音希声/大象无形",
-   "corner1": "喝满",
-   "idioms": [
-    "水到鱼行|条件具备",
-    "寝丘之志|知足知止"
-   ],
-   "pets": [
-    "奥利维耶|火鸡太弱",
-    "撩人夏禾|风比我撩"
-   ],
-   "zhenyan": "炼精化气/炼气化神"
-  },
-  "contact": [
-   "肯",
-   "尼克",
-   "肯"
-  ],
-  "youth": {
-   "cell16": "潜水舞步 (C)"
-  },
-  "mind": {
-   "cell15": "变化盲视 (b)"
-  },
-  "recommend": {
-   "grid12": [
-    "平原火焰",
-    "星界之纹",
-    "电神魔傀",
-    "读钓鱼湾"
-   ],
-   "grid21b": [
-    "same four",
-    "雷达之爱 (moment)",
-    "成吉思汗 (angle 15)"
-   ]
-  },
-  "scores": [
-   {
-    "item": "all cells",
-    "score": "4-5",
-    "replaced": [
-     "卡新年聊, 问卡假期, 卡下周咖 (contact repeats) -> 尼克聊课",
-     "纽约/伦敦/京都/迪拜/曼谷/狮城/香港 world-now cities used within 3 days -> 清迈, 河内",
-     "情感价值, 一场意外, 隔壁房间, 我家的事, 旅与日, 生息之地, 黄色之家, 九龙浪漫 (30-day window), 天使之卵 (Oshii seen) -> 平原火焰, 星界之纹",
-     "放假就病 -> 出游必雨 (fits tomorrow's rain)",
-     "Hansel pet line too grim -> 撩人夏禾"
-    ]
-   }
-  ],
-  "checks": {
-   "grid12": true,
-   "grid12b": true,
-   "corner": true,
-   "grid21": true,
-   "grid21b": true,
-   "grid21_unique": true,
-   "corner8": true,
-   "corner1": true,
-   "pages_unique": true,
-   "simplified": true,
-   "no_fillers_pointers": true,
-   "no_24h_repeat": true,
-   "privacy_scan": true,
-   "slot_check": true,
-   "fixed_layout": true,
-   "required_searches": true,
-   "read_all_files": "rules file whole; every health-folder file; moments, interests, roster list, pet table and both pets' cards, humor bank, explore bank, world scenes, health core, dishes and experiences libraries, poem guide, festivals, music taste and library",
-   "wake_gate_up": true,
-   "pets_round_diff_source": true,
-   "idioms_new_30d": true,
-   "recommend_logged": true,
-   "songs_new_artists": true,
-   "festival_checked": true,
-   "logs_appended": true,
-   "first_health_subtopic_differs": true,
-   "youth_cell16_in_bank": true,
-   "mind_cell15_in_bank_no_xiaoying": true,
-   "cell4_real_work_or_place": true
   }
  }
 ]
