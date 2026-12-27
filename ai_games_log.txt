@@ -20,3 +20,4 @@
 2026-12-27|围棋自学|lasting fact: DeepMind AlphaGo Zero learned Go from self-play alone, without human games (Silver et al. 2017, Nature 550:354)|doi 10.1038/nature24270
 2026-12-27|机胜刀塔|lasting fact: OpenAI Five beat Dota 2 world champions OG in April 2019|openai.com/research/openai-five-defeats-dota-2-world-champions
 2026-12-27|燕云智聊|Where Winds Meet (燕云十六声) open-ended AI chat with NPCs; nothing new within window, least recent sourced item reused|Notebookcheck
+2026-12-27|双陆自学|lasting fact: TD-Gammon (1992) learned backgammon by self-play; nothing current

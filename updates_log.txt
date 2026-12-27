@@ -10,3 +10,4 @@
 2026-12-27 13:23|zhuweiyi|中美芯片|line 3 (no new video; 16h-old subject; alternation after 11:23 day news; day top story unconfirmed by two reports)
 2026-12-27 17:23|zhuweiyi|none new (12.26 chip video already shown today)|line 3 went to ALMANAC
 2026-12-27 18:23|zhuweiyi|new 12.27 video (44 min old) noted; hour 18 is an ALMANAC turn, left for the next odd-hour run|line 3
+2026-12-27 19:23|zhuweiyi|12.27 video on US chip law and the Netherlands: same story already shown today, not shown|line 3 -> ALMANAC

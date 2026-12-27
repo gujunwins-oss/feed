@@ -1,40 +1,40 @@
 {
- "updated": "2026-12-27T07:23:00Z",
+ "updated": "2026-12-27T08:23:00Z",
  "day_type": "home (Sunday)",
  "health_status": "ok",
  "items": [
   {
-   "title": "马特洪峰 雪道开放",
+   "title": "非斯老城 驴驮货进",
    "area": "world",
    "category": "world",
-   "source": "zermatt.ch",
-   "url": "https://www.zermatt.ch",
-   "why": "采尔马特周日上午九点多，雪季正开"
+   "source": "general knowledge of Fes el-Bali medina",
+   "url": "",
+   "why": "非斯周日上午九点多，老城窄巷靠驴骡运货"
   },
   {
-   "title": "三月妖精",
+   "title": "黑暗异端",
    "area": "5",
    "category": "game",
-   "source": "Gematsu",
-   "url": "https://www.gematsu.com/2026/10/forge-of-the-fae-launches-in-march-2027",
-   "why": "回合制像素角色扮演游戏《Forge of the Fae》定于二〇二七年三月登陆PC"
+   "source": "Owlcat Games",
+   "url": "https://owlcatgames.com",
+   "why": "等距视角角色扮演新作，最近的发售日在一月底"
   },
   {
-   "title": "持针女孩",
-   "area": "27",
-   "category": "recommend",
-   "source": "Cannes 2024 competition",
-   "url": "",
-   "why": "二〇二四年戛纳主竞赛丹麦黑白片"
+   "title": "智谱开源",
+   "area": "ai",
+   "category": "ai",
+   "source": "Z.ai",
+   "url": "https://z.ai",
+   "why": "智谱开放新模型权重，四十八小时内没有更新的消息"
   },
   {
-   "title": "健康",
-   "area": "19",
-   "category": "health",
-   "source": "intervals.icu",
+   "title": "宜堵鼠洞",
+   "area": "almanac",
+   "category": "culture",
+   "source": "cnlunar",
    "url": "",
-   "why": "静息心率七天均值六十一，低于四周基线；准备度持平"
+   "why": "今日黄历宜塞穴"
   }
  ],
- "text": "今日大安依旧晴好宜放牛羊\n马特洪峰雪道开放北欧婴儿\n卢卡城墙唐僧取经卷云细丝\n人能光合辛苦一天心率回落\n明早快走手机离床状态持平\n户外午睡上面骑车网上下载\n全是冰晶午饭靠晒手臂绕环\n垂身松背超级组练设个闹钟\n皱脸再松灯塔熄灯咳也一人\n浴盆里的纯情里昂一路风清\n定时起床烤菜配虾夏吃苦瓜\n现在好走半盘蔬菜船都到家\n祭侄文稿月亮打滑陪你喝奶\n安定升平黑五电视话费降档\n多备充电安格尔西河上划船\n铁杵成针公园野餐保险广告"
+ "text": "师走廿七一切都好宜堵鼠洞\n非斯老城驴驮货进北欧婴儿\n卢卡城墙阿喀琉斯粉红凤头\n人能光合这周睡少九点前睡\n压力在退巴望冲坡体能渐降\n户外午睡上面骑车穿上高帮\n灰背粉胸午饭靠晒哥萨克蹲\n蜻蜓开腿挪威四四先坐直身\n四肢发沉灯塔熄灯野马分鬃\n空碗朝天抠门小玉今夕何夕\n定时入睡烤菜配虾西瓜正甜\n明日防晒一周定餐船都到家\n三潭印月接住霞光法宝随挑\n此是良辰六月买本薪后扣款\n两分钟办艾迪斯角崖顶看海\n鲜榨口感娃的剩饭家庭聚餐"
 }

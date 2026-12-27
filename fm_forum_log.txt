@@ -21,3 +21,4 @@
 2026-12-27|伪九战术|classic tactic term (false-nine system); no FM tactic post within 14 days found; DLP newest videos older than 7 days|fallback
 2026-12-27|双中锋制|classic tactic term (two-striker system); no FM tactic post within 14 days found; DLP newest video 8 days old|fallback
 2026-12-27|区域防守|classic tactic term (zonal marking); no FM tactic post within 14 days found (footballmanagerblog Central Lock 4-2-2-2 dated 1 Dec 2026, too old; DLP newest video 8 days old)|fallback
+2026-12-27|越位陷阱|classic tactic term (offside trap); no FM tactic post within 14 days found, DLP newest video 8 days old|fallback

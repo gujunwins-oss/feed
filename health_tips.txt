@@ -223,3 +223,4 @@
 2026-12-27|31|不喝甜饮|不喝含糖饮料，口渴喝白水|10-health-core 强 item 1 (不喝含糖饮料); Malik et al. 2010 Diabetes Care 33(11):2477, doi 10.2337/dc10-1079; strong bank exhausted within 14 d, least recent used
 2026-12-27|31|少吃加工|少吃超加工食品，多吃原样食物|10-health-core 强 item 1; Hall et al. 2019 Cell Metabolism 30(1):67, https://doi.org/10.1016/j.cmet.2019.05.008
 2026-12-27|31|定时起床|每天同一时间起床，周末也一样|10-health-core 强 item 4; Windred et al. 2024, Sleep 47(1):zsad253, https://doi.org/10.1093/sleep/zsad253; strong bank exhausted within 14 d, least recent used
+2026-12-27|31|定时入睡|每天同一时间上床，周末也一样|10-health-core 强 item 4; Windred et al. 2024, Sleep 47(1):zsad253, https://doi.org/10.1093/sleep/zsad253; strong bank exhausted within 14 d, least recent used

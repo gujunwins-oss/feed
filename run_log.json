@@ -1,5 +1,183 @@
 [
  {
+  "time": "2026-12-27T08:23:00Z (19:23 run)",
+  "day_type": "Sunday -> home-day rules",
+  "wake_gate": "UP (logs dated today; sleep synced)",
+  "rules_file": "watch-face-rules.md (modified 2026-12-27 07:57Z) downloaded whole, ends with END OF RULES",
+  "health": {
+   "facets": {
+    "sleep_last_night_h": 7.25,
+    "sleep_7d_vs_prev7_pct": -13.1,
+    "hrv_7d_vs_prev7_pct": 61.4,
+    "restingHR_7d": 61.3,
+    "baevsky_7d_vs_prev7_pct": -11.7,
+    "steps_7d_vs_prev7_pct": -1.2,
+    "ctl_7d_vs_prev7_pct": -11.2
+   },
+   "finding": "evening verdict: week sleep shorter than the week before -> 这周睡少 + 九点前睡; stress index and resting HR easing -> 压力在退; tomorrow cool morning before a ~30 C afternoon -> 巴望冲坡 (hill repeats in cool hours); trend rotates to fitness (CTL -11%) -> 体能渐降; no movement nagging on a home day",
+   "line1_subtopic": "睡眠"
+  },
+  "weather": {
+   "source": "Open-Meteo forecast rate-limited (twice, 20 s wait) -> api.met.no: fair ~20 C, wind ~19 km/h, no rain; fog early tomorrow; tomorrow ~31 C, clear-sky UV ~12 at midday; air quality us_aqi ~29 (Open-Meteo air API); pollen moderate (airmine Geelong); BOM Vic: Gippsland flood items only; CFA: no Total Fire Ban today or tomorrow",
+   "cell2": "一切都好 (nothing on the list; weather, UV, air and pollen all read)",
+   "cell34": "明日防晒 (after 19:00 -> tomorrow: clear sky, UV very high)"
+  },
+  "calendar": {
+   "personal": "nothing today or tomorrow; Tuesday kids items not due -> calendar form 日本旧名 (least recently used today) 师走廿七",
+   "work": "fetched; no events"
+  },
+  "work": {
+   "gmail_48h": "no important mail (IT held-mail notice, forum digest); no Scholar alerts",
+   "cell25": "leadership 自恋易选 (Grijalva et al. 2015 Personnel Psychology)"
+  },
+  "line3": "hour 19 odd -> BIG NEWS turn: 听风的蚕 12.27 video (1 h old) is the US chip-law/Netherlands story already shown today as 中美芯片 (one story once a day; no confirmed turn in 24 h: bill not yet signed); no world story passes ONLY NEWS THAT TOUCHES HIS LIFE; Wikimedia on-this-day API unreachable and both verified events for this date shown today -> ALMANAC 宜堵鼠洞 (塞穴, not shown today)",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric RPG CRPG news December 27 2026",
+    "top_results": [
+     "Revenge of the Firstborn (shown)",
+     "Owlcat isometric sale (sales excluded)",
+     "Wolcen II roadmap 7 Dec (action)"
+    ],
+    "used": null,
+    "rejected_because": "nothing new within 3 days"
+   },
+   {
+    "area": 5,
+    "query": "PC RPG release date announced trailer this week December 2026 Steam",
+    "top_results": [
+     "Wardens of Avalon 9 Feb 2027 (shown)",
+     "Tainted Grail spring 2027 (shown)"
+    ],
+    "used": null,
+    "rejected_because": "shown"
+   },
+   {
+    "area": 5,
+    "query": "RPG news December 26 2026 announced PC strategy OR CRPG",
+    "top_results": [
+     "Tactics Wanderer (shown)",
+     "RPGamer round-up 13-20 Dec"
+    ],
+    "used": "黑暗异端 (nearest release, Dark Heresy 28 Jan 2027)",
+    "rejected_because": null
+   },
+   {
+    "area": 2,
+    "query": "world news today December 27 2026 Australia",
+    "top_results": [
+     "Home Affairs cyber attack (criminal groups)",
+     "misc world items"
+    ],
+    "used": null,
+    "rejected_because": "fails ONLY NEWS THAT TOUCHES HIS LIFE"
+   },
+   {
+    "area": "video",
+    "query": "Netherlands chip export US law China December 26 2026 / China countermeasures MATCH Act",
+    "top_results": [
+     "EU and Netherlands push back on US chip bill (22-23 Dec)",
+     "China threatens countermeasures (23 Dec)",
+     "Trump says he will sign (not yet signed)"
+    ],
+    "used": null,
+    "rejected_because": "same story shown today; no new turn within 24 h"
+   },
+   {
+    "area": "ai",
+    "query": "AI model release announcement December 26 2026 OR December 27 2026",
+    "top_results": [
+     "thursdai December releases",
+     "fourweekmba seven models in 11 days"
+    ],
+    "used": "智谱开源 (most recent sourced item not shown today)",
+    "rejected_because": null
+   },
+   {
+    "area": "work",
+    "query": "university business school professor hiring OR redundancies news December 2026",
+    "top_results": [
+     "THE pre-Christmas redundancy wave (older than 14 days)",
+     "AACSB People and Places Nov 2026"
+    ],
+    "used": null,
+    "rejected_because": "nothing dated within 14 days"
+   },
+   {
+    "area": "fm",
+    "query": "Football Manager 26 tactic download December 2026 fm-arena OR fmscout",
+    "top_results": [
+     "Epic store FM26 tactics guide",
+     "FM Scout file listings"
+    ],
+    "used": null,
+    "rejected_because": "no dated tactic post within 14 days -> classic term 越位陷阱"
+   },
+   {
+    "area": "video",
+    "query": "YouTube @zhuweiyi @chinesefoodtour @madcatclan @TheDeepLyingPlaymaker",
+    "top_results": [
+     "zhuweiyi 12.27 (1 h)",
+     "chinesefoodtour 4 days (shown twice)",
+     "madcatclan 10 days",
+     "DLP 8 days"
+    ],
+    "used": null,
+    "rejected_because": "outside windows or story already shown"
+   }
+  ],
+  "thoughts": {
+   "fresh": "poem 空碗朝天/接住霞光; 怪念头 from 18:53 moment 娃的剩饭/爸的正餐; 冷眼 家庭聚餐/厨师没坐; 广告真相 鲜榨口感/浓缩还原 (bank 广告真相 all within 30 days); plot 阿喀琉斯/穿上高帮; pet line 法宝随挑",
+   "library": "story 灯塔熄灯/船都到家 (run 3 of 4); parallel 人能光合/午饭靠晒 (run 3 of 3); others and places afternoon pair kept; sky 粉红凤头/灰背粉胸 (checked list)",
+   "live": "moments.md: 18:33, 18:48, 18:53 unused; 18:53 used"
+  },
+  "corner": {
+   "circle": [
+    "诸邪退散",
+    "心无挂碍"
+   ],
+   "corner8": "星垂平野/月涌大江",
+   "corner1": "元闲",
+   "idiom": "今夕何夕",
+   "explanation": "此是良辰 (gloss: 指此是良辰)",
+   "pet": "抠门小玉",
+   "pet_line": "法宝随挑 (小玉, stingy with strangers but lavish with friends, with endless magic treasures: take your pick)",
+   "zhenyan": "海上明月/天涯共此"
+  },
+  "scores": [
+   {
+    "item": "all cells",
+    "score": "4-5",
+    "replaced": [
+     "睡前备衣 (待核) -> 两分钟办",
+     "排日程 (3 chars, 待核) -> 总结长文",
+     "领导性别 (unclear at a glance) -> 自恋易选",
+     "卡什伤痛 (Johnny Cash in library) -> 和你一起",
+     "犬王/海兽之子/大欺诈师 (within 60 days) -> 天狼天狼",
+     "爱德华角 (within 10 days) -> 艾迪斯角",
+     "西葫正嫩/夏至吃面 (within 30 days) -> 西瓜正甜",
+     "体能 trend chosen over measures already shown today"
+    ]
+   }
+  ],
+  "notes": "Many banks exhausted within windows; least recent used where allowed (health truth, AI tip, tech, eating trick, time saver). TRAINING pool not grown this run; sky_bank.txt not yet created.",
+  "checks": {
+   "grid21_40x4": true,
+   "grid21b_40x4": true,
+   "grid12_8x12": true,
+   "corner_shapes": true,
+   "simplified": true,
+   "no_fillers": true,
+   "no_dup_cells": true,
+   "guocui_differ": true,
+   "no_latin_digits_secrets": true,
+   "pairs_10_apart": true,
+   "privacy_scan": true,
+   "searches_logged": true
+  }
+ },
+ {
   "time": "2026-12-27T07:23:00Z (18:23 run)",
   "day_type": "Sunday -> home-day rules",
   "wake_gate": "UP (logs dated today; sleep synced)",
@@ -9020,176 +9198,6 @@
    "fixed_layout": true,
    "required_searches": true,
    "read_all_files": "changed health files (food, life, care, medication, sleep routine, self-care, eating), moments, interests, roster list, pet table and both pets cards, banks, health core, dishes, festivals, poem guide, music taste and library",
-   "wake_gate_up": true,
-   "pets_new_round_diff_source": true,
-   "idioms_new_30d": true,
-   "explore_new_20d": true,
-   "recommend_logged": true,
-   "songs_new_artists": true,
-   "festival_checked": true,
-   "logs_appended": true
-  }
- },
- {
-  "time": "2026-12-24T22:23:00Z",
-  "day_type": "Friday, Christmas Day, public holiday with family -> home-day rules",
-  "layout": "rules file 24 Dec 07:44Z",
-  "wake_gate": "UP: care log shows him feeding the baby at 08:29 and last night's sleep synced",
-  "health": {
-   "facets": {
-    "sleep_last_h": 7.88,
-    "sleep_7d_h": 6.89,
-    "sleep_28d_h": 7.16,
-    "nights_under_6h_7d": 2,
-    "hrv_last": 44,
-    "hrv_7d": 39.0,
-    "hrv_28d": 26.4,
-    "rhr_7d": 59.6,
-    "rhr_28d": 64.5,
-    "steps_yesterday": 8764,
-    "steps_7d": 5804,
-    "steps_28d": 6894,
-    "respiration_7d": 15.1,
-    "days_since_session": 5,
-    "ctl": 5.68
-   },
-   "finding": "same night as the 08:23 run (sleep and recovery already shown) -> new angles: breakfast not yet eaten, steps back above his week average, keep the usual bedtime after the holiday (phone-in-bed delay noted in his own log), Christmas feast habits (pram walk after lunch, water instead of soda, vegetables first); home day so only child-friendly movement",
-   "line1_subtopic": "饮食"
-  },
-  "weather": {
-   "source": "AccuWeather hourly and daily (Open-Meteo daily limit exceeded); BOM RSS; CFA RSS",
-   "today": "a shower or two early, sunny from late morning, max about 21, UV peak 11 at 1 pm already shown, gusts about 40 km/h",
-   "bom": "marine wind warning and a Gippsland flood watch only",
-   "cfa": "Central moderate, no Total Fire Ban",
-   "cell": "午后放晴 in grid21 TODAY 2"
-  },
-  "calendar": {
-   "personal": "no events today; kids outings tomorrow and Sunday (shown on the day; previews already ran)",
-   "work": "fetched, no events"
-  },
-  "work": {
-   "gmail_48h": "one colleague staffing question already shown many times -> not repeated; rest are notices",
-   "cell": "all-clear jokes 邮箱无事 / 领导放过"
-  },
-  "festival": "圣诞 (his own day): page A 圣诞快乐, page B 沙滩圣诞",
-  "moment": "no unused moments line in the last 3 hours (08:22 already used)",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news announcement December 2026",
-    "top_results": [
-     "Swordhaven: Iron Conspiracy roadmap (Turn Based Lovers)",
-     "Calame launches February 2027 (Gematsu, Nov 2026)",
-     "Tainted Grail: A King Foretold spring 2027"
-    ],
-    "used": null,
-    "rejected_because": "nothing new within 7 days; FM cells filled by role names"
-   },
-   {
-    "area": 5,
-    "query": "RPGWatch news December 24 2026 RPG (site check RPGWatch)",
-    "top_results": [
-     "RPGamer Round-Up Dec 13-20 2026",
-     "RPGamer New Release Round-Up Dec 17 2026"
-    ],
-    "used": null,
-    "rejected_because": "round-ups only"
-   },
-   {
-    "area": 2,
-    "query": "oil price stock market RBA news 25 December 2026",
-    "top_results": [
-     "CommBank: Aussie shares flat, oil retreats on peace hopes",
-     "RBA holds at 4.85%"
-    ],
-    "used": null,
-    "rejected_because": "no shock this week"
-   },
-   {
-    "area": 27,
-    "query": "有用的鬼 A Useful Ghost 泰国 戛纳 影评人周",
-    "top_results": [
-     "Variety review (Cannes 2025)",
-     "Screen Daily review",
-     "Yahoo: quirky Cannes winner"
-    ],
-    "used": "有用的鬼",
-    "rejected_because": null
-   }
-  ],
-  "thoughts": {
-   "fresh": "two couplets, four new humor singles (single banks used up), new 冷眼旁观 pair 包装最美|最先扔掉",
-   "library": "humor bank pairs, explore bank, chengyu, corner pools, 47 pool, dishes library, health core",
-   "live": "not used"
-  },
-  "corner": {
-   "circle": [
-    "平安喜乐",
-    "五福临门"
-   ],
-   "corner8": "云卷云舒/潮起潮落",
-   "corner1": "起福",
-   "idioms": [
-    "旧雨新知|老友新朋",
-    "纶巾羽扇|神态从容"
-   ],
-   "pets": [
-    "不知火舞|扇火烤鸡",
-    "大崎娜娜|颂歌太乖"
-   ],
-   "zhenyan": "星垂平野/月涌大江"
-  },
-  "contact": [
-   "尼克",
-   "婷"
-  ],
-  "recommend": {
-   "grid12": [
-    "有用的鬼 (Thai film 2025, Cannes Critics Week Grand Prize)",
-    "落语心中 (anime 2016)",
-    "成龙踢馆 (Hudson 1990)",
-    "归嵩山作 (poem, 王维)"
-   ],
-   "grid21b": [
-    "肉汁做法 (moment: Paul Kelly, How to Make Gravy)",
-    "加州旅馆 (new artist, angle 11: Gipsy Kings)"
-   ]
-  },
-  "scores": [
-   {
-    "item": "all 96 cells",
-    "score": "4-5",
-    "replaced": [
-     "情感价值, 秘密特工, 狂野时代, 哈姆奈特 (30 days)",
-     "电脑线圈, 海兽之子 (60 days)",
-     "影子传说, 古巴战士, 迷宫组曲 (90 days)",
-     "夏日山中, 终南别业 (90 days)",
-     "贝尔海滩, 圣伦纳兹, 简朱克滩, 隆斯灯塔 area (nearby 10 days)",
-     "纽约洛克, 檀岛威基, 狮城滨海, 杭州西湖, 东京 (city 3 days)",
-     "知足常穷, 带伞必晴 (30 days)",
-     "午宴八分, 海边加衣, 姜茶暖胃, 少盐少腌 (same idea within 7 days)",
-     "清蒸鲈鱼, 番茄虾仁 (30 days / same idea today)",
-     "Vince Guaraldi, Altın Gün, Bruce Hornsby picks already in songs.txt"
-    ]
-   }
-  ],
-  "checks": {
-   "grid12": true,
-   "grid12b": true,
-   "grid21": true,
-   "grid21b": true,
-   "grid21_unique": true,
-   "pages_unique": true,
-   "corner": true,
-   "corner8": true,
-   "corner1": true,
-   "simplified": true,
-   "no_fillers_pointers": true,
-   "privacy_scan": true,
-   "slot_check": true,
-   "fixed_layout": true,
-   "required_searches": true,
-   "read_all_files": "health folder files changed since last run (care, medication, sleep routine), plus food, life, self-care logs, moments, interests, roster list, pet table and both pets cards, banks, health core, dishes, festivals, poem guide, music taste and library",
    "wake_gate_up": true,
    "pets_new_round_diff_source": true,
    "idioms_new_30d": true,
