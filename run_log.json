@@ -1,5 +1,166 @@
 [
  {
+  "time": "2026-12-27T05:23:00Z (16:23 run)",
+  "day_type": "Sunday -> home-day rules",
+  "wake_gate": "UP (logs dated today; sleep synced)",
+  "rules_file": "watch-face-rules.md (modified 2026-12-26 07:04Z) downloaded whole, ends with END OF RULES",
+  "health": {
+   "facets": {
+    "sleep_last_night_h": 7.25,
+    "sleep_7d_vs_prev7_pct": -13.1,
+    "hrv_7d_vs_prev7_pct": 61.4,
+    "rhr_7d_vs_prev7_pct": -3.6,
+    "stress_index_7d_vs_prev7_pct": -11.8,
+    "respiration_7d_vs_prev7_pct": -0.8,
+    "readiness_today": 88,
+    "last_session": "walk 26 Dec"
+   },
+   "finding": "lunch log mostly lean meat with tomato, cucumber, greens -> 午餐菜足 (饮食); last night 7.25 h, above this week's mean -> 昨夜睡稳; tomorrow is a daycare day with a cool morning before a 30-degree afternoon -> hill repeats at the default verified spot 巴望冲坡; protect the 21:00 bedtime -> 晚饭早吃; trend rotates to respiration (-0.8%, under 5%) -> 呼吸持平; home day so no movement nagging",
+   "line1_subtopic": "饮食"
+  },
+  "weather": {
+   "source": "Open-Meteo forecast (after rate-limit retry) and air quality; BOM Vic: Gippsland flood warnings only; CFA Central no TFB",
+   "cell2": "阳光刺眼 (DNI 806 W/m2 at 16:00, cloud 13%; UV 7.6 under 8)",
+   "cell34": "墨镜护眼 (glare trigger true)",
+   "pollen": "not read"
+  },
+  "calendar": {
+   "personal": "today's outings already started; nothing tomorrow -> calendar form 回历 (Islamic 17 Rajab 1448)",
+   "work": "fetched; no events"
+  },
+  "work": {
+   "gmail_48h": "no inbox mail in 48 h; no new Scholar alerts",
+   "cell25": "leadership 伦理领导 (new bank item, Bedi et al. 2016 meta-analysis)"
+  },
+  "line3": "hour 16 -> TEMPLE LOT meaning: sanzenin 三千半吉 -> 月照天书 (matches rule check value)",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news December 27 2026",
+    "top_results": [
+     "Owlcat Isometric Sale (August, not current)",
+     "Revenge of the Firstborn (shown)"
+    ],
+    "used": null,
+    "rejected_because": "nothing new within 3 days"
+   },
+   {
+    "area": 5,
+    "query": "RPG PC game announced release date late December 2026",
+    "top_results": [
+     "Arisen Force: Vonimir launches 18 Jan 2027 (Gematsu, Dec 2026)",
+     "Tainted Grail: A King Foretold (shown)"
+    ],
+    "used": "一月奇幻",
+    "rejected_because": null
+   },
+   {
+    "area": 2,
+    "query": "Reserve Bank Australia OR oil price OR markets news December 27 2026",
+    "top_results": [
+     "RBA held 4.85% (Dec 2026 statement)",
+     "RBA minutes"
+    ],
+    "used": null,
+    "rejected_because": "no rate decision today or yesterday; no 3% market day"
+   },
+   {
+    "area": "ai",
+    "query": "AI news December 26 2026 new model launch",
+    "top_results": [
+     "thursdai December releases",
+     "fourweekmba 7 models in 11 days"
+    ],
+    "used": null,
+    "rejected_because": "nothing within 48 h not already shown -> term 末日概率"
+   },
+   {
+    "area": "work",
+    "query": "university job cuts OR hiring business school December 2026",
+    "top_results": [
+     "THE November cuts",
+     "Johns Hopkins Carey (June)"
+    ],
+    "used": null,
+    "rejected_because": "older than 14 days"
+   },
+   {
+    "area": "tech",
+    "query": "watchOS iOS update new feature late December 2026",
+    "top_results": [
+     "Macworld iOS 27.3 feature drop (14 Dec 2026)"
+    ],
+    "used": "网页深色",
+    "rejected_because": null
+   },
+   {
+    "area": 5,
+    "query": "游民星空 RPG 新作 发售日 公布 12月",
+    "top_results": [
+     "rpgamer round-up 10 Dec",
+     "rpgsite Silver Palace"
+    ],
+    "used": null,
+    "rejected_because": "nothing fresh"
+   },
+   {
+    "area": "video",
+    "query": "YouTube @madcatclan @zhuweiyi @chinesefoodtour @TheDeepLyingPlaymaker",
+    "top_results": [
+     "madcat newest 10 days old",
+     "zhuweiyi 12.26 subjects shown"
+    ],
+    "used": null,
+    "rejected_because": "no new video in window"
+   }
+  ],
+  "thoughts": {
+   "fresh": "poem 风掀纸巾/飞成白鸽; parallel 人能光合/午饭靠晒; 定律 布鲁克斯/加人更慢; 冷眼 健身中心/电梯排队; singles 量力而躺, 插口必反; pet line 丝线看娃",
+   "library": "story 恶龙退休 (4th run, last); plot 守株待兔 (2nd run); 怪念头 晒太阳是/太阳晒你; others/places/cloud kept by schedule",
+   "live": "moments.md: no new line in last 3 h"
+  },
+  "corner": {
+   "circle": [
+    "八方威神",
+    "无病息灾"
+   ],
+   "corner8": "天高云淡/心旷神怡",
+   "corner1": "威福",
+   "idiom": "反哺之情",
+   "explanation": "回报父母",
+   "pet": "狂妄多弗",
+   "pet_line": "丝线看娃 (Doflamingo, loyal to the family, offers his strings to keep the toddler from wandering off at the picnic)",
+   "zhenyan": "大音希声/大象无形"
+  },
+  "scores": [
+   {
+    "item": "all cells",
+    "score": "4-5",
+    "replaced": [
+     "冬月十九 (shown today) -> 回历十七",
+     "夏饮麦茶, 竹帘, 夏至吃面 (within 30 days) -> 夏吃香鱼",
+     "many RECOMMEND/anime/poem/song candidates already shown in their windows",
+     "朗斯代尔, 艾迪斯角 (within 10 days) -> 吉朗海滨 古董木马"
+    ]
+   }
+  ],
+  "notes": "Banks exhausted within windows for when-to-buy, AI jobs, AI-prof, eating tricks, health truths: least recent used; new items added to eating_trick_bank (吃饭关屏) and leadership_bank (伦理领导). Training pool round complete: new round started at 塔巴塔式.",
+  "checks": {
+   "grid21_40x4": true,
+   "grid21b_40x4": true,
+   "grid12_8x12": true,
+   "corner_shapes": true,
+   "simplified": true,
+   "no_fillers": true,
+   "no_dup_cells": true,
+   "guocui_differ": true,
+   "no_latin_digits_secrets": true,
+   "pairs_10_apart": true,
+   "privacy_scan": true,
+   "searches_logged": true
+  }
+ },
+ {
   "time": "2026-12-27T04:23:00Z (15:23 run)",
   "day_type": "Sunday -> home-day rules",
   "wake_gate": "UP (logs dated today; sleep synced)",
@@ -9128,225 +9289,6 @@
    "fixed_layout": true,
    "required_searches": true,
    "read_all_files": "partial: newest copy of every log, routines changed since 23 Dec, all banks, interests, roster list, pet table and the two pets cards read; older duplicate log copies and routine files unchanged since 13 Dec not re-read",
-   "wake_gate_quiet": true,
-   "pets_new_round_diff_source": true,
-   "idioms_new_30d": true,
-   "explore_new_20d": true,
-   "recommend_logged": true,
-   "songs_new_artists": true,
-   "festival_checked": true,
-   "pre_wake_cells_whole": true,
-   "logs_appended": true
-  }
- },
- {
-  "time": "2026-12-24T19:23:00Z",
-  "day_type": "Friday, Christmas Day, public holiday with family -> home-day rules",
-  "layout": "rules file 24 Dec 07:44Z",
-  "wake_gate": "not up (no log entry dated today, no sleep or steps synced for today) -> HEALTH cells are a four-cell poem on both pages and grid21 cells 9-12",
-  "health": {
-   "facets": {
-    "sleep_last_h": 6.99,
-    "sleep_score_last": 80,
-    "hrv_last": 84,
-    "rhr_last": 58,
-    "steps_last": 8764,
-    "ctl": 5.68,
-    "atl": 1.97,
-    "days_since_session": 5
-   },
-   "finding": "computed; not shown before he is up (last night not synced; recovery markers above baseline; holiday so no movement nag)",
-   "line1_subtopic": null
-  },
-  "weather": {
-   "source": "AccuWeather hourly (Open-Meteo daily limit exceeded); BOM RSS; CFA RSS",
-   "today": "about 14 now, showers about 50% around 8 am then sunny, max about 21, UV extreme around 1 pm, gusts to about 43 km/h",
-   "bom": "marine wind warning, NE and East Gippsland severe weather, Gippsland flood watch; nothing for his area",
-   "cfa": "Central moderate, no Total Fire Ban",
-   "note": "no danger item before he is up"
-  },
-  "calendar": {
-   "personal": "fetched: no events today; kids outings Sat 26 and Sun 27 (shown on the day)",
-   "work": "fetched: no events"
-  },
-  "work": {
-   "gmail_48h": "one colleague staffing question already shown many times -> not repeated; rest notices",
-   "scholar_alerts": "none new",
-   "cell": "all-clear joke"
-  },
-  "festival": "圣诞 (his own day): page A 圣诞快乐, page B 沙滩圣诞",
-  "moment": "no unused moments.md line within 3 hours",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news Christmas 2026",
-    "top_results": [
-     "Owlcat Isometric Sale 2026",
-     "Turn Based Lovers new RPGs Dec 19 2026",
-     "Top 10 upcoming isometric RPGs 2027"
-    ],
-    "used": null,
-    "rejected_because": "nothing new within 7 days; FM cells filled by role names"
-   },
-   {
-    "area": 5,
-    "query": "RPGWatch news December 2026 RPG release (site check RPGWatch)",
-    "top_results": [
-     "RPGamer round-up Dec 13-20 2026",
-     "RPGamer new releases Dec 17 2026"
-    ],
-    "used": null,
-    "rejected_because": "release round-ups only; FM priority"
-   },
-   {
-    "area": 2,
-    "query": "Australia news 25 December 2026 oil markets",
-    "top_results": [
-     "CommBank: Aussie shares flat, oil retreats on peace hopes"
-    ],
-    "used": null,
-    "rejected_because": "no shock this week"
-   },
-   {
-    "area": 27,
-    "query": "三宅唱 旅与日 洛迦诺 金豹奖 中文片名",
-    "top_results": [
-     "旅と日々 Locarno Golden Leopard",
-     "旅與日子 (Taiwan title)"
-    ],
-    "used": null,
-    "rejected_because": "mainland title unconfirmed"
-   },
-   {
-    "area": 27,
-    "query": "川上未映子 黄色之家 中文版",
-    "top_results": [
-     "黄色い家 (Japanese editions)"
-    ],
-    "used": null,
-    "rejected_because": "teen-crime story; no confirmed Chinese edition"
-   },
-   {
-    "area": 27,
-    "query": "日挂中天 蔡尚君 威尼斯",
-    "top_results": [
-     "新华网: 辛芷蕾获威尼斯最佳女演员"
-    ],
-    "used": null,
-    "rejected_because": "shown within 30 days"
-   },
-   {
-    "area": 27,
-    "query": "O Último Azul 柏林 评审团大奖 中文片名",
-    "top_results": [
-     "Berlinale O último azul",
-     "The Blue Trail"
-    ],
-    "used": null,
-    "rejected_because": "mainland title unconfirmed"
-   },
-   {
-    "area": 27,
-    "query": "刺心切骨 Pierce 卡罗维发利 最佳导演",
-    "top_results": [
-     "Wikipedia Pierce (film)",
-     "Taiwan News"
-    ],
-    "used": "刺心切骨",
-    "rejected_because": null
-   },
-   {
-    "area": 27,
-    "query": "Аквариум Город золотой",
-    "top_results": [
-     "Rambler: Город, история хита Гребенщикова"
-    ],
-    "used": "金色城市",
-    "rejected_because": null
-   },
-   {
-    "area": 27,
-    "query": "Princess Tomato in the Salad Kingdom Hudson Famicom",
-    "top_results": [
-     "Wikipedia",
-     "Hardcore Gaming 101"
-    ],
-    "used": "番茄公主",
-    "rejected_because": null
-   }
-  ],
-  "thoughts": {
-   "fresh": "two pre-wake four-cell poems, two couplets, two new 反向鸡汤 (bank used up in 14 days), one 冷眼 pair 包装精美/三秒撕完",
-   "library": "humor bank, explore bank, chengyu, corner pools, 47 pool, dishes library, health core",
-   "live": "not used"
-  },
-  "corner": {
-   "circle": [
-    "东方既白",
-    "福生无量"
-   ],
-   "corner8": "天地自然/秽炁分散",
-   "corner1": "元吉",
-   "idioms": [
-    "锦天绣地|布置华美",
-    "麦穗两歧|年成丰收"
-   ],
-   "pets": [
-    "高小琴琴|礼单我拟",
-    "傲埃雷丁|霜骑守门"
-   ]
-  },
-  "contact": [
-   "尼克",
-   "丽贝卡"
-  ],
-  "recommend": {
-   "grid12": [
-    "刺心切骨 (film 2024)",
-    "死亡代理 (anime 2006)",
-    "番茄公主 (game 1988)",
-    "羌村三首 (poem, 杜甫)"
-   ],
-   "grid21b": [
-    "夜曲二号 (moment: Arthur Rubinstein)",
-    "金色城市 (new artist, angle 13: Aquarium)"
-   ]
-  },
-  "scores": [
-   {
-    "item": "all 96 cells",
-    "score": "4-5",
-    "replaced": [
-     "邮箱过节 (shown within 24h)",
-     "问尼克娃 (near-repeat of 问尼克课)",
-     "风雨无伞 (near 风雨无休)",
-     "山前收费, 长一智齿, 拉链必卡, 越急越慢 (humor within 14 days)",
-     "鞍式拉腿, 门框开胸, 鸽式开臀 (practice within 3 days)",
-     "檀岛威基, 温城汽钟 (same city within 3 days)",
-     "门铃未响 (poem within 30 days)",
-     "清蒸鲈鱼, 鹰嘴豆泥 (dish within 30 days)",
-     "日挂中天, 白衣苍狗, 狂野时代 (recommended within 30 days)"
-    ]
-   }
-  ],
-  "checks": {
-   "grid12": true,
-   "grid12b": true,
-   "grid21": true,
-   "grid21b": true,
-   "grid21_unique": true,
-   "pages_unique": true,
-   "corner": true,
-   "corner8": true,
-   "corner1": true,
-   "simplified": true,
-   "no_fillers_pointers": true,
-   "no_24h_repeats": true,
-   "privacy_scan": true,
-   "slot_check": true,
-   "fixed_layout": true,
-   "required_searches": true,
-   "read_all_files": true,
    "wake_gate_quiet": true,
    "pets_new_round_diff_source": true,
    "idioms_new_30d": true,

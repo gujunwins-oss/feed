@@ -220,3 +220,4 @@
 2026-12-27|31|吃到八分|吃到八分饱就停|https://doi.org/10.1016/S2213-8587(19)30151-2 (CALERIE 2, Kraus et al. 2019); 10-health-core 强 item 2; bank exhausted within 14 d, least recent used
 2026-12-27|31|一把坚果|每天吃一小把原味坚果|10-health-core 强 item 1 (nuts); Aune et al. 2016 BMC Medicine 14:207, https://doi.org/10.1186/s12916-016-0730-3; strong bank exhausted within 14 d, least recent idea used
 2026-12-27|31|常和人聚|和家人朋友常聚、常联系|10-health-core 强 item 5 (关系与社群); Holt-Lunstad, Smith & Layton 2010, PLoS Med 7(7):e1000316, https://doi.org/10.1371/journal.pmed.1000316
+2026-12-27|31|不喝甜饮|不喝含糖饮料，口渴喝白水|10-health-core 强 item 1 (不喝含糖饮料); Malik et al. 2010 Diabetes Care 33(11):2477, doi 10.2337/dc10-1079; strong bank exhausted within 14 d, least recent used

@@ -1,40 +1,64 @@
 {
- "updated": "2026-12-27T04:23:00Z",
+ "updated": "2026-12-27T05:23:00Z",
  "day_type": "Sunday (home day)",
  "health_status": "ok",
  "items": [
   {
-   "title": "基辅遭袭",
+   "title": "月照天书",
    "area": 2,
-   "category": "big news",
-   "source": "AP Top Stories 26 Dec (socialnews.xyz); Euronews bulletin 26 Dec (Yahoo)",
-   "url": "https://www.socialnews.xyz/2026/12/26/ap-top-stories-december-26-video/",
-   "why": "圣诞停火结束后基辅再遭空袭"
+   "category": "temple lot",
+   "source": "temple-lots.json (sanzenin)",
+   "url": "",
+   "why": "今日寺庙吉签的签意"
   },
   {
-   "title": "哈市冰雪",
+   "title": "赌城喷泉",
    "area": 28,
    "category": "world now",
-   "source": "新华网 2026-12-16",
-   "url": "https://www.xinhuanet.com/20261216/0abaf1d840944756ac3cff8db99ec984/c.html",
-   "why": "第二十八届冰雪大世界已开园，当地正午"
+   "source": "Bellagio fountain schedule",
+   "url": "",
+   "why": "拉斯维加斯周六夜里喷泉随音乐起舞"
   },
   {
-   "title": "网安模型",
-   "area": 33,
-   "category": "AI news",
-   "source": "TechTarget 21 Dec 2026",
-   "url": "https://www.techtarget.com/news/google-debuts-helium-and-titanium-as-mistral-aims-at-chinese-vendors/886452/",
-   "why": "谷歌推出只给合作方用的网络安全大模型"
-  },
-  {
-   "title": "沃灵顿镇",
+   "title": "吉朗海滨",
    "area": 28,
    "category": "nearby",
-   "source": "Visit Geelong Bellarine",
-   "url": "https://www.visitgeelongbellarine.com.au/products/bellarine-adventure-golf",
-   "why": "半岛上的迷你高尔夫，适合带娃"
+   "source": "Geelong Waterfront carousel",
+   "url": "",
+   "why": "海滨的百年古董旋转木马"
+  },
+  {
+   "title": "一月奇幻",
+   "area": 5,
+   "category": "game news",
+   "source": "Gematsu Dec 2026",
+   "url": "https://www.gematsu.com/2026/12/arisen-force-vonimir-launches-january-18-2027-for-ps5-switch-and-pc-later-for-xbox-series",
+   "why": "奇幻动作角色扮演新作一月十八日登陆电脑"
+  },
+  {
+   "title": "网页深色",
+   "area": "tech",
+   "category": "tech",
+   "source": "Macworld 14 Dec 2026",
+   "url": "https://www.macworld.com/article/3313014/unwrapping-the-ios-27-3-feature-drop-6-iphone-upgrades-youll-want-to-try-today.html",
+   "why": "苹果系统新版让浏览器网页可自动变深色"
+  },
+  {
+   "title": "围棋自学",
+   "area": "ai games",
+   "category": "lasting fact",
+   "source": "Silver et al. 2017 Nature",
+   "url": "https://doi.org/10.1038/nature24270",
+   "why": "阿尔法元只靠自我对弈学会围棋"
+  },
+  {
+   "title": "呼吸持平",
+   "area": 19,
+   "category": "health trend",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "近七天睡眠呼吸率与前七天基本一样"
   }
  ],
- "text": "埃塞十八紫外很强基辅遭袭\n哈市冰雪冰雕满园北欧婴儿\n卢卡城墙守株待兔淡积云白\n两个月亮状态在线加份水果\n晚饭清淡九点熄灯静息持平\n户外午睡上面骑车兔子外卖\n晴天棉花失眠加倍侧向弓步\n方形开臀日式健走一天拆三\n想象海边恶龙退休并无功德\n树影伸手悍匪贝丝兔丝燕麦\n常和人聚烤菜配虾黄瓜当季\n强光护眼切好蔬菜公主失业\n清明上河够到车门瞄准海鸥\n有名无实节礼买电买补充装\n胎压常查沃灵顿镇迷你高球\n家族聚会红桌布上烧烤区里"
+ "text": "回历十七阳光刺眼月照天书\n赌城喷泉随乐起舞北欧婴儿\n卢卡城墙守株待兔淡积云白\n人能光合午餐菜足昨夜睡稳\n巴望冲坡晚饭早吃呼吸持平\n户外午睡上面骑车兔子外卖\n晴天棉花午饭靠晒开合跳跃\n蛙式开胯塔巴塔式懒劲会过\n嘘字长呼恶龙退休哲学之道\n风掀纸巾狂妄多弗反哺之情\n不喝甜饮烤菜配虾夏吃香鱼\n墨镜护眼吃饭关屏公主失业\n围魏救赵飞成白鸽丝线看娃\n回报父母年中买电整颗自切\n冷冻剩饭吉朗海滨古董木马\n布鲁克斯晒太阳是健身中心"
 }
