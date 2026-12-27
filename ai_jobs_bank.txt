@@ -12,3 +12,4 @@
 2026-12-27|改写邮件|把草稿邮件改成合适的语气和长度|Anthropic docs: prompt library and use cases (email drafting and rewriting)
 2026-12-27|整理相册|按人和事把照片整理进相册|Apple Newsroom 14 Dec 2026: Siri AI in 27.3 organizes photos into albums
 2026-12-27|翻译菜单|拍下外文菜单让它翻译讲解|Anthropic docs: vision (image understanding and text in images)
+2026-12-28|拍照翻译|拍下菜单路牌让它即时翻译|Google Translate camera (instant camera translation) help page

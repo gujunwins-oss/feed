@@ -13,3 +13,7 @@
 2026-12-27 19:23|zhuweiyi|12.27 video on US chip law and the Netherlands: same story already shown today, not shown|line 3 -> ALMANAC
 2026-12-27 20:23|zhuweiyi|hour 20 is a TODAY IN HISTORY turn; no channel item shown|line 3
 2026-12-27 21:23|zhuweiyi|12.27 video on US chip law and the Netherlands: same story already shown today, not shown|line 3 -> ALMANAC
+2026-12-28 05:23|zhuweiyi|12.27 video (11 h old) on US chip law and the Netherlands: story already shown, no new turn|line 3 -> TODAY IN HISTORY
+2026-12-28 05:23|chinesefoodtour|newest 4 d (shown twice)|none
+2026-12-28 05:23|madcatclan|newest 10 d|none
+2026-12-28 05:23|TheDeepLyingPlaymaker|newest 9 d|none

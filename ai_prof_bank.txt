@@ -10,3 +10,4 @@
 2026-12-27|写明可用|每份作业写明人工智能能用在哪|University of Greenwich: New AI guidance to support learning and assessments in 2026/27 (three-tier system, every brief states its AI category)
 2026-12-27|模拟口试|用大模型模拟口试帮学生练答辩|Using LLMs to support assessment of student work in higher education: a viva voce simulator, arXiv 2511.05530
 2026-12-27|机器助教|AI辅导课后自学胜过课堂主动学习|Kestin et al. 2025, Scientific Reports 15:17458 (Harvard physics RCT)
+2026-12-28|答卷混过|AI考卷九成多没被阅卷人认出且得分更高|Scarfe et al. 2024, PLOS ONE 19(6):e0305354 (University of Reading real-world test)

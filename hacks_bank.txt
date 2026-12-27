@@ -39,3 +39,5 @@
 2026-12-27|travel|合并出行|几件短途的事一次跑完|CHOICE: Top ways to save money you never thought of (cold engines burn more)
 2026-12-27|money|大件砍价|买大件开口讲价|CHOICE: Top ways to save money you never thought of
 2026-12-27|kids|备好娃包|前一晚收好托儿所的包|common sense (crowd); logistics with small children
+2026-12-28|money|记账一月|记一个月开销看钱去哪|Moneysmart: track your spending (budgeting)
+2026-12-28|time|只碰一次|信件杂物拿起就处理不再放回|Apartment Therapy: the one-touch rule

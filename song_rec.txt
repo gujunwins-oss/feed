@@ -190,3 +190,5 @@
 2026-12-27|牧师之子|Son of a Preacher Man|Dusty Springfield|19|film moment: the song of the Mia Wallace scene in Pulp Fiction (Tarantino films all seen); artist not in library
 2026-12-27|吉诺佩第|Gymnopédie No. 1|Pascal Rogé (Erik Satie)|moment|21:23 bedtime: slow solo piano about 60 bpm, no lyrics; composer and performer not in library
 2026-12-27|从心到天|От сердца к небу (Ot serdtsa k nebu)|Arkona|3|folk instruments plugged in: Russian pagan folk metal with gusli, bagpipes and flutes; artist not in library
+2026-12-28|退场音乐|Exit Music (For a Film)|Brad Mehldau|moment|05:23 before he is up: quiet solo/trio jazz piano for waking; artist not in library
+2026-12-28|致爱丽丝|Für Elise (Bagatelle No. 25 in A minor, WoO 59)|Wilhelm Kempff|10|sample source: Nas "I Can" (in his library) is built on Für Elise; calm dawn piano; performer not in library

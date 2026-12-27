@@ -1,48 +1,32 @@
 {
- "updated": "2026-12-27T10:23:00Z",
- "day_type": "Sunday, home day",
+ "updated": "2026-12-27T18:23:00Z",
+ "day_type": "Monday, daycare day (before he is up)",
  "health_status": "ok",
  "items": [
   {
-   "title": "宜帮孤老",
+   "title": "首场电影",
    "area": "2",
-   "category": "almanac",
-   "source": "cnlunar (钦定协纪辨方书)",
-   "url": "",
-   "why": "今日宜恤孤茕"
+   "category": "today_in_history",
+   "source": "Wikipedia on this day",
+   "url": "https://en.wikipedia.org/wiki/Grand_Caf%C3%A9_(Paris)",
+   "why": "1895年12月28日卢米埃尔兄弟在巴黎大咖啡馆首次公开售票放映电影"
   },
   {
-   "title": "元素命运",
+   "title": "神界新作",
    "area": "5",
    "category": "game",
-   "source": "RPG Site",
-   "url": "https://www.rpgsite.net/news/21756-japanese-inspired-german-role-playing-game-elements-destiny-launches-on-december-8",
-   "why": "德国团队做的日式角色扮演游戏《Elements Destiny》12月8日已登陆PC"
+   "source": "news archive (least recent)",
+   "url": "",
+   "why": "拉瑞安的神界新作将在2027年PAX East首次展示玩法"
   },
   {
-   "title": "百灵新版",
+   "title": "末日概率",
    "area": "ai",
-   "category": "ai_news",
-   "source": "Ant Group via nocode.mba",
-   "url": "https://www.nocode.mba/ai-release-tracker/2026/12",
-   "why": "蚂蚁集团12月26日开源多模态模型Ling-3.3-flash"
-  },
-  {
-   "title": "疲劳渐消",
-   "area": "19",
-   "category": "health",
-   "source": "intervals.icu",
+   "category": "ai_term",
+   "source": "youth_bank",
    "url": "",
-   "why": "近七天疲劳值比前七天低约三成"
-  },
-  {
-   "title": "凌晨起雾",
-   "area": "22",
-   "category": "weather",
-   "source": "met.no",
-   "url": "",
-   "why": "今夜晴，凌晨三点到七点起雾"
+   "why": "行内词：对人工智能毁掉人类的概率估计"
   }
  ],
- "text": "波斯初六凌晨起雾宜帮孤老\n冰岛蓝湖热雾蒸腾北欧婴儿\n卢卡城墙白雪公主雾里钟声\n钟表会累手机放远午饭提早\n呼吸平稳明天补水疲劳渐消\n户外午睡上面骑车苹果送检\n打着旋儿下午变慢卷腹练腹\n抱膝松腰节奏跑法先熬俩月\n呵字长呼数羊百只秋深邻人\n海雾连夜豪二阶堂雪泥鸿爪\n多吃豆类虾仁蒸蛋桑葚正熟\n明天戴帽水放眼前一只回头\n回他如果打包上岸明早煎饺\n往事留痕冬买空调房贷议价\n备好娃包巴望河口租板划桨\n无限流量玉米黑豆早睡视频"
+ "text": "明日火险紫外爆表首场电影\n圣特尔莫古董市集西班牙人\n威尼斯冬倒拔垂柳离地越远\n钟表会累雾吞海面鸥声先醒\n窗帘泛白娃梦翻身睡眠渐短\n九点晚饭雾里人少绿化罚款\n影子越虚下午变慢高抬腿跑\n趾蹲松足间歇健走小到好笑\n左右换鼻数羊百只风神雷神\n雾把海折墨菲斯托拔茅连茹\n家人同吃剁椒蒸鱼饭后百步\n趁凉出门零食分装一只回头\n快雪时晴太阳拆开多睡押魂\n互相举荐年末买车记账一月\n只碰一次仙子乐园童话城堡\n稍等一下海豚睡觉天气预报"
 }

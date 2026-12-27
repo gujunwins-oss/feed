@@ -24,3 +24,4 @@
 2026-12-27|越位陷阱|classic tactic term (offside trap); no FM tactic post within 14 days found, DLP newest video 8 days old|fallback
 2026-12-27|五三二阵|classic formation 5-3-2; no FM tactic post within 14 days found this run|fallback
 2026-12-27|圣诞树阵|classic formation 4-3-2-1 (Christmas tree); DLP newest video 8 days old, no dated tactic post within 14 days|fallback
+2026-12-28|四四二阵|classic formation 4-4-2; DLP newest video 9 days old, no dated tactic post within 14 days found|fallback

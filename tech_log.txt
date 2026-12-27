@@ -23,3 +23,4 @@
 2026-12-27|手表记组|watchOS 27.3 Fitness+ gym strength logging (recent feature; no fresh device news within 48 h)
 2026-12-27|克隆嗓音|AI voice-cloning scam warning (no fresh device news within 48 h)|Scamwatch AI scams guidance
 2026-12-27|照片备份|phone safety item (no fresh device news within 48 h)|ACSC cyber.gov.au: back up your files
+2026-12-28|核对登录|check the devices and recent sign-ins of important accounts (no fresh device news within 48 h)|ACSC cyber.gov.au account security

@@ -23,3 +23,4 @@
 2026-12-27|智谱开源|Z.ai (Zhipu) GLM-5.4 open weights (most recent sourced item not shown today; nothing new within 48 h)
 2026-12-27|新克劳德|Anthropic Claude Opus 5.6 and Sonnet 5.6, 21 Dec 2026 (no AI story within 48 h not already shown; most recent sourced item not shown today)|anthropic.com
 2026-12-27|百灵新版|Ant Group Ling-3.3-flash open-weight multimodal model, 26 Dec 2026 (freshest story within 48 h; nothing newer)|antgroup.com press release via nocode.mba tracker
+2026-12-28|末日概率|term of the trade: P(doom), estimated probability AI ruins humanity (no AI story within 48 h not already shown)|youth_bank group H
