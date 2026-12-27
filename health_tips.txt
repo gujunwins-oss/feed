@@ -228,3 +228,4 @@
 2026-12-27|31|多吃豆类|多吃豆类，吃原样食物|10-health-core 强 item 1; Mediterranean-pattern evidence (PREDIMED, NEJM 2018 doi:10.1056/NEJMoa1800389)
 2026-12-28|31|家人同吃|和家人朋友一起吃饭，真正联系|10-health-core 强 item 5; Holt-Lunstad et al. 2010, PLoS Medicine 7(7):e1000316, https://doi.org/10.1371/journal.pmed.1000316
 2026-12-28|31|一周两练|每周练两次力量|10-health-core 强 item 3; WHO 2020 physical activity guidelines (muscle-strengthening on 2+ days a week), https://www.who.int/publications/i/item/9789240015128
+2026-12-28|31|今天少盐|今天饭菜少放盐，少吃腌制咸食|10-health-core 强 item 7; DASH-Sodium trial, Sacks et al. 2001, NEJM 344:3-10, https://doi.org/10.1056/NEJM200101043440101

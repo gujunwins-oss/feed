@@ -25,3 +25,4 @@
 2026-12-27|雅达全胜|lasting fact: DeepMind Agent57 (2020) first to beat the human benchmark on all 57 Atari games|DeepMind blog Agent57, 31 Mar 2020
 2026-12-28|德扑胜人|lasting fact: Libratus beat top professionals at heads-up no-limit hold'em (Jan 2017)|Brown & Sandholm 2018, Science 359:418
 2026-12-28|自学象棋|lasting fact: DeepMind AlphaZero learned chess from self-play alone and beat Stockfish (Silver et al. 2018, Science 362:1140); nothing current|Science doi:10.1126/science.aar6404
+2026-12-28|外交前列|lasting fact: Meta CICERO played online Diplomacy at human level, ranking in the top 10% of players who played more than one game|Meta FAIR et al. 2022, Science 378:1067
