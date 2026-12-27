@@ -15,3 +15,4 @@
 2026-12-27|街机自学|lasting fact: DeepMind DQN learned to play 49 Atari games from pixels (Mnih et al. 2015, Nature 518:529)|doi 10.1038/nature14236
 2026-12-27|自学挖钻|lasting fact: DeepMind DreamerV3 collected diamonds in Minecraft from scratch without human data (Hafner et al. 2025, Nature 640:647)|doi 10.1038/s41586-025-08744-2
 2026-12-27|外交机胜|lasting fact: Meta CICERO reached human-level play in the board game Diplomacy, top 10% of players (Meta FAIR 2022, Science 378:1067)|doi 10.1126/science.ade9097
+2026-12-27|星际宗师|lasting fact: DeepMind AlphaStar reached Grandmaster level in StarCraft II (Vinyals et al. 2019, Nature 575:350)|doi 10.1038/s41586-019-1724-z

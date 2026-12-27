@@ -1,5 +1,146 @@
 [
  {
+  "time": "2026-12-27T03:23:00Z (14:23 run)",
+  "day_type": "Sunday -> home-day rules",
+  "wake_gate": "UP (logs dated today; sleep synced)",
+  "rules_file": "watch-face-rules.md (modified 2026-12-26 07:04Z) downloaded whole, ends with END OF RULES",
+  "health": {
+   "facets": {
+    "sleep_7d_vs_prev7_pct": -13.1,
+    "hrv_7d_vs_prev7_pct": 61.4,
+    "rhr_7d_vs_prev7_pct": -0.8,
+    "stress_index_7d_vs_prev7_pct": -11.8,
+    "rem_7d_vs_prev7_pct": -29.6,
+    "ctl": 5.5,
+    "ramp": -0.89,
+    "last_session": "walk 26 Dec, 26 min; no new activity"
+   },
+   "finding": "home day, no nagging: gentle pram loop at the park; fitness drifting slightly -> hill repeats tomorrow morning (daycare day, cooler morning before a warm day); afternoon snack after a light lunch -> mini cucumber; rinse after picnic lunch; trend rotates to stress index (down) -> 压力渐降",
+   "line1_subtopic": "活动"
+  },
+  "weather": {
+   "source": "Open-Meteo forecast and air quality (worked); BOM Vic warnings: Gippsland floods only",
+   "cell2": "阳光刺眼 (shortwave 884 W/m2 now, 914 at 15:00; glare turn)",
+   "cell34": "带上墨镜 (glare trigger still true)"
+  },
+  "calendar": {
+   "personal": "today's events already started; next personal event 29 Dec -> calendar form 农历 冬月十九",
+   "work": "fetched; no events"
+  },
+  "work": {
+   "gmail_48h": "not re-read this run (no important mail found at 13:23)",
+   "cell25": "leadership 仆人领导 (new bank item, Hoch et al. 2018 meta-analysis)"
+  },
+  "line3": "hour 14 -> TODAY IN HISTORY; Wikimedia API rate-limited this run -> verified event from history_day_log (达尔文航)",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news December 27 2026",
+    "top_results": [
+     "Owlcat isometric sale 2026",
+     "Revenge of the Firstborn announced (turnbasedlovers)"
+    ],
+    "used": "长子复仇",
+    "rejected_because": null
+   },
+   {
+    "area": 5,
+    "query": "RPG PC game announced release date news December 26 2026",
+    "top_results": [
+     "Wardens of Avalon 9 Feb 2027 (shown)",
+     "Sword & Fairy Twin Blades 28 May 2027 (shown 26 Dec)"
+    ],
+    "used": null,
+    "rejected_because": "already shown within 14 days"
+   },
+   {
+    "area": 5,
+    "query": "Shadow of the Road release date",
+    "top_results": [
+     "delayed to 10 Mar 2027 (gamespace, bleedingcool)"
+    ],
+    "used": null,
+    "rejected_because": "same game shown earlier as 浪人战棋 style item"
+   },
+   {
+    "area": 2,
+    "query": "world news December 27 2026 top story",
+    "top_results": [
+     "mostly 2025 pages"
+    ],
+    "used": null,
+    "rejected_because": "nothing dated that hits his money or safety"
+   },
+   {
+    "area": "ai",
+    "query": "new AI model released December 26 2026",
+    "top_results": [
+     "nocode.mba tracker Dec 2026",
+     "siliconangle 18 Dec"
+    ],
+    "used": "表演过剩 (term)",
+    "rejected_because": "no story within 48 h not already shown"
+   },
+   {
+    "area": "nearby",
+    "query": "Adventure Park Geelong open December 2026",
+    "top_results": [
+     "ausleisure: 30th season 2026/27"
+    ],
+    "used": null,
+    "rejected_because": "shown within 10 days; used 吉拉林加 wildlife sanctuary instead"
+   }
+  ],
+  "thoughts": {
+   "fresh": "poem 树荫挪步/毯子追去; 成语新解 沉鱼落雁/全靠滤镜; 怪念头 (photo 13:48) 自带面包/压轴登场; 冷眼 健康讲座/先送鸡蛋; singles 熟能生累, 墨镜在车; pet line 众生皆饱",
+   "library": "story 恶龙退休 (2nd run); parallel 两个月亮 (2nd); others/places/plot/cloud kept by schedule",
+   "live": "moments.md 13:48 used"
+  },
+  "corner": {
+   "circle": [
+    "逍遥自在",
+    "天伦之乐"
+   ],
+   "corner8": "长风破浪/直挂云帆",
+   "corner1": "锋松",
+   "idiom": "造化小儿",
+   "explanation": "戏称命运",
+   "pet": "如来佛祖",
+   "pet_line": "众生皆饱 (the Buddha blesses all beings at the picnic feast)",
+   "zhenyan": "云卷云舒/潮起潮落"
+  },
+  "scores": [
+   {
+    "item": "all cells",
+    "score": "4-5",
+    "replaced": [
+     "冒险乐园 (10-day)",
+     "有备无钱, 知足常饿 (14-day)",
+     "我仍在此, 秘密特工, 里斯本丸 (30-day)",
+     "妄想代理, 蓦然回首, 末日酒店 (60-day)",
+     "辋川闲居, 山中留客 (90-day), 寻隐者不遇 (textbook)",
+     "天外魔境, 迷宫组曲 (90-day)",
+     "晚饭少盐 (restates 少盐少腌 shown today)"
+    ]
+   }
+  ],
+  "notes": "Many pools exhausted inside their windows; least-recent or fresh items used. YouTube channels: no video inside its window. New bank item: 仆人领导.",
+  "checks": {
+   "grid21_40x4": true,
+   "grid21b_40x4": true,
+   "grid12_8x12": true,
+   "corner_shapes": true,
+   "simplified": true,
+   "no_fillers": true,
+   "no_dup_cells": true,
+   "guocui_differ": true,
+   "no_latin_digits_secrets": true,
+   "pairs_10_apart": true,
+   "privacy_scan": true,
+   "searches_logged": true
+  }
+ },
+ {
   "time": "2026-12-27T02:23:00Z (13:23 run)",
   "day_type": "Sunday -> home-day rules",
   "wake_gate": "UP (logs dated today; sleep synced)",
@@ -9202,193 +9343,6 @@
    "festival_checked": true,
    "pre_wake_cells_whole": true,
    "logs_appended": true
-  }
- },
- {
-  "time": "2026-12-24T10:23:00Z",
-  "day_type": "Thursday, Christmas Eve, holiday with family -> home-day rules",
-  "layout": "rules file 24 Dec 07:44Z",
-  "wake_gate": "up; normal mix",
-  "health": {
-   "facets": {
-    "sleep_last_h": 6.99,
-    "sleep_score_last": 80,
-    "hrv_7d": 28.7,
-    "hrv_28d": 24.4,
-    "rhr_7d": 60.3,
-    "rhr_28d": 64.5,
-    "steps_7d": 5416,
-    "steps_28d": 6894,
-    "ctl": "8.4 peak area -> 5.8",
-    "last_activity": "2026-12-20 walk (37 min)",
-    "min_ge_120_last7d": "about 15"
-   },
-   "finding": "evening verdict: food good today (vegetables at all three meals) -> praise; 21:23 phone-down cue; mild stomach discomfort after dinner -> warm water habit; recovery finding unchanged since last run so not restated; no workout for four days but holiday -> no nag, only a pram walk on page B",
-   "line1_subtopic": "饮食"
-  },
-  "weather": {
-   "source": "Open-Meteo refused (daily limit); AccuWeather hourly; BOM RSS",
-   "tonight": "dry until about 1 am, thunderstorm 28-32% / rain 48-54% at 2-3 am, about 12 C at dawn",
-   "bom": "marine wind and Gippsland flood watch only; nothing for his area"
-  },
-  "calendar": {
-   "personal": "fetched: kids outings Sat 26 and Sun 27 (previews only at first run and 18:23)",
-   "work": "fetched: no events"
-  },
-  "work": {
-   "gmail_48h": "one colleague staffing question already shown repeatedly -> not repeated; rest notices",
-   "scholar_alerts": "none new"
-  },
-  "festival": "none today; 圣诞 tomorrow (never shown the day before)",
-  "moment": "moments 19:00 and 19:12 already used; none new",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG release January 2027 announced",
-    "top_results": [
-     "Titan Quest II leaves Early Access 19 Jan 2027",
-     "Crystals of Irm 21 Jan 2027",
-     "Banquet for Fools 1.0 date"
-    ],
-    "used": null,
-    "rejected_because": "FM role names fill the FM cells first"
-   },
-   {
-    "area": 5,
-    "query": "PC Gamer RPG news December 2026 Pillars Pathfinder Owlcat (site check PC Gamer)",
-    "top_results": [
-     "PC Gamer December 2026 news archive",
-     "Owlcat ten years interview"
-    ],
-    "used": null,
-    "rejected_because": "nothing new; FM cells priority"
-   },
-   {
-    "area": 2,
-    "query": "Australia news 24 December 2026 RBA oil price markets",
-    "top_results": [
-     "RBA holds at 4.85%",
-     "Westpac market outlook December 2026"
-    ],
-    "used": null,
-    "rejected_because": "no shock"
-   },
-   {
-    "area": 20,
-    "query": "Sapporo White Illumination Odori Park 2026 end date",
-    "top_results": [
-     "sapporo.travel: 20 Nov 2026 - 14 Mar 2027"
-    ],
-    "used": "札幌大通|白色灯会",
-    "rejected_because": null
-   },
-   {
-    "area": 20,
-    "query": "Munich Christkindlmarkt Marienplatz December 24 opening hours 2026",
-    "top_results": [
-     "muenchen.de: 20 Nov - 24 Dec 2026, Christmas Eve 10-14"
-    ],
-    "used": "慕村广场|集市收尾",
-    "rejected_because": null
-   },
-   {
-    "area": 27,
-    "query": "Gabriella Quevedo Tears in Heaven fingerstyle",
-    "top_results": [
-     "Guitar World: Quevedo plays Goodbye Blue Sky",
-     "Here Comes the Sun"
-    ],
-    "used": "Goodbye Blue Sky",
-    "rejected_because": "Tears in Heaven not confirmed"
-   },
-   {
-    "area": 27,
-    "query": "企鹅公路 动画电影 2018",
-    "top_results": [
-     "萌娘百科 企鹅公路",
-     "文化厅媒体艺术祭"
-    ],
-    "used": "企鹅公路",
-    "rejected_because": null
-   },
-   {
-    "area": 27,
-    "query": "2025 金马奖 获奖名单",
-    "top_results": [
-     "大蒙, 幸福之路, 地母, 善男信女 (2026)"
-    ],
-    "used": null,
-    "rejected_because": "all shown within 30 days"
-   },
-   {
-    "area": 27,
-    "query": "FC Mappy 中文名 猫捉老鼠",
-    "top_results": [
-     "萌娘百科 猫捉老鼠"
-    ],
-    "used": "猫捉老鼠",
-    "rejected_because": null
-   }
-  ],
-  "thoughts": {
-   "fresh": "poems 虾须探头/偷听夜话, 纱窗滤风/筛出海声; 鸡汤 礼轻账重, 人间值钱; 墨菲 哄睡必雷, 好看断码; 冷眼 孩子拆礼/最爱纸箱",
-   "library": "humor bank, explore bank, chengyu, corner pools, 47 pool",
-   "live": "not used"
-  },
-  "corner": {
-   "circle": [
-    "清心寡欲",
-    "心如止水"
-   ],
-   "corner8": "万缘放下/本自具足",
-   "corner1": "普安",
-   "idioms": [
-    "星移漏转|夜已深了",
-    "故剑情深|旧情不弃"
-   ],
-   "pets": [
-    "吴勉仁荻|千年不熬",
-    "慈和松阳|今日下课"
-   ]
-  },
-  "scores": [
-   {
-    "item": "all cells",
-    "score": "4-5",
-    "replaced": [
-     "问卡近况, 审稿休假 (near-repeat in 24h)",
-     "知足常穷, 天气预报 pair (within windows)",
-     "边水往事, 借命而生, 雪山大地, 善男信女 (recommended within 30 days)",
-     "袜子/月亮/冰箱/海鸥 poem images (within 7 days)",
-     "劳宫静心, 毛虫松背, 鹿式松髋 (practice within 3 days)",
-     "康纳瓦湖, 圣伦纳兹 (nearby within 10 days)",
-     "忽冷忽热, 白鹤交颈, 窗中之月 (used today)"
-    ]
-   }
-  ],
-  "checks": {
-   "grid12": true,
-   "grid12b": true,
-   "grid21": true,
-   "grid21b": true,
-   "grid21_unique": true,
-   "pages_unique_no_cross": true,
-   "corner": true,
-   "corner8": true,
-   "corner1": true,
-   "simplified": true,
-   "no_fillers_pointers": true,
-   "no_24h_repeats": true,
-   "privacy_scan": true,
-   "slot_check": true,
-   "fixed_layout": true,
-   "health_first_subtopic_differs": true,
-   "logs_appended": true,
-   "required_searches": true,
-   "read_all_files": true,
-   "festival_none_today": true,
-   "pet_new_round_member_and_new_line": true,
-   "private_or_secret_in_public_file": false
   }
  }
 ]

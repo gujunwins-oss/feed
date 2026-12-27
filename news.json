@@ -1,31 +1,40 @@
 {
- "updated": "2026-12-27T02:23:00Z",
+ "updated": "2026-12-27T03:23:00Z",
  "day_type": "Sunday (home day)",
  "health_status": "ok",
  "items": [
   {
-   "title": "年度仁王",
+   "title": "长子复仇",
    "area": 5,
    "category": "game news",
-   "source": "Wccftech",
-   "url": "https://wccftech.com/wccftechs-best-role-playing-games-of-2026-a-stellar-year-for-turn-based-tactical-and-action-rpgs/",
-   "why": "仁王三入选年度最佳角色扮演游戏"
+   "source": "Turn Based Lovers",
+   "url": "https://turnbasedlovers.com/overview/announcing-a-5-year-in-the-making-isometric-rpg-revenge-of-the-firstborn-overview",
+   "why": "一款做了五年的等距视角角色扮演游戏公布"
   },
   {
-   "title": "中美芯片",
+   "title": "达尔文航",
    "area": 2,
-   "category": "big news",
-   "source": "听风的蚕 video",
-   "url": "https://www.youtube.com/@zhuweiyi/videos",
-   "why": "视频主题：中美芯片性能差距"
+   "category": "today in history",
+   "source": "Wikipedia on this day (verified earlier today)",
+   "url": "https://en.wikipedia.org/wiki/Second_voyage_of_HMS_Beagle",
+   "why": "一八三一年这一天小猎犬号载达尔文启航"
   },
   {
-   "title": "今晚补觉",
+   "title": "压力渐降",
    "area": 19,
-   "category": "health",
+   "category": "health trend",
    "source": "intervals.icu",
-   "why": "这一周平均睡眠比前一周短"
+   "url": "",
+   "why": "压力指数近七天均值比前七天低约一成二"
+  },
+  {
+   "title": "阳光刺眼",
+   "area": 22,
+   "category": "weather",
+   "source": "Open-Meteo",
+   "url": "",
+   "why": "午后日照强、云量少"
   }
  ],
- "text": "波斯初六紫外很强中美芯片\n迪拜河湾木船早渡北欧婴儿\n卢卡城墙司马砸缸淡积云白\n两个月亮今晚补觉鸡皮剥掉\n多拿沙拉饭后慢走深睡渐长\n户外午睡上面骑车缸主索赔\n晴天棉花失眠加倍亚洲蹲坐\n半蝶拉腿高强间歇停远一点\n走路慢呼恶龙退休万物皆流\n鸥守餐桌帅楚留香宠辱偕忘\n吃到八分黑豆玉米夏饮酸奶\n涂防晒霜饿前备餐公主失业\n以逸待劳风翻纸盘盗只鸡腿\n荣辱全忘六月买鞋买丑果蔬\n物归原位塔克莓山自摘蓝莓\n人来就行后备箱开家宴散场"
+ "text": "冬月十九阳光刺眼达尔文航\n开普狮头摸黑登顶北欧婴儿\n卢卡城墙司马砸缸淡积云白\n两个月亮推车绕园明早刷坡\n带根黄瓜饭后漱口压力渐降\n户外午睡上面骑车缸主索赔\n晴天棉花失眠加倍空拳出击\n龙式压胯变速跑法习惯在先\n手放肚上恶龙退休表里皆示\n树荫挪步如来佛祖造化小儿\n一把坚果烤菜配虾绿豆解暑\n带上墨镜先吃蔬菜公主失业\n世界来教毯子追去众生皆饱\n戏称命运九月买旧大件砍价\n批量备餐吉拉林加近看考拉\n沉鱼落雁自带面包健康讲座"
 }
