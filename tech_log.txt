@@ -13,3 +13,4 @@
 2026-12-27|暗色网页|iOS 27.3 (released 14 Dec 2026): Safari Adaptive Dark Mode darkens pages without their own dark theme|macrumors.com/2026/12/18/new-things-iphone-can-do-ios-27-3/
 2026-12-27|更新系统|keep phone and computer updated (safety item; no fresh device news within 48 h)|ACSC cyber.gov.au: update your devices
 2026-12-27|密码管家|use a password manager (safety item; no fresh device news within 48 h)|hacks_bank.txt (digital); ACSC cyber.gov.au
+2026-12-27|待机改版|iOS 27.3 (14 Dec 2026) reimagined StandBy: new Calendar and Weather faces, swipeable versions|apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates

@@ -10,3 +10,4 @@
 2026-12-27|女帅不输|gender and leadership effectiveness|女性领导被评效能不输男性|Paustian-Underdahl, Walker & Woehr 2014, J Applied Psychology meta-analysis (APA press release 30 Apr 2014)
 2026-12-27|共享领导|shared leadership|团队共担领导绩效更好|D'Innocenzo, Mathieu & Kukenberger 2016, Journal of Management, doi 10.1177/0149206314525205 (meta-analysis)
 2026-12-27|伦理领导|ethical leadership|领导讲伦理下属更信任更投入|Bedi, Alpaslan & Green 2016, Journal of Business Ethics 139:517-536 (meta-analysis of ethical leadership outcomes)
+2026-12-27|变革领导|transformational leadership|愿景激励型领导效果最稳|Judge & Piccolo 2004, Journal of Applied Psychology 89(5):755 (meta-analysis)

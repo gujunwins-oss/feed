@@ -1,56 +1,48 @@
 {
- "updated": "2026-12-27T00:23:00Z",
+ "updated": "2026-12-27T01:23:00Z",
  "day_type": "Sunday (home day)",
  "health_status": "ok",
  "items": [
   {
-   "title": "基辅遭袭",
-   "area": 2,
-   "category": "big news",
-   "source": "AP top stories via socialnews.xyz; Euronews bulletin via Yahoo",
-   "url": "https://www.socialnews.xyz/2026/12/26/ap-top-stories-december-26-video/",
-   "why": "圣诞停火结束后基辅再遭空袭"
-  },
-  {
-   "title": "京都知恩",
-   "area": "world",
-   "category": "world now",
-   "source": "知恩院",
-   "url": "https://www.chion-in.or.jp/special/joya",
-   "why": "知恩院今天下午两点试撞除夕大钟"
-  },
-  {
-   "title": "开放语音",
-   "area": "ai",
-   "category": "AI news",
-   "source": "nocode.mba",
-   "url": "https://www.nocode.mba/ai-release-tracker/2026/12",
-   "why": "开放人工智能十二月十八日发布实时语音新模型"
-  },
-  {
-   "title": "战争交响",
+   "title": "异端定档",
    "area": 5,
    "category": "game news",
-   "source": "RPG Site",
-   "url": "https://rpgsite.net/news/21805-tactical-rpsymphony-war-ii-dominion-set-to-release-in-2027-for-pc",
-   "why": "战棋角色扮演续作定于二零二七年登陆电脑"
+   "source": "RPG Site; Gematsu",
+   "url": "https://www.rpgsite.net/news/21725-warhammer-40k-dark-heresy-release-date-ps5-xbox-seriex-x-pc-steam-trailer",
+   "why": "猫头鹰的等距角色扮演新作明年一月二十八日上PC"
   },
   {
-   "title": "午饭照吃",
+   "title": "开放三维",
+   "area": "ai",
+   "category": "ai news",
+   "source": "nocode.mba AI release tracker",
+   "url": "https://www.nocode.mba/ai-release-tracker/2026/12",
+   "why": "开放人工智能限量推出能生成可编辑三维世界的新模型"
+  },
+  {
+   "title": "待机改版",
+   "area": "tech",
+   "category": "tech",
+   "source": "Apple Newsroom",
+   "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
+   "why": "系统二十七点三重做了待机显示的表盘"
+  },
+  {
+   "title": "阳光刺眼",
+   "area": 22,
+   "category": "weather",
+   "source": "Open-Meteo",
+   "url": "https://open-meteo.com",
+   "why": "雨停转晴，午后阳光强"
+  },
+  {
+   "title": "恢复渐好",
    "area": 19,
    "category": "health",
    "source": "intervals.icu",
    "url": "",
-   "why": "早餐后胃口差，午饭仍要吃"
-  },
-  {
-   "title": "血氧持平",
-   "area": 19,
-   "category": "health",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "近七天血氧均值与前七天相差不到百分之一"
+   "why": "近七天心率变异均值比前七天高"
   }
  ],
- "text": "正午火车细雨转晴基辅遭袭\n京都知恩午后试钟荷兰人家\n弗洛姆线夸父追日淡积云白\n时间可退午饭照吃做梦睡足\n压力不高多喝清水血氧持平\n不拉窗帘一路瀑布买了墨镜\n晴天棉花七天无理肘撑平板\n鹿式转髋二区慢练雨天备案\n黑五床垫自有品牌钥匙定位\n波塔灵顿跨年烟花我尽量来\n番茄落水退休讲座天地自然\n退步没位约源视频固定露面\n女术潜入锁骨美人老汉推车\n不会来了燕麦当筏讲者没退\n秽炁分散伞收就下暂无新讯\n人审定分间隔重复防他天价"
+ "text": "犹太十七阳光刺眼宜抚边疆\n奥克兰塔有人蹦极北欧婴儿\n卢卡城墙司马砸缸淡积云白\n时间可退静息略高买全麦包\n戴帽遮阳车里小睡恢复渐好\n户外午睡上面骑车缸主索赔\n晴天棉花七天无理相扑深蹲\n猫尾扭腰负重行走陪娃疯跑\n冬买空调拔掉待机合并出行\n印登特角浅滩戏水智能家居\n看见太阳公园烧烤炼精化气\n有求必拖发肯海照自带酒水\n对你独易媚骨天成时雨茶臼\n灯要重启八分钟前海鸥最饱\n炼气化神带镜就阴暂无新讯\n模拟口试祖父悖论停顿三秒"
 }

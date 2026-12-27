@@ -10,3 +10,4 @@
 2026-12-27|排周日程|按约束排出一周日程草案|general use of AI assistants for scheduling drafts
 2026-12-27|总结长文|把长文档压成几条要点|Anthropic docs: use cases, summarization (legal summarization guide)
 2026-12-27|改写邮件|把草稿邮件改成合适的语气和长度|Anthropic docs: prompt library and use cases (email drafting and rewriting)
+2026-12-27|整理相册|按人和事把照片整理进相册|Apple Newsroom 14 Dec 2026: Siri AI in 27.3 organizes photos into albums
