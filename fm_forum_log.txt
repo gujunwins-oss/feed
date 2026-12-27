@@ -29,3 +29,4 @@
 2026-12-28|清道夫制|classic tactic term (sweeper system); DLP newest video 9+ days old; no FM tactic post within 14 days found|fallback
 2026-12-28|三后卫制|classic tactic term (three at the back); no FM tactic post within 14 days found|fallback
 2026-12-28|三四三阵|classic formation 3-4-3; no dated FM tactic post within 14 days found; DLP newest video 9+ days old|fallback
+2026-12-28|四二四阵|classic formation 4-2-4; FM Scout tactic listing has nothing within 14 days|fallback
