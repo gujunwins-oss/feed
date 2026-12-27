@@ -22,3 +22,4 @@
 2026-12-27|燕云智聊|Where Winds Meet (燕云十六声) open-ended AI chat with NPCs; nothing new within window, least recent sourced item reused|Notebookcheck
 2026-12-27|双陆自学|lasting fact: TD-Gammon (1992) learned backgammon by self-play; nothing current
 2026-12-27|阿尔法星|lasting fact: DeepMind AlphaStar reached Grandmaster level in StarCraft II (Nature, 2019); nothing current not shown|Vinyals et al. 2019, Nature
+2026-12-27|雅达全胜|lasting fact: DeepMind Agent57 (2020) first to beat the human benchmark on all 57 Atari games|DeepMind blog Agent57, 31 Mar 2020

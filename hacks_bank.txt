@@ -38,3 +38,4 @@
 2026-12-27|kitchen|整颗自切|别买切好的果蔬自己切|CHOICE: Top ways to save money you never thought of
 2026-12-27|travel|合并出行|几件短途的事一次跑完|CHOICE: Top ways to save money you never thought of (cold engines burn more)
 2026-12-27|money|大件砍价|买大件开口讲价|CHOICE: Top ways to save money you never thought of
+2026-12-27|kids|备好娃包|前一晚收好托儿所的包|common sense (crowd); logistics with small children

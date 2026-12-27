@@ -225,3 +225,4 @@
 2026-12-27|31|定时起床|每天同一时间起床，周末也一样|10-health-core 强 item 4; Windred et al. 2024, Sleep 47(1):zsad253, https://doi.org/10.1093/sleep/zsad253; strong bank exhausted within 14 d, least recent used
 2026-12-27|31|定时入睡|每天同一时间上床，周末也一样|10-health-core 强 item 4; Windred et al. 2024, Sleep 47(1):zsad253, https://doi.org/10.1093/sleep/zsad253; strong bank exhausted within 14 d, least recent used
 2026-12-27|31|日行八千|天天走动，六十岁前每天八千到一万步|10-health-core 强 item 3; Paluch et al. 2022, Lancet Public Health 7(3):e219-e228, https://doi.org/10.1016/S2468-2667(21)00302-9
+2026-12-27|31|多吃豆类|多吃豆类，吃原样食物|10-health-core 强 item 1; Mediterranean-pattern evidence (PREDIMED, NEJM 2018 doi:10.1056/NEJMoa1800389)
