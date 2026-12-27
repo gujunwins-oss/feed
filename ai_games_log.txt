@@ -21,3 +21,4 @@
 2026-12-27|机胜刀塔|lasting fact: OpenAI Five beat Dota 2 world champions OG in April 2019|openai.com/research/openai-five-defeats-dota-2-world-champions
 2026-12-27|燕云智聊|Where Winds Meet (燕云十六声) open-ended AI chat with NPCs; nothing new within window, least recent sourced item reused|Notebookcheck
 2026-12-27|双陆自学|lasting fact: TD-Gammon (1992) learned backgammon by self-play; nothing current
+2026-12-27|阿尔法星|lasting fact: DeepMind AlphaStar reached Grandmaster level in StarCraft II (Nature, 2019); nothing current not shown|Vinyals et al. 2019, Nature

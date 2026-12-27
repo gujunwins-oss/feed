@@ -1,40 +1,40 @@
 {
- "updated": "2026-12-27T08:23:00Z",
+ "updated": "2026-12-27T09:23:00Z",
  "day_type": "home (Sunday)",
  "health_status": "ok",
  "items": [
   {
-   "title": "非斯老城 驴驮货进",
-   "area": "world",
-   "category": "world",
-   "source": "general knowledge of Fes el-Bali medina",
-   "url": "",
-   "why": "非斯周日上午九点多，老城窄巷靠驴骡运货"
+   "title": "绕月归来",
+   "area": "2",
+   "category": "history",
+   "source": "Wikipedia on this day",
+   "url": "https://en.wikipedia.org/wiki/Apollo_8",
+   "why": "1968年12月27日阿波罗八号绕月后返回地球"
   },
   {
-   "title": "黑暗异端",
+   "title": "战棋新作",
    "area": "5",
    "category": "game",
-   "source": "Owlcat Games",
-   "url": "https://owlcatgames.com",
-   "why": "等距视角角色扮演新作，最近的发售日在一月底"
+   "source": "Gematsu",
+   "url": "https://www.gematsu.com/2026/08/tactical-rpg-beaten-path-launches-in-2027-for-ps5-xbox-series-switch-and-pc",
+   "why": "战棋角色扮演游戏Beaten Path定于2027年登陆PC"
   },
   {
-   "title": "智谱开源",
-   "area": "ai",
-   "category": "ai",
-   "source": "Z.ai",
-   "url": "https://z.ai",
-   "why": "智谱开放新模型权重，四十八小时内没有更新的消息"
-  },
-  {
-   "title": "宜堵鼠洞",
-   "area": "almanac",
-   "category": "culture",
-   "source": "cnlunar",
+   "title": "恢复够好",
+   "area": "19",
+   "category": "health",
+   "source": "intervals.icu",
    "url": "",
-   "why": "今日黄历宜塞穴"
+   "why": "近七天心率变异高于前一周，恢复不错"
+  },
+  {
+   "title": "做梦渐少",
+   "area": "19",
+   "category": "health",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "近七天做梦睡眠比前七天少约三成"
   }
  ],
- "text": "师走廿七一切都好宜堵鼠洞\n非斯老城驴驮货进北欧婴儿\n卢卡城墙阿喀琉斯粉红凤头\n人能光合这周睡少九点前睡\n压力在退巴望冲坡体能渐降\n户外午睡上面骑车穿上高帮\n灰背粉胸午饭靠晒哥萨克蹲\n蜻蜓开腿挪威四四先坐直身\n四肢发沉灯塔熄灯野马分鬃\n空碗朝天抠门小玉今夕何夕\n定时入睡烤菜配虾西瓜正甜\n明日防晒一周定餐船都到家\n三潭印月接住霞光法宝随挑\n此是良辰六月买本薪后扣款\n两分钟办艾迪斯角崖顶看海\n鲜榨口感娃的剩饭家庭聚餐"
+ "text": "犹太十七今夜安稳绕月归来\n布达浴场池面冒烟北欧婴儿\n卢卡城墙三顾茅庐泉眼无声\n钟表会累先去刷牙恢复够好\n晚饭均衡早睡还债做梦渐少\n户外午睡上面骑车门口扫码\n树阴照水下午变慢握拳俯卧\n摊尸放松每分一组绳挂门边\n手心发暖灯塔熄灯南屏晚钟\n桌布鼓风阎魔爱爱豁然顿悟\n日行八千芦笋虾仁初物添寿\n明早出门洗好果蔬船都到家\n平沙落雁像要出海仇人我收\n彻底明白黑五床垫保险比价\n备用尿布朗斯代尔看大船进\n都挺好的纸碗见底年初健身"
 }
