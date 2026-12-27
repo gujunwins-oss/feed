@@ -182,3 +182,5 @@
 2026-12-27|奶奶的手|Grandma's Hands|Bill Withers|10|sample sources: the song Blackstreet sampled for No Diggity; artist not in library
 2026-12-27|铃木浪漫|Romance|Hiroshi Suzuki|moment|17:23 Sunday, family picnic over, evening winding down -> mellow 1970s Japanese jazz (album Cat); artist not in library
 2026-12-27|朝霞朝霞|Asayake|Casiopea|17|guitar-led Japanese fusion instrumental (1979), for his love of guitar instrumentals and game-style melody; artist not in library
+2026-12-27|迷雾迷雾|Misty|Erroll Garner|moment|18:23 Sunday, home-day evening after the family picnic, winding down toward bedtime -> slow 1950s jazz piano ballad; artist not in library
+2026-12-27|安吉莉娜|Angelina|Tommy Emmanuel|16|the idols' idols: the Australian fingerstyle guitarist that Gabriella Quevedo and many fingerstyle players learned from; gentle acoustic instrumental; artist not in library

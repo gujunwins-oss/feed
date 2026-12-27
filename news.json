@@ -1,40 +1,40 @@
 {
- "updated": "2026-12-27T06:23:00Z",
- "day_type": "Sunday (home day)",
+ "updated": "2026-12-27T07:23:00Z",
+ "day_type": "home (Sunday)",
  "health_status": "ok",
  "items": [
   {
-   "title": "宜做新衣",
-   "area": 2,
-   "category": "almanac",
-   "source": "cnlunar",
+   "title": "马特洪峰 雪道开放",
+   "area": "world",
+   "category": "world",
+   "source": "zermatt.ch",
+   "url": "https://www.zermatt.ch",
+   "why": "采尔马特周日上午九点多，雪季正开"
+  },
+  {
+   "title": "三月妖精",
+   "area": "5",
+   "category": "game",
+   "source": "Gematsu",
+   "url": "https://www.gematsu.com/2026/10/forge-of-the-fae-launches-in-march-2027",
+   "why": "回合制像素角色扮演游戏《Forge of the Fae》定于二〇二七年三月登陆PC"
+  },
+  {
+   "title": "持针女孩",
+   "area": "27",
+   "category": "recommend",
+   "source": "Cannes 2024 competition",
    "url": "",
-   "why": "今日黄历宜裁制"
+   "why": "二〇二四年戛纳主竞赛丹麦黑白片"
   },
   {
-   "title": "东京上野",
-   "area": 28,
-   "category": "world now",
-   "source": "Ameyoko year-end market",
-   "url": "",
-   "why": "东京年末阿美横町年货人潮"
-  },
-  {
-   "title": "武士妖怪",
-   "area": 5,
-   "category": "game news",
-   "source": "progameguides",
-   "url": "https://progameguides.com/news/shadow-of-the-road-gets-november-release-date/",
-   "why": "武士妖怪题材回合制战术角色扮演游戏"
-  },
-  {
-   "title": "身体回血",
-   "area": 19,
+   "title": "健康",
+   "area": "19",
    "category": "health",
    "source": "intervals.icu",
    "url": "",
-   "why": "心率变异七天均值明显高于前一周"
+   "why": "静息心率七天均值六十一，低于四周基线；准备度持平"
   }
  ],
- "text": "周日廿七傍晚晴好宜做新衣\n东京上野年货人潮北欧婴儿\n卢卡城墙守株待兔淡积云白\n人能光合身体回血压力回落\n睡眠欠账九点上床步数持平\n户外午睡上面骑车兔子外卖\n晴天棉花午饭靠晒俄式转体\n倒箭消肿金字塔组倒数就起\n绷脚再松灯塔熄灯龙安石庭\n风叠桌布伊娜塞拉白衣卿相\n少吃加工烤菜配虾凉水踩步\n傍晚出门饿就吃果船都到家\n雷峰夕照海收余光宴罢奉茶\n布衣大才年末买车电费比价\n一进一出皇后崖镇看黑灯塔\n闭门造车童年暑假防晒广告"
+ "text": "今日大安依旧晴好宜放牛羊\n马特洪峰雪道开放北欧婴儿\n卢卡城墙唐僧取经卷云细丝\n人能光合辛苦一天心率回落\n明早快走手机离床状态持平\n户外午睡上面骑车网上下载\n全是冰晶午饭靠晒手臂绕环\n垂身松背超级组练设个闹钟\n皱脸再松灯塔熄灯咳也一人\n浴盆里的纯情里昂一路风清\n定时起床烤菜配虾夏吃苦瓜\n现在好走半盘蔬菜船都到家\n祭侄文稿月亮打滑陪你喝奶\n安定升平黑五电视话费降档\n多备充电安格尔西河上划船\n铁杵成针公园野餐保险广告"
 }
