@@ -1,32 +1,32 @@
 {
- "updated": "2026-12-27T18:23:00Z",
+ "updated": "2026-12-27T19:23:00Z",
  "day_type": "Monday, daycare day (before he is up)",
  "health_status": "ok",
  "items": [
   {
-   "title": "首场电影",
+   "title": "宜泡个澡",
    "area": "2",
-   "category": "today_in_history",
-   "source": "Wikipedia on this day",
-   "url": "https://en.wikipedia.org/wiki/Grand_Caf%C3%A9_(Paris)",
-   "why": "1895年12月28日卢米埃尔兄弟在巴黎大咖啡馆首次公开售票放映电影"
+   "category": "almanac",
+   "source": "cnlunar (钦定协纪辨方书)",
+   "url": "",
+   "why": "今日老黄历只宜沐浴"
   },
   {
-   "title": "神界新作",
+   "title": "索拉续作",
    "area": "5",
    "category": "game",
-   "source": "news archive (least recent)",
-   "url": "",
-   "why": "拉瑞安的神界新作将在2027年PAX East首次展示玩法"
+   "source": "turnbasedlovers",
+   "url": "https://turnbasedlovers.com/lists/top-10-upcoming-isometric-turn-based-rpgs-to-watch-in-2027/",
+   "why": "索拉斯塔二代抢先体验中，正式版计划二零二七年"
   },
   {
-   "title": "末日概率",
+   "title": "开放新模",
    "area": "ai",
-   "category": "ai_term",
-   "source": "youth_bank",
-   "url": "",
-   "why": "行内词：对人工智能毁掉人类的概率估计"
+   "category": "ai_news",
+   "source": "thursdai",
+   "url": "https://thursdai.news/releases/2026-12",
+   "why": "开放人工智能本月发布新模型"
   }
  ],
- "text": "明日火险紫外爆表首场电影\n圣特尔莫古董市集西班牙人\n威尼斯冬倒拔垂柳离地越远\n钟表会累雾吞海面鸥声先醒\n窗帘泛白娃梦翻身睡眠渐短\n九点晚饭雾里人少绿化罚款\n影子越虚下午变慢高抬腿跑\n趾蹲松足间歇健走小到好笑\n左右换鼻数羊百只风神雷神\n雾把海折墨菲斯托拔茅连茹\n家人同吃剁椒蒸鱼饭后百步\n趁凉出门零食分装一只回头\n快雪时晴太阳拆开多睡押魂\n互相举荐年末买车记账一月\n只碰一次仙子乐园童话城堡\n稍等一下海豚睡觉天气预报"
+ "text": "明日火险紫外爆表宜泡个澡\n东京都厅年末收工西班牙人\n威尼斯冬闻鸡起舞天上浮云\n风能存着彩鹦抢枝露躲草尖\n水杯盛凉热在路上深睡渐长\n九点晚饭雾里人少物业来电\n斯须改变夏天取用侧撑练腰\n鞍式拉腿超级组练写进日历\n呬字长呼数羊百只独坐大雄\n云替太阳安静声波余光分人\n一周两练西蓝花虾夏吃大麦\n上午出门健康放前一只回头\n潇湘水云值个早班鼾声已录\n顺手帮人年中买电不买新物\n门口挂钩吉朗植园看百年树\n年终总结最早闹钟球员伤停"
 }

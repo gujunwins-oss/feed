@@ -24,3 +24,4 @@
 2026-12-27|克隆嗓音|AI voice-cloning scam warning (no fresh device news within 48 h)|Scamwatch AI scams guidance
 2026-12-27|照片备份|phone safety item (no fresh device news within 48 h)|ACSC cyber.gov.au: back up your files
 2026-12-28|核对登录|check the devices and recent sign-ins of important accounts (no fresh device news within 48 h)|ACSC cyber.gov.au account security
+2026-12-28|更新系统|phone safety item: install system updates (no fresh device news within 48 h)|ACSC cyber.gov.au: update your devices

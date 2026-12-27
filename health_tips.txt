@@ -227,3 +227,4 @@
 2026-12-27|31|日行八千|天天走动，六十岁前每天八千到一万步|10-health-core 强 item 3; Paluch et al. 2022, Lancet Public Health 7(3):e219-e228, https://doi.org/10.1016/S2468-2667(21)00302-9
 2026-12-27|31|多吃豆类|多吃豆类，吃原样食物|10-health-core 强 item 1; Mediterranean-pattern evidence (PREDIMED, NEJM 2018 doi:10.1056/NEJMoa1800389)
 2026-12-28|31|家人同吃|和家人朋友一起吃饭，真正联系|10-health-core 强 item 5; Holt-Lunstad et al. 2010, PLoS Medicine 7(7):e1000316, https://doi.org/10.1371/journal.pmed.1000316
+2026-12-28|31|一周两练|每周练两次力量|10-health-core 强 item 3; WHO 2020 physical activity guidelines (muscle-strengthening on 2+ days a week), https://www.who.int/publications/i/item/9789240015128
