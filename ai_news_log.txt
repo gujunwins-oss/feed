@@ -16,3 +16,4 @@
 2026-12-27|开放三维|OpenAI GPT-Ada (limited access, Voyager programme) creates editable 3D worlds, 21 Dec 2026 (nothing within 48 h not shown; most recent sourced not shown)|nocode.mba/ai-release-tracker/2026/12
 2026-12-27|一人公司|trend: one-person companies run with AI agents (youth bank A, 2026 sources); no new model within 48 h not already shown|youth_bank.txt
 2026-12-27|表演过剩|term of the trade: content feels staged (youth_bank group H); no AI story within 48 h not already shown|youth_bank.txt
+2026-12-27|网安模型|Google DeepMind Gemini Titanium, a frontier cyber-security model for approved partners (about 16 Dec 2026; nothing within 48 h not already shown; most recent sourced item not yet shown)|techtarget.com/news/google-debuts-helium-and-titanium-as-mistral-aims-at-chinese-vendors/886452/

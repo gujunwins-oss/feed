@@ -219,3 +219,4 @@
 2026-12-27|31|多吃绿叶|多吃绿叶蔬菜，每餐有一份|10-health-core 强 item 1 (多蔬菜); Aune et al. 2017 Int J Epidemiol 46(3):1029, doi 10.1093/ije/dyw319
 2026-12-27|31|吃到八分|吃到八分饱就停|https://doi.org/10.1016/S2213-8587(19)30151-2 (CALERIE 2, Kraus et al. 2019); 10-health-core 强 item 2; bank exhausted within 14 d, least recent used
 2026-12-27|31|一把坚果|每天吃一小把原味坚果|10-health-core 强 item 1 (nuts); Aune et al. 2016 BMC Medicine 14:207, https://doi.org/10.1186/s12916-016-0730-3; strong bank exhausted within 14 d, least recent idea used
+2026-12-27|31|常和人聚|和家人朋友常聚、常联系|10-health-core 强 item 5 (关系与社群); Holt-Lunstad, Smith & Layton 2010, PLoS Med 7(7):e1000316, https://doi.org/10.1371/journal.pmed.1000316

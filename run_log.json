@@ -1,5 +1,181 @@
 [
  {
+  "time": "2026-12-27T04:23:00Z (15:23 run)",
+  "day_type": "Sunday -> home-day rules",
+  "wake_gate": "UP (logs dated today; sleep synced)",
+  "rules_file": "watch-face-rules.md (modified 2026-12-26 07:04Z) downloaded whole, ends with END OF RULES",
+  "health": {
+   "facets": {
+    "sleep_7d_vs_prev7_pct": -17.3,
+    "hrv_7d_vs_prev7_pct": 66.5,
+    "rhr_7d_vs_prev7_pct": -3.6,
+    "stress_index_7d_vs_prev7_pct": -8.3,
+    "steps_7d_vs_prev7_pct": 2.5,
+    "readiness_today": 88,
+    "last_session": "walk 26 Dec; no new activity"
+   },
+   "finding": "recovery well above own baseline -> 状态在线; still hungry after a cured-meat picnic lunch -> 加份水果, 晚饭清淡; weekly sleep short, night feeder -> 九点熄灯; trend rotates to resting HR (-3.6%, under 5%) -> 静息持平",
+   "line1_subtopic": "恢复"
+  },
+  "weather": {
+   "source": "Open-Meteo forecast (retry after rate limit) and air quality; BOM Vic: Gippsland floods only; CFA Central moderate, no TFB",
+   "cell2": "紫外很强 (UV 8.8 at 15:00; UV turn after glare)",
+   "cell34": "强光护眼 (DNI 724-826 W/m2, cloud 13-40%)",
+   "pollen": "not read"
+  },
+  "calendar": {
+   "personal": "today's outings already started; nothing tomorrow -> calendar form 埃塞 (Ethiopian 4/18)",
+   "work": "fetched; no events"
+  },
+  "work": {
+   "gmail_48h": "no inbox mail in 48 h",
+   "cell25": "leadership 放任最差 (least recent)"
+  },
+  "line3": "hour 15 -> BIG NEWS; 听风的蚕 has no new video; alternation gives day's top story: Kyiv strikes after the ceasefire (AP + Euronews, 26 Dec) -> 基辅遭袭",
+  "searches": [
+   {
+    "area": 2,
+    "query": "world news December 27 2026 / top news December 26 2026 Reuters AP",
+    "top_results": [
+     "AP Top Stories 26 Dec",
+     "Euronews bulletin 26 Dec"
+    ],
+    "used": "基辅遭袭",
+    "rejected_because": null
+   },
+   {
+    "area": 5,
+    "query": "isometric CRPG news this week December 2026",
+    "top_results": [
+     "Revenge of the Firstborn (shown)",
+     "turnbasedlovers Dec 2026 lists"
+    ],
+    "used": null,
+    "rejected_because": "nothing new within 3 days"
+   },
+   {
+    "area": 5,
+    "query": "RPG game announcement release date December 27 2026",
+    "top_results": [
+     "RPGamer round-up 13-20 Dec",
+     "Sword & Fairy Twin Blades (shown)"
+    ],
+    "used": null,
+    "rejected_because": "already shown"
+   },
+   {
+    "area": "world",
+    "query": "哈尔滨冰雪大世界 2026 开园",
+    "top_results": [
+     "新华网 16 Dec 2026: 28th Ice-Snow World opens"
+    ],
+    "used": "哈市冰雪/冰雕满园",
+    "rejected_because": null
+   },
+   {
+    "area": "nearby",
+    "query": "Bellarine mini golf Wallington",
+    "top_results": [
+     "Bellarine Adventure Golf (Visit Geelong Bellarine)"
+    ],
+    "used": "沃灵顿镇/迷你高球",
+    "rejected_because": null
+   },
+   {
+    "area": "work",
+    "query": "university redundancies hiring December 2026",
+    "top_results": [
+     "THE pre-Christmas redundancy wave (2 Dec)",
+     "Nottingham (9 Dec)"
+    ],
+    "used": null,
+    "rejected_because": "older than 14 days"
+   },
+   {
+    "area": "ai",
+    "query": "AI model release announced December 26 2026",
+    "top_results": [
+     "TechTarget 21 Dec: Gemini Helium and Titanium"
+    ],
+    "used": "网安模型",
+    "rejected_because": null
+   },
+   {
+    "area": "fm",
+    "query": "FM27 tactic download December 2026 fmscout",
+    "top_results": [
+     "Central Lock 4-2-2-2 (1 Dec)"
+    ],
+    "used": null,
+    "rejected_because": "older than 14 days -> classic 四三三阵"
+   },
+   {
+    "area": "youth",
+    "query": "适我主义 年轻人 消费 含义",
+    "top_results": [
+     "chinanews 13 Jul 2026 (no definition)"
+    ],
+    "used": null,
+    "rejected_because": "meaning not confirmed -> 幽灵岗位 instead"
+   },
+   {
+    "area": "recommend",
+    "query": "第62届金马奖 最佳剧情片",
+    "top_results": [
+     "大濛 won best feature"
+    ],
+    "used": null,
+    "rejected_because": "mainland form 大蒙 ambiguous on the watch"
+   }
+  ],
+  "thoughts": {
+   "fresh": "poem 树影伸手/够到车门; 魔鬼辞典 家族聚会/近况答辩; 怪念头 (photo 13:29) 红桌布上/面包开会; 冷眼 烧烤区里/没人烧烤; singles 后人交费, 刚坐蚁来; plot 守株待兔/兔子外卖; pet line 瞄准海鸥",
+   "library": "story 恶龙退休 (3rd run); parallel 两个月亮 (3rd); others/places/cloud kept by schedule",
+   "live": "moments.md 13:29 used"
+  },
+  "corner": {
+   "circle": [
+    "家和事兴",
+    "吉人天相"
+   ],
+   "corner8": "随遇而安/怡然自得",
+   "corner1": "勇悦",
+   "idiom": "兔丝燕麦",
+   "explanation": "有名无实",
+   "pet": "悍匪贝丝",
+   "pet_line": "瞄准海鸥 (Space Beth guards the picnic from the gulls with her long gun)",
+   "zhenyan": "淡泊明志/宁静致远"
+  },
+  "scores": [
+   {
+    "item": "all cells",
+    "score": "4-5",
+    "replaced": [
+     "年货人潮 (shown 26 Dec)",
+     "欢乐时光 (ambiguous common phrase) -> 夜以继日",
+     "several RECOMMEND, anime and song picks already shown within their windows",
+     "恢复满格, 身体回血, 多喝白水 (shown within 24 h)",
+     "师走廿七 (shown today) -> 埃塞十八"
+    ]
+   }
+  ],
+  "notes": "Pools exhausted inside windows for when-to-buy, AI jobs, AI-prof, eating tricks, leadership: least-recent used. No youth item outside 5 days with a confirmed meaning: least recent 幽灵岗位.",
+  "checks": {
+   "grid21_40x4": true,
+   "grid21b_40x4": true,
+   "grid12_8x12": true,
+   "corner_shapes": true,
+   "simplified": true,
+   "no_fillers": true,
+   "no_dup_cells": true,
+   "guocui_differ": true,
+   "no_latin_digits_secrets": true,
+   "pairs_10_apart": true,
+   "privacy_scan": true,
+   "searches_logged": true
+  }
+ },
+ {
   "time": "2026-12-27T03:23:00Z (14:23 run)",
   "day_type": "Sunday -> home-day rules",
   "wake_gate": "UP (logs dated today; sleep synced)",
@@ -9150,169 +9326,6 @@
      "门铃未响 (poem within 30 days)",
      "清蒸鲈鱼, 鹰嘴豆泥 (dish within 30 days)",
      "日挂中天, 白衣苍狗, 狂野时代 (recommended within 30 days)"
-    ]
-   }
-  ],
-  "checks": {
-   "grid12": true,
-   "grid12b": true,
-   "grid21": true,
-   "grid21b": true,
-   "grid21_unique": true,
-   "pages_unique": true,
-   "corner": true,
-   "corner8": true,
-   "corner1": true,
-   "simplified": true,
-   "no_fillers_pointers": true,
-   "no_24h_repeats": true,
-   "privacy_scan": true,
-   "slot_check": true,
-   "fixed_layout": true,
-   "required_searches": true,
-   "read_all_files": true,
-   "wake_gate_quiet": true,
-   "pets_new_round_diff_source": true,
-   "idioms_new_30d": true,
-   "explore_new_20d": true,
-   "recommend_logged": true,
-   "songs_new_artists": true,
-   "festival_checked": true,
-   "pre_wake_cells_whole": true,
-   "logs_appended": true
-  }
- },
- {
-  "time": "2026-12-24T18:23:00Z",
-  "day_type": "Friday, Christmas Day, public holiday with family -> home-day rules",
-  "layout": "rules file 24 Dec 07:44Z",
-  "wake_gate": "not up (no log entry dated today, no sleep or steps synced for today) -> HEALTH cells are a four-cell poem on both pages and grid21 cells 9-12",
-  "health": {
-   "facets": {
-    "sleep_last_h": 6.99,
-    "sleep_7d_h": 6.79,
-    "sleep_28d_h": 7.16,
-    "hrv_7d": 36.71,
-    "hrv_28d": 26.36,
-    "rhr_7d": 59.57,
-    "rhr_28d": 64.07,
-    "steps_7d": 5804,
-    "steps_28d": 6771.07,
-    "ctl": 5.68,
-    "days_since_session": 5
-   },
-   "finding": "computed; not shown before he is up (last night's sleep not synced; recovery markers above baseline over 7 days; no session since 20 Dec, holiday so no nag)",
-   "line1_subtopic": null
-  },
-  "weather": {
-   "source": "AccuWeather (Open-Meteo daily limit exceeded); BOM RSS; CFA RSS",
-   "today": "13 now, max about 21, showers about 50% around 8 am then sunny, UV extreme around 1 pm, gusts to about 43 km/h",
-   "bom": "marine wind warning and Gippsland flood watch only; nothing for his area",
-   "cfa": "Central moderate, no Total Fire Ban",
-   "note": "no danger item before he is up"
-  },
-  "calendar": {
-   "personal": "fetched: kids outings Sat 26 and Sun 27 (previews ran Thursday; on the day from first run after up)",
-   "work": "fetched: no events"
-  },
-  "work": {
-   "gmail_48h": "tutor allocation question from a colleague already shown many times within 24h -> not repeated; rest notices",
-   "scholar_alerts": "none new"
-  },
-  "festival": "圣诞 (his own day): page A 圣诞快乐, page B 沙滩圣诞, compressed from the table lines",
-  "moment": "no unused moment within 3 hours",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news December 2026",
-    "top_results": [
-     "Swordhaven full launch target December",
-     "Owlcat Isometric Sale 2026",
-     "RPGamer round-up Dec 6-13 2026"
-    ],
-    "used": null,
-    "rejected_because": "nothing new within 7 days; FM cells filled by role names"
-   },
-   {
-    "area": 5,
-    "query": "Rock Paper Shotgun RPG news this week Pathfinder Pillars Baldur's Gate mod (site check RPS / PC Gamer)",
-    "top_results": [
-     "PC Gamer RPG tag pages",
-     "GamesRadar Pillars turn-based mode (older)"
-    ],
-    "used": null,
-    "rejected_because": "older than 7 days"
-   },
-   {
-    "area": 2,
-    "query": "Australia news 25 December 2026 markets oil RBA",
-    "top_results": [
-     "CommBank: Aussie shares flat, oil retreats on peace hopes (Dec 2026)",
-     "Westpac market outlook Dec 2026"
-    ],
-    "used": null,
-    "rejected_because": "no shock this week"
-   },
-   {
-    "area": 27,
-    "query": "坠落之声 戛纳 评审团奖 2025 Sound of Falling",
-    "top_results": [
-     "festival-cannes.com: Jury Prize ex aequo Sound of Falling",
-     "hk01 review 康城评审团奖《坠落之声》"
-    ],
-    "used": "坠落之声",
-    "rejected_because": null
-   }
-  ],
-  "thoughts": {
-   "fresh": "two pre-wake four-cell poems, two couplets, one 冷眼 pair (人人许愿/火鸡没份)",
-   "library": "humor bank, explore bank, chengyu, corner pools, 47 pool, dishes library, health core",
-   "live": "not used"
-  },
-  "corner": {
-   "circle": [
-    "紫气东来",
-    "吉祥如意"
-   ],
-   "corner8": "天降祥瑞/普天同庆",
-   "corner1": "爱梦",
-   "idioms": [
-    "十光五色|色彩缤纷",
-    "鹅行鸭步|慢慢踱步"
-   ],
-   "pets": [
-    "躺平青雉|冻住闹钟",
-    "楚云飞飞|楚某贺节"
-   ]
-  },
-  "contact": [
-   "肯",
-   "源"
-  ],
-  "recommend": {
-   "grid12": [
-    "坠落之声 (film 2025)",
-    "雪人兄弟 (game 1990)",
-    "新晴野望 (poem, 王维)",
-    "三月狮子 (anime)"
-   ],
-   "grid21b": [
-    "钟声颂歌 (moment: George Winston)",
-    "感觉良好 (new artist, angle 19: Nina Simone)"
-   ]
-  },
-  "scores": [
-   {
-    "item": "all 96 cells",
-    "score": "4-5",
-    "replaced": [
-     "蓦然回首 (recommended within 30 days)",
-     "古池蛙跃 (47 pool within 30 days)",
-     "黄莺渡谷 (fengyue within 30 days)",
-     "杏子正甜 (near-repeat of 杏子上市)",
-     "祝源圣诞 (near-repeat of 问源圣诞)",
-     "迪拜塔下/喷泉夜舞 (shows end before page B time)",
-     "家人闲坐, 云在青天, 行到水穷 pairs (within 24h)"
     ]
    }
   ],

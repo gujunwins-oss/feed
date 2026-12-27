@@ -1,40 +1,40 @@
 {
- "updated": "2026-12-27T03:23:00Z",
+ "updated": "2026-12-27T04:23:00Z",
  "day_type": "Sunday (home day)",
  "health_status": "ok",
  "items": [
   {
-   "title": "长子复仇",
-   "area": 5,
-   "category": "game news",
-   "source": "Turn Based Lovers",
-   "url": "https://turnbasedlovers.com/overview/announcing-a-5-year-in-the-making-isometric-rpg-revenge-of-the-firstborn-overview",
-   "why": "一款做了五年的等距视角角色扮演游戏公布"
-  },
-  {
-   "title": "达尔文航",
+   "title": "基辅遭袭",
    "area": 2,
-   "category": "today in history",
-   "source": "Wikipedia on this day (verified earlier today)",
-   "url": "https://en.wikipedia.org/wiki/Second_voyage_of_HMS_Beagle",
-   "why": "一八三一年这一天小猎犬号载达尔文启航"
+   "category": "big news",
+   "source": "AP Top Stories 26 Dec (socialnews.xyz); Euronews bulletin 26 Dec (Yahoo)",
+   "url": "https://www.socialnews.xyz/2026/12/26/ap-top-stories-december-26-video/",
+   "why": "圣诞停火结束后基辅再遭空袭"
   },
   {
-   "title": "压力渐降",
-   "area": 19,
-   "category": "health trend",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "压力指数近七天均值比前七天低约一成二"
+   "title": "哈市冰雪",
+   "area": 28,
+   "category": "world now",
+   "source": "新华网 2026-12-16",
+   "url": "https://www.xinhuanet.com/20261216/0abaf1d840944756ac3cff8db99ec984/c.html",
+   "why": "第二十八届冰雪大世界已开园，当地正午"
   },
   {
-   "title": "阳光刺眼",
-   "area": 22,
-   "category": "weather",
-   "source": "Open-Meteo",
-   "url": "",
-   "why": "午后日照强、云量少"
+   "title": "网安模型",
+   "area": 33,
+   "category": "AI news",
+   "source": "TechTarget 21 Dec 2026",
+   "url": "https://www.techtarget.com/news/google-debuts-helium-and-titanium-as-mistral-aims-at-chinese-vendors/886452/",
+   "why": "谷歌推出只给合作方用的网络安全大模型"
+  },
+  {
+   "title": "沃灵顿镇",
+   "area": 28,
+   "category": "nearby",
+   "source": "Visit Geelong Bellarine",
+   "url": "https://www.visitgeelongbellarine.com.au/products/bellarine-adventure-golf",
+   "why": "半岛上的迷你高尔夫，适合带娃"
   }
  ],
- "text": "冬月十九阳光刺眼达尔文航\n开普狮头摸黑登顶北欧婴儿\n卢卡城墙司马砸缸淡积云白\n两个月亮推车绕园明早刷坡\n带根黄瓜饭后漱口压力渐降\n户外午睡上面骑车缸主索赔\n晴天棉花失眠加倍空拳出击\n龙式压胯变速跑法习惯在先\n手放肚上恶龙退休表里皆示\n树荫挪步如来佛祖造化小儿\n一把坚果烤菜配虾绿豆解暑\n带上墨镜先吃蔬菜公主失业\n世界来教毯子追去众生皆饱\n戏称命运九月买旧大件砍价\n批量备餐吉拉林加近看考拉\n沉鱼落雁自带面包健康讲座"
+ "text": "埃塞十八紫外很强基辅遭袭\n哈市冰雪冰雕满园北欧婴儿\n卢卡城墙守株待兔淡积云白\n两个月亮状态在线加份水果\n晚饭清淡九点熄灯静息持平\n户外午睡上面骑车兔子外卖\n晴天棉花失眠加倍侧向弓步\n方形开臀日式健走一天拆三\n想象海边恶龙退休并无功德\n树影伸手悍匪贝丝兔丝燕麦\n常和人聚烤菜配虾黄瓜当季\n强光护眼切好蔬菜公主失业\n清明上河够到车门瞄准海鸥\n有名无实节礼买电买补充装\n胎压常查沃灵顿镇迷你高球\n家族聚会红桌布上烧烤区里"
 }

@@ -16,3 +16,4 @@
 2026-12-27|待机改版|iOS 27.3 (14 Dec 2026) reimagined StandBy: new Calendar and Weather faces, swipeable versions|apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates
 2026-12-27|长句密码|use long passphrases (safety item; no fresh device news within 48 h)|ACSC cyber.gov.au: passphrases
 2026-12-27|快递诈骗|fake parcel-delivery text scams (online safety item; no fresh device news within 48 h)|Scamwatch: parcel delivery scams
+2026-12-27|扫码诈骗|QR-code scam warning (online safety item; no fresh device news within 48 h)|Scamwatch: QR code scams
