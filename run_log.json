@@ -1,5 +1,163 @@
 [
  {
+  "time": "2026-12-27T02:23:00Z (13:23 run)",
+  "day_type": "Sunday -> home-day rules",
+  "wake_gate": "UP (logs dated today; sleep synced)",
+  "rules_file": "watch-face-rules.md (modified 2026-12-26 07:04Z) downloaded whole, ends with END OF RULES",
+  "health": {
+   "facets": {
+    "sleep_last_night_h": 7.25,
+    "sleep_7d_mean_h": 6.8,
+    "sleep_7d_vs_prev7_pct": -13.1,
+    "deep_7d_vs_prev7_pct": 52,
+    "hrv_last": 40,
+    "hrv_28d_mean": 28,
+    "steps_today": "not yet synced",
+    "last_session": "walk 26 Dec"
+   },
+   "finding": "weekly sleep short -> 今晚补觉; park buffet with roast chicken -> 鸡皮剥掉, 多拿沙拉; gentle 饭后慢走 (home day, no nagging); trend deep sleep up -> 深睡渐长",
+   "line1_subtopic": "睡眠"
+  },
+  "weather": {
+   "source": "Open-Meteo forecast and air quality (worked); BOM Vic warnings: Gippsland floods only",
+   "cell2": "紫外很强 (UV 8.8 at 15:00; glare had last turn)",
+   "cell34": "涂防晒霜 (UV trigger)"
+  },
+  "calendar": {
+   "personal": "today's 带娃 events already started; next personal event 29 Dec -> calendar date 波斯初六 (1405/10/6)",
+   "work": "fetched; no events"
+  },
+  "work": {
+   "gmail_48h": "no mail outside promotions/social",
+   "cell25": "leadership 真诚领导 (new bank item)"
+  },
+  "line3": "hour 13 -> big news turn, alternating to 听风的蚕 subject (中美芯片, 16 h old); Congo Ebola top story seen on one aggregator only, not shown",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news this week December 2026",
+    "top_results": [
+     "RPGamer round-up 6-13 Dec 2026",
+     "turnbasedlovers December 2026 list"
+    ],
+    "used": null,
+    "rejected_because": "nothing within 3 days"
+   },
+   {
+    "area": 5,
+    "query": "RPG game announced release date PC December 26 2026 / Wardens of Avalon / RPGamer round-up",
+    "top_results": [
+     "Wardens of Avalon 9 Feb 2027 (shown 05:23)",
+     "Wccftech best RPGs of 2026 (24 Dec)"
+    ],
+    "used": "年度仁王",
+    "rejected_because": null
+   },
+   {
+    "area": 2,
+    "query": "world news December 27 2026 / top news today",
+    "top_results": [
+     "urgent.news daily 27 Dec: Congo Ebola, Ecuador landslides"
+    ],
+    "used": null,
+    "rejected_because": "nothing that hits his money or safety; top story single-source"
+   },
+   {
+    "area": "ai",
+    "query": "AI model launch news December 26 2026",
+    "top_results": [
+     "thursdai releases Dec 2026 (latest 17 Dec)"
+    ],
+    "used": "一人公司 (trend)",
+    "rejected_because": null
+   },
+   {
+    "area": "work",
+    "query": "university professor hiring OR redundancies announced December 2026",
+    "top_results": [
+     "Nottingham staff update 9 Dec",
+     "THE tracker updated 19 Nov"
+    ],
+    "used": "暂无新讯",
+    "rejected_because": "older than 14 days"
+   },
+   {
+    "area": "fm",
+    "query": "Football Manager 27 tactic shared this week FM Scout December 2026",
+    "top_results": [
+     "FMB Central Lock 4-2-2-2 (1 Dec)"
+    ],
+    "used": "三五二阵 (fallback)",
+    "rejected_because": "no post within 14 days"
+   },
+   {
+    "area": "nearby",
+    "query": "Geelong Bellarine events this week December 2026 January 2027",
+    "top_results": [
+     "NYE fireworks (already shown 3x)"
+    ],
+    "used": "塔克莓山|自摘蓝莓",
+    "rejected_because": null
+   },
+   {
+    "area": "deals",
+    "query": "best time of year to buy running shoes Australia sale",
+    "top_results": [
+     "RunRepeat data analysis",
+     "Esquire AU EOFY sneaker sales"
+    ],
+    "used": "六月买鞋",
+    "rejected_because": null
+   }
+  ],
+  "thoughts": {
+   "fresh": "poem 鸥守餐桌/风翻纸盘; 套话 人来就行/记得带菜; 怪念头 (photo 12:48) 后备箱开/饭馆开张; 冷眼 家宴散场/碗比人多; singles 多劳多劳, 野餐起风; pet line 盗只鸡腿",
+   "library": "story 恶龙退休; parallel 两个月亮; others/places/plot/cloud kept by their schedules",
+   "live": "moments.md 12:48 used"
+  },
+  "corner": {
+   "circle": [
+    "安居乐业",
+    "心想事成"
+   ],
+   "corner8": "体有金光/覆映吾身",
+   "corner1": "犇乐",
+   "idiom": "宠辱偕忘",
+   "explanation": "荣辱全忘",
+   "pet": "帅楚留香",
+   "pet_line": "盗只鸡腿 (the gentleman thief eyes the drumsticks at the park feast)",
+   "zhenyan": "炼神还虚/还虚合道"
+  },
+  "scores": [
+   {
+    "item": "all cells",
+    "score": "4-5",
+    "replaced": [
+     "朗斯代尔, 吉朗植园, 皇后崖镇 (10-day window)",
+     "隔壁房间, 情感价值, 风流一代 (30-day)",
+     "平家物语, 小市民, 时光代理 (60-day)",
+     "影子传说, 古巴战士 (90-day)",
+     "吃亏是亏 (30-day)"
+    ]
+   }
+  ],
+  "notes": "Several pools exhausted inside their windows (guocui, seduction, fengyue, friends, recommend); least-recent items used as before. New bank items: 六月买鞋, 机器助教, 真诚领导, 翻译菜单; training pool grown with 高强间歇.",
+  "checks": {
+   "grid21_40x4": true,
+   "grid21b_40x4": true,
+   "grid12_8x12": true,
+   "corner_shapes": true,
+   "simplified": true,
+   "no_fillers": true,
+   "no_dup_cells": true,
+   "guocui_differ": true,
+   "no_latin_digits_secrets": true,
+   "pairs_10_apart": true,
+   "privacy_scan": true,
+   "searches_logged": true
+  }
+ },
+ {
   "time": "2026-12-27T01:23:00Z (12:23 run)",
   "day_type": "Sunday -> home-day rules",
   "wake_gate": "UP (logs dated today; sleep synced)",
@@ -9205,181 +9363,6 @@
      "劳宫静心, 毛虫松背, 鹿式松髋 (practice within 3 days)",
      "康纳瓦湖, 圣伦纳兹 (nearby within 10 days)",
      "忽冷忽热, 白鹤交颈, 窗中之月 (used today)"
-    ]
-   }
-  ],
-  "checks": {
-   "grid12": true,
-   "grid12b": true,
-   "grid21": true,
-   "grid21b": true,
-   "grid21_unique": true,
-   "pages_unique_no_cross": true,
-   "corner": true,
-   "corner8": true,
-   "corner1": true,
-   "simplified": true,
-   "no_fillers_pointers": true,
-   "no_24h_repeats": true,
-   "privacy_scan": true,
-   "slot_check": true,
-   "fixed_layout": true,
-   "health_first_subtopic_differs": true,
-   "logs_appended": true,
-   "required_searches": true,
-   "read_all_files": true,
-   "festival_none_today": true,
-   "pet_new_round_member_and_new_line": true,
-   "private_or_secret_in_public_file": false
-  }
- },
- {
-  "time": "2026-12-24T09:23:00Z",
-  "day_type": "Thursday, Christmas Eve, holiday with family -> home-day rules",
-  "layout": "rules file 24 Dec 07:44Z",
-  "wake_gate": "up; normal mix",
-  "health": {
-   "facets": {
-    "sleep_last_h": 6.99,
-    "sleep_scores_3n": [
-     44,
-     68,
-     80
-    ],
-    "hrv_7d": 28.7,
-    "hrv_28d": 24.4,
-    "rhr_7d": 60.3,
-    "rhr_28d": 64.5,
-    "steps_7d": 5416,
-    "steps_28d": 6894,
-    "ctl": "6.4 -> 5.8 over 5 days",
-    "last_activity": "2026-12-20 walk"
-   },
-   "finding": "20:23 wash-and-teeth cue first (subtopic 照顾); recovery good (three nights better, HRV up, resting HR down); afternoon coffee delayed sleep last night -> no coffee after lunch; Christmas meal tomorrow -> stop at 80 percent full; cold beach this afternoon -> warm foot bath; no movement nag (holiday)",
-   "line1_subtopic": "照顾"
-  },
-  "weather": {
-   "source": "Open-Meteo refused (daily limit); AccuWeather hourly; BOM RSS",
-   "tonight": "dry until about 1 am, thunderstorm 28-32% / rain 48-54% at 2-3 am, showers 54% around 8 am; gusts easing to about 20 km/h",
-   "bom": "severe weather only NE and East Gippsland; nothing for his area"
-  },
-  "calendar": {
-   "personal": "fetched: kids outings Sat 26 (preview runs only at first run and 18:23)",
-   "work": "fetched: no events"
-  },
-  "work": {
-   "gmail_48h": "one colleague staffing question already shown many times in 24h -> not repeated; rest notices",
-   "scholar_alerts": "none new"
-  },
-  "festival": "none today; 圣诞 tomorrow (no eve line)",
-  "moment": "no new moments.md line in last 3 hours",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news December 2026",
-    "top_results": [
-     "Swordhaven: Iron Conspiracy full launch December (turnbasedlovers)",
-     "Owlcat Isometric Sale 2026",
-     "Top 10 upcoming isometric RPGs 2027"
-    ],
-    "used": null,
-    "rejected_because": "FM role names fill the FM cells first"
-   },
-   {
-    "area": 5,
-    "query": "Owlcat Larian Obsidian RPG announcement Christmas 2026 Steam sale RPG Codex (site check RPG Codex)",
-    "top_results": [
-     "Larian Divinity reveal at TGA 2026",
-     "Divinity gameplay reveal for PAX East 2027"
-    ],
-    "used": null,
-    "rejected_because": "already known; FM cells priority"
-   },
-   {
-    "area": 2,
-    "query": "oil prices markets Australia Christmas Eve 2026 news",
-    "top_results": [
-     "Brent pre-Christmas moves",
-     "petrol savings for Christmas travellers"
-    ],
-    "used": null,
-    "rejected_because": "no shock"
-   },
-   {
-    "area": 27,
-    "query": "小川洋子 秘密结晶 中译本",
-    "top_results": [
-     "eslite 祕密結晶",
-     "Kodansha 密やかな結晶"
-    ],
-    "used": "秘密结晶",
-    "rejected_because": null
-   },
-   {
-    "area": 27,
-    "query": "漂流少年 Sonny Boy 动画 2021",
-    "top_results": [
-     "萌娘百科 漂流少年",
-     "bilibili 专栏"
-    ],
-    "used": "漂流少年",
-    "rejected_because": null
-   },
-   {
-    "area": 27,
-    "query": "Arvo Pärt Für Alina Alexander Malter ECM",
-    "top_results": [
-     "ECM Alina album",
-     "DG catalogue"
-    ],
-    "used": "Für Alina",
-    "rejected_because": null
-   },
-   {
-    "area": 27,
-    "query": "圣诞前夜 克莱门特·摩尔 诗",
-    "top_results": [
-     "平安夜 THE NIGHT BEFORE CHRISTMAS 英汉双语",
-     "poets.org A Visit from St. Nicholas"
-    ],
-    "used": "圣诞前夜",
-    "rejected_because": null
-   }
-  ],
-  "thoughts": {
-   "fresh": "poems 雷在远处/练习敲门, 低云拉来/一床棉被; 鸡汤 一劳永劳, 勤能背锅; 墨菲 刷完就饿; 冷眼 驯鹿出力/老人领功",
-   "library": "humor bank, explore bank, chengyu, corner pools, 47 pool, world scenes",
-   "live": "not used"
-  },
-  "corner": {
-   "circle": [
-    "一夜好眠",
-    "道法自然"
-   ],
-   "corner8": "一蓑烟雨/也无风雨",
-   "corner1": "悟静",
-   "idioms": [
-    "云天高谊|情谊极深",
-    "八面莹澈|洞察一切"
-   ],
-   "pets": [
-    "贪财丁修|牙比钱贵",
-    "静泽拉图|隐身守夜"
-   ]
-  },
-  "scores": [
-   {
-    "item": "all cells",
-    "score": "4-5",
-    "replaced": [
-     "情感价值, 狂野时代, 远山淡影, 隔壁房间, 日挂中天 (within 30 days)",
-     "落语心中, 奇诺之旅, 灰羽联盟 (within windows)",
-     "哥特王朝, 异兽魔都 (in interests)",
-     "吉诺佩蒂, 圣诞时光, 圣诞之歌 (songs already shown)",
-     "邮箱过节 (WORK line shown today)",
-     "沙堡/红桶 poem images (within 7 days)",
-     "摊尸放松, 倒箭消肿, 抱膝松腰 (practice within 3 days)",
-     "U盘三插 (Latin letter)"
     ]
    }
   ],

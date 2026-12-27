@@ -14,3 +14,4 @@
 2026-12-27|跳棋已解|lasting fact: Chinook project proved checkers is a draw with perfect play (Schaeffer et al. 2007, Science 317:1518)|doi 10.1126/science.1144079
 2026-12-27|街机自学|lasting fact: DeepMind DQN learned to play 49 Atari games from pixels (Mnih et al. 2015, Nature 518:529)|doi 10.1038/nature14236
 2026-12-27|自学挖钻|lasting fact: DeepMind DreamerV3 collected diamonds in Minecraft from scratch without human data (Hafner et al. 2025, Nature 640:647)|doi 10.1038/s41586-025-08744-2
+2026-12-27|外交机胜|lasting fact: Meta CICERO reached human-level play in the board game Diplomacy, top 10% of players (Meta FAIR 2022, Science 378:1067)|doi 10.1126/science.ade9097

@@ -1,48 +1,31 @@
 {
- "updated": "2026-12-27T01:23:00Z",
+ "updated": "2026-12-27T02:23:00Z",
  "day_type": "Sunday (home day)",
  "health_status": "ok",
  "items": [
   {
-   "title": "异端定档",
+   "title": "年度仁王",
    "area": 5,
    "category": "game news",
-   "source": "RPG Site; Gematsu",
-   "url": "https://www.rpgsite.net/news/21725-warhammer-40k-dark-heresy-release-date-ps5-xbox-seriex-x-pc-steam-trailer",
-   "why": "猫头鹰的等距角色扮演新作明年一月二十八日上PC"
+   "source": "Wccftech",
+   "url": "https://wccftech.com/wccftechs-best-role-playing-games-of-2026-a-stellar-year-for-turn-based-tactical-and-action-rpgs/",
+   "why": "仁王三入选年度最佳角色扮演游戏"
   },
   {
-   "title": "开放三维",
-   "area": "ai",
-   "category": "ai news",
-   "source": "nocode.mba AI release tracker",
-   "url": "https://www.nocode.mba/ai-release-tracker/2026/12",
-   "why": "开放人工智能限量推出能生成可编辑三维世界的新模型"
+   "title": "中美芯片",
+   "area": 2,
+   "category": "big news",
+   "source": "听风的蚕 video",
+   "url": "https://www.youtube.com/@zhuweiyi/videos",
+   "why": "视频主题：中美芯片性能差距"
   },
   {
-   "title": "待机改版",
-   "area": "tech",
-   "category": "tech",
-   "source": "Apple Newsroom",
-   "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
-   "why": "系统二十七点三重做了待机显示的表盘"
-  },
-  {
-   "title": "阳光刺眼",
-   "area": 22,
-   "category": "weather",
-   "source": "Open-Meteo",
-   "url": "https://open-meteo.com",
-   "why": "雨停转晴，午后阳光强"
-  },
-  {
-   "title": "恢复渐好",
+   "title": "今晚补觉",
    "area": 19,
    "category": "health",
    "source": "intervals.icu",
-   "url": "",
-   "why": "近七天心率变异均值比前七天高"
+   "why": "这一周平均睡眠比前一周短"
   }
  ],
- "text": "犹太十七阳光刺眼宜抚边疆\n奥克兰塔有人蹦极北欧婴儿\n卢卡城墙司马砸缸淡积云白\n时间可退静息略高买全麦包\n戴帽遮阳车里小睡恢复渐好\n户外午睡上面骑车缸主索赔\n晴天棉花七天无理相扑深蹲\n猫尾扭腰负重行走陪娃疯跑\n冬买空调拔掉待机合并出行\n印登特角浅滩戏水智能家居\n看见太阳公园烧烤炼精化气\n有求必拖发肯海照自带酒水\n对你独易媚骨天成时雨茶臼\n灯要重启八分钟前海鸥最饱\n炼气化神带镜就阴暂无新讯\n模拟口试祖父悖论停顿三秒"
+ "text": "波斯初六紫外很强中美芯片\n迪拜河湾木船早渡北欧婴儿\n卢卡城墙司马砸缸淡积云白\n两个月亮今晚补觉鸡皮剥掉\n多拿沙拉饭后慢走深睡渐长\n户外午睡上面骑车缸主索赔\n晴天棉花失眠加倍亚洲蹲坐\n半蝶拉腿高强间歇停远一点\n走路慢呼恶龙退休万物皆流\n鸥守餐桌帅楚留香宠辱偕忘\n吃到八分黑豆玉米夏饮酸奶\n涂防晒霜饿前备餐公主失业\n以逸待劳风翻纸盘盗只鸡腿\n荣辱全忘六月买鞋买丑果蔬\n物归原位塔克莓山自摘蓝莓\n人来就行后备箱开家宴散场"
 }

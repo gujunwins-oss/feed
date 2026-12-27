@@ -15,3 +15,4 @@
 2026-12-27|摆大巴车|classic tactic term (park the bus); FM Scout FM26 tactics listing gave no dated post within 14 days this run|fallback
 2026-12-27|盯人防守|classic tactic term (man-marking); no FM tactic post within 14 days found this run (The Central Lock 4-2-2-2 dated 1 Dec 2026)|fallback
 2026-12-27|四二三一|classic formation 4-2-3-1 (no FM tactic post within 14 days found this run; FM Scout listings undated)|fallback
+2026-12-27|三五二阵|classic formation 3-5-2 (no FM tactic post within 14 days found; FMB Central Lock dated 1 Dec; DLP videos 8+ days old)|fallback

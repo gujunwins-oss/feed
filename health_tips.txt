@@ -217,3 +217,4 @@
 2026-12-27|31|少盐少腌|少放盐，少吃腌制和加工肉|10-health-core 强 item 7 (减盐少腌; CKB, DASH low-sodium trial); bank exhausted within 14 days, least recent item used
 2026-12-27|31|每周吃鱼|每周吃几次鱼，代替部分红肉|10-health-core 强 item 1 (fish); Mozaffarian & Rimm 2006, JAMA 296(15):1885, doi 10.1001/jama.296.15.1885; strong bank exhausted within 14 days, least recent item used
 2026-12-27|31|多吃绿叶|多吃绿叶蔬菜，每餐有一份|10-health-core 强 item 1 (多蔬菜); Aune et al. 2017 Int J Epidemiol 46(3):1029, doi 10.1093/ije/dyw319
+2026-12-27|31|吃到八分|吃到八分饱就停|https://doi.org/10.1016/S2213-8587(19)30151-2 (CALERIE 2, Kraus et al. 2019); 10-health-core 强 item 2; bank exhausted within 14 d, least recent used
