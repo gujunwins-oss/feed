@@ -1,48 +1,56 @@
 {
- "updated": "2026-12-26T23:23:00Z",
+ "updated": "2026-12-27T00:23:00Z",
  "day_type": "Sunday (home day)",
  "health_status": "ok",
  "items": [
   {
-   "title": "黎明行者",
-   "area": 5,
-   "category": "game news",
-   "source": "Wccftech",
-   "url": "https://wccftech.com/wccftechs-best-role-playing-games-of-2026-a-stellar-year-for-turn-based-tactical-and-action-rpgs/amp/",
-   "why": "年度角色扮演游戏榜单给了九分"
+   "title": "基辅遭袭",
+   "area": 2,
+   "category": "big news",
+   "source": "AP top stories via socialnews.xyz; Euronews bulletin via Yahoo",
+   "url": "https://www.socialnews.xyz/2026/12/26/ap-top-stories-december-26-video/",
+   "why": "圣诞停火结束后基辅再遭空袭"
   },
   {
-   "title": "混元新版",
+   "title": "京都知恩",
+   "area": "world",
+   "category": "world now",
+   "source": "知恩院",
+   "url": "https://www.chion-in.or.jp/special/joya",
+   "why": "知恩院今天下午两点试撞除夕大钟"
+  },
+  {
+   "title": "开放语音",
    "area": "ai",
    "category": "AI news",
    "source": "nocode.mba",
    "url": "https://www.nocode.mba/ai-release-tracker/2026/12",
-   "why": "腾讯十二月二十四日发布开源新模型"
+   "why": "开放人工智能十二月十八日发布实时语音新模型"
   },
   {
-   "title": "恢复不错",
+   "title": "战争交响",
+   "area": 5,
+   "category": "game news",
+   "source": "RPG Site",
+   "url": "https://rpgsite.net/news/21805-tactical-rpsymphony-war-ii-dominion-set-to-release-in-2027-for-pc",
+   "why": "战棋角色扮演续作定于二零二七年登陆电脑"
+  },
+  {
+   "title": "午饭照吃",
    "area": 19,
    "category": "health",
    "source": "intervals.icu",
    "url": "",
-   "why": "心率变异四十，高于近四周均值二十八"
+   "why": "早餐后胃口差，午饭仍要吃"
   },
   {
-   "title": "细雨午停",
-   "area": 22,
-   "category": "weather",
-   "source": "met.no",
+   "title": "血氧持平",
+   "area": 19,
+   "category": "health",
+   "source": "intervals.icu",
    "url": "",
-   "why": "上午小雨，中午后转晴"
-  },
-  {
-   "title": "今雨新知",
-   "area": 25,
-   "category": "idiom",
-   "source": "库",
-   "url": "",
-   "why": "比喻新近结交的朋友"
+   "why": "近七天血氧均值与前七天相差不到百分之一"
   }
  ],
- "text": "正午火车细雨午停三千半吉\n里约基督夜里发光荷兰人家\n弗洛姆线夸父追日淡积云白\n时间可退恢复不错睡足七时\n坚果达标焦肉剪掉步数持平\n不拉窗帘一路瀑布买了墨镜\n晴天棉花七天无理仰卧抬腿\n鞋带松臀单车冲刺不等心情\n六月买本比单位价门口挂钩\n十三海滩看冲浪手满减活动\n燕麦下雪救生员们云在青天\n发家致负给卡发图轮流请客\n海量撒网抬眼看人缱绻相申\n先涨再减落满番茄很少下水\n水在瓶中肉熟雨来暂无新讯\n用须声明公地悲剧不明别先"
+ "text": "正午火车细雨转晴基辅遭袭\n京都知恩午后试钟荷兰人家\n弗洛姆线夸父追日淡积云白\n时间可退午饭照吃做梦睡足\n压力不高多喝清水血氧持平\n不拉窗帘一路瀑布买了墨镜\n晴天棉花七天无理肘撑平板\n鹿式转髋二区慢练雨天备案\n黑五床垫自有品牌钥匙定位\n波塔灵顿跨年烟花我尽量来\n番茄落水退休讲座天地自然\n退步没位约源视频固定露面\n女术潜入锁骨美人老汉推车\n不会来了燕麦当筏讲者没退\n秽炁分散伞收就下暂无新讯\n人审定分间隔重复防他天价"
 }

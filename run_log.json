@@ -1,5 +1,172 @@
 [
  {
+  "time": "2026-12-27T00:23:00Z (11:23 run)",
+  "day_type": "Sunday -> home-day rules",
+  "wake_gate": "UP (already up since 08:19; logs dated today)",
+  "rules_file": "watch-face-rules.md (modified 2026-12-26 07:04Z) downloaded whole, ends with END OF RULES",
+  "health": {
+   "facets": {
+    "sleep_last_night_h": 7.25,
+    "rem_min": 84,
+    "deep_share_pct": 5.8,
+    "hrv_7d_vs_prev7_pct": 66.5,
+    "rhr_7d_vs_prev7_pct": -3.6,
+    "sleep_7d_vs_prev7_pct": -17.3,
+    "spo2_7d_vs_prev7_pct": 0.5,
+    "baevsky_today_vs_28d": "7.17 vs 7.76",
+    "last_session": "walk 26 Dec, 26 min; no new activity since last run, streams unchanged (computed at earlier runs)"
+   },
+   "finding": "low appetite before the park lunch -> 午饭照吃 (subtopic 饮食, differs from 恢复/睡眠); REM sleep good 做梦睡足; stress index under own baseline 压力不高; outing hydration 多喝清水; trend rotates to SpO2 血氧持平; home day so no movement nagging",
+   "line1_subtopic": "饮食"
+  },
+  "weather": {
+   "source": "Open-Meteo forecast and air-quality APIs (worked this run); BOM no warning for his area (Gippsland floods only); CFA Central no TFB",
+   "now": "drizzle (code 51), clearing by 13:00, UV 8.8 at 15:00, us_aqi about 26",
+   "cell2": "细雨转晴",
+   "cell34": "带伞出门 (rain now)"
+  },
+  "calendar": {
+   "personal": "带娃 steam train 12:00 within 75 min -> 正午火车",
+   "work": "fetched; no events"
+  },
+  "work": {
+   "gmail_48h": "no important unreplied mail; no scholar alerts",
+   "cell25": "leadership 伦理领导 (new bank item, Bedi et al. 2016 meta-analysis)"
+  },
+  "line3": "hour 11 -> BIG NEWS; 听风的蚕 has no new video (newest 12.26 subjects already shown) so alternation gives the day's top story: Kyiv strikes after the Christmas ceasefire (AP roundup + Euronews bulletin, 26 Dec 2026) -> 基辅遭袭",
+  "searches": [
+   {
+    "area": 2,
+    "query": "world news December 27 2026",
+    "top_results": [
+     "2025 pages mostly"
+    ],
+    "used": null,
+    "rejected_because": "undated or 2025"
+   },
+   {
+    "area": 2,
+    "query": "\"December 26, 2026\" news top story (extended)",
+    "top_results": [
+     "AP Top Stories December 26 (socialnews.xyz, 26 Dec 2026)",
+     "Euronews bulletin 26 Dec 2026 (Yahoo)"
+    ],
+    "used": "基辅遭袭",
+    "rejected_because": null
+   },
+   {
+    "area": 5,
+    "query": "isometric CRPG news December 2026",
+    "top_results": [
+     "Wolcen II roadmap (worthplaying 7 Dec 2026)",
+     "Owlcat isometric sale 2026"
+    ],
+    "used": null,
+    "rejected_because": "nothing within 3 days"
+   },
+   {
+    "area": 5,
+    "query": "PC RPG strategy game announced release date news December 26 2026",
+    "top_results": [
+     "Symphony of War II: Dominion 2027 (rpgsite)",
+     "Tactics Wanderer (shown)"
+    ],
+    "used": "战争交响",
+    "rejected_because": null
+   },
+   {
+    "area": "ai",
+    "query": "new AI model release announced December 27 2026",
+    "top_results": [
+     "nocode.mba tracker (updated 26 Dec)",
+     "thursdai.news Dec 2026"
+    ],
+    "used": "开放语音 (GPT-Live-1.2, 18 Dec; newest not yet shown)",
+    "rejected_because": null
+   },
+   {
+    "area": "work",
+    "query": "university job cuts OR hiring professors news December 2026",
+    "top_results": [
+     "THE pre-Christmas redundancy wave (2 Dec 2026)"
+    ],
+    "used": "暂无新讯",
+    "rejected_because": "older than 14 days"
+   },
+   {
+    "area": "fm",
+    "query": "FM27 tactic shared December 2026",
+    "top_results": [
+     "The Central Lock 4-2-2-2 (1 Dec 2026)",
+     "FM27 patch 27.2.0 (shown)"
+    ],
+    "used": "盯人防守 (classic term fallback)",
+    "rejected_because": "no post within 14 days"
+   },
+   {
+    "area": "world",
+    "query": "知恩院 除夜の鐘 試し撞き 12月27日 2026",
+    "top_results": [
+     "chion-in.or.jp/special/joya: 令和8年12月27日(日)14:00 試し撞き"
+    ],
+    "used": "京都知恩/午后试钟",
+    "rejected_because": null
+   },
+   {
+    "area": "news",
+    "query": "Japan heavy snow flights trains cancelled 26 December 2026",
+    "top_results": [
+     "older-year pages"
+    ],
+    "used": null,
+    "rejected_because": "no second dated report"
+   }
+  ],
+  "thoughts": {
+   "fresh": "poem 长桌铺开/海风先坐; 怪念头 from 08:55 photo moment 番茄落水/燕麦当筏; 冷眼 退休讲座/讲者没退; 套话翻译 我尽量来/不会来了; singles 退步没位, 伞收就下 (bank singles all used within 14 days); pet line 伞撑三米",
+   "library": "story 导航说到 (3rd run); plot, cloud, parallel, others, places kept per their schedules; chengyu 胜友如云",
+   "live": "moments.md 08:55 used"
+  },
+  "corner": {
+   "circle": [
+    "道法自然",
+    "一念放下"
+   ],
+   "corner8": "正气存内/邪不可干",
+   "corner1": "觉和",
+   "idiom": "胜友如云|良友满座",
+   "explanation": "许多良友聚集一处",
+   "pet": "高挑夫人",
+   "pet_line": "伞撑三米 (the 2.9 m castle lady holds the umbrella over the family table in the drizzle)",
+   "zhenyan": "天地自然/秽炁分散"
+  },
+  "scores": [
+   {
+    "item": "all cells",
+    "score": "4-5",
+    "replaced": [
+     "many recommend, poem, anime, mantra and humour picks already shown inside their windows replaced (由岛至岛, 夏日南亭, 乒乓, 日挂中天, 秘密特工, 雪山大地, 朝花夕誓, 东京教父, 失马无福, 电梯刚走, 随处作主, 一蓑烟雨, 平安喜乐)",
+     "health-core strong items all used within 14 days -> least recent 每周吃鱼"
+    ]
+   }
+  ],
+  "notes": "activity streams not re-fetched: no new activity since the previous run. TRAINING pool not grown this run (二区慢练 is one of the last unshown items).",
+  "checks": {
+   "grid21_40x4": true,
+   "grid21b_40x4": true,
+   "corner_shapes": true,
+   "simplified": true,
+   "no_fillers": true,
+   "no_dup_cells": true,
+   "guocui_differ": true,
+   "grid12_8x12": true,
+   "pairs_10_apart": true,
+   "privacy_scan": true,
+   "searches_logged": true,
+   "no_24h_repeats": "true except persistent cells by rule (event, weather action, 别人活法, 落脚与远方, 云, 平行世界, 魔改, story) and 暂无新讯"
+  }
+ },
+ {
   "time": "2026-12-26T23:23:00Z (10:23 run)",
   "day_type": "Sunday -> home-day rules",
   "wake_gate": "UP (logs dated today after 08:19; sleep synced)",
@@ -9178,172 +9345,6 @@
      "贝尔斯滩, 安格尔西 (nearby within 10 days)",
      "白鹭觅食 (dark in Kyoto at that hour)",
      "平家物语, 曼波五号, 和平小品, 地球冒险 (already shown)"
-    ]
-   }
-  ],
-  "checks": {
-   "grid12": true,
-   "grid12b": true,
-   "grid21": true,
-   "grid21b": true,
-   "grid21_unique": true,
-   "pages_unique_no_cross": true,
-   "corner": true,
-   "corner8": true,
-   "corner1": true,
-   "simplified": true,
-   "no_fillers_pointers": true,
-   "no_24h_repeats": true,
-   "privacy_scan": true,
-   "slot_check": true,
-   "fixed_layout": true,
-   "health_first_subtopic_differs": true,
-   "logs_appended": true,
-   "required_searches": true,
-   "read_all_files": true,
-   "festival_none_today": true,
-   "pet_new_round_member_and_new_line": true,
-   "private_or_secret_in_public_file": false
-  }
- },
- {
-  "time": "2026-12-24T07:23:00Z",
-  "day_type": "Thursday, Christmas Eve, holiday with family -> home-day rules",
-  "layout": "rules file 24 Dec 06:22Z",
-  "wake_gate": "up (logs since 08:45); normal mix",
-  "health": {
-   "facets": {
-    "sleep_last_h": 6.99,
-    "sleep_scores_3n": [
-     44,
-     68,
-     80
-    ],
-    "hrv_7d": 28.7,
-    "hrv_28d": 24.4,
-    "rhr_7d": 60.3,
-    "rhr_28d": 64.5,
-    "steps_7d": 5416,
-    "steps_28d": 6894,
-    "last_activity": "2026-12-20"
-   },
-   "finding": "evening verdict: sleep improving three nights running; chilled at the windy beach in a T-shirt with a runny nose -> warm water, hot shower, early night; floss due (last logged 21 Dec); small dessert portion at the Christmas Eve meal; home/holiday day so no movement nag",
-   "line1_subtopic": "饮食 (grid12 page A: 甜点小份; grid21: 温水润喉)"
-  },
-  "weather": {
-   "source": "Open-Meteo refused (daily limit); AccuWeather used; BOM RSS; CFA RSS",
-   "tonight": "min about 12, thunderstorm possible before dawn (about 50%)",
-   "tomorrow": "max about 21, showers, UV extreme",
-   "bom": "marine wind warning; flood watch Gippsland (not this area)",
-   "cfa": "Central moderate, no TFB",
-   "asthma": "forecast page not reachable; skipped"
-  },
-  "calendar": {
-   "personal": "fetched: no events next 3 days",
-   "work": "fetched: no events"
-  },
-  "work": {
-   "gmail_48h": "one colleague staffing question already shown within 24h, not repeated; rest notices",
-   "scholar_alerts": "none new"
-  },
-  "festival": "no row for 24 Dec (圣诞 is tomorrow; no eve line by rule)",
-  "moment": "16:36 beach red-bucket photo used for page-A 怪念头 pair",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news this week December 2026",
-    "top_results": [
-     "Revenge of the Firstborn announcement (turnbasedlovers)",
-     "New Turn-Based RPGs to Play Dec 12 2026",
-     "RPGamer round-up Dec 6-13"
-    ],
-    "used": null,
-    "rejected_because": "nothing new within 7 days fit; FM cells filled by role names"
-   },
-   {
-    "area": 5,
-    "query": "Pathfinder Rogue Trader Owlcat Pillars of Eternity update announcement December 2026 (site check: RPGWatch/RPGamer)",
-    "top_results": [
-     "Rogue Trader final DLC launched 8 Dec",
-     "Owlcat 2027 updates"
-    ],
-    "used": null,
-    "rejected_because": "older than 7 days or already shown"
-   },
-   {
-    "area": 5,
-    "query": "RPGWatch news December 24 2026",
-    "top_results": [
-     "RPGamer Round-Up Dec 13-20",
-     "New Release Round-Up Dec 17"
-    ],
-    "used": null,
-    "rejected_because": "no new CRPG item"
-   },
-   {
-    "area": 2,
-    "query": "Australia RBA interest rate oil price markets news 24 December 2026",
-    "top_results": [
-     "RBA holds at 4.85%",
-     "RBA minutes keep hikes and cuts in play"
-    ],
-    "used": null,
-    "rejected_because": "no shock this week"
-   },
-   {
-    "area": 27,
-    "query": "第62届金马奖 得奖名单 最佳剧情片 2025",
-    "top_results": [
-     "大蒙 best film"
-    ],
-    "used": null,
-    "rejected_because": "大蒙 shown within 30 days; used 风流一代 (Cannes 2024 competition) instead"
-   },
-   {
-    "area": 27,
-    "query": "2026年 冷门 高分 动画 推荐",
-    "top_results": [
-     "slashfilm best anime 2026",
-     "AV Club winter 2026"
-    ],
-    "used": null,
-    "rejected_because": "used 海兽之子 (not in logs or interests)"
-   }
-  ],
-  "thoughts": {
-   "fresh": "poems 李子挨杏/挤出夏天, 白昼拖长/等着驯鹿, 红桶装风/沙堡侧耳; 怪念头 红桶舀海/海没变少; 冷眼 节日团圆/洗碗最多; 鸡汤 始于堵车, 三思后忘, 吃亏是亏",
-   "library": "humor bank, explore bank, chengyu, corner pools, 47 pool, dishes library",
-   "live": "not used"
-  },
-  "corner": {
-   "circle": [
-    "心神安宁",
-    "清静无为"
-   ],
-   "corner8": "落霞孤鹜/秋水长天",
-   "corner1": "令闲",
-   "idioms": [
-    "木本水源|事物根本",
-    "落纸云烟|书法高妙"
-   ],
-   "pets": [
-    "冰冷卡妙|这也叫冷",
-    "葛城美里|噗哈开饭"
-   ]
-  },
-  "scores": [
-   {
-    "item": "all cells",
-    "score": "4-5",
-    "replaced": [
-     "大蒙, 春宵苦短 (within 30 days)",
-     "反向鸡汤 single-cell bank exhausted in 14 days -> new lines",
-     "冷眼旁观 bank exhausted -> new pair",
-     "泡脚驱寒 (near 泡脚助眠 within 7 days)",
-     "先吃蔬菜-type tip (used today)",
-     "萨菲罗斯 (roster version serves Aerith; line did not fit)",
-     "刚加就降 (unclear)",
-     "红桶装风 moved off grid12 page A (same image as the moment pair)"
     ]
    }
   ],

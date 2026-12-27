@@ -12,3 +12,4 @@
 2026-12-27|百灵新版|Ant Group Ling-3.3-flash open-weight multimodal model, 26 Dec 2026 (one tracker source; nothing with two reports in 48 h, most recent sourced not shown)|nocode.mba/ai-release-tracker/2026/12
 2026-12-27|月暗新版|Moonshot AI Kimi K3.2 Flash, 22 Dec 2026 (nothing within 48 h not shown; most recent sourced not shown)|nocode.mba/ai-release-tracker/2026/12
 2026-12-27|混元新版|Tencent Hy4.1 flash open-weight model, 24 Dec 2026 (nothing within 48 h not shown; most recent sourced not shown)|nocode.mba/ai-release-tracker/2026/12; hy.tencent.com/model/hy-model/update-log
+2026-12-27|开放语音|OpenAI GPT-Live-1.2 realtime voice model, 18 Dec 2026 (nothing within 48 h not already shown; most recent sourced item not yet shown)|nocode.mba/ai-release-tracker/2026/12; openai.com/index/introducing-gpt-live-1-2/
