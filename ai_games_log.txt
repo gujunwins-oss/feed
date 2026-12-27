@@ -18,3 +18,4 @@
 2026-12-27|星际宗师|lasting fact: DeepMind AlphaStar reached Grandmaster level in StarCraft II (Vinyals et al. 2019, Nature 575:350)|doi 10.1038/s41586-019-1724-z
 2026-12-27|扑克机胜|lasting fact: CMU Libratus beat top professionals at heads-up no-limit Texas hold'em, Jan 2017 (Brown & Sandholm 2018, Science 359:418)|doi 10.1126/science.aao1733
 2026-12-27|围棋自学|lasting fact: DeepMind AlphaGo Zero learned Go from self-play alone, without human games (Silver et al. 2017, Nature 550:354)|doi 10.1038/nature24270
+2026-12-27|机胜刀塔|lasting fact: OpenAI Five beat Dota 2 world champions OG in April 2019|openai.com/research/openai-five-defeats-dota-2-world-champions

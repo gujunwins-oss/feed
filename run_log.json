@@ -1,5 +1,150 @@
 [
  {
+  "time": "2026-12-27T06:23:00Z (17:23 run)",
+  "day_type": "Sunday -> home-day rules",
+  "wake_gate": "UP (logs dated today; sleep synced)",
+  "rules_file": "watch-face-rules.md (modified 2026-12-27 05:40Z) downloaded whole, ends with END OF RULES; new NEWS MUST SHOW WHAT IS NEW and ONLY NEWS THAT TOUCHES HIS LIFE applied",
+  "health": {
+   "facets": {
+    "sleep_last_night_h": 7.25,
+    "sleep_7d_vs_prev7_pct": -13.1,
+    "hrv_7d_vs_prev7_pct": 61.4,
+    "stress_index_7d_vs_prev7_pct": -11.8,
+    "steps_7d_vs_prev7_pct": -1.2,
+    "readiness_today": 88
+   },
+   "finding": "HRV 7-day mean well above prior week -> 身体回血; stress index down -> 压力回落; 7-day sleep 13% below prior week -> 睡眠欠账 with move 九点上床; trend rotates to steps (-1.2%) -> 步数持平; home day, no movement nagging",
+   "line1_subtopic": "恢复"
+  },
+  "weather": {
+   "source": "Open-Meteo forecast rate-limited after two retries -> api.met.no fallback (cloud ~30%, wind ~22 km/h, no rain); Open-Meteo air quality us_aqi 28; BOM Vic: Gippsland flood items only",
+   "cell2": "傍晚晴好 (nothing on the list; pollen not read so plain sky words)",
+   "cell34": "傍晚出门 (no trigger due; best time outside)"
+  },
+  "calendar": {
+   "personal": "today's outings already started; next event 29 Dec (not today/tomorrow) -> calendar form 公历 周日廿七",
+   "work": "fetched; no events"
+  },
+  "work": {
+   "gmail_48h": "no important mail (IT notice, forum notice)",
+   "cell25": "leadership 女帅不输"
+  },
+  "line3": "hour 17 odd -> BIG NEWS: no rate decision, property rule or 3% market day; no world story passes ONLY NEWS THAT TOUCHES HIS LIFE; 听风的蚕 newest video (12.26 chips) already shown today -> ALMANAC (cnlunar 裁制) 宜做新衣",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news December 27 2026",
+    "top_results": [
+     "Owlcat Isometric Sale (not current)",
+     "Revenge of the Firstborn (shown)"
+    ],
+    "used": null,
+    "rejected_because": "nothing new within 3 days"
+   },
+   {
+    "area": 5,
+    "query": "PC RPG release date announced December 2026",
+    "top_results": [
+     "Wardens of Avalon 9 Feb 2027 (action RPG)",
+     "Tainted Grail spring 2027 (shown)"
+    ],
+    "used": null,
+    "rejected_because": "action RPG / already shown"
+   },
+   {
+    "area": 5,
+    "query": "turn-based RPG PC release date announced this week December 2026",
+    "top_results": [
+     "Shadow of the Road November release (progameguides)"
+    ],
+    "used": "武士妖怪",
+    "rejected_because": null
+   },
+   {
+    "area": 2,
+    "query": "world news December 27 2026",
+    "top_results": [
+     "no world-scale event affecting Australia"
+    ],
+    "used": null,
+    "rejected_because": "fails ONLY NEWS THAT TOUCHES HIS LIFE"
+   },
+   {
+    "area": "ai",
+    "query": "AI model launch news December 27 2026",
+    "top_results": [
+     "thursdai December releases",
+     "fourweekmba"
+    ],
+    "used": null,
+    "rejected_because": "nothing within 48 h not already shown -> term 万事问机"
+   },
+   {
+    "area": "nearby",
+    "query": "Bellarine Peninsula events this week December 2026",
+    "top_results": [
+     "NYE fireworks (already shown 3+ times)"
+    ],
+    "used": null,
+    "rejected_because": "event showing limit reached"
+   },
+   {
+    "area": "video",
+    "query": "YouTube @zhuweiyi @chinesefoodtour @madcatclan @TheDeepLyingPlaymaker",
+    "top_results": [
+     "zhuweiyi 12.26 chips (20 h, shown today)",
+     "others older than window"
+    ],
+    "used": null,
+    "rejected_because": "no new video in window"
+   }
+  ],
+  "thoughts": {
+   "fresh": "poem 风叠桌布/海收余光; 成语新解 闭门造车/远程办公; 冷眼 防晒广告/模特在晒; singles 大路收费, 洗澡铃响; pet line 宴罢奉茶",
+   "library": "story 灯塔熄灯/船都到家 (new, run 1 of 4); plot, others, places, cloud, parallel kept by schedule; 怪念头 童年暑假/比现在长",
+   "live": "moments.md: no new line in last 3 h"
+  },
+  "corner": {
+   "circle": [
+    "恬淡虚无",
+    "平安无事"
+   ],
+   "corner8": "云淡风轻/心平气和",
+   "corner1": "咄茶",
+   "idiom": "白衣卿相",
+   "explanation": "布衣大才",
+   "pet": "伊娜塞拉",
+   "pet_line": "宴罢奉茶 (Inara Serra, the gracious Companion, offers tea after the long family gathering)",
+   "zhenyan": "采菊东篱/悠然见山"
+  },
+  "scores": [
+   {
+    "item": "all cells",
+    "score": "4-5",
+    "replaced": [
+     "对牛弹琴 pair (within 30 days) -> 闭门造车/远程办公",
+     "知足常穷, 早起更困, 吃亏是亏 (within 30 days) -> 大路收费",
+     "unconfirmed 待核 bank items skipped (轮流开车, 自恋易选, 作业重设, 估他退路, 适我主义)"
+    ]
+   }
+  ],
+  "notes": "Many bank pools exhausted within windows; least recent used where allowed. 教授职场 still has no item within 14 days.",
+  "checks": {
+   "grid21_40x4": true,
+   "grid21b_40x4": true,
+   "grid12_8x12": true,
+   "corner_shapes": true,
+   "simplified": true,
+   "no_fillers": true,
+   "no_dup_cells": true,
+   "guocui_differ": true,
+   "no_latin_digits_secrets": true,
+   "pairs_10_apart": true,
+   "privacy_scan": true,
+   "searches_logged": true
+  }
+ },
+ {
   "time": "2026-12-27T05:23:00Z (16:23 run)",
   "day_type": "Sunday -> home-day rules",
   "wake_gate": "UP (logs dated today; sleep synced)",
@@ -9063,240 +9208,6 @@
    "recommend_logged": true,
    "songs_new_artists": true,
    "festival_checked": true,
-   "logs_appended": true
-  }
- },
- {
-  "time": "2026-12-24T20:23:00Z",
-  "day_type": "Friday, Christmas Day, public holiday with family -> home-day rules",
-  "layout": "rules file 24 Dec 07:44Z",
-  "wake_gate": "not up (no log entry dated today, no sleep or steps synced for today, before 8:23) -> HEALTH cells are a four-cell poem on both pages and grid21 cells 9-12",
-  "health": {
-   "facets": {
-    "sleep_last_h": 6.99,
-    "sleep_7d_h": 6.79,
-    "sleep_28d_h": 7.16,
-    "hrv_7d": 36.71,
-    "hrv_28d": 26.36,
-    "rhr_7d": 59.57,
-    "rhr_28d": 64.07,
-    "steps_7d": 5804,
-    "steps_28d": 6771,
-    "ctl": 5.68,
-    "days_since_session": 5,
-    "streams": "one walk in the last 7 days (20 Dec)"
-   },
-   "finding": "computed; not shown before he is up (last night not synced; recovery markers above baseline; holiday so no movement nag)",
-   "line1_subtopic": null
-  },
-  "weather": {
-   "source": "AccuWeather hourly (Open-Meteo daily limit exceeded); BOM RSS; CFA RSS",
-   "today": "about 14 at 8 am, showers about 54% then sunny, max about 21, UV extreme around 1 pm, gusts to about 43 km/h",
-   "bom": "marine wind warning and Gippsland flood watch only; nothing for his area",
-   "cfa": "Central: no Total Fire Ban",
-   "note": "no danger item before he is up"
-  },
-  "calendar": {
-   "personal": "fetched: no events today; kids outings Sat 26 and Sun 27 (shown on the day)",
-   "work": "fetched: no events"
-  },
-  "work": {
-   "gmail_48h": "one colleague staffing question already shown many times -> not repeated; rest notices",
-   "scholar_alerts": "none new",
-   "cell": "all-clear jokes"
-  },
-  "festival": "圣诞 (his own day): page A 圣诞快乐, page B 沙滩圣诞",
-  "moment": "no unused moments.md line within 3 hours",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news this week Owlcat Larian Obsidian December 2026",
-    "top_results": [
-     "GamesRadar: Owlcat ten years interview",
-     "Owlcat/META Isometric Sale 2026",
-     "PC Gamer: Larian Divinity reveal (older)"
-    ],
-    "used": null,
-    "rejected_because": "nothing new within 7 days; FM cells filled by role names"
-   },
-   {
-    "area": 5,
-    "query": "RPG Codex news December 2026 Underrail Pathfinder Pillars Wasteland (site check RPG Codex)",
-    "top_results": [
-     "rpgcodex.net index pages only"
-    ],
-    "used": null,
-    "rejected_because": "no dated news surfaced"
-   },
-   {
-    "area": 2,
-    "query": "Australia oil price markets news 25 December 2026",
-    "top_results": [
-     "CommBank: Aussie shares flat, oil retreats on peace hopes (Dec 2026)"
-    ],
-    "used": null,
-    "rejected_because": "no shock this week"
-   },
-   {
-    "area": 27,
-    "query": "迟子建 烟火漫卷 长篇小说 哈尔滨",
-    "top_results": [
-     "南方都市报 2020-09 新作《烟火漫卷》出版",
-     "中国作家网"
-    ],
-    "used": "烟火漫卷",
-    "rejected_because": null
-   },
-   {
-    "area": 27,
-    "query": "朝花夕誓 于离别之朝束起约定之花 冈田麿里",
-    "top_results": [
-     "萌娘百科 朝花夕誓",
-     "机核 articles"
-    ],
-    "used": "朝花夕誓",
-    "rejected_because": null
-   },
-   {
-    "area": 27,
-    "query": "FC 七宝奇谋 科乐美 红白机 Goonies",
-    "top_results": [
-     "Wikipedia The Goonies (Famicom)",
-     "机核 article"
-    ],
-    "used": "七宝奇谋",
-    "rejected_because": null
-   },
-   {
-    "area": 27,
-    "query": "杜甫 水槛遣心 细雨鱼儿出",
-    "top_results": [
-     "中新网 2022 article",
-     "Wikisource 杜甫"
-    ],
-    "used": "水槛遣心",
-    "rejected_because": null
-   },
-   {
-    "area": 27,
-    "query": "\"Tomorrow's Song\" Ólafur Arnalds",
-    "top_results": [
-     "Last.fm: Living Room Songs / Tomorrow's Song"
-    ],
-    "used": "明日之歌",
-    "rejected_because": null
-   },
-   {
-    "area": 27,
-    "query": "Ricchi e Poveri Sarà perché ti amo 1981",
-    "top_results": [
-     "Wikipedia Sarà perché ti amo",
-     "Far Out: Italy's tourist anthem"
-    ],
-    "used": "因为爱你",
-    "rejected_because": null
-   },
-   {
-    "area": 27,
-    "query": "Rainbow Temple of the King",
-    "top_results": [
-     "Wikipedia"
-    ],
-    "used": null,
-    "rejected_because": "already in songs.txt"
-   },
-   {
-    "area": 20,
-    "query": "Brandenburger Tor Weihnachtsbaum Pariser Platz 2026",
-    "top_results": [
-     "Berliner Zeitung: Blaufichte aus Sömmerda am Brandenburger Tor"
-    ],
-    "used": "柏林城门|广场人稀",
-    "rejected_because": null
-   }
-  ],
-  "thoughts": {
-   "fresh": "two pre-wake four-cell poems, two couplets, two new 反向鸡汤 (礼多人穷, 一笑多皱; bank used up in 14 days), one new 冷眼 pair 全家团圆/洗碗一人",
-   "library": "humor bank, explore bank, chengyu, corner pools, 47 pool, dishes library, health core",
-   "live": "not used"
-  },
-  "corner": {
-   "circle": [
-    "旭日东升",
-    "其乐融融"
-   ],
-   "corner8": "家人闲坐/灯火可亲",
-   "corner1": "罡暖",
-   "idioms": [
-    "咳唾成珠|出口成章",
-    "云兴霞蔚|云霞绚烂"
-   ],
-   "pets": [
-    "巴拉莱卡|圣诞停火",
-    "井上织姬|拒绝下雨"
-   ]
-  },
-  "contact": [
-   "婷",
-   "源"
-  ],
-  "recommend": {
-   "grid12": [
-    "烟火漫卷 (novel 2020)",
-    "七宝奇谋 (Famicom 1986)",
-    "朝花夕誓 (anime film 2018)",
-    "水槛遣心 (poem, 杜甫)"
-   ],
-   "grid21b": [
-    "明日之歌 (moment: Ólafur Arnalds, Tomorrow's Song)",
-    "因为爱你 (new artist, angle 15: Ricchi e Poveri)"
-   ]
-  },
-  "scores": [
-   {
-    "item": "all 96 cells",
-    "score": "4-5",
-    "replaced": [
-     "礼轻钱重 (near 礼轻账重 within 24h)",
-     "雅典卫城, 伊城海峡, 布达链桥 (city within 3 days)",
-     "圣诞树亮 (scene within 60 days)",
-     "鱼跃厨师 (FM role within 21 days)",
-     "清仓甩卖 pair, 老人领功 pair, 知足常穷 (humor windows)",
-     "U盘三插 (Latin letter)",
-     "蝉声入岩, 窗中之月, 安排偶遇, 镜像模仿 (windows)",
-     "贝尔斯滩, 悠扬公园, 朗斯灯塔, 冲浪步道, 克利夫顿 (nearby explore within 10 days)",
-     "情感价值, 秘密特工, 哈姆奈特, 不虚此行, 边水往事, 生息之地, 乘船而去, 群山之巅 (recommended within 30 days)",
-     "落语心中, 蓦然回首 (anime within 60 days)",
-     "夜归鹿门, 辋川闲居 (poem within 90 days)"
-    ]
-   }
-  ],
-  "checks": {
-   "grid12": true,
-   "grid12b": true,
-   "grid21": true,
-   "grid21b": true,
-   "grid21_unique": true,
-   "pages_unique": true,
-   "corner": true,
-   "corner8": true,
-   "corner1": true,
-   "simplified": true,
-   "no_fillers_pointers": true,
-   "no_24h_repeats": true,
-   "privacy_scan": true,
-   "slot_check": true,
-   "fixed_layout": true,
-   "required_searches": true,
-   "read_all_files": "partial: newest copy of every log, routines changed since 23 Dec, all banks, interests, roster list, pet table and the two pets cards read; older duplicate log copies and routine files unchanged since 13 Dec not re-read",
-   "wake_gate_quiet": true,
-   "pets_new_round_diff_source": true,
-   "idioms_new_30d": true,
-   "explore_new_20d": true,
-   "recommend_logged": true,
-   "songs_new_artists": true,
-   "festival_checked": true,
-   "pre_wake_cells_whole": true,
    "logs_appended": true
   }
  }
