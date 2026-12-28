@@ -69,10 +69,19 @@ def converter():
     except Exception:
         m=table(); return lambda s:"".join(m.get(c,c) for c in s)
 conv=converter()
+# Words whose kanji depends on the word, not the character (needed when only the character table is available).
+WORDS={"皇后":"皇后","太后":"太后","王后":"王后","影后":"影后","天后":"天后","歌后":"歌后","视后":"視后","后羿":"后羿","后土":"后土","后妃":"后妃","后宫":"後宮",
+"头发":"頭髪","长发":"長髪","短发":"短髪","白发":"白髪","理发":"理髪","洗发":"洗髪","卷发":"巻髪","假发":"仮髪","银发":"銀髪","剪发":"剪髪",
+"干杯":"乾杯","干净":"乾浄","饼干":"餅乾","晒干":"晒乾","晾干":"晾乾","干燥":"乾燥"}
 def jp(s):
     r=conv(s)
     if len(r)!=len(s): m=table(); r="".join(m.get(c,c) for c in s)
-    return "".join(FIX.get(a,b) for a,b in zip(s,r))
+    r=[FIX.get(a,b) for a,b in zip(s,r)]
+    for w,k in WORDS.items():
+        i=s.find(w)
+        while i>=0:
+            r[i:i+len(w)]=list(k); i=s.find(w,i+1)
+    return "".join(r)
 def main():
     lost=[]
     def write(dst,lines):
