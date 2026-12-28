@@ -37,3 +37,4 @@
 2026-12-28|推理模型|term of the trade: reasoning models, models that work through steps before answering (no unshown AI story within 48 h)|OpenAI "Learning to reason with LLMs" 2024; search: AI news new model released December 28 2026 (trackers, nothing unshown)
 2026-12-28|世界模型|term of the trade: world models, AI that simulates an interactive environment (no unshown AI story within 48 h)|https://deepmind.google/discover/blog/genie-3-a-new-frontier-for-world-models/
 2026-12-28|开源权重|term of the trade: open-weight models whose weights anyone can download and run (no unshown AI story within 48 h)|e.g. OpenAI gpt-oss release (Aug 2025); search: AI news December 27 2026
+2026-12-28|混合专家|term of the trade: mixture-of-experts models that route each token to a few expert sub-networks (no unshown AI story within 48 h)|e.g. Mixtral 8x7B paper arXiv 2401.04088; search: AI model released December 27 2026

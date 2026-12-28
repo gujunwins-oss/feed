@@ -98,3 +98,4 @@
 2026-12-26|当天复盘|standard textbook|记下哪步有用|standard textbook|收尾|T
 2026-12-26|设好复议|standard textbook|约定日后再看条款|standard textbook|收尾|T
 2026-12-26|答应就停|standard textbook|对方点头别再推销|standard textbook|收尾|T
+2026-12-28|多案同出|multiple equivalent simultaneous offers|几套等值方案同时给他挑|Leonardelli, Gu et al. 2019 (font-safe wording of 多案并抛)|做大|S

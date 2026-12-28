@@ -37,3 +37,4 @@
 2026-12-28|自学规则|lasting fact: DeepMind MuZero mastered Go, chess, shogi and Atari games without being told their rules (Schrittwieser et al. 2020, Nature)|https://doi.org/10.1038/s41586-020-03051-4
 2026-12-28|沃森答题|lasting fact: IBM Watson beat Jeopardy! champions Ken Jennings and Brad Rutter, February 2011|https://en.wikipedia.org/wiki/IBM_Watson
 2026-12-28|双陆自学|lasting fact: TD-Gammon (Tesauro, IBM, 1992) learned backgammon by self-play|least recently shown; nothing current
+2026-12-28|生成世界|lasting fact (least recently shown; nothing current within 60 days)|ai_games_log 2026-12-26 entry
