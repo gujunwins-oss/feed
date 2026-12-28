@@ -213,3 +213,8 @@
 2026-12-29 06|training|冲刺间歇
 2026-12-29 06|habit|先定练法 (bank 练啥先定, reworded: 啥 not in Japanese font)
 2026-12-29 06|breathing|握拳再松
+2026-12-29 07|exercise|侧向弓步
+2026-12-29 07|stretch|鞋带松臀
+2026-12-29 07|training|交叉训练
+2026-12-29 07|habit|推车快走
+2026-12-29 07|breathing|绷脚再松

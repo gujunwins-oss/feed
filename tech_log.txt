@@ -42,3 +42,4 @@
 2026-12-28|蓝牙常关|phone safety fallback: turn Bluetooth off when not in use (no fresh tech news unshown)|cyber.gov.au secure your mobile phone
 2026-12-29|关自动连|phone safety fallback: do not auto-join public Wi-Fi (no fresh tech news unshown)|cyber.gov.au secure your mobile phone
 2026-12-29|删闲软件|phone safety fallback: delete apps you no longer use (no fresh tech news unshown)|cyber.gov.au secure your mobile phone
+2026-12-29|恋爱骗局|warning from tech_safety_bank: romance scams (no fresh device news within 48 h)|tech_safety_bank

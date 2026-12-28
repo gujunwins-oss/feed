@@ -42,3 +42,4 @@
 2026-12-28|玩家反弹|how AI is changing game development and why gamers push back, 23 Dec 2026 (most recent sourced not shown today)|Business Standard 23 Dec 2026
 2026-12-29|刀塔机胜|lasting fact: OpenAI Five beat world champions OG at Dota 2, April 2019; nothing current not shown, least recent|openai.com/research
 2026-12-29|导演系统|lasting fact: Left 4 Dead (2008) AI Director paces enemies and items to the players' state; nothing current not shown|https://en.wikipedia.org/wiki/Left_4_Dead
+2026-12-29|敌兵包抄|lasting fact: F.E.A.R. (2005) enemy AI plans with GOAP and flanks the player (Jeff Orkin, GDC 2006 Three States and a Plan); nothing current within 60 days not shown|https://www.gamedevs.org/uploads/three-states-plan-ai-of-fear.pdf

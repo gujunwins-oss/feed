@@ -245,3 +245,4 @@
 2026-12-28|31|定时入睡|每天同一时间睡、同一时间起|10-health-core.md 强4 规律作息
 2026-12-29|31|一把坚果|每天吃一小把原味坚果|10-health-core 强 item 1 (nuts); Aune et al. 2016 BMC Medicine 14:207, https://doi.org/10.1186/s12916-016-0730-3; strong items all shown within 14 days, least recent used
 2026-12-29|31|一周两练|每周练两次力量|10-health-core 强 (muscle-strengthening twice a week; Australia physical activity guidelines health.gov.au); strong items all within 14 days, least recent used
+2026-12-29|31|多吃绿叶|多吃蔬菜，尤其深绿叶菜|10-health-core 强 item 1 (多蔬菜, 吃原样食物); Aune et al. 2017 Int J Epidemiol fruit and vegetable meta-analysis https://doi.org/10.1093/ije/dyw319; strong items all within 14 days, least recent used

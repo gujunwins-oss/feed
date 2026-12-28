@@ -1,40 +1,56 @@
 {
- "updated": "2026-12-29T06:23:00+11:00",
+ "updated": "2026-12-29T07:23:00+11:00",
  "day_type": "Tuesday, home day (holiday at family); before he is up",
  "health_status": "ok",
  "items": [
   {
-   "title": "宜大扫除",
-   "area": "almanac",
-   "category": "almanac",
-   "source": "cnlunar 钦定协纪辨方书",
-   "url": "",
-   "why": "六点轮到老黄历，今天宜扫舍宇"
+   "title": "大风预警",
+   "area": "22",
+   "category": "weather",
+   "source": "Bureau of Meteorology Severe Weather Warning",
+   "url": "http://reg.bom.gov.au/products/IDV21037.shtml",
+   "why": "今天午后冷锋过境，阵风或达每小时一百公里"
   },
   {
-   "title": "冈仁波齐",
+   "title": "尼斯长堤",
+   "area": "far place",
+   "category": "落脚与远方",
+   "source": "库",
+   "url": "",
+   "why": "尼斯海边长堤散步"
+  },
+  {
+   "title": "一念无明",
    "area": "27",
    "category": "recommend",
-   "source": "2015 张杨 朝圣题材电影",
+   "source": "2016 香港电影，金马最佳新导演",
    "url": "",
-   "why": "朝圣与修行，安静的公路片"
+   "why": "冷峻的香港家庭片"
   },
   {
-   "title": "仙乐传说",
+   "title": "宇宙浪子",
+   "area": "anime",
+   "category": "anime",
+   "source": "Space Dandy, 2014, Bones",
+   "url": "",
+   "why": "星际牛仔团队的荒诞太空喜剧"
+  },
+  {
+   "title": "北斗神拳",
    "area": "old game",
    "category": "old game",
-   "source": "Tales of Phantasia, 1995 超级任天堂",
-   "url": "https://en.wikipedia.org/wiki/Tales_of_Phantasia",
-   "why": "九十年代角色扮演老游戏"
+   "source": "Hokuto no Ken, 1986 红白机",
+   "url": "https://en.wikipedia.org/wiki/Hokuto_no_Ken_(video_game)",
+   "why": "八十年代红白机老游戏"
   },
   {
-   "title": "提示缓存",
+   "title": "长上下文",
    "area": "ai",
    "category": "ai term",
-   "source": "Anthropic docs",
-   "url": "https://docs.claude.com/en/docs/build-with-claude/prompt-caching",
-   "why": "行内词：长提示前缀复用，更快更省"
+   "source": "thursdai.news",
+   "url": "https://thursdai.news/releases/2026-12",
+   "why": "行内词：模型一次读很长的文档"
   }
  ],
- "text": "今日先胜\n多云风暖\n宜大扫除\n世界何地\n世界何事\n别人活法\n落脚远方\n八戒散伙\n远山发蓝\n镜子迟到\n风先起床\n窗帘鼓帆\n鸟啄晨光\n露在草尖\n睡眠渐短\n活法下句\n远方下句\n真去种田\n空气染的\n慢你三秒\n窄距拳撑\n毛虫松背\n冲刺间歇\n先定练法\n握拳再松\n雕像下班\n隔岸观火\n热浪翻墙\n傲万磁王\n浮云富贵\n一周两练\n藜麦烤菜\n西瓜正甜\n清早好走\n常备食材\n鸽子失业\n卢沟晓月\n篱笆打盹\n人类怕热\n轻看名利\n二月风扇\n房贷议价\n冷冻成餐\n周边何地\n周边何事\n你定就好\n企鹅其实\n冰淇淋车\n乘物游心\n条条修路\n给婷发图\n公园遛娃\n情场招数\n浑身媚态\n螃蟹之姿\n定了挨骂\n也有膝盖\n冬天去哪\n福寿安康\n一修就凉\n七年一休\n幻引入刊\n柠檬市场\n找第三方\n领导可替\n冈仁波齐\n读金缕衣\n应景配歌\n新人新歌\n幽灵岗位\n口述代打\n读懂租约\n提示缓存\n删闲软件\n导演系统\n宇宙兄弟\n冲吊门卫\n后场出球\n游戏新闻\n仙乐传说"
+ "text": "周二廿九\n大风预警\n尼斯长堤\n世界何地\n世界何事\n别人活法\n落脚远方\n孔明借风\n大风刮来\n风要驾照\n蝉先开嗓\n云往东赶\n奶瓶晾干\n娃梦里笑\n步数持平\n活法下句\n远方下句\n利息太高\n野猪也吹\n超速扣分\n侧向弓步\n鞋带松臀\n交叉训练\n推车快走\n绷脚再松\n鬼屋倒闭\n物哀无常\n风把海面\n魅惑阿芙\n矮人观场\n多吃绿叶\n黄瓜拌虾\n鱿鱼当季\n上午出门\n在家多做\n鬼去讨薪\n金鸡独立\n揉成皱纸\n衣服多余\n随人附和\n年中白电\n记账一月\n脱衣翻正\n周边何地\n周边何事\n步行可达\n找了半天\n大风停航\n风生户牖\n乘风破伞\n约源喝茶\n轮流请客\n情场招数\n凸凹凸身\n原地捣杵\n走半小时\n眼镜在脸\n酒店满房\n云起梁栋\n撑伞就翻\n西五年奖\n学生索赔\n变化盲视\n等他说对\n外向当头\n一念无明\n汉江临泛\n应景配歌\n新人新歌\n澳洲效应\n给它角色\n速读报告\n长上下文\n恋爱骗局\n敌兵包抄\n宇宙浪子\n拖延队医\n低位防守\n游戏新闻\n北斗神拳"
 }

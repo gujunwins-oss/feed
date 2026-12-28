@@ -40,3 +40,4 @@
 2026-12-28|21|air|us_aqi 50 clean (not shown)
 2026-12-29|05|air|us_aqi about 40 (clean)
 2026-12-29|06|air|us_aqi about 40 (clean)
+2026-12-29 07:23|aqi|空气干净 (us_aqi about 40, not shown)
