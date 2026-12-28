@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-29T09:23:00+11:00",
+ "updated": "2026-12-29T10:23:00+11:00",
  "day_type": "home",
  "health_status": "ok",
  "items": [
   {
-   "title": "会安灯笼",
-   "area": "goodplace",
-   "category": "far place",
-   "source": "bank",
+   "title": "水面渐平",
+   "area": "lot",
+   "category": "temple lot",
+   "source": "temple-lots.json",
    "url": "",
-   "why": "无新闻过关，远方一格"
+   "why": "今日贵船中吉的签文"
   },
   {
-   "title": "流浪战棋",
-   "area": "game",
-   "category": "news",
-   "source": "VGChartz",
-   "url": "https://www.vgchartz.com/article/467890/strategy-rpg-tactics-wanderer-announced-for-pc/",
-   "why": "新公布的经典战棋角色扮演游戏"
+   "title": "黑暗异端",
+   "area": 5,
+   "category": "game",
+   "source": "Owlcat",
+   "url": "https://turnbasedlovers.com/lists/top-10-upcoming-isometric-turn-based-rpgs-to-watch-in-2027/",
+   "why": "最近的等距角色扮演新作，一月下旬发售"
   },
   {
    "title": "深睡偏短",
@@ -25,8 +25,16 @@
    "category": "health",
    "source": "intervals.icu",
    "url": "",
-   "why": "昨夜深睡约二十六分钟，低于平常"
+   "why": "深睡约二十六分钟，低于近四周均值三十六分钟"
+  },
+  {
+   "title": "压力渐降",
+   "area": 19,
+   "category": "health",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "压力指数近七天比前七天低约一成"
   }
  ],
- "text": "师走廿九\n多云渐热\n会安灯笼\n世界何地\n世界何事\n别人活法\n落脚远方\n冰雪女王\n白云回望\n床会送人\n深睡偏短\n午睡补觉\n恢复平稳\n热天多喝\n步数回升\n活法下句\n远方下句\n中暑请假\n青霭入看\n直达公司\n站姿波比\n鹿式转髋\n单车冲刺\n备用时段\n想象海边\n镜子起雾\n冷暖自知\n云层捂热\n达克赛德\n东壁余光\n豆代红肉\n酸奶油桃\n夏吃生姜\n上午出门\n与人同吃\n写着晚安\n多宝塔碑\n等风掀盖\n热浪跪下\n利人无损\n一月文具\n买补充装\n慢锅晚饭\n周边何地\n周边何事\n望梅止渴\n麦片泳池\n健身房里\n花光树影\n一帆风停\n尼克聊课\n默认讨喜\n情场招数\n色香诱人\n鼎立而行\n年终奖金\n黄瓜仰泳\n镜子最忙\n错杂篱边\n空调就凉\n美不强退\n机写评语\n费米悖论\n说出情绪\n话多当头\n教皇选举\n咏怀古迹\n应景配歌\n新人新歌\n酸奶提拉\n资料放前\n决定留档\n末日概率\n旧号注销\n宿敌系统\n剑风传奇\n扑救中卫\n造越陷阱\n流浪战棋\n热血高校"
+ "text": "十一点约\n热风扑面\n水面渐平\n世界何地\n世界何事\n别人活法\n落脚远方\n狐狸葡萄\n滚烫太阳\n雪是热的\n深睡偏短\n午间补眠\n恢复如常\n车开冷气\n压力渐降\n活法下句\n远方下句\n改酿醋了\n江推入海\n滑着出汗\n屈膝礼蹲\n半蝶拉腿\n超慢跑步\n在家就练\n皱脸再松\n外星旅游\n调虎离山\n果壳咧嘴\n闲乌苏拉\n冰壶秋月\n不喝甜饮\n芝麻菠菜\n百香果熟\n趁早回屋\n看懂标签\n只看猫咪\n来拿去吧\n笑出绿光\n灵感靠睡\n品格清白\n三月美妆\n大件砍价\n一天一洗\n周边何地\n周边何事\n我先看看\n窗帘一拉\n跨年烟花\n广结善缘\n中间更难\n给肯发图\n重复见面\n情场招数\n肉感美臀\n悬空相拥\n不会买的\n白天变夜\n清洁加班\n气沉丹田\n晒被就雨\n德国晚成\n事先标明\n古巴危机\n增加议题\n公平耗神\n白日青春\n读燕歌行\n应景配歌\n新人新歌\n垃圾宣传\n定时任务\n幻灯大纲\n表演过剩\n陌生线缆\n吃豆四鬼\n雄狮少年\n吊射中卫\n长传冲吊\n黑暗异端\n圣剑传说"
 }

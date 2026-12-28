@@ -1,5 +1,113 @@
 [
  {
+  "time": "2026-12-28T23:23:00Z (10:23 run)",
+  "day_type": "Tuesday home day (family holiday); up (care-log 08:10, food-log 08:45)",
+  "rules_file": "watch-face-rules.md (modified 2026-12-28 09:17Z) downloaded whole, ends with END OF RULES",
+  "reads": "health folder listed (no file changed since the 09:23 run); food-log and care-log re-read; moments.md newest 08:45 already used; temple-lots.json; humor-bank.md; poem-style-guide.md; 宠物名表.md; 档案-03 card for the pet; 06-happiness-interests.md (now in the Arrietty folder)",
+  "health": {
+   "facets": "last night about 7.0 h asleep, deep about 26 min vs 28-day mean 36; HRV 30 vs 29; stress index 5.7 vs 7.7; 7-day stress index -11% vs prior week; sleep 7d -9.5%",
+   "finding": "deep sleep short -> protect the midday car nap with the air conditioning on (38C later); stress trend down"
+  },
+  "weather": {
+   "source": "Open-Meteo daily limit -> met.no; air-quality us_aqi about 34; BOM: no severe weather warning (fire weather warning not shown by rule)",
+   "cell2": "热风扑面",
+   "cell34": "趁早回屋"
+  },
+  "calendar": {
+   "personal": "one 11:00 generic appointment; this is the last run before it -> 十一点约",
+   "work": "fetched; no events"
+  },
+  "work": {
+   "gmail_48h": "one co-author mail unanswered, already shown 05:23 -> leadership finding 公平耗神"
+  },
+  "line3": "hour 10 even: temple lot; place and grade shown 08:23, so the meaning 水面渐平",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG announcement December 2026",
+    "top_results": [
+     "Calame launches Feb 2027 (Nov 2026)",
+     "Swordhaven full launch (Dec 2026)",
+     "Tainted Grail: A King Foretold spring 2027"
+    ],
+    "used": null,
+    "rejected_because": "all shown within 14 days"
+   },
+   {
+    "area": 5,
+    "query": "PC RPG news December 29 2026 (+ PC Gamer archive read)",
+    "top_results": [
+     "PC Gamer 28 Dec: Deus Ex writer interview",
+     "Tabletop Simulator AI statement"
+    ],
+    "used": "黑暗异端 (nearest release)",
+    "rejected_because": "no fresh RPG news in 3 days"
+   },
+   {
+    "area": 2,
+    "query": "Australia news December 29 2026",
+    "top_results": [
+     "SBS world briefs"
+    ],
+    "used": null,
+    "rejected_because": "nothing that touches his life"
+   },
+   {
+    "area": "ai",
+    "query": "AI news December 28 2026 new model release (+ ai-tldr, ThursdAI read)",
+    "top_results": [
+     "Gemini cryptanalysis safeguards (27 Dec, ai-tldr only)",
+     "Claude Desktop module item (27 Dec)"
+    ],
+    "used": null,
+    "rejected_because": "no maker page or two mainstream reports confirmed"
+   }
+  ],
+  "thoughts": {
+   "fresh": "poem 果壳咧嘴/笑出绿光 (pistachio breakfast); 套话 我先看看/不会买的; 冷眼 跨年烟花/清洁加班; singles 中间更难, 晒被就雨",
+   "library": "story 外星旅游/只看猫咪; parallel 雪是热的/滑着出汗; plot 狐狸葡萄/改酿醋了; sky haiku 滚烫太阳/江推入海; 怪念头 窗帘一拉/白天变夜"
+  },
+  "corner": {
+   "circle": [
+    "心平气和",
+    "平安喜乐"
+   ],
+   "corner8": "困则打睡/觉则行履 (pair)",
+   "grid_zhenyan": "广结善缘/气沉丹田 (singles)",
+   "corner1": "剑茶",
+   "idiom": "冰壶秋月",
+   "explanation": "品格清白",
+   "pet": "闲乌苏拉",
+   "pet_line": "灵感靠睡"
+  },
+  "notes": "Many banks exhausted inside their windows (humor singles and pairs, hacks, friends, ai tips, ai_prof, mind, recommend list): least recent used or new lines written. Added 曼恩峡谷 to mind_bank (thin bank). 30-day RECOMMEND log is nearly saturated; picked 白日青春.",
+  "scores": [
+   {
+    "item": "all 80 cells",
+    "score": ">=4",
+    "replaced": "生成效应 (ends in 效应), several RECOMMEND/anime titles shown within window, 吃亏没福 (near 吃亏是亏)"
+   }
+  ],
+  "checks": {
+   "grid21_40x4": true,
+   "grid21b_40x4": true,
+   "corner_shapes": true,
+   "pair_files": true,
+   "big_files": true,
+   "simplified": true,
+   "no_fillers": true,
+   "guocui_differ": true,
+   "no_dup_cells": true,
+   "no_latin_digits_secrets": true,
+   "privacy_scan": true,
+   "no_same_day_repeat": true,
+   "searches_logged": true,
+   "pairs_10_apart": true,
+   "japanese_font": true,
+   "names_on_retired_cells": true
+  }
+ },
+ {
   "time": "2026-12-28T22:23:00Z (09:23 run)",
   "day_type": "Tuesday home day (family holiday); up (care-log 08:10, food-log 08:45)",
   "rules_file": "watch-face-rules.md (modified 2026-12-28 09:17Z) downloaded whole, ends with END OF RULES",
@@ -7394,218 +7502,6 @@
    "wake_gate": true,
    "deal_once": true,
    "slot_check": true
-  }
- },
- {
-  "time": "2026-12-26T02:23:00Z",
-  "day_type": "Saturday, Boxing Day -> home-day rules",
-  "wake_gate": "UP (care log 07:45, sleep synced)",
-  "rules_file": "watch-face-rules.md read whole, ends with END OF RULES; LEISURE CORNER (13:05) table applied to grid21b",
-  "health": {
-   "facets": {
-    "sleep_last_h": 6.67,
-    "hrv_last": 50,
-    "hrv_28d": 26.9,
-    "rhr_7d": 60.1,
-    "baevsky_last": 5.08,
-    "baevsky_28d": 7.8,
-    "steps_yesterday": 4163,
-    "ctl": 5.55,
-    "days_since_session": 6
-   },
-   "finding": "recovery strong (HRV far above baseline, not shown in last 3 runs) as first item (subtopic 恢复, last two were 饮食 and 睡眠); hungry since 11:00 with only nuts and yoghurt, protein bar is not lunch -> 午饭补上; stress index low -> 压力回落; home day -> no movement nag, 追娃也练 acknowledges the day",
-   "line1_subtopic": "恢复"
-  },
-  "weather": {
-   "today": "max 20, overcast, gusts mid-50s, UV 8.0 at 14:00, rain 57-65% from 18:00",
-   "air": "US AQI 52",
-   "bom": "nothing for his area",
-   "cfa": "Central: no TFB, Moderate",
-   "cell18": "UV true but already shown twice today -> no weather action; eating trick 零食分装"
-  },
-  "calendar": {
-   "personal": "kids outings of today already started; nothing within 75 min",
-   "work": "fetched: no events"
-  },
-  "work": {
-   "gmail_24h": "no threads",
-   "cell4": "nearby place 贝拉林道 (page B 吉朗球场)"
-  },
-  "money": {
-   "cell2": "deal already shown today; HACKS 密码管家 (digital kind; previous run shopping), confirmed on cyber.gov.au",
-   "rate_decision": "none"
-  },
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news December 26 2026",
-    "top_results": [
-     "Owlcat Isometric Sale 2026",
-     "Turn Based Lovers: top upcoming isometric RPGs 2027"
-    ],
-    "used": null,
-    "rejected_because": "nothing new within 7 days"
-   },
-   {
-    "area": 5,
-    "query": "PC game news announcement RPG strategy December 25 26 2026",
-    "top_results": [
-     "VGChartz: Tactics Wanderer announced for PC (date of copy unclear)",
-     "RPGamer round-up Dec 13-20"
-    ],
-    "used": "神界新作 (fallback: nearest announcement)",
-    "rejected_because": "Tactics Wanderer date could not be confirmed within 3 days"
-   },
-   {
-    "area": "fm",
-    "query": "Football Manager 27 tactic FM Scout December 2026",
-    "top_results": [
-     "footballmanagerblog: The Central Lock 4-2-2-2 (1 Dec 2026)"
-    ],
-    "used": "全攻全守 (fallback)",
-    "rejected_because": "post older than 14 days"
-   },
-   {
-    "area": 2,
-    "query": "Australia news 26 December 2026 oil markets interest rates war",
-    "top_results": [
-     "CommBank: Aussie shares flat, oil retreats on peace hopes"
-    ],
-    "used": null,
-    "rejected_because": "no shock"
-   },
-   {
-    "area": "ai",
-    "query": "AI model release OR iOS update OR watchOS news December 26 2026",
-    "top_results": [
-     "Apple newsroom: iOS 27.3 (mid-Dec)"
-    ],
-    "used": null,
-    "rejected_because": "older than 48 h -> AI tip 讲明缘由"
-   },
-   {
-    "area": 27,
-    "query": "第62届金马奖 / 2026 戛纳主竞赛 片单",
-    "top_results": [
-     "金马62 winners",
-     "豆瓣 第79届戛纳主竞赛片单"
-    ],
-    "used": "奈义日记",
-    "rejected_because": "most titles shown within 30 days"
-   },
-   {
-    "area": 27,
-    "query": "汤浅政明 心灵游戏 Mind Game 2004",
-    "top_results": [
-     "Wikipedia: Mind Game (film)"
-    ],
-    "used": "心灵游戏",
-    "rejected_because": null
-   },
-   {
-    "area": 27,
-    "query": "Ezra Collective Victory Dance",
-    "top_results": [
-     "The Line of Best Fit: new single Victory Dance"
-    ],
-    "used": "胜利之舞",
-    "rejected_because": null
-   },
-   {
-    "area": 21,
-    "query": "ACSC password manager; Science of People / NPR make friends",
-    "top_results": [
-     "cyber.gov.au password managers",
-     "NPR Life Kit: how to make friends anywhere you move"
-    ],
-    "used": "密码管家, 主动约人",
-    "rejected_because": null
-   }
-  ],
-  "thoughts": {
-   "fresh": "poems 旗子拍手/风在谢幕, 后备箱里/塞满节日; singles 昨礼今退 一到就满 有贷乃大 急用就丢 退一步亏 (single-cell bank exhausted in 14 days); pairs 货架半空|面包放假 (13:09 moment), 菜单立着|比我精神 (12:59 moment), 节礼大促|清空库存, 随便都行|猜错算你, 节日导游|从没过节",
-   "library": "humor bank 弹性工作|随时加班, explore bank, chengyu, corner pools",
-   "live": "not used"
-  },
-  "corner": {
-   "circle": [
-    "心想事成",
-    "道法自然"
-   ],
-   "corner8": "金光速现/覆护真人",
-   "corner1": "燃福",
-   "idioms": [
-    "积羽沉舟|小积成灾",
-    "松枝挂剑|重信守诺",
-    "遵养时晦|韬光待时 (grid21)"
-   ],
-   "pets": [
-    "提米两牙|超市我罩 (Sam & Max mob rat taking the supermarket under his protection)",
-    "狠超杀女|插队就揍 (Kick-Ass Hit-Girl on Boxing Day queues)"
-   ],
-   "zhenyan": "吉星高照/福星高照"
-  },
-  "contact": [
-   "尼克",
-   "源"
-  ],
-  "recommend": {
-   "grid12": [
-    "奈义日记 (Cannes 2026 competition)",
-    "胜利之舞 (song, moment)",
-    "心灵游戏 (anime 2004)",
-    "前线任务 (SFC 1995)"
-   ],
-   "grid21b": [
-    "奈义日记",
-    "心灵游戏",
-    "前线任务",
-    "读西洲曲",
-    "胜利之舞",
-    "非洲之殇 (angle 13)"
-   ]
-  },
-  "grid21_files": "40 lines each; grid21 by TEN BY FOUR table; grid21b by LEISURE CORNER (13:05) table with game corner lines 37-40",
-  "scores": [
-   {
-    "item": "all cells",
-    "score": "4-5",
-    "replaced": [
-     "傍晚转雨 (near 傍晚有雨) -> 午后阵风",
-     "给源发图 (24h) -> 给源电话",
-     "十G封顶 (Latin letter) -> 弹性工作|随时加班",
-     "poem images 风筝, 踱步, 壶, 冰箱, 云缝 (7-day) -> 旗子拍手/风在谢幕, 后备箱里/塞满节日",
-     "many RECOMMEND titles within 30 days -> 奈义日记",
-     "nearby places within 10 days -> 贝拉林道, 吉朗球场",
-     "world scenes repeated -> 惠灵缆车, 三藩渔人, 天池封冻"
-    ]
-   }
-  ],
-  "checks": {
-   "grid12": true,
-   "grid12b": true,
-   "grid21_40": true,
-   "grid21b_40": true,
-   "placeholders": true,
-   "pair_offset_10": true,
-   "grid21_unique": true,
-   "corner": true,
-   "corner8": true,
-   "corner1": true,
-   "no_fillers": true,
-   "simplified": true,
-   "privacy_scan": true,
-   "slot_check": true,
-   "required_searches": true,
-   "pets_round_diff_source": true,
-   "idioms_new_30d": true,
-   "recommend_logged": true,
-   "songs_new_artists": true,
-   "festival_table_ok": true,
-   "wake_gate": true,
-   "deal_once": true,
-   "no_24h_repeats": true,
-   "no_24h_repeats_note": "节礼懒觉 repeats by rule (festival day)"
   }
  }
 ]

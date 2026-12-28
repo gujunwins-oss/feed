@@ -41,3 +41,4 @@
 2026-12-26|b|自己想出|generation effect|自己想出的比读到的记得牢|Bertsch et al. 2007 Memory & Cognition meta-analysis (PMID 17645161); McCurdy et al. 2020 PB&R meta-analysis
 2026-12-27|c|古巴危机|Cuban missile crisis deliberations 1962|多方案推演避开群体盲从|Allison 1971, Essence of Decision; Janis 1972 Victims of Groupthink
 2026-12-28|b|执行意图|implementation intentions|先定如果就怎样更易做到|Gollwitzer & Sheeran 2006 meta-analysis, Adv Exp Soc Psychol 38:69 (d=.65, 94 tests)
+2026-12-29|c|曼恩峡谷|Mann Gulch fire 1949|意义建构崩溃时团队随之瓦解|Weick 1993, Administrative Science Quarterly 38(4):628-652
