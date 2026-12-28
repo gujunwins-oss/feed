@@ -31,6 +31,10 @@ def big(boxes,k):
 # to a cell with content (another one of its own list, else one of SPARE that is not on the face)
 NAMES={"t":'今日要事 天气要点 今日新闻 世界何地 世界何事 别人活法 落脚远方 魔改剧情 抬头看天 平行世界 健康数据 健康数据 健康数据 健康数据 健康趋势 活法下句 远方下句 剧情下句 看天下句 平行下句 常用锻炼 瑜伽拉伸 怎样练好 怎样开练 呼吸放松 八字小说 国粹之一 原创小诗 宠物名字 四字成语 健康真理 新菜推荐 时令养生 天气护身 吃的诀窍 小说下句 国粹之二 小诗下句 宠物台词 成语解释'.split(),"b":'打折消息 省钱秘籍 省时妙招 周边何地 周边何事 毒舌一句 奇怪念头 冷眼旁观 此刻真言 反向鸡汤 联系何人 交友门路 情场招数 美人词句 风月之事 毒舌下句 念头下句 冷眼下句 真言下句 墨菲定律 教授职场 智能治学 脑内工具 谈判技巧 工作提醒 书影推荐 诗歌推荐 应景配歌 新人新歌 年轻风向 智能技巧 交给机器 智能新闻 科技硬件 智能游戏 动漫推荐 足球怪位 足球战术 游戏新闻 怀旧游戏'.split()}
 SPARE=[t(13),t(14),b(20),b(10),b(24),b(2),b(3),t(25),t(22),t(24),t(23),t(33),t(31),t(35),b(31),b(32),b(26),b(27),b(35),b(39)]
+# an empty cell is filled from its own subject first, so that no box shows something foreign to its title
+GROUPS=[[t(13),t(14),t(25),t(22),t(24),t(23),t(33),t(31),t(35)]+[t(11),t(12),t(15),t(21),t(32)],[b(2),b(3),b(1)],[b(24),b(21),b(25)],
+ [b(31),b(32),b(22),b(23),b(33),b(34)],[b(26),b(27),b(36)],[b(35),b(39),b(40),b(37),b(38)],[b(10),b(20),b(30)]]
+def near(c): return [q for g in GROUPS if c in g for q in g]+SPARE
 def fill(boxes_list,k,G):
     empty=lambda c:G[c[0]][c[1]-1]==NAMES[c[0]][c[1]-1]
     faces=[]
@@ -38,6 +42,8 @@ def fill(boxes_list,k,G):
         out=[]
         for x in boxes:
             if isinstance(x,list):
+                # AI news and tech: shown as a pair only when both are real; one alone stands beside an AI tip; none: left out
+                x=[(p if not (empty(p[0]) or empty(p[1])) else ((b(33) if not empty(b(33)) else b(34)),b(31))) if p==(b(33),b(34)) else p for p in x]
                 o=[x[(k+i)%len(x)] for i in range(len(x))]
                 x=next((p for p in o if not any(empty(c) for c in p)),o[0])
             for h in x:
@@ -48,7 +54,7 @@ def fill(boxes_list,k,G):
     for f in faces:
         for i,c in enumerate(f):
             if empty(c):
-                n=next((q for q in SPARE if q not in used and not empty(q)),None)
+                n=next((q for q in near(c) if q not in used and not empty(q)),None)
                 if n: f[i]=n; used.add(n)
     return faces
 # source character -> form to show, whatever the converter says
