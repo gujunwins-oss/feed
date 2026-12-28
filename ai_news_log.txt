@@ -34,3 +34,4 @@
 2026-12-28|表演过剩|term of the AI era (youth bank group H): online content feels staged; no AI story within 48 h not already shown|youth_bank.txt
 2026-12-28|检索增强|term of the trade: retrieval-augmented generation, the model looks up documents before answering (no AI story within 48 h not already shown)|Lewis et al. 2020, arXiv 2005.11401
 2026-12-28|模型蒸馏|term of the trade: model distillation (a small model trained on a big model's outputs); no unshown AI story within 48 h|search: AI model launch news December 27 2026 (release trackers, all shown)
+2026-12-28|推理模型|term of the trade: reasoning models, models that work through steps before answering (no unshown AI story within 48 h)|OpenAI "Learning to reason with LLMs" 2024; search: AI news new model released December 28 2026 (trackers, nothing unshown)

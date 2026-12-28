@@ -212,3 +212,5 @@
 2026-12-28|苏阳贤良|贤良|苏阳|3|folk instruments plugged in (Ningxia hua'er folk with rock band); artist not in library
 2026-12-28|格诺西恩|Gnossienne No. 1|Pascal Rogé (Erik Satie)|moment|15:23 hot afternoon lying in bed with the baby under the fan -> slow solo piano wind-down; Satie not in library
 2026-12-28|蓝色蓝色|Blue (Da Ba Dee)|Eiffel 65|15|one-hit wonder from Italy, late-afternoon lift; artist not in library
+2026-12-28|三月之水|Águas de Março|Elis Regina & Antônio Carlos Jobim|moment|16:23 hot bright afternoon at home with the kids -> light bossa nova lift; not yet in songs.txt
+2026-12-28|为月而泣|Cry for the Moon|Epica|5|split-off band: Mark Jansen formed Epica after leaving After Forever; female-fronted symphonic metal; artist not in library

@@ -237,3 +237,4 @@
 2026-12-28|31|早吃燕麦|早餐吃一碗燕麦|10-health-core 强 D1 (燕麦 β-葡聚糖降 LDL); Whitehead et al. 2014, Am J Clin Nutr 100:1413 https://doi.org/10.3945/ajcn.114.086108
 2026-12-28|31|多吃全谷|主食多换成全谷|10-health-core 强 item 1 (吃原样食物：全谷); Aune et al. 2016 BMJ 353:i2716 https://doi.org/10.1136/bmj.i2716
 2026-12-28|31|不喝甜饮|不喝含糖饮料，口渴喝白水|10-health-core 强 item 1; Malik et al. 2010 Diabetes Care 33(11):2477, doi 10.2337/dc10-1079 (hot afternoon)
+2026-12-28|31|每周吃鱼|每周吃几次鱼，代替部分红肉|10-health-core 强 item 1 (fish); Mozaffarian & Rimm 2006, JAMA 296(15):1885-1899, https://doi.org/10.1001/jama.296.15.1885

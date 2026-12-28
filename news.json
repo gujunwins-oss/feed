@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28T04:23:00Z",
- "day_type": "Monday public holiday (Boxing Day substitute) -> home day",
+ "updated": "2026-12-28T05:23:00Z",
+ "day_type": "home day (Monday public holiday)",
  "health_status": "ok",
  "items": [
   {
@@ -20,37 +20,29 @@
    "why": "下午直射光很强云很少"
   },
   {
-   "title": "斯坦李生",
-   "area": "otd",
-   "category": "history",
-   "source": "Wikipedia On this day",
-   "url": "https://en.wikipedia.org/wiki/Stan_Lee",
-   "why": "一九二二年十二月二十八日斯坦李出生"
-  },
-  {
-   "title": "静息略升",
+   "title": "变异渐升",
    "area": "19",
    "category": "health",
    "source": "intervals.icu",
    "url": "",
-   "why": "静息心率连续三天比平时高几下"
+   "why": "心率变异近七天均值比前七天高"
   },
   {
-   "title": "走路达标",
-   "area": "19",
-   "category": "health",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "今天两次走路合计约一小时"
-  },
-  {
-   "title": "剑港正式",
+   "title": "北境新作",
    "area": "5",
    "category": "game",
-   "source": "RPG Codex",
-   "url": "https://rpgcodex.net/article.php?id=12740",
-   "why": "等距角色扮演游戏剑港铁谋正式版推出"
+   "source": "Turn Based Lovers",
+   "url": "https://turnbasedlovers.com/news/new-turn-based-rpgs-to-play-december-26-2026/",
+   "why": "北境之地的回合制衍生作在抢先体验"
+  },
+  {
+   "title": "吸溜才对",
+   "area": "20",
+   "category": "others",
+   "source": "库",
+   "url": "",
+   "why": "日本吃面出声是常态"
   }
  ],
- "text": "明日禁火阳光刺眼斯坦李生\n上野阿美年货叫卖法国进店\n马拉加城诸葛借箭蜻蜓红了\n门有脾气静息略升躺下回血\n走路达标坚果吃足血氧持平\n先说你好老城近海曹操收租\n山上无云夸了才开仰卧起坐\n摇头摆尾离心训练手机放远\n四肢发沉灯神退休寒食诗帖\n吊扇画圈宇智波斑繁弦急管\n不喝甜饮希腊鸡沙挂起风铃\n带上墨镜加把豆子灯改夜灯\n看看腊尽奶嘴打拍梦比醒好\n众乐齐奏二月烤炉拔掉待机\n玩具分筐托尔基镇逛冲浪馆\n终身会员窗帘漏光驾校教练"
+ "text": "明日禁火阳光刺眼一切顺遂\n马赛马拉越野看狮日本面馆\n伊岛老人纳西索斯两个影子\n时间能退加餐健康九点熄灯\n明早趁凉少量多喝变异渐升\n吸溜才对午睡种菜开了美颜\n挨近会粘先退会议台阶登踏\n仰卧扭腰超慢跑步配歌开练\n鼻吸口呼末班地铁清水舞台\n晚风数着烈卡思嘉凿饮耕食\n每周吃鱼希腊鸡沙西葫正多\n带上墨镜零食先备司机是我\n焚香挂画绳上小衣轮班站岗\n百姓乐业节后礼盒话费降档\n碗直进机吉朗东滩跳台跳水\n内部评估小胡萝卜外卖骑手"
 }

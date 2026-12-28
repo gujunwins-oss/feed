@@ -1,5 +1,172 @@
 [
  {
+  "time": "2026-12-28T05:23:00Z (16:23 run)",
+  "day_type": "Monday public holiday -> home day, no movement nagging; he is up",
+  "rules_file": "watch-face-rules.md (modified 2026-12-28 04:53Z) downloaded whole, ends with END OF RULES",
+  "health": {
+   "facets": {
+    "last_night_h": 7.29,
+    "hrv_today": 30,
+    "hrv_7d_vs_prev7": "43.4 vs 28.1 (up)",
+    "sleep_7d_vs_prev7": "-9.5%",
+    "restingHR_last3": [
+     64,
+     64,
+     67
+    ],
+    "walks_today_min": 64,
+    "days_since_training": 9
+   },
+   "finding": "snacks banana, almonds, carrots -> 加餐健康; HRV dipped today, night feed -> 九点熄灯; tomorrow near 40 degrees -> 明早趁凉; hot afternoon -> 少量多喝; trend HRV -> 变异渐升",
+   "line1_subtopic": "饮食"
+  },
+  "weather": {
+   "source": "Open-Meteo forecast + air quality (us_aqi 52), BOM VIC warnings (none for his district), CFA TFB Central Tue",
+   "cell1": "明日禁火",
+   "cell2": "阳光刺眼 (shortwave 822, dni 767, cloud 13%)",
+   "cell34": "带上墨镜 (glare trigger true)"
+  },
+  "calendar": {
+   "personal": "no event within 75 min; official danger holds cell 1",
+   "work": "fetched; no events"
+  },
+  "work": {
+   "gmail_48h": "receipts, notifications, membership reminder -> no important mail",
+   "cell25": "leadership 关怀见效",
+   "cell21": "意课最少 (work facts)"
+  },
+  "line3": "hour 16 even -> TEMPLE LOT meaning 一切顺遂 (八幡大吉)",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG announced release date news",
+    "top_results": [
+     "Calame Feb 2027 (shown)",
+     "Swordhaven full launch (shown)",
+     "Esoteric Ebb spring 2026 (old)"
+    ],
+    "used": null,
+    "rejected_because": "shown or older"
+   },
+   {
+    "area": 5,
+    "query": "RPG Codex news December 2026",
+    "top_results": [
+     "rpgcodex GOTY vote page"
+    ],
+    "used": null,
+    "rejected_because": "no dated news item"
+   },
+   {
+    "area": 5,
+    "query": "PC RPG strategy game news this week release date trailer late December 2026",
+    "top_results": [
+     "Turn Based Lovers New Turn-Based RPGs to Play 26 Dec 2026",
+     "December 2026 biggest releases"
+    ],
+    "used": "北境新作 (Northgard Battlegrounds)",
+    "rejected_because": null
+   },
+   {
+    "area": 2,
+    "query": "Australia breaking news December 28 2026",
+    "top_results": [
+     "SBS world briefs (Chile drought, Somalia bombing, rare bird)"
+    ],
+    "used": null,
+    "rejected_because": "nothing touches his life"
+   },
+   {
+    "area": "ai",
+    "query": "AI news new model released December 28 2026",
+    "top_results": [
+     "December 2026 release trackers"
+    ],
+    "used": "推理模型 (term)",
+    "rejected_because": "no unshown story within 48 h"
+   },
+   {
+    "area": "fm",
+    "query": "Football Manager 26 tactic download December 2026 FM Scout",
+    "top_results": [
+     "fmscout tactic lists (undated)"
+    ],
+    "used": "四三一二 (fallback)",
+    "rejected_because": "no dated post within 14 days"
+   },
+   {
+    "area": "body",
+    "query": "超慢跑 slow jogging 田中宏晓 训练方法",
+    "top_results": [
+     "CommonWealth 超慢跑",
+     "Potawang substack zone 2"
+    ],
+    "used": "超慢跑步 (new TRAINING item)",
+    "rejected_because": null
+   },
+   {
+    "area": "recommend",
+    "query": "电影《日光之下》乔思雪 平遥 获奖",
+    "top_results": [
+     "界面 梁鸣《日光之下》专访"
+    ],
+    "used": "日光之下",
+    "rejected_because": null
+   },
+   {
+    "area": "nearby",
+    "query": "A Maze'N Things Wallington opening hours summer holidays",
+    "top_results": [
+     "onlymelbourne listing"
+    ],
+    "used": null,
+    "rejected_because": "hours not confirmed; used Eastern Beach diving tower instead"
+   }
+  ],
+  "thoughts": {
+   "fresh": "photo moment 16:02 (two baby carrots) -> 小胡萝卜/兔子薯条; poem 晚风数着/绳上小衣; new 套话翻译 内部评估/已经否了; cold eye 外卖骑手/饭点最饿; plot 纳西索斯/开了美颜; parallel 时间能退/先退会议; story 末班地铁/司机是我; 反向鸡汤 细水长贷; 墨菲 别队更快",
+   "library": "others 日本面馆, long-lived 伊岛老人, sky 两个影子 (light to see), guocui 清水舞台 + 焚香挂画"
+  },
+  "corner": {
+   "circle": [
+    "晴空万里",
+    "吉星高照"
+   ],
+   "corner8": "百事顺遂 + 气血充盈 (singles)",
+   "grid_zhenyan": "高山流水/古木苍烟 (pair)",
+   "corner1": "霆明",
+   "idiom": "凿饮耕食",
+   "explanation": "百姓乐业 (gloss: 指百姓乐业，天下太平)",
+   "pet": "烈卡思嘉",
+   "pet_line": "轮班站岗 (Casca the hawk captain sees tag-team parenting as sentry shifts)"
+  },
+  "notes": "Japanese-font check: 砸 missing -> plot changed (司马砸缸 also shown 27 Dec) to 纳西索斯; pair21 fixed by hand 面館->麺館. Banks with windows exhausted (seduction, hacks money, health truths): least recently shown used. New TRAINING item 超慢跑步 (thin bank).",
+  "scores": [
+   {
+    "item": "all 80 cells",
+    "score": ">=4",
+    "replaced": "星际宗师 (shown 27 Dec) -> 自学规则; 四三三阵 (30-day) -> 四三一二; invented title -> 光之继承; 司马砸缸 -> 纳西索斯"
+   }
+  ],
+  "checks": {
+   "grid21_40x4": true,
+   "grid21b_40x4": true,
+   "grid12_8x12": true,
+   "corner_shapes": true,
+   "pair_files": true,
+   "simplified": true,
+   "no_fillers": true,
+   "guocui_differ": true,
+   "no_dup_cells": true,
+   "no_latin_digits_secrets": true,
+   "privacy_scan": true,
+   "no_same_day_repeat": true,
+   "searches_logged": true,
+   "pairs_10_apart": true,
+   "japanese_font": true
+  }
+ },
+ {
   "time": "2026-12-28T04:23:00Z (15:23 run, fired 15:55)",
   "day_type": "Monday public holiday -> home day, no movement nagging; he is up",
   "rules_file": "watch-face-rules.md (modified 2026-12-28 04:53Z) downloaded whole, ends with END OF RULES",
@@ -8298,171 +8465,6 @@
    "privacy_scan": true,
    "no_24h_repeat": true,
    "read_all_files": "rules file whole (09:49Z version, ends with END line); health-folder files changed since last run (self-care, sleep routine, eating habits) plus life, food, care logs; moments (no new line); member list and pet table, both pets' cards (档案-01, 档案-03); humor bank, explore bank, world scenes, health core, dishes library, music library. Interests file not found in AI Persona folder this run (likely being replaced): used logs for exclusions"
-  }
- },
- {
-  "time": "2026-12-25T09:23:00Z (20:23 run; page B 20:53)",
-  "day_type": "Friday, Christmas Day -> home-day rules",
-  "wake_gate": "UP",
-  "health": {
-   "facets": {
-    "sleep_last_h": 7.88,
-    "sleep_prev_h": 6.99,
-    "sleep_28d_h": 7.16,
-    "hrv_7d": 36.7,
-    "hrv_28d": 26.4,
-    "rhr_7d": 59.6,
-    "rhr_28d": 64.1,
-    "days_since_session": 5
-   },
-   "finding": "evening: two good nights in a row, keep the streak before the night feed; 20:23 wash cue; plenty of vegetables at dinner (praise); home day so no exercise nagging, only a gentle yin pose",
-   "line1_subtopic": "睡眠"
-  },
-  "weather": {
-   "open_meteo": "ok, no danger",
-   "bom": "no warning for his area",
-   "cfa": "Central Moderate, no Total Fire Ban",
-   "cell18": "after 19:00 -> health core tip 卧室凉暗"
-  },
-  "calendar": {
-   "personal": "kids outings tomorrow; Saturday preview runs Thursday per rule -> nothing shown",
-   "work": "no events"
-  },
-  "work": {
-   "gmail_48h": "no important mail",
-   "cell4": "nearby place 安格西河 (page B 巴旺河环)"
-  },
-  "money": {
-   "cell2": "耳机打折 (today's confirmed deal in deals.txt)",
-   "rate_decision": "none"
-  },
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG announcement December 2026",
-    "top_results": [
-     "Swordhaven roadmap",
-     "Calame Feb 2027 (Nov 2026)",
-     "Tainted Grail: A King Foretold"
-    ],
-    "used": null,
-    "rejected_because": "older than 7 days or not CRPG news; FM cells use role names"
-   },
-   {
-    "area": 5,
-    "query": "Owlcat Larian inXile Obsidian RPG news Christmas week 2026",
-    "top_results": [
-     "PC Gamer December 2026 archive",
-     "Owlcat 10 years interview (older)"
-    ],
-    "used": null,
-    "rejected_because": "nothing new within 7 days"
-   },
-   {
-    "area": 5,
-    "query": "site check: Rock Paper Shotgun RPG news December 25 2026",
-    "top_results": [
-     "RPGamer Round-Up Dec 6-13",
-     "RPG Site news pages"
-    ],
-    "used": null,
-    "rejected_because": "older than 7 days"
-   },
-   {
-    "area": 2,
-    "query": "Australia markets oil price news December 25 2026",
-    "top_results": [
-     "CommBank: Aussie shares trade flat, oil retreats on peace hopes"
-    ],
-    "used": null,
-    "rejected_because": "no shock for his money or safety"
-   },
-   {
-    "area": "ai",
-    "query": "AI model launch OR iOS update news December 24 2026",
-    "top_results": [
-     "Apple newsroom pages (older)"
-    ],
-    "used": null,
-    "rejected_because": "nothing within 48 hours -> new AI tip 贴图提问 added to ai_bank"
-   },
-   {
-    "area": "world",
-    "query": "Serpentine Christmas Day swim Peter Pan Cup; Sapporo White Illumination end date",
-    "top_results": [
-     "Time Out: Peter Pan Cup Christmas morning race",
-     "sapporo.travel White Illumination"
-    ],
-    "used": "海德冬泳",
-    "rejected_because": "Sapporo shown 24 Dec (3-day city rule) -> Singapore and Marrakech instead"
-   }
-  ],
-  "thoughts": {
-   "fresh": "couplets 夕阳磨蹭/海浪押韵 and 奶瓶温着/星子排队; photo moment 19:44 -> 剩下土豆|陪到最后; new 冷眼 pair 火鸡到场|没有座位; new 魔鬼辞典 圣诞剩菜|节礼正餐; new singles 熬出白头, 坚持见底, 刚躺就哭, 拍完才笑 (bank singles all inside the 14-day window)",
-   "library": "humor bank, explore bank, chengyu, corner pools, 47 pool, youth/mind/friends banks",
-   "live": "not used"
-  },
-  "corner": {
-   "circle": [
-    "月白风清",
-    "愿你平安"
-   ],
-   "corner8": "一觉天明/高枕无忧",
-   "corner1": "咄安",
-   "idioms": [
-    "芝兰之室|良好环境",
-    "东墙处子|邻家美女"
-   ],
-   "pets": [
-    "说教竖锯|刷牙游戏",
-    "凉宫春日|外星人呢"
-   ],
-   "zhenyan": "心斋坐忘/虚室生白"
-  },
-  "contact": [
-   "肯",
-   "婷"
-  ],
-  "scores": [
-   {
-    "item": "all cells",
-    "score": "4-5",
-    "replaced": [
-     "情感价值, 平家物语, 古巴战士, 赤色要塞 (inside repeat windows) -> 里斯本丸, 天国魔境, 热血物语",
-     "札幌大通, 香港维港 (city within 3 days) -> 狮城鱼尾, 马城广场",
-     "圣诞老人|一年一班, 家人闲坐 (shown today) -> 火鸡到场|没有座位, 一觉天明",
-     "Nightwish cover (artist in library) -> Ben E. King"
-    ]
-   }
-  ],
-  "checks": {
-   "grid21": true,
-   "grid21b": true,
-   "grid21_unique": true,
-   "grid12": true,
-   "grid12b": true,
-   "pages_unique": true,
-   "corner": true,
-   "corner8": true,
-   "corner1": true,
-   "simplified": true,
-   "no_fillers_pointers": true,
-   "mind_no_xiaoying": true,
-   "youth_in_bank": true,
-   "mind_in_bank": true,
-   "friends_in_bank": true,
-   "money_cell": true,
-   "fixed_layout": true,
-   "slot_check": true,
-   "required_searches": true,
-   "pets_round_diff_source": true,
-   "idioms_new_30d": true,
-   "recommend_logged": true,
-   "songs_new_artists": true,
-   "festival_checked": "圣诞 his own day -> TODAY cell both pages",
-   "privacy_scan": true,
-   "no_24h_repeat": true,
-   "read_all_files": "rules file whole (05:49Z version, unchanged since last run); health-folder files changed since last run (life, care, food, mood, medication), moments (19:44 used), pet table, both pets' cards (档案-05, 档案-03), humor bank, explore bank, world scenes, music library"
   }
  }
 ]
