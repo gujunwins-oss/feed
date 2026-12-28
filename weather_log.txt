@@ -35,3 +35,4 @@
 2026-12-28 20:23|line2 晴夜偏暖|line34 开着风扇|Open-Meteo daily limit -> met.no (clear, ~27C at 21:00, 22-28 km/h)
 2026-12-28 21:23|line2 夜暖无云 (Open-Meteo daily limit -> met.no: clear, about 27C at 21:00 easing to 25 by midnight, wind ~28 km/h, humidity ~50%; air us_aqi 50; pollen saved moderate)|line34 窗开条缝 (warm night, no trigger)|line1 波斯初七 (calendar; kids outing tomorrow shown last run)
 2026-12-29 05:23|line2 清晨已暖 (Open-Meteo limit, met.no fallback)|line34 趁早出门 (hot afternoon, cool morning)
+2026-12-29 06:23|line2 多云风暖 (Open-Meteo limit, met.no fallback; plain sky, pollen not read)|line34 清早好走 (hot afternoon, cool now)

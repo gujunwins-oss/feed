@@ -1,32 +1,40 @@
 {
- "updated": "2026-12-29T05:23:00+11:00",
+ "updated": "2026-12-29T06:23:00+11:00",
  "day_type": "Tuesday, home day (holiday at family); before he is up",
  "health_status": "ok",
  "items": [
   {
-   "title": "镓锗走私",
-   "area": "2",
-   "category": "news (channel subject)",
-   "source": "听风的蚕 video 12.28",
-   "url": "https://www.youtube.com/@zhuweiyi/videos",
-   "why": "新视频讲镓锗走私案流向日本"
+   "title": "宜大扫除",
+   "area": "almanac",
+   "category": "almanac",
+   "source": "cnlunar 钦定协纪辨方书",
+   "url": "",
+   "why": "六点轮到老黄历，今天宜扫舍宇"
   },
   {
-   "title": "告别年代",
+   "title": "冈仁波齐",
    "area": "27",
    "category": "recommend",
-   "source": "Sing Tao, 2026 金马奖提名",
-   "url": "https://www.stheadline.com/zh-hans/film-drama/3621419",
-   "why": "2026 金马奖最佳导演提名影片"
+   "source": "2015 张杨 朝圣题材电影",
+   "url": "",
+   "why": "朝圣与修行，安静的公路片"
   },
   {
-   "title": "源平讨魔",
-   "area": "26",
+   "title": "仙乐传说",
+   "area": "old game",
    "category": "old game",
-   "source": "game_rec",
-   "url": "",
-   "why": "八十年代街机和PC引擎上的和风动作冷门佳作"
+   "source": "Tales of Phantasia, 1995 超级任天堂",
+   "url": "https://en.wikipedia.org/wiki/Tales_of_Phantasia",
+   "why": "九十年代角色扮演老游戏"
+  },
+  {
+   "title": "提示缓存",
+   "area": "ai",
+   "category": "ai term",
+   "source": "Anthropic docs",
+   "url": "https://docs.claude.com/en/docs/build-with-claude/prompt-caching",
+   "why": "行内词：长提示前缀复用，更快更省"
   }
  ],
- "text": "冬月廿一\n清晨已暖\n镓锗走私\n世界何地\n世界何事\n别人活法\n落脚远方\n嫦娥奔月\n树冠害羞\n夏热可借\n海风敲窗\n林睡如船\n天边发白\n桉叶先醒\n深睡渐长\n活法下句\n远方下句\n月租太贵\n互不碰头\n冬天来还\n剪刀踢腿\n鸽式开臀\n日式健走\n咖啡后练\n哼鸣长呼\n雪人来访\n月东日西\n浪把天光\n从容蓝染\n敲金击玉\n一把坚果\n凉拌鸡丝\n使志无怒\n趁早出门\n应季买菜\n借住冰箱\n高山流水\n推上沙滩\n酷暑是幻\n诗文铿锵\n一月家具\n薪后扣款\n出门前收\n周边何地\n周边何事\n一线海景\n空调房里\n时间管理\n云收雾卷\n安居乐贷\n问肯跨年\n主动先问\n情场招数\n眼神有力\n曝鳃之鱼\n侧身才见\n盖着被子\n讲师迟到\n杲日当空\n到你售罄\n清华五年\n坦白吃亏\n缸中之脑\n先提我给\n合著待回\n告别年代\n读鹊桥仙\n应景配歌\n新人新歌\n立住规矩\n让它反问\n写申诉信\n模型瘦身\n关自动连\n刀塔机胜\n星之声音\n传中保安\n边路超载\n游戏新闻\n源平讨魔"
+ "text": "今日先胜\n多云风暖\n宜大扫除\n世界何地\n世界何事\n别人活法\n落脚远方\n八戒散伙\n远山发蓝\n镜子迟到\n风先起床\n窗帘鼓帆\n鸟啄晨光\n露在草尖\n睡眠渐短\n活法下句\n远方下句\n真去种田\n空气染的\n慢你三秒\n窄距拳撑\n毛虫松背\n冲刺间歇\n先定练法\n握拳再松\n雕像下班\n隔岸观火\n热浪翻墙\n傲万磁王\n浮云富贵\n一周两练\n藜麦烤菜\n西瓜正甜\n清早好走\n常备食材\n鸽子失业\n卢沟晓月\n篱笆打盹\n人类怕热\n轻看名利\n二月风扇\n房贷议价\n冷冻成餐\n周边何地\n周边何事\n你定就好\n企鹅其实\n冰淇淋车\n乘物游心\n条条修路\n给婷发图\n公园遛娃\n情场招数\n浑身媚态\n螃蟹之姿\n定了挨骂\n也有膝盖\n冬天去哪\n福寿安康\n一修就凉\n七年一休\n幻引入刊\n柠檬市场\n找第三方\n领导可替\n冈仁波齐\n读金缕衣\n应景配歌\n新人新歌\n幽灵岗位\n口述代打\n读懂租约\n提示缓存\n删闲软件\n导演系统\n宇宙兄弟\n冲吊门卫\n后场出球\n游戏新闻\n仙乐传说"
 }

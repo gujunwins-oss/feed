@@ -41,3 +41,4 @@
 2026-12-28|多智能体|term of the trade: multi-agent systems, several AI agents splitting one task (no single verifiable AI story within 48 h; trackers thursdai.news/releases/2026-12, fourweekmba Dec 2026)|search: AI model launch announced December 27 2026
 2026-12-28|腾讯新模|Tencent Hy4.1 flash, open-weight model for office tasks and computer use, 24 Dec 2026 (nothing new within 48 h found this run; most recent sourced not shown today)|nocode.mba AI release tracker 2026/12
 2026-12-29|模型瘦身|Neutrino-2 (Fermion Research), 26.4B reasoning model compressed to 4.80 GB, 23 Dec 2026 (no story within 48 h; most recent sourced not shown)|thursdai.news/releases/2026-12
+2026-12-29|提示缓存|term of the trade: prompt caching, reusing a long fixed prompt prefix so repeat calls are faster and cheaper (no unshown AI story within 48 h)|https://docs.claude.com/en/docs/build-with-claude/prompt-caching

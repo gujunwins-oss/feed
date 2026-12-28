@@ -2,3 +2,4 @@
 2026-12-28 17:23|grid21b.txt|39|游戏新闻|no PC game news within 3 days; every nearest-release item shown within 14 days; madcatclan newest 11 days
 2026-12-28 21:23|grid21b.txt|39|游戏新闻|no PC game news within 3 days fitting his taste (Esoteric Ebb March 2026, old); nearest releases shown within 14 days; madcatclan newest 11 d; roundup page fetch failed
 2026-12-29 05:23|grid21b.txt|39|游戏新闻|no PC game news within 3 days that fits and is unshown within 14 days; nearest items all shown
+2026-12-29 06:23|grid21b.txt|39|游戏新闻|no PC game news within 3 days that fits and is unshown within 14 days (searches: isometric CRPG announcement Dec 2026; PC RPG news 28 Dec 2026)
