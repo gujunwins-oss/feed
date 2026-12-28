@@ -202,3 +202,5 @@
 2026-12-28|坦克坦克|Tank!|Seatbelts|20|the composer's own band: Yoko Kanno's Seatbelts behind the Cowboy Bebop theme; artist not in library
 2026-12-28|你要跳舞|你要跳舞吗|新裤子|moment|10:23 back from a morning pram walk, hot day building -> light rhythmic synth-pop; artist not in library
 2026-12-28|克什米尔|Kashmir|Led Zeppelin|16|the idols' idols: Led Zeppelin, a founding influence on the Chinese hard-rock bands he loves; artist not in library
+2026-12-28|男孩别哭|男孩别哭|海龟先生|moment|11:23 family at the beach and rock pools, hot sunny day -> light rhythmic reggae-rock; artist not in library
+2026-12-28|大桥死斗|Battle at the Big Bridge|The Black Mages|8|game composers band: Nobuo Uematsu's The Black Mages, rock version of the FFV boss theme; artist not in library

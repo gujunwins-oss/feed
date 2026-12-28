@@ -29,3 +29,4 @@
 2026-12-28|家庭暗号|AI voice-clone scam warning: agree a family safe word (no fresh device news within 48 h)|FBI IC3 PSA I-120324-PSA (3 Dec 2024)
 2026-12-28|假路费信|scam warning: fake road-toll debt texts (no fresh device news within 48 h)|SBS News; ACMA (tech_safety_bank)
 2026-12-28|二手先清|tip: factory-reset a second-hand device before use (no fresh device news within 48 h)|tech_safety_bank
+2026-12-28|通行密钥|tip: use a passkey for email where offered (no fresh device news within 48 h)|tech_safety_bank

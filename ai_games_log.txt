@@ -29,3 +29,4 @@
 2026-12-28|宝可通关|lasting fact: Google Gemini 2.5 Pro finished Pokémon Blue in a livestreamed run (May 2025)|TechCrunch, 3 May 2025
 2026-12-28|阿尔法狗|lasting fact: DeepMind AlphaGo Master won all three games against world number one Ke Jie (May 2017)|deepmind.google AlphaGo
 2026-12-28|机胜赛车|lasting fact: Sony AI GT Sophy beat top Gran Turismo drivers (Nature, Feb 2022)|Wurman et al. 2022 Nature 602:223
+2026-12-28|机胜刀塔|lasting fact: OpenAI Five beat Dota 2 world champions OG, April 2019|OpenAI blog: OpenAI Five defeats Dota 2 world champions

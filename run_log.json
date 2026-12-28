@@ -1,5 +1,143 @@
 [
  {
+  "time": "2026-12-28T00:23:00Z (11:23 run)",
+  "day_type": "Monday public holiday (Boxing Day substitute) -> daycare-day rules; he is up (at the beach with family)",
+  "rules_file": "watch-face-rules.md (modified 2026-12-27 23:48Z) downloaded whole, ends with END OF RULES; new SINGLES rule applied: mantra-singles.txt copied to repo as mantra_singles.txt",
+  "health": {
+   "facets": {
+    "last_night_h": 7.29,
+    "sleep_score_3n": [
+     62,
+     70,
+     77
+    ],
+    "sleep_7d_vs_prev7_pct": -13.1,
+    "deep_7d_vs_prev7_pct": 52.3,
+    "hrv_3n": [
+     50,
+     40,
+     30
+    ],
+    "hrv_28d": 28.7,
+    "ctl": 5.6,
+    "ctl_28d": 7.0,
+    "walk_today_min": 49,
+    "min_ge_110": 13.0,
+    "min_ge_120": 0.1,
+    "days_since_session": 9
+   },
+   "finding": "no real session for 9 days and he is at the beach wanting abs -> 沙滩练腹; sleep score rising three nights -> 睡得渐好; week sleep 13% below previous week -> 今晚补觉; 31 degree afternoon at the beach -> 多带清水; trend deep sleep up -> 深睡渐长",
+   "line1_subtopic": "活动"
+  },
+  "weather": {
+   "source": "Open-Meteo forecast + air quality (us_aqi 45-50); BOM nothing for his area; CFA Total Fire Ban Central Tue 29 Dec",
+   "cell1": "明日禁火",
+   "cell2": "阳光刺眼 (DNI 859-921 W/m2 from noon, cloud under 40; glare turn)",
+   "cell34": "带上墨镜"
+  },
+  "calendar": {
+   "personal": "tomorrow: kids outings and an appointment; official danger holds cell 1",
+   "work": "fetched; no events"
+  },
+  "work": {
+   "gmail_48h": "no important mail",
+   "cell25": "leadership 愿景成画",
+   "cell21": "美不强退 (work facts bank)"
+  },
+  "line3": "hour 11 odd -> BIG NEWS: nothing passes ONLY NEWS THAT TOUCHES HIS LIFE; 听风的蚕 newest (12.27) already shown -> TODAY IN HISTORY 濒危法签 (US Endangered Species Act signed 28 Dec 1973)",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news December 28 2026",
+    "top_results": [
+     "Owlcat isometric sale (older)",
+     "Top upcoming isometric RPGs 2027 list"
+    ],
+    "used": null,
+    "rejected_because": "nothing within 3 days"
+   },
+   {
+    "area": 5,
+    "query": "RPG PC game announced release date December 27 2026",
+    "top_results": [
+     "Tactics Wanderer announced for PC (VGChartz, hours old)",
+     "Sword & Fairy Twin Blades May 2027 (shown)"
+    ],
+    "used": "漫游战棋",
+    "rejected_because": null
+   },
+   {
+    "area": 2,
+    "query": "Australia RBA news December 28 2026",
+    "top_results": [
+     "RBA held 4.85% on 8 Dec; minutes"
+    ],
+    "used": null,
+    "rejected_because": "no decision today or yesterday"
+   },
+   {
+    "area": "world",
+    "query": "錦市場 年末 混雑 12月28日",
+    "top_results": [
+     "Tsukiji year-end crowd articles (2025)"
+    ],
+    "used": null,
+    "rejected_because": "not confirmed for today; used everyday Bund scene"
+   },
+   {
+    "area": "fm",
+    "query": "FM26 tactic December 2026 new tactic download",
+    "top_results": [
+     "FM Scout tactics index (undated)"
+    ],
+    "used": "五后卫制 fallback",
+    "rejected_because": "no post within 14 days"
+   },
+   {
+    "area": "ai",
+    "query": "AI model launch news December 27 2026",
+    "top_results": [
+     "December 2026 trackers; nothing new within 48 h"
+    ],
+    "used": "语境工程 (term of the trade)",
+    "rejected_because": null
+   }
+  ],
+  "thoughts": {
+   "fresh": "photo moment 11:20 sandals on the sand -> 三双凉鞋/替人站岗; poem 礁池捧起/一小片天",
+   "library": "others 爱沙尼亚 (4th New Year item today), good place 撒丁山村 (long-lived villages), sky haiku 下田的人, story 瓶中来信; new plot 三打白骨, new parallel 海浪发号"
+  },
+  "corner": {
+   "circle": [
+    "风和日丽",
+    "神清气爽"
+   ],
+   "corner8": "山光悦鸟/潭影空人 (pair)",
+   "grid_zhenyan": "以柔克刚 + 吃嘛嘛香 (singles)",
+   "corner1": "啸晴",
+   "idiom": "议论风发",
+   "explanation": "谈吐风趣 (gloss: 形容谈论广泛、生动而又风趣)",
+   "pet": "阴森贞子",
+   "pet_line": "井底凉快 (Sadako on a 31 degree day: her well is the coolest place around)"
+  },
+  "notes": "Most small pools have been through their windows; least recently shown or newly written items used (米花之味, 灵能百分, 宇宙巡航 re-shown after their windows could not all be met). No thin-bank item added this run.",
+  "checks": {
+   "grid21_40x4": true,
+   "grid21b_40x4": true,
+   "grid12_8x12": true,
+   "corner_shapes": true,
+   "simplified": true,
+   "no_fillers": true,
+   "guocui_differ": true,
+   "no_dup_cells": true,
+   "no_latin_digits_secrets": true,
+   "privacy_scan": true,
+   "no_same_day_repeat": true,
+   "searches_logged": true,
+   "pairs_10_apart": true
+  }
+ },
+ {
   "time": "2026-12-27T23:23:00Z (10:23 run)",
   "day_type": "Monday (holiday week) -> daycare-day rules; he is up",
   "rules_file": "watch-face-rules.md (modified 2026-12-27 22:54Z) downloaded whole, ends with END OF RULES; couplet-bank.txt copied to repo (first run without couplet_bank.txt)",
@@ -8559,246 +8697,6 @@
    "ai_cell": true,
    "weather_cell18": true,
    "read_all_files": "rules file whole (03:56Z version, adds life-hack sources and OzBargain deals); health-folder logs (no entries after 14:07), moments (none new in 3h), interests, music taste and library, pet table, member list and both pets' cards, humor bank, explore bank, world scenes, health core, dishes library, poem guide, festivals"
-  }
- },
- {
-  "time": "2026-12-25T03:44:00Z (14:44 extra firing after the 14:34 rules update; page B 15:14)",
-  "day_type": "Friday, Christmas Day -> home-day rules",
-  "layout": "rules file 25 Dec 03:34Z, read whole (ends with END OF RULES); adds cell 2 管钱窍门 (investing items removed from money_bank.txt, hacks_bank.txt seeded), weather actions in cell 18, bottom cell 3 AI与科技",
-  "wake_gate": "UP",
-  "health": {
-   "facets": {
-    "sleep_last_h": 7.88,
-    "sleep_7d_h": 6.89,
-    "hrv_7d": 39.0,
-    "hrv_28d": 26.4,
-    "stress_index_last": 7.98,
-    "stress_28d": 7.8,
-    "steps_yesterday": 8764,
-    "steps_7d": 5996,
-    "days_since_session": 5,
-    "ctl": 5.68
-   },
-   "finding": "wellness unchanged since 14:23; first health cell on a new subtopic 压力 (stress index at his normal, HRV high -> 压力偏低); his own note at 14:05 (no more holding it in) -> 便意别忍; his 14:03 note on lentils -> canned lentils need no cooking; rich lunch -> lighter dinner; page B: yesterday's steps above his week, lime water, avocado dip as his hummus swap (his 13:45 question), shoulder shrugs; home day so no exercise nagging",
-   "line1_subtopic": "压力"
-  },
-  "weather": {
-   "today": "sunny, max 18, UV 9.3, direct radiation ~990 W/m2 with cloud under 5% (glare ON), AQI ~53, gusts ~47, no rain",
-   "pollen": "Melbourne Pollen 25 Dec: Melbourne Low/Moderate (page ambiguous), South West Low -> no trigger",
-   "bom": "nothing for his area",
-   "cfa": "no Total Fire Ban, Central moderate",
-   "cell18": "带上墨镜 (glare outranks UV)"
-  },
-  "calendar": {
-   "personal": "nothing today; kids outings Sat and Sun (no preview at this hour)",
-   "work": "no events"
-  },
-  "work": {
-   "gmail_48h": "one colleague staffing question already shown earlier, not repeated; rest notices and account alerts",
-   "cell4": "nearby place 第十三滩 (page B 冒险公园)"
-  },
-  "money": {
-   "rate_decision": "none today or yesterday",
-   "deal": "耳机打折 (confirmed today in deals.txt; same item is the 等打折 line of shopping-list.md)",
-   "banks": "investing items deleted from money_bank.txt; hacks_bank.txt seeded with 18 unconfirmed items (待核)"
-  },
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news December 24 2026",
-    "top_results": [
-     "Owlcat Isometric Sale 2026",
-     "Top 10 upcoming isometric RPGs 2027 (TurnBasedLovers)"
-    ],
-    "used": null,
-    "rejected_because": "nothing new within 7 days; FM cells filled by role names"
-   },
-   {
-    "area": 5,
-    "query": "RPGWatch news Christmas 2026 RPG update patch announcement (site check: RPGWatch)",
-    "top_results": [
-     "RPGamer Round-Up Dec 13-20",
-     "PC Gamer: big patch in February"
-    ],
-    "used": null,
-    "rejected_because": "older than 7 days or not CRPG"
-   },
-   {
-    "area": 2,
-    "query": "oil price RBA markets news 25 December 2026",
-    "top_results": [
-     "CommBank: shares flat, oil retreats on peace hopes",
-     "RBA December minutes"
-    ],
-    "used": null,
-    "rejected_because": "no shock this week"
-   },
-   {
-    "area": "pollen",
-    "query": "Melbourne pollen forecast 25 December 2026",
-    "top_results": [
-     "melbournepollen.com.au (updated 25 Dec 05:15)"
-    ],
-    "used": null,
-    "rejected_because": "not High or Extreme"
-   },
-   {
-    "area": "ai",
-    "query": "AI model release announcement December 24 2026",
-    "top_results": [
-     "No Code MBA tracker (latest 22 Dec)",
-     "ThursdAI Dec 2026",
-     "FourWeekMBA: seven models in 11 days"
-    ],
-    "used": null,
-    "rejected_because": "nothing dated within 48 hours -> AI tip"
-   },
-   {
-    "area": 27,
-    "query": "第62届金马奖 入围 最佳剧情片 名单",
-    "top_results": [
-     "星岛: 金马奖2026完整提名名单 (63rd, 1 Oct 2026)"
-    ],
-    "used": "告别的年代",
-    "rejected_because": null
-   },
-   {
-    "area": 27,
-    "query": "Gunstar Heroes 火枪英雄 世嘉 MD 1993 Treasure",
-    "top_results": [
-     "Wikipedia: Gunstar Heroes",
-     "gcores article"
-    ],
-    "used": "火枪英雄",
-    "rejected_because": null
-   },
-   {
-    "area": "anime",
-    "query": "乒乓 汤浅政明 2014 动画",
-    "top_results": [
-     "moegirl: 乒乓"
-    ],
-    "used": null,
-    "rejected_because": "shown within 60 days"
-   },
-   {
-    "area": "song",
-    "query": "Tarja Turunen I Walk Alone 2007",
-    "top_results": [
-     "Wikipedia: I Walk Alone (Tarja song)"
-    ],
-    "used": "独自前行",
-    "rejected_because": null
-   },
-   {
-    "area": "song",
-    "query": "FM-84 Running in the Night Ollie Wride Atlas",
-    "top_results": [
-     "newretrowave 2017",
-     "vehlinggo: Atlas"
-    ],
-    "used": "夜里奔跑",
-    "rejected_because": null
-   }
-  ],
-  "thoughts": {
-   "fresh": "two couplets (sweet wrapper held to the light, a paper party crown worn askew through a nap); cold-eye pair 全家过节|火鸡没过; single cells 知足常贷, 优盘三插, 刚拖就洒, 健身乘梯",
-   "library": "humor bank pairs, explore bank, chengyu, corner pools, 47 pool, dishes library, youth/mind/friends banks",
-   "live": "not used"
-  },
-  "corner": {
-   "circle": [
-    "知足常乐",
-    "天伦之乐"
-   ],
-   "corner8": "采菊东篱/悠然见山",
-   "corner1": "刚茶",
-   "idioms": [
-    "齿颊生香|谈起就美",
-    "两部鼓吹|专指蛙鸣"
-   ],
-   "pets": [
-    "五条悟悟|最强先吃",
-    "高冷露露|太阳火系"
-   ],
-   "zhenyan": "晴空万里/天高云淡"
-  },
-  "contact": [
-   "肯",
-   "婷"
-  ],
-  "youth": {
-   "cell16": "艳压旁人 (B)"
-  },
-  "mind": {
-   "cell15": "间隔重复 (b)"
-  },
-  "friends": {
-   "cell6": "香肠烧烤 (b)"
-  },
-  "world": {
-   "cell5": "秦淮画舫",
-   "grid12": [
-    "南京夫子|秦淮游船",
-    "长沙坡子|臭豆腐香"
-   ]
-  },
-  "recommend": {
-   "grid21b": [
-    "告别年代",
-    "无限住人",
-    "火枪英雄",
-    "读采莲曲",
-    "夜里奔跑 (moment)",
-    "独自前行 (angle 5)"
-   ]
-  },
-  "scores": [
-   {
-    "item": "all cells",
-    "score": "4-5",
-    "replaced": [
-     "风翻桌布 (tablecloth image used today) -> 糖纸透光",
-     "睡过午后 -> 一觉未摘",
-     "U盘 (Latin letter) -> 优盘三插",
-     "带伞不雨 (used 22 Dec) -> 刚拖就洒",
-     "乒乓/灰羽联盟/妄想代理/宇宙兄弟 (all within 60 days) -> 无限住人",
-     "夏日山中/夏昼偶作/积雨辋川 (90 days) -> 读采莲曲",
-     "赤影战士 (90 days) -> 火枪英雄",
-     "狮城/澳门/成都 (within 3 days) -> 南京, 长沙",
-     "穿针松肩/毛虫松背 (within 3 days) -> 三里健胃"
-    ]
-   }
-  ],
-  "checks": {
-   "grid12": true,
-   "grid12b": true,
-   "grid21": true,
-   "grid21b": true,
-   "grid21_unique": true,
-   "corner": true,
-   "corner8": true,
-   "corner1": true,
-   "simplified": true,
-   "no_fillers_pointers": true,
-   "no_digits_latin": true,
-   "youth_in_bank": true,
-   "mind_in_bank": true,
-   "friends_in_bank": true,
-   "money_cell": true,
-   "ai_cell": true,
-   "weather_cell18": true,
-   "no_24h_repeat": "true except festival (allowed) and deal label (shown every run by rule)",
-   "privacy_scan": true,
-   "fixed_layout": true,
-   "slot_check": true,
-   "required_searches": true,
-   "pets_round_diff_source": true,
-   "idioms_new_30d": true,
-   "recommend_logged": true,
-   "songs_new_artists": true,
-   "festival_checked": true,
-   "read_all_files": "rules file whole; health-folder logs changed today (mood, self-care, eating habits, care, food, life), moments, shopping list, interests, music taste and library, pet table, member list, both pets' cards, humor bank, explore bank, world scenes, health core, dishes library, poem guide, festivals"
   }
  }
 ]

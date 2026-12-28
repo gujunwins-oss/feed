@@ -232,3 +232,4 @@
 2026-12-28|31|吃到八分|吃到八分饱就停，小份量|10-health-core 强 item 2; CALERIE trial (Kraus et al. 2019, Lancet Diabetes Endocrinol 7:673), https://doi.org/10.1016/S2213-8587(19)30151-2
 2026-12-28|31|常和人聚|和家人朋友常聚、常联系|10-health-core 强 item 5; Holt-Lunstad et al. 2010, PLoS Medicine 7(7):e1000316
 2026-12-28|31|多吃豆类|多吃豆类，吃原样食物|10-health-core 强 item 1; PREDIMED, NEJM 2018 doi:10.1056/NEJMoa1800389
+2026-12-28|31|放假照起|放假也按平时钟点起床|10-health-core 强 item 4 (规律作息，周末也一样); Windred et al. 2024, Sleep 47(1) zsad253

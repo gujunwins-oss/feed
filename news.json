@@ -1,16 +1,8 @@
 {
- "updated": "2026-12-27T23:23:00Z",
- "day_type": "Monday (holiday week), daycare-day rules; he is up",
+ "updated": "2026-12-28T00:23:00Z",
+ "day_type": "Monday public holiday (Boxing Day substitute), at family on the coast",
  "health_status": "ok",
  "items": [
-  {
-   "title": "八幡大吉",
-   "area": "2",
-   "category": "temple_lot",
-   "source": "temple-lots.json",
-   "url": "",
-   "why": "今日寺签：石清水八幡宫大吉"
-  },
   {
    "title": "明日禁火",
    "area": "22",
@@ -20,21 +12,53 @@
    "why": "明天全面禁火"
   },
   {
-   "title": "星际定档",
-   "area": "5",
-   "category": "game_news",
-   "source": "TurnBasedLovers",
-   "url": "https://turnbasedlovers.com/news/new-turn-based-rpgs-to-play-december-26-2026",
-   "why": "星际探索者新作一月下旬抢先体验"
+   "title": "阳光刺眼",
+   "area": "22",
+   "category": "weather",
+   "source": "Open-Meteo",
+   "url": "",
+   "why": "中午起阳光直射很强"
   },
   {
-   "title": "开放音效",
-   "area": "33",
-   "category": "ai_news",
-   "source": "OpenAI",
-   "url": "https://deploymentsafety.openai.com/sound",
-   "why": "开放人工智能推出音效与配乐生成"
+   "title": "濒危法签",
+   "area": "2",
+   "category": "history",
+   "source": "Wikipedia On this day",
+   "url": "https://en.wikipedia.org/wiki/Endangered_Species_Act_of_1973",
+   "why": "1973年今天美国濒危物种法签署"
+  },
+  {
+   "title": "沙滩练腹",
+   "area": "19",
+   "category": "health",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "九天没正式练，今天只是慢走"
+  },
+  {
+   "title": "睡得渐好",
+   "area": "19",
+   "category": "health",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "睡眠评分连续三晚上升"
+  },
+  {
+   "title": "今晚补觉",
+   "area": "19",
+   "category": "health",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "这七天比前七天少睡约一成三"
+  },
+  {
+   "title": "漫游战棋",
+   "area": "5",
+   "category": "game",
+   "source": "VGChartz",
+   "url": "https://www.vgchartz.com/article/467890/strategy-rpg-tactics-wanderer-announced-for-pc/",
+   "why": "新战棋角色扮演公布"
   }
  ],
- "text": "明日禁火紫外爆表八幡大吉\n里约科帕跨年搭台苏格兰人\n杜布城墙神笔马良叶上初阳\n鞋能认路睡时心快今夜开扇\n散步没喘午饭别拖步数持平\n等黑发客绕走一圈笔没墨了\n水面清圆人别插嘴上斜拳撑\n跪坐伸踝金字塔组定时定点\n听浪呼吸退休当天鸟兽戏画\n风在空场痴情雷禅绣虎雕龙\n多吃豆类手撕鸡丝夏吃煮肉\n涂防晒霜香料替盐闹钟哭了\n苏堤春晓独自带球别学我饿\n文辞华美二月风扇比单位价\n冷冻剩饭斯旺湾畔看黑天鹅\n辛苦一下水沟映天救生员守"
+ "text": "明日禁火阳光刺眼濒危法签\n上海外滩江边晨练爱沙尼亚\n撒丁山村三打白骨下田的人\n海浪发号沙滩练腹睡得渐好\n今晚补觉多带清水深睡渐长\n一晚七顿牧羊爬坡白骨索赔\n云来遮阳冲浪排队两头起腹\n深蹲开髋限时多轮一组也行\n闻花吹烛瓶中来信千本鸟居\n礁池捧起阴森贞子议论风发\n放假照起希腊烤鱼门前洒水\n带上墨镜三餐按点字迹是我\n飞龙在天一小片天井底凉快\n谈吐风趣一月文具列单再买\n包里玩具皇后崖镇坐渡轮游\n海景房间三双凉鞋海边豪宅"
 }
