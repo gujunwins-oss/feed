@@ -1,24 +1,32 @@
 {
- "updated": "2026-12-28T21:23:00+11:00",
- "day_type": "home (public holiday)",
+ "updated": "2026-12-29T05:23:00+11:00",
+ "day_type": "Tuesday, home day (holiday at family); before he is up",
  "health_status": "ok",
  "items": [
   {
-   "title": "隔壁房间",
-   "area": "27",
-   "category": "recommend",
-   "source": "recommended.txt (oldest eligible)",
-   "url": "",
-   "why": "2024 威尼斯金狮奖影片"
+   "title": "镓锗走私",
+   "area": "2",
+   "category": "news (channel subject)",
+   "source": "听风的蚕 video 12.28",
+   "url": "https://www.youtube.com/@zhuweiyi/videos",
+   "why": "新视频讲镓锗走私案流向日本"
   },
   {
-   "title": "加纳战机",
+   "title": "告别年代",
+   "area": "27",
+   "category": "recommend",
+   "source": "Sing Tao, 2026 金马奖提名",
+   "url": "https://www.stheadline.com/zh-hans/film-drama/3621419",
+   "why": "2026 金马奖最佳导演提名影片"
+  },
+  {
+   "title": "源平讨魔",
    "area": "26",
    "category": "old game",
    "source": "game_rec",
    "url": "",
-   "why": "红白机时代少有人玩过的纵版射击佳作"
+   "why": "八十年代街机和PC引擎上的和风动作冷门佳作"
   }
  ],
- "text": "波斯初七\n夜暖无云\n鼓浪无车\n世界何地\n世界何事\n别人活法\n落脚远方\n司马破缸\n泉眼无声\n睡眠能存\n放下手机\n明日练腹\n深睡不错\n少吃芝士\n静息持平\n活法下句\n远方下句\n缸是文物\n树阴照水\n周末取息\n臀桥练臀\n快乐婴儿\n挪威四四\n懒是本能\n手放肚上\n半夜闹鬼\n洛神赋图\n吊扇转着\n叶轻眉眉\n枕典席文\n定时入睡\n盐烤鲭鱼\n豆角正嫩\n窗开条缝\n白换全麦\n被娃哭跑\n手挥琵琶\n搅匀夏夜\n天下我扛\n以书为伴\n节礼买电\n试用设醒\n车备急包\n周边何地\n周边何事\n节后返工\n一碗樱桃\n跨年倒数\n安时处顺\n步步加班\n问尼克好\n即兴喜剧\n情场招数\n体态撩人\n藤缠茶臼\n假装很忙\n分着更甜\n秒针照常\n六根清净\n好款断码\n西六年奖\n会议机审\n沙堆悖论\n别自己降\n魅力过头\n隔壁房间\n读鸟鸣涧\n应景配歌\n新人新歌\n色彩漫步\n分步再做\n难开口信\n腾讯新模\n蓝牙常关\n玩家反弹\n灰羽联盟\n点球保洁\n造越位战\n游戏新闻\n加纳战机"
+ "text": "冬月廿一\n清晨已暖\n镓锗走私\n世界何地\n世界何事\n别人活法\n落脚远方\n嫦娥奔月\n树冠害羞\n夏热可借\n海风敲窗\n林睡如船\n天边发白\n桉叶先醒\n深睡渐长\n活法下句\n远方下句\n月租太贵\n互不碰头\n冬天来还\n剪刀踢腿\n鸽式开臀\n日式健走\n咖啡后练\n哼鸣长呼\n雪人来访\n月东日西\n浪把天光\n从容蓝染\n敲金击玉\n一把坚果\n凉拌鸡丝\n使志无怒\n趁早出门\n应季买菜\n借住冰箱\n高山流水\n推上沙滩\n酷暑是幻\n诗文铿锵\n一月家具\n薪后扣款\n出门前收\n周边何地\n周边何事\n一线海景\n空调房里\n时间管理\n云收雾卷\n安居乐贷\n问肯跨年\n主动先问\n情场招数\n眼神有力\n曝鳃之鱼\n侧身才见\n盖着被子\n讲师迟到\n杲日当空\n到你售罄\n清华五年\n坦白吃亏\n缸中之脑\n先提我给\n合著待回\n告别年代\n读鹊桥仙\n应景配歌\n新人新歌\n立住规矩\n让它反问\n写申诉信\n模型瘦身\n关自动连\n刀塔机胜\n星之声音\n传中保安\n边路超载\n游戏新闻\n源平讨魔"
 }

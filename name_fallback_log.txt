@@ -1,3 +1,4 @@
 2026-12-28 17:23|grid21.txt|3|新闻历史|no world story passes the bar; 听风的蚕 newest video already shown today; almanac (only 宜泡个澡) and temple lot both already shown today; today in history dropped
 2026-12-28 17:23|grid21b.txt|39|游戏新闻|no PC game news within 3 days; every nearest-release item shown within 14 days; madcatclan newest 11 days
 2026-12-28 21:23|grid21b.txt|39|游戏新闻|no PC game news within 3 days fitting his taste (Esoteric Ebb March 2026, old); nearest releases shown within 14 days; madcatclan newest 11 d; roundup page fetch failed
+2026-12-29 05:23|grid21b.txt|39|游戏新闻|no PC game news within 3 days that fits and is unshown within 14 days; nearest items all shown

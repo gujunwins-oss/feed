@@ -40,3 +40,4 @@
 2026-12-28|混合专家|term of the trade: mixture-of-experts models that route each token to a few expert sub-networks (no unshown AI story within 48 h)|e.g. Mixtral 8x7B paper arXiv 2401.04088; search: AI model released December 27 2026
 2026-12-28|多智能体|term of the trade: multi-agent systems, several AI agents splitting one task (no single verifiable AI story within 48 h; trackers thursdai.news/releases/2026-12, fourweekmba Dec 2026)|search: AI model launch announced December 27 2026
 2026-12-28|腾讯新模|Tencent Hy4.1 flash, open-weight model for office tasks and computer use, 24 Dec 2026 (nothing new within 48 h found this run; most recent sourced not shown today)|nocode.mba AI release tracker 2026/12
+2026-12-29|模型瘦身|Neutrino-2 (Fermion Research), 26.4B reasoning model compressed to 4.80 GB, 23 Dec 2026 (no story within 48 h; most recent sourced not shown)|thursdai.news/releases/2026-12
