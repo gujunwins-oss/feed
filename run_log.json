@@ -1,5 +1,142 @@
 [
  {
+  "time": "2026-12-28T21:23:00Z (08:23 run)",
+  "day_type": "Tuesday home day (family holiday); UP: care-log and sleep-routine entries at 08:10 today",
+  "rules_file": "watch-face-rules.md (modified 2026-12-28 09:17Z) downloaded whole, ends with END OF RULES",
+  "reads": "health folder listed and new entries read (sleep-routine, care-log, life-log, food-log); moments.md (new line 08:10 used for 怪念头); 宠物名表.md; 10-health-core.md; temple-lots.json; festivals.md; shopping-list.md (no price-watch line)",
+  "health": {
+   "facets": "last night about 6.9 h asleep, very fragmented (dummy falling out many times); HRV 30 vs 28-day mean 29; resting HR 63 normal; steps yesterday 10439 vs 28-day mean 6400; stress index low; 7-day vs prior 7-day resting HR +3% (flat)",
+   "finding": "sleep fragmented -> protect midday nap; good news steps; home day so no exercise nagging"
+  },
+  "weather": {
+   "source": "Open-Meteo daily limit -> met.no; air-quality us_aqi about 38; BOM Severe Weather Warning still in force",
+   "cell2": "大风预警",
+   "cell34": "趁凉出门 (38 deg by afternoon)"
+  },
+  "calendar": {
+   "personal": "kids outing at 09:00 (首选) within 75 min -> 九点戏水; one generic 11:00 appointment left for later runs",
+   "work": "fetched; no events"
+  },
+  "work": {
+   "gmail_48h": "one co-author mail unanswered, already shown 05:23 -> leadership finding 反馈反伤"
+  },
+  "line3": "hour 8 even: TEMPLE LOT first string 贵船中吉 (kifune)",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news announcement December 2026",
+    "top_results": [
+     "Swordhaven full launch (shown)",
+     "Calame Feb 2027 (shown)",
+     "Tainted Grail spring 2027 (shown)"
+    ],
+    "used": null,
+    "rejected_because": "shown within 14 days"
+   },
+   {
+    "area": 5,
+    "query": "RPG PC game news December 28 2026 release date announced",
+    "top_results": [
+     "Arisen Force Vonimir 18 Jan 2027 (shown)",
+     "RPGs of 2027 list"
+    ],
+    "used": null,
+    "rejected_because": "shown or not his taste"
+   },
+   {
+    "area": 5,
+    "query": "PC RPG announced December 27 2026 OR December 28 2026 trailer Steam isometric (site check RPG Site)",
+    "top_results": [
+     "Roadless announced, 4 Dec 2026"
+    ],
+    "used": "图文奇幻",
+    "rejected_because": null
+   },
+   {
+    "area": 2,
+    "query": "Australia news December 29 2026",
+    "top_results": [
+     "SBS world briefs",
+     "AAP topics"
+    ],
+    "used": null,
+    "rejected_because": "nothing that touches his life"
+   },
+   {
+    "area": "ai",
+    "query": "AI model release news December 28 2026",
+    "top_results": [
+     "Google Helium/Titanium (shown)",
+     "December trackers"
+    ],
+    "used": "模型幻觉 (term)",
+    "rejected_because": "no unshown story within 48 h"
+   },
+   {
+    "area": "recommend",
+    "query": "第63届金马奖 2026 获奖名单; 2026年度十大好书",
+    "top_results": [
+     "善男信女 (shown)",
+     "扬子晚报 豆瓣年度好书 2026-12-21"
+    ],
+    "used": "辞职上山",
+    "rejected_because": null
+   },
+   {
+    "area": "deals",
+    "query": "ozbargain top deals today headphones/earbuds/smartwatch/running shoes",
+    "top_results": [
+     "brand pages, no dated half-price deal"
+    ],
+    "used": null,
+    "rejected_because": "no qualifying standout deal"
+   }
+  ],
+  "thoughts": {
+   "fresh": "plot 火焰山前/空调缺货; parallel 奶嘴生根/一夜无事; poem 热风翻书/海在门外; 怪念头 from 08:10 moment 奶瓶举高/像吹号角; 魔鬼辞典 家庭假期/换地带娃; 冷眼 太阳免费/防晒要钱; 反向鸡汤 人多饭少; 墨菲 树荫溜走",
+   "library": "story 养老院里/神仙打牌; sky 泳池底下/光织成网"
+  },
+  "corner": {
+   "circle": [
+    "金鸡报晓",
+    "逢凶化吉"
+   ],
+   "corner8": "景烛日晖/朱霞九光 (pair)",
+   "grid_zhenyan": "七转八起/法喜充满 (singles)",
+   "corner1": "醒和",
+   "idiom": "香象渡河",
+   "explanation": "悟道精深",
+   "pet": "阴沉克洛",
+   "pet_line": "旱天归我"
+  },
+  "notes": "line 1 kids outing within 75 min; cell 2 bottom: no standout deal -> when-to-buy near month. Seasonal bank items near-exhausted; used 养生训 顺时衣食.",
+  "scores": [
+   {
+    "item": "all 80 cells",
+    "score": ">=4",
+    "replaced": "麦茶解暑, 玉米当季 (shown within 30 days); 长传厨师, 高位逼抢, 赛车机胜, 抛砖引玉 (repeat windows)"
+   }
+  ],
+  "checks": {
+   "grid21_40x4": true,
+   "grid21b_40x4": true,
+   "corner_shapes": true,
+   "pair_files": true,
+   "big_files": true,
+   "simplified": true,
+   "no_fillers": true,
+   "guocui_differ": true,
+   "no_dup_cells": true,
+   "no_latin_digits_secrets": true,
+   "privacy_scan": true,
+   "no_same_day_repeat": true,
+   "searches_logged": true,
+   "pairs_10_apart": true,
+   "japanese_font": true,
+   "names_on_retired_cells": true
+  }
+ },
+ {
   "time": "2026-12-28T20:23:00Z (07:23 run)",
   "day_type": "Tuesday home day (family holiday); NOT up yet: no health-folder file modified since 28 Dec 09:06Z, no sleep synced for today, no steps",
   "rules_file": "watch-face-rules.md (modified 2026-12-28 09:17Z) downloaded whole, ends with END OF RULES",
@@ -7558,233 +7695,6 @@
    "grid21b_40": true,
    "placeholders": true,
    "pair_offset_10": true,
-   "grid21_unique": true,
-   "pages_unique": true,
-   "corner": true,
-   "corner8": true,
-   "corner1": true,
-   "no_fillers": true,
-   "simplified": true,
-   "privacy_scan": true,
-   "slot_check": true,
-   "fixed_layout": true,
-   "required_searches": true,
-   "pets_round_diff_source": true,
-   "idioms_new_30d": true,
-   "recommend_logged": true,
-   "songs_new_artists": true,
-   "festival_table_ok": true,
-   "wake_gate": true,
-   "corner_pools": true,
-   "deal_once": true,
-   "no_24h_repeats": true,
-   "no_24h_repeats_note": "节礼懒觉 repeats by rule (festival day)"
-  }
- },
- {
-  "time": "2026-12-26T01:23:00Z",
-  "day_type": "Saturday, Boxing Day -> home-day rules",
-  "wake_gate": "UP: woke 07:45 (care log), sleep synced",
-  "rules_file": "watch-face-rules.md read whole, ends with END OF RULES",
-  "health": {
-   "facets": {
-    "sleep_last_h": 6.67,
-    "rem_last_min": 65,
-    "rem_28d_min": 86,
-    "hrv_last": 50,
-    "hrv_7d": 42.6,
-    "hrv_28d": 26.9,
-    "rhr_7d": 60.5,
-    "rhr_28d": 63.9,
-    "baevsky_last": 5.08,
-    "baevsky_28d": 7.8,
-    "sleep_7d_h": 6.62,
-    "sleep_28d_h": 7.12,
-    "days_since_session": 6,
-    "ctl": 5.55,
-    "min_ge120_last7d": "run 19 Dec 6.0, strength 19 Dec 1.4, walk 20 Dec 0"
-   },
-   "finding": "fell asleep about 22:00 again (in bed ~21:00, phone) -> 九点前睡 tonight; coffee at 08:53 -> no more caffeine today; lunch not logged and the midday car nap starts now -> eat before the nap; recovery and stress already shown in last 3 runs (not restated); home day -> no movement nag",
-   "line1_subtopic": "睡眠"
-  },
-  "weather": {
-   "source": "Open-Meteo forecast and air quality; BOM RSS; CFA RSS",
-   "today": "max 20, cloudy, gusts mid-50s, UV 8.45 at 13:00, rain 64-65% from 19:00",
-   "air": "US AQI 52",
-   "bom": "Gippsland floods, marine wind: nothing for his area",
-   "cfa": "Central: no TFB, Moderate",
-   "cell18": "UV action shown at 11:23 -> not in consecutive run; no rain/air/glare trigger -> health core tip 周末同起"
-  },
-  "calendar": {
-   "personal": "today's kids outings already started; Sunday outings previewed Thursday",
-   "work": "fetched: no events"
-  },
-  "work": {
-   "gmail_48h": "login alerts, held-mail notice, travel advisory: nothing important; no scholar alerts",
-   "cell4": "nearby place 波塔灵顿 (page B 巴望河道)"
-  },
-  "money": {
-   "cell2": "deal already shown today -> HACKS 一进一出 (home kind; previous run shopping)",
-   "rate_decision": "none"
-  },
-  "festival": "节礼日 own day on page A and grid21 cell 1; Junkanoo not yet 26 Dec in Nassau; page B TODAY = Sydney Hobart start (current event)",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news announcement December 2026",
-    "top_results": [
-     "Turn Based Lovers: Swordhaven full launch in December",
-     "Gematsu: Calame launches Feb 2027 (Nov)",
-     "Worthplaying Dec 7: Wolcen II roadmap"
-    ],
-    "used": null,
-    "rejected_because": "nothing new within 7 days / action RPG; FM cells filled by role names"
-   },
-   {
-    "area": 5,
-    "query": "Baldur's Gate OR Pillars of Eternity OR Owlcat OR Divinity new RPG release date 2027",
-    "top_results": [
-     "Worthplaying 14 Dec: Divinity gameplay debut at PAX East 2027",
-     "OpenCritic: BG3 returns in 2027"
-    ],
-    "used": null,
-    "rejected_because": "older than 7 days"
-   },
-   {
-    "area": 5,
-    "query": "site check: RPGWatch news December 2026",
-    "top_results": [
-     "RPGamer round-ups Dec 6-20",
-     "rpgwatch.com index"
-    ],
-    "used": null,
-    "rejected_because": "nothing new"
-   },
-   {
-    "area": 2,
-    "query": "Australia news 26 December 2026 markets oil interest rates",
-    "top_results": [
-     "CommBank: Aussie shares flat, oil retreats on peace hopes",
-     "Westpac outlook Dec 2026"
-    ],
-    "used": null,
-    "rejected_because": "no shock"
-   },
-   {
-    "area": "ai",
-    "query": "AI model release OR iOS update OR watchOS update news December 25 2026",
-    "top_results": [
-     "Apple newsroom: Siri AI expands with 27.3 updates",
-     "MacRumors 19 Dec: iOS 27.3 released"
-    ],
-    "used": null,
-    "rejected_because": "older than 48 h -> AI tip; ai_bank all shown within 21 days -> new tip 定好格式 added"
-   },
-   {
-    "area": "today",
-    "query": "Sydney to Hobart yacht race 2026 start Boxing Day 1pm",
-    "top_results": [
-     "nsw.gov.au: Rolex Sydney Hobart Yacht Race 2026",
-     "sydney.com Boxing Day 2026 harbour"
-    ],
-    "used": "悉尼帆赛",
-    "rejected_because": null
-   },
-   {
-    "area": "recommend",
-    "query": "鬼人幻灯抄 动画 2025",
-    "top_results": [
-     "moegirl 鬼人幻灯抄",
-     "anime.eiga.com program 112095"
-    ],
-    "used": "鬼人幻灯",
-    "rejected_because": null
-   },
-   {
-    "area": "recommend",
-    "query": "FC 加纳战机 Gun-Nac",
-    "top_results": [
-     "Wikipedia Gun-Nac"
-    ],
-    "used": null,
-    "rejected_because": "Chinese name not confirmed -> 天使之翼 instead"
-   },
-   {
-    "area": "song",
-    "query": "Penguin Cafe Orchestra Perpetuum Mobile; Righeira Vamos a la playa 1983",
-    "top_results": [
-     "Wikipedia: Vamos a la playa (Righeira song)",
-     "last.fm Righeira"
-    ],
-    "used": "同去海滩",
-    "rejected_because": null
-   }
-  ],
-  "thoughts": {
-   "fresh": "couplets 车窗留缝/风在哼歌 (car nap), 丝带缠住/椅子的脚 (day after Christmas); singles 山前必堵 早起早困 发完见错 牙医盼糖 (single-cell bank exhausted within 14 days); pairs 稍后阅读|永不阅读, 我考虑下|就是不买, 二八法则|少数主导, 全城放假|收银加班",
-   "library": "怪念头 海獭睡觉|手牵着手, 叮你的蚊|全是母的; 墨菲 会议超时; explore bank; chengyu; corner pools; 47 pool",
-   "live": "not used",
-   "moment": "no unused moment within 3 hours"
-  },
-  "corner": {
-   "circle": [
-    "颐养天年",
-    "神清气爽"
-   ],
-   "corner8": "潮起潮落/云卷云舒",
-   "corner1": "骉默",
-   "idioms": [
-    "删华就素|去繁从简",
-    "芝兰玉树|子弟出众"
-   ],
-   "pets": [
-    "严厉幻海|灵力靠睡 (the strict master sees rest as training; car-nap time)",
-    "阿塔尼斯|灵刃护娃 (protoss protector with wrist psi-blades guarding the kids)"
-   ],
-   "zhenyan": "松鹤延年/福寿双全"
-  },
-  "contact": [
-   "肯 (Vancouver Christmas evening)",
-   "源"
-  ],
-  "recommend": {
-   "grid12": [
-    "极恶女王 (series 2024)",
-    "鬼人幻灯 (anime 2025)",
-    "天使之翼 (FC game)",
-    "永动之曲 (song, moment)"
-   ],
-   "grid21b": [
-    "极恶女王",
-    "鬼人幻灯",
-    "天使之翼",
-    "破山禅院 (poem)",
-    "永动之曲",
-    "同去海滩 (song, angle 15)"
-   ]
-  },
-  "grid21_files": "40 lines each: 24 composed cells + fixed placeholders 25-40",
-  "notes": "interests file found in the Arrietty folder (not the AI Persona folder) and used; many bank pools (humor singles, AI tips, friends, seduction) are near exhaustion",
-  "scores": [
-   {
-    "item": "all cells",
-    "score": "4-5",
-    "replaced": [
-     "我再看看 (filler 看看) -> 我考虑下",
-     "康纳瓦湖/十三号滩/安格尔西 (10-day) -> 波塔灵顿/巴望河道",
-     "蝴蝶开胯/婴式松背 (3-day) -> 鞍式拉腿",
-     "many recommend picks already shown -> 极恶女王, 鬼人幻灯, 天使之翼, 破山禅院",
-     "巴黎古馆 (unclear) -> 狗不理包",
-     "京都/墨城/纽约/河内 (city within 3 days) -> 成都宽窄, 洛城圣莫"
-    ]
-   }
-  ],
-  "checks": {
-   "grid12": true,
-   "grid12b": true,
-   "grid21_40": true,
-   "grid21b_40": true,
-   "placeholders": true,
    "grid21_unique": true,
    "pages_unique": true,
    "corner": true,

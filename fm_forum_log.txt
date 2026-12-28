@@ -44,3 +44,4 @@
 2026-12-29|边路超载|classic tactic term (overloading a flank); no dated FM tactic post within 14 days found; TheDeepLyingPlaymaker newest 10 d, a vague role-combination video|fallback
 2026-12-29|后场出球|classic tactic term (playing out from the back); no dated FM tactic post within 14 days found; TheDeepLyingPlaymaker newest over 7 d|fallback
 2026-12-29|低位防守|classic tactic term (low block, defending deep); no dated FM tactic post within 14 days found; TheDeepLyingPlaymaker newest 10 d|fallback
+2026-12-29|压迫反抢|classic tactic term (gegenpress, counter-pressing); no dated FM tactic post within 14 days found; TheDeepLyingPlaymaker newest a role guide over 7 d|fallback

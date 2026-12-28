@@ -43,3 +43,4 @@
 2026-12-29|清华五年|how professors work elsewhere: Tsinghua up-or-out within five years from 1994 (no unshown higher-ed news within 14 days)|arXiv 1912.06231
 2026-12-29|七年一休|how professors work elsewhere: sabbatical every seven years (least recently shown fact; no unshown higher-ed news within 14 days)|work_facts_bank.txt
 2026-12-29|西五年奖|how professors work elsewhere: Spain teaching bonus (quinquenio) assessed every five years (no unshown higher-ed news within 14 days; least recently shown fact)|PMC9277222
+2026-12-29|法设国评|how professors work elsewhere: French professors need national CNU qualification (no unshown higher-ed news within 14 days)|work_facts_bank.txt (Wikipedia Academic ranks in France)
