@@ -1,5 +1,132 @@
 [
  {
+  "time": "2026-12-28T09:23:00Z (20:23 run)",
+  "day_type": "Monday public holiday -> home day; he is up",
+  "rules_file": "watch-face-rules.md (modified 2026-12-28 09:17Z) downloaded whole, ends with END OF RULES",
+  "health": {
+   "facets": "last night's sleep, sleep score, HRV week-on-week, resting and sleeping HR, stress index, walks today (values not stored here)",
+   "finding": "20:23 teeth cue 睡前刷牙; early to bed 提早躺好; 心率平稳; warm night 床头放水; week-on-week sleep down >5% 睡眠渐短",
+   "line1_subtopic": "照顾"
+  },
+  "weather": {
+   "source": "Open-Meteo daily limit -> met.no (clear, warm night, moderate wind); air us_aqi 52; BOM VIC warnings read (fire weather ignored by rule)",
+   "cell2": "晴夜偏暖",
+   "cell34": "开着风扇"
+  },
+  "calendar": {
+   "personal": "kids outing tomorrow -> 明早戏水 (alternating with calendar date)",
+   "work": "fetched; no events"
+  },
+  "work": {
+   "gmail_48h": "one important work mail -> 合著初稿",
+   "cell21": "work facts 荷兰速聘"
+  },
+  "line3": "hour 20 even = temple lot, already shown today -> far place 槟城壁画",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news December 28 2026",
+    "top_results": [
+     "Revenge of the Firstborn (shown)",
+     "isometric sale (sale)",
+     "Empeiria overview"
+    ],
+    "used": "Empeiria -> 控时战棋",
+    "rejected_because": "others shown within 14 days or sales"
+   },
+   {
+    "area": 5,
+    "query": "RPG Codex new CRPG announced release date 2027",
+    "top_results": [
+     "Clockwork Revolution 2027 (June news, FPS)",
+     "Tainted Grail spring 2027 (shown)",
+     "Ardenfall EA Jan 2027"
+    ],
+    "used": null,
+    "rejected_because": "old, shown or not his taste"
+   },
+   {
+    "area": 2,
+    "query": "Australia news December 28 2026 Reserve Bank oil war",
+    "top_results": [
+     "RBA December hold (not today)"
+    ],
+    "used": null,
+    "rejected_because": "nothing new today passes the bar"
+   },
+   {
+    "area": "ai",
+    "query": "AI model launch announced December 27 2026",
+    "top_results": [
+     "release trackers Dec 2026"
+    ],
+    "used": "term 多智能体",
+    "rejected_because": "no single verifiable story within 48 h"
+   },
+   {
+    "area": "recommend",
+    "query": "2026 威尼斯电影节 金狮奖 获奖影片 中文片名",
+    "top_results": [
+     "Xinhua 2026-09-14 winners list"
+    ],
+    "used": "列夫兰道",
+    "rejected_because": "other winners shown within 30 days or excluded country"
+   },
+   {
+    "area": "game",
+    "query": "Empeiria isometric RPG release date Steam",
+    "top_results": [
+     "Steam app page (date to be announced)"
+    ],
+    "used": "控时战棋",
+    "rejected_because": null
+   }
+  ],
+  "thoughts": {
+   "fresh": "poem 海风翻窗/进来找娃; 怪念头 from photo moment 桂画小人/头下长腿; 广告真相 一键退订/藏在页底; 冷眼 婚庆司仪/饭菜凉透",
+   "library": "plot 睡美人醒, sky haiku 夏云走过, parallel 灯泡怕黑, story 美梦醒来"
+  },
+  "corner": {
+   "circle": [
+    "清静无为",
+    "心神安宁"
+   ],
+   "corner8": "知白守黑/月白风清 (singles)",
+   "grid_zhenyan": "雨过山青/云开月白 (pair)",
+   "corner1": "悟安",
+   "idiom": "流风回雪",
+   "explanation": "轻逸飘摇",
+   "pet": "寂寞玛妮",
+   "pet_line": "划船接你"
+  },
+  "notes": "Many bank windows exhausted after a full day; oldest eligible items used; no cell repeats an earlier item today outside the exceptions.",
+  "scores": [
+   {
+    "item": "all 80 cells",
+    "score": ">=4",
+    "replaced": "dishes, recommend, anime and poem picks inside their repeat windows"
+   }
+  ],
+  "checks": {
+   "grid21_40x4": true,
+   "grid21b_40x4": true,
+   "corner_shapes": true,
+   "pair_files": true,
+   "big_files": true,
+   "simplified": true,
+   "no_fillers": true,
+   "guocui_differ": true,
+   "no_dup_cells": true,
+   "no_latin_digits_secrets": true,
+   "privacy_scan": true,
+   "no_same_day_repeat": true,
+   "searches_logged": true,
+   "pairs_10_apart": true,
+   "japanese_font": true,
+   "names_on_retired_cells": true
+  }
+ },
+ {
   "time": "2026-12-28T08:23:00Z (19:23 run)",
   "day_type": "Monday public holiday -> home day; he is up",
   "rules_file": "watch-face-rules.md (modified 2026-12-28 07:06Z) downloaded whole, ends with END OF RULES",
@@ -7998,253 +8125,6 @@
    "wake_gate": true,
    "corner_pools": true,
    "deal_once": true
-  }
- },
- {
-  "time": "2026-12-25T20:23:00Z (07:23 run; page B 07:53)",
-  "day_type": "Saturday, Boxing Day -> home-day rules",
-  "wake_gate": "not up (no log entry dated today; no sleep or steps synced for today) -> HEALTH cells are four-cell poems on both pages and grid21 cells 9-12",
-  "health": {
-   "facets": {
-    "sleep_last_h": 7.88,
-    "sleep_28d_mean_h": 7.18,
-    "hrv_last": 44.0,
-    "hrv_28d_mean": 26.97,
-    "rhr_last_full": 58,
-    "rhr_28d_mean": 64.07,
-    "steps_last_full_day": 8764,
-    "ctl": 5.55,
-    "atl": 1.71,
-    "days_since_session": 6,
-    "activities_28d": 21
-   },
-   "finding": "computed; not shown before he is up (last night's sleep not yet synced; previous night above his baseline; no session since 20 Dec; home day, no movement nag)",
-   "line1_subtopic": null
-  },
-  "weather": {
-   "source": "Open-Meteo refused (daily limit); BOM RSS; CFA RSS",
-   "bom": "marine wind summary and Gippsland flood items; nothing for his area",
-   "cfa": "Central: no Total Fire Ban, Moderate",
-   "note": "no danger; nothing on the watch before he is up"
-  },
-  "calendar": {
-   "personal": "two kids outings today (8:00 and 10:00); the 8:00 one starts within 75 minutes -> TODAY page A and grid21 cell 1 (time plus generic kind); festival line on page B",
-   "work": "fetched: no events"
-  },
-  "work": {
-   "gmail_48h": "only account notices, an IT notice and a travel advisory; no important mail; no scholar alerts",
-   "cell4": "nearby place 涟漪公园 (page B 汽船花园), both confirmed by search"
-  },
-  "money": {
-   "cell2": "HACKS 等一天买 (shopping; 24-hour rule confirmed by several money sites)",
-   "rate_decision": "none",
-   "deals": "not checked before he is up"
-  },
-  "festival": "节礼日 (his own day) -> TODAY page B 今日节礼; Junkanoo not yet its day in Nassau (25 Dec afternoon there)",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news late December 2026",
-    "top_results": [
-     "Turn Based Lovers upcoming isometric RPGs 2027",
-     "Owlcat ten years interview",
-     "RPGamer round-up Dec 6-13"
-    ],
-    "used": null,
-    "rejected_because": "nothing new within 7 days; FM cells filled by role names"
-   },
-   {
-    "area": 5,
-    "query": "Pillars Pathfinder Rogue Trader Baldur's Gate announcement December 2026",
-    "top_results": [
-     "Owlcat updates for 2027 (older)",
-     "Pillars turn-based mode (older)"
-    ],
-    "used": null,
-    "rejected_because": "older than 7 days"
-   },
-   {
-    "area": 5,
-    "query": "site check: RPG Codex news December 2026",
-    "top_results": [
-     "RPG Codex GOTY vote page",
-     "RPG Site news archive"
-    ],
-    "used": null,
-    "rejected_because": "nothing new"
-   },
-   {
-    "area": 2,
-    "query": "markets oil interest rates news 26 December 2026",
-    "top_results": [
-     "MNI WTI end of day",
-     "TMGM daily brief 21 Dec"
-    ],
-    "used": null,
-    "rejected_because": "no shock for his money or safety"
-   },
-   {
-    "area": "ai",
-    "query": "AI model release iOS watchOS update December 25 2026",
-    "top_results": [
-     "Apple newsroom 27.3 updates (earlier in December)"
-    ],
-    "used": null,
-    "rejected_because": "nothing within 48 hours -> AI tip 资料放前 (new, Anthropic long-context tips)"
-   },
-   {
-    "area": 27,
-    "query": "深入北方的小路 剧集 2025",
-    "top_results": [
-     "Sortir a Paris: The Narrow Road (2025)",
-     "TMDB series 238339"
-    ],
-    "used": "深入北方",
-    "rejected_because": null
-   },
-   {
-    "area": 27,
-    "query": "金属风暴 FC Metal Storm Irem 1991",
-    "top_results": [
-     "Wikipedia Metal Storm (video game)",
-     "Hardcore Gaming 101"
-    ],
-    "used": "金属风暴",
-    "rejected_because": null
-   },
-   {
-    "area": 27,
-    "query": "陆游 初夏绝句",
-    "top_results": [
-     "The Paper: summer poems list",
-     "Sohu: Lu You 60 poems"
-    ],
-    "used": "初夏绝句",
-    "rejected_because": null
-   },
-   {
-    "area": 27,
-    "query": "Desireless Voyage voyage 1986",
-    "top_results": [
-     "Wikipedia Voyage, voyage",
-     "Last.fm Desireless"
-    ],
-    "used": "旅行旅行",
-    "rejected_because": null
-   },
-   {
-    "area": 27,
-    "query": "摇曳露营 动画 2018",
-    "top_results": [
-     "Moegirl 摇曳露营"
-    ],
-    "used": "摇曳露营",
-    "rejected_because": null
-   },
-   {
-    "area": "nearby",
-    "query": "Rippleside Park Geelong playground; Steampacket Gardens Geelong",
-    "top_results": [
-     "City of Greater Geelong: Rippleside Park",
-     "Only Melbourne: Steampacket Gardens"
-    ],
-    "used": "涟漪公园 / 汽船花园",
-    "rejected_because": null
-   },
-   {
-    "area": "banks",
-    "query": "impulse buying 24 hour rule; tall poppy fair go mateship; Anthropic long-context tips",
-    "top_results": [
-     "Bankrate",
-     "SBS Cultural Atlas",
-     "Anthropic docs"
-    ],
-    "used": "等一天买 / friends bank +3 / ai bank +1",
-    "rejected_because": null
-   }
-  ],
-  "thoughts": {
-   "fresh": "two pre-wake four-cell poems, two couplets, dark singles 回报待批/一拍就眨/伞店盼雨/排到就关 (single-cell bank used up within 14 days), cold-eye pair 度假旺季|房东过年",
-   "library": "humor bank pairs, explore bank, world scenes, chengyu, corner pools, 47 pool, dishes library, health core, youth/mind/friends/ai/hacks banks",
-   "live": "not used",
-   "moment": "no unused moment within 3 hours"
-  },
-  "corner": {
-   "circle": [
-    "旭日东升",
-    "百无禁忌"
-   ],
-   "corner8": "体有金光/覆映吾身",
-   "corner1": "令定",
-   "idioms": [
-    "旧燕归巢|游子还乡",
-    "奔走之友|相助挚友"
-   ],
-   "pets": [
-    "刁蛮赵敏|偏要赖床",
-    "尼麦考利|涨潮前撤"
-   ],
-   "zhenyan": "正气存内/邪不可干"
-  },
-  "contact": [
-   "丽贝卡",
-   "尼克"
-  ],
-  "recommend": {
-   "grid12": [
-    "深入北方 (series 2025)",
-    "裘宾波浪 (song, moment)",
-    "金属风暴 (game 1991)",
-    "初夏绝句 (poem)"
-   ],
-   "grid21b": [
-    "深入北方",
-    "摇曳露营 (anime 2018)",
-    "金属风暴",
-    "初夏绝句",
-    "裘宾波浪",
-    "旅行旅行 (angle 15)"
-   ]
-  },
-  "scores": [
-   {
-    "item": "all cells",
-    "score": "4-5",
-    "replaced": [
-     "节礼懒觉 (shown within 24h) -> 今日节礼",
-     "乾 (changed by t2s) -> 令",
-     "刚买就降 (30-day window) -> 一拍就眨",
-     "many recommend candidates (logged within their windows) -> 深入北方/摇曳露营/金属风暴/初夏绝句",
-     "晚霞镀身 (too early for sunset in Rio) -> 斜阳镀身",
-     "门前洒水 (near 傍晚洒水) -> 凉面开卖",
-     "抱娃深蹲 (3-day window) -> 相扑深蹲"
-    ]
-   }
-  ],
-  "checks": {
-   "grid12": true,
-   "grid12b": true,
-   "grid21": true,
-   "grid21b": true,
-   "grid21_unique": true,
-   "pages_unique": true,
-   "corner": true,
-   "corner8": true,
-   "corner1": true,
-   "simplified": true,
-   "no_fillers_pointers": true,
-   "no_xiaoying": true,
-   "no_24h_repeats": true,
-   "privacy_scan": true,
-   "slot_check": true,
-   "fixed_layout": true,
-   "required_searches": true,
-   "wake_gate_quiet": true,
-   "pets_round_diff_source": true,
-   "idioms_new_30d": true,
-   "recommend_logged": true,
-   "songs_new_artists": true,
-   "bank_refresh": "partial: friends +3, ai +1; mind/hacks below target, not refreshed this run"
   }
  }
 ]

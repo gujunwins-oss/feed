@@ -38,3 +38,4 @@
 2026-12-28|远程骗局|警示: 来电要求远程控制电脑 (no fresh device news within 48 h)|tech_safety_bank
 2026-12-28|假卖宠物|warning from tech_safety_bank (no fresh tech news)
 2026-12-28|公网别登|警示: 公共网络别登账户付款 (no fresh device news within 48 h)|tech_safety_bank
+2026-12-28|假招聘信|warning from tech_safety_bank: fake job-offer scam messages (no fresh device news within 48 h)|tech_safety_bank
