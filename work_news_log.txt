@@ -35,3 +35,4 @@
 2026-12-28|法薪全国|how professors work elsewhere: France pays professors on one national salary scale (no unshown hiring or cuts news within 14 days; THE pre-Christmas redundancy wave already shown 26 Dec)|work_facts_bank
 2026-12-28|港六五退|how professors work elsewhere: Hong Kong universities generally retire staff at 65; no unshown hiring or cuts news within 14 days|work_facts_bank
 2026-12-28|意课最少|how professors work elsewhere: Italian full professors owe at least 120 hours of front teaching a year (no unshown hiring or cuts news within 14 days)|work_facts_bank
+2026-12-28|瑞典专利|how professors work elsewhere: Swedish university teachers own their inventions (teacher's exemption); no unshown hiring or cuts news within 14 days|work_facts_bank
