@@ -31,3 +31,4 @@
 2026-12-28|挪威自荐|how professors work elsewhere: Norwegian associate professors may apply for promotion to professor on their own competence (no unshown hiring or cuts news)|work_facts_bank
 2026-12-28|美不强退|how professors work elsewhere: the US has no mandatory retirement age for professors (no unshown hiring or cuts news)|work_facts_bank
 2026-12-28|法课定额|how professors work elsewhere: French professors have a fixed statutory teaching load of 192 hours a year (no unshown hiring or cuts news within 14 days; search found only undated US budget-cut pieces)|work_facts_bank
+2026-12-28|德禁内升|how professors work elsewhere: German universities generally may not appoint their own staff to a professorship (Hausberufungsverbot); no unshown hiring or cuts news within 14 days|work_facts_bank

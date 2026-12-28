@@ -206,3 +206,5 @@
 2026-12-28|大桥死斗|Battle at the Big Bridge|The Black Mages|8|game composers band: Nobuo Uematsu's The Black Mages, rock version of the FFV boss theme; artist not in library
 2026-12-28|公路之歌|公路之歌|痛仰乐队|moment|12:23 hot sunny day at the beach with the family -> light rhythmic rock; artist not in library
 2026-12-28|兰巴达达|Lambada|Kaoma|15|one-hit wonder from abroad (France/Brazil 1989 summer hit); artist not in library
+2026-12-28|达达南方|南方|达达乐队|moment|13:23 hot sunny lunch after the beach -> light rhythmic rock; artist not in library
+2026-12-28|小小绿袋|Little Green Bag|George Baker Selection|19|film moment: opening credits song of Reservoir Dogs (all Tarantino seen); artist not in library

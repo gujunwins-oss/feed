@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T01:23:00Z",
+ "updated": "2026-12-28T02:23:00Z",
  "day_type": "Monday public holiday (Boxing Day substitute), with family on the coast",
  "health_status": "ok",
  "items": [
@@ -12,61 +12,29 @@
    "why": "明天中部区全面禁火"
   },
   {
-   "title": "紫外很强",
+   "title": "阳光刺眼",
    "area": "22",
    "category": "weather",
    "source": "Open-Meteo",
    "url": "",
-   "why": "中午到午后紫外线指数八以上"
+   "why": "午后阳光直射很强云量很少"
   },
   {
-   "title": "互动黑镜",
-   "area": "2",
+   "title": "首见海王",
+   "area": "otd",
    "category": "history",
-   "source": "Wikipedia On this day",
-   "url": "https://en.wikipedia.org/wiki/Black_Mirror:_Bandersnatch",
-   "why": "2018年今天网飞上线首部成人互动剧"
+   "source": "Wikipedia on this day",
+   "url": "https://en.wikipedia.org/wiki/Neptune",
+   "why": "一六一二年十二月二十八日伽利略首次观测到海王星"
   },
   {
-   "title": "昨夜睡足",
-   "area": "19",
-   "category": "health",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "昨夜睡了七小时多"
-  },
-  {
-   "title": "恢复回升",
-   "area": "19",
-   "category": "health",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "本周心率变异高于前一周"
-  },
-  {
-   "title": "傍晚补练",
-   "area": "19",
-   "category": "health",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "九天没有正式练习，傍晚较凉"
-  },
-  {
-   "title": "明天避暑",
-   "area": "19",
-   "category": "health",
-   "source": "Open-Meteo",
-   "url": "",
-   "why": "明天酷热大风"
-  },
-  {
-   "title": "回合年榜",
+   "title": "占卜新作",
    "area": "5",
    "category": "game",
-   "source": "TurnBasedLovers",
-   "url": "https://turnbasedlovers.com/lists/top-20-best-turn-based-rpgs-and-strategy-games-of-2026-goty-2026/",
-   "why": "回合制角色扮演年度榜单"
+   "source": "RPGamer",
+   "url": "https://rpgamer.com/2026/12/rpgamers-most-anticipated-games-2027-edition/",
+   "why": "等距视角探索加回合战斗的电脑角色扮演游戏明年推出"
   }
  ],
- "text": "明日禁火紫外很强互动黑镜\n钻石头山登顶看海俄国握手\n冰川上车孟母三迁水光上墙\n影子怕晒傍晚补练昨夜睡足\n恢复回升明天避暑步数持平\n不隔门槛棕榈下车学区涨价\n晃成渔网正午缩回单车卷腹\n两手托天阶梯训练去海边练\n双吸长叹沙堡完工溪山行旅\n浪把白边骗萨弗朗沉李浮瓜\n大麦掺饭豆腐鱼汤覆盆子甜\n涂防晒霜白水当饮潮水验收\n八方美人缝向天边装晕插队\n暑天消夏一月校服买补充装\n下车清空朗斯代尔走长栈桥\n开源节流退潮那会婚礼摄影"
+ "text": "明日禁火阳光刺眼首见海王\n大阪黑门年货人挤德国瓶子\n会安晚上吸血鬼来绿树阴浓\n云会掉毛蔬菜到位明早早练\n本周欠觉饿就加餐做梦渐少\n退了换钱灯笼满街外卖加蒜\n楼台倒影出门粘衣空心静撑\n针眼松臀负重行走只管出门\n慢吸慢呼合影洗出雪化满童\n汤里罗勒老谋徐福群轻折轴\n早吃燕麦蒜蓉菜心冷水踩踏\n带上墨镜冻菜也行多了一人\n阳关三叠划着小船仙药是饭\n积小成灾一月家具账单同日\n夜摆早餐吉朗海滨跨年烟花\n家庭度假柠檬草里导游讲景\n"
 }

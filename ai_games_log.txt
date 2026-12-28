@@ -31,3 +31,4 @@
 2026-12-28|机胜赛车|lasting fact: Sony AI GT Sophy beat top Gran Turismo drivers (Nature, Feb 2022)|Wurman et al. 2022 Nature 602:223
 2026-12-28|机胜刀塔|lasting fact: OpenAI Five beat Dota 2 world champions OG, April 2019|OpenAI blog: OpenAI Five defeats Dota 2 world champions
 2026-12-28|智能地牢|lasting fact: AI Dungeon (Latitude, 2019) runs open-ended text adventures with a language model|aidungeon.com; Wikipedia AI Dungeon
+2026-12-28|智能小镇|lasting fact: 25 generative agents ran a Sims-like town and organised a party on their own (Park et al. 2023, UIST, Stanford Smallville)|https://arxiv.org/abs/2304.03442

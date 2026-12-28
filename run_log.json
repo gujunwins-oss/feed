@@ -1,5 +1,138 @@
 [
  {
+  "time": "2026-12-28T02:23:00Z (13:23 run)",
+  "day_type": "Monday public holiday -> no work-day items; he is up (lunch out after the beach)",
+  "rules_file": "watch-face-rules.md (modified 2026-12-28 00:48Z) downloaded whole, ends with END OF RULES",
+  "health": {
+   "facets": {
+    "last_night_h": 7.29,
+    "sleep_7d_vs_prev7_pct": -13.1,
+    "rem_7d_vs_prev7_pct": -29.6,
+    "hrv_today_vs_28d": "30 vs 28.7 (back to his usual after a high week)",
+    "walks_today_min": 63,
+    "days_since_real_session": 9
+   },
+   "finding": "veg at breakfast and lunch -> 蔬菜到位; 39 degrees tomorrow, 25 at 6am -> 明早早练; 7-day sleep 13% under the week before -> 本周欠觉; he said still hungry after lunch -> 饿就加餐; trend REM -> 做梦渐少",
+   "line1_subtopic": "饮食"
+  },
+  "weather": {
+   "source": "Open-Meteo forecast + air quality (us_aqi 49-51), BOM VIC warnings (severe weather for other districts), CFA TFB Central Tue",
+   "cell1": "明日禁火",
+   "cell2": "阳光刺眼 (glare turn)",
+   "cell34": "带上墨镜"
+  },
+  "calendar": {
+   "personal": "no events today; tomorrow kids outings + one appointment (danger holds cell 1)",
+   "work": "fetched; no events"
+  },
+  "work": {
+   "gmail_48h": "only notifications and newsletters -> no important mail",
+   "cell25": "leadership 偏心伤团",
+   "cell21": "德禁内升 (work facts bank)"
+  },
+  "line3": "hour 13 odd -> BIG NEWS: nothing passes; 听风的蚕 12.27 video already shown; almanac used -> TODAY IN HISTORY 首见海王 (Galileo, Neptune, 1612)",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news December 28 2026",
+    "top_results": [
+     "Owlcat isometric sale 2026 (sale, not used)",
+     "Revenge of the Firstborn (shown 27 Dec)"
+    ],
+    "used": null,
+    "rejected_because": "nothing new within 3 days"
+   },
+   {
+    "area": 5,
+    "query": "PC RPG announcement release date December 2026 RPG Codex RPGWatch",
+    "top_results": [
+     "RPGamer round-up Dec 6-13",
+     "RPG Site 2026 list"
+    ],
+    "used": null,
+    "rejected_because": "older than 3 days"
+   },
+   {
+    "area": 5,
+    "query": "RPG game announced December 27 2026",
+    "top_results": [
+     "RPGamer Most Anticipated 2027 (21 Dec)",
+     "Sword & Fairy Twin Blades (shown)"
+    ],
+    "used": "占卜新作 (Diviner)",
+    "rejected_because": null
+   },
+   {
+    "area": 2,
+    "query": "Australia news 28 December 2026 oil price interest rate",
+    "top_results": [
+     "RBA held 8 Dec"
+    ],
+    "used": null,
+    "rejected_because": "no decision today or yesterday"
+   },
+   {
+    "area": "ai",
+    "query": "AI model release news December 28 2026",
+    "top_results": [
+     "December 2026 release trackers"
+    ],
+    "used": "表演过剩 (term)",
+    "rejected_because": "no unshown story within 48 h"
+   },
+   {
+    "area": "youth",
+    "query": "Collins / Oxford word of the year 2026",
+    "top_results": [
+     "Collins: mogging",
+     "Oxford: slopaganda"
+    ],
+    "used": null,
+    "rejected_because": "both already in bank and shown within 5 days; youth bank thin, used longest-ago eligible 波点回潮"
+   }
+  ],
+  "thoughts": {
+   "fresh": "photo moment 13:16 lemongrass chicken rice -> 柠檬草里/没有柠檬; poem 汤里罗勒/划着小船 (basil on his pho); devil's dictionary 家庭度假/换地带娃; cold eye 导游讲景/景在背后; singles 能者过劳, 防晒漏背",
+   "library": "others 德国瓶子, good place 会安晚上 (old town walk), plot 吸血鬼来, sky 绿树阴浓 (old line, 高骈), parallel 云会掉毛, story 合影洗出"
+  },
+  "corner": {
+   "circle": [
+    "怡然自得",
+    "云淡风轻"
+   ],
+   "corner8": "石生而坚/兰生而芳 (pair, new)",
+   "grid_zhenyan": "万邪不侵 + 筋强骨壮 (singles)",
+   "corner1": "焱泰",
+   "idiom": "群轻折轴",
+   "explanation": "积小成灾 (gloss: 听任小的坏事发展下去)",
+   "pet": "老谋徐福",
+   "pet_line": "仙药是饭 (Xu Fu, who sailed east for the elixir, at a hungry lunch)"
+  },
+  "notes": "Interests file 06-happiness-interests.md not found by Drive search this run (recommendation exclusions checked against logs only). Youth bank and others/goodplace/sky banks still thin; humor single-cell banks exhausted, fresh lines written.",
+  "scores": [
+   {
+    "item": "all 80 cells",
+    "score": ">=4",
+    "replaced": "赤影战士 (in 90-day window) -> 吞食天地; several bank items found in logs replaced"
+   }
+  ],
+  "checks": {
+   "grid21_40x4": true,
+   "grid21b_40x4": true,
+   "grid12_8x12": true,
+   "corner_shapes": true,
+   "simplified": true,
+   "no_fillers": true,
+   "guocui_differ": true,
+   "no_dup_cells": true,
+   "no_latin_digits_secrets": true,
+   "privacy_scan": true,
+   "no_same_day_repeat": true,
+   "searches_logged": true,
+   "pairs_10_apart": true
+  }
+ },
+ {
   "time": "2026-12-28T01:23:00Z (12:23 run)",
   "day_type": "Monday public holiday -> no work-day items; he is up (beach with family)",
   "rules_file": "watch-face-rules.md (modified 2026-12-28 00:48Z) downloaded whole, ends with END OF RULES; couplet-bank-2 appended (880 pairs, couplet_bank now 1164 pairs)",
@@ -8388,199 +8521,6 @@
    "festival_checked": true,
    "weather_cell18": true,
    "read_all_files": "rules file whole (05:49Z version, cell 17 pools); health folder logs and routines (latest 16:09), moments (16:05 used), interests, music taste and library, member list, pet table, both pets cards (档案-05), humor bank, explore bank, world scenes, health core, dishes library, poem guide, festivals, shopping list, recipes"
-  }
- },
- {
-  "time": "2026-12-25T05:23:00Z (16:23 run; page B 16:53)",
-  "day_type": "Friday, Christmas Day -> home-day rules",
-  "wake_gate": "UP",
-  "health": {
-   "facets": {
-    "sleep_last_h": 7.88,
-    "sleep_7d_h": 6.79,
-    "sleep_28d_h": 7.16,
-    "deep_last_min": 57,
-    "hrv_7d": 36.7,
-    "hrv_28d": 26.4,
-    "rhr_7d": 59.6,
-    "rhr_28d": 64.1,
-    "stress_index_last": 7.98,
-    "days_since_session": 5,
-    "ctl": 5.68
-   },
-   "finding": "wellness unchanged since morning; first health cell on 睡眠 (last night near 8 h, above the week) since 恢复 and 压力 led the last two runs; page B leads with bedtime drifting past 22:00 for five nights against his 21:00 goal, with a warm shower as the move; dinner dish light after a rich lunch; home day so no exercise nagging; strong health-core tips all shown within 7 days, so habits instead",
-   "line1_subtopic": "睡眠"
-  },
-  "weather": {
-   "source": "Open-Meteo forecast refused (daily limit) -> AccuWeather hourly; air quality Open-Meteo",
-   "today": "sunny ~20, rain chance <=49% (<60), UV low after 17:00, gusts ~43, AQI 54",
-   "bom": "nothing for his area",
-   "cfa": "no Total Fire Ban, Central moderate",
-   "thunderstorm_asthma": "page could not be fetched; skipped",
-   "pollen": "not read; skipped",
-   "cell18": "no trigger (glare index not available) -> habit 温澡助眠"
-  },
-  "calendar": {
-   "personal": "nothing today; kids outings Sat and Sun (no preview on a Friday)",
-   "work": "no events"
-  },
-  "work": {
-   "gmail_48h": "one colleague staffing question already shown within 24h; rest notices",
-   "cell4": "nearby place"
-  },
-  "money": {
-   "cell2": "耳机打折 (shopping-list deal confirmed today in deals.txt; standout search skipped since (b) fills the cell)",
-   "rate_decision": "none"
-  },
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news December 2026",
-    "top_results": [
-     "Swordhaven full launch roadmap (TurnBasedLovers)",
-     "Owlcat isometric sale 2026",
-     "Top 10 upcoming isometric RPGs 2027"
-    ],
-    "used": null,
-    "rejected_because": "sales or older than 7 days; FM cells filled by role names"
-   },
-   {
-    "area": 5,
-    "query": "Pillars of Eternity / Pathfinder / Rogue Trader / Wasteland update December 2026",
-    "top_results": [
-     "PC Gamer: December updates and expansions",
-     "Rogue Trader final DLC release date (Windows Central)"
-    ],
-    "used": null,
-    "rejected_because": "not within 7 days"
-   },
-   {
-    "area": 5,
-    "query": "site check: RPGWatch news December 2026",
-    "top_results": [
-     "RPGamer round-up Dec 13-20"
-    ],
-    "used": null,
-    "rejected_because": "nothing new"
-   },
-   {
-    "area": 2,
-    "query": "Australia markets oil interest rates news 25 December 2026",
-    "top_results": [
-     "CommBank: shares flat, oil retreats on peace hopes"
-    ],
-    "used": null,
-    "rejected_because": "no shock for his money or safety"
-   },
-   {
-    "area": "ai",
-    "query": "AI model release / iOS / watchOS update December 24 2026",
-    "top_results": [
-     "Apple: Siri AI with 27.3 updates (mid-December)"
-    ],
-    "used": null,
-    "rejected_because": "older than 48 hours -> AI tip 说明受众"
-   },
-   {
-    "area": 27,
-    "query": "Universal Language 2024 中文片名",
-    "top_results": [
-     "Wikipedia",
-     "TMDB"
-    ],
-    "used": null,
-    "rejected_because": "no confirmed mainland title"
-   },
-   {
-    "area": "world",
-    "query": "Colosseum closed 25 December",
-    "top_results": [
-     "colosseo.it opening times"
-    ],
-    "used": "罗马斗兽|圣诞闭门",
-    "rejected_because": null
-   },
-   {
-    "area": "world",
-    "query": "北野天満宮 終い天神 12月25日",
-    "top_results": [
-     "京都観光Navi: 終い天神"
-    ],
-    "used": "京都北野|年末古市",
-    "rejected_because": null
-   }
-  ],
-  "thoughts": {
-   "fresh": "two couplets (sunlight tucking the blanket on the big bed; a passing shower knocking three times); photo moment 16:08 -> 最小的人|睡最大床; cold-eye pair 精美包装|寿命十秒",
-   "library": "humor bank, explore bank, chengyu, corner pools, 47 pool, dishes library, youth/mind/friends/ai banks",
-   "live": "not used"
-  },
-  "corner": {
-   "circle": [
-    "心神安宁",
-    "清静无为"
-   ],
-   "corner8": "金光速现/覆护真人",
-   "corner1": "焱月",
-   "idioms": [
-    "今月古月|月同人换",
-    "丰亨豫大|富足兴盛"
-   ],
-   "pets": [
-    "梅花十三|谁敢吵娃",
-    "聂隐娘娘|人多我隐"
-   ],
-   "zhenyan": "海上明月/天涯共此"
-  },
-  "contact": [
-   "肯",
-   "源"
-  ],
-  "scores": [
-   {
-    "item": "all cells",
-    "score": "4-5",
-    "replaced": [
-     "天气预报 pair (same idea 12-22) -> 精美包装|寿命十秒",
-     "生在罗马 (anchor already used) -> 散尽不来",
-     "情感价值/隔壁房间/非常突然 (30 days) -> 树大招风",
-     "金牌得主 (60 days) -> 跃动青春",
-     "天地创造 (90 days) -> 浪漫沙加",
-     "夏昼偶作 (90 days) -> 读栾家濑",
-     "Dancing Mad (cell repeat) -> Pale Blue Eyes",
-     "味噌豆腐/蒜蓉芥兰 (30 days) -> 节瓜虾米, 白切鸡肉"
-    ]
-   }
-  ],
-  "checks": {
-   "grid12": true,
-   "grid12b": true,
-   "grid21": true,
-   "grid21b": true,
-   "grid21_unique": true,
-   "corner": true,
-   "corner8": true,
-   "corner1": true,
-   "simplified": true,
-   "no_fillers_pointers": true,
-   "pages_unique": true,
-   "youth_in_bank": true,
-   "mind_in_bank": true,
-   "friends_in_bank": true,
-   "ai_cell": true,
-   "money_cell": true,
-   "no_24h_repeat": true,
-   "privacy_scan": true,
-   "fixed_layout": true,
-   "slot_check": true,
-   "required_searches": true,
-   "pets_round_diff_source": true,
-   "idioms_new_30d": true,
-   "recommend_logged": true,
-   "songs_new_artists": true,
-   "festival_checked": true,
-   "weather_cell18": true,
-   "read_all_files": "rules file whole (05:22Z version: adds big deals, FM nostalgia words); health folder logs (latest 16:09), moments (16:05/16:08 new), interests, music taste and library, member list, pet table, both pets' cards, humor bank, explore bank, world scenes, health core, dishes library, poem guide, festivals, shopping list"
   }
  }
 ]

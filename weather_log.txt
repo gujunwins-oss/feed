@@ -27,3 +27,4 @@
 2026-12-28 10:23|uv|涂防晒霜
 2026-12-28 11:23|glare|带上墨镜
 2026-12-28 12:23|line2 紫外很强 (UV 8.1-8.9 now; glare shown last run)|line34 涂防晒霜|line1 明日禁火 (CFA TFB Central Tue 29 Dec)
+2026-12-28 13:23|line2 阳光刺眼 (shortwave 1004 W/m2, cloud 7%; glare turn after UV)|line34 带上墨镜|line1 明日禁火 (CFA TFB Central Tue 29 Dec)
