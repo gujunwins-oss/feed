@@ -1,5 +1,125 @@
 [
  {
+  "time": "2026-12-28T10:23:00Z (21:23 run)",
+  "day_type": "Monday public holiday -> home day; he is up (in bed since about 19:56)",
+  "rules_file": "watch-face-rules.md (modified 2026-12-28 09:17Z) downloaded whole, ends with END OF RULES",
+  "health": {
+   "facets": "last night's sleep and deep share, HRV and resting HR vs 28-day baseline, sleeping HR, stress index, today's two walks and minutes at 100/110/120 bpm, 7-day vs prior 7-day trends (values not stored here)",
+   "finding": "21:23 phone-down cue 放下手机; plan real ab work tomorrow 明日练腹; deep sleep above his norm 深睡不错; two cheese-heavy dinners in a row 少吃芝士; trend 静息持平 (resting HR change under 5%)",
+   "line1_subtopic": "照顾"
+  },
+  "weather": {
+   "source": "Open-Meteo daily limit -> met.no (clear, warm night, moderate wind); air us_aqi 50; BOM VIC warnings read (none for his area that count)",
+   "cell2": "夜暖无云",
+   "cell34": "窗开条缝"
+  },
+  "calendar": {
+   "personal": "kids outing tomorrow shown at 20:23, so calendar date 波斯初七 this run",
+   "work": "fetched; no events"
+  },
+  "work": {
+   "gmail_48h": "the one important co-author mail still unanswered, but 合著初稿 was shown last run (no cell may stand still) -> leadership finding 魅力过头",
+   "cell21": "work fact 西六年奖"
+  },
+  "line3": "hour 21 odd = big news: nothing passes the bar, no new 听风的蚕 video -> far place 鼓浪无车",
+  "searches": [
+   {
+    "area": 2,
+    "query": "Australia news December 28 2026",
+    "top_results": [
+     "SBS world briefs",
+     "AAP topics"
+    ],
+    "used": null,
+    "rejected_because": "nothing that touches his life; no rate decision"
+   },
+   {
+    "area": 5,
+    "query": "isometric CRPG news announcement December 2026",
+    "top_results": [
+     "Swordhaven full launch (shown)",
+     "Calame Feb 2027 (shown)",
+     "Tainted Grail 2027 (shown)",
+     "Wolcen II roadmap (action RPG)"
+    ],
+    "used": null,
+    "rejected_because": "all shown within 14 days or not his taste"
+   },
+   {
+    "area": 5,
+    "query": "Esoteric Ebb release date launch window",
+    "top_results": [
+     "released 3 March 2026"
+    ],
+    "used": null,
+    "rejected_because": "old"
+   },
+   {
+    "area": "ai",
+    "query": "new AI model release December 27 28 2026",
+    "top_results": [
+     "release trackers Dec 2026"
+    ],
+    "used": "腾讯新模 (most recent sourced not shown today)",
+    "rejected_because": "no single verifiable story within 48 h"
+   },
+   {
+    "area": "hacks",
+    "query": "free trial subscription set reminder cancel before it renews",
+    "top_results": [
+     "FTC free trials",
+     "BBB free trials and subscriptions"
+    ],
+    "used": "试用设醒 (new bank item)",
+    "rejected_because": null
+   }
+  ],
+  "thoughts": {
+   "fresh": "poem 吊扇转着/搅匀夏夜; 怪念头 from photo moment 19:32 一碗樱桃/分着更甜; 魔鬼辞典 节后返工/假装很忙; 冷眼 跨年倒数/秒针照常; plot 司马破缸/缸是文物; parallel 睡眠能存/周末取息; story 半夜闹鬼/被娃哭跑",
+   "library": "sky old line 泉眼无声/树阴照水"
+  },
+  "corner": {
+   "circle": [
+    "恬淡虚无",
+    "一觉天明"
+   ],
+   "corner8": "其寝不梦/其觉无忧 (pair)",
+   "grid_zhenyan": "安时处顺/六根清净 (singles)",
+   "corner1": "关梦",
+   "idiom": "枕典席文",
+   "explanation": "以书为伴",
+   "pet": "叶轻眉眉",
+   "pet_line": "天下我扛"
+  },
+  "notes": "Daily audit written (all active lines 15+). One new checked item added to the thinnest bank (hacks money: 试用设醒). 游戏新闻 shows its own name: nothing real and unshown. jp.py: 砸 not in Japanese font, reworded to 司马破缸; 抛 conversion issue avoided by choosing 手挥琵琶.",
+  "scores": [
+   {
+    "item": "all 80 cells",
+    "score": ">=4",
+    "replaced": "司马砸缸 (font), 抛砖引玉 (font), 有机会的 bank pair (contains 吧), group-chat bank pairs (blacklist)"
+   }
+  ],
+  "checks": {
+   "grid21_40x4": true,
+   "grid21b_40x4": true,
+   "corner_shapes": true,
+   "pair_files": true,
+   "big_files": true,
+   "simplified": true,
+   "no_fillers": true,
+   "guocui_differ": true,
+   "no_dup_cells": true,
+   "no_latin_digits_secrets": true,
+   "privacy_scan": true,
+   "no_same_day_repeat": true,
+   "searches_logged": true,
+   "pairs_10_apart": true,
+   "japanese_font": true,
+   "names_on_retired_cells": true,
+   "daily_audit": true
+  }
+ },
+ {
   "time": "2026-12-28T09:23:00Z (20:23 run)",
   "day_type": "Monday public holiday -> home day; he is up",
   "rules_file": "watch-face-rules.md (modified 2026-12-28 09:17Z) downloaded whole, ends with END OF RULES",
@@ -7910,221 +8030,6 @@
    "deal_once": true,
    "no_24h_repeats": true,
    "no_24h_repeats_note": "十点木马 and 今日节礼 repeat by rule (event before start, festival day)"
-  }
- },
- {
-  "time": "2026-12-25T21:23:00Z (08:23 run; page B 08:53)",
-  "day_type": "Saturday, Boxing Day -> home-day rules",
-  "wake_gate": "UP: medication and food logs dated today from 08:05; last night sleep synced -> normal mix, morning items",
-  "health": {
-   "facets": {
-    "sleep_last_h": 6.67,
-    "sleep_28d_mean_h": 7.12,
-    "sleep_7d_mean_h": 6.89,
-    "hrv_last": 50,
-    "hrv_28d_mean": 26.9,
-    "rhr_last_full": 64,
-    "rhr_28d_mean": 63.9,
-    "steps_last_full_day": 4163,
-    "ctl": 5.55,
-    "atl": 1.71,
-    "days_since_session": 6,
-    "min_ge_120_last7d": 7.4
-   },
-   "finding": "sleep a little short but recovery well above his baseline; small 7-day sleep debt; no session since 20 Dec but home day and holiday -> no movement nag; protect the midday nap",
-   "line1_subtopic": "睡眠"
-  },
-  "weather": {
-   "source": "Open-Meteo refused (daily limit) -> AccuWeather hourly and daily; Open-Meteo air quality; BOM RSS; CFA RSS",
-   "today": "max about 22, cloudy, showers late morning, rain 56-75% late afternoon and evening, gusts to about 50, UV low",
-   "air": "US AQI 55",
-   "bom": "marine wind, sheep graziers, Gippsland floods; nothing for his area",
-   "cfa": "Central: no Total Fire Ban",
-   "note": "no official danger; no cell-18 trigger in the next two hours (rain under 60%, UV low, cloudy)"
-  },
-  "calendar": {
-   "personal": "kids outing at 10:00 (marked first choice) -> TODAY page A and grid21 cell 1; the 8:00 outing already started -> not shown; festival line on page B",
-   "work": "fetched: no events"
-  },
-  "work": {
-   "gmail_48h": "promotions, account notices, IT notice, travel advisory; no important mail; no scholar alerts",
-   "cell4": "nearby place 海事博物 (page B 吉朗码头)"
-  },
-  "money": {
-   "cell2": "耳机打折: OzBargain post dated 26 Dec, Amazon AU at the price line on his list, live, positive votes; shown this run only",
-   "rate_decision": "none",
-   "standout": "OzBargain front page could not be read -> none"
-  },
-  "festival": "节礼日 (his own day) -> page B TODAY; kids outing ranks before it on page A; Junkanoo not yet its day in Nassau",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news this week December 2026",
-    "top_results": [
-     "Turn Based Lovers Dec 12 list",
-     "RPGamer round-up Dec 6-13",
-     "Owlcat ten years interview"
-    ],
-    "used": null,
-    "rejected_because": "nothing new within 7 days"
-   },
-   {
-    "area": 5,
-    "query": "Owlcat OR Larian OR Obsidian RPG announcement December 24 25 2026",
-    "top_results": [
-     "Larian Divinity PAX East 2027 gameplay reveal press release",
-     "Divinity reveal (older)"
-    ],
-    "used": null,
-    "rejected_because": "older or no date within 7 days; FM cells filled by role names"
-   },
-   {
-    "area": 5,
-    "query": "site check: PC Gamer RPG news December 26 2026",
-    "top_results": [
-     "PC Gamer December archive",
-     "PC Gamer December updates list"
-    ],
-    "used": null,
-    "rejected_because": "nothing new"
-   },
-   {
-    "area": 2,
-    "query": "Australia news 26 December 2026 markets oil interest rates",
-    "top_results": [
-     "CommBank: shares flat, oil retreats on peace hopes",
-     "Westpac December outlook"
-    ],
-    "used": null,
-    "rejected_because": "no shock for his money or safety"
-   },
-   {
-    "area": "ai",
-    "query": "new AI model released OR iOS update OR watchOS update December 25 2026",
-    "top_results": [
-     "Apple newsroom 27.3 updates (earlier December)"
-    ],
-    "used": null,
-    "rejected_because": "nothing within 48 hours -> AI tip 定时任务"
-   },
-   {
-    "area": "deals",
-    "query": "AirPods Pro 3 price Australia Boxing Day; OzBargain product page",
-    "top_results": [
-     "OzBargain: Amazon AU post 26 Dec, live",
-     "Costco post 22 Dec (membership)"
-    ],
-    "used": "耳机打折",
-    "rejected_because": null
-   },
-   {
-    "area": 27,
-    "query": "2025 金马奖 最佳剧情片 得主",
-    "top_results": [
-     "HK01: 2026 Golden Horse list",
-     "Sing Tao: 2025 list"
-    ],
-    "used": null,
-    "rejected_because": "winners already shown or title would read as an idiom -> 从今以后 (Berlinale 2024)"
-   },
-   {
-    "area": "world",
-    "query": "Tsukiji Outer Market open December 26 2026 Saturday",
-    "top_results": [
-     "GO TOKYO Tsukiji guide",
-     "Tsukiji market calendar"
-    ],
-    "used": "东京筑地 / 筑地年货",
-    "rejected_because": null
-   }
-  ],
-  "thoughts": {
-   "fresh": "three couplets, single dark cells 知足长胖/刚擦就脏/店庆天天/知易行懒/乐极生账/打折就缺/出门就雨, pairs 全场一折|仅限一件, 年终总结|自我表扬, 圣诞礼物|节礼退货",
-   "library": "humor bank, explore bank, chengyu, corner pools, 47 pool, dishes library, health core, youth/mind/friends/ai banks",
-   "live": "not used",
-   "moment": "two unused moments from this morning -> 早饭对我|先笑一个 (page A) and 坚果挤在|碗底开会 (grid21b)"
-  },
-  "corner": {
-   "circle": [
-    "福生无量",
-    "出入平安"
-   ],
-   "corner8": "云在青天/水在瓶中",
-   "corner1": "醒吉",
-   "idioms": [
-    "抱瓮灌园|安守淳朴",
-    "合浦还珠|失而复得",
-    "陶情适性|心情愉悦"
-   ],
-   "pets": [
-    "阴星期三|阴天万岁",
-    "冷峻诺娃|锁定木马"
-   ],
-   "zhenyan": "不凋不残/松柏青青"
-  },
-  "contact": [
-   "源",
-   "婷"
-  ],
-  "recommend": {
-   "grid12": [
-    "入若耶溪 (poem)",
-    "爱人错过 (song, moment)",
-    "三目童子 (game 1992)",
-    "从今以后 (film 2024)"
-   ],
-   "grid21b": [
-    "从今以后",
-    "岸边露伴 (anime, kin of JOJO)",
-    "三目童子",
-    "入若耶溪",
-    "爱人错过",
-    "爱是什么 (angle 15)"
-   ]
-  },
-  "scores": [
-   {
-    "item": "all cells",
-    "score": "4-5",
-    "replaced": [
-     "many bank and library picks already in their windows",
-     "带伞不下 (near 带伞必晴) -> 刚擦就脏",
-     "吃亏是亏/百炼成渣/多劳多累 (30-day) -> 知易行懒",
-     "十G封顶 (Latin letter) -> 全场一折|仅限一件",
-     "源周日聊 (24h) -> 问源节礼",
-     "罗马斗兽 (city within 3 days) -> 巴黎铁塔",
-     "番茄炖鳕 (30-day) -> 蒜蓉芥兰"
-    ]
-   }
-  ],
-  "checks": {
-   "grid12": true,
-   "grid12b": true,
-   "grid21": true,
-   "grid21b": true,
-   "grid21_cjk": true,
-   "corner": true,
-   "corner8": true,
-   "corner1": true,
-   "simplified": true,
-   "no_fillers": true,
-   "no_xiaoying": true,
-   "grid21_unique": true,
-   "pages_unique": true,
-   "no_24h_repeats": true,
-   "no_24h_repeats_note": "耳机打折 repeats yesterday by rule: the deal was confirmed afresh today and shows in this one run only",
-   "privacy_scan": true,
-   "slot_check": true,
-   "fixed_layout": true,
-   "required_searches": true,
-   "pets_round_diff_source": true,
-   "idioms_new_30d": true,
-   "recommend_logged": true,
-   "songs_new_artists": true,
-   "festival_table_ok": true,
-   "wake_gate": true,
-   "corner_pools": true,
-   "deal_once": true
   }
  }
 ]

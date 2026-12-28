@@ -242,3 +242,4 @@
 2026-12-28|31|改橄榄油|炒菜凉拌改用橄榄油|10-health-core 强 item 1 (橄榄油); Estruch et al. 2018 NEJM PREDIMED https://www.nejm.org/doi/full/10.1056/NEJMoa1800389
 2026-12-28|31|少吃加工|少吃超加工食品，多吃原样食物|10-health-core 强; Hall et al. 2019 Cell Metabolism ultra-processed diet RCT https://doi.org/10.1016/j.cmet.2019.05.008
 2026-12-28|31|酱料减半|少放酱油等酱料，减盐|10-health-core 强 item 7 (减盐少腌); DASH-Sodium trial, Sacks et al. 2001, NEJM 344:3-10, https://doi.org/10.1056/NEJM200101043440101
+2026-12-28|31|定时入睡|每天同一时间睡、同一时间起|10-health-core.md 强4 规律作息

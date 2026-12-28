@@ -40,3 +40,4 @@
 2026-12-28|控球渗透|classic tactic term (possession build-up); TheDeepLyingPlaymaker newest FM27 video older than 7 days, no dated forum tactic post within 14 days|fallback
 2026-12-28|全攻全守|classic tactic term (total football); TheDeepLyingPlaymaker newest FM27 video older than 7 days, no dated forum tactic post within 14 days|fallback
 2026-12-28|倒三角阵|classic tactic term (inverted midfield triangle, one holding and two advanced midfielders); no dated forum tactic post within 14 days|fallback
+2026-12-28|造越位战|classic tactic term (offside trap); no FM tactic post within 14 days found; TheDeepLyingPlaymaker newest 9 d|fallback

@@ -62,3 +62,4 @@
 2026-12-28|time|食材分箱|按用途分箱找得快|Geek Mamas via Goodreads
 2026-12-28|time|午休办事|用午休付账理发|ParentMap
 2026-12-28|money|图书馆借|书和电子书去图书馆免费借|Victorian public libraries (libraries.vic.gov.au): free membership and loans
+2026-12-28|money|试用设醒|免费试用到期前设提醒取消|FTC consumer.ftc.gov free trials; BBB free trials and subscriptions (crowd-sense, checked 2026-12-28)
