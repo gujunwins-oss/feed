@@ -27,6 +27,30 @@ def big(boxes,k):
         if isinstance(x,list): x=x[k%len(x)]
         out+= [h[k%len(h)] if isinstance(h,list) else h for h in x]
     return out
+# a cell that had nothing to say shows its own name in the grid files; in the 12-box files it gives its place
+# to a cell with content (another one of its own list, else one of SPARE that is not on the face)
+NAMES={"t":'今日要事 天气要点 新闻历史 世界何地 世界何事 别人活法 落脚远方 魔改剧情 抬头看天 平行世界 健康数据 健康数据 健康数据 健康数据 健康趋势 活法下句 远方下句 剧情下句 看天下句 平行下句 常用锻炼 瑜伽拉伸 怎样练好 怎样开练 呼吸放松 八字小说 国粹之一 原创小诗 宠物名字 四字成语 健康真理 新菜推荐 时令养生 天气护身 吃的诀窍 小说下句 国粹之二 小诗下句 宠物台词 成语解释'.split(),"b":'打折消息 省钱秘籍 省时妙招 周边何地 周边何事 毒舌一句 奇怪念头 冷眼旁观 此刻真言 反向鸡汤 联系何人 交友门路 情场招数 美人词句 风月之事 毒舌下句 念头下句 冷眼下句 真言下句 墨菲定律 教授职场 智能治学 脑内工具 谈判技巧 工作提醒 书影推荐 诗歌推荐 应景配歌 新人新歌 年轻风向 智能技巧 交给机器 智能新闻 科技硬件 智能游戏 动漫推荐 足球怪位 足球战术 游戏新闻 怀旧游戏'.split()}
+SPARE=[t(13),t(14),b(20),b(10),b(24),b(2),b(3),t(25),t(22),t(24),t(23),t(33),t(31),t(35),b(31),b(32),b(26),b(27),b(35),b(39)]
+def fill(boxes_list,k,G):
+    empty=lambda c:G[c[0]][c[1]-1]==NAMES[c[0]][c[1]-1]
+    faces=[]
+    for boxes in boxes_list:
+        out=[]
+        for x in boxes:
+            if isinstance(x,list):
+                o=[x[(k+i)%len(x)] for i in range(len(x))]
+                x=next((p for p in o if not any(empty(c) for c in p)),o[0])
+            for h in x:
+                o=[h[(k+i)%len(h)] for i in range(len(h))] if isinstance(h,list) else [h]
+                out.append(next((c for c in o if not empty(c)),o[0]))
+        faces.append(out)
+    used={c for f in faces for c in f}
+    for f in faces:
+        for i,c in enumerate(f):
+            if empty(c):
+                n=next((q for q in SPARE if q not in used and not empty(q)),None)
+                if n: f[i]=n; used.add(n)
+    return faces
 # source character -> form to show, whatever the converter says
 FIX={"吃":"吃","周":"周","僵":"僵","卜":"卜","娱":"娯","闲":"閑","朵":"朶","溉":"漑"}
 def ok(c):
@@ -63,8 +87,8 @@ def main():
         assert len(L)==40 and sorted(o)==list(range(1,41))
         write(dst,[L[i-1] for i in o])
     G={"t":open("grid21.txt",encoding="utf-8").read().split(),"b":open("grid21b.txt",encoding="utf-8").read().split()}
-    for dst,boxes in (("big21.txt",BIG_T),("big21b.txt",BIG_B)):
-        c=big(boxes,turn()); assert len(c)==24
+    for dst,c in zip(("big21.txt","big21b.txt"),fill((BIG_T,BIG_B),turn(),G)):
+        assert len(c)==24
         write(dst,[G[f][n-1] for f,n in c])
     L=open("corner8_cn.txt",encoding="utf-8").read().split(); assert len(L)==2
     write("corner8.txt",L)
