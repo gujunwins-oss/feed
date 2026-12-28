@@ -1,1 +1,16 @@
-{"updated": "2026-12-28T06:23:00Z", "day_type": "home day (Monday public holiday)", "health_status": "ok", "items": [{"title": "明日禁火", "area": "22", "category": "weather", "source": "CFA", "url": "https://www.cfa.vic.gov.au/", "why": "明天中部区全面禁火，火险极高"}, {"title": "阳光刺眼", "area": "22", "category": "weather", "source": "Open-Meteo", "url": "https://open-meteo.com/", "why": "傍晚阳光仍很强，云量很少"}, {"title": "恢复稍慢", "area": "19", "category": "health", "source": "intervals.icu", "url": "", "why": "今天心率变异三十，低于近一周均值"}, {"title": "今天走足", "area": "19", "category": "health", "source": "intervals.icu", "url": "", "why": "今天两次步行合计约一小时"}, {"title": "睡眠渐短", "area": "19", "category": "health", "source": "intervals.icu", "url": "", "why": "近七天睡眠比前七天少约一成"}], "text": "明日禁火阳光刺眼新闻历史\n开普桌山缆车排队瑞典孩子\n甘号列车叶公好龙返景入深\n话有重量今天走足恢复稍慢\n放机早睡晚饭早吃睡眠渐短\n周六吃糖穿过红土龙要签名\n复照青苔闲聊举铁滑冰侧跳\n蝴蝶开胯交叉训练出门站站\n腹式呼吸猫写日记燕子花图\n鞋里的沙霸威震天西窗剪烛\n蔬菜半盘希腊鸡沙傍晚纳凉\n带上墨镜细嚼慢咽全是投诉\n声东击西倒出海声海滩已占\n思念妻子二月凉鞋自有品牌\n前夜切菜巴望大桥桥上钓鱼\n画饼充饥你的呼吸商场夏天"}
+{
+ "updated": "2026-12-28T07:23:00Z",
+ "day_type": "public holiday (home day)",
+ "health_status": "ok",
+ "items": [
+  {
+   "title": "圣杯新作",
+   "area": "game",
+   "category": "news",
+   "source": "player.one",
+   "url": "https://www.player.one/tainted-grail-announces-new-standalone-rpg-50-dungeons-over-20-hours-gameplay-2027-164877",
+   "why": "污痕圣杯独立新作定于二〇二七年春登陆电脑"
+  }
+ ],
+ "text": "明早戏水晴热未退尾道多猫\n世界何地世界何事丹麦寿星\n落脚远方掩耳盗铃航迹成云\n太阳打卡明天清淡夜奶前睡\n体能止跌带娃辛苦浅睡渐少\n自带蛋糕远方下句戴了降噪\n飞机画线迟到扣光窄距深蹲\n狮身伸腰健身竞速饭后遛弯\n逐段放松龙来应聘晴耕雨读\n沙上爪印杰克泰勒焚香扫地\n改橄榄油希腊鸡沙蓝莓上市\n晚些出门菜条蘸酱特长喷火\n远行结伴一路逗号写信给儿\n清幽隐居二月露营大件砍价\n夜装饭盒皇后崖堡看老炮台\n包邮到家掉片培根烟花一响"
+}

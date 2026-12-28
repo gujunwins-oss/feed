@@ -36,3 +36,4 @@
 2026-12-28|权限少给|安全: 软件要的权限能少就少 (no fresh device news within 48 h)|tech_safety_bank
 2026-12-28|每天重启|手机每天关机重开一次 (no fresh device news within 48 h)|tech_safety_bank
 2026-12-28|远程骗局|警示: 来电要求远程控制电脑 (no fresh device news within 48 h)|tech_safety_bank
+2026-12-28|假卖宠物|warning from tech_safety_bank (no fresh tech news)

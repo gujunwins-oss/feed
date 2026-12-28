@@ -239,3 +239,4 @@
 2026-12-28|31|不喝甜饮|不喝含糖饮料，口渴喝白水|10-health-core 强 item 1; Malik et al. 2010 Diabetes Care 33(11):2477, doi 10.2337/dc10-1079 (hot afternoon)
 2026-12-28|31|每周吃鱼|每周吃几次鱼，代替部分红肉|10-health-core 强 item 1 (fish); Mozaffarian & Rimm 2006, JAMA 296(15):1885-1899, https://doi.org/10.1001/jama.296.15.1885
 2026-12-28|31|蔬菜半盘|每餐蔬菜占半盘|10-health-core 强 item 1 (多蔬菜); Harvard Healthy Eating Plate https://nutritionsource.hsph.harvard.edu/healthy-eating-plate/
+2026-12-28|31|改橄榄油|炒菜凉拌改用橄榄油|10-health-core 强 item 1 (橄榄油); Estruch et al. 2018 NEJM PREDIMED https://www.nejm.org/doi/full/10.1056/NEJMoa1800389

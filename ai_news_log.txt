@@ -36,3 +36,4 @@
 2026-12-28|模型蒸馏|term of the trade: model distillation (a small model trained on a big model's outputs); no unshown AI story within 48 h|search: AI model launch news December 27 2026 (release trackers, all shown)
 2026-12-28|推理模型|term of the trade: reasoning models, models that work through steps before answering (no unshown AI story within 48 h)|OpenAI "Learning to reason with LLMs" 2024; search: AI news new model released December 28 2026 (trackers, nothing unshown)
 2026-12-28|世界模型|term of the trade: world models, AI that simulates an interactive environment (no unshown AI story within 48 h)|https://deepmind.google/discover/blog/genie-3-a-new-frontier-for-world-models/
+2026-12-28|开源权重|term of the trade: open-weight models whose weights anyone can download and run (no unshown AI story within 48 h)|e.g. OpenAI gpt-oss release (Aug 2025); search: AI news December 27 2026
