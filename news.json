@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28T03:23:00Z",
- "day_type": "Monday public holiday (Boxing Day substitute)",
+ "updated": "2026-12-28T04:23:00Z",
+ "day_type": "Monday public holiday (Boxing Day substitute) -> home day",
  "health_status": "ok",
  "items": [
   {
@@ -12,45 +12,45 @@
    "why": "明天中部区全面禁火"
   },
   {
-   "title": "紫外很强",
+   "title": "阳光刺眼",
    "area": "22",
    "category": "weather",
    "source": "Open-Meteo",
    "url": "",
-   "why": "这一小时紫外线指数约九"
+   "why": "下午直射光很强云很少"
   },
   {
-   "title": "伦琴见骨",
+   "title": "斯坦李生",
    "area": "otd",
    "category": "history",
    "source": "Wikipedia On this day",
-   "url": "https://en.wikipedia.org/wiki/December_28",
-   "why": "一八九五年十二月二十八日伦琴发表发现X射线的论文"
+   "url": "https://en.wikipedia.org/wiki/Stan_Lee",
+   "why": "一九二二年十二月二十八日斯坦李出生"
   },
   {
-   "title": "等距新榜",
+   "title": "静息略升",
+   "area": "19",
+   "category": "health",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "静息心率连续三天比平时高几下"
+  },
+  {
+   "title": "走路达标",
+   "area": "19",
+   "category": "health",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "今天两次走路合计约一小时"
+  },
+  {
+   "title": "剑港正式",
    "area": "5",
    "category": "game",
-   "source": "TurnBasedLovers",
-   "url": "https://turnbasedlovers.com/lists/top-10-upcoming-isometric-turn-based-rpgs-to-watch-in-2027/",
-   "why": "二〇二七年值得期待的等距回合制角色扮演游戏榜单"
-  },
-  {
-   "title": "深睡回来",
-   "area": "19",
-   "category": "health",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "近七天深睡比前一周多了六成"
-  },
-  {
-   "title": "呼吸持平",
-   "area": "19",
-   "category": "health",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "睡眠呼吸频率两周持平"
+   "source": "RPG Codex",
+   "url": "https://rpgcodex.net/article.php?id=12740",
+   "why": "等距角色扮演游戏剑港铁谋正式版推出"
   }
  ],
- "text": "明日禁火紫外很强伦琴见骨\n曼谷卧佛泰式按摩芬兰婴儿\n布拉格冬女娲补天树下光斑\n星期能换室内练腹加个煮蛋\n睡前冲凉深睡回来呼吸持平\n纸箱当床桥上清静留个天窗\n都是太阳五个周六宽距拳撑\n雨刷转髋等长训练只干五分\n噘嘴慢呼时间胶囊鹊华秋色\n芦苇沟里醉狂凯多毛遂堕井\n多吃全谷希腊鸡沙杏子上市\n戴帽防晒水果配奶写着快逃\n金蝉脱壳养着蓝天沙滩单挑\n传闻不实节后彩灯图书馆借\n共享日历吉朗码头看彩绘桩\n假期愉快勺叉交叉热浪预警"
+ "text": "明日禁火阳光刺眼斯坦李生\n上野阿美年货叫卖法国进店\n马拉加城诸葛借箭蜻蜓红了\n门有脾气静息略升躺下回血\n走路达标坚果吃足血氧持平\n先说你好老城近海曹操收租\n山上无云夸了才开仰卧起坐\n摇头摆尾离心训练手机放远\n四肢发沉灯神退休寒食诗帖\n吊扇画圈宇智波斑繁弦急管\n不喝甜饮希腊鸡沙挂起风铃\n带上墨镜加把豆子灯改夜灯\n看看腊尽奶嘴打拍梦比醒好\n众乐齐奏二月烤炉拔掉待机\n玩具分筐托尔基镇逛冲浪馆\n终身会员窗帘漏光驾校教练"
 }

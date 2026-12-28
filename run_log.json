@@ -1,5 +1,173 @@
 [
  {
+  "time": "2026-12-28T04:23:00Z (15:23 run, fired 15:55)",
+  "day_type": "Monday public holiday -> home day, no movement nagging; he is up",
+  "rules_file": "watch-face-rules.md (modified 2026-12-28 04:53Z) downloaded whole, ends with END OF RULES",
+  "health": {
+   "facets": {
+    "last_night_h": 7.29,
+    "hrv_today": 30,
+    "restingHR_last3": [
+     64,
+     64,
+     67
+    ],
+    "walks_today_min": 64,
+    "spo2_week_change": "<5%"
+   },
+   "finding": "resting HR up three days (heat, holiday) -> 静息略升; lying down with the baby -> 躺下回血; two walks about an hour -> 走路达标; nuts at breakfast and snack -> 坚果吃足; trend SpO2 flat -> 血氧持平",
+   "line1_subtopic": "恢复"
+  },
+  "weather": {
+   "source": "Open-Meteo forecast + air quality (us_aqi 51-52), BOM VIC warnings (none for his district), CFA TFB Central Tue",
+   "cell1": "明日禁火",
+   "cell2": "阳光刺眼 (glare turn: dni 830, cloud 13-21%)",
+   "cell34": "带上墨镜"
+  },
+  "calendar": {
+   "personal": "no event within 75 min; tomorrow kids outings (danger holds cell 1)",
+   "work": "fetched; no events"
+  },
+  "work": {
+   "gmail_48h": "notifications and newsletters only -> no important mail",
+   "cell25": "leadership 晨想长处",
+   "cell21": "港六五退 (work facts)"
+  },
+  "line3": "hour 15 odd -> no world news passes, 听风的蚕 12.27 already shown -> TODAY IN HISTORY 斯坦李生",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news announcement December 2026",
+    "top_results": [
+     "Swordhaven targets full launch in December",
+     "Revenge of the Firstborn (shown)",
+     "Calame Feb 2027 (shown)"
+    ],
+    "used": null,
+    "rejected_because": "all shown or older"
+   },
+   {
+    "area": 5,
+    "query": "PC RPG release date announced late December 2026",
+    "top_results": [
+     "Tainted Grail A King Foretold spring 2027 (shown)",
+     "Wardens of Avalon 9 Feb 2027 (shown)",
+     "Arisen Force 18 Jan 2027 (shown)"
+    ],
+    "used": null,
+    "rejected_because": "all shown"
+   },
+   {
+    "area": 5,
+    "query": "Swordhaven: Iron Conspiracy 1.0 full release date",
+    "top_results": [
+     "RPG Codex: Swordhaven Iron Conspiracy Released",
+     "Notebookcheck: Baldur's Gate-style RPG launches on Steam"
+    ],
+    "used": "剑港正式",
+    "rejected_because": null
+   },
+   {
+    "area": 2,
+    "query": "Australia news December 28 2026",
+    "top_results": [
+     "SBS world briefs (drought in Chile, Somalia bombing)"
+    ],
+    "used": null,
+    "rejected_because": "nothing touches his life"
+   },
+   {
+    "area": "otd",
+    "query": "December 28 history events on this day",
+    "top_results": [
+     "Wikipedia December 28",
+     "timeanddate on this day"
+    ],
+    "used": "斯坦李生",
+    "rejected_because": null
+   },
+   {
+    "area": "ai",
+    "query": "AI model launch news December 27 2026",
+    "top_results": [
+     "December 2026 release trackers (all shown)"
+    ],
+    "used": "模型蒸馏 (term)",
+    "rejected_because": "no unshown story within 48 h"
+   },
+   {
+    "area": "body",
+    "query": "离心训练 eccentric training 定义",
+    "top_results": [
+     "Wikipedia Eccentric training",
+     "PubMed 24505103"
+    ],
+    "used": "离心训练",
+    "rejected_because": null
+   },
+   {
+    "area": "nearby",
+    "query": "Australian National Surfing Museum Torquay opening hours summer",
+    "top_results": [
+     "australiannationalsurfingmuseum.com.au opening hours"
+    ],
+    "used": "托尔基镇|逛冲浪馆",
+    "rejected_because": null
+   },
+   {
+    "area": "song",
+    "query": "Hiroshi Yoshimura Music for Nine Postcards tracklist",
+    "top_results": [
+     "Wikipedia Music for Nine Post Cards"
+    ],
+    "used": null,
+    "rejected_because": "track title not confirmed in results; picked Satie instead"
+   }
+  ],
+  "thoughts": {
+   "fresh": "photo moment 15:29 (fan, light at the curtain edge) -> 窗帘漏光/太阳探头; poem 吊扇画圈/奶嘴打拍; new 广告真相 终身会员/店先倒闭; cold eye 驾校教练/总坐副驾; singles 通勤致远, 刚拖就脏",
+   "library": "others 法国进店, good place 马拉加城, plot 诸葛借箭, sky 蜻蜓红了 (haiku, clear day), parallel 门有脾气, story 灯神退休"
+  },
+  "corner": {
+   "circle": [
+    "风和日丽",
+    "心平气和"
+   ],
+   "corner8": "不避不求/无赞无毁 (pair)",
+   "grid_zhenyan": "顺其自然 + 北斗消灾 (singles)",
+   "corner1": "乾松",
+   "idiom": "繁弦急管",
+   "explanation": "众乐齐奏 (gloss: 各种乐器同时演奏的热闹情景)",
+   "pet": "宇智波斑",
+   "pet_line": "梦比醒好 (Madara sees the dream as better than waking: Jun lying down with the baby on a hot afternoon)"
+  },
+  "notes": "Japanese-font check: 够, 偷, 踩 missing -> reworded 走路达标, 坚果吃足, 太阳探头, 刚拖就脏; pair21b fixed by hand: 北闘->北斗, 特内裏費->特内里費. Banks with windows exhausted (recommend, seduction, guocui, humor): least recently shown used. New item: TRAINING 离心训练.",
+  "scores": [
+   {
+    "item": "all 80 cells",
+    "score": ">=4",
+    "replaced": "双后腰制 (shown 27 Dec) -> 单后腰制; 高潮卡顿/合影闭眼 (shown this week) -> 刚拖就脏; 免费试用 -> 终身会员; 日挂中天, 蓦然回首, 迷宫组曲 (within windows) -> 植物学家, 莉兹青鸟, 超惑星战"
+   }
+  ],
+  "checks": {
+   "grid21_40x4": true,
+   "grid21b_40x4": true,
+   "grid12_8x12": true,
+   "corner_shapes": true,
+   "pair_files": true,
+   "simplified": true,
+   "no_fillers": true,
+   "guocui_differ": true,
+   "no_dup_cells": true,
+   "no_latin_digits_secrets": true,
+   "privacy_scan": true,
+   "no_same_day_repeat": true,
+   "searches_logged": true,
+   "pairs_10_apart": true,
+   "japanese_font": true
+  }
+ },
+ {
   "time": "2026-12-28T03:23:00Z (14:23 run)",
   "day_type": "Monday public holiday -> treated as a home day, no movement nagging; he is up",
   "rules_file": "watch-face-rules.md (modified 2026-12-28 03:06Z) downloaded whole, ends with END OF RULES",
@@ -8295,185 +8463,6 @@
    "privacy_scan": true,
    "no_24h_repeat": true,
    "read_all_files": "rules file whole (05:49Z version, unchanged since last run); health-folder files changed since last run (life, care, food, mood, medication), moments (19:44 used), pet table, both pets' cards (档案-05, 档案-03), humor bank, explore bank, world scenes, music library"
-  }
- },
- {
-  "time": "2026-12-25T08:23:00Z (19:23 run; page B 19:53)",
-  "day_type": "Friday, Christmas Day -> home-day rules",
-  "wake_gate": "UP",
-  "health": {
-   "facets": {
-    "sleep_last_h": 7.88,
-    "sleep_7d_h": 6.79,
-    "sleep_28d_h": 7.16,
-    "hrv_7d": 36.7,
-    "hrv_28d": 26.4,
-    "rhr_7d": 59.6,
-    "rhr_28d": 64.1,
-    "days_since_session": 5,
-    "ctl": 5.7
-   },
-   "finding": "evening verdict: recovery markers better than baseline (first cell 恢复, differs from 饮食 and 睡眠 of the last two runs); long hungry afternoon -> eat slowly; aim for a third good night; home day so no exercise nagging; 涌泉 before bed",
-   "line1_subtopic": "恢复"
-  },
-  "weather": {
-   "source": "Open-Meteo refused (daily request limit reached); skipped silently",
-   "bom": "no warning for his area",
-   "cfa": "Central: no Total Fire Ban, Moderate",
-   "cell18": "after 19:00 -> health core tip 明早燕麦"
-  },
-  "calendar": {
-   "personal": "kids outings tomorrow (Saturday preview runs Thursday per rule) -> nothing shown",
-   "work": "no events"
-  },
-  "work": {
-   "gmail_48h": "only alerts, reminders and newsletters; no important mail",
-   "cell4": "nearby place 巴望断崖"
-  },
-  "money": {
-   "cell2": "耳机打折 (today's confirmed deal in deals.txt)",
-   "rate_decision": "none"
-  },
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news this week December 2026",
-    "top_results": [
-     "turnbasedlovers: New Turn-Based RPGs to Play – Dec 12 2026",
-     "December 2026's biggest turn-based RPG releases",
-     "GOG isometric sale"
-    ],
-    "used": null,
-    "rejected_because": "older than 7 days or sales; FM cells filled by role names"
-   },
-   {
-    "area": 5,
-    "query": "Pathfinder Rogue Trader Pillars of Eternity Baldur's Gate news Christmas 2026",
-    "top_results": [
-     "PC Gamer December 2026 updates and expansions",
-     "Owlcat 10 years interview (older)"
-    ],
-    "used": null,
-    "rejected_because": "nothing new within 7 days"
-   },
-   {
-    "area": 5,
-    "query": "site check: RPGWatch news December 25 2026",
-    "top_results": [
-     "RPGamer Round-Up Dec 13-20",
-     "RPGFan RPGs coming this week Dec 13-19"
-    ],
-    "used": null,
-    "rejected_because": "older than 7 days"
-   },
-   {
-    "area": 2,
-    "query": "Australia oil price markets news December 25 2026",
-    "top_results": [
-     "CommBank: Aussie shares trade flat, oil retreats on peace hopes"
-    ],
-    "used": null,
-    "rejected_because": "no shock for his money or safety"
-   },
-   {
-    "area": "ai",
-    "query": "AI model release announcement December 25 2026",
-    "top_results": [
-     "SiliconANGLE 18 Dec: Google, OpenAI and Meta release new models"
-    ],
-    "used": null,
-    "rejected_because": "older than 48 hours -> AI tip 设定角色"
-   },
-   {
-    "area": 27,
-    "query": "2025 Venice Orizzonti / main competition winners Chinese titles",
-    "top_results": [
-     "labiennale.org Orizzonti 2025",
-     "thenewslens Venice 2025 winners"
-    ],
-    "used": null,
-    "rejected_because": "candidate titles already shown in 30 days or mainland title unconfirmed -> 咖啡时光 (2003, deep cut)"
-   },
-   {
-    "area": 27,
-    "query": "Anne Shirley 2025 anime / Policenauts / 苏轼 新城道中 / Sotto le nuvole",
-    "top_results": [
-     "anihk Anne Shirley 2025",
-     "GOG dreamlist Policenauts 1994",
-     "cn-poetry Su Shi 新城道中"
-    ],
-    "used": "安妮雪莉, 宇宙警察, 新城道中",
-    "rejected_because": "Sotto le nuvole: no confirmed mainland title"
-   }
-  ],
-  "thoughts": {
-   "fresh": "two couplets (Christmas lights on duty for the stars; key turns and the house wakes); photo moment 19:09 -> 大虾鞠躬|欢迎回家; new cold-eye pair 请客主人|最后上桌; new singles 好聚难散, 起身又聊, 娃不放假, 停完就空",
-   "library": "humor bank, explore bank, chengyu, corner pools, 47 pool, dishes library, youth/mind/friends/ai banks",
-   "live": "not used"
-  },
-  "corner": {
-   "circle": [
-    "心平气和",
-    "心无挂碍"
-   ],
-   "corner8": "心如止水/气定神闲",
-   "corner1": "毅闲",
-   "idioms": [
-    "长乐未央|快乐不尽",
-    "解发佯狂|披发装疯"
-   ],
-   "pets": [
-    "悍拉格莎|虾是战利",
-    "野心加隆|替身道别"
-   ],
-   "zhenyan": "怡然自得/随遇而安"
-  },
-  "contact": [
-   "源",
-   "尼克"
-  ],
-  "scores": [
-   {
-    "item": "all cells",
-    "score": "4-5",
-    "replaced": [
-     "晚风推门 (poem image used) -> 彩灯眨眼/替星值班",
-     "刚买就降 (30-day dark-humour window) -> 停完就空",
-     "曼谷郑王, 罗马许愿 (scene repeats) -> 函馆五棱, 哥本新港",
-     "巴望河口 (10-day) -> 贝拉铁路",
-     "流人, 坂本日常, 旅与日, 日挂中天, 灰羽联盟 (seen or within window) -> 咖啡时光, 安妮雪莉"
-    ]
-   }
-  ],
-  "checks": {
-   "grid12": true,
-   "grid12b": true,
-   "grid21": true,
-   "grid21b": true,
-   "grid21_unique": true,
-   "corner": true,
-   "corner8": true,
-   "corner1": true,
-   "simplified": true,
-   "no_fillers_pointers": true,
-   "pages_unique": true,
-   "no_24h_repeat": true,
-   "youth_in_bank": true,
-   "mind_in_bank": true,
-   "friends_in_bank": true,
-   "ai_cell": true,
-   "money_cell": true,
-   "privacy_scan": true,
-   "fixed_layout": true,
-   "slot_check": true,
-   "required_searches": true,
-   "pets_round_diff_source": true,
-   "idioms_new_30d": true,
-   "recommend_logged": true,
-   "songs_new_artists": true,
-   "festival_checked": true,
-   "weather_cell18": "forecast unavailable; after 19:00 tip anyway",
-   "read_all_files": "rules file whole (05:49Z version); health folder logs and routines (latest 19:12), moments (19:09 used), interests, music taste and library, member list, pet table, both pets' cards (档案-04, 档案-05), humor bank, explore bank, world scenes, health core, dishes library, poem guide, festivals"
   }
  }
 ]

@@ -33,3 +33,4 @@
 2026-12-28|智能地牢|lasting fact: AI Dungeon (Latitude, 2019) runs open-ended text adventures with a language model|aidungeon.com; Wikipedia AI Dungeon
 2026-12-28|智能小镇|lasting fact: 25 generative agents ran a Sims-like town and organised a party on their own (Park et al. 2023, UIST, Stanford Smallville)|https://arxiv.org/abs/2304.03442
 2026-12-28|跳棋被解|lasting fact: Chinook program solved checkers, perfect play is a draw (Schaeffer et al. 2007, Science)|https://doi.org/10.1126/science.1144079
+2026-12-28|深蓝胜人|lasting fact: IBM Deep Blue beat world chess champion Kasparov in a six-game match, May 1997|https://en.wikipedia.org/wiki/Deep_Blue_versus_Garry_Kasparov

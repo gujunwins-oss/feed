@@ -33,3 +33,4 @@
 2026-12-28|假冒政府|scam warning: government agencies never ask for remote access (no fresh device news within 48 h)|tech_safety_bank
 2026-12-28|假扮孩子|scam warning: Hi Mum texts from someone posing as your child on a new number (no fresh device news within 48 h)|tech_safety_bank
 2026-12-28|官店下载|只从官方商店装软件 (no fresh device news within 48 h)|cyber.gov.au secure your mobile phone
+2026-12-28|权限少给|安全: 软件要的权限能少就少 (no fresh device news within 48 h)|tech_safety_bank
