@@ -44,3 +44,4 @@
 2026-12-29|删闲软件|phone safety fallback: delete apps you no longer use (no fresh tech news unshown)|cyber.gov.au secure your mobile phone
 2026-12-29|恋爱骗局|warning from tech_safety_bank: romance scams (no fresh device news within 48 h)|tech_safety_bank
 2026-12-29|旧机清空|phone safety fallback: factory-reset an old phone before selling (no fresh tech news unshown)|cyber.gov.au secure your mobile phone
+2026-12-29|旧号注销|safety fallback: deleting an app does not close the account; close old accounts (no fresh device news within 48 h)|tech_safety_bank (cyber.gov.au)

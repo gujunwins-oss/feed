@@ -44,3 +44,4 @@
 2026-12-29|提示缓存|term of the trade: prompt caching, reusing a long fixed prompt prefix so repeat calls are faster and cheaper (no unshown AI story within 48 h)|https://docs.claude.com/en/docs/build-with-claude/prompt-caching
 2026-12-29|长上下文|term of the trade: long context, models reading very long documents in one go (no unshown AI story within 48 h; December 2026 trackers thursdai.news, fourweekmba)|thursdai.news/releases/2026-12
 2026-12-29|模型幻觉|term of the trade: hallucination, a model stating made-up facts confidently (no unshown AI story within 48 h)|https://docs.claude.com/en/docs/test-and-evaluate/strengthen-guardrails/reduce-hallucinations
+2026-12-29|末日概率|term of the trade from youth bank H: P(doom), estimated chance AI ruins humanity (no unshown AI story within 48 h)|youth_bank.txt

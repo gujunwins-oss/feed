@@ -44,3 +44,4 @@
 2026-12-29|导演系统|lasting fact: Left 4 Dead (2008) AI Director paces enemies and items to the players' state; nothing current not shown|https://en.wikipedia.org/wiki/Left_4_Dead
 2026-12-29|敌兵包抄|lasting fact: F.E.A.R. (2005) enemy AI plans with GOAP and flanks the player (Jeff Orkin, GDC 2006 Three States and a Plan); nothing current within 60 days not shown|https://www.gamedevs.org/uploads/three-states-plan-ai-of-fear.pdf
 2026-12-29|神兽学人|lasting fact: Black & White (Lionhead, 2001) creature learns behaviour from the player through reward and punishment; nothing current within 60 days not shown|https://en.wikipedia.org/wiki/Black_%26_White_(video_game)
+2026-12-29|宿敌系统|lasting fact: Middle-earth: Shadow of Mordor (2014) Nemesis System, orc captains remember and adapt to the player; nothing current within 60 days not shown|https://en.wikipedia.org/wiki/Middle-earth:_Shadow_of_Mordor

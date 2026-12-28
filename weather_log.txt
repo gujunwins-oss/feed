@@ -38,3 +38,4 @@
 2026-12-29 06:23|line2 多云风暖 (Open-Meteo limit, met.no fallback; plain sky, pollen not read)|line34 清早好走 (hot afternoon, cool now)
 2026-12-29 07:23|line2 大风预警 (BOM Severe Weather Warning for damaging winds issued 05:03 29 Dec, gusts to 100 km/h on the afternoon cool change; Open-Meteo daily limit -> met.no 26C now, 38C by 16h, 30s km/h)|line34 上午出门 (best before afternoon heat and change)
 2026-12-29 08:23|line2 大风预警 (BOM Severe Weather Warning in force, his district)|line34 趁凉出门 (38 deg by 16:00)
+2026-12-29 09:23|line2 多云渐热 (Open-Meteo daily limit -> met.no: 29C now, 38C by 16h, cloud 80-99%, wind about 40 km/h; BOM severe warning no longer listed; pollen not read so plain sky)|line34 上午出门 (best before afternoon heat)

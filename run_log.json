@@ -1,5 +1,139 @@
 [
  {
+  "time": "2026-12-28T22:23:00Z (09:23 run)",
+  "day_type": "Tuesday home day (family holiday); up (care-log 08:10, food-log 08:45)",
+  "rules_file": "watch-face-rules.md (modified 2026-12-28 09:17Z) downloaded whole, ends with END OF RULES",
+  "reads": "health folder listed; new entries in food-log, medication-log, care-log read; moments.md (08:45 line used for 怪念头); 宠物名表.md; 档案-01 card for the pet; dishes-library.md; humor-bank.md",
+  "health": {
+   "facets": "last night about 7.0 h asleep, deep sleep about 26 min vs 28-day mean 36, three feeds; HRV 30 vs 29; stress index 5.7 vs 7.7 (low); steps yesterday 10439; 7-day steps mean +24% vs prior 7 days",
+   "finding": "deep sleep short -> protect the midday car nap; heat 38 later -> drink; trend steps up"
+  },
+  "weather": {
+   "source": "Open-Meteo daily limit -> met.no; air-quality us_aqi about 36; BOM warnings list no severe warning now",
+   "cell2": "多云渐热",
+   "cell34": "上午出门"
+  },
+  "calendar": {
+   "personal": "one 11:00 generic appointment (shown at the 10:23 run per every-second-run rule); this run shows a calendar date 师走廿九",
+   "work": "fetched; no events"
+  },
+  "work": {
+   "gmail_48h": "one co-author mail unanswered, already shown 05:23 -> leadership finding 话多当头"
+  },
+  "line3": "hour 9 odd: no news passes; 听风的蚕 newest shown -> far place 会安灯笼",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news December 29 2026",
+    "top_results": [
+     "Owlcat isometric sale (older)",
+     "Revenge of the Firstborn overview (Feb 2025)"
+    ],
+    "used": null,
+    "rejected_because": "nothing fresh"
+   },
+   {
+    "area": 5,
+    "query": "RPG PC game announcement this week release date 2027 Steam",
+    "top_results": [
+     "Tactics Wanderer announced for PC (VGChartz, hours old)",
+     "Wardens of Avalon (12 Jun 2026)"
+    ],
+    "used": "流浪战棋",
+    "rejected_because": null
+   },
+   {
+    "area": 2,
+    "query": "Australia news 29 December 2026",
+    "top_results": [
+     "SBS world briefs",
+     "AAP topics"
+    ],
+    "used": null,
+    "rejected_because": "nothing that touches his life"
+   },
+   {
+    "area": "ai",
+    "query": "AI news December 29 2026 new model launch",
+    "top_results": [
+     "December 2026 trackers"
+    ],
+    "used": null,
+    "rejected_because": "no unshown story within 48 h"
+   },
+   {
+    "area": "work",
+    "query": "university job cuts OR hiring professor management December 2026 Times Higher Education",
+    "top_results": [
+     "THE pre-Christmas redundancy wave (shown 26 Dec)"
+    ],
+    "used": null,
+    "rejected_because": "shown or older than 14 days"
+   },
+   {
+    "area": "recommend",
+    "query": "2026年 豆瓣 年度 文艺片 外语片 榜单; 针线少女 豆瓣",
+    "top_results": [
+     "Douban 2025 annual list (cold-door picks all shown within 30 days)"
+    ],
+    "used": "教皇选举",
+    "rejected_because": null
+   },
+   {
+    "area": "bank",
+    "query": "Scamwatch warning December 2026",
+    "top_results": [
+     "ACNC fake charity scams before Christmas"
+    ],
+    "used": "added 假慈善款 to tech_safety_bank",
+    "rejected_because": null
+   }
+  ],
+  "thoughts": {
+   "fresh": "poem 云层捂热/等风掀盖; 怪念头 from 08:45 moment 麦片泳池/黄瓜仰泳; plot 冰雪女王/中暑请假; story 镜子起雾/写着晚安",
+   "library": "parallel 床会送人/直达公司; sky old line 白云回望/青霭入看"
+  },
+  "corner": {
+   "circle": [
+    "道法自然",
+    "百事顺遂"
+   ],
+   "corner8": "竹报平安/风火无间 (singles)",
+   "grid_zhenyan": "花光树影/错杂篱边 (pair)",
+   "corner1": "毅喜",
+   "idiom": "东壁余光",
+   "explanation": "利人无损",
+   "pet": "达克赛德",
+   "pet_line": "热浪跪下"
+  },
+  "notes": "Several banks exhausted inside their windows (humor single cells, guocui, friends, when-to-buy): least recent used. FM role 手抛中卫 replaced by 扑救中卫 (拋 not in Japanese font).",
+  "scores": [
+   {
+    "item": "all 80 cells",
+    "score": ">=4",
+    "replaced": "手抛中卫 (font), 海鲜烩饭 (mussels), 阿喀琉斯 plot (within 12 days), cherry poem (image within 7 days)"
+   }
+  ],
+  "checks": {
+   "grid21_40x4": true,
+   "grid21b_40x4": true,
+   "corner_shapes": true,
+   "pair_files": true,
+   "big_files": true,
+   "simplified": true,
+   "no_fillers": true,
+   "guocui_differ": true,
+   "no_dup_cells": true,
+   "no_latin_digits_secrets": true,
+   "privacy_scan": true,
+   "no_same_day_repeat": true,
+   "searches_logged": true,
+   "pairs_10_apart": true,
+   "japanese_font": true,
+   "names_on_retired_cells": true
+  }
+ },
+ {
   "time": "2026-12-28T21:23:00Z (08:23 run)",
   "day_type": "Tuesday home day (family holiday); UP: care-log and sleep-routine entries at 08:10 today",
   "rules_file": "watch-face-rules.md (modified 2026-12-28 09:17Z) downloaded whole, ends with END OF RULES",
@@ -7469,250 +7603,6 @@
    "songs_new_artists": true,
    "festival_table_ok": true,
    "wake_gate": true,
-   "deal_once": true,
-   "no_24h_repeats": true,
-   "no_24h_repeats_note": "节礼懒觉 repeats by rule (festival day)"
-  }
- },
- {
-  "time": "2026-12-26T01:55:00Z (extra run fired 12:53 local after his 12:51 TEN BY FOUR PLACEMENT rule; logs dated 12:55 page A / 12:56 page B)",
-  "day_type": "Saturday, Boxing Day -> home-day rules",
-  "wake_gate": "UP (care log 07:45, sleep synced)",
-  "rules_file": "watch-face-rules.md read whole, ends with END OF RULES",
-  "health": {
-   "facets": {
-    "sleep_last_h": 6.67,
-    "sleep_7d_h": 6.89,
-    "sleep_28d_h": 7.12,
-    "hrv_last": 50,
-    "hrv_7d": 39.0,
-    "hrv_28d": 26.9,
-    "rhr_7d": 60.1,
-    "rhr_28d": 63.9,
-    "baevsky_last": 5.08,
-    "baevsky_28d": 7.82,
-    "steps_yesterday": 4163,
-    "ctl": 5.55,
-    "atl": 1.71,
-    "days_since_session": 6,
-    "min_ge120_last7d": "run 19 Dec 6.0, strength 19 Dec 1.4, walk 20 Dec 0"
-   },
-   "finding": "new since 12:23: hungry since 11:00 after a breakfast with almost no grain, out on an urgent shopping errand and buying a snack bar -> 主食别省, 先看配料; UV 8+ at 13-14 while he is outside -> 涂防晒霜 (second UV action today, not consecutive); recovery high and sleep already covered in last 3 runs (not restated); home day -> no movement nag",
-   "line1_subtopic": "饮食"
-  },
-  "weather": {
-   "source": "Open-Meteo forecast and air quality; BOM RSS; CFA RSS",
-   "today": "max 20, overcast, gusts mid-50s, UV 8.45 at 13:00 and 8.0 at 14:00, rain 57-65% from 18:00",
-   "air": "US AQI 52",
-   "bom": "marine wind, Gippsland flood watch and warnings: nothing for his area",
-   "cfa": "Central: no TFB",
-   "cell18": "UV trigger -> 涂防晒霜"
-  },
-  "calendar": {
-   "personal": "two kids outings today already started; Sunday outings: preview day was Thursday; nothing within 75 min",
-   "work": "fetched: no events"
-  },
-  "work": {
-   "gmail_48h": "login alerts, held-mail notice, travel advisory: nothing important; no scholar alerts",
-   "cell4": "no real work item -> nearby place 吉朗图书 (page B 巴克瀑布)"
-  },
-  "money": {
-   "cell2": "deal already shown today -> HACKS 比单位价 (shopping; previous run home kind; confirmed by CHOICE unit-pricing article)",
-   "rate_decision": "none"
-  },
-  "festival": "节礼日 own day on page A and grid21 cell 1; Junkanoo not yet 26 Dec in Nassau; page B TODAY = countdown 年尾五天",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news December 26 2026",
-    "top_results": [
-     "Owlcat isometric sale 2026",
-     "Turn Based Lovers: top upcoming isometric RPGs 2027"
-    ],
-    "used": null,
-    "rejected_because": "nothing new within 7 days; FM cells filled by role names"
-   },
-   {
-    "area": 5,
-    "query": "Owlcat OR Larian OR Obsidian OR inXile RPG announcement Christmas 2026",
-    "top_results": [
-     "Larian: Divinity gameplay reveal for PAX East 2027 (mid-Dec)"
-    ],
-    "used": null,
-    "rejected_because": "older than 7 days"
-   },
-   {
-    "area": 5,
-    "query": "site check: Rock Paper Shotgun RPG news this week December 2026",
-    "top_results": [
-     "RPGamer round-up Dec 6-13",
-     "Turn Based Lovers Dec 12"
-    ],
-    "used": null,
-    "rejected_because": "nothing new"
-   },
-   {
-    "area": 2,
-    "query": "Australia news 26 December 2026 oil prices war markets rate",
-    "top_results": [
-     "CommBank: Aussie shares flat, oil retreats on peace hopes"
-    ],
-    "used": null,
-    "rejected_because": "no shock"
-   },
-   {
-    "area": "ai",
-    "query": "AI model release OR iOS update OR watchOS news December 26 2026",
-    "top_results": [
-     "Apple newsroom: 27.3 updates (Dec)",
-     "MacRumors 19 Dec: iOS 27.3"
-    ],
-    "used": null,
-    "rejected_because": "older than 48 h -> AI tip; ai_bank all shown within 21 days -> new tip 允许不知 (Anthropic docs)"
-   },
-   {
-    "area": 27,
-    "query": "2026 戛纳电影节 金棕榈 获奖名单 中文片名",
-    "top_results": [
-     "TheWrap: Fjord wins Palme d'Or 2026"
-    ],
-    "used": null,
-    "rejected_because": "峡湾 shown within 30 days"
-   },
-   {
-    "area": 27,
-    "query": "2026 柏林电影节 金熊奖 获奖影片 中文",
-    "top_results": [
-     "CNA 22 Feb 2026 Berlinale winners",
-     "Huxiu: 告知信"
-    ],
-    "used": "海上女王 (Queen at Sea, Silver Bear)",
-    "rejected_because": null
-   },
-   {
-    "area": 27,
-    "query": "2026年秋季新番 冷门佳作 推荐; Fool Night 动画 中文名",
-    "top_results": [
-     "17173: 12 autumn 2026 anime (English titles only)",
-     "4gamers: Fool Night"
-    ],
-    "used": null,
-    "rejected_because": "no confirmed mainland title -> 东之伊甸 (2009 deep cut)"
-   },
-   {
-    "area": "hacks",
-    "query": "CHOICE unit pricing supermarket compare price per 100g",
-    "top_results": [
-     "CHOICE: how unit pricing can help save you money"
-    ],
-    "used": "比单位价",
-    "rejected_because": null
-   },
-   {
-    "area": "season",
-    "query": "Victoria seasonal produce December capsicum in season summer guide",
-    "top_results": [
-     "Cancer Council summer produce",
-     "SBS in season December"
-    ],
-    "used": "甜椒当季",
-    "rejected_because": null
-   },
-   {
-    "area": "ai",
-    "query": "Anthropic docs reduce hallucinations allow Claude to say I don't know",
-    "top_results": [
-     "docs: Reduce hallucinations"
-    ],
-    "used": "允许不知",
-    "rejected_because": null
-   }
-  ],
-  "thoughts": {
-   "fresh": "couplets 黄油融化/厨房变甜 (shortbread baking at home), 云压低头/雨在排队 (rain from evening); singles 失败多产 要买就缺 推车必歪 先涨后减 快乐可租 急时宕机 没存就崩 (single-cell bank exhausted within 14 days); pairs 面粉见底|全城在烤 and 白糖货架|蚂蚁天堂 (photo moments 12:31 and 12:30), 我先逛逛|不会再来, 原价划掉|从没卖过, 自助收银|免费打工, 超市断网|现金翻身",
-   "library": "explore bank, chengyu, corner pools, 47 pool, banks",
-   "live": "not used",
-   "moment": "12:30 and 12:31 supermarket moments used; 12:28 left unused"
-  },
-  "corner": {
-   "circle": [
-    "化险为夷",
-    "智慧明净"
-   ],
-   "corner8": "炼神还虚/还虚合道 (sequence continues from 11:23)",
-   "corner1": "破松",
-   "idioms": [
-    "心逸日休|省心更好",
-    "再作冯妇|重操旧业",
-    "欢若平生|一见如故 (grid21)"
-   ],
-   "pets": [
-    "冷幽伊芙|空降超市 (Stellar Blade's EVE treats the errand as an airborne supply drop)",
-    "实诚开曼|饺子顶饿 (Dorohedoro's Caiman, gyoza-obsessed, on his hunger)"
-   ],
-   "zhenyan": "心平气和/气定神闲"
-  },
-  "contact": [
-   "婷",
-   "丽贝卡"
-  ],
-  "recommend": {
-   "grid12": [
-    "海上女王 (film 2026, Berlin Silver Bear)",
-    "放克小虫 (song, moment)",
-    "东之伊甸 (anime 2009)",
-    "龙王战士 (Capcom arcade 1991)"
-   ],
-   "grid21b": [
-    "海上女王",
-    "东之伊甸",
-    "龙王战士",
-    "盆池五首 (韩愈 poem)",
-    "放克小虫",
-    "进入方舟 (song, angle 2)"
-   ]
-  },
-  "grid21_files": "40 lines each, placed by the 12:51 TEN BY FOUR PLACEMENT tables; fixed placeholders on lines 17-20, 25-30, 35-40",
-  "scores": [
-   {
-    "item": "all cells",
-    "score": "4-5",
-    "replaced": [
-     "U盘三插 (Latin letter) -> 没存就崩",
-     "买一送一 pair (30-day) -> 原价划掉|从没卖过",
-     "婷周末聊 (recent) -> 约婷晨走",
-     "希腊沙拉, 豆豉蒸鱼, 紫菜虾汤, 蒜蓉菠菜 (30-day) -> 番茄意面, 烤地三鲜",
-     "nearby places all inside 10 days -> 吉朗图书, 巴克瀑布",
-     "一劳永劳, 知足常穷, 选队必慢 (30-day) -> fresh singles",
-     "告知信, 峡湾 (30-day) -> 海上女王"
-    ]
-   }
-  ],
-  "checks": {
-   "grid12": true,
-   "grid12b": true,
-   "grid21_40": true,
-   "grid21b_40": true,
-   "placeholders": true,
-   "pair_offset_10": true,
-   "grid21_unique": true,
-   "pages_unique": true,
-   "corner": true,
-   "corner8": true,
-   "corner1": true,
-   "no_fillers": true,
-   "simplified": true,
-   "privacy_scan": true,
-   "slot_check": true,
-   "fixed_layout": true,
-   "required_searches": true,
-   "pets_round_diff_source": true,
-   "idioms_new_30d": true,
-   "recommend_logged": true,
-   "songs_new_artists": true,
-   "festival_table_ok": true,
-   "wake_gate": true,
-   "corner_pools": true,
    "deal_once": true,
    "no_24h_repeats": true,
    "no_24h_repeats_note": "节礼懒觉 repeats by rule (festival day)"

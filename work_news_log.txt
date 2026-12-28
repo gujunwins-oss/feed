@@ -44,3 +44,4 @@
 2026-12-29|七年一休|how professors work elsewhere: sabbatical every seven years (least recently shown fact; no unshown higher-ed news within 14 days)|work_facts_bank.txt
 2026-12-29|西五年奖|how professors work elsewhere: Spain teaching bonus (quinquenio) assessed every five years (no unshown higher-ed news within 14 days; least recently shown fact)|PMC9277222
 2026-12-29|法设国评|how professors work elsewhere: French professors need national CNU qualification (no unshown higher-ed news within 14 days)|work_facts_bank.txt (Wikipedia Academic ranks in France)
+2026-12-29|美不强退|how professors work elsewhere: US has no mandatory retirement age for professors (no unshown higher-ed hiring or cuts news within 14 days)|work_facts_bank.txt
