@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28T00:23:00Z",
- "day_type": "Monday public holiday (Boxing Day substitute), at family on the coast",
+ "updated": "2026-12-28T01:23:00Z",
+ "day_type": "Monday public holiday (Boxing Day substitute), with family on the coast",
  "health_status": "ok",
  "items": [
   {
@@ -9,56 +9,64 @@
    "category": "weather",
    "source": "CFA",
    "url": "https://www.cfa.vic.gov.au/",
-   "why": "明天全面禁火"
+   "why": "明天中部区全面禁火"
   },
   {
-   "title": "阳光刺眼",
+   "title": "紫外很强",
    "area": "22",
    "category": "weather",
    "source": "Open-Meteo",
    "url": "",
-   "why": "中午起阳光直射很强"
+   "why": "中午到午后紫外线指数八以上"
   },
   {
-   "title": "濒危法签",
+   "title": "互动黑镜",
    "area": "2",
    "category": "history",
    "source": "Wikipedia On this day",
-   "url": "https://en.wikipedia.org/wiki/Endangered_Species_Act_of_1973",
-   "why": "1973年今天美国濒危物种法签署"
+   "url": "https://en.wikipedia.org/wiki/Black_Mirror:_Bandersnatch",
+   "why": "2018年今天网飞上线首部成人互动剧"
   },
   {
-   "title": "沙滩练腹",
+   "title": "昨夜睡足",
    "area": "19",
    "category": "health",
    "source": "intervals.icu",
    "url": "",
-   "why": "九天没正式练，今天只是慢走"
+   "why": "昨夜睡了七小时多"
   },
   {
-   "title": "睡得渐好",
+   "title": "恢复回升",
    "area": "19",
    "category": "health",
    "source": "intervals.icu",
    "url": "",
-   "why": "睡眠评分连续三晚上升"
+   "why": "本周心率变异高于前一周"
   },
   {
-   "title": "今晚补觉",
+   "title": "傍晚补练",
    "area": "19",
    "category": "health",
    "source": "intervals.icu",
    "url": "",
-   "why": "这七天比前七天少睡约一成三"
+   "why": "九天没有正式练习，傍晚较凉"
   },
   {
-   "title": "漫游战棋",
+   "title": "明天避暑",
+   "area": "19",
+   "category": "health",
+   "source": "Open-Meteo",
+   "url": "",
+   "why": "明天酷热大风"
+  },
+  {
+   "title": "回合年榜",
    "area": "5",
    "category": "game",
-   "source": "VGChartz",
-   "url": "https://www.vgchartz.com/article/467890/strategy-rpg-tactics-wanderer-announced-for-pc/",
-   "why": "新战棋角色扮演公布"
+   "source": "TurnBasedLovers",
+   "url": "https://turnbasedlovers.com/lists/top-20-best-turn-based-rpgs-and-strategy-games-of-2026-goty-2026/",
+   "why": "回合制角色扮演年度榜单"
   }
  ],
- "text": "明日禁火阳光刺眼濒危法签\n上海外滩江边晨练爱沙尼亚\n撒丁山村三打白骨下田的人\n海浪发号沙滩练腹睡得渐好\n今晚补觉多带清水深睡渐长\n一晚七顿牧羊爬坡白骨索赔\n云来遮阳冲浪排队两头起腹\n深蹲开髋限时多轮一组也行\n闻花吹烛瓶中来信千本鸟居\n礁池捧起阴森贞子议论风发\n放假照起希腊烤鱼门前洒水\n带上墨镜三餐按点字迹是我\n飞龙在天一小片天井底凉快\n谈吐风趣一月文具列单再买\n包里玩具皇后崖镇坐渡轮游\n海景房间三双凉鞋海边豪宅"
+ "text": "明日禁火紫外很强互动黑镜\n钻石头山登顶看海俄国握手\n冰川上车孟母三迁水光上墙\n影子怕晒傍晚补练昨夜睡足\n恢复回升明天避暑步数持平\n不隔门槛棕榈下车学区涨价\n晃成渔网正午缩回单车卷腹\n两手托天阶梯训练去海边练\n双吸长叹沙堡完工溪山行旅\n浪把白边骗萨弗朗沉李浮瓜\n大麦掺饭豆腐鱼汤覆盆子甜\n涂防晒霜白水当饮潮水验收\n八方美人缝向天边装晕插队\n暑天消夏一月校服买补充装\n下车清空朗斯代尔走长栈桥\n开源节流退潮那会婚礼摄影"
 }

@@ -30,3 +30,4 @@
 2026-12-28|智能代理|term of the trade: agent, an AI system that makes decisions and acts without human control (Cambridge Dictionary 2026 shortlist); no unshown AI story within 48 h|https://www.itv.com/news/2026-11-18/cambridge-dictionary-names-human-as-2026-word-of-the-year
 2026-12-28|开放音效|OpenAI Sound: audio effects, ambience and music generated in ChatGPT and Codex (23 Dec 2026; most recent unshown, nothing within 48 h)|https://deploymentsafety.openai.com/sound; thursdai.news/releases/2026-12
 2026-12-28|语境工程|term of the trade: context engineering, curating what goes into an AI agent's context window (no AI story within 48 h not already shown)|Anthropic Engineering: Effective context engineering for AI agents
+2026-12-28|提示注入|term of the trade: prompt injection, hidden instructions in web pages or files that hijack an AI agent (no new model story within 48 h not already shown)|OWASP Top 10 for LLM Applications LLM01 Prompt Injection

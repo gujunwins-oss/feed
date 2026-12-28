@@ -1,5 +1,132 @@
 [
  {
+  "time": "2026-12-28T01:23:00Z (12:23 run)",
+  "day_type": "Monday public holiday -> no work-day items; he is up (beach with family)",
+  "rules_file": "watch-face-rules.md (modified 2026-12-28 00:48Z) downloaded whole, ends with END OF RULES; couplet-bank-2 appended (880 pairs, couplet_bank now 1164 pairs)",
+  "health": {
+   "facets": {
+    "last_night_h": 7.29,
+    "sleep_score": 77,
+    "hrv_7d_vs_prev7_pct": 54.3,
+    "sleep_7d_vs_prev7_pct": -9.5,
+    "steps_7d_vs_prev7_pct": 1.5,
+    "days_since_session": 9,
+    "walk_today_min": 64
+   },
+   "finding": "no real session for 9 days -> 傍晚补练 (cooler evening, no sprint: 31 degrees); 7.3 h last night -> 昨夜睡足; HRV week well above previous week -> 恢复回升; 39 degrees and damaging gusts tomorrow -> 明天避暑; trend steps flat -> 步数持平",
+   "line1_subtopic": "活动"
+  },
+  "weather": {
+   "source": "Open-Meteo forecast and air quality (us_aqi 47-51); BOM severe weather warning damaging winds Tue for South West/Wimmera/parts of Central (listed towns not his area); CFA Total Fire Ban Central Tue 29 Dec",
+   "cell1": "明日禁火",
+   "cell2": "紫外很强 (UV turn after last run's glare)",
+   "cell34": "涂防晒霜"
+  },
+  "calendar": {
+   "personal": "tomorrow: two kids outings and an appointment; official danger holds cell 1",
+   "work": "fetched; no events"
+  },
+  "work": {
+   "gmail_48h": "no important mail",
+   "cell25": "leadership 门开有话",
+   "cell21": "法课定额 (work facts bank)"
+  },
+  "line3": "hour 12 even -> ALMANAC; its only entry today (宜泡个澡) already shown at 06:23 -> TODAY IN HISTORY 互动黑镜 (Bandersnatch, 28 Dec 2018)",
+  "searches": [
+   {
+    "area": 5,
+    "query": "CRPG news December 28 2026",
+    "top_results": [
+     "PC Gamer December 2026 archive",
+     "RPGamer round-up Dec 6-13"
+    ],
+    "used": null,
+    "rejected_because": "nothing dated within 3 days"
+   },
+   {
+    "area": 5,
+    "query": "PC RPG release date announced late December 2026 PC Gamer",
+    "top_results": [
+     "Wardens of Avalon Feb 9 2027 (rpgsite)",
+     "Tainted Grail: A King Foretold spring 2027 (shown 27 Dec)",
+     "Ardenfall EA Jan 25 2027"
+    ],
+    "used": null,
+    "rejected_because": "shown already or not his kind"
+   },
+   {
+    "area": 5,
+    "query": "turnbasedlovers new turn-based RPGs December 26 2026",
+    "top_results": [
+     "Top 20 Best Turn-Based RPGs of 2026 (GOTY list)",
+     "New Turn-Based RPGs Dec 19 2026"
+    ],
+    "used": "回合年榜",
+    "rejected_because": null
+   },
+   {
+    "area": 2,
+    "query": "Reserve Bank of Australia news 28 December 2026",
+    "top_results": [
+     "RBA held 4.85% on 8 Dec; minutes"
+    ],
+    "used": null,
+    "rejected_because": "no decision today or yesterday"
+   },
+   {
+    "area": "ai",
+    "query": "AI model release announcement December 27 2026",
+    "top_results": [
+     "December 2026 release trackers"
+    ],
+    "used": "提示注入 (term of the trade)",
+    "rejected_because": "no unshown story within 48 h"
+   },
+   {
+    "area": "work",
+    "query": "university professor hiring cuts news December 2026 management school",
+    "top_results": [
+     "undated US budget-cut pieces"
+    ],
+    "used": "法课定额 (fallback)",
+    "rejected_because": "nothing within 14 days confirmed"
+   }
+  ],
+  "thoughts": {
+   "fresh": "photo moment 11:44 low-tide sand and surf -> 退潮那会/海去午休; poem 浪把白边/缝向天边; story 沙堡完工/潮水验收; parallel 影子怕晒/正午缩回; plot 孟母三迁/学区涨价",
+   "library": "others 俄国握手, good place 冰川上车 (slow train), sky 水光上墙 (light and shadow, rock pool)"
+  },
+  "corner": {
+   "circle": [
+    "心旷神怡",
+    "万里无云"
+   ],
+   "corner8": "益寿延年 + 上德若谷 (singles)",
+   "grid_zhenyan": "水犹澄清/洞底明静 (pair, new)",
+   "corner1": "喝水",
+   "idiom": "沉李浮瓜",
+   "explanation": "暑天消夏 (gloss: 形容暑天消夏的生活)",
+   "pet": "骗萨弗朗",
+   "pet_line": "装晕插队 (Saffron the con artist on a crowded hot beach)"
+  },
+  "notes": "Thin-bank top-up not done this run; others_bank.txt, goodplace_bank.txt and sky_bank.txt still not created.",
+  "checks": {
+   "grid21_40x4": true,
+   "grid21b_40x4": true,
+   "grid12_8x12": true,
+   "corner_shapes": true,
+   "simplified": true,
+   "no_fillers": true,
+   "guocui_differ": true,
+   "no_dup_cells": true,
+   "no_latin_digits_secrets": true,
+   "privacy_scan": true,
+   "no_same_day_repeat": true,
+   "searches_logged": true,
+   "pairs_10_apart": true
+  }
+ },
+ {
   "time": "2026-12-28T00:23:00Z (11:23 run)",
   "day_type": "Monday public holiday (Boxing Day substitute) -> daycare-day rules; he is up (at the beach with family)",
   "rules_file": "watch-face-rules.md (modified 2026-12-27 23:48Z) downloaded whole, ends with END OF RULES; new SINGLES rule applied: mantra-singles.txt copied to repo as mantra_singles.txt",
@@ -8454,249 +8581,6 @@
    "festival_checked": true,
    "weather_cell18": true,
    "read_all_files": "rules file whole (05:22Z version: adds big deals, FM nostalgia words); health folder logs (latest 16:09), moments (16:05/16:08 new), interests, music taste and library, member list, pet table, both pets' cards, humor bank, explore bank, world scenes, health core, dishes library, poem guide, festivals, shopping list"
-  }
- },
- {
-  "time": "2026-12-25T04:23:00Z (15:23 run; page B 15:53)",
-  "day_type": "Friday, Christmas Day -> home-day rules",
-  "wake_gate": "UP",
-  "health": {
-   "facets": {
-    "sleep_last_h": 7.88,
-    "sleep_7d_h": 6.89,
-    "sleep_28d_h": 7.16,
-    "hrv_7d": 39.0,
-    "hrv_28d": 26.4,
-    "rhr_7d": 59.6,
-    "rhr_28d": 64.5,
-    "stress_index_last": 7.98,
-    "steps_7d": 5804,
-    "days_since_session": 5,
-    "ctl": 5.68
-   },
-   "finding": "wellness unchanged since 14:23; first health cell on subtopic 恢复 (resting HR well under his 4-week mean) since 压力 and 照顾 led the last two runs; page B leads with the week's slight sleep shortfall; home day so no exercise nagging; tips: fish three times a week, water for thirst, afternoon daylight for sleep, floss at night; Yin caterpillar and cobra",
-   "line1_subtopic": "恢复"
-  },
-  "weather": {
-   "source": "Open-Meteo forecast refused (daily limit) -> AccuWeather hourly; air quality from Open-Meteo",
-   "today": "sunny ~20, rain chance up to 49% around 18:00 (<60), UV 4.9 at 16:00, gusts ~43, AQI ~54",
-   "bom": "nothing for his area",
-   "cfa": "no Total Fire Ban, Central moderate",
-   "cell18": "no trigger (glare shown last run, not repeated) -> tip 晒光助眠"
-  },
-  "calendar": {
-   "personal": "nothing today; kids outings Sat and Sun (no preview due on a Friday)",
-   "work": "no events"
-  },
-  "work": {
-   "gmail_48h": "one colleague staffing question already shown earlier; rest notices and account alerts",
-   "cell4": "nearby place"
-  },
-  "money": {
-   "cell2": "耳机打折 (deal confirmed today in deals.txt)",
-   "rate_decision": "none"
-  },
-  "searches": [
-   {
-    "area": 5,
-    "query": "CRPG isometric RPG news December 25 2026",
-    "top_results": [
-     "Owlcat 10 years interview (GamesRadar)",
-     "Top 10 upcoming isometric RPGs 2027 (TurnBasedLovers)",
-     "Steam isometric RPG sale 2026"
-    ],
-    "used": null,
-    "rejected_because": "nothing new within 7 days; FM cells filled by role names"
-   },
-   {
-    "area": 5,
-    "query": "Rock Paper Shotgun RPG Christmas 2026 Pathfinder Pillars Wasteland update (site check: Rock Paper Shotgun / PC Gamer)",
-    "top_results": [
-     "PC Gamer: December updates and expansions",
-     "Pillars of Eternity turn-based mode out in full (older)"
-    ],
-    "used": null,
-    "rejected_because": "older than 7 days or sales"
-   },
-   {
-    "area": 2,
-    "query": "oil prices markets Australia news December 25 2026",
-    "top_results": [
-     "CommBank: shares flat, oil retreats on peace hopes",
-     "Oilprice: Brent pre-Christmas rally"
-    ],
-    "used": null,
-    "rejected_because": "no shock this week for his money or safety"
-   },
-   {
-    "area": "ai",
-    "query": "new AI model release announced December 24/25 2026",
-    "top_results": [
-     "FourWeekMBA: seven models in 11 days",
-     "No Code MBA tracker Dec 2026"
-    ],
-    "used": null,
-    "rejected_because": "nothing dated within 48 hours -> AI tip 让它先想"
-   },
-   {
-    "area": 27,
-    "query": "坠落之声 Sound of Falling 2025 戛纳",
-    "top_results": [
-     "HK01 review",
-     "Cannes jury prize page"
-    ],
-    "used": null,
-    "rejected_because": "shown within 30 days"
-   },
-   {
-    "area": 27,
-    "query": "第63届金马奖 2026 得奖名单",
-    "top_results": [
-     "HK01: 《善男信女》夺剧情片"
-    ],
-    "used": null,
-    "rejected_because": "title reads as a common idiom on the watch (ambiguous)"
-   },
-   {
-    "area": 27,
-    "query": "三宅唱 旅と日々 中文片名",
-    "top_results": [
-     "Hollywood Reporter Japan: Golden Leopard",
-     "CommonWealth: 《旅與日子》"
-    ],
-    "used": null,
-    "rejected_because": "no confirmed mainland title"
-   },
-   {
-    "area": "season",
-    "query": "Port Phillip Bay snapper season (VFA)",
-    "top_results": [
-     "VFA: water temperature a big cue to snapper migration",
-     "VFA: tracking snapper in Port Phillip Bay"
-    ],
-    "used": "真鲷当季",
-    "rejected_because": null
-   },
-   {
-    "area": "song",
-    "query": "和楽器バンド 起死回生",
-    "top_results": [
-     "last.fm track page",
-     "Metal Music Archives single page"
-    ],
-    "used": "起死回生",
-    "rejected_because": null
-   },
-   {
-    "area": "game",
-    "query": "Shadowgate 1987/1989",
-    "top_results": [
-     "Wikipedia: Shadowgate",
-     "MobyGames"
-    ],
-    "used": "暗影之门",
-    "rejected_because": null
-   }
-  ],
-  "thoughts": {
-   "fresh": "two couplets (the unicorn plush waking with a cloud on its horn; Christmas paper plates stacking into a snow mountain); cold-eye pair 银行借伞|下雨收回; single cells 书中无屋, 站高腿软, 刚换就拉, 刚坐娃喊 (single-cell bank exhausted within 14 days)",
-   "library": "humor bank pairs (套话翻译, 定律, 怪念头), explore bank, chengyu, corner pools, 47 pool, dishes library, youth/mind/friends/ai banks",
-   "live": "not used"
-  },
-  "corner": {
-   "circle": [
-    "无病息灾",
-    "心想事成"
-   ],
-   "corner8": "落霞孤鹜/秋水长天",
-   "corner1": "棒寿",
-   "idioms": [
-    "坐拥百城|藏书极多",
-    "响遏行云|歌声嘹亮"
-   ],
-   "pets": [
-    "马克佩恩|阳光太吵",
-    "萨菲罗斯|片翼守娃"
-   ],
-   "zhenyan": "天地玄宗/万炁本根"
-  },
-  "contact": [
-   "丽贝卡",
-   "尼克"
-  ],
-  "youth": {
-   "cell16": "笔友回潮 (F)"
-  },
-  "mind": {
-   "cell15": "忒修斯船 (a)"
-  },
-  "friends": {
-   "cell6": "轮流请客 (b)"
-  },
-  "world": {
-   "cell5": "圣诞村雪 (Europe)",
-   "grid12": [
-    "三藩缆车|叮当上坡 (Americas)",
-    "开罗金字|晨光染沙 (Africa)"
-   ]
-  },
-  "recommend": {
-   "grid21b": [
-    "托尼瀑布",
-    "冥王冥王",
-    "暗影之门",
-    "美景易逝",
-    "十字玛丽 (moment)",
-    "起死回生 (angle 3)"
-   ]
-  },
-  "scores": [
-   {
-    "item": "all cells",
-    "score": "4-5",
-    "replaced": [
-     "多劳多派 (near 多劳多累) -> 书中无屋",
-     "娃睡门铃 (near 刚睡门铃) -> 刚坐娃喊",
-     "百炼成精 (near 百炼成渣) -> 站高腿软",
-     "坠落之声/风流一代/生息之地/日挂中天 (30 days) -> 托尼瀑布",
-     "末日酒店/平家物语/心理游戏 (60 days) -> 冥王冥王",
-     "地球冒险/甜蜜之家 (90 days) -> 暗影之门",
-     "读夏夜叹 (90 days) -> 美景易逝",
-     "荒海银河/万物皆流 (30 days) -> 且坐吃茶",
-     "全家同桌/少吃加工/少盐少腌 (7 days) -> 一周三鱼, 白水解渴, 睡前牙线",
-     "NY, London, Rio, Vancouver (within 3 days) -> San Francisco, Cairo"
-    ]
-   }
-  ],
-  "checks": {
-   "grid12": true,
-   "grid12b": true,
-   "grid21": true,
-   "grid21b": true,
-   "grid21_unique": true,
-   "corner": true,
-   "corner8": true,
-   "corner1": true,
-   "simplified": true,
-   "no_fillers_pointers": true,
-   "pages_unique": true,
-   "no_24h_repeat": true,
-   "privacy_scan": true,
-   "fixed_layout": true,
-   "slot_check": true,
-   "required_searches": true,
-   "pets_round_diff_source": true,
-   "idioms_new_30d": true,
-   "recommend_logged": true,
-   "songs_new_artists": true,
-   "festival_checked": true,
-   "youth_in_bank": true,
-   "mind_in_bank": true,
-   "friends_in_bank": true,
-   "money_cell": true,
-   "ai_cell": true,
-   "weather_cell18": true,
-   "read_all_files": "rules file whole (03:56Z version, adds life-hack sources and OzBargain deals); health-folder logs (no entries after 14:07), moments (none new in 3h), interests, music taste and library, pet table, member list and both pets' cards, humor bank, explore bank, world scenes, health core, dishes library, poem guide, festivals"
   }
  }
 ]
