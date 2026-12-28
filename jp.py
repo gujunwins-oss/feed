@@ -1,12 +1,34 @@
 #!/usr/bin/env python3
 """Last step of every run: writes the watch files in Japanese kanji.
 Reads grid21.txt, grid21b.txt, corner8_cn.txt (Simplified Chinese, never changed here)
-Writes pair21.txt, pair21b.txt, corner8.txt. Usage: python3 jp.py"""
+Writes pair21.txt, pair21b.txt (20 boxes each), big21.txt, big21b.txt (12 boxes each), corner8.txt. Usage: python3 jp.py"""
 import os, sys, subprocess
+from datetime import datetime
+from zoneinfo import ZoneInfo
 T=[1,3,2,34,4,5,6,16,7,17,11,12,13,14,15,24,9,19,28,38,21,23,22,25,26,36,8,18,10,20,32,35,33,31,30,40,27,37,29,39]
 B=[1,2,3,32,4,5,11,12,13,15,25,21,24,23,31,22,33,34,14,30,6,16,7,17,8,18,10,20,9,19,28,29,26,27,36,40,35,39,37,38]
+# 12-box layout. ("t",n) = line n of grid21.txt, ("b",n) = line n of grid21b.txt.
+# half = one cell or a list that takes turns; a box given as [ (left,right), ... ] takes turns as whole pairs.
+t=lambda n:("t",n)
+b=lambda n:("b",n)
+BIG_T=[(t(1),t(3)),(t(2),t(34)),(b(4),b(5)),(b(11),b(12)),
+ (t(11),t(12)),(t(15),[t(23),t(24)]),(t(21),[t(22),t(25)]),(t(32),[t(33),t(31),t(35)]),
+ [(t(4),t(5)),(t(6),t(16)),(t(7),t(17))],[(t(9),t(19)),(t(28),t(38))],
+ [(t(26),t(36)),(t(8),t(18)),(t(10),t(20)),(t(29),t(39))],[(t(30),t(40)),(t(27),t(37))]]
+BIG_B=[(b(1),[b(2),b(3)]),(b(25),[b(21),b(24)]),(b(23),[b(31),b(32),b(22)]),(b(33),b(34)),
+ ([b(13),b(15)],b(14)),(b(30),[b(10),b(20)]),[(b(6),b(16)),(b(8),b(18))],(b(7),b(17)),
+ (b(28),b(29)),([b(26),b(27)],b(36)),([b(39),b(35)],b(40)),(b(37),b(38))]
+def turn():
+    n=datetime.now(ZoneInfo("Australia/Sydney"))
+    return n.toordinal()*17+min(max(n.hour-5,0),16)
+def big(boxes,k):
+    out=[]
+    for x in boxes:
+        if isinstance(x,list): x=x[k%len(x)]
+        out+= [h[k%len(h)] if isinstance(h,list) else h for h in x]
+    return out
 # source character -> form to show, whatever the converter says
-FIX={"吃":"吃","娱":"娯","闲":"閑","朵":"朶","溉":"漑"}
+FIX={"吃":"吃","周":"周","僵":"僵","卜":"卜","娱":"娯","闲":"閑","朵":"朶","溉":"漑"}
 def ok(c):
     try: c.encode("euc_jis_2004"); return True
     except UnicodeEncodeError: return False
@@ -40,6 +62,10 @@ def main():
         L=open(src,encoding="utf-8").read().split()
         assert len(L)==40 and sorted(o)==list(range(1,41))
         write(dst,[L[i-1] for i in o])
+    G={"t":open("grid21.txt",encoding="utf-8").read().split(),"b":open("grid21b.txt",encoding="utf-8").read().split()}
+    for dst,boxes in (("big21.txt",BIG_T),("big21b.txt",BIG_B)):
+        c=big(boxes,turn()); assert len(c)==24
+        write(dst,[G[f][n-1] for f,n in c])
     L=open("corner8_cn.txt",encoding="utf-8").read().split(); assert len(L)==2
     write("corner8.txt",L)
     print("NOT IN JAPANESE FONT:",lost or "none")
