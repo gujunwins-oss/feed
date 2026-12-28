@@ -235,3 +235,4 @@
 2026-12-28|31|放假照起|放假也按平时钟点起床|10-health-core 强 item 4 (规律作息，周末也一样); Windred et al. 2024, Sleep 47(1) zsad253
 2026-12-28|31|大麦掺饭|米饭里掺大麦一起煮|10-health-core 强 E1 (大麦 β-葡聚糖降 LDL); AbuMweis et al. 2010, Eur J Clin Nutr 64:1472 https://doi.org/10.1038/ejcn.2010.178
 2026-12-28|31|早吃燕麦|早餐吃一碗燕麦|10-health-core 强 D1 (燕麦 β-葡聚糖降 LDL); Whitehead et al. 2014, Am J Clin Nutr 100:1413 https://doi.org/10.3945/ajcn.114.086108
+2026-12-28|31|多吃全谷|主食多换成全谷|10-health-core 强 item 1 (吃原样食物：全谷); Aune et al. 2016 BMJ 353:i2716 https://doi.org/10.1136/bmj.i2716

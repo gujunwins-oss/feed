@@ -32,3 +32,4 @@
 2026-12-28|语境工程|term of the trade: context engineering, curating what goes into an AI agent's context window (no AI story within 48 h not already shown)|Anthropic Engineering: Effective context engineering for AI agents
 2026-12-28|提示注入|term of the trade: prompt injection, hidden instructions in web pages or files that hijack an AI agent (no new model story within 48 h not already shown)|OWASP Top 10 for LLM Applications LLM01 Prompt Injection
 2026-12-28|表演过剩|term of the AI era (youth bank group H): online content feels staged; no AI story within 48 h not already shown|youth_bank.txt
+2026-12-28|检索增强|term of the trade: retrieval-augmented generation, the model looks up documents before answering (no AI story within 48 h not already shown)|Lewis et al. 2020, arXiv 2005.11401

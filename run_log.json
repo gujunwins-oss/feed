@@ -1,5 +1,150 @@
 [
  {
+  "time": "2026-12-28T03:23:00Z (14:23 run)",
+  "day_type": "Monday public holiday -> treated as a home day, no movement nagging; he is up",
+  "rules_file": "watch-face-rules.md (modified 2026-12-28 03:06Z) downloaded whole, ends with END OF RULES",
+  "health": {
+   "facets": {
+    "last_night_h": 7.29,
+    "sleep_7d_vs_prev7_pct": -9.5,
+    "deep_7d_vs_prev7_pct": 66,
+    "hrv_7d_vs_prev7_pct": 54,
+    "resp_7d_vs_prev7_pct": -0.5,
+    "walks_today_min": 64,
+    "days_since_strength": 9
+   },
+   "finding": "he wants a workout and it is 28-31 degrees -> 室内练腹; still a bit hungry after lunch -> 加个煮蛋 (his own recipe); warm night ahead (24-25 overnight) -> 睡前冲凉; deep sleep up 66% week on week -> 深睡回来; trend measure respiration -> 呼吸持平",
+   "line1_subtopic": "活动"
+  },
+  "weather": {
+   "source": "Open-Meteo forecast + air quality (us_aqi 50-51), BOM VIC warnings (none for his district), CFA TFB Central Tue",
+   "cell1": "明日禁火",
+   "cell2": "紫外很强 (UV turn after glare)",
+   "cell34": "戴帽防晒"
+  },
+  "calendar": {
+   "personal": "no events left today; tomorrow kids outings (danger holds cell 1)",
+   "work": "fetched; no events"
+  },
+  "work": {
+   "gmail_48h": "receipts, notifications, membership reminder -> no important mail",
+   "cell25": "leadership 功归领导",
+   "cell21": "法薪全国 (work facts; THE redundancy wave already shown 26 Dec)"
+  },
+  "line3": "hour 14 even -> TODAY IN HISTORY 伦琴见骨 (Roentgen X-ray paper, 28 Dec 1895)",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news December 28 2026",
+    "top_results": [
+     "Owlcat Isometric Sale 2026 (sale, not used)",
+     "Revenge of the Firstborn (shown 27 Dec)",
+     "Top 10 Upcoming Isometric Turn-Based RPGs 2027"
+    ],
+    "used": "等距新榜",
+    "rejected_because": null
+   },
+   {
+    "area": 5,
+    "query": "PC RPG game announcement December 27 2026",
+    "top_results": [
+     "Roadless (shown)",
+     "Tainted Grail: A King Foretold (shown)",
+     "Sword & Fairy Twin Blades (shown)"
+    ],
+    "used": null,
+    "rejected_because": "all shown, none within 3 days"
+   },
+   {
+    "area": 2,
+    "query": "Australia news 28 December 2026 Reserve Bank oil price",
+    "top_results": [
+     "RBA held 4.85% on 8 Dec; minutes"
+    ],
+    "used": null,
+    "rejected_because": "no decision today or yesterday"
+   },
+   {
+    "area": "ai",
+    "query": "AI model release news December 28 2026",
+    "top_results": [
+     "December 2026 release trackers (Helium, Titanium, Mistral already shown)"
+    ],
+    "used": "检索增强 (term)",
+    "rejected_because": "no unshown story within 48 h"
+   },
+   {
+    "area": "fm",
+    "query": "Football Manager 26 tactic December 2026 FM Scout",
+    "top_results": [
+     "FM Scout FM26 tactics index (undated)"
+    ],
+    "used": "四五一阵 (fallback)",
+    "rejected_because": "no dated post within 14 days confirmed"
+   },
+   {
+    "area": "work",
+    "query": "university job cuts management professor December 2026 Times Higher Education",
+    "top_results": [
+     "THE: new wave of redundancy schemes pre-Christmas (shown 26 Dec)"
+    ],
+    "used": null,
+    "rejected_because": "already shown"
+   },
+   {
+    "area": "body",
+    "query": "等长训练 isometric training",
+    "top_results": [
+     "Mayo Clinic zh-hans 等长运动",
+     "Cleveland Clinic isometric exercise"
+    ],
+    "used": "等长训练 (new TRAINING item)",
+    "rejected_because": null
+   }
+  ],
+  "thoughts": {
+   "fresh": "photo moment 13:23 (crossed spoon and fork) -> 勺叉交叉/饭局停战; poem 芦苇沟里/养着蓝天 (the reed creek on the morning walk); 套话翻译 假期愉快/邮件等你; cold eye 热浪预警/冰店过年; singles 条条路堵, 洗车鸟到",
+   "library": "others 芬兰婴儿, good place 布拉格冬 (off-season), plot 女娲补天, sky 树下光斑 (light and shadow, thing to see), parallel 星期能换, story 时间胶囊"
+  },
+  "corner": {
+   "circle": [
+    "吉祥安康",
+    "平安无事"
+   ],
+   "corner8": "知福惜福 + 宣威三界 (singles)",
+   "grid_zhenyan": "梅令人高/兰令人幽 (pair, new)",
+   "corner1": "醒素",
+   "idiom": "毛遂堕井",
+   "explanation": "传闻不实 (gloss: 传闻不实)",
+   "pet": "醉狂凯多",
+   "pet_line": "沙滩单挑 (Kaido at the beach where he looks for a workout spot)"
+  },
+  "notes": "Thin banks: recommendations, anime, youth, mind, seduction, beauty and fengyue pools have no item outside their windows; least recently shown used. New bank item: hacks 图书馆借 (money). 30-day/60-day windows cannot all be met with current bank sizes.",
+  "scores": [
+   {
+    "item": "all 80 cells",
+    "score": ">=4",
+    "replaced": "英校裁员 (shown 26 Dec) -> 法薪全国; 宝石之国/蓝色时期 (within 60 days) -> 罗小黑黑; 目标具体 -> 讲清偏好; 轮流开车 (待核) -> 社区桌游"
+   }
+  ],
+  "checks": {
+   "grid21_40x4": true,
+   "grid21b_40x4": true,
+   "grid12_8x12": true,
+   "corner_shapes": true,
+   "pair_files": true,
+   "simplified": true,
+   "no_fillers": true,
+   "guocui_differ": true,
+   "no_dup_cells": true,
+   "no_latin_digits_secrets": true,
+   "privacy_scan": true,
+   "no_same_day_repeat": true,
+   "searches_logged": true,
+   "pairs_10_apart": true
+  }
+ },
+ {
   "time": "2026-12-28T02:23:00Z (13:23 run)",
   "day_type": "Monday public holiday -> no work-day items; he is up (lunch out after the beach)",
   "rules_file": "watch-face-rules.md (modified 2026-12-28 00:48Z) downloaded whole, ends with END OF RULES",
@@ -8329,198 +8474,6 @@
    "festival_checked": true,
    "weather_cell18": "forecast unavailable; after 19:00 tip anyway",
    "read_all_files": "rules file whole (05:49Z version); health folder logs and routines (latest 19:12), moments (19:09 used), interests, music taste and library, member list, pet table, both pets' cards (档案-04, 档案-05), humor bank, explore bank, world scenes, health core, dishes library, poem guide, festivals"
-  }
- },
- {
-  "time": "2026-12-25T06:23:00Z (17:23 run; page B 17:53)",
-  "day_type": "Friday, Christmas Day -> home-day rules",
-  "wake_gate": "UP",
-  "health": {
-   "facets": {
-    "sleep_last_h": 7.88,
-    "sleep_7d_h": 6.79,
-    "sleep_28d_h": 7.16,
-    "hrv_7d": 36.7,
-    "hrv_28d": 26.4,
-    "rhr_7d": 59.6,
-    "rhr_28d": 64.1,
-    "stress_index_last": 7.98,
-    "days_since_session": 5,
-    "ctl": 5.68
-   },
-   "finding": "evening verdict: two better nights in a row; rich Christmas lunch -> lighter food tomorrow (first cell 饮食, differs from 睡眠 and 恢复 of the last two runs); home day so no exercise nagging; yin pose for the evening; glare on (sunny, cloudless) -> eye protection in cell 18",
-   "line1_subtopic": "饮食"
-  },
-  "weather": {
-   "source": "Open-Meteo forecast and air quality",
-   "today": "max 18, clear, rain 0%, gusts ~45, AQI 54; tomorrow rain chance 69%",
-   "bom": "nothing for his area",
-   "cfa": "no Total Fire Ban",
-   "thunderstorm_asthma": "forecast page not read; skipped",
-   "pollen": "no readable day forecast; skipped",
-   "cell18": "glare (DNI ~910, cloud ~1%) -> 强光护眼 (second glare cue today, not consecutive)"
-  },
-  "calendar": {
-   "personal": "nothing today; kids outings tomorrow (no preview on a Friday per rule)",
-   "work": "no events"
-  },
-  "work": {
-   "gmail_48h": "only notifications and alerts; no important mail",
-   "cell4": "nearby place"
-  },
-  "money": {
-   "cell2": "耳机打折 (today's confirmed shopping-list deal in deals.txt)",
-   "rate_decision": "none"
-  },
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news December 25 2026",
-    "top_results": [
-     "Owlcat isometric sale 2026 (sale)",
-     "Revenge of the Firstborn announcement (older)",
-     "Top 10 upcoming isometric RPGs 2027"
-    ],
-    "used": null,
-    "rejected_because": "sales or older than 7 days; FM cells filled by role names"
-   },
-   {
-    "area": 5,
-    "query": "Baldur's Gate / Pathfinder / Rogue Trader / Disco Elysium successor news this week",
-    "top_results": [
-     "Larian Divinity interviews (older)",
-     "Baldur's Gate 4 rumours"
-    ],
-    "used": null,
-    "rejected_because": "rumours or older than 7 days"
-   },
-   {
-    "area": 5,
-    "query": "site check: Rock Paper Shotgun RPG news December 2026",
-    "top_results": [
-     "RPGamer round-up Dec 6-13",
-     "PC Gamer December archive"
-    ],
-    "used": null,
-    "rejected_because": "nothing new"
-   },
-   {
-    "area": 2,
-    "query": "Australia news oil price interest rates markets 25 December 2026",
-    "top_results": [
-     "CommBank: Aussie shares flat, oil retreats on peace hopes"
-    ],
-    "used": null,
-    "rejected_because": "no shock for his money or safety"
-   },
-   {
-    "area": "ai",
-    "query": "AI model release / iOS / watchOS news December 24 2026",
-    "top_results": [
-     "Apple 27.3 updates (19 Dec)"
-    ],
-    "used": null,
-    "rejected_because": "older than 48 hours -> AI tip 让它自查"
-   },
-   {
-    "area": 27,
-    "query": "The Secret Agent 2025 Chinese title",
-    "top_results": [
-     "Cannes 2025 best director (cinematropical)",
-     "IMDb"
-    ],
-    "used": null,
-    "rejected_because": "mainland Chinese title not confirmed; picked 宝水 (2023 Mao Dun Prize) instead"
-   },
-   {
-    "area": "world",
-    "query": "Table Mountain Aerial Cableway hours festive season",
-    "top_results": [
-     "tablemountain.net: what time do you open; festive season hints"
-    ],
-    "used": "开普桌山|缆车上山",
-    "rejected_because": null
-   },
-   {
-    "area": 22,
-    "query": "Melbourne pollen forecast / thunderstorm asthma 25 Dec 2026",
-    "top_results": [
-     "melbournepollen.com.au",
-     "health.vic.gov.au forecast page"
-    ],
-    "used": null,
-    "rejected_because": "day forecast not readable from results; skipped, never guessed"
-   }
-  ],
-  "thoughts": {
-   "fresh": "two couplets (ice in the pink sparkling water ringing like a bell; sunset gilding the gold baubles); photo moment 16:05 -> 林被举高|全屋最高; new cold-eye pair 导航绕路|全城同绕 (bank section used up)",
-   "library": "humor bank, explore bank, chengyu, corner pools, 47 pool, dishes library, youth/mind/friends/ai banks",
-   "live": "not used"
-  },
-  "corner": {
-   "circle": [
-    "恬淡虚无",
-    "物我两忘"
-   ],
-   "corner8": "明月松间/清泉石上",
-   "corner1": "真圆",
-   "idioms": [
-    "惊蛇入草|草书矫健",
-    "洪炉点雪|领会极快"
-   ],
-   "pets": [
-    "凯莉弗莱|车我修好",
-    "雄辩贝恩|面罩守夜"
-   ],
-   "zhenyan": "大道无形/生育天地"
-  },
-  "contact": [
-   "丽贝卡",
-   "婷"
-  ],
-  "scores": [
-   {
-    "item": "all cells",
-    "score": "4-5",
-    "replaced": [
-     "先顾自己-like 自己先吃 (same idea 13:23) -> 明日清淡",
-     "恢复很好 (data unchanged, same idea earlier) -> 晚饭少盐",
-     "吃到八分 (7-day tip window) -> 腹式呼吸",
-     "带上墨镜 (exact repeat) -> 强光护眼",
-     "家务恋爱/孪生地球 (24h) -> 黑猫女友/布里丹驴",
-     "风流一代, 生息之地, 狂野时代, 宝石之国, 蓦然回首, 我仍在此 (repeat windows) -> 宝水宝水, 物怪物怪"
-    ]
-   }
-  ],
-  "checks": {
-   "grid12": true,
-   "grid12b": true,
-   "grid21": true,
-   "grid21b": true,
-   "grid21_unique": true,
-   "corner": true,
-   "corner8": true,
-   "corner1": true,
-   "simplified": true,
-   "no_fillers_pointers": true,
-   "pages_unique": true,
-   "no_24h_repeat": true,
-   "youth_in_bank": true,
-   "mind_in_bank": true,
-   "friends_in_bank": true,
-   "ai_cell": true,
-   "money_cell": true,
-   "privacy_scan": true,
-   "fixed_layout": true,
-   "slot_check": true,
-   "required_searches": true,
-   "pets_round_diff_source": true,
-   "idioms_new_30d": true,
-   "recommend_logged": true,
-   "songs_new_artists": true,
-   "festival_checked": true,
-   "weather_cell18": true,
-   "read_all_files": "rules file whole (05:49Z version, cell 17 pools); health folder logs and routines (latest 16:09), moments (16:05 used), interests, music taste and library, member list, pet table, both pets cards (档案-05), humor bank, explore bank, world scenes, health core, dishes library, poem guide, festivals, shopping list, recipes"
   }
  }
 ]

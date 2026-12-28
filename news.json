@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28T02:23:00Z",
- "day_type": "Monday public holiday (Boxing Day substitute), with family on the coast",
+ "updated": "2026-12-28T03:23:00Z",
+ "day_type": "Monday public holiday (Boxing Day substitute)",
  "health_status": "ok",
  "items": [
   {
@@ -12,29 +12,45 @@
    "why": "明天中部区全面禁火"
   },
   {
-   "title": "阳光刺眼",
+   "title": "紫外很强",
    "area": "22",
    "category": "weather",
    "source": "Open-Meteo",
    "url": "",
-   "why": "午后阳光直射很强云量很少"
+   "why": "这一小时紫外线指数约九"
   },
   {
-   "title": "首见海王",
+   "title": "伦琴见骨",
    "area": "otd",
    "category": "history",
-   "source": "Wikipedia on this day",
-   "url": "https://en.wikipedia.org/wiki/Neptune",
-   "why": "一六一二年十二月二十八日伽利略首次观测到海王星"
+   "source": "Wikipedia On this day",
+   "url": "https://en.wikipedia.org/wiki/December_28",
+   "why": "一八九五年十二月二十八日伦琴发表发现X射线的论文"
   },
   {
-   "title": "占卜新作",
+   "title": "等距新榜",
    "area": "5",
    "category": "game",
-   "source": "RPGamer",
-   "url": "https://rpgamer.com/2026/12/rpgamers-most-anticipated-games-2027-edition/",
-   "why": "等距视角探索加回合战斗的电脑角色扮演游戏明年推出"
+   "source": "TurnBasedLovers",
+   "url": "https://turnbasedlovers.com/lists/top-10-upcoming-isometric-turn-based-rpgs-to-watch-in-2027/",
+   "why": "二〇二七年值得期待的等距回合制角色扮演游戏榜单"
+  },
+  {
+   "title": "深睡回来",
+   "area": "19",
+   "category": "health",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "近七天深睡比前一周多了六成"
+  },
+  {
+   "title": "呼吸持平",
+   "area": "19",
+   "category": "health",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "睡眠呼吸频率两周持平"
   }
  ],
- "text": "明日禁火阳光刺眼首见海王\n大阪黑门年货人挤德国瓶子\n会安晚上吸血鬼来绿树阴浓\n云会掉毛蔬菜到位明早早练\n本周欠觉饿就加餐做梦渐少\n退了换钱灯笼满街外卖加蒜\n楼台倒影出门粘衣空心静撑\n针眼松臀负重行走只管出门\n慢吸慢呼合影洗出雪化满童\n汤里罗勒老谋徐福群轻折轴\n早吃燕麦蒜蓉菜心冷水踩踏\n带上墨镜冻菜也行多了一人\n阳关三叠划着小船仙药是饭\n积小成灾一月家具账单同日\n夜摆早餐吉朗海滨跨年烟花\n家庭度假柠檬草里导游讲景\n"
+ "text": "明日禁火紫外很强伦琴见骨\n曼谷卧佛泰式按摩芬兰婴儿\n布拉格冬女娲补天树下光斑\n星期能换室内练腹加个煮蛋\n睡前冲凉深睡回来呼吸持平\n纸箱当床桥上清静留个天窗\n都是太阳五个周六宽距拳撑\n雨刷转髋等长训练只干五分\n噘嘴慢呼时间胶囊鹊华秋色\n芦苇沟里醉狂凯多毛遂堕井\n多吃全谷希腊鸡沙杏子上市\n戴帽防晒水果配奶写着快逃\n金蝉脱壳养着蓝天沙滩单挑\n传闻不实节后彩灯图书馆借\n共享日历吉朗码头看彩绘桩\n假期愉快勺叉交叉热浪预警"
 }

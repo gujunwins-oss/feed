@@ -71,3 +71,4 @@
 2026-12-28 13:23|大阪黑门|年货人挤|Kuromon Market crowded with year-end New Year food shopping, Osaka 11:23 Mon 28 Dec (world-scenes style everyday/seasonal scene)
 2026-12-28 13:23|首见海王|https://en.wikipedia.org/wiki/Neptune#Discovery (Galileo observed Neptune 28 Dec 1612, otd.json selected)
 2026-12-28 13:23|吉朗海滨|跨年烟花|events_local.txt: visitgeelongbellarine.com.au New Year Eve page (9 Dec 2026), Geelong Waterfront fireworks 31 Dec
+2026-12-28 14:23|等长训练|https://mayoclinic.org/zh-hans/healthy-lifestyle/fitness/expert-answers/isometric-exercises/faq-20058186 ; https://health.clevelandclinic.org/what-is-isometric-exercise
