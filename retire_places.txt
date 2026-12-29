@@ -121,3 +121,27 @@
 孟沙常夏|Bangsar, Kuala Lumpur|MY|25.7|27.6|6.8
 素坤逸暖|Sukhumvit, Bangkok|TH|26.3|29.9|29.2
 通罗常夏|Thonglor, Bangkok|TH|26.3|29.9|29.2
+昆明呈贡|Chenggong, Kunming|CN|9.9|21.0|0.0
+昆明海埂|Haigeng, Kunming|CN|9.4|20.8|0.0
+安宁温泉|Wenquan, Anning, Kunming|CN|9.5|20.7|0.0
+澄江湖畔|Fuxian Lake, Chengjiang|CN|10.2|21.3|0.0
+弥勒宜居|Mile, Yunnan|CN|10.6|23.2|2.4
+建水冬暖|Jianshui, Yunnan|CN|12.7|24.2|1.6
+普洱冬暖|Simao, Pu'er|CN|14.1|22.7|0.0
+景洪冬暖|Jinghong, Xishuangbanna|CN|17.5|26.3|21.6
+腾冲和顺|Heshun, Tengchong|CN|9.1|20.5|0.0
+米易冬暖|Miyi, Panzhihua|CN|14.0|26.0|11.4
+西昌邛海|Qionghai Lake, Xichang|CN|11.4|23.6|2.4
+罗甸宜居|Luodian, Guizhou|CN|10.5|26.9|5.0
+望谟宜居|Wangmo, Guizhou|CN|11.4|27.3|9.8
+海棠湾暖|Haitang Bay, Sanya|CN|20.6|28.9|0.4
+清水湾暖|Clearwater Bay, Lingshui|CN|20.3|28.9|0.8
+兴隆冬暖|Xinglong, Wanning|CN|19.1|28.6|3.0
+博鳌冬暖|Bo'ao, Qionghai|CN|19.5|29.0|2.6
+文昌冬暖|Wenchang, Hainan|CN|19.0|28.7|1.2
+海口冬暖|West coast, Haikou|CN|18.4|29.1|12.2
+五指山暖|Wuzhishan, Hainan|CN|18.0|26.9|1.8
+保亭冬暖|Baoting, Hainan|CN|18.5|27.0|1.8
+北海侨港|Qiaogang, Beihai|CN|16.2|29.5|0.0
+唐家湾暖|Tangjiawan, Zhuhai|CN|16.2|28.9|0.6
+集美冬暖|Jimei, Xiamen|CN|14.1|29.6|20.2
