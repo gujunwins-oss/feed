@@ -29,3 +29,6 @@
 2026-12-29 20:23|grid21b.txt|34|科技硬件|no device news within 7 days
 2026-12-29 20:23|grid21b.txt|35|智能游戏|nothing current unshown
 2026-12-29 20:23|grid21b.txt|39|游戏新闻|nothing fresh within 3 days
+2026-12-29 21:23|grid21b.txt|33|智能新闻|no unshown AI story within 7 days
+2026-12-29 21:23|grid21b.txt|34|科技硬件|no device news within 7 days
+2026-12-29 21:23|grid21b.txt|39|游戏新闻|nothing fresh within 3 days

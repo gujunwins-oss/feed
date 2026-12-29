@@ -1,5 +1,139 @@
 [
  {
+  "time": "2026-12-29T10:23:00Z (21:23 run)",
+  "day_type": "Tuesday home day (family holiday); up",
+  "rules_file": "watch-face-rules.md (modified 2026-12-29 06:14Z) downloaded whole, ends with END OF RULES",
+  "health": {
+   "facets": "last night about 7.0 h; 7-day sleep mean about 7.06 h vs 7.24 h the week before (about -2.5%); HRV 30 vs 28-day mean about 24; resting HR 7-day 62.7 vs 60.7 (flat); steps 7-day mean about 7030 vs 5670 (+24%); 75-minute walk today; no strength session since 19 Dec",
+   "finding": "21:23 phone-down cue 放下手机; sleep slightly short this week -> 今晚补觉; recovery good; strength due tomorrow; trend 步数回升"
+  },
+  "weather": {
+   "source": "Open-Meteo daily limit exceeded -> met.no fallback (wind about 33 km/h, cloudy); BOM Severe Weather Warning (damaging winds, coastal south of the state) in force, easing late evening; Open-Meteo air quality us_aqi about 32",
+   "cell2": "大风预警",
+   "cell34": "关紧门窗"
+  },
+  "calendar": {
+   "personal": "nothing due today after 11:00 or tomorrow; date cell 第五三周 (ISO week 53, computed)",
+   "work": "no events"
+  },
+  "work": {
+   "cell25": "only important mail is the co-author draft already shown today (初稿待看) -> leadership finding 变革领导"
+  },
+  "line3": "hour 21 odd: no new 听风的蚕 video since the 19:23 run; no rate decision, 3% market day or world story passes -> retirement place 西昌邛海 (CN Sichuan, after PT)",
+  "searches": [
+   {
+    "area": 2,
+    "query": "stock market news December 29 2026",
+    "top_results": [
+     "virginiabusiness: US stocks end down as tech shares drop ahead of New Year"
+    ],
+    "used": null,
+    "rejected_because": "no 3% day"
+   },
+   {
+    "area": 5,
+    "query": "isometric CRPG news announced December 29 2026",
+    "top_results": [
+     "Revenge of the Firstborn",
+     "Swordhaven full launch",
+     "Calame Feb 2027",
+     "Tainted Grail: A King Foretold spring 2027"
+    ],
+    "used": null,
+    "rejected_because": "older than 3 days or shown within 14 days"
+   },
+   {
+    "area": 5,
+    "query": "PC RPG game news this week December 2026 release date announced",
+    "top_results": [
+     "RPGamer round-up Dec 6-13",
+     "PC Gamer December updates"
+    ],
+    "used": null,
+    "rejected_because": "not within 3 days"
+   },
+   {
+    "area": "ai",
+    "query": "AI model released announced December 28/29 2026",
+    "top_results": [
+     "thursdai releases 2026-12",
+     "fourweekmba Dec releases"
+    ],
+    "used": null,
+    "rejected_because": "all within 7 days already shown"
+   },
+   {
+    "area": "tech",
+    "query": "iOS update OR Apple Watch OR graphics card news December 29 2026",
+    "top_results": [
+     "iOS 27.3 released (17-19 Dec)"
+    ],
+    "used": null,
+    "rejected_because": "older than 7 days"
+   },
+   {
+    "area": 27,
+    "query": "2025 戛纳 一种关注 获奖 影片 中文片名",
+    "top_results": [
+     "douban Cannes 78 winners",
+     "狂野时代 special award"
+    ],
+    "used": null,
+    "rejected_because": "狂野时代 and 情感价值 shown within 30 days; used 南极料理人 (2009 deep cut, healing food film, not in interests file)"
+   },
+   {
+    "area": "check",
+    "query": "Getting to Yes separate the people from the problem; Morning Glory cloud; snowflakes six sides",
+    "used": "对事不人 confirmed; two sky_bank items added",
+    "rejected_because": null
+   }
+  ],
+  "thoughts": {
+   "fresh": "poem 风刚下班/树还喘气; 怪念头 孩子睡着/房子变大; 冷眼 闹钟准时/从没被夸; 广告真相 七天退货/八天才到; 反向鸡汤 大器晚付; 墨菲 关窗风停; story 床底有人/也在失眠",
+   "library": "plot 愚公嫌累/搬家完事; parallel 梦能录下/法院传唤; sky 肥皂泡上/正倒两景",
+   "live": "none"
+  },
+  "corner": {
+   "circle": [
+    "心无挂碍",
+    "一觉天明"
+   ],
+   "corner8": "白云在天/明月在地 (pair)",
+   "grid_zhenyan": "安之若素/流辉下映 (singles)",
+   "corner1": "咄默",
+   "idiom": "风不鸣条",
+   "explanation": "天下太平",
+   "pet": "笑面神威",
+   "pet_line": "养壮再打"
+  },
+  "scores": [
+   {
+    "item": "all 80 cells",
+    "score": ">=4",
+    "replaced": "many first picks (情感价值, 宝石之国, 江村即事, 希魔复活, 赤色要塞, 迷宫组曲, 看看腊尽 and others) were inside their repeat windows and were replaced"
+   }
+  ],
+  "audit": "daily audit written to repeat_audit.txt: only name cells 33, 34, 39 of grid21b below 15",
+  "checks": {
+   "grid21_40x4": true,
+   "grid21b_40x4": true,
+   "corner_shapes": true,
+   "pair_files": true,
+   "big_files": true,
+   "simplified": true,
+   "no_same_day_repeat": true,
+   "no_latin_digits_secrets": true,
+   "privacy_scan": true,
+   "searches_logged": true,
+   "japanese_font": true,
+   "names_on_retired_cells": true,
+   "title_test": true,
+   "thin_bank_topup": true,
+   "all_health_files_read": false,
+   "pet_profile_card_read": false
+  }
+ },
+ {
   "time": "2026-12-29T09:23:00Z (20:23 run)",
   "day_type": "Tuesday home day (family holiday); up",
   "rules_file": "watch-face-rules.md (modified 2026-12-29 06:14Z) downloaded whole, ends with END OF RULES",
@@ -6749,145 +6883,6 @@
    "wake_gate_poem": true,
    "no_24h_repeats": "true except persistent cells by rule and 上午小雨 (rain within 3 h holds the cell)",
    "banks_thin": "hacks, friends, ai, ai_jobs, leadership, eating_trick banks near exhaustion; longest-ago items used, two items added"
-  }
- },
- {
-  "time": "2026-12-26T19:23:00Z (06:23 run)",
-  "day_type": "Sunday -> home-day rules",
-  "wake_gate": "NOT UP (health logs unchanged since 21:07 last night, no sleep record or steps for today) -> cells 11-14 are a four-line poem",
-  "rules_file": "watch-face-rules.md (modified 2026-12-26 07:04Z) read whole, ends with END OF RULES; interests file not found by search",
-  "health": {
-   "facets": {
-    "rhr_7d_vs_prev7_pct": -4.4,
-    "steps_7d_vs_prev7_pct": -2.1,
-    "hrv_7d": 42.6,
-    "hrv_prev7": 25.6,
-    "sleep_7d_vs_prev7_pct": -17.3
-   },
-   "finding": "pre-wake: trend cell rotates to resting heart rate (flat, under 5 percent)",
-   "line1_subtopic": "恢复"
-  },
-  "weather": {
-   "source": "Open-Meteo daily limit exceeded -> met.no; air from Open-Meteo air API (us_aqi ~30)",
-   "bom": "no warning for his area (Gippsland floods only)",
-   "cfa": "Central no TFB, Moderate",
-   "cell2": "依旧阴天 (overcast, humid; light rain 10-12; pollen not read)",
-   "cell34": "上午带伞"
-  },
-  "calendar": {
-   "personal": "kids outings today 10:00 and 12:00; before he is up line 1 shows a calendar (农历 冬月十九)",
-   "work": "fetched; no events"
-  },
-  "work": {
-   "gmail_48h": "no important unreplied mail; no scholar alerts",
-   "cell25": "leadership 谦逊领导 (Frontiers in Psychology 2022 meta-analysis)"
-  },
-  "line3": "hour 6 -> ALMANAC (cnlunar): 宜泡个澡",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news December 27 2026",
-    "top_results": [
-     "Owlcat isometric sale",
-     "Revenge of the Firstborn",
-     "Top 10 upcoming isometric RPGs 2027"
-    ],
-    "used": null,
-    "rejected_because": "sales or not within 3 days"
-   },
-   {
-    "area": 5,
-    "query": "RPG PC game announced release date December 2026 news",
-    "top_results": [
-     "Wardens of Avalon 9 Feb 2027",
-     "Sword & Fairy Twin Blades 28 May 2027",
-     "Tainted Grail A King Foretold spring 2027"
-    ],
-    "used": "五月仙剑",
-    "rejected_because": null
-   },
-   {
-    "area": 2,
-    "query": "world news December 27 2026",
-    "top_results": [
-     "no qualifying 2026 story"
-    ],
-    "used": null,
-    "rejected_because": "nothing hits his money or safety"
-   },
-   {
-    "area": "ai",
-    "query": "AI news December 26 2026 new model release",
-    "top_results": [
-     "thursdai releases Dec 2026 (latest 17 Dec)",
-     "nocode.mba tracker"
-    ],
-    "used": "表演过剩 (term)",
-    "rejected_because": "nothing within 48 h"
-   },
-   {
-    "area": "work",
-    "query": "university redundancies OR hiring professor management December 2026",
-    "top_results": [
-     "THE pre-Christmas redundancy wave (2 Dec)",
-     "THE tracker updated 19 Nov"
-    ],
-    "used": "暂无新讯",
-    "rejected_because": "older than 14 days"
-   },
-   {
-    "area": "checks",
-    "query": "The HU This Is Mongol; Perlman Salut d amour",
-    "top_results": [
-     "bandcamp track 30 Jun 2023",
-     "The Perlman Sound (Warner 2015)"
-    ],
-    "used": "这是蒙古, 爱的礼赞",
-    "rejected_because": null
-   }
-  ],
-  "thoughts": {
-   "fresh": "pre-wake poem 天色泛白/鸟声先醒/窗帘轻晃/小手攥梦; couplet 雾压低海/鸥在等风; 魔鬼辞典 团建活动/周末上班; 怪念头 枕头一生/只听梦话; 冷眼 儿童乐园/家长最累; singles 早起无虫, 晾衣必雨 (rain later)",
-   "library": "chengyu, guocui, corner pools, banks",
-   "live": "none needed"
-  },
-  "corner": {
-   "circle": [
-    "天地玄宗",
-    "福生无量"
-   ],
-   "corner8": "体有金光/覆映吾身",
-   "corner1": "真寂",
-   "idiom": "善气迎人|笑脸待人",
-   "pet": "阴哈迪斯",
-   "pet_line": "冥府准睡 (Hades, lord of the underworld whose true body sleeps in Elysium, grants him more sleep before dawn)",
-   "zhenyan": "朝辞白帝/轻舟已过"
-  },
-  "scores": [
-   {
-    "item": "all cells",
-    "score": "4-5",
-    "replaced": [
-     "蛋白拉满 (health-adjacent) -> 怪帽当道",
-     "纽约洛克 冰场 (similar to 24 Dec scene) -> 巨树人潮",
-     "several bank items exhausted -> longest ago shown"
-    ]
-   }
-  ],
-  "checks": {
-   "grid21_40x4": true,
-   "grid21b_40x4": true,
-   "corner_shapes": true,
-   "simplified": true,
-   "no_fillers": true,
-   "no_dup_cells": true,
-   "guocui_differ": true,
-   "grid12_8x12": true,
-   "pairs_10_apart": true,
-   "privacy_scan": true,
-   "searches_logged": true,
-   "wake_gate_poem": true,
-   "no_24h_repeats": "true except persistent cells by rule (story, parallel, other lives, places, cloud, nearby event, weather action)"
   }
  }
 ]

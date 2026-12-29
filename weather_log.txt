@@ -47,3 +47,4 @@
 2026-12-29 18:23|wind gusts ~100 km/h, temp dropped from about 40 to 25|大风呼呼|远离大树
 2026-12-29 19:23|line2|大风未停 (about 24C after the cool change, wind about 37 km/h, gusts about 78 now, 69 next hour)|line34|收好衣物
 2026-12-29 20:23|line2 大风呼呼 (gusts ~65 km/h now)|line34 关紧门窗
+2026-12-29 21:23|line2 大风预警 (BOM Severe Weather Warning for damaging winds, coastal south of the state, in force, easing late evening; met.no wind about 33 km/h now; Open-Meteo daily limit, fallback met.no)|line34 关紧门窗

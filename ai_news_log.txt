@@ -49,3 +49,4 @@
 2026-12-29|开源降噪|Inworld AI Voice Isolator 1.5, Apache-2.0 open model that removes background noise from 48 kHz audio, released 22 Dec 2026 (within 7 days, not shown before)|https://huggingface.co/inworld/voice-isolator-v1.5 via thursdai.news/releases/2026-12
 2026-12-29|智能新闻|no unshown AI story within 7 days; cell shows its name
 2026-12-29|智能新闻|no unshown AI story within 7 days (OpenAI Sound, Neutrino-2, GLM-5.4 open weights, Voice Isolator all shown); cell shows its name
+2026-12-29|智能新闻|no unshown AI story within 7 days; cell shows its name

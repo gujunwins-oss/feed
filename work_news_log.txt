@@ -55,3 +55,4 @@
 2026-12-29|荷兰速聘|how professors work elsewhere: Delft (Netherlands) new track gives a permanent post after about 18 months; no unshown higher-ed news within 14 days; least recently shown|work_facts_bank.txt
 2026-12-29|西六年奖|how professors work elsewhere: Spanish research bonus (sexenio) assessed every six years; no unshown higher-ed news within 14 days; least recently shown|PMC9277222
 2026-12-29|法薪全国|how professors work elsewhere: France, one national pay scale for professors; no unshown higher-ed news within 14 days; least recently shown|work_facts_bank.txt (Wikipedia Academic ranks in France)
+2026-12-29|意靠国评|how professors work elsewhere: Italy, national scientific qualification before promotion; no unshown higher-ed news within 14 days|work_facts_bank.txt

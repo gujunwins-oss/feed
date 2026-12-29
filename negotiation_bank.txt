@@ -64,7 +64,7 @@
 2026-12-26|旁敲侧问|Harvard PON|敏感事绕着问|Harvard PON|沟通|B
 2026-12-26|问已知事|Harvard PON|问你知道答案的试他|Harvard PON|沟通|B
 2026-12-26|追问空白|Harvard PON|答非所问就再问|Harvard PON|沟通|B
-2026-12-26|对事不人|Getting to Yes|人和问题分开谈|Getting to Yes|沟通|T
+2026-12-26|对事不人|Getting to Yes|人和问题分开谈|Getting to Yes; pon.harvard.edu six guidelines|沟通|B
 2026-12-26|多讲所得|Harvard PON|说能得到别说会失去|Harvard PON|沟通|B
 2026-12-26|给他时间|Harvard PON|别突袭让他想好再答|Harvard PON|沟通|B
 2026-12-26|少用怒气|Wang et al. 2012|发火当场赢日后赔|Wang et al. 2012|情绪|S

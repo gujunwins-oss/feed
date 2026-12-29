@@ -55,3 +55,4 @@
 2026-12-29|星际机胜|lasting fact: DeepMind AlphaStar reached Grandmaster level in StarCraft II (Nature, 2019); nothing current within 60 days|least recently shown kind
 2026-12-29|车手分身|lasting fact: Forza Motorsport Drivatar AI learns each player's driving and races as their clone in other players' games (since 2005); nothing current within 60 days|forza.net Drivatar
 2026-12-29|智能游戏|nothing current within 60 days not shown in window; cell shows its name
+2026-12-29|黑白棋解|lasting fact: Othello (8x8) weakly solved by computer, perfect play is a draw (Takizawa 2023, arXiv 2310.19387)|least recently shown kind

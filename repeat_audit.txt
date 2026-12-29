@@ -1,1 +1,4 @@
 2026-12-28|audit|every active line showed 15 or more different items today; name fallbacks today: 3 (top 3 once, bottom 39 twice), none at 3+ in one cell
+2026-12-29|grid21b.txt|33|智能新闻|8
+2026-12-29|grid21b.txt|34|科技硬件|7
+2026-12-29|grid21b.txt|39|游戏新闻|6
