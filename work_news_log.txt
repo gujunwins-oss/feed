@@ -57,3 +57,4 @@
 2026-12-29|法薪全国|how professors work elsewhere: France, one national pay scale for professors; no unshown higher-ed news within 14 days; least recently shown|work_facts_bank.txt (Wikipedia Academic ranks in France)
 2026-12-29|意靠国评|how professors work elsewhere: Italy, national scientific qualification before promotion; no unshown higher-ed news within 14 days|work_facts_bank.txt
 2026-12-30|港六五退|how professors work elsewhere (bank work_facts_bank.txt); no unshown higher-ed news within 14 days|work_facts_bank
+2026-12-30|德国晚成|how professors work elsewhere (work_facts_bank.txt); no unshown higher-ed news within 14 days|work_facts_bank

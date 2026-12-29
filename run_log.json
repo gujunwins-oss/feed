@@ -1,5 +1,143 @@
 [
  {
+  "time": "2026-12-29T19:23:00Z (06:23 run)",
+  "day_type": "Wednesday, family holiday; NOT up yet (no health-folder file changed since 29 Dec evening, no sleep synced, no steps)",
+  "rules_file": "watch-face-rules.md (modified 2026-12-29 06:14Z) downloaded whole, ends with END OF RULES",
+  "health": {
+   "facets": "no sleep for last night yet; 7-day sleep 7.06 h vs 7.24 h (-2.5%, flat); HRV 7-day 43 vs 29 the week before (well up); readiness 88 vs 85; resting HR 62.7 vs 64.2 (28-day), steady; steps 7-day +24%; yesterday 75-minute walk 0 min at or above 120 bpm, 24 min at or above 100; fitness (CTL) 6.2 -> 5.6 over 10 days; no strength since 19 Dec",
+   "finding": "recovery full -> strength due today; fitness drifting slightly; resting HR steady; trend 步数回升"
+  },
+  "weather": {
+   "source": "Open-Meteo daily limit (retried after 20 s) -> met.no fallback: clear dawn, wind ~30 km/h, light showers about 12-14h, clear-sky UV up to ~11 midday; Open-Meteo air quality us_aqi ~21; BOM: marine wind warning only",
+   "cell2": "晴朗有风",
+   "cell34": "九点前走"
+  },
+  "calendar": {
+   "personal": "read: no events in next 2 days; date cell 今日友引 (六曜, lunar 11/22, computed)",
+   "work": "Outlook iCal read: no events"
+  },
+  "work": {
+   "cell25": "only important mail is the co-author draft already shown today (初稿待看) -> leadership finding 权变奖赏"
+  },
+  "line3": "hour 6 even: retirement place 越南头顿 (VN, after GR)",
+  "searches": [
+   {
+    "area": 2,
+    "query": "stock market news December 30 2026 ASX Wall Street",
+    "top_results": [
+     "rttnews Australian market modestly lower",
+     "arincen market roundup Dec 30"
+    ],
+    "used": null,
+    "rejected_because": "no 3% day or rate decision"
+   },
+   {
+    "area": 5,
+    "query": "isometric CRPG news announced December 30 2026",
+    "top_results": [
+     "Revenge of the Firstborn",
+     "Swordhaven",
+     "Calame Feb 2027",
+     "Tainted Grail spring 2027"
+    ],
+    "used": null,
+    "rejected_because": "older than 3 days or shown within 14 days"
+   },
+   {
+    "area": 5,
+    "query": "RPG PC game release date announced trailer December 29 2026",
+    "top_results": [
+     "Wardens of Avalon 9 Feb 2027",
+     "Sword & Fairy Twin Blades",
+     "Vonimir 18 Jan"
+    ],
+    "used": null,
+    "rejected_because": "all shown within 14 days"
+   },
+   {
+    "area": "ai",
+    "query": "AI model released announced December 29 2026",
+    "top_results": [
+     "thursdai releases 2026-12",
+     "fourweekmba Dec releases"
+    ],
+    "used": null,
+    "rejected_because": "all within 7 days already shown"
+   },
+   {
+    "area": "tech",
+    "query": "Apple iOS watchOS update OR graphics card OR chip news December 29 2026",
+    "top_results": [
+     "iOS 27.3 released 19 Dec"
+    ],
+    "used": null,
+    "rejected_because": "older than 7 days"
+   },
+   {
+    "area": 27,
+    "query": "2025 金马奖 最佳剧情片 入围 影片 名单 华语",
+    "top_results": [
+     "stheadline 2025 winners"
+    ],
+    "used": null,
+    "rejected_because": "all within 30 days of recommended.txt; used 漫长季节 (series)"
+   },
+   {
+    "area": 27,
+    "query": "生息之地 霍猛 柏林 最佳导演 银熊",
+    "top_results": [
+     "thepaper: Huo Meng Silver Bear"
+    ],
+    "used": null,
+    "rejected_because": "shown 27 Dec, inside 30 days"
+   }
+  ],
+  "thoughts": {
+   "fresh": "poem 麻雀排队/电线发亮; 冷眼 新年决心/健身房赚",
+   "library": "怪念头 年纪越大/一年越短; 魔鬼辞典 平衡生活/两边都欠; story 图书归还/多了一章; plot 小红帽到/狼在养生; parallel 树会走路/森林搬家; sky 影子发蓝/天光染的",
+   "live": "none"
+  },
+  "corner": {
+   "circle": [
+    "紫气东来",
+    "天朗气清"
+   ],
+   "corner8": "月明松下 / 日出云中 (pair)",
+   "grid_zhenyan": "金鸡报晓/安居乐业 (singles)",
+   "corner1": "乾安",
+   "idiom": "粲花之论",
+   "explanation": "言论典雅",
+   "pet": "德洛丽丝 (Westworld; card in 档案-02)",
+   "pet_line": "别照剧本"
+  },
+  "scores": [
+   {
+    "item": "all 80 cells",
+    "score": ">=4",
+    "replaced": "many first picks inside repeat windows (日挂中天, 生息之地, 幸福之路, 四五一阵, 玉米正甜, 鲷鱼当季, 晨光赤脚 image, 影子先走 clashed with sky cell); 徳洛麗糸 hand-corrected to 徳洛麗絲 in pair21/big21"
+   }
+  ],
+  "checks": {
+   "grid21_40x4": true,
+   "grid21b_40x4": true,
+   "corner_shapes": true,
+   "pair_files": true,
+   "big_files": true,
+   "simplified": true,
+   "no_same_day_repeat": true,
+   "no_latin_digits_secrets": true,
+   "privacy_scan": true,
+   "searches_logged": true,
+   "japanese_font": true,
+   "names_on_retired_cells": true,
+   "title_test": true,
+   "thin_bank_topup": false,
+   "sky_bank_three_new": false,
+   "all_health_files_read": false,
+   "pet_profile_card_read": true
+  }
+ },
+ {
   "time": "2026-12-29T18:23:00Z (05:23 run)",
   "day_type": "Wednesday, family holiday; NOT up yet (no log entry today after 04:00, no sleep synced, no steps)",
   "rules_file": "watch-face-rules.md (modified 2026-12-29 06:14Z) downloaded whole, ends with END OF RULES",
@@ -6701,165 +6839,6 @@
    "privacy_scan": true,
    "searches_logged": true,
    "no_24h_repeats": "true except persistent cells by rule (weather, 别人活法, 落脚与远方, 云, 平行世界, nearby event) and 暂无新讯"
-  }
- },
- {
-  "time": "2026-12-26T21:23:00Z (08:23 run)",
-  "day_type": "Sunday -> home-day rules",
-  "wake_gate": "UP (care-log and sleep-routine entries dated today 08:19 say he just woke; last night's sleep synced to intervals.icu) -> first run after he is up: normal mix, sleep verdict in health cells",
-  "rules_file": "watch-face-rules.md (modified 2026-12-26 07:04Z) downloaded whole, ends with END OF RULES",
-  "health": {
-   "facets": {
-    "sleep_last_night_h": 7.25,
-    "sleep_7d_vs_prev7_pct": -13.1,
-    "hrv_7d": 43.6,
-    "hrv_28d": 28.0,
-    "rhr_7d": 61.3,
-    "rhr_28d": 64.1,
-    "baevsky_7d_vs_prev7_pct": -11.8,
-    "steps_7d": 5635,
-    "min_ge_120_last7d": "6 (run 19 Dec), 1.4 (strength 19 Dec), 0 (walks 20 and 26 Dec)"
-   },
-   "finding": "sleep verdict 睡足七时; recovery high (HRV well above own baseline) 恢复满格; resting HR at or below baseline 心率安稳; vegetables logged at every meal yesterday 蔬菜够数; trend cell rotates to stress index (down 11.8 percent) 压力渐降; home day so no movement nagging",
-   "line1_subtopic": "睡眠"
-  },
-  "weather": {
-   "source": "Open-Meteo daily limit exceeded after two retries -> met.no; Open-Meteo air API us_aqi about 30",
-   "bom": "no warning for his area (Gippsland floods only)",
-   "cfa": "Central no TFB, Moderate",
-   "cell2": "午前小雨 (light rain 10-11, within 3 h)",
-   "cell34": "出门带伞"
-  },
-  "calendar": {
-   "personal": "two kids outings today; first run after up -> line 1 shows the preferred one, 十点木马",
-   "work": "fetched; no events"
-  },
-  "work": {
-   "gmail_48h": "no important unreplied mail (only account notices); no scholar alerts",
-   "cell25": "leadership 辱虐管理 (bank exhausted in 21-day window; longest ago)"
-  },
-  "line3": "hour 8 -> TODAY IN HISTORY: 巴斯德生 (Louis Pasteur born 27 Dec 1822; en and zh Wikipedia agree); Wikimedia API rate-limited, en.wikipedia REST feed used",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news December 27 2026",
-    "top_results": [
-     "Owlcat Isometric Sale 2026 (undated)",
-     "Turn Based Lovers upcoming 2027 list"
-    ],
-    "used": null,
-    "rejected_because": "nothing within 3 days"
-   },
-   {
-    "area": 5,
-    "query": "PC RPG game announced news December 26 2026",
-    "top_results": [
-     "Roadless text RPG (rpgsite, 4 Dec 2026)",
-     "Tactics Wanderer strategy RPG announced for PC (VGChartz, date not stated)"
-    ],
-    "used": "浪人战棋",
-    "rejected_because": null
-   },
-   {
-    "area": 2,
-    "query": "world news December 27 2026",
-    "top_results": [
-     "undated bulletins and 2025 pages"
-    ],
-    "used": null,
-    "rejected_because": "nothing verified within 24 h that hits his money or safety"
-   },
-   {
-    "area": "ai",
-    "query": "AI model release announced December 26 2026",
-    "top_results": [
-     "nocode.mba tracker: Ling-3.3-flash 26 Dec 2026",
-     "FourWeekMBA 7 models 11-21 Dec"
-    ],
-    "used": "百灵新版",
-    "rejected_because": null
-   },
-   {
-    "area": "tech",
-    "query": "iOS watchOS update released December 2026 new feature",
-    "top_results": [
-     "Android Headlines 15 Dec 2026 watchOS 27.3",
-     "Macworld iOS 27.3 feature drop"
-    ],
-    "used": "一句多控",
-    "rejected_because": null
-   },
-   {
-    "area": "fm",
-    "query": "FM27 tactic download December 2026 fmscout",
-    "top_results": [
-     "The Central Lock strikerless 4-2-2-2 (1 Dec 2026)"
-    ],
-    "used": "无锋阵型 (classic term fallback)",
-    "rejected_because": "post older than 14 days"
-   },
-   {
-    "area": "work",
-    "query": "university professor hiring OR job cuts news December 2026 higher education",
-    "top_results": [
-     "Higher Ed Dive faculty topic pages",
-     "THE November cuts piece (date unknown)"
-    ],
-    "used": "暂无新讯",
-    "rejected_because": "nothing dated within 14 days"
-   },
-   {
-    "area": "deals",
-    "query": "ozbargain top deals 27 December 2026 headphones laptop half price",
-    "top_results": [
-     "TechRadar Boxing Day live pages"
-    ],
-    "used": null,
-    "rejected_because": "no OzBargain post with confirmed votes and half price in his kinds"
-   }
-  ],
-  "thoughts": {
-   "fresh": "poem 云攒着雨/先让鸟唱; 冷眼 雨伞护人/自己全湿; singles 积少成少, 到场就雨 (bank singles all used within 14 days); pet line 云当阳伞",
-   "library": "humor-bank 魔鬼辞典 静音模式/全场尴尬, 怪念头 菜谱上的/适量最难; chengyu 黄绢幼妇; guocui; corner pools; banks",
-   "live": "no new moments.md line within 3 h"
-  },
-  "corner": {
-   "circle": [
-    "笑门来福",
-    "阖家欢乐"
-   ],
-   "corner8": "家人闲坐/灯火可亲",
-   "corner1": "醒暖",
-   "idiom": "黄绢幼妇|绝妙隐语",
-   "explanation": "曹娥碑隐语，黄绢幼妇即绝妙二字",
-   "pet": "娇夏提雅",
-   "pet_line": "云当阳伞 (a vampire who shuns the sun welcomes a cloudy morning)",
-   "zhenyan": "风调雨顺/五谷丰登"
-  },
-  "scores": [
-   {
-    "item": "all cells",
-    "score": "4-5",
-    "replaced": [
-     "several bank cells (when-to-buy, hacks, ai, jobs, leadership, friends) exhausted in their windows -> longest ago used, one new jobs item 改写邮件 added",
-     "guocui, seduction, fengyue, beauty picked from items never shown",
-     "反向鸡汤 and 墨菲 singles written fresh"
-    ]
-   }
-  ],
-  "checks": {
-   "grid21_40x4": true,
-   "grid21b_40x4": true,
-   "corner_shapes": true,
-   "simplified": true,
-   "no_fillers": true,
-   "no_dup_cells": true,
-   "guocui_differ": true,
-   "grid12_8x12": true,
-   "pairs_10_apart": true,
-   "privacy_scan": true,
-   "searches_logged": true,
-   "no_24h_repeats": "true except persistent cells by rule, 年末买车 (bank exhausted) and 暂无新讯"
   }
  }
 ]
