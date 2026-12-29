@@ -1,32 +1,40 @@
 {
- "updated": "2026-12-29T15:23:00+11:00",
+ "updated": "2026-12-29T16:23:00+11:00",
  "day_type": "Tuesday home day (family holiday)",
  "health_status": "ok",
  "items": [
   {
-   "title": "睡长却碎",
+   "title": "走足别练",
    "area": 19,
    "category": "health",
    "source": "intervals.icu",
    "url": "",
-   "why": "about 7 h asleep but about 4 h awake in between"
+   "why": "75-minute walk this morning and 39 degrees now"
   },
   {
-   "title": "美袭古巴",
-   "area": 2,
-   "category": "news",
-   "source": "听风的蚕; NBC; Al Jazeera",
-   "url": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710",
-   "why": "subject of the new video, confirmed by two reports"
+   "title": "九点熄灯",
+   "area": 19,
+   "category": "health",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "7-day sleep about 9 percent shorter than the week before"
   },
   {
-   "title": "傍晚骤凉",
+   "title": "阳光刺眼",
    "area": 22,
    "category": "weather",
    "source": "Open-Meteo",
    "url": "",
-   "why": "very hot now, sharp cool change with strong gusts this evening"
+   "why": "brightness above 700 W/m2 with light cloud"
+  },
+  {
+   "title": "肇庆星湖",
+   "area": 3,
+   "category": "retirement place",
+   "source": "retire_places.txt",
+   "url": "",
+   "why": "warm, stable, checked by place_check.py"
   }
  ],
- "text": "回历十九傍晚骤凉美袭古巴\n小王子来滚轴云来汗能发电\n睡够却碎九点前睡夜里心稳\n小口常喝睡眠持平玫瑰过敏\n一根长卷夏天暴富交替摸踝\n蜻蜓开腿等长训练先开个头\n左右换鼻画里的人以逸待劳\n桃汁顺腕晓美焰焰博观约取\n二月泳衣整颗自切玩具分筐\n我再想想油桃就是热浪来袭\n苦尽甘来活到老卷约婷吃饭\n记住名字水嫩弹润深秋之犬\n答案是不光头桃子冰店过年\n得意忘言酷热停电挪威自荐\n人审定分谢林聚点别赶时间\n看脸选人还有明天积雨辋川"
+ "text": "冬月廿一\n阳光刺眼\n肇庆星湖\n世界何地\n世界何事\n别人活法\n落脚远方\n精卫填海\n离地越远\n颜色限购\n走足别练\n九点熄灯\n恢复见好\n补水防暑\n步数回升\n活法下句\n远方下句\n承包工程\n影子越虚\n彩虹涨价\n触足卷腹\n承山松腿\n二区慢练\n坐久起身\n呬字长呼\n招聘启事\n鸥鹭忘机\n风扯床单\n闭目沙加\n水木清华\n全家同桌\n火鸡沙拉\n油桃正甜\n屋里等凉\n切好蔬菜\n写着我岗\n花港观鱼\n想去远方\n热浪亦空\n园景清秀\n节后彩灯\n买丑果蔬\n只碰一次\n周边何地\n周边何事\n布兰多利\n热风扑面\n高温预警\n得了也好\n勤劳致累\n尼克通话\n伙伴情谊\n情场招数\n千娇百媚\n千鸟之曲\n辟谣更难\n像吹风机\n电费暗笑\n失了也好\n晾衣就刮\n瑞典专利\n用须声明\n泰诺召回\n单项可硬\n个高吃香\n流水落花\n子夜吴歌\n应景配歌\n新人新歌\n挑战旅行\n多给背景\n整理相册\n智能新闻\n科技硬件\n跳棋已解\n镜之孤城\n游荡厨师\n中路渗透\n游戏新闻\n奥丁领域\n"
 }
