@@ -51,3 +51,5 @@
 2026-12-30 09:23|grid21b.txt|34|科技硬件|no device news within 7 days
 2026-12-30 09:23|grid21b.txt|35|智能游戏|no current or unshown lasting item
 2026-12-30 09:23|grid21b.txt|39|游戏新闻|nothing confirmed fresh within 3 days
+2026-12-30 10:23|grid21b.txt|39|游戏新闻|no PC game news within 3 days not shown
+2026-12-30 10:23|grid21b.txt|35|智能游戏|no current AI-in-games item; lasting facts within 21 days

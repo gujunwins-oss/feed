@@ -1,5 +1,101 @@
 [
  {
+  "time": "2026-12-29T23:23:00Z (10:23 run)",
+  "day_type": "Wednesday, holiday; up",
+  "rules_file": "watch-face-rules.md (modified 2026-12-29 23:06Z) downloaded whole, ends with END OF RULES",
+  "health": {
+   "facets": "computed in code against his own baselines (sleep, deep and dream sleep, readiness, HRV, resting HR, steps, walk effort); figures not written to this public file",
+   "finding": "状态在线, 走得太轻, 深睡偏少, 昨走挺久; trend 睡眠持平"
+  },
+  "weather": {
+   "source": "met.no fallback (Open-Meteo limit); air quality read",
+   "cell2": "阵雨带伞"
+  },
+  "calendar": {
+   "personal": "read: nothing due",
+   "work": "read: nothing due",
+   "line1": "one work item from mail (generic)"
+  },
+  "line3": "听风的蚕 checked: no new video; two news searches (AI, food recalls) nothing passes; AI tip turn (last such run 09:47 was a spell)",
+  "searches": [
+   {
+    "area": "news 1",
+    "query": "AI model launch announced December 29 2026",
+    "top_results": [
+     "fourweekmba December releases",
+     "thursdai December releases"
+    ],
+    "used": null,
+    "rejected_because": "nothing within 3 days not already shown"
+   },
+   {
+    "area": "news 9",
+    "query": "Food Standards Australia recall December 2026",
+    "top_results": [
+     "FSANZ recall list: KIRIN coffee allergen 23 Dec",
+     "Amaretti biscuits 23 Dec",
+     "Brown Brothers Prosecco Zero 19 Dec"
+    ],
+    "used": null,
+    "rejected_because": "minor allergen and labelling recalls with no bearing on his family"
+   },
+   {
+    "area": "game 39",
+    "query": "PC RPG strategy game news December 29 2026 announced release date",
+    "top_results": [
+     "Disciples Domination (old)",
+     "Calame Feb 2027 (Nov)",
+     "Tactics Wanderer (May)"
+    ],
+    "used": null,
+    "rejected_because": "nothing within 3 days"
+   },
+   {
+    "area": "retire check",
+    "query": "博鳌 三江入海口 万泉河 九曲江 龙滚河",
+    "top_results": [
+     "Xinhua 2022-11-19 三江交汇处"
+    ],
+    "used": "海南博鳌|三江入海",
+    "rejected_because": null
+   }
+  ],
+  "thoughts": {
+   "fresh": "poem 云在海上/晾它的灰; story 风吹走帽/帽先到家; plot 卖火柴的/改卖暖宝; parallel 袜子认亲/自己配对; 怪念头 from photo moment 09:37 夏天下雪/只在电视; 冷眼 婚纱很贵/只穿一天; 广告真相 百年老店/去年开张; 反向鸡汤 以退为退; 墨菲 没伞必雨; serial ep 2 风推乌云/龙卷嫌慢 (no new moment since the last episode: the weather as the pause)",
+   "library": "dark story 防盗门厂/昨晚被盗; haiku 乌云转悠/转成山峰 (showers today)"
+  },
+  "corner": {
+   "circle": [
+    "福星高照",
+    "平安喜乐"
+   ],
+   "corner8": "山重水复 / 柳暗花明 (pair)",
+   "grid_mantra": "风林火山 / 宜室宜家 (singles)",
+   "corner1": "雷和",
+   "idiom": "意在笔先",
+   "explanation": "先想后画",
+   "pet": "影山茂夫 (Mob Psycho 100; voice from the work itself, card in 档案-04 not read this run)",
+   "pet_line": "垫底也跑"
+  },
+  "scores": [
+   {
+    "item": "all content cells",
+    "score": ">=4",
+    "replaced": "昨走够久 -> 昨走挺久 (夠 missing in Japanese font); many first picks inside repeat windows (白塔之光, 酬张少府, 平家物语, 迷宫组曲, 番茄烩豆, 海鸥逆风, 带伞不雨, 知足常穷, 限量发售)"
+   }
+  ],
+  "checks": {
+   "40_lines_each_4_cjk": true,
+   "no_traditional": true,
+   "no_repeat_today_same_cell": true,
+   "no_ba_fillers": true,
+   "privacy": true,
+   "jp_py": true,
+   "title_test": true,
+   "thin_bank_topped_up": "retire_places field 8 for 海南博鳌 only; no new bank items this run"
+  }
+ },
+ {
   "time": "2026-12-29T22:23:00Z (09:23 run)",
   "day_type": "Wednesday, family holiday; UP (baby woke 07:45, logs from 07:58, last night synced)",
   "rules_file": "watch-face-rules.md (modified 2026-12-29 06:14Z) downloaded whole, ends with END OF RULES",
@@ -6491,211 +6587,6 @@
    }
   ],
   "notes": "Several pools exhausted inside their windows (guocui, seduction, fengyue, friends, recommend); least-recent items used as before. New bank items: 六月买鞋, 机器助教, 真诚领导, 翻译菜单; training pool grown with 高强间歇.",
-  "checks": {
-   "grid21_40x4": true,
-   "grid21b_40x4": true,
-   "grid12_8x12": true,
-   "corner_shapes": true,
-   "simplified": true,
-   "no_fillers": true,
-   "no_dup_cells": true,
-   "guocui_differ": true,
-   "no_latin_digits_secrets": true,
-   "pairs_10_apart": true,
-   "privacy_scan": true,
-   "searches_logged": true
-  }
- },
- {
-  "time": "2026-12-27T01:23:00Z (12:23 run)",
-  "day_type": "Sunday -> home-day rules",
-  "wake_gate": "UP (logs dated today; sleep synced)",
-  "rules_file": "watch-face-rules.md (modified 2026-12-26 07:04Z) downloaded whole, ends with END OF RULES",
-  "health": {
-   "facets": {
-    "sleep_last_night_h": 7.25,
-    "deep_share_pct": 5.8,
-    "hrv_7d_vs_prev7_pct": 61.4,
-    "rhr_last2_days": "64 vs about 59 the week before",
-    "sleep_7d_vs_prev7_pct": -13.1,
-    "steps_yesterday": 7298,
-    "last_session": "walk 26 Dec, 26 min; no new activity"
-   },
-   "finding": "resting HR two days above own week -> 静息略高; bread-roll errand -> 买全麦包 (whole grain); UV 8.8 at 15:00 at park -> 戴帽遮阳; short deep sleep, protect car nap -> 车里小睡; trend HRV up -> 恢复渐好; home day so no movement nagging",
-   "line1_subtopic": "恢复/静息"
-  },
-  "weather": {
-   "source": "Open-Meteo forecast and air-quality APIs (worked); BOM: Gippsland flood warnings only; rain ended, max rain prob next 3 h 28%",
-   "cell2": "阳光刺眼 (shortwave 752 W/m2 now, DNI 600 under 80% cloud -> glare rule)",
-   "cell34": "带上墨镜 (glare trigger; UV 8.8 at 15:00 next in turn)"
-  },
-  "calendar": {
-   "personal": "steam train 12:00 already started -> not shown; next personal event 29 Dec (not today/tomorrow) -> calendar date 犹太十七 (Hebrew 17 Tevet 5787)",
-   "work": "fetched; no events"
-  },
-  "work": {
-   "gmail_48h": "no mail in last 48 h outside promotions/social; no scholar alerts",
-   "cell25": "leadership 变革领导 (new bank item, Judge & Piccolo 2004)"
-  },
-  "line3": "hour 12 -> ALMANAC (cnlunar): 宜抚边疆 (archaic after 06:23 宜泡个澡)",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news December 2026",
-    "top_results": [
-     "Wolcen II roadmap (7 Dec 2026)",
-     "Owlcat isometric sale 2026"
-    ],
-    "used": null,
-    "rejected_because": "nothing within 3 days"
-   },
-   {
-    "area": 5,
-    "query": "RPG PC game news December 27 2026 announced / RPGamer round-up 13-20 Dec",
-    "top_results": [
-     "RPGamer round-up 20 Dec 2026",
-     "Tactics Wanderer (shown)"
-    ],
-    "used": "异端定档 (Dark Heresy 28 Jan 2027, confirmed by follow-up search)",
-    "rejected_because": null
-   },
-   {
-    "area": 2,
-    "query": "world news December 27 2026",
-    "top_results": [
-     "2025 pages mostly"
-    ],
-    "used": null,
-    "rejected_because": "nothing dated that hits his money or safety"
-   },
-   {
-    "area": "ai",
-    "query": "new AI model released this week December 2026",
-    "top_results": [
-     "nocode.mba tracker (updated 26 Dec)",
-     "fourweekmba Dec 2026"
-    ],
-    "used": "开放三维 (GPT-Ada, 21 Dec)",
-    "rejected_because": null
-   },
-   {
-    "area": "work",
-    "query": "university job cuts professors December 2026",
-    "top_results": [
-     "THE redundancy wave (2 Dec)",
-     "UVM cuts (11 Dec)"
-    ],
-    "used": "暂无新讯",
-    "rejected_because": "older than 14 days"
-   },
-   {
-    "area": "fm",
-    "query": "Football Manager 26 tactic December 2026 FM Scout",
-    "top_results": [
-     "FM Scout listings (undated)",
-     "Epic store FM26 tactics article"
-    ],
-    "used": "四二三一 (fallback)",
-    "rejected_because": "no dated post within 14 days"
-   },
-   {
-    "area": "tech",
-    "query": "Apple iOS watchOS update news December 26 2026",
-    "top_results": [
-     "Apple Newsroom 14 Dec 2026 27.3 updates",
-     "MacRumors 19 Dec"
-    ],
-    "used": "待机改版",
-    "rejected_because": null
-   },
-   {
-    "area": "world",
-    "query": "Sydney to Hobart 2026 line honours finish",
-    "top_results": [
-     "2025 results only"
-    ],
-    "used": null,
-    "rejected_because": "no 2026 result; Auckland Sky Tower scene used"
-   },
-   {
-    "area": "hacks",
-    "query": "CHOICE money saving tips 2026",
-    "top_results": [
-     "CHOICE top ways to save money",
-     "CHOICE supermarket savings tips"
-    ],
-    "used": "拔掉待机, 合并出行 (6 new bank items)",
-    "rejected_because": null
-   },
-   {
-    "area": "deals",
-    "query": "best time to buy air conditioner Australia winter",
-    "top_results": [
-     "Mitsubishi Electric AU blog"
-    ],
-    "used": "冬买空调",
-    "rejected_because": null
-   },
-   {
-    "area": "youth",
-    "query": "情绪策展人 年轻人 流行 意思 2026",
-    "top_results": [
-     "知萌 青年消费新图景 (36kr, 澎湃)",
-     "新华网 情绪消费"
-    ],
-    "used": "情绪策展",
-    "rejected_because": null
-   },
-   {
-    "area": "recommend",
-    "query": "《快乐结局》 空音央 中文片名",
-    "top_results": [
-     "La Biennale Happyend page"
-    ],
-    "used": null,
-    "rejected_because": "mainland title not confirmed; 不止不休 used"
-   },
-   {
-    "area": "work",
-    "query": "universities oral exams viva generative AI 2026",
-    "top_results": [
-     "THE sampled vivas",
-     "arXiv 2511.05530 viva simulator"
-    ],
-    "used": "模拟口试",
-    "rejected_because": null
-   }
-  ],
-  "thoughts": {
-   "fresh": "poem 伞骨收拢/草在晾干; 魔鬼辞典 智能家居/灯要重启; 冷眼 公园烧烤/海鸥最饱; singles 有求必拖, 带镜就阴; plot 司马砸缸/缸主索赔; pet line 面包立案",
-   "library": "怪念头 看见太阳/八分钟前; 别人活法 北欧婴儿 (noon change); 落脚 卢卡城墙 (old town walk); story 导航说到 (4th run); cloud and parallel kept",
-   "live": "moments.md: no new line since 08:55"
-  },
-  "corner": {
-   "circle": [
-    "其乐融融",
-    "胃口大开"
-   ],
-   "corner8": "天朗气清/惠风和畅",
-   "corner1": "焱甜",
-   "idiom": "一饭千金|厚报恩人",
-   "explanation": "厚厚报答有恩的人",
-   "pet": "金金曷城",
-   "pet_line": "面包立案 (Kim treats the bread-roll errand as a case for his notebook)",
-   "zhenyan": "炼精化气/炼气化神"
-  },
-  "scores": [
-   {
-    "item": "all cells",
-    "score": "4-5",
-    "replaced": [
-     "24h repeats replaced: 吉朗海滨, 长风破浪/直挂云帆, 检测不准, 放任最差, 会议纪要, 白砖下蹲 (cheat already shown as 白块蹲下), near-repeats 补涂防晒, 雨刚走开, 出门带果, 问肯新年",
-     "humor bank singles/pairs exhausted within windows -> fresh lines",
-     "guocui and many rec pools near exhaustion"
-    ]
-   }
-  ],
-  "notes": "activity streams not re-fetched: no new activity since 26 Dec walk. 暂无新讯 kept as no real academic-job item within 14 days. Several banks (hacks, when-to-buy, leadership, ai_jobs, ai_prof) grown by 1-6 items.",
   "checks": {
    "grid21_40x4": true,
    "grid21b_40x4": true,

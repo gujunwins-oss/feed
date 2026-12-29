@@ -1,47 +1,23 @@
 {
- "updated": "2026-12-29T22:23:00Z",
+ "updated": "2026-12-29T23:23:00Z",
  "day_type": "Wednesday, family holiday (up: baby woke 07:45)",
  "health_status": "ok",
  "items": [
   {
-   "title": "卡利亚里",
+   "title": "怕它瞎编|要它附源",
    "area": "3",
+   "category": "AI tip",
+   "source": "ai_pair_bank.txt",
+   "url": "",
+   "why": "no new 听风的蚕 video and no news that passes; AI tip turn after a spell"
+  },
+  {
+   "title": "海南博鳌|三江入海",
+   "area": "7",
    "category": "retirement place",
    "source": "retire_places.txt",
-   "url": "",
-   "why": "odd-hour 9 turn; no news with a new turn passes"
-  },
-  {
-   "title": "身体回血",
-   "area": "19",
-   "category": "health",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "readiness 7-day average up on the week before, heart rate variability up"
-  },
-  {
-   "title": "快走出汗",
-   "area": "19",
-   "category": "health",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "walks this week stayed easy: almost no minutes at or above 120 bpm"
-  },
-  {
-   "title": "中午有雨",
-   "area": "22",
-   "category": "weather",
-   "source": "met.no",
-   "url": "",
-   "why": "light showers expected around midday"
-  },
-  {
-   "title": "东边日出",
-   "area": "sky",
-   "category": "old line",
-   "source": "刘禹锡 竹枝词",
-   "url": "",
-   "why": "sun and showers today"
+   "url": "https://www.xinhuanet.com/2022-11/19/c_1129142642.htm",
+   "why": "three rivers meet the sea at Bo'ao"
   }
  ],
  "text": "埃塞廿一中午有雨卡利亚里\n大闹天宫东边日出雨要订阅\n身体回血快走出汗做梦睡足\n睡眠不欠心率持平玉帝报修\n道是无晴免费细雨侧卧卷腹\n趾蹲松足负重行走动了再想\n四肢发沉我回到家黄州寒食\n雨还在路曼弗雷迪渭川千亩\n少蘸酱油鳕鱼豆腐挂个风铃\n带伞出门零食分装我已睡下\n君子豹变风先进门牢里照练\n竹林繁茂八月慢锅试用设醒\n门口挂钩精兵简政一碗早餐\n汽车一生泛泛鱼舟慢工被裁\n给源语音多提追问艳而不俗\n双鸾共舞简到你了半个菜园"

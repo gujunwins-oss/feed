@@ -134,7 +134,7 @@
 三亚海棠|Haitang Bay, Sanya|CN|20.6|28.9|0.4||
 海南陵水|Clearwater Bay, Lingshui|CN|20.3|28.9|0.8||
 海南兴隆|Xinglong, Wanning|CN|19.1|28.6|3.0|咖啡温泉|
-海南博鳌|Bo'ao, Qionghai|CN|19.5|29.0|2.6|三江入海|
+海南博鳌|Bo'ao, Qionghai|CN|19.5|29.0|2.6|三江入海|https://www.xinhuanet.com/2022-11/19/c_1129142642.htm
 海南文昌|Wenchang, Hainan|CN|19.0|28.7|1.2|椰子火箭|
 海南海口|West coast, Haikou|CN|18.4|29.1|12.2|骑楼老街|
 五指山市|Wuzhishan, Hainan|CN|18.0|26.9|1.8|雨林黎寨|
