@@ -1,16 +1,32 @@
 {
- "updated": "2026-12-29T19:23:00Z",
+ "updated": "2026-12-29T20:23:00Z",
  "day_type": "Wednesday, family holiday (before he is up)",
  "health_status": "ok",
  "items": [
   {
-   "title": "越南头顿",
+   "title": "普者黑湖",
    "area": "3",
    "category": "retirement place",
    "source": "retire_places.txt",
    "url": "",
    "why": "line 3 turn with no news that passes"
+  },
+  {
+   "title": "组织翼卫",
+   "area": "32",
+   "category": "FM tactics",
+   "source": "TheDeepLyingPlaymaker",
+   "url": "https://www.youtube.com/@TheDeepLyingPlaymaker/videos",
+   "why": "new FM27 role guide video"
+  },
+  {
+   "title": "恢复充足",
+   "area": "19",
+   "category": "health",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "HRV 7-day mean 43 vs 29 the week before"
   }
  ],
- "text": "今日友引晴朗有风越南头顿\n小红帽到影子发蓝树会走路\n恢复满格该练力量体能微降\n静息平稳步数回升狼在养生\n天光染的森林搬家深蹲静停\n桥式提臀超级组练十分也算\n松开牙关图书归还远浦归帆\n麻雀排队德洛丽丝粲花之论\n八月冬衣大件砍价下车清空\n平衡生活年纪越大新年决心\n金鸡报晓早起更困给卡发图\n主动约人外静内骚玄蝉附树\n两边都欠一年越短健身房赚\n安居乐业醒在闹前德国晚成\n澳基禁审祖父悖论旁敲侧问\n权变奖赏漫长季节宿桐庐江"
+ "text": "师走三十晴转阵雨普者黑湖\n奥德修斯卷积云密云要报税\n恢复充足该练力量昨走太慢\n体能微降深睡渐长导航更新\n一天鱼鳞天天放晴死虫练腹\n垂身松背限时多轮想好拦路\n慢吸慢呼海螺贴耳寒江独钓\n风在沙滩空条徐伦神闲气静\n夏末桌椅列单再买胎压常查\n年终清仓倒车时候机场延误\n清露晨流始于首付约婷视频\n周六晨跑狸猫脸型牝马紧握\n年年都清音乐调低咖啡大卖\n新桐初引借伞就晴美不强退\n科学禁审提取练习对赌条款\n聪明有限真心英雄田园杂兴"
 }

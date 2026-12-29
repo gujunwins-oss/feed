@@ -58,3 +58,4 @@
 2026-12-29|意靠国评|how professors work elsewhere: Italy, national scientific qualification before promotion; no unshown higher-ed news within 14 days|work_facts_bank.txt
 2026-12-30|港六五退|how professors work elsewhere (bank work_facts_bank.txt); no unshown higher-ed news within 14 days|work_facts_bank
 2026-12-30|德国晚成|how professors work elsewhere (work_facts_bank.txt); no unshown higher-ed news within 14 days|work_facts_bank
+2026-12-30|美不强退|how professors work elsewhere (work_facts_bank.txt); no unshown higher-ed hiring or cuts news within 14 days (search 30 Dec)|work_facts_bank.txt
