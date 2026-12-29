@@ -1,5 +1,101 @@
 [
  {
+  "time": "2026-12-29T08:23:00Z (19:23 run)",
+  "day_type": "Tuesday home day (family holiday); up",
+  "rules_file": "watch-face-rules.md (modified 2026-12-29 06:14Z) downloaded whole, ends with END OF RULES",
+  "health": {
+   "facets": "last night about 6.9 h; HRV 30 near baseline; fatigue low; 75-minute easy walk today; SpO2 7-day flat; big dinner logged",
+   "finding": "walk target met; phone away at bedtime; fatigue low; nothing more to eat before bed"
+  },
+  "weather": {
+   "source": "Open-Meteo + air quality (us_aqi about 34); BOM: only a marine wind warning",
+   "cell2": "大风未停",
+   "cell34": "收好衣物"
+  },
+  "calendar": {
+   "personal": "nothing due; date cell 儒略十六 (Julian calendar, computed)",
+   "work": "no events"
+  },
+  "work": {
+   "cell25": "leadership finding 谦逊领导"
+  },
+  "line3": "hour 19 odd: 听风的蚕 new 12.29 video asks whether Cuba will retaliate, no confirmed new turn; no world story passes; retirement place 贵州荔波 (CN, after FR)",
+  "searches": [
+   {
+    "area": 2,
+    "query": "Cuba response retaliation US strike December 29 2026",
+    "top_results": [
+     "Díaz-Canel vows to defend sovereignty (okdiario)",
+     "Al Jazeera 17-19 Dec Cuba defences"
+    ],
+    "used": null,
+    "rejected_because": "no confirmed new development since the strike"
+   },
+   {
+    "area": 5,
+    "query": "isometric RPG news announcement December 29 2026",
+    "top_results": [
+     "Revenge of the Firstborn overview",
+     "Tainted Grail: A King Foretold spring 2027",
+     "Arisen Force: Vonimir 18 Jan 2027"
+    ],
+    "used": null,
+    "rejected_because": "not within 3 days or not his kind"
+   },
+   {
+    "area": "ai",
+    "query": "AI model release December 28 2026",
+    "top_results": [
+     "thursdai releases 2026-12",
+     "nocode.mba tracker 2026/12"
+    ],
+    "used": null,
+    "rejected_because": "no unshown release confirmed within 7 days"
+   }
+  ],
+  "thoughts": {
+   "fresh": "poem 胡萝卜片/排成落日; 怪念头 第二盘饭/总是更香 (moment 17:51); 冷眼 冷风一来/空调失业; 套话 我没生气/你完蛋了; 反向鸡汤 吃苦耐老; 墨菲 收衣雨停; parallel 影子会累/正午躺平; plot 牛郎织女/喜鹊罢工; story 猫望墙角/墙也在看",
+   "library": "sky 彩虹现身/背对太阳"
+  },
+  "corner": {
+   "circle": [
+    "天地无极",
+    "安之若素"
+   ],
+   "corner8": "独卧林泉/旷然自适 (pair)",
+   "grid_zhenyan": "专气致柔/祝你吉祥 (singles)",
+   "corner1": "真如",
+   "idiom": "燕雀相贺",
+   "explanation": "祝贺新居",
+   "pet": "暴布罗利",
+   "pet_line": "狂风太弱"
+  },
+  "scores": [
+   {
+    "item": "all 80 cells",
+    "score": ">=4",
+    "replaced": "many bank picks inside repeat windows swapped for longest-ago; 走路够量 and 猫盯墙角 reworded (够, 盯 not in Japanese font)"
+   }
+  ],
+  "checks": {
+   "grid21_40x4": true,
+   "grid21b_40x4": true,
+   "corner_shapes": true,
+   "pair_files": true,
+   "big_files": true,
+   "simplified": true,
+   "no_same_day_repeat": true,
+   "no_latin_digits_secrets": true,
+   "privacy_scan": true,
+   "searches_logged": true,
+   "japanese_font": true,
+   "names_on_retired_cells": true,
+   "title_test": true,
+   "thin_bank_topup": false,
+   "all_health_files_read": false
+  }
+ },
+ {
   "time": "2026-12-29T07:23:00Z (18:23 run)",
   "day_type": "Tuesday home day (family holiday); up",
   "rules_file": "watch-face-rules.md (modified 2026-12-29 06:14Z) downloaded whole, ends with END OF RULES",
@@ -6825,182 +6921,6 @@
    "no_24h_repeats": "true except persistent cells by rule (plot, parallel, video pair, nearby event) and 暂无新讯",
    "wake_gate_poem": true,
    "placeholders": "none in current table"
-  }
- },
- {
-  "time": "2026-12-26T10:23:00Z (21:23 run)",
-  "day_type": "Saturday after Boxing Day -> home-day rules",
-  "wake_gate": "UP",
-  "rules_file": "watch-face-rules.md (modified 07:04Z) read whole, ends with END OF RULES",
-  "health": {
-   "facets": {
-    "sleep_last_h": 6.67,
-    "sleep_7d_vs_prev7_pct": -17.3,
-    "hrv_7d": 42.6,
-    "hrv_prev7": 25.6,
-    "rhr_7d_vs_prev7_pct": -6.4,
-    "deep_7d_vs_prev7_pct": 62.1,
-    "rem_7d_vs_prev7_pct": -33.1,
-    "walk_today_min": 26,
-    "min_ge_120_today": 0
-   },
-   "finding": "21:23 phone-down cue (放下手机); praise tomato snack; prep night bottle so the sleep block before the night feed is protected; morning light on waking; trend rotates to deep sleep (up)",
-   "line1_subtopic": "照顾"
-  },
-  "weather": {
-   "source": "Open-Meteo daily limit exceeded -> met.no; air from Open-Meteo air API (us_aqi 47)",
-   "bom": "no warning for his area (marine wind, Gippsland floods)",
-   "cfa": "Central no TFB, Moderate",
-   "pollen": "airmine not readable",
-   "cell2": "仍会转晴 (plain sky words; pollen not read)",
-   "cell34": "明早带伞 (light rain 09:00-12:00 tomorrow; trigger still true)"
-  },
-  "calendar": {
-   "personal": "kids outing tomorrow 10:00 (首选) -> line 1 due item this run (every second run)",
-   "work": "fetched; no events"
-  },
-  "work": {
-   "gmail_48h": "no important unreplied mail; no scholar alerts",
-   "cell25": "leadership 权变奖赏 (Judge & Piccolo 2004 meta-analysis, confirmed by search)"
-  },
-  "line3": "hour 21 odd -> BIG NEWS, day story this run (alternating after 听风的蚕 at 19): no larger world story found in searches -> Boxing Day Test (same story, same day)",
-  "searches": [
-   {
-    "area": 2,
-    "query": "top world news December 26 2026; Boxing Day 2026 news headlines world",
-    "top_results": [
-     "no qualifying 2026 story"
-    ],
-    "used": "澳新板球",
-    "rejected_because": null
-   },
-   {
-    "area": 5,
-    "query": "isometric CRPG news announcement late December 2026",
-    "top_results": [
-     "Swordhaven roadmap",
-     "Calame Feb 2027 (Gematsu Nov 2026)",
-     "Top 10 upcoming isometric RPGs 2027"
-    ],
-    "used": "二月战棋",
-    "rejected_because": null
-   },
-   {
-    "area": 5,
-    "query": "RPG PC game news December 26 2026 release date announced",
-    "top_results": [
-     "RPGamer Round-Up 13-20 Dec",
-     "Wardens of Avalon 9 Feb 2027",
-     "Arisen Force Vonimir 18 Jan 2027"
-    ],
-    "used": null,
-    "rejected_because": "action RPG or older; nothing within 3 days"
-   },
-   {
-    "area": 5,
-    "query": "site check: FM27 tactic December 2026 fmscout OR footballmanagerblog",
-    "top_results": [
-     "The Central Lock (1 Dec)",
-     "FM27 Patch 27.2.0 (9 Dec 2026)"
-    ],
-    "used": "乱射减少",
-    "rejected_because": null
-   },
-   {
-    "area": "ai",
-    "query": "AI announced December 24 OR 25 2026; AI news December 26 2026",
-    "top_results": [
-     "Micro Center This Week in AI 25 Dec (Claude 5.6 already shown)",
-     "nocode.mba tracker"
-    ],
-    "used": "万事问机 (term)",
-    "rejected_because": "nothing new within 48 h not already shown"
-   },
-   {
-    "area": "tech",
-    "query": "iPhone Apple Watch new feature December 2026 iOS 27.3",
-    "top_results": [
-     "Macworld iOS 27.3 feature drop 14 Dec 2026"
-    ],
-    "used": "日历改版",
-    "rejected_because": null
-   },
-   {
-    "area": "ai-games",
-    "query": "AI NPC game feature announced December 2026",
-    "top_results": [
-     "Ubisoft Teammates (2025)",
-     "PUBG Ally (shown)"
-    ],
-    "used": "深蓝胜棋 (lasting fact)",
-    "rejected_because": "nothing current not shown"
-   },
-   {
-    "area": "work",
-    "query": "university job cuts OR hiring professors business school December 2026",
-    "top_results": [
-     "THE November cuts",
-     "Higher Ed Dive pages (undated)"
-    ],
-    "used": "暂无新讯",
-    "rejected_because": "nothing dated within 14 days not already shown"
-   },
-   {
-    "area": "checks",
-    "query": "Hoan Kiem walking street hours; Moneysmart direct debits; RACV tyre pressure; ShopBack mattresses; Judge Piccolo 2004; Anthropic prefill docs; Geelong board game nights; university AI feedback guidance; AI packing list",
-    "top_results": [
-     "confirmed"
-    ],
-    "used": "薪后扣款, 胎压常查, 黑五床垫, 权变奖赏, 替它开头, 社区桌游, 打包清单",
-    "rejected_because": "Hanoi shown 25 Dec (3-day city rule) -> 台北士林"
-   }
-  ],
-  "thoughts": {
-   "fresh": "poem 木马睡了/梦里还转; 怪念头 from 21:05 moment 暗里番茄/像小红灯; 冷眼 助眠视频/广告吵醒; law 布兰多律/辟谣更累; singles 来日方忙, 刷牙就饿; parallel 梦能存档/明晚续看",
-   "library": "chengyu, guocui, corner pools, banks",
-   "live": "not used"
-  },
-  "corner": {
-   "circle": [
-    "心神安宁",
-    "月白风清"
-   ],
-   "corner8": "天人合一/返璞归真",
-   "corner1": "关梦",
-   "idiom": "移步换形|一步一景",
-   "pet": "更木剑八",
-   "pet_line": "睡饱再砍 (Kenpachi lives for a good fight; rest first, then fight)",
-   "zhenyan": "物我两忘/心如止水"
-  },
-  "scores": [
-   {
-    "item": "all cells",
-    "score": "4-5",
-    "replaced": [
-     "河内还剑 (city within 3 days) -> 台北士林",
-     "古德哈特 (30-day) -> 布兰多律",
-     "关灯就想 (near 关灯就渴) -> 刷牙就饿",
-     "采莲曲, 终南别业, 定风波 (90-day) -> 读咏水仙",
-     "日挂中天, 情感价值, 隔壁房间 (30-day) -> 回响回响",
-     "平家物语, 落语心中 (60-day) -> 海盗战记",
-     "家人闲坐, 云在青天 pairs (shown today) -> 天人合一/返璞归真, 物我两忘/心如止水",
-     "蔬菜管够 (same idea as 先吃蔬菜 on page) -> 定时起床"
-    ]
-   }
-  ],
-  "checks": {
-   "grid21_40x4": true,
-   "grid21b_40x4": true,
-   "no_dup_cells": true,
-   "simplified": true,
-   "no_fillers": true,
-   "guocui_differ": true,
-   "grid12_8x12": true,
-   "corner_shapes": true,
-   "no_24h_repeats": "true except persistent cells by rule and 暂无新讯 (no new work item)",
-   "pairs_10_apart": true,
-   "privacy_scan": true,
-   "searches_logged": true
   }
  }
 ]

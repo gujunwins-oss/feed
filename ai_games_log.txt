@@ -53,3 +53,4 @@
 2026-12-29|跳棋已解|lasting fact: the Chinook program solved checkers in 2007 (perfect play ends in a draw)|Schaeffer et al. 2007, Science
 2026-12-29|深蓝胜人|lasting fact: IBM Deep Blue beat world chess champion Kasparov (1997); nothing current within 60 days|least recently shown
 2026-12-29|星际机胜|lasting fact: DeepMind AlphaStar reached Grandmaster level in StarCraft II (Nature, 2019); nothing current within 60 days|least recently shown kind
+2026-12-29|车手分身|lasting fact: Forza Motorsport Drivatar AI learns each player's driving and races as their clone in other players' games (since 2005); nothing current within 60 days|forza.net Drivatar

@@ -1,72 +1,48 @@
 {
- "updated": "2026-12-29T18:23:00+11:00",
+ "updated": "2026-12-29T19:23:00+11:00",
  "day_type": "Tuesday home day (family holiday)",
  "health_status": "ok",
  "items": [
   {
-   "title": "散步偏缓",
+   "title": "散步达标",
    "area": 19,
    "category": "health",
    "source": "intervals.icu",
    "url": "",
-   "why": "75-minute walk today but heart rate stayed low, no minutes at 120 or above"
+   "why": "75-minute walk today, an easy pace"
   },
   {
-   "title": "明早冲坡",
+   "title": "手机放远",
+   "area": 19,
+   "category": "health",
+   "source": "routine",
+   "url": "",
+   "why": "bedtime is close; the phone in bed is the weak point"
+  },
+  {
+   "title": "疲劳不高",
    "area": 19,
    "category": "health",
    "source": "intervals.icu",
    "url": "",
-   "why": "tomorrow cooler; a short hill session suits"
+   "why": "fatigue stays low, HRV near his usual band"
   },
   {
-   "title": "九点上床",
+   "title": "睡前别吃",
    "area": 19,
    "category": "health",
-   "source": "intervals.icu",
+   "source": "food log trend",
    "url": "",
-   "why": "deep sleep short last night"
+   "why": "a big dinner already; nothing more before bed"
   },
   {
-   "title": "饭后百步",
-   "area": 19,
-   "category": "health",
-   "source": "今日",
-   "url": "",
-   "why": "after a big dinner, a short walk"
-  },
-  {
-   "title": "压力渐降",
-   "area": 19,
-   "category": "health",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "stress index 7-day mean about 11 percent lower than the week before"
-  },
-  {
-   "title": "大风呼呼",
-   "area": 22,
-   "category": "weather",
-   "source": "Open-Meteo",
-   "url": "",
-   "why": "gusts near 100 km/h after the cool change"
-  },
-  {
-   "title": "远离大树",
-   "area": 22,
-   "category": "weather",
-   "source": "Open-Meteo",
-   "url": "",
-   "why": "strong gusts: keep away from trees"
-  },
-  {
-   "title": "法国芒通",
+   "title": "贵州荔波",
    "area": 2,
    "category": "retirement place",
    "source": "retire_places.txt",
    "url": "",
-   "why": "even hour: retirement place"
+   "why": "warm, stable place (even-hour rule turned over from news)"
   }
  ],
- "text": "今日丁丑\n大风呼呼\n法国芒通\n世界何地\n世界何事\n别人活法\n落脚远方\n龙猫等车\n不畏浮云\n风须排队\n散步偏缓\n明早冲坡\n九点上床\n饭后百步\n压力渐降\n活法下句\n远方下句\n末班取消\n自缘身在\n才有阵风\n分腿深蹲\n倒箭消肿\n循环训练\n先站起来\n听浪呼吸\n我关窗户\n荒海银河\n凉风数着\n尼克弗瑞\n桃花潭水\n每周吃鱼\n火鸡沙拉\n夏吃苦瓜\n远离大树\n洗好果蔬\n风在屋里\n别挡阳光\n晾衣夹子\n风停别信\n友情深厚\n二月露营\n拔掉待机\n两分钟办\n周边何地\n周边何事\n安静社区\n外婆夹菜\n排队半天\n宠辱不惊\n日积月债\n给源发图\n亲子小组\n情场招数\n销魂蚀骨\n窗中之月\n末班无车\n光盘无望\n办事两分\n去留无意\n刚躺就饿\n荷兰速聘\n口试回归\n纽康悖论\n还价也锚\n智力非王\n河边错误\n读寒食雨\n应景配歌\n新人新歌\n情绪策展\n正面表述\n改写邮件\n智能新闻\n科技硬件\n星际机胜\n九龙浪漫\n铁锚司机\n无球跑动\n游戏新闻\n重装机兵"
+ "text": "儒略十六\n大风未停\n贵州荔波\n世界何地\n世界何事\n别人活法\n落脚远方\n牛郎织女\n彩虹现身\n影子会累\n散步达标\n手机放远\n疲劳不高\n睡前别吃\n血氧持平\n活法下句\n远方下句\n喜鹊罢工\n背对太阳\n正午躺平\n毛巾对拉\n方形开臀\n台阶冲刺\n洗碗提踵\n闻花吹烛\n猫望墙角\n十人十色\n胡萝卜片\n暴布罗利\n燕雀相贺\n改橄榄油\n火鸡沙拉\n蓝莓正甜\n收好衣物\n一周定餐\n墙也在看\n广陵散曲\n排成落日\n狂风太弱\n祝贺新居\n六月买车\n话费降档\n钥匙定位\n周边何地\n周边何事\n我没生气\n第二盘饭\n冷风一来\n专气致柔\n吃苦耐老\n问卡假期\n互称伙计\n情场招数\n眉梢带媚\n铁钳相扣\n你完蛋了\n总是更香\n空调失业\n祝你吉祥\n收衣雨停\n西六年奖\n改卷须明\n斯特鲁普\n让他说不\n谦逊领导\n狗阵狗阵\n洛城闻笛\n应景配歌\n新人新歌\n笔友回潮\n贴图提问\n一周菜单\n智能新闻\n科技硬件\n车手分身\n平稳世代\n盘带保洁\n收缩防守\n游戏新闻\n所罗门钥"
 }
