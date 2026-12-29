@@ -57,3 +57,4 @@
 2026-12-29|收缩防守|classic tactic term (compact defending); no FM tactic post within 14 days found this run|fallback
 2026-12-29|菱形中场|classic tactic term (diamond midfield); no FM tactic post within 14 days found this run|fallback
 2026-12-29|四二二二|classic formation 4-2-2-2 (box midfield); no FM tactic post within 14 days found this run|fallback
+2026-12-30|二三五阵|classic formation 2-3-5 (the pyramid); no FM tactic post within 14 days confirmed this run|fallback
