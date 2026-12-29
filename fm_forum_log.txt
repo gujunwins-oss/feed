@@ -53,3 +53,4 @@
 2026-12-29|传控打法|classic tactic term (possession-based play); no FM tactic post within 14 days found this run|fallback
 2026-12-29|中路渗透|classic tactic term (attacking through the middle); no FM tactic post within 14 days found this run|fallback
 2026-12-29|三中卫阵|classic formation term (three centre-backs); no dated tactic post within 14 days found this run|fallback
+2026-12-29|无球跑动|classic tactic term (off-ball movement); no FM tactic post within 14 days found this run|fallback

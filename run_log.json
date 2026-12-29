@@ -1,5 +1,121 @@
 [
  {
+  "time": "2026-12-29T07:23:00Z (18:23 run)",
+  "day_type": "Tuesday home day (family holiday); up",
+  "rules_file": "watch-face-rules.md (modified 2026-12-29 06:14Z) downloaded whole, ends with END OF RULES",
+  "health": {
+   "facets": "last night about 7.0 h, deep sleep short; 75-minute walk today with no minutes at or above 120 bpm; HRV 30 near baseline; resting HR 7-day flat; stress index 7-day -11%",
+   "finding": "walk was easy -> hill session tomorrow morning; bed by nine; short walk after a large dinner"
+  },
+  "weather": {
+   "source": "Open-Meteo + air quality (us_aqi about 34); BOM: only a marine wind warning",
+   "cell2": "大风呼呼",
+   "cell34": "远离大树"
+  },
+  "calendar": {
+   "personal": "nothing due; date cell 今日丁丑 (day pillar, computed)",
+   "work": "no events"
+  },
+  "work": {
+   "cell25": "leadership finding 智力非王 (no new important mail item; co-author thread already shown today)"
+  },
+  "line3": "hour 18 even: retirement place 法国芒通 (FR, after VN)",
+  "searches": [
+   {
+    "area": 5,
+    "query": "isometric CRPG news this week December 2026",
+    "top_results": [
+     "turnbasedlovers Dec 2026 lists",
+     "Steam isometric RPG sale 2026"
+    ],
+    "used": null,
+    "rejected_because": "nothing new within 3 days not shown"
+   },
+   {
+    "area": 5,
+    "query": "PC game announcement December 28 2026 RPG strategy",
+    "top_results": [
+     "Tactics Wanderer announced (already shown)",
+     "PC Gamer new games 2027"
+    ],
+    "used": null,
+    "rejected_because": "already shown or not fresh"
+   },
+   {
+    "area": 2,
+    "query": "Reserve Bank of Australia news December 29 2026 markets oil",
+    "top_results": [
+     "RBA holds 4.85% (8 Dec)",
+     "RBA minutes"
+    ],
+    "used": null,
+    "rejected_because": "no decision today or yesterday; nothing touches his life"
+   },
+   {
+    "area": "ai",
+    "query": "AI model release announced December 28 2026",
+    "top_results": [
+     "nocode.mba tracker 2026/12",
+     "thursdai releases 2026-12"
+    ],
+    "used": null,
+    "rejected_because": "no unshown release confirmed within 7 days"
+   },
+   {
+    "area": "fm",
+    "query": "Football Manager 26 tactic December 2026 FM Scout",
+    "top_results": [
+     "FM Scout FM26 tactics index"
+    ],
+    "used": null,
+    "rejected_because": "no dated post within 14 days"
+   }
+  ],
+  "thoughts": {
+   "fresh": "poem 凉风数着/晾衣夹子; 怪念头 外婆夹菜/光盘无望 (moment 17:35); 冷眼 排队半天/办事两分; 广告真相 安静社区/末班无车; 反向鸡汤 日积月债; 墨菲 刚躺就饿; parallel 风须排队/才有阵风; plot 龙猫等车/末班取消; story 我关窗户/风在屋里; pet line 风停别信",
+   "library": "sky 不畏浮云/自缘身在"
+  },
+  "corner": {
+   "circle": [
+    "恬淡虚无",
+    "福寿康宁"
+   ],
+   "corner8": "魂魄长宁/眉开眼笑 (singles)",
+   "grid_zhenyan": "宠辱不惊/去留无意 (pair)",
+   "corner1": "觉月",
+   "idiom": "桃花潭水",
+   "explanation": "友情深厚",
+   "pet": "尼克弗瑞",
+   "pet_line": "风停别信"
+  },
+  "scores": [
+   {
+    "item": "all 80 cells",
+    "score": ">=4",
+    "replaced": "many bank picks already shown within windows swapped; 聪明不够 reworded to 智力非王 (够 not in Japanese font); kanji fixed 丁醜->丁丑, 九竜->九龍"
+   }
+  ],
+  "checks": {
+   "grid21_40x4": true,
+   "grid21b_40x4": true,
+   "corner_shapes": true,
+   "pair_files": true,
+   "big_files": true,
+   "simplified": true,
+   "no_dup_cells": true,
+   "no_latin_digits_secrets": true,
+   "privacy_scan": true,
+   "no_same_day_repeat": true,
+   "searches_logged": true,
+   "pairs_10_apart": true,
+   "japanese_font": true,
+   "names_on_retired_cells": true,
+   "title_test": true,
+   "thin_bank_topup": false,
+   "all_health_files_read": false
+  }
+ },
+ {
   "time": "2026-12-29T06:23:00Z (17:23 run)",
   "day_type": "Tuesday home day (family holiday); up",
   "rules_file": "watch-face-rules.md (modified 2026-12-29 06:14Z) downloaded whole, ends with END OF RULES",
@@ -6882,178 +6998,6 @@
    "grid12_8x12": true,
    "corner_shapes": true,
    "no_24h_repeats": "true except persistent cells by rule and 暂无新讯 (no new work item)",
-   "pairs_10_apart": true,
-   "privacy_scan": true,
-   "searches_logged": true
-  }
- },
- {
-  "time": "2026-12-26T09:23:00Z",
-  "day_type": "Saturday (Boxing Day) -> home-day rules",
-  "wake_gate": "UP (care, food, life logs today from 07:45; sleep synced)",
-  "rules_file": "watch-face-rules.md (modified 07:04Z) read whole, ends with END OF RULES",
-  "health": {
-   "facets": {
-    "sleep_last_h": 6.67,
-    "deep_share_last": 0.086,
-    "sleep_7d_vs_prev7_pct": -17.3,
-    "hrv_7d": 42.6,
-    "hrv_prev7": 25.6,
-    "rhr_7d_vs_prev7_pct": -4.4,
-    "respiration_7d_vs_prev7_pct": -1.3,
-    "walk_today_min": 26,
-    "min_ge_120_today": 0
-   },
-   "finding": "evening home day: deep sleep share a little low last night (new facet); 20:23 wash-and-teeth cue; window ajar for a humid night; dinner praise (lean turkey and prawns); trend rotates to respiration (flat)",
-   "line1_subtopic": "睡眠"
-  },
-  "weather": {
-   "source": "Open-Meteo daily limit exceeded (two retries) -> met.no; air from Open-Meteo air API (us_aqi 52)",
-   "bom": "no land warning for his area (marine wind summary, Gippsland floods)",
-   "cfa": "Central no TFB, Moderate",
-   "pollen": "airmine not readable",
-   "cell2": "夜里转晴 (plain sky words; pollen not read)",
-   "cell34": "明早带伞 (light rain 09:00-12:00 tomorrow; trigger still true)"
-  },
-  "calendar": {
-   "personal": "kids outing tomorrow 10:00 shown last run -> this run a world calendar (日本旧名 师走廿六)",
-   "work": "fetched; no events"
-  },
-  "work": {
-   "gmail_48h": "no important unreplied mail; no scholar alerts",
-   "cell25": "leadership 授权赋能 (Lee et al. 2018 meta-analysis)"
-  },
-  "line3": "hour 20 -> TODAY IN HISTORY: 居里得镭 (1898, Wikipedia On this day; second attempt after a rate limit)",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news December 2026",
-    "top_results": [
-     "Owlcat isometric sale (sale)",
-     "Swordhaven roadmap",
-     "Top 10 upcoming isometric RPGs 2027"
-    ],
-    "used": null,
-    "rejected_because": "sales or older than 7 days"
-   },
-   {
-    "area": 5,
-    "query": "RPG announced release date PC late December 2026 + Gematsu Dec 2026 listing",
-    "top_results": [
-     "Wizardry VI remake details 23 Dec",
-     "Arisen Force Vonimir 18 Jan 2027"
-    ],
-    "used": "巫术六代",
-    "rejected_because": null
-   },
-   {
-    "area": 5,
-    "query": "site check: RPGWatch news December 2026",
-    "top_results": [
-     "RPGamer round-ups Dec 6-20"
-    ],
-    "used": null,
-    "rejected_because": "nothing new within 3 days"
-   },
-   {
-    "area": 2,
-    "query": "world news December 26 2026",
-    "top_results": [
-     "no qualifying 2026 story"
-    ],
-    "used": null,
-    "rejected_because": "nothing hits his money or safety"
-   },
-   {
-    "area": "work",
-    "query": "university business school redundancies OR hiring December 2026; Australian university job cuts December 2026",
-    "top_results": [
-     "THE tracker last updated 19 Nov",
-     "THE Australian cuts 26 Oct"
-    ],
-    "used": "暂无新讯",
-    "rejected_because": "nothing new within 14 days"
-   },
-   {
-    "area": "ai",
-    "query": "AI model release announcement December 26 2026",
-    "top_results": [
-     "nocode.mba tracker: Tencent Hy4.1 flash 24 Dec (shown today), Kimi K3.2 Flash 22 Dec, Claude Opus/Sonnet 5.6 21 Dec, GPT-Ada 21 Dec"
-    ],
-    "used": "新克劳德; 游戏专模",
-    "rejected_because": null
-   },
-   {
-    "area": "fm",
-    "query": "Football Manager 27 tactic December 2026 FM Scout",
-    "top_results": [
-     "fmscout FM26 tactic pages (old)"
-    ],
-    "used": "边路过载 (fallback)",
-    "rejected_because": "no post within 14 days"
-   },
-   {
-    "area": "recommend",
-    "query": "Golden Horse Awards 2026 best feature film winner",
-    "top_results": [
-     "Joseph Hsu best director for Double Happiness 雙囍 (22 Nov 2026)"
-    ],
-    "used": "双喜双喜",
-    "rejected_because": null
-   },
-   {
-    "area": "deals/hacks",
-    "query": "CHOICE best time to buy laptops Australia; Moneysmart ask lender lower rate",
-    "top_results": [
-     "ShopBack: EOFY best laptop sale",
-     "savings.com.au rate reduction guide"
-    ],
-    "used": "六月买本; 房贷议价",
-    "rejected_because": null
-   }
-  ],
-  "thoughts": {
-   "fresh": "poem 云松开手/星掉下来; 冷眼 超市大促/货架先空; 成语新解 按图索骥/网购退货; plot 龟兔赛跑/兔子直播; singles 开卷有息, 九九就卡",
-   "library": "humor bank 怪念头 淋浴时想/全是金句; chengyu; guocui; corner pools; banks",
-   "live": "not used"
-  },
-  "corner": {
-   "circle": [
-    "清风明月",
-    "竹报平安"
-   ],
-   "corner8": "高枕无忧/一觉天明",
-   "corner1": "敕安",
-   "idiom": "高情厚谊|情深谊厚",
-   "pet": "田所惠惠",
-   "pet_line": "虾壳熬汤 (fishing-village cook would turn tonight's prawn shells into stock)",
-   "zhenyan": "儿女双全/合家安康"
-  },
-  "scores": [
-   {
-    "item": "all cells",
-    "score": "4-5",
-    "replaced": [
-     "涩谷, 迪拜, 布城, 里约 (city within 3 days) -> 伊城巴扎",
-     "问刘十九, 山中问答, 夏日南亭 (90-day) -> 北固山下",
-     "海兽之子, 千年女优, 东京教父, 飞翔魔女 (60-day) -> 海潮之声",
-     "薪往低流, 知足常贷, 学费无涯 (14-day) -> 开卷有息",
-     "蒜蓉芥兰, 雪菜毛豆 (30-day) -> 凉拌秋葵",
-     "吉朗东滩 (10-day) -> 昆斯小镇",
-     "香蕉侧伸 (today) -> 卧蝶开胯"
-    ]
-   }
-  ],
-  "checks": {
-   "grid21_40x4": true,
-   "grid21b_40x4": true,
-   "no_dup_cells": true,
-   "simplified": true,
-   "no_fillers": true,
-   "guocui_differ": true,
-   "grid12_8x12": true,
-   "corner_shapes": true,
-   "no_24h_repeats": true,
    "pairs_10_apart": true,
    "privacy_scan": true,
    "searches_logged": true

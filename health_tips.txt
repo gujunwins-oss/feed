@@ -255,3 +255,4 @@
 2026-12-29|31|日行八千|天天走动，六十岁前每天八千到一万步|10-health-core 强 item 3; Paluch et al. 2022, Lancet Public Health 7(3):e219-e228; strong items all within 14 days, least recently shown
 2026-12-29|31|全家同桌|和家人一起坐下吃饭|10-health-core 强 item 5 (relationships, eating together)
 2026-12-29|31|常练力量|每周练两次力量|10-health-core 强 item 3 (Drive 10-health-core.md)
+2026-12-29|31|每周吃鱼|每周吃几次鱼，代替部分红肉|10-health-core 强 item 1 (fish); Mozaffarian & Rimm 2006, JAMA 296(15):1885-1899, https://doi.org/10.1001/jama.296.15.1885

@@ -1,56 +1,72 @@
 {
- "updated": "2026-12-29T17:23:00+11:00",
+ "updated": "2026-12-29T18:23:00+11:00",
  "day_type": "Tuesday home day (family holiday)",
  "health_status": "ok",
  "items": [
   {
-   "title": "今日走足",
+   "title": "散步偏缓",
    "area": 19,
    "category": "health",
    "source": "intervals.icu",
    "url": "",
-   "why": "75-minute walk this morning on a 39-degree day"
+   "why": "75-minute walk today but heart rate stayed low, no minutes at 120 or above"
   },
   {
-   "title": "九点前睡",
+   "title": "明早冲坡",
    "area": 19,
    "category": "health",
    "source": "intervals.icu",
    "url": "",
-   "why": "7-day sleep about 9 percent shorter than the week before"
+   "why": "tomorrow cooler; a short hill session suits"
   },
   {
-   "title": "恢复不差",
+   "title": "九点上床",
    "area": 19,
    "category": "health",
    "source": "intervals.icu",
    "url": "",
-   "why": "heart rate variability 30, above his usual range"
+   "why": "deep sleep short last night"
   },
   {
-   "title": "热后补水",
+   "title": "饭后百步",
+   "area": 19,
+   "category": "health",
+   "source": "今日",
+   "url": "",
+   "why": "after a big dinner, a short walk"
+  },
+  {
+   "title": "压力渐降",
    "area": 19,
    "category": "health",
    "source": "intervals.icu",
    "url": "",
-   "why": "hot day with a long walk"
+   "why": "stress index 7-day mean about 11 percent lower than the week before"
   },
   {
-   "title": "大风预警",
+   "title": "大风呼呼",
    "area": 22,
    "category": "weather",
-   "source": "BOM",
+   "source": "Open-Meteo",
    "url": "",
-   "why": "severe weather warning in force for his district"
+   "why": "gusts near 100 km/h after the cool change"
   },
   {
-   "title": "越南美奈",
+   "title": "远离大树",
+   "area": 22,
+   "category": "weather",
+   "source": "Open-Meteo",
+   "url": "",
+   "why": "strong gusts: keep away from trees"
+  },
+  {
+   "title": "法国芒通",
    "area": 2,
-   "category": "retire_place",
+   "category": "retirement place",
    "source": "retire_places.txt",
    "url": "",
-   "why": "odd hour, no news passed the bar, no new video"
+   "why": "even hour: retirement place"
   }
  ],
- "text": "极月廿九\n大风预警\n越南美奈\n世界何地\n世界何事\n别人活法\n落脚远方\n伯乐相马\n云缝漏光\n风有工资\n今日走足\n九点前睡\n恢复不差\n热后补水\n静息持平\n活法下句\n远方下句\n马投简历\n其实平行\n傍晚加班\n臀桥练臀\n快乐婴儿\n塔巴塔式\n拉开窗帘\n鼻吸口呼\n电梯满员\n瘦蛙别输\n凉风翻窗\n约翰李贝\n松风水月\n常练力量\n火鸡沙拉\n茄子上市\n关紧门窗\n饿就吃果\n只有我在\n白日提灯\n热浪退海\n风也无名\n清高脱俗\n年中家具\n账单同日\n睡前备衣\n周边何地\n周边何事\n我都可以\n南风进屋\n一月健身\n百邪不侵\n山前堵车\n肯周末聊\n跑步小组\n情场招数\n杏仁大眼\n春蚕缠绵\n除了这个\n像开冰箱\n二月转卡\n自在逍遥\n穿短就凉\n意课最少\n机器助教\n双缝实验\n看穿手绑\n领导像男\n雪山大地\n归嵩山作\n应景配歌\n新人新歌\n家务恋爱\n讲明缘由\n翻译菜单\n智能新闻\n科技硬件\n深蓝胜人\n灰羽联盟\n工兵保洁\n三中卫阵\n游戏新闻\n星之卡比"
+ "text": "今日丁丑\n大风呼呼\n法国芒通\n世界何地\n世界何事\n别人活法\n落脚远方\n龙猫等车\n不畏浮云\n风须排队\n散步偏缓\n明早冲坡\n九点上床\n饭后百步\n压力渐降\n活法下句\n远方下句\n末班取消\n自缘身在\n才有阵风\n分腿深蹲\n倒箭消肿\n循环训练\n先站起来\n听浪呼吸\n我关窗户\n荒海银河\n凉风数着\n尼克弗瑞\n桃花潭水\n每周吃鱼\n火鸡沙拉\n夏吃苦瓜\n远离大树\n洗好果蔬\n风在屋里\n别挡阳光\n晾衣夹子\n风停别信\n友情深厚\n二月露营\n拔掉待机\n两分钟办\n周边何地\n周边何事\n安静社区\n外婆夹菜\n排队半天\n宠辱不惊\n日积月债\n给源发图\n亲子小组\n情场招数\n销魂蚀骨\n窗中之月\n末班无车\n光盘无望\n办事两分\n去留无意\n刚躺就饿\n荷兰速聘\n口试回归\n纽康悖论\n还价也锚\n智力非王\n河边错误\n读寒食雨\n应景配歌\n新人新歌\n情绪策展\n正面表述\n改写邮件\n智能新闻\n科技硬件\n星际机胜\n九龙浪漫\n铁锚司机\n无球跑动\n游戏新闻\n重装机兵"
 }

@@ -50,3 +50,4 @@
 2026-12-29|15|air|us_aqi about 30 (clean, not shown)
 2026-12-29|16|glare|shortwave about 720, cloud 30 -> 阳光刺眼; us_aqi about 32 clean
 2026-12-29|17|severe weather warning|大风预警
+2026-12-29|18|wind gusts about 100 km/h after the cool change; us_aqi about 34|大风呼呼
