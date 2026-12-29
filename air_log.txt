@@ -58,3 +58,4 @@
 2026-12-30|06|aqi|空气干净
 2026-12-30|07|aqi|us_aqi about 21-24 (clean); plain sky shown
 2026-12-30|08|aqi|us_aqi about 22 (clean); pollen not readable; plain sky shown
+2026-12-30|09|aqi|us_aqi about 22-23 (clean); pollen not read; rain-soon line shown

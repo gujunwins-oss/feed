@@ -60,3 +60,4 @@
 2026-12-30|德国晚成|how professors work elsewhere (work_facts_bank.txt); no unshown higher-ed news within 14 days|work_facts_bank
 2026-12-30|美不强退|how professors work elsewhere (work_facts_bank.txt); no unshown higher-ed hiring or cuts news within 14 days (search 30 Dec)|work_facts_bank.txt
 2026-12-30|挪威自荐|how professors work elsewhere (work_facts_bank.txt); no unshown higher-ed news within 14 days (search 30 Dec 08:23)|work_facts_bank
+2026-12-30|英废终身|how professors work elsewhere: UK Education Reform Act 1988 ended tenure for new academic appointments; no unshown higher-ed news within 14 days (search 30 Dec 09:23)|work_facts_bank

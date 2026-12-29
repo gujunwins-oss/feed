@@ -1,32 +1,48 @@
 {
- "updated": "2026-12-29T21:23:00Z",
+ "updated": "2026-12-29T22:23:00Z",
  "day_type": "Wednesday, family holiday (up: baby woke 07:45)",
  "health_status": "ok",
  "items": [
   {
-   "title": "浅草大吉",
+   "title": "卡利亚里",
    "area": "3",
-   "category": "temple lot",
-   "source": "temple-lots.json",
+   "category": "retirement place",
+   "source": "retire_places.txt",
    "url": "",
-   "why": "even-hour 8 turn of line 3; no news passes"
+   "why": "odd-hour 9 turn; no news with a new turn passes"
   },
   {
-   "title": "睡足七时",
+   "title": "身体回血",
    "area": "19",
    "category": "health",
    "source": "intervals.icu",
    "url": "",
-   "why": "last night about 7 hours asleep, sleep score 74"
+   "why": "readiness 7-day average up on the week before, heart rate variability up"
   },
   {
-   "title": "钻石中场",
-   "area": "32",
-   "category": "FM tactics",
-   "source": "classic formation",
+   "title": "快走出汗",
+   "area": "19",
+   "category": "health",
+   "source": "intervals.icu",
    "url": "",
-   "why": "no new FM tactic post within 14 days"
+   "why": "walks this week stayed easy: almost no minutes at or above 120 bpm"
+  },
+  {
+   "title": "中午有雨",
+   "area": "22",
+   "category": "weather",
+   "source": "met.no",
+   "url": "",
+   "why": "light showers expected around midday"
+  },
+  {
+   "title": "东边日出",
+   "area": "sky",
+   "category": "old line",
+   "source": "刘禹锡 竹枝词",
+   "url": "",
+   "why": "sun and showers today"
   }
  ],
- "text": "波斯初九午间阵雨浅草大吉\n完璧归赵彩虹外红影子会饿\n睡足七时适合冲坡入睡太晚\n心率回落压力渐降快递保价\n里圈是紫正午最瘦上斜拳撑\n两手托天阶梯训练写进日历\n手放肚上灯塔守夜终栖雪深\n恐龙围兜阴弗利萨星行夜归\n原样食物蒜蓉西葫樱桃正甜\n午前出门白水当饮船在看他\n反客为主兜住晨光猴子才懒\n早出晚归八月暖炉自有品牌\n备好娃包马上就好温水洗脸\n外卖准时精神抖擞高处房贵\n给肯发图轮流开车圆润微胖\n不知是非再等半天脸先醒了"
+ "text": "埃塞廿一中午有雨卡利亚里\n大闹天宫东边日出雨要订阅\n身体回血快走出汗做梦睡足\n睡眠不欠心率持平玉帝报修\n道是无晴免费细雨侧卧卷腹\n趾蹲松足负重行走动了再想\n四肢发沉我回到家黄州寒食\n雨还在路曼弗雷迪渭川千亩\n少蘸酱油鳕鱼豆腐挂个风铃\n带伞出门零食分装我已睡下\n君子豹变风先进门牢里照练\n竹林繁茂八月慢锅试用设醒\n门口挂钩精兵简政一碗早餐\n汽车一生泛泛鱼舟慢工被裁\n给源语音多提追问艳而不俗\n双鸾共舞简到你了半个菜园"
 }
