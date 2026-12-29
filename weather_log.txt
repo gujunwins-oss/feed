@@ -51,3 +51,4 @@
 2026-12-30 05:23|line2 多云有风 (met.no fallback; Open-Meteo daily limit; wind ~28-35 km/h, light showers ~13-14h; no BOM land warning)|line34 早上出门
 2026-12-30 06:23|line2 晴朗有风 (met.no fallback, Open-Meteo daily limit; clear dawn, wind ~30 km/h, showers ~12-14h; BOM marine wind warning only)|line34 九点前走 (UV and showers later)
 2026-12-30 07:23|line2 晴转阵雨 (Open-Meteo daily limit after two retries -> met.no: clear dawn, wind ~29-33 km/h, light showers ~12-14h; BOM: marine wind warning only)|line34 趁早出门 (best outside before the midday showers)
+2026-12-30 08:23|line2 午间阵雨 (Open-Meteo daily limit after retry -> met.no: partly cloudy, wind ~31-33 km/h, light showers ~12-14h and 16h; BOM: marine wind warning only)|line34 午前出门

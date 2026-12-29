@@ -262,3 +262,4 @@
 2026-12-30|31|水果整吃|水果整个吃，不榨汁不喝甜饮|10-health-core 强 item 1 (whole foods, no sugary drinks); Drive 10-health-core.md
 2026-12-30|31|小碗盛饭|用小碗盛饭，份量自然小一点|10-health-core 强 item 2 (小份量, 吃到八分饱); Drive 10-health-core.md
 2026-12-30|31|烟酒不沾|不抽烟，酒越少越好|10-health-core 强 item 6 (no smoking, little or no alcohol); Drive 10-health-core.md
+2026-12-30|31|原样食物|多吃原样的蔬果豆谷鱼，少吃超加工食品|10-health-core 强 item 1 (吃原样食物，少吃超加工); Drive 10-health-core.md

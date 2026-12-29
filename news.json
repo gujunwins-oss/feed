@@ -1,32 +1,32 @@
 {
- "updated": "2026-12-29T20:23:00Z",
- "day_type": "Wednesday, family holiday (before he is up)",
+ "updated": "2026-12-29T21:23:00Z",
+ "day_type": "Wednesday, family holiday (up: baby woke 07:45)",
  "health_status": "ok",
  "items": [
   {
-   "title": "普者黑湖",
+   "title": "浅草大吉",
    "area": "3",
-   "category": "retirement place",
-   "source": "retire_places.txt",
+   "category": "temple lot",
+   "source": "temple-lots.json",
    "url": "",
-   "why": "line 3 turn with no news that passes"
+   "why": "even-hour 8 turn of line 3; no news passes"
   },
   {
-   "title": "组织翼卫",
-   "area": "32",
-   "category": "FM tactics",
-   "source": "TheDeepLyingPlaymaker",
-   "url": "https://www.youtube.com/@TheDeepLyingPlaymaker/videos",
-   "why": "new FM27 role guide video"
-  },
-  {
-   "title": "恢复充足",
+   "title": "睡足七时",
    "area": "19",
    "category": "health",
    "source": "intervals.icu",
    "url": "",
-   "why": "HRV 7-day mean 43 vs 29 the week before"
+   "why": "last night about 7 hours asleep, sleep score 74"
+  },
+  {
+   "title": "钻石中场",
+   "area": "32",
+   "category": "FM tactics",
+   "source": "classic formation",
+   "url": "",
+   "why": "no new FM tactic post within 14 days"
   }
  ],
- "text": "师走三十晴转阵雨普者黑湖\n奥德修斯卷积云密云要报税\n恢复充足该练力量昨走太慢\n体能微降深睡渐长导航更新\n一天鱼鳞天天放晴死虫练腹\n垂身松背限时多轮想好拦路\n慢吸慢呼海螺贴耳寒江独钓\n风在沙滩空条徐伦神闲气静\n夏末桌椅列单再买胎压常查\n年终清仓倒车时候机场延误\n清露晨流始于首付约婷视频\n周六晨跑狸猫脸型牝马紧握\n年年都清音乐调低咖啡大卖\n新桐初引借伞就晴美不强退\n科学禁审提取练习对赌条款\n聪明有限真心英雄田园杂兴"
+ "text": "波斯初九午间阵雨浅草大吉\n完璧归赵彩虹外红影子会饿\n睡足七时适合冲坡入睡太晚\n心率回落压力渐降快递保价\n里圈是紫正午最瘦上斜拳撑\n两手托天阶梯训练写进日历\n手放肚上灯塔守夜终栖雪深\n恐龙围兜阴弗利萨星行夜归\n原样食物蒜蓉西葫樱桃正甜\n午前出门白水当饮船在看他\n反客为主兜住晨光猴子才懒\n早出晚归八月暖炉自有品牌\n备好娃包马上就好温水洗脸\n外卖准时精神抖擞高处房贵\n给肯发图轮流开车圆润微胖\n不知是非再等半天脸先醒了"
 }

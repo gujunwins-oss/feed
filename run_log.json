@@ -1,5 +1,121 @@
 [
  {
+  "time": "2026-12-29T21:23:00Z (08:23 run)",
+  "day_type": "Wednesday, family holiday; UP (baby woke 07:45, logs from 07:58; last night's sleep synced)",
+  "rules_file": "watch-face-rules.md (modified 2026-12-29 06:14Z) downloaded whole, ends with END OF RULES",
+  "health": {
+   "facets": "last night about 6.97 h asleep, sleep score 74 (28-day mean 70), fell asleep late (22:20); readiness 89; HRV 7-day 44 vs 29 week before; resting HR yesterday 58 vs 28-day 64; steps 7-day +47%; baevsky stress index 7-day -7%; last 7 days 0 min at or above 120 bpm on walks; no strength since 19 Dec; CTL 5.6 vs 42-day peak 8.6",
+   "finding": "睡足七时 (sleep verdict), 适合冲坡 (recovered and walks too easy; 18 degrees), 入睡太晚, 心率回落; trend 压力渐降"
+  },
+  "weather": {
+   "source": "Open-Meteo daily limit after a 20 s retry -> met.no: partly cloudy, wind 31-33 km/h, light showers about 12-14h and 16h; air us_aqi about 22; pollen not readable; BOM: marine wind warning only",
+   "cell2": "午间阵雨",
+   "cell34": "午前出门"
+  },
+  "calendar": {
+   "personal": "Google iCal read: no events 30 Dec-1 Jan; date cell 波斯初九 (Persian 1405/10/9, computed)",
+   "work": "Outlook iCal read: no events"
+  },
+  "work": {
+   "cell25": "only important mail is the co-author draft already shown today -> leadership finding 共享领导"
+  },
+  "line3": "hour 8 even: temple lot asakusa 浅草大吉 (computed by the rule's hash)",
+  "deals": "first run after up: shopping list has no 等打折 lines; Wednesday 【缺】 check: specials pages unreadable -> no deal; OzBargain front page: nothing half price in his kinds -> when-to-buy 八月暖炉",
+  "searches": [
+   {
+    "area": 2,
+    "query": "world news December 30 2026 markets oil",
+    "top_results": [
+     "rttnews oil dip",
+     "newsquawk Dec 21"
+    ],
+    "used": null,
+    "rejected_because": "no rate decision, 3% day or life-changing story"
+   },
+   {
+    "area": 5,
+    "query": "isometric CRPG news December 30 2026",
+    "top_results": [
+     "Revenge of the Firstborn",
+     "Owlcat isometric sale"
+    ],
+    "used": null,
+    "rejected_because": "older or shown"
+   },
+   {
+    "area": 5,
+    "query": "RPG PC game announced release date December 30 2026",
+    "top_results": [
+     "Vonimir 18 Jan (shown)",
+     "Tainted Grail spring 2027 (shown)"
+    ],
+    "used": null,
+    "rejected_because": "shown within 14 days or undated"
+   },
+   {
+    "area": "ai",
+    "query": "AI model launch announced December 29 2026 OR December 30 2026",
+    "top_results": [
+     "fourweekmba Dec releases",
+     "thursdai Dec releases"
+    ],
+    "used": null,
+    "rejected_because": "all within 7 days already shown"
+   },
+   {
+    "area": "work",
+    "query": "professor tenure OR academic pay university news December 2026",
+    "top_results": [
+     "Oldenburg ten professorships (undated)"
+    ],
+    "used": null,
+    "rejected_because": "no dated item within 14 days"
+   },
+   {
+    "area": "deals",
+    "query": "Woolworths Coles half price specials 30 December 2026",
+    "top_results": [
+     "grocerize half-price pages (unreadable)"
+    ],
+    "used": null,
+    "rejected_because": "could not confirm"
+   }
+  ],
+  "thoughts": {
+   "fresh": "poem 恐龙围兜/兜住晨光; story 灯塔守夜/船在看他; plot 完璧归赵/快递保价; parallel 影子会饿/正午最瘦; 套话翻译 马上就好/再等半天; 冷眼 外卖准时/骑手在跑; 怪念头 (photo moment 08:14) 温水洗脸/脸先醒了",
+   "library": "反向鸡汤 高处房贵; 墨菲 胶带无头; sky 彩虹外红/里圈是紫 (showers with sun today)"
+  },
+  "corner": {
+   "circle": [
+    "神清气爽",
+    "百无禁忌"
+   ],
+   "corner8": "千岩竞秀 / 万壑争流 (pair)",
+   "grid_mantra": "精神抖擞 / 遍照金刚 (singles)",
+   "corner1": "醒暖",
+   "idiom": "星行夜归",
+   "explanation": "早出晚归",
+   "pet": "阴弗利萨 (Frieza, Dragon Ball; card in 档案-01)",
+   "pet_line": "猴子才懒"
+  },
+  "scores": [
+   {
+    "item": "all content cells",
+    "score": ">=4",
+    "replaced": "抛砖引玉 -> 反客为主 (拋 missing in Japanese font); many first picks inside repeat windows"
+   }
+  ],
+  "checks": {
+   "40_lines_each_4_cjk": true,
+   "no_traditional": true,
+   "no_repeat_today_same_cell": true,
+   "no_ba_fillers": true,
+   "privacy": true,
+   "jp_py": true,
+   "festival_table_beyond_30_days": true
+  }
+ },
+ {
   "time": "2026-12-29T20:23:00Z (07:23 run)",
   "day_type": "Wednesday, family holiday; NOT up yet (no health-folder entry dated today, no sleep synced for today, no steps)",
   "rules_file": "watch-face-rules.md (modified 2026-12-29 06:14Z) downloaded whole, ends with END OF RULES",
@@ -6630,162 +6746,6 @@
    "privacy_scan": true,
    "searches_logged": true,
    "no_24h_repeats": "true except persistent cells by rule (event, weather action, 别人活法, 落脚与远方, 云, 平行世界, 魔改, story) and 暂无新讯"
-  }
- },
- {
-  "time": "2026-12-26T23:23:00Z (10:23 run)",
-  "day_type": "Sunday -> home-day rules",
-  "wake_gate": "UP (logs dated today after 08:19; sleep synced)",
-  "rules_file": "watch-face-rules.md (modified 2026-12-26 07:04Z) downloaded whole, ends with END OF RULES",
-  "health": {
-   "facets": {
-    "sleep_last_night_h": 7.25,
-    "deep_share_pct": 5.8,
-    "hrv_today": 40,
-    "hrv_28d_mean": 28.0,
-    "hrv_7d_vs_prev7_pct": 61.4,
-    "sleep_7d_vs_prev7_pct": -13.1,
-    "rhr_7d_vs_prev7_pct": -0.8,
-    "steps_7d_vs_prev7_pct": -1.2,
-    "last_walk": "26 Dec, 26 min"
-   },
-   "finding": "recovery good (HRV well above baseline) 恢复不错; sleep length fine 睡足七时; breakfast nuts 坚果达标; barbecue today -> trim charred meat 焦肉剪掉; trend rotates to steps 步数持平; home day so no movement nagging",
-   "line1_subtopic": "恢复"
-  },
-  "weather": {
-   "source": "Open-Meteo daily limit exceeded after retry -> met.no; air API us_aqi about 27",
-   "bom": "no warning for his area (Gippsland floods only)",
-   "cfa": "Central no TFB, Moderate",
-   "cell2": "细雨午停",
-   "cell34": "带伞出门"
-  },
-  "calendar": {
-   "personal": "带娃 steam train 12:00 -> 正午火车 (every second run rule)",
-   "work": "fetched; nothing within 3 h"
-  },
-  "work": {
-   "gmail_48h": "no important unreplied mail (account notices only); no scholar alerts",
-   "cell25": "leadership 权变奖赏 (least recent in small bank)"
-  },
-  "line3": "hour 10 -> temple lot place and grade: sanzenin 三千半吉 (rule check value)",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news December 2026",
-    "top_results": [
-     "Wolcen II roadmap (worthplaying 7 Dec 2026)",
-     "Owlcat isometric sale 2026"
-    ],
-    "used": null,
-    "rejected_because": "nothing within 3 days"
-   },
-   {
-    "area": 5,
-    "query": "RPG PC game announcement December 27 2026 / RPGamer round-up",
-    "top_results": [
-     "Roadless text RPG (rpgsite)",
-     "Wccftech best RPGs of 2026 (24 Dec 2026)"
-    ],
-    "used": "黎明行者",
-    "rejected_because": null
-   },
-   {
-    "area": 2,
-    "query": "world news December 27 2026",
-    "top_results": [
-     "2025 pages only"
-    ],
-    "used": null,
-    "rejected_because": "nothing verified that hits his money or safety"
-   },
-   {
-    "area": "ai",
-    "query": "AI model released December 26 2026",
-    "top_results": [
-     "nocode.mba: Ling-3.3-flash 26 Dec (shown), Hy4.1 flash 24 Dec"
-    ],
-    "used": "混元新版",
-    "rejected_because": null
-   },
-   {
-    "area": "fm",
-    "query": "Football Manager 26 tactic download December 2026 FM Scout",
-    "top_results": [
-     "FM Scout tactic listings (undated)"
-    ],
-    "used": "摆大巴车 (fallback)",
-    "rejected_because": "no dated post within 14 days"
-   },
-   {
-    "area": "work",
-    "query": "university professor job cuts announced December 2026",
-    "top_results": [
-     "UVM staffing cuts (11 Dec 2026)",
-     "THE redundancy wave (2 Dec)"
-    ],
-    "used": "暂无新讯",
-    "rejected_because": "older than 14 days"
-   },
-   {
-    "area": "song",
-    "query": "Battle Beast Touch in the Night Silent Circle cover",
-    "top_results": [
-     "Louder, Blabbermouth"
-    ],
-    "used": null,
-    "rejected_because": "cover status not confirmed; Peter Schilling used instead"
-   },
-   {
-    "area": "recommend",
-    "query": "情感价值 mainland title",
-    "top_results": [
-     "sina 2026"
-    ],
-    "used": null,
-    "rejected_because": "shown within 30 days; 白日焰火 used"
-   }
-  ],
-  "thoughts": {
-   "fresh": "poem 汽笛一响/云就让路; 怪念头 from 08:48 photo moment 燕麦下雪/落满番茄; 冷眼 救生员们/很少下水; 广告真相 满减活动/先涨再减; parallel 时间可退/七天无理; 墨菲 肉熟雨来",
-   "library": "humor single 发家致负; story bank 导航说到 (2nd run); plot 夸父追日 (2nd run)",
-   "live": "moments.md 08:48 used"
-  },
-  "corner": {
-   "circle": [
-    "雨过天晴",
-    "万事如意"
-   ],
-   "corner8": "行到水穷/坐看云起",
-   "corner1": "喝泰",
-   "idiom": "今雨新知|新交朋友",
-   "explanation": "比喻新近结交的朋友",
-   "pet": "章北海海",
-   "pet_line": "先占烤架 (strategist secures position first at the family barbecue)",
-   "zhenyan": "云在青天/水在瓶中"
-  },
-  "scores": [
-   {
-    "item": "all cells",
-    "score": "4-5",
-    "replaced": [
-     "many picks already shown within their windows replaced (情感价值, 狂野时代, 定风波, 平家物语, 赤影战士, 伊帕内玛, 卡在中间, 全场五折, 天气预报, 雨脚 image)",
-     "Battle Beast pick dropped (unverified cover)"
-    ]
-   }
-  ],
-  "notes": "TRAINING pool not grown this run; health tips bank exhausted inside 14 days so least recent strong item used; nearby 10-day window impossible with current list, least recent place used",
-  "checks": {
-   "grid21_40x4": true,
-   "grid21b_40x4": true,
-   "corner_shapes": true,
-   "simplified": true,
-   "no_fillers": true,
-   "no_dup_cells": true,
-   "guocui_differ": true,
-   "grid12_8x12": true,
-   "pairs_10_apart": true,
-   "privacy_scan": true,
-   "searches_logged": true
   }
  }
 ]

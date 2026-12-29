@@ -3,3 +3,4 @@
 闪电一道/热过太阳|https://weather.gov/safety/lightning-temperature
 晨辉长云/昆州海湾|https://wikipedia.com/wiki/Morning_Glory_cloud (Morning Glory roll cloud, southern Gulf of Carpentaria, Queensland)
 雪花六瓣/从无八瓣|https://www.smithsonianmag.com/smart-news/snowflakes-may-have-different-designs-but-they-always-have-six-sides-172052136/
+彩虹外红/里圈是紫|https://www.metoffice.gov.uk/weather/learn-about/weather/optical-effects/rainbows (primary rainbow: red outside, violet inside)
