@@ -47,3 +47,4 @@
 2026-12-29|美不强退|how professors work elsewhere: US has no mandatory retirement age for professors (no unshown higher-ed hiring or cuts news within 14 days)|work_facts_bank.txt
 2026-12-29|德国晚成|how professors work elsewhere: in Germany the average age for a first permanent post is about 42 (no unshown higher-ed hiring or cuts news within 14 days; least recent fact)|work_facts_bank (Wikipedia Academic tenure)
 2026-12-29|法课定额|how professors work elsewhere: French professors have a fixed annual teaching load of 192 hours (no unshown higher-ed hiring or cuts news within 14 days)|work_facts_bank.txt (overseascompass.com France)
+2026-12-29|德教公职|how professors work elsewhere: German professors are civil servants for life (no unshown higher-ed news within 14 days; least recently shown fact)|work_facts_bank.txt
