@@ -46,3 +46,4 @@
 2026-12-29 15:23|line2|傍晚骤凉 (38.6C now, gusts about 71; cool change about 18:00 to about 28C, gusts near 88; second announcement after 12:23)|line34|降温开窗
 2026-12-29 18:23|wind gusts ~100 km/h, temp dropped from about 40 to 25|大风呼呼|远离大树
 2026-12-29 19:23|line2|大风未停 (about 24C after the cool change, wind about 37 km/h, gusts about 78 now, 69 next hour)|line34|收好衣物
+2026-12-29 20:23|line2 大风呼呼 (gusts ~65 km/h now)|line34 关紧门窗

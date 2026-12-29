@@ -1,48 +1,24 @@
 {
- "updated": "2026-12-29T19:23:00+11:00",
- "day_type": "Tuesday home day (family holiday)",
+ "updated": "2026-12-29T20:23:00+11:00",
+ "day_type": "home day (Tuesday, holiday)",
  "health_status": "ok",
  "items": [
   {
-   "title": "散步达标",
+   "title": "睡眠渐短",
    "area": 19,
    "category": "health",
    "source": "intervals.icu",
    "url": "",
-   "why": "75-minute walk today, an easy pace"
+   "why": "近七天平均睡眠比前七天少约一成"
   },
   {
-   "title": "手机放远",
-   "area": 19,
-   "category": "health",
-   "source": "routine",
-   "url": "",
-   "why": "bedtime is close; the phone in bed is the weak point"
-  },
-  {
-   "title": "疲劳不高",
-   "area": 19,
-   "category": "health",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "fatigue stays low, HRV near his usual band"
-  },
-  {
-   "title": "睡前别吃",
-   "area": 19,
-   "category": "health",
-   "source": "food log trend",
-   "url": "",
-   "why": "a big dinner already; nothing more before bed"
-  },
-  {
-   "title": "贵州荔波",
-   "area": 2,
+   "title": "葡国法鲁",
+   "area": "line3",
    "category": "retirement place",
    "source": "retire_places.txt",
    "url": "",
-   "why": "warm, stable place (even-hour rule turned over from news)"
+   "why": "温暖稳定的养老地"
   }
  ],
- "text": "儒略十六\n大风未停\n贵州荔波\n世界何地\n世界何事\n别人活法\n落脚远方\n牛郎织女\n彩虹现身\n影子会累\n散步达标\n手机放远\n疲劳不高\n睡前别吃\n血氧持平\n活法下句\n远方下句\n喜鹊罢工\n背对太阳\n正午躺平\n毛巾对拉\n方形开臀\n台阶冲刺\n洗碗提踵\n闻花吹烛\n猫望墙角\n十人十色\n胡萝卜片\n暴布罗利\n燕雀相贺\n改橄榄油\n火鸡沙拉\n蓝莓正甜\n收好衣物\n一周定餐\n墙也在看\n广陵散曲\n排成落日\n狂风太弱\n祝贺新居\n六月买车\n话费降档\n钥匙定位\n周边何地\n周边何事\n我没生气\n第二盘饭\n冷风一来\n专气致柔\n吃苦耐老\n问卡假期\n互称伙计\n情场招数\n眉梢带媚\n铁钳相扣\n你完蛋了\n总是更香\n空调失业\n祝你吉祥\n收衣雨停\n西六年奖\n改卷须明\n斯特鲁普\n让他说不\n谦逊领导\n狗阵狗阵\n洛城闻笛\n应景配歌\n新人新歌\n笔友回潮\n贴图提问\n一周菜单\n智能新闻\n科技硬件\n车手分身\n平稳世代\n盘带保洁\n收缩防守\n游戏新闻\n所罗门钥"
+ "text": "雪月初八\n大风呼呼\n葡国法鲁\n世界何地\n世界何事\n别人活法\n落脚远方\n铁杵磨针\n溪云初起\n被子会叫\n本周少睡\n现在洗漱\n该练力量\n恢复到位\n睡眠渐短\n活法下句\n远方下句\n磨成牙签\n山雨欲来\n九点点名\n侧撑练腰\n抱膝松腰\n离心训练\n别漏两次\n双吸长叹\n失物招领\n一期一会\n剥开大虾\n痞笑乌鸦\n涂歌巷舞\n同点上床\n蒜蒸丝瓜\n杏子正甜\n关紧门窗\n健康放前\n领走失主\n暗度陈仓\n一口海潮\n夜里我罩\n百姓欢乐\n年中工装\n等一天买\n备用尿布\n周边何地\n周边何事\n自动续费\n吃西兰花\n大风警报\n纸窗竹屋\n百忍成精\n问肯近况\n五十小时\n情场招数\n回眸勾魂\n黄莺渡谷\n默认掏钱\n像吃小树\n冲浪狂欢\n灯火青荧\n静音就来\n法薪全国\n模拟口试\n洞穴寓言\n合作不软\n初稿待看\n我家的事\n山中留客\n应景配歌\n新人新歌\n果辣口味\n长文在前\n排周日程\n智能新闻\n科技硬件\n智能游戏\n强风吹拂\n防反司机\n菱形中场\n游戏新闻\n绿色兵团"
 }

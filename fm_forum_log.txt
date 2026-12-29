@@ -55,3 +55,4 @@
 2026-12-29|三中卫阵|classic formation term (three centre-backs); no dated tactic post within 14 days found this run|fallback
 2026-12-29|无球跑动|classic tactic term (off-ball movement); no FM tactic post within 14 days found this run|fallback
 2026-12-29|收缩防守|classic tactic term (compact defending); no FM tactic post within 14 days found this run|fallback
+2026-12-29|菱形中场|classic tactic term (diamond midfield); no FM tactic post within 14 days found this run|fallback
