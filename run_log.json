@@ -1,5 +1,123 @@
 [
  {
+  "time": "2026-12-29T04:23:00Z (15:23 run)",
+  "day_type": "Tuesday home day (family holiday); up",
+  "rules_file": "watch-face-rules.md (modified 2026-12-29 04:16Z) downloaded whole, ends with END OF RULES",
+  "health": {
+   "facets": "last night about 7.0 h asleep, about 4 h awake in between (night feeds); sleeping HR 61 (lower than night before); HRV 30 vs 28-day about 29; 75-minute walk this morning; 7-day sleep -2.5% vs week before (flat); steps 7-day +24%",
+   "finding": "sleep enough in hours but broken -> in bed by 21:00; recovery steady; heat -> sip water often"
+  },
+  "weather": {
+   "source": "Open-Meteo + air quality (us_aqi about 30); BOM: marine wind warning only",
+   "cell2": "傍晚骤凉 (major weather later today, second announcement)",
+   "cell34": "降温开窗"
+  },
+  "calendar": {
+   "personal": "no event due; date cell 回历十九 (Islamic 19 Rajab 1448, computed)",
+   "work": "no events"
+  },
+  "work": {
+   "gmail_24h": "only the co-author thread already shown 05:23 -> leadership finding 看脸选人"
+  },
+  "line3": "hour 15 odd: new 听风的蚕 video (2 h old) on the US strike on Cuba, confirmed by NBC, Al Jazeera, NPR -> 美袭古巴",
+  "searches": [
+   {
+    "area": 2,
+    "query": "US strike Cuba December 28 2026",
+    "top_results": [
+     "Al Jazeera 26 Dec warship",
+     "NBC"
+    ],
+    "used": null,
+    "rejected_because": "needed confirmation"
+   },
+   {
+    "area": 2,
+    "query": "United States airstrikes Cuba Russia reaction",
+    "top_results": [
+     "Al Jazeera 28 Dec world reacts",
+     "NBC US launches military strike on Cuba",
+     "NPR 28 Dec"
+    ],
+    "used": "美袭古巴",
+    "rejected_because": null
+   },
+   {
+    "area": 5,
+    "query": "isometric CRPG announced release date late December 2026",
+    "top_results": [
+     "Titan Quest II 19 Jan 2027",
+     "Arisen Force: Vonimir 18 Jan 2027",
+     "Calame Feb 2027"
+    ],
+    "used": null,
+    "rejected_because": "all shown within 14 days"
+   },
+   {
+    "area": 2,
+    "query": "Australia news December 29 2026 interest rates fuel shortage",
+    "top_results": [
+     "RBA hold 8 Dec"
+    ],
+    "used": null,
+    "rejected_because": "nothing new that touches his life"
+   },
+   {
+    "area": "ai",
+    "query": "AI model released December 28 2026",
+    "top_results": [
+     "fourweekmba December releases",
+     "thursdai.news"
+    ],
+    "used": null,
+    "rejected_because": "no unshown release confirmed"
+   }
+  ],
+  "thoughts": {
+   "fresh": "poem 桃汁顺腕/淌成夏天; 怪念头 油桃就是/光头桃子 (14:58 moment); 套话 我再想想/答案是不; 冷眼 热浪来袭/冰店过年; 反向鸡汤 活到老卷; 墨菲 酷热停电; parallel 汗能发电/夏天暴富; plot 小王子来/玫瑰过敏",
+   "library": "story 画里的人/翻了个身; sky 滚轴云来/一根长卷"
+  },
+  "corner": {
+   "circle": [
+    "心神安宁",
+    "神清气爽"
+   ],
+   "corner8": "乱石穿空/惊涛拍岸 (pair)",
+   "grid_zhenyan": "苦尽甘来/得意忘言 (singles)",
+   "corner1": "勇乐",
+   "idiom": "博观约取",
+   "explanation": "广读精取",
+   "pet": "晓美焰焰",
+   "pet_line": "倒回清晨"
+  },
+  "scores": [
+   {
+    "item": "all 80 cells",
+    "score": ">=4",
+    "replaced": "睡够却碎 (夠 not in Japanese font) -> 睡长却碎; 辛苦你了 and 麦茶 within their windows -> new lines"
+   }
+  ],
+  "checks": {
+   "grid21_40x4": true,
+   "grid21b_40x4": true,
+   "corner_shapes": true,
+   "pair_files": true,
+   "big_files": true,
+   "simplified": true,
+   "no_dup_cells": true,
+   "no_latin_digits_secrets": true,
+   "privacy_scan": true,
+   "no_same_day_repeat": true,
+   "searches_logged": true,
+   "pairs_10_apart": true,
+   "japanese_font": true,
+   "names_on_retired_cells": true,
+   "title_test": true,
+   "thin_bank_topup": false,
+   "all_health_files_read": false
+  }
+ },
+ {
   "time": "2026-12-29T03:23:00Z (14:23 run)",
   "day_type": "Tuesday home day (family holiday); up",
   "rules_file": "watch-face-rules.md (modified 2026-12-29 03:16Z) downloaded whole, ends with END OF RULES",
@@ -7121,180 +7239,6 @@
    "pairs_10_apart": true,
    "privacy_scan": true,
    "searches_logged": true
-  }
- },
- {
-  "time": "2026-12-26T06:23:00Z",
-  "day_type": "Boxing Day (Saturday) -> home-day rules",
-  "wake_gate": "UP (care log 07:45; sleep synced)",
-  "rules_file": "watch-face-rules.md (modified 06:16Z) read whole, ends with END OF RULES; first run on the 17:00 rules (line 3 five sources, story, other lives, good place, rewritten plot, cloud pairs)",
-  "health": {
-   "facets": {
-    "sleep_7d_vs_prev7_pct": -17.3,
-    "deep_7d_vs_prev7_pct": 62.1,
-    "rem_7d_vs_prev7_pct": -33.1,
-    "hrv_7d": 42.6,
-    "hrv_prev7": 25.6,
-    "rhr_7d_vs_prev7_pct": -4.4,
-    "resp_7d": 15.1,
-    "resp_28d": 15.1,
-    "steps_7d_vs_prev7_pct": -2.1
-   },
-   "finding": "evening verdict: deep sleep up strongly this week; breathing at night steady; vegetables every day in food log (praise); water habit; trend rotates to resting HR (-4.4%, under 5% -> flat)",
-   "line1_subtopic": "睡眠"
-  },
-  "weather": {
-   "source": "Open-Meteo daily limit exceeded (retried twice) -> met.no fallback; air from Open-Meteo air API",
-   "now": "cloudy ~97%, wind ~32 km/h, 20C, no rain",
-   "aqi": 52,
-   "bom": "no warning for his area (marine wind, Gippsland floods only)",
-   "cfa": "Central no TFB",
-   "pollen": "not read",
-   "cell2": "阴天有风 (plain sky words; pollen not read so no all-clear)",
-   "cell34": "明早出门 (calm, cloudy tomorrow morning)"
-  },
-  "calendar": {
-   "personal": "tomorrow 10:00 kids outing (首选) -> line 1 this run (calendar shown last run)",
-   "work": "fetched: no events"
-  },
-  "work": {
-   "gmail_48h": "no important unreplied mail",
-   "cell25": "leadership 自恋易选 (Grijalva et al. 2015)"
-  },
-  "line3": "hour 17 odd -> BIG NEWS, alternating: day story this run (Boxing Day Test Aus v NZ at the MCG; MCG event page)",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news December 2026",
-    "top_results": [
-     "Owlcat isometric sale (sale)",
-     "Swordhaven roadmap",
-     "Top 10 upcoming isometric RPGs 2027"
-    ],
-    "used": null,
-    "rejected_because": "no fresh RPG news within 3 days; line 39 took 疯猫 video subject"
-   },
-   {
-    "area": 5,
-    "query": "YouTube channels 听风的蚕 / 阿星探店 / 疯猫 / TheDeepLyingPlaymaker",
-    "top_results": [
-     "12.26珠海航展",
-     "Natural Cave Hot Pot in Wulong",
-     "影之刃零 review",
-     "Master The Counter"
-    ],
-    "used": "影之刃零, 破解高压",
-    "rejected_because": null
-   },
-   {
-    "area": 2,
-    "query": "world news December 26 2026 / Boxing Day 2026 top news / Boxing Day Test MCG 2026",
-    "top_results": [
-     "MCG: Boxing Day Test Australia v New Zealand 2026"
-    ],
-    "used": "澳新板球",
-    "rejected_because": null
-   },
-   {
-    "area": "ai",
-    "query": "AI model release December 26 2026",
-    "top_results": [
-     "nocode.mba tracker",
-     "fourweekmba 7 models in 11 days"
-    ],
-    "used": "末日概率 (term, nothing new within 48 h not shown)",
-    "rejected_because": "no release within 48 h not already shown"
-   },
-   {
-    "area": "deals",
-    "query": "CHOICE best time of year to buy appliances Australia",
-    "top_results": [
-     "CHOICE: best buys in the Boxing Day sales"
-    ],
-    "used": "节礼买电",
-    "rejected_because": null
-   },
-   {
-    "area": "work",
-    "query": "business school professor jobs cuts December 2026 THE",
-    "top_results": [
-     "THE: New wave of redundancy schemes announced pre-Christmas"
-    ],
-    "used": "英校裁员",
-    "rejected_because": null
-   },
-   {
-    "area": "ai-games",
-    "query": "AI NPC game feature December 2026",
-    "top_results": [
-     "Ubisoft Teammates (Nov 2025)",
-     "PUBG AI squadmates"
-    ],
-    "used": "吃鸡队友",
-    "rejected_because": "nothing within 60 days"
-   },
-   {
-    "area": "world",
-    "query": "京都 錦市場 年末 買い物客",
-    "top_results": [
-     "ja.kyoto.travel year-end Nishiki news"
-    ],
-    "used": "京都锦市/年货人潮",
-    "rejected_because": null
-   },
-   {
-    "area": "recommend",
-    "query": "第62届金马奖 最佳剧情片; 小城二月 电影 2025",
-    "top_results": [
-     "大濛 best film (shown 20 Dec)",
-     "Gezhi Town 2025"
-    ],
-    "used": "小城二月",
-    "rejected_because": null
-   }
-  ],
-  "thoughts": {
-   "fresh": "poem 风推开门/坐进晚饭; 怪念头 from 17:19 moment 瓶盖一响/假期开张; 套话 我在路上/刚刚起床; 冷眼 路况播报/主播不堵; singles 加班倒贴, 结账就崩",
-   "library": "chengyu, guocui pool, corner pools, banks, story bank, other-lives/good-place/plot/cloud banks",
-   "live": "not used"
-  },
-  "corner": {
-   "circle": [
-    "致虚守静",
-    "团团圆圆"
-   ],
-   "corner8": "明月松间/清泉石上",
-   "corner1": "雷月",
-   "idiom": "天光云影|云影映水",
-   "pet": "夏目玲子",
-   "pet_line": "赢我再喝 (she challenges everyone to a contest; fits the evening drink)",
-   "zhenyan": "海上明月/天涯共此"
-  },
-  "notes": "many pools near exhaustion after half-hourly runs; picks checked against all repo logs; Portarlington NYE event third and last showing",
-  "scores": [
-   {
-    "item": "all cells",
-    "score": "4-5",
-    "replaced": [
-     "九点熄灯 (near 九点前睡 today)",
-     "玉米当季 (玉米 today)",
-     "幸福之路/大濛/一场意外 (within 30 days)",
-     "many anime, songs, games within windows"
-    ]
-   }
-  ],
-  "checks": {
-   "grid21_40x4": true,
-   "grid21b_40x4": true,
-   "placeholders": true,
-   "no_dup_cells": true,
-   "simplified": true,
-   "no_fillers": true,
-   "guocui_differ": true,
-   "grid12_8x12": true,
-   "corner_shapes": true,
-   "no_24h_repeats": true,
-   "privacy_scan": true
   }
  }
 ]

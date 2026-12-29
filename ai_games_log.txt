@@ -49,3 +49,4 @@
 2026-12-29|神经宠物|lasting fact: Creatures (1996) gave its Norn pets neural-network brains that learn; nothing current within 60 days unshown|https://en.wikipedia.org/wiki/Creatures_(video_game_series)
 2026-12-29|电脑作弊|lasting fact: StarCraft II AI difficulty levels named Cheater 1-3 get extra vision or resources instead of thinking better (nothing current within 60 days unshown)|https://liquipedia.net/starcraft2/AI
 2026-12-29|异形追猎|lasting fact: Alien: Isolation (2014) alien AI is steered by a director that always knows roughly where the player is, so it hunts rather than patrols; nothing current within 60 days unshown|https://en.wikipedia.org/wiki/Alien:_Isolation
+2026-12-29|冷扑大师|lasting fact: Libratus (Chinese name 冷扑大师), CMU poker AI, beat four top professionals at heads-up no-limit hold'em in January 2017|https://en.wikipedia.org/wiki/Libratus

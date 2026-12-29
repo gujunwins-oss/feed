@@ -1,40 +1,32 @@
 {
- "updated": "2026-12-29T14:23:00+11:00",
+ "updated": "2026-12-29T15:23:00+11:00",
  "day_type": "Tuesday home day (family holiday)",
  "health_status": "ok",
  "items": [
   {
-   "title": "本周缺觉",
+   "title": "睡长却碎",
    "area": 19,
    "category": "health",
    "source": "intervals.icu",
    "url": "",
-   "why": "7-day sleep about 10% below the week before"
+   "why": "about 7 h asleep but about 4 h awake in between"
   },
   {
-   "title": "上午走足",
-   "area": 19,
-   "category": "health",
-   "source": "intervals.icu",
-   "url": "",
-   "why": "75-minute walk this morning"
+   "title": "美袭古巴",
+   "area": 2,
+   "category": "news",
+   "source": "听风的蚕; NBC; Al Jazeera",
+   "url": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710",
+   "why": "subject of the new video, confirmed by two reports"
   },
   {
-   "title": "大风呼呼",
+   "title": "傍晚骤凉",
    "area": 22,
    "category": "weather",
    "source": "Open-Meteo",
    "url": "",
-   "why": "gusts about 60 km/h now, hot"
-  },
-  {
-   "title": "宜聚个餐",
-   "area": 23,
-   "category": "almanac",
-   "source": "cnlunar",
-   "url": "",
-   "why": "宜宴会 today"
+   "why": "very hot now, sharp cool change with strong gusts this evening"
   }
  ],
- "text": "埃塞二十\n大风呼呼\n宜聚个餐\n世界何地\n世界何事\n别人活法\n落脚远方\n老鼠嫁女\n疏条交映\n影子怕热\n本周缺觉\n上午走足\n恢复不错\n酷热少动\n呼吸持平\n活法下句\n远方下句\n猫当伴郎\n有时见日\n缩到脚底\n超人挺背\n蛙式开胯\n变速跑法\n不想也动\n呵字长呼\n黑洞点评\n白鹤亮翅\n海风改道\n琼霍洛韦\n骑驴觅驴\n吃到八分\n火鸡沙拉\n树莓正鲜\n屋里避热\n吃饭关屏\n只进没出\n象斗草伤\n傍晚送凉\n排班归我\n就在身边\n四月彩蛋\n保险比价\n午休办事\n周边何地\n周边何事\n不劳而获\n迷你萝卜\n预报失准\n飞流直下\n苦尽贷来\n约卡散步\n先给小忙\n情场招数\n锁骨胸线\n钟槌反仰\n被动收入\n大的削成\n从不道歉\n疑是银河\n扫完起风\n德禁内升\n抽查口试\n间隔重复\n复述对方\n过智减分\n天才女友\n归园田居\n应景配歌\n新人新歌\n简介注水\n定好格式\n家长会问\n智能新闻\n科技硬件\n异形追猎\n海巴海巴\n插上保洁\n双后腰阵\n游戏新闻\n黑羊之墙"
+ "text": "回历十九傍晚骤凉美袭古巴\n小王子来滚轴云来汗能发电\n睡够却碎九点前睡夜里心稳\n小口常喝睡眠持平玫瑰过敏\n一根长卷夏天暴富交替摸踝\n蜻蜓开腿等长训练先开个头\n左右换鼻画里的人以逸待劳\n桃汁顺腕晓美焰焰博观约取\n二月泳衣整颗自切玩具分筐\n我再想想油桃就是热浪来袭\n苦尽甘来活到老卷约婷吃饭\n记住名字水嫩弹润深秋之犬\n答案是不光头桃子冰店过年\n得意忘言酷热停电挪威自荐\n人审定分谢林聚点别赶时间\n看脸选人还有明天积雨辋川"
 }
