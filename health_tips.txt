@@ -254,3 +254,4 @@
 2026-12-29|31|吃到八分|吃到八分饱就停|10-health-core 强 (eat until about 80% full, hara hachi bu); strong items all within 14 days, least recently shown
 2026-12-29|31|日行八千|天天走动，六十岁前每天八千到一万步|10-health-core 强 item 3; Paluch et al. 2022, Lancet Public Health 7(3):e219-e228; strong items all within 14 days, least recently shown
 2026-12-29|31|全家同桌|和家人一起坐下吃饭|10-health-core 强 item 5 (relationships, eating together)
+2026-12-29|31|常练力量|每周练两次力量|10-health-core 强 item 3 (Drive 10-health-core.md)

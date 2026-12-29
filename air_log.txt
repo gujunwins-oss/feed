@@ -49,3 +49,4 @@
 2026-12-29|14|wind|大风呼呼 (gusts about 60 now, 77 to 88 later; heat about 36 now; glare and heat also true, wind turn; us_aqi about 28)
 2026-12-29|15|air|us_aqi about 30 (clean, not shown)
 2026-12-29|16|glare|shortwave about 720, cloud 30 -> 阳光刺眼; us_aqi about 32 clean
+2026-12-29|17|severe weather warning|大风预警

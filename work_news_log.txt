@@ -51,3 +51,4 @@
 2026-12-29|德禁内升|how professors work elsewhere: German universities generally do not promote their own staff to professor (Hausberufungsverbot); no unshown higher-ed news within 14 days; least recently shown fact|Eurydice Germany
 2026-12-29|挪威自荐|how professors work elsewhere: Norwegian associate professors may apply for promotion to professor on competence|Wikipedia Academic ranks in Norway
 2026-12-29|瑞典专利|how professors work elsewhere: Swedish university teachers keep the rights to their own inventions (teacher exemption); no unshown higher-ed news within 14 days; least recently shown fact|Uppsala University
+2026-12-29|意课最少|how professors work elsewhere: Italian full professors teach at least 120 hours a year; no unshown higher-ed news within 14 days; least recently shown|Civera 2025 Higher Education Quarterly
