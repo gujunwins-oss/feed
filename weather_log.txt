@@ -40,3 +40,4 @@
 2026-12-29 08:23|line2 大风预警 (BOM Severe Weather Warning in force, his district)|line34 趁凉出门 (38 deg by 16:00)
 2026-12-29 09:23|line2 多云渐热 (Open-Meteo daily limit -> met.no: 29C now, 38C by 16h, cloud 80-99%, wind about 40 km/h; BOM severe warning no longer listed; pollen not read so plain sky)|line34 上午出门 (best before afternoon heat)
 2026-12-29 10:23|line2 热风扑面 (Open-Meteo daily limit -> met.no: about 30C now, wind about 44 km/h, cloud 85-95%, humidity falling; 38C by 16h; BOM: no severe weather warning, fire weather warning not shown by rule; pollen not read so plain sky)|line34 趁早回屋 (back indoors before the midday-afternoon heat)
+2026-12-29 11:23|line2 阴天也晃|line34 带上墨镜

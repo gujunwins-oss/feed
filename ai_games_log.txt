@@ -46,3 +46,4 @@
 2026-12-29|神兽学人|lasting fact: Black & White (Lionhead, 2001) creature learns behaviour from the player through reward and punishment; nothing current within 60 days not shown|https://en.wikipedia.org/wiki/Black_%26_White_(video_game)
 2026-12-29|宿敌系统|lasting fact: Middle-earth: Shadow of Mordor (2014) Nemesis System, orc captains remember and adapt to the player; nothing current within 60 days not shown|https://en.wikipedia.org/wiki/Middle-earth:_Shadow_of_Mordor
 2026-12-29|吃豆四鬼|lasting fact: Pac-Man (Namco, 1980) gives its four ghosts different chase logic (Blinky chases, Pinky ambushes ahead, Inky flanks, Clyde wanders), per designer Toru Iwatani; nothing current within 60 days|Iwatani interviews; Wikipedia Pac-Man
+2026-12-29|神经宠物|lasting fact: Creatures (1996) gave its Norn pets neural-network brains that learn; nothing current within 60 days unshown|https://en.wikipedia.org/wiki/Creatures_(video_game_series)

@@ -4,3 +4,4 @@
 2026-12-29 05:23|grid21b.txt|39|游戏新闻|no PC game news within 3 days that fits and is unshown within 14 days; nearest items all shown
 2026-12-29 06:23|grid21b.txt|39|游戏新闻|no PC game news within 3 days that fits and is unshown within 14 days (searches: isometric CRPG announcement Dec 2026; PC RPG news 28 Dec 2026)
 2026-12-29 07:23|grid21b.txt|39|游戏新闻|no PC game news within 3 days fitting his taste and unshown within 14 days (searches: isometric CRPG news 29 Dec 2026; RPG announcement Dec 2026; RPG Codex news); madcatclan newest 11 days
+2026-12-29 11:23|grid21b.txt|34|科技硬件|no real device news within 7 days
