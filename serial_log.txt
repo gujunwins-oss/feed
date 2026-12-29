@@ -1,0 +1,2 @@
+# serial_log.txt: YYYY-MM-DD HH:MM|episode of the day|scene (bottom line 4)|heckle (line 5)|speaker|source kind (moment, log, calendar, health, weather)
+2026-12-30 09:47|1|纸筒立碑|华强默哀|刘华强|moment
