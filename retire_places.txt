@@ -112,10 +112,12 @@
 乌布常夏|Ubud|ID|23.3|25.0|0.0
 沙努尔暖|Sanur|ID|25.4|27.0|0.0
 路易港暖|Port Louis|MU|21.9|26.8|0.0
-阿特纳斯|Atenas|CR|21.2|23.7|0.2
-圣何塞暖|San José|CR|19.8|21.3|0.0
 博克特暖|Boquete|PA|19.4|20.6|0.0
 努美阿暖|Nouméa|NC|19.8|25.6|0.0
 帕皮提暖|Papeete|PF|24.0|26.6|0.0
 楠迪常夏|Nadi|FJ|23.4|26.4|0.0
 拉塞雷纳|La Serena|CL|11.8|19.0|0.0
+满家乐暖|Mont Kiara, Kuala Lumpur|MY|25.7|27.6|6.8
+孟沙常夏|Bangsar, Kuala Lumpur|MY|25.7|27.6|6.8
+素坤逸暖|Sukhumvit, Bangkok|TH|26.3|29.9|29.2
+通罗常夏|Thonglor, Bangkok|TH|26.3|29.9|29.2
