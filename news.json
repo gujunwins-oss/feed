@@ -1,24 +1,40 @@
 {
- "updated": "2026-12-29T12:23:00+11:00",
- "day_type": "home day (Tuesday, family holiday)",
+ "updated": "2026-12-29T14:23:00+11:00",
+ "day_type": "Tuesday home day (family holiday)",
  "health_status": "ok",
  "items": [
   {
-   "title": "宜补城墙",
-   "area": "almanac",
+   "title": "本周缺觉",
+   "area": 19,
+   "category": "health",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "7-day sleep about 10% below the week before"
+  },
+  {
+   "title": "上午走足",
+   "area": 19,
+   "category": "health",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "75-minute walk this morning"
+  },
+  {
+   "title": "大风呼呼",
+   "area": 22,
+   "category": "weather",
+   "source": "Open-Meteo",
+   "url": "",
+   "why": "gusts about 60 km/h now, hot"
+  },
+  {
+   "title": "宜聚个餐",
+   "area": 23,
    "category": "almanac",
    "source": "cnlunar",
    "url": "",
-   "why": "今日黄历所宜之一"
-  },
-  {
-   "title": "众神徽章",
-   "area": 5,
-   "category": "game",
-   "source": "TurnBasedLovers",
-   "url": "https://turnbasedlovers.com/lists/top-10-upcoming-isometric-turn-based-rpgs-to-watch-in-2027/",
-   "why": "明年将出的等距回合制角色扮演"
+   "why": "宜宴会 today"
   }
  ],
- "text": "犹太十九\n傍晚变天\n宜补城墙\n世界何地\n世界何事\n别人活法\n落脚远方\n西西弗斯\n幡状云垂\n热量能寄\n睡眠欠债\n今晚早睡\n睡时心缓\n呼吸平缓\n静息持平\n活法下句\n远方下句\n石头请假\n雨没落地\n冬天收件\n宽距深蹲\n龙式压胯\n间歇健走\n先难后易\n手心发暖\n时钟倒走\n古池蛙跃\n冰块叮当\n户愚吕弟\n酌水知源\n定时起床\n毛豆炒虾\n洒水降温\n关窗挡热\n先吃蔬菜\n老板变小\n渔樵问答\n化成午后\n强者耐热\n不忘根本\n一月校服\n图书馆借\n多备充电\n周边何地\n周边何事\n改天聚聚\n风扇摇头\n冰箱制冷\n福泽绵长\n心静也热\n问源近况\n公园跑步\n情场招数\n勾魂摄魄\n彩虹之拱\n今年不聚\n谁都照顾\n背后发烫\n正胜吾胜\n修工一到\n德教公职\n考场禁用\n蒙提霍尔\n别信贬低\n师带升职\n老枪老枪\n夜雨寄北\n应景配歌\n新人新歌\n怪帽当道\n准说不知\n列购物单\n智能新闻\n科技硬件\n电脑作弊\n鬼灯冷彻\n节拍门卫\n交叉换位\n众神徽章\n上下左右"
+ "text": "埃塞二十\n大风呼呼\n宜聚个餐\n世界何地\n世界何事\n别人活法\n落脚远方\n老鼠嫁女\n疏条交映\n影子怕热\n本周缺觉\n上午走足\n恢复不错\n酷热少动\n呼吸持平\n活法下句\n远方下句\n猫当伴郎\n有时见日\n缩到脚底\n超人挺背\n蛙式开胯\n变速跑法\n不想也动\n呵字长呼\n黑洞点评\n白鹤亮翅\n海风改道\n琼霍洛韦\n骑驴觅驴\n吃到八分\n火鸡沙拉\n树莓正鲜\n屋里避热\n吃饭关屏\n只进没出\n象斗草伤\n傍晚送凉\n排班归我\n就在身边\n四月彩蛋\n保险比价\n午休办事\n周边何地\n周边何事\n不劳而获\n迷你萝卜\n预报失准\n飞流直下\n苦尽贷来\n约卡散步\n先给小忙\n情场招数\n锁骨胸线\n钟槌反仰\n被动收入\n大的削成\n从不道歉\n疑是银河\n扫完起风\n德禁内升\n抽查口试\n间隔重复\n复述对方\n过智减分\n天才女友\n归园田居\n应景配歌\n新人新歌\n简介注水\n定好格式\n家长会问\n智能新闻\n科技硬件\n异形追猎\n海巴海巴\n插上保洁\n双后腰阵\n游戏新闻\n黑羊之墙"
 }

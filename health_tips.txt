@@ -251,3 +251,4 @@
 2026-12-29|31|不喝甜饮|不喝含糖饮料，口渴喝水|10-health-core 强 item 1; Malik et al. 2019 Circulation; strong items all within 14 days, least recently shown (hot day)
 2026-12-29|31|少盐少腌|少放盐、少吃腌制食品|10-health-core 强 (salt); WHO salt reduction fact sheet https://www.who.int/news-room/fact-sheets/detail/salt-reduction; strong items all within 14 days, least recently shown
 2026-12-29|31|定时起床|每天同一时间起床|10-health-core 强 (regular sleep timing); Windred et al. 2024 Sleep 47(1) zsad253 https://doi.org/10.1093/sleep/zsad253; strong items all within 14 days, least recently shown
+2026-12-29|31|吃到八分|吃到八分饱就停|10-health-core 强 (eat until about 80% full, hara hachi bu); strong items all within 14 days, least recently shown

@@ -49,3 +49,4 @@
 2026-12-29|长传冲吊|classic tactic term (route one, long balls forward); no dated FM tactic post within 14 days found; TheDeepLyingPlaymaker newest 10 d|fallback
 2026-12-29|四一四一|classic formation 4-1-4-1 (no FM tactic post within 14 days; DLP newest 10 d)|fallback
 2026-12-29|交叉换位|classic tactic term (positional rotation, players swapping positions); newest FM tactic post found (Central Lock 4-2-2-2, footballmanagerblog) dated 1 Dec 2026, over 14 days; DLP newest 10 d|fallback
+2026-12-29|双后腰阵|classic tactic term (double pivot, two holding midfielders); newest FM tactic post found (Central Lock 4-2-2-2, footballmanagerblog) dated 1 Dec 2026, over 14 days|fallback

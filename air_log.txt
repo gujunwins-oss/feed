@@ -46,3 +46,4 @@
 2026-12-29|10|air|us_aqi about 34 (clean, not shown)
 2026-12-29|11|glare|阴天也晃
 2026-12-29|12|major weather later|傍晚变天 (heat near 39 then a sharp cool change with gusts near 88 about 18:00; noon announcement); us_aqi about 32
+2026-12-29|14|wind|大风呼呼 (gusts about 60 now, 77 to 88 later; heat about 36 now; glare and heat also true, wind turn; us_aqi about 28)

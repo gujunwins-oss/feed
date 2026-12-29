@@ -7,3 +7,6 @@
 2026-12-29 11:23|grid21b.txt|34|科技硬件|no real device news within 7 days
 2026-12-29 12:23|grid21b.txt|33|智能新闻|no AI release within 7 days confirmed by maker page or two reports (only a single-source 22 Dec item)
 2026-12-29 12:23|grid21b.txt|34|科技硬件|no real device news within 7 days
+2026-12-29 14:23|grid21b.txt|33|智能新闻|no unshown AI news within 7 days confirmed by maker page or two reports
+2026-12-29 14:23|grid21b.txt|34|科技硬件|no device, chip or system news within 7 days
+2026-12-29 14:23|grid21b.txt|39|游戏新闻|no unshown PC game news within 3 days; nearest announcements shown within 14 days

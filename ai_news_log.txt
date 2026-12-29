@@ -47,3 +47,4 @@
 2026-12-29|末日概率|term of the trade from youth bank H: P(doom), estimated chance AI ruins humanity (no unshown AI story within 48 h)|youth_bank.txt
 2026-12-29|表演过剩|term of the trade from youth bank H: content feels staged (ai-tldr 27-28 Dec items not confirmed by maker page or two reports; no unshown AI story within 48 h)|youth_bank.txt
 2026-12-29|开源降噪|Inworld AI Voice Isolator 1.5, Apache-2.0 open model that removes background noise from 48 kHz audio, released 22 Dec 2026 (within 7 days, not shown before)|https://huggingface.co/inworld/voice-isolator-v1.5 via thursdai.news/releases/2026-12
+2026-12-29|智能新闻|no unshown AI story within 7 days; cell shows its name
