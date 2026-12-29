@@ -1,10 +1,10 @@
 纳皮尔城|Napier|NZ|10.2|19.6|0.1
 陶朗加城|Tauranga|NZ|10.5|19.7|0.0
-尼尔森城|Nelson|NZ|9.1|18.3|0.0
 吉斯伯恩|Gisborne|NZ|10.5|19.6|0.0
 旺阿雷暖|Whangarei|NZ|12.1|20.5|0.0
 凯里凯里|Kerikeri|NZ|12.1|20.0|0.0
 怀蒂昂格|Whitianga|NZ|11.5|20.1|0.0
+珀斯冬暖|Perth|AU|13.4|24.1|15.8
 曼哲拉暖|Mandurah|AU|13.4|23.5|7.1
 奥尔巴尼|Albany|AU|12.3|19.5|0.6
 巴瑟尔顿|Busselton|AU|12.8|22.2|6.0
@@ -20,35 +20,102 @@
 丰沙尔暖|Funchal|PT|14.4|22.1|0.6
 卡斯凯什|Cascais|PT|12.8|19.9|0.2
 里斯本城|Lisbon|PT|11.8|22.7|6.2
+塔维拉暖|Tavira|PT|12.8|26.4|6.2
 拉古什暖|Lagos|PT|12.9|23.7|5.4
 法鲁冬暖|Faro|PT|12.9|25.4|4.4
 波尔图城|Porto|PT|10.3|20.3|0.4
 科英布拉|Coimbra|PT|10.1|22.0|8.4
 亚速尔暖|Ponta Delgada|PT|14.9|22.8|0.0
+瓦莱塔暖|Valletta|MT|13.7|28.1|6.0
+戈佐岛暖|Victoria|MT|14.0|26.1|0.0
 圣雷莫城|Sanremo|IT|9.1|25.6|0.2
+陶尔米纳|Taormina|IT|10.5|27.7|8.6
+索伦托城|Sorrento|IT|10.2|26.7|3.4
 拉帕洛城|Rapallo|IT|9.1|25.4|1.8
+阿尔盖罗|Alghero|IT|11.5|26.3|7.8
+卡利亚里|Cagliari|IT|11.0|27.3|6.6
+锡拉库萨|Syracuse|IT|12.1|28.8|13.8
+切法卢暖|Cefalù|IT|12.3|28.6|12.0
+赫瓦尔城|Hvar|HR|9.4|27.5|4.4
+干尼亚暖|Chania|GR|13.0|27.9|3.4
+科孚宜居|Corfu|GR|11.6|28.5|13.6
 埃斯特角|Punta del Este|UY|11.0|22.5|1.4
 科洛尼亚|Colonia del Sacramento|UY|11.1|24.6|3.4
 奥克兰城|Auckland|NZ|11.6|20.1|0.0
-惠灵顿城|Wellington|NZ|10.4|17.2|0.0
 派希亚暖|Paihia|NZ|12.3|20.4|0.0
 汉密尔顿|Hamilton|NZ|9.7|19.3|0.0
-旺加努伊|Whanganui|NZ|9.9|18.1|0.0
-怀卡奈城|Waikanae|NZ|10.1|17.8|0.0
-布里斯班|Brisbane|AU|14.5|24.3|2.8
 纽卡斯尔|Newcastle|AU|12.8|22.8|3.6
 基亚马城|Kiama|AU|11.9|21.2|1.0
-瓦南布尔|Warrnambool|AU|10.1|18.4|2.6
-波特兰城|Portland|AU|10.2|18.0|2.4
-德文港城|Devonport|AU|9.0|17.7|0.0
 巴利纳暖|Ballina|AU|14.7|23.8|0.4
 努萨冬暖|Noosa Heads|AU|16.0|24.4|0.6
 菲利普岛|Cowes|AU|10.8|19.2|2.6
-悉尼宜居|Sydney|AU|11.7|22.0|2.8
 埃里塞拉|Ericeira|PT|12.2|20.1|0.8
+塞图巴尔|Setúbal|PT|11.6|23.5|11.6
 阿威罗城|Aveiro|PT|10.5|19.9|0.4
 纳扎雷城|Nazaré|PT|11.8|19.6|0.4
 佩尼切暖|Peniche|PT|12.2|19.8|0.4
+布拉加城|Braga|PT|8.6|22.0|4.0
 锡尼什暖|Sines|PT|12.7|20.5|0.4
 因佩里亚|Imperia|IT|9.1|25.9|1.0
 罗恰宜居|Rocha|UY|10.7|22.6|2.4
+那霸冬暖|Naha|JP|17.2|28.7|0.0
+石垣岛暖|Ishigaki|JP|18.7|29.1|0.0
+宫古岛暖|Miyakojima|JP|18.6|28.8|0.0
+名护冬暖|Nago|JP|16.3|28.3|0.0
+久米岛暖|Kumejima|JP|18.1|28.8|0.0
+竹富岛暖|Taketomi|JP|16.9|28.4|0.0
+奄美冬暖|Amami|JP|15.2|28.3|0.0
+糸满冬暖|Itoman|JP|17.2|28.7|0.0
+瓦伦西亚|Valencia|ES|11.3|27.1|4.4
+马拉加暖|Málaga|ES|12.9|27.8|11.0
+阿利坎特|Alicante|ES|12.4|27.6|2.8
+内尔哈暖|Nerja|ES|13.5|29.1|12.0
+加的斯暖|Cádiz|ES|12.1|25.5|11.6
+大加那利|Las Palmas de Gran Canaria|ES|17.7|24.1|0.2
+特内里费|Santa Cruz de Tenerife|ES|17.4|23.1|2.8
+帕尔马城|Palma|ES|11.3|27.3|16.4
+马贝拉暖|Marbella|ES|12.8|27.1|3.6
+巴塞罗那|Barcelona|ES|8.6|25.4|1.0
+哈韦亚暖|Jávea|ES|12.2|27.4|2.6
+锡切斯城|Sitges|ES|9.1|25.9|0.8
+桑坦德城|Santander|ES|9.4|20.6|1.8
+芒通宜居|Menton|FR|8.8|25.8|0.0
+戛纳宜居|Cannes|FR|9.1|26.4|4.0
+昂蒂布城|Antibes|FR|9.1|26.4|4.0
+阿雅克肖|Ajaccio|FR|9.3|25.8|8.0
+科利乌尔|Collioure|FR|9.0|26.1|5.2
+耶尔宜居|Hyères|FR|8.8|26.2|2.4
+清迈常夏|Chiang Mai|TH|21.8|29.3|41.4
+华欣常夏|Hua Hin|TH|25.9|29.7|41.6
+普吉常夏|Phuket|TH|26.3|28.3|4.0
+苏梅岛暖|Ko Samui|TH|26.5|29.1|1.6
+甲米常夏|Krabi|TH|25.6|27.9|19.6
+清莱常夏|Chiang Rai|TH|20.7|27.4|27.2
+芭提雅暖|Pattaya|TH|26.1|29.4|4.8
+拜县常夏|Pai|TH|20.0|26.8|16.2
+杜马盖地|Dumaguete|PH|26.2|27.7|0.0
+碧瑶常夏|Baguio|PH|22.9|26.1|0.0
+宿务常夏|Cebu City|PH|26.1|28.0|0.4
+长滩岛暖|Boracay|PH|25.5|28.0|0.0
+大雅台暖|Tagaytay|PH|21.0|24.6|0.0
+伊洛伊洛|Iloilo|PH|26.1|28.5|15.0
+爱妮岛暖|El Nido|PH|26.8|28.4|0.0
+槟城常夏|George Town|MY|26.5|28.1|0.8
+怡保常夏|Ipoh|MY|25.4|27.6|9.2
+马六甲暖|Malacca|MY|25.9|27.8|0.8
+兰卡威暖|Langkawi|MY|25.7|27.0|0.0
+金马仑暖|Tanah Rata|MY|17.1|19.1|0.0
+大叻冬暖|Da Lat|VN|16.5|19.9|0.0
+会安常夏|Hội An|VN|21.7|29.8|18.8
+芽庄常夏|Nha Trang|VN|23.4|29.6|11.6
+岘港常夏|Da Nang|VN|21.2|30.0|37.6
+乌布常夏|Ubud|ID|23.3|25.0|0.0
+沙努尔暖|Sanur|ID|25.4|27.0|0.0
+路易港暖|Port Louis|MU|21.9|26.8|0.0
+阿特纳斯|Atenas|CR|21.2|23.7|0.2
+圣何塞暖|San José|CR|19.8|21.3|0.0
+博克特暖|Boquete|PA|19.4|20.6|0.0
+努美阿暖|Nouméa|NC|19.8|25.6|0.0
+帕皮提暖|Papeete|PF|24.0|26.6|0.0
+楠迪常夏|Nadi|FJ|23.4|26.4|0.0
+拉塞雷纳|La Serena|CL|11.8|19.0|0.0
