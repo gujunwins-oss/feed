@@ -1,0 +1,54 @@
+纳皮尔城|Napier|NZ|10.2|19.6|0.1
+陶朗加城|Tauranga|NZ|10.5|19.7|0.0
+尼尔森城|Nelson|NZ|9.1|18.3|0.0
+吉斯伯恩|Gisborne|NZ|10.5|19.6|0.0
+旺阿雷暖|Whangarei|NZ|12.1|20.5|0.0
+凯里凯里|Kerikeri|NZ|12.1|20.0|0.0
+怀蒂昂格|Whitianga|NZ|11.5|20.1|0.0
+曼哲拉暖|Mandurah|AU|13.4|23.5|7.1
+奥尔巴尼|Albany|AU|12.3|19.5|0.6
+巴瑟尔顿|Busselton|AU|12.8|22.2|6.0
+阿德莱德|Adelaide|AU|11.1|22.5|9.4
+维克托港|Victor Harbor|AU|11.6|19.8|5.2
+科夫斯港|Coffs Harbour|AU|14.0|23.6|1.5
+麦夸里港|Port Macquarie|AU|13.5|23.1|0.4
+拜伦湾暖|Byron Bay|AU|15.1|23.8|0.0
+黄金海岸|Gold Coast|AU|15.6|24.2|0.8
+卧龙岗暖|Wollongong|AU|12.5|21.5|1.8
+默林布拉|Merimbula|AU|11.2|20.1|0.2
+图文巴城|Toowoomba|AU|10.8|21.3|0.0
+丰沙尔暖|Funchal|PT|14.4|22.1|0.6
+卡斯凯什|Cascais|PT|12.8|19.9|0.2
+里斯本城|Lisbon|PT|11.8|22.7|6.2
+拉古什暖|Lagos|PT|12.9|23.7|5.4
+法鲁冬暖|Faro|PT|12.9|25.4|4.4
+波尔图城|Porto|PT|10.3|20.3|0.4
+科英布拉|Coimbra|PT|10.1|22.0|8.4
+亚速尔暖|Ponta Delgada|PT|14.9|22.8|0.0
+圣雷莫城|Sanremo|IT|9.1|25.6|0.2
+拉帕洛城|Rapallo|IT|9.1|25.4|1.8
+埃斯特角|Punta del Este|UY|11.0|22.5|1.4
+科洛尼亚|Colonia del Sacramento|UY|11.1|24.6|3.4
+奥克兰城|Auckland|NZ|11.6|20.1|0.0
+惠灵顿城|Wellington|NZ|10.4|17.2|0.0
+派希亚暖|Paihia|NZ|12.3|20.4|0.0
+汉密尔顿|Hamilton|NZ|9.7|19.3|0.0
+旺加努伊|Whanganui|NZ|9.9|18.1|0.0
+怀卡奈城|Waikanae|NZ|10.1|17.8|0.0
+布里斯班|Brisbane|AU|14.5|24.3|2.8
+纽卡斯尔|Newcastle|AU|12.8|22.8|3.6
+基亚马城|Kiama|AU|11.9|21.2|1.0
+瓦南布尔|Warrnambool|AU|10.1|18.4|2.6
+波特兰城|Portland|AU|10.2|18.0|2.4
+德文港城|Devonport|AU|9.0|17.7|0.0
+巴利纳暖|Ballina|AU|14.7|23.8|0.4
+努萨冬暖|Noosa Heads|AU|16.0|24.4|0.6
+菲利普岛|Cowes|AU|10.8|19.2|2.6
+悉尼宜居|Sydney|AU|11.7|22.0|2.8
+埃里塞拉|Ericeira|PT|12.2|20.1|0.8
+阿威罗城|Aveiro|PT|10.5|19.9|0.4
+纳扎雷城|Nazaré|PT|11.8|19.6|0.4
+佩尼切暖|Peniche|PT|12.2|19.8|0.4
+锡尼什暖|Sines|PT|12.7|20.5|0.4
+因佩里亚|Imperia|IT|9.1|25.9|1.0
+罗恰宜居|Rocha|UY|10.7|22.6|2.4
