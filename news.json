@@ -1,24 +1,40 @@
 {
- "updated": "2026-12-29T23:23:00Z",
- "day_type": "Wednesday, family holiday (up: baby woke 07:45)",
+ "updated": "2026-12-30T00:23:00Z",
+ "day_type": "Wednesday, family holiday (up since 07:45)",
  "health_status": "ok",
  "items": [
   {
-   "title": "怕它瞎编|要它附源",
+   "title": "驱邪缚魅|保命护身",
    "area": "3",
-   "category": "AI tip",
-   "source": "ai_pair_bank.txt",
+   "category": "spell",
+   "source": "spell_bank.txt (净心神咒)",
    "url": "",
-   "why": "no new 听风的蚕 video and no news that passes; AI tip turn after a spell"
+   "why": "no new 听风的蚕 video and no news that passes; spell turn after an AI tip"
   },
   {
-   "title": "海南博鳌|三江入海",
+   "title": "纳皮尔城|装饰艺术",
    "area": "7",
    "category": "retirement place",
    "source": "retire_places.txt",
-   "url": "https://www.xinhuanet.com/2022-11/19/c_1129142642.htm",
-   "why": "three rivers meet the sea at Bo'ao"
+   "url": "https://www.heritage.org.nz/list-details/7022/Napier%20City%20Centre%20Historic%20Area",
+   "why": "the town was rebuilt in Art Deco after the 1931 earthquake"
+  },
+  {
+   "title": "风大加衣",
+   "area": "2",
+   "category": "weather",
+   "source": "Open-Meteo",
+   "url": "",
+   "why": "gusts around sixty this afternoon and a cool day"
+  },
+  {
+   "title": "可练力量",
+   "area": "11",
+   "category": "health",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "readiness high and no strength session for over ten days"
   }
  ],
- "text": "埃塞廿一中午有雨卡利亚里\n大闹天宫东边日出雨要订阅\n身体回血快走出汗做梦睡足\n睡眠不欠心率持平玉帝报修\n道是无晴免费细雨侧卧卷腹\n趾蹲松足负重行走动了再想\n四肢发沉我回到家黄州寒食\n雨还在路曼弗雷迪渭川千亩\n少蘸酱油鳕鱼豆腐挂个风铃\n带伞出门零食分装我已睡下\n君子豹变风先进门牢里照练\n竹林繁茂八月慢锅试用设醒\n门口挂钩精兵简政一碗早餐\n汽车一生泛泛鱼舟慢工被裁\n给源语音多提追问艳而不俗\n双鸾共舞简到你了半个菜园"
+ "text": "犹太二十\n风大加衣\n驱邪缚魅\n保命护身\n世界何事\n心灵大师\n纳皮尔城\n凿壁借光\n双层彩虹\n时间可借\n可练力量\n梦睡充足\n静息心低\n睡近七时\n深睡渐长\n雇了保镖\n装饰艺术\n邻居收费\n颜色相反\n周一还款\n弓步练腿\n天鹅开髋\n挪威四四\n边聊边走\n逐段放松\n退休那天\n快雪时晴\n风推窗帘\n可可海克\n长绳系景\n多吃豆类\n冬瓜虾仁\n夏多喝水\n天气护身\n坚果替片\n系统续约\n鹊华秋色\n屋子起航\n娃比货贵\n留住时光\n打折消息\n省钱秘籍\n省时妙招\n昨走近万\n五郎喊饿\n年后再说\n大风天里\n停车罚单\n银碗盛雪\n好人加班\n给婷发图\n固定露面\n情场招数\n可爱虎牙\n双燕同心\n今年白说\n衣服快干\n市府进账\n明月藏鹭\n刚晾就雨\n教授职场\n智能治学\n脑内工具\n谈判技巧\n工作提醒\n额尔古纳\n读山海经\n应景配歌\n新人新歌\n蛋白拉满\n智能技巧\n交给机器\n智能新闻\n科技硬件\n智能游戏\n魔女之旅\n内切门卫\n肋部进攻\n游戏新闻\n迷宫寺院"
 }

@@ -1,5 +1,107 @@
 [
  {
+  "time": "2026-12-30T00:23:00Z (11:23 run)",
+  "day_type": "Wednesday, holiday; up",
+  "rules_file": "watch-face-rules.md (modified 2026-12-29 23:06Z) downloaded whole, ends with END OF RULES",
+  "health": {
+   "facets": "computed in code against his own baselines (sleep, deep and dream sleep, readiness, HRV, resting HR, steps); figures not written to this public file",
+   "finding": "可练力量, 梦睡充足, 静息心低, 睡近七时; trend 深睡渐长 (7 days vs the 7 before)"
+  },
+  "weather": {
+   "source": "Open-Meteo forecast and air quality read",
+   "cell2": "风大加衣 (gusts near sixty this afternoon; glare and showers later)"
+  },
+  "calendar": {
+   "personal": "read: nothing today or tomorrow",
+   "work": "read: nothing today or tomorrow",
+   "line1": "one co-author draft waiting (shown 10:23); this run the date in another calendar (犹太二十) so the cell does not stand still"
+  },
+  "line3": "听风的蚕 checked: nothing new; news kinds 2 and 10 searched, nothing passes; spell turn",
+  "searches": [
+   {
+    "area": "news 2",
+    "query": "university job cuts professors redundancies December 2026",
+    "top_results": [
+     "THE: new wave of redundancy schemes (2 Dec 2026)"
+    ],
+    "used": null,
+    "rejected_because": "older than 14 days"
+   },
+   {
+    "area": "news 10",
+    "query": "Victoria NSW train strike or power outage or flight disruption 29-30 Dec 2026",
+    "top_results": [
+     "The Nightly: NYE train action (17 Dec 2024)"
+    ],
+    "used": null,
+    "rejected_because": "2024 article"
+   },
+   {
+    "area": "retire check",
+    "query": "Napier New Zealand Art Deco 1931 earthquake",
+    "top_results": [
+     "Heritage NZ: Napier City Centre Historic Area"
+    ],
+    "used": "纳皮尔城|装饰艺术",
+    "rejected_because": null
+   },
+   {
+    "area": "game 39",
+    "query": "PC RPG game announced release date news December 30 2026",
+    "top_results": [
+     "Ardenfall EA 25 Jan 2027",
+     "Tainted Grail spring 2027 (shown)"
+    ],
+    "used": null,
+    "rejected_because": "nothing within 3 days not shown"
+   },
+   {
+    "area": "fm 38",
+    "query": "FM26 OR FM27 tactic download fmscout December 2026",
+    "top_results": [
+     "fmscout file lists (undated)"
+    ],
+    "used": null,
+    "rejected_because": "no dated tactic post within 14 days; classic term 肋部进攻"
+   }
+  ],
+  "thoughts": {
+   "fresh": "poem 风推窗帘/屋子起航; story 退休那天/系统续约; plot 凿壁借光/邻居收费; parallel 时间可借/周一还款; 怪念头 大风天里/衣服快干; 冷眼 停车罚单/市府进账; 套话翻译 年后再说/今年白说; 反向鸡汤 好人加班; 墨菲 刚晾就雨; serial ep 3 昨走近万/五郎喊饿 (no new moment; yesterday's steps)",
+   "library": "dark story 心灵大师/雇了保镖; sky 双层彩虹/颜色相反 (showers with sun this afternoon)"
+  },
+  "corner": {
+   "circle": [
+    "万事亨通",
+    "心神安宁"
+   ],
+   "corner8": "从容不迫 / 七曜齐明 (singles)",
+   "grid_mantra": "银碗盛雪 / 明月藏鹭 (pair, 五灯会元)",
+   "corner1": "剑松",
+   "idiom": "长绳系景",
+   "explanation": "留住时光",
+   "pet": "可可海克 (Jormungand)",
+   "pet_line": "娃比货贵"
+  },
+  "scores": [
+   {
+    "item": "all content cells",
+    "score": ">=4",
+    "replaced": "做梦够长 -> 梦睡充足 and 凿壁偷光 -> 凿壁借光 (够, 偷 missing in Japanese font); 系统续签 -> 系统续约 (kanji); many first picks inside repeat windows (一场意外, 问刘十九, 向山进发, 重装机兵, 孟母三迁, 柠檬烤鸡, 烧心文学 meaning unchecked)"
+   }
+  ],
+  "checks": {
+   "40_lines_each_4_cjk": true,
+   "no_traditional": true,
+   "no_repeat_today_same_cell": true,
+   "no_ba_fillers": true,
+   "privacy": true,
+   "jp_py": true,
+   "title_test": true,
+   "interests_file": "not found by Drive search this run (title query returned nothing); picks checked against repo logs only",
+   "thin_bank_topped_up": "retire_places field 8 for 纳皮尔城 only"
+  }
+ },
+ {
   "time": "2026-12-29T23:23:00Z (10:23 run)",
   "day_type": "Wednesday, holiday; up",
   "rules_file": "watch-face-rules.md (modified 2026-12-29 23:06Z) downloaded whole, ends with END OF RULES",
@@ -6429,164 +6531,6 @@
    }
   ],
   "notes": "Many pools exhausted inside their windows; least-recent or fresh items used. YouTube channels: no video inside its window. New bank item: 仆人领导.",
-  "checks": {
-   "grid21_40x4": true,
-   "grid21b_40x4": true,
-   "grid12_8x12": true,
-   "corner_shapes": true,
-   "simplified": true,
-   "no_fillers": true,
-   "no_dup_cells": true,
-   "guocui_differ": true,
-   "no_latin_digits_secrets": true,
-   "pairs_10_apart": true,
-   "privacy_scan": true,
-   "searches_logged": true
-  }
- },
- {
-  "time": "2026-12-27T02:23:00Z (13:23 run)",
-  "day_type": "Sunday -> home-day rules",
-  "wake_gate": "UP (logs dated today; sleep synced)",
-  "rules_file": "watch-face-rules.md (modified 2026-12-26 07:04Z) downloaded whole, ends with END OF RULES",
-  "health": {
-   "facets": {
-    "sleep_last_night_h": 7.25,
-    "sleep_7d_mean_h": 6.8,
-    "sleep_7d_vs_prev7_pct": -13.1,
-    "deep_7d_vs_prev7_pct": 52,
-    "hrv_last": 40,
-    "hrv_28d_mean": 28,
-    "steps_today": "not yet synced",
-    "last_session": "walk 26 Dec"
-   },
-   "finding": "weekly sleep short -> 今晚补觉; park buffet with roast chicken -> 鸡皮剥掉, 多拿沙拉; gentle 饭后慢走 (home day, no nagging); trend deep sleep up -> 深睡渐长",
-   "line1_subtopic": "睡眠"
-  },
-  "weather": {
-   "source": "Open-Meteo forecast and air quality (worked); BOM Vic warnings: Gippsland floods only",
-   "cell2": "紫外很强 (UV 8.8 at 15:00; glare had last turn)",
-   "cell34": "涂防晒霜 (UV trigger)"
-  },
-  "calendar": {
-   "personal": "today's 带娃 events already started; next personal event 29 Dec -> calendar date 波斯初六 (1405/10/6)",
-   "work": "fetched; no events"
-  },
-  "work": {
-   "gmail_48h": "no mail outside promotions/social",
-   "cell25": "leadership 真诚领导 (new bank item)"
-  },
-  "line3": "hour 13 -> big news turn, alternating to 听风的蚕 subject (中美芯片, 16 h old); Congo Ebola top story seen on one aggregator only, not shown",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news this week December 2026",
-    "top_results": [
-     "RPGamer round-up 6-13 Dec 2026",
-     "turnbasedlovers December 2026 list"
-    ],
-    "used": null,
-    "rejected_because": "nothing within 3 days"
-   },
-   {
-    "area": 5,
-    "query": "RPG game announced release date PC December 26 2026 / Wardens of Avalon / RPGamer round-up",
-    "top_results": [
-     "Wardens of Avalon 9 Feb 2027 (shown 05:23)",
-     "Wccftech best RPGs of 2026 (24 Dec)"
-    ],
-    "used": "年度仁王",
-    "rejected_because": null
-   },
-   {
-    "area": 2,
-    "query": "world news December 27 2026 / top news today",
-    "top_results": [
-     "urgent.news daily 27 Dec: Congo Ebola, Ecuador landslides"
-    ],
-    "used": null,
-    "rejected_because": "nothing that hits his money or safety; top story single-source"
-   },
-   {
-    "area": "ai",
-    "query": "AI model launch news December 26 2026",
-    "top_results": [
-     "thursdai releases Dec 2026 (latest 17 Dec)"
-    ],
-    "used": "一人公司 (trend)",
-    "rejected_because": null
-   },
-   {
-    "area": "work",
-    "query": "university professor hiring OR redundancies announced December 2026",
-    "top_results": [
-     "Nottingham staff update 9 Dec",
-     "THE tracker updated 19 Nov"
-    ],
-    "used": "暂无新讯",
-    "rejected_because": "older than 14 days"
-   },
-   {
-    "area": "fm",
-    "query": "Football Manager 27 tactic shared this week FM Scout December 2026",
-    "top_results": [
-     "FMB Central Lock 4-2-2-2 (1 Dec)"
-    ],
-    "used": "三五二阵 (fallback)",
-    "rejected_because": "no post within 14 days"
-   },
-   {
-    "area": "nearby",
-    "query": "Geelong Bellarine events this week December 2026 January 2027",
-    "top_results": [
-     "NYE fireworks (already shown 3x)"
-    ],
-    "used": "塔克莓山|自摘蓝莓",
-    "rejected_because": null
-   },
-   {
-    "area": "deals",
-    "query": "best time of year to buy running shoes Australia sale",
-    "top_results": [
-     "RunRepeat data analysis",
-     "Esquire AU EOFY sneaker sales"
-    ],
-    "used": "六月买鞋",
-    "rejected_because": null
-   }
-  ],
-  "thoughts": {
-   "fresh": "poem 鸥守餐桌/风翻纸盘; 套话 人来就行/记得带菜; 怪念头 (photo 12:48) 后备箱开/饭馆开张; 冷眼 家宴散场/碗比人多; singles 多劳多劳, 野餐起风; pet line 盗只鸡腿",
-   "library": "story 恶龙退休; parallel 两个月亮; others/places/plot/cloud kept by their schedules",
-   "live": "moments.md 12:48 used"
-  },
-  "corner": {
-   "circle": [
-    "安居乐业",
-    "心想事成"
-   ],
-   "corner8": "体有金光/覆映吾身",
-   "corner1": "犇乐",
-   "idiom": "宠辱偕忘",
-   "explanation": "荣辱全忘",
-   "pet": "帅楚留香",
-   "pet_line": "盗只鸡腿 (the gentleman thief eyes the drumsticks at the park feast)",
-   "zhenyan": "炼神还虚/还虚合道"
-  },
-  "scores": [
-   {
-    "item": "all cells",
-    "score": "4-5",
-    "replaced": [
-     "朗斯代尔, 吉朗植园, 皇后崖镇 (10-day window)",
-     "隔壁房间, 情感价值, 风流一代 (30-day)",
-     "平家物语, 小市民, 时光代理 (60-day)",
-     "影子传说, 古巴战士 (90-day)",
-     "吃亏是亏 (30-day)"
-    ]
-   }
-  ],
-  "notes": "Several pools exhausted inside their windows (guocui, seduction, fengyue, friends, recommend); least-recent items used as before. New bank items: 六月买鞋, 机器助教, 真诚领导, 翻译菜单; training pool grown with 高强间歇.",
   "checks": {
    "grid21_40x4": true,
    "grid21b_40x4": true,
