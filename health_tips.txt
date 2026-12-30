@@ -282,3 +282,4 @@
 2026-12-31|31|蔬菜半盘|每餐蔬菜占半盘|10-health-core 强 (vegetables); Harvard Healthy Eating Plate https://nutritionsource.hsph.harvard.edu/healthy-eating-plate/; strong items all within 14 days, least recently shown; file not re-read this run
 2026-12-31|31|跨年照睡|跨年夜也按平时钟点睡，作息规律比睡多久更要紧|10-health-core 强 item 4 (sleep regularity); Windred et al. 2024, Sleep, UK Biobank https://academic.oup.com/sleep/article/47/1/zsad253/7280269
 2026-12-31|31|少盐少腌|少放盐、少吃腌制食品|10-health-core 强 (salt); WHO salt reduction fact sheet https://www.who.int/news-room/fact-sheets/detail/salt-reduction; strong items all within 14 days, least recently shown
+2026-12-31|31|家人同吃|和家人朋友一起吃饭，真正联系|10-health-core 强 item 5; Holt-Lunstad et al. 2010, PLoS Medicine 7(7):e1000316; strong items all within 14 days, least recently shown

@@ -79,3 +79,6 @@
 2026-12-31 07:23|grid21b.txt|30|年轻风向|no unshown youth_bank item checked this run
 2026-12-31 07:23|grid21b.txt|35|智能游戏|nothing current found
 2026-12-31 07:23|grid21b.txt|39|游戏新闻|no fresh PC game news searched this run
+2026-12-31 08:23|grid21b.txt|30|年轻风向|every checked youth_bank item shown within 5 days
+2026-12-31 08:23|grid21b.txt|35|智能游戏|nothing current found
+2026-12-31 08:23|grid21b.txt|39|游戏新闻|search found no PC RPG news dated within 3 days

@@ -1,5 +1,93 @@
 [
  {
+  "time": "2026-12-31 08:23 (Sydney)",
+  "day_type": "Thursday 31 Dec, New Year's Eve holiday; up by the 8:23 rule (last night not yet synced)",
+  "rules_file": "watch-face-rules.md (modified 2026-12-30 09:27Z) downloaded whole, ends with END OF RULES",
+  "health": {
+   "facets": "computed in code: 7-day vs previous 7 days sleep score +16%, steps +47%, resting HR 62 vs 64 over 28 days, walks on 28, 29 and 30 Dec (about an hour each day); last night not synced",
+   "finding": "睡得更香, 断崖冲坡 (cool day, readiness high), 静息偏低, 连走三天; trend 步数回升"
+  },
+  "weather": {
+   "source": "Open-Meteo daily limit; met.no: cloudy 14-17, wind 23-30 km/h, no rain; air clean",
+   "cell2": "风凉带衫"
+  },
+  "calendar": {
+   "personal": "nothing through 2 Jan",
+   "work": "nothing through 2 Jan",
+   "line1": "work item turn: 期刊大修 (co-authors discussing a major revision)"
+  },
+  "searches": [
+   {
+    "area": "news 3",
+    "query": "ARC NHMRC new funding rule announced December 2026",
+    "used": null,
+    "rejected_because": "nothing new within 14 days"
+   },
+   {
+    "area": "news 2",
+    "query": "university redundancies academics announced late December 2026",
+    "used": null,
+    "rejected_because": "pre-Christmas wave older than 14 days"
+   },
+   {
+    "area": "idiom synonym",
+    "query": "牛角挂书 韦编三绝",
+    "used": "韦编三绝/牛角挂书 (zdic 韦编三绝; 5000yan 牛角挂书, both diligent study)"
+   },
+   {
+    "area": "retire place",
+    "query": "Koala Hospital Port Macquarie visitors",
+    "used": "麦夸里港/考拉医院"
+   },
+   {
+    "area": "recommend",
+    "query": "2025 金马奖 / 柏林 / 戛纳 winners",
+    "used": "我的阳光 (ぼくのお日さま, 2024 Cannes Un Certain Regard)",
+    "rejected_because": "大濛, 地母, 日挂中天 shown within 30 days"
+   },
+   {
+    "area": "game news",
+    "query": "CRPG news December 30 2026",
+    "used": null,
+    "rejected_because": "nothing dated within 3 days"
+   }
+  ],
+  "thoughts": {
+   "fresh": "poem 海换灰衣/风来抚平; 套话翻译 明年再说/永远不说; 怪念头 今年最后/一顿早饭; 冷眼 倒数十秒/全城最齐; 反向鸡汤 年年有欠; 墨菲 跨年必堵; plot 浦岛回乡/房已拆迁; serial ep 5 风没停过/艾斯叫好",
+   "library": "dark story 消防演习/真着火了; story 考古挖到/自己工牌; parallel 重力放假/鞋先飞走; sky 水光潋滟/山色空蒙 (苏轼); grid mantra singles 日日好日 + 元亨利贞; AI tip 任务很大/拆成几步"
+  },
+  "corner": {
+   "circle": [
+    "一元复始",
+    "岁岁平安"
+   ],
+   "corner8": "风来疏竹 / 雁度寒潭 (pair)",
+   "corner1": "令乐",
+   "idiom": "韦编三绝",
+   "explanation": "牛角挂书 (rarer synonym)",
+   "pet": "天道佩恩",
+   "pet_line": "推走旧年"
+  },
+  "scores": [
+   {
+    "item": "all face cells",
+    "score": ">=4",
+    "replaced": "大濛, 日挂中天, 终末旅行, 海兽之子, 宇宙兄弟, 赤色要塞, 迷宫组曲 shown within their windows"
+   }
+  ],
+  "checks": {
+   "40_lines_each_4_cjk": true,
+   "no_traditional": true,
+   "no_repeat_today_same_cell": true,
+   "no_ba_fillers": true,
+   "privacy": true,
+   "jp_py": true,
+   "title_test": true,
+   "information_test": true,
+   "note": "年轻风向, 游戏新闻 and 智能游戏 show their names; jp kanji fixed by hand: 麦夸里港, 重力放假"
+  }
+ },
+ {
   "time": "2026-12-31 07:23 (Sydney)",
   "day_type": "Thursday 31 Dec, New Year's Eve holiday; before he is up (no log entry today, no sleep synced, no steps)",
   "rules_file": "watch-face-rules.md (modified 2026-12-30 09:27Z) downloaded whole, ends with END OF RULES",
@@ -5409,144 +5497,6 @@
    "pet_line": "装晕插队 (Saffron the con artist on a crowded hot beach)"
   },
   "notes": "Thin-bank top-up not done this run; others_bank.txt, goodplace_bank.txt and sky_bank.txt still not created.",
-  "checks": {
-   "grid21_40x4": true,
-   "grid21b_40x4": true,
-   "grid12_8x12": true,
-   "corner_shapes": true,
-   "simplified": true,
-   "no_fillers": true,
-   "guocui_differ": true,
-   "no_dup_cells": true,
-   "no_latin_digits_secrets": true,
-   "privacy_scan": true,
-   "no_same_day_repeat": true,
-   "searches_logged": true,
-   "pairs_10_apart": true
-  }
- },
- {
-  "time": "2026-12-28T00:23:00Z (11:23 run)",
-  "day_type": "Monday public holiday (Boxing Day substitute) -> daycare-day rules; he is up (at the beach with family)",
-  "rules_file": "watch-face-rules.md (modified 2026-12-27 23:48Z) downloaded whole, ends with END OF RULES; new SINGLES rule applied: mantra-singles.txt copied to repo as mantra_singles.txt",
-  "health": {
-   "facets": {
-    "last_night_h": 7.29,
-    "sleep_score_3n": [
-     62,
-     70,
-     77
-    ],
-    "sleep_7d_vs_prev7_pct": -13.1,
-    "deep_7d_vs_prev7_pct": 52.3,
-    "hrv_3n": [
-     50,
-     40,
-     30
-    ],
-    "hrv_28d": 28.7,
-    "ctl": 5.6,
-    "ctl_28d": 7.0,
-    "walk_today_min": 49,
-    "min_ge_110": 13.0,
-    "min_ge_120": 0.1,
-    "days_since_session": 9
-   },
-   "finding": "no real session for 9 days and he is at the beach wanting abs -> 沙滩练腹; sleep score rising three nights -> 睡得渐好; week sleep 13% below previous week -> 今晚补觉; 31 degree afternoon at the beach -> 多带清水; trend deep sleep up -> 深睡渐长",
-   "line1_subtopic": "活动"
-  },
-  "weather": {
-   "source": "Open-Meteo forecast + air quality (us_aqi 45-50); BOM nothing for his area; CFA Total Fire Ban Central Tue 29 Dec",
-   "cell1": "明日禁火",
-   "cell2": "阳光刺眼 (DNI 859-921 W/m2 from noon, cloud under 40; glare turn)",
-   "cell34": "带上墨镜"
-  },
-  "calendar": {
-   "personal": "tomorrow: kids outings and an appointment; official danger holds cell 1",
-   "work": "fetched; no events"
-  },
-  "work": {
-   "gmail_48h": "no important mail",
-   "cell25": "leadership 愿景成画",
-   "cell21": "美不强退 (work facts bank)"
-  },
-  "line3": "hour 11 odd -> BIG NEWS: nothing passes ONLY NEWS THAT TOUCHES HIS LIFE; 听风的蚕 newest (12.27) already shown -> TODAY IN HISTORY 濒危法签 (US Endangered Species Act signed 28 Dec 1973)",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news December 28 2026",
-    "top_results": [
-     "Owlcat isometric sale (older)",
-     "Top upcoming isometric RPGs 2027 list"
-    ],
-    "used": null,
-    "rejected_because": "nothing within 3 days"
-   },
-   {
-    "area": 5,
-    "query": "RPG PC game announced release date December 27 2026",
-    "top_results": [
-     "Tactics Wanderer announced for PC (VGChartz, hours old)",
-     "Sword & Fairy Twin Blades May 2027 (shown)"
-    ],
-    "used": "漫游战棋",
-    "rejected_because": null
-   },
-   {
-    "area": 2,
-    "query": "Australia RBA news December 28 2026",
-    "top_results": [
-     "RBA held 4.85% on 8 Dec; minutes"
-    ],
-    "used": null,
-    "rejected_because": "no decision today or yesterday"
-   },
-   {
-    "area": "world",
-    "query": "錦市場 年末 混雑 12月28日",
-    "top_results": [
-     "Tsukiji year-end crowd articles (2025)"
-    ],
-    "used": null,
-    "rejected_because": "not confirmed for today; used everyday Bund scene"
-   },
-   {
-    "area": "fm",
-    "query": "FM26 tactic December 2026 new tactic download",
-    "top_results": [
-     "FM Scout tactics index (undated)"
-    ],
-    "used": "五后卫制 fallback",
-    "rejected_because": "no post within 14 days"
-   },
-   {
-    "area": "ai",
-    "query": "AI model launch news December 27 2026",
-    "top_results": [
-     "December 2026 trackers; nothing new within 48 h"
-    ],
-    "used": "语境工程 (term of the trade)",
-    "rejected_because": null
-   }
-  ],
-  "thoughts": {
-   "fresh": "photo moment 11:20 sandals on the sand -> 三双凉鞋/替人站岗; poem 礁池捧起/一小片天",
-   "library": "others 爱沙尼亚 (4th New Year item today), good place 撒丁山村 (long-lived villages), sky haiku 下田的人, story 瓶中来信; new plot 三打白骨, new parallel 海浪发号"
-  },
-  "corner": {
-   "circle": [
-    "风和日丽",
-    "神清气爽"
-   ],
-   "corner8": "山光悦鸟/潭影空人 (pair)",
-   "grid_zhenyan": "以柔克刚 + 吃嘛嘛香 (singles)",
-   "corner1": "啸晴",
-   "idiom": "议论风发",
-   "explanation": "谈吐风趣 (gloss: 形容谈论广泛、生动而又风趣)",
-   "pet": "阴森贞子",
-   "pet_line": "井底凉快 (Sadako on a 31 degree day: her well is the coolest place around)"
-  },
-  "notes": "Most small pools have been through their windows; least recently shown or newly written items used (米花之味, 灵能百分, 宇宙巡航 re-shown after their windows could not all be met). No thin-bank item added this run.",
   "checks": {
    "grid21_40x4": true,
    "grid21b_40x4": true,
