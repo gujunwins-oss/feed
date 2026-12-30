@@ -123,7 +123,7 @@
 安宁温泉|Wenquan, Anning, Kunming|CN|9.5|20.7|0.0||
 云南澄江|Fuxian Lake, Chengjiang|CN|10.2|21.3|0.0|抚仙清湖|
 云南弥勒|Mile, Yunnan|CN|10.6|23.2|2.4|红砖艺园|
-云南建水|Jianshui, Yunnan|CN|12.7|24.2|1.6|古井豆腐|
+云南建水|Jianshui, Yunnan|CN|12.7|24.2|1.6|古井豆腐|https://news.qq.com/rain/a/20220313A08RPW00
 云南普洱|Simao, Pu'er|CN|14.1|22.7|0.0|茶山咖啡|
 云南景洪|Jinghong, Xishuangbanna|CN|17.5|26.3|21.6|傣家夜市|
 腾冲和顺|Heshun, Tengchong|CN|9.1|20.5|0.0|侨乡书馆|

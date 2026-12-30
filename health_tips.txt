@@ -271,3 +271,4 @@
 2026-12-30|31|不喝甜饮|不喝含糖饮料，渴了喝白水|10-health-core 强 item 1 (不喝甜饮)
 2026-12-30|31|少吃加工|少吃超加工食品，吃原样食物|10-health-core 强 item 1 (read this run); all strong items inside 14 days, least recently shown chosen
 2026-12-30|31|定时入睡|每天同一时间上床，作息规律|10-health-core 强 item 4 (规律作息); Windred et al. 2024, SLEEP 47(1):zsad253, https://doi.org/10.1093/sleep/zsad253; all strong items inside 14 days, least recently shown chosen
+2026-12-30|31|多吃全谷|用全谷代替精米白面|10-health-core 强 item (whole grains); file not re-read this run, least recently shown strong item from this log chosen
