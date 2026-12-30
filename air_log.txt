@@ -60,3 +60,4 @@
 2026-12-30|08|aqi|us_aqi about 22 (clean); pollen not readable; plain sky shown
 2026-12-30|09|aqi|us_aqi about 22-23 (clean); pollen not read; rain-soon line shown
 2026-12-30|12|aqi|us_aqi about 23-25 (clean); pollen page not readable; gusts near sixty shown
+2026-12-30|13|aqi|us_aqi about 23-25 (clean); pollen not read; gusts above sixty shown

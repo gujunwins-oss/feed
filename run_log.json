@@ -1,5 +1,101 @@
 [
  {
+  "time": "2026-12-30T02:23:00Z (13:23 run)",
+  "day_type": "Wednesday, holiday; up",
+  "rules_file": "watch-face-rules.md (modified 2026-12-29 23:06Z) downloaded whole, ends with END OF RULES",
+  "health": {
+   "facets": "computed in code against his own baselines (sleep, HRV, resting and sleeping HR, respiration, steps, readiness, minutes at or above 100/110/120 from streams of the last 7 days' walks); figures not written here",
+   "finding": "走路太轻 (no minutes at or above 120 in 7 days), 晚饭少油 (cheesy lunch), 睡眠安稳, 昨步近万; trend 呼吸持平"
+  },
+  "weather": {
+   "source": "Open-Meteo forecast and air quality read; BOM warnings read (marine wind only); pollen not read",
+   "cell2": "风急添衣"
+  },
+  "calendar": {
+   "personal": "read: nothing today or tomorrow",
+   "work": "read: nothing today or tomorrow",
+   "line1": "date in another calendar (Islamic), the co-author draft shown at 12:23"
+  },
+  "line3": "听风的蚕 checked: no video newer than 12.29 (shown 10:06); news kinds 6 and 7 searched, nothing passes; spell turn",
+  "searches": [
+   {
+    "area": "news 6",
+    "query": "Victoria land tax rental property change announced December 2026",
+    "top_results": [
+     "SRO: changes to state taxes Nov 2025",
+     "SRO: tax relief amendment act 2026 (older)"
+    ],
+    "used": null,
+    "rejected_because": "nothing announced within 14 days"
+   },
+   {
+    "area": "news 7",
+    "query": "childcare subsidy parental leave change 1 January 2027 Australia",
+    "top_results": [
+     "Services Australia: 3 Day Guarantee (Jan 2026)",
+     "ACECQA CCS activity test"
+    ],
+    "used": null,
+    "rejected_because": "no new change within 14 days"
+   },
+   {
+    "area": "retire check",
+    "query": "潮州 广济桥 湘子桥 古城",
+    "top_results": [
+     "maigoo 潮州广济桥文物旅游景区",
+     "chinadaily 2021"
+    ],
+    "used": "潮州古城|湘子古桥",
+    "rejected_because": null
+   },
+   {
+    "area": "game 39",
+    "query": "RPG PC release date announced December 29 2026",
+    "top_results": [
+     "Gematsu: Arisen Force Vonimir 18 Jan 2027 (already shown)",
+     "RPG Site: Elements Destiny 8 Dec"
+    ],
+    "used": null,
+    "rejected_because": "nothing within 3 days not already shown"
+   }
+  ],
+  "thoughts": {
+   "fresh": "poem 她爬上去/天往后退 (12:30 moment); 怪念头 零比零时/人人都赢 (12:42 moment); 冷眼 娃娃机前/被抓的人; 魔鬼辞典 室内乐园/付费放电; 反向鸡汤 条条都堵; 墨菲 拍照必眨; serial ep 5 桂爬顶层/蒂法击掌 (12:31 moment)",
+   "library": "dark story 寿衣打折/买一送一; sky 荚状云现/像艘飞碟; plot 孟母三迁/学区涨价; parallel 鬼也怕黑/点灯睡觉; story 猎人迷路/鹿来指路"
+  },
+  "corner": {
+   "circle": [
+    "知足常乐",
+    "清静无为"
+   ],
+   "corner8": "御风而行 / 日进斗金 (singles)",
+   "grid_mantra": "光照云表 / 宝铎含风 (pair)",
+   "corner1": "威朴",
+   "idiom": "拳拳盛意",
+   "explanation": "真心厚意",
+   "pet": "祁同伟伟",
+   "pet_line": "逆风也上"
+  },
+  "scores": [
+   {
+    "item": "all content cells",
+    "score": ">=4",
+    "replaced": "睡眠够用 -> 睡眠安稳 (够 missing in Japanese font); 日進闘金 corrected by hand to 斗 in corner8.txt; many bank items inside repeat windows skipped; 游戏新闻 shows its name"
+   }
+  ],
+  "checks": {
+   "40_lines_each_4_cjk": true,
+   "no_traditional": true,
+   "no_repeat_today_same_cell": true,
+   "no_ba_fillers": true,
+   "privacy": true,
+   "jp_py": true,
+   "title_test": true,
+   "interests_file": "not read this run; picks checked against repo logs only",
+   "note": "宿敌系统 (AI in games) reused within 21 days rather than leave a health cell in the game box"
+  }
+ },
+ {
   "time": "2026-12-30T01:23:00Z (12:23 run)",
   "day_type": "Wednesday, holiday; up",
   "rules_file": "watch-face-rules.md (modified 2026-12-29 23:06Z) downloaded whole, ends with END OF RULES",
@@ -6320,182 +6416,6 @@
    }
   ],
   "notes": "Banks exhausted within windows for when-to-buy, AI jobs, AI-prof, eating tricks, health truths: least recent used; new items added to eating_trick_bank (吃饭关屏) and leadership_bank (伦理领导). Training pool round complete: new round started at 塔巴塔式.",
-  "checks": {
-   "grid21_40x4": true,
-   "grid21b_40x4": true,
-   "grid12_8x12": true,
-   "corner_shapes": true,
-   "simplified": true,
-   "no_fillers": true,
-   "no_dup_cells": true,
-   "guocui_differ": true,
-   "no_latin_digits_secrets": true,
-   "pairs_10_apart": true,
-   "privacy_scan": true,
-   "searches_logged": true
-  }
- },
- {
-  "time": "2026-12-27T04:23:00Z (15:23 run)",
-  "day_type": "Sunday -> home-day rules",
-  "wake_gate": "UP (logs dated today; sleep synced)",
-  "rules_file": "watch-face-rules.md (modified 2026-12-26 07:04Z) downloaded whole, ends with END OF RULES",
-  "health": {
-   "facets": {
-    "sleep_7d_vs_prev7_pct": -17.3,
-    "hrv_7d_vs_prev7_pct": 66.5,
-    "rhr_7d_vs_prev7_pct": -3.6,
-    "stress_index_7d_vs_prev7_pct": -8.3,
-    "steps_7d_vs_prev7_pct": 2.5,
-    "readiness_today": 88,
-    "last_session": "walk 26 Dec; no new activity"
-   },
-   "finding": "recovery well above own baseline -> 状态在线; still hungry after a cured-meat picnic lunch -> 加份水果, 晚饭清淡; weekly sleep short, night feeder -> 九点熄灯; trend rotates to resting HR (-3.6%, under 5%) -> 静息持平",
-   "line1_subtopic": "恢复"
-  },
-  "weather": {
-   "source": "Open-Meteo forecast (retry after rate limit) and air quality; BOM Vic: Gippsland floods only; CFA Central moderate, no TFB",
-   "cell2": "紫外很强 (UV 8.8 at 15:00; UV turn after glare)",
-   "cell34": "强光护眼 (DNI 724-826 W/m2, cloud 13-40%)",
-   "pollen": "not read"
-  },
-  "calendar": {
-   "personal": "today's outings already started; nothing tomorrow -> calendar form 埃塞 (Ethiopian 4/18)",
-   "work": "fetched; no events"
-  },
-  "work": {
-   "gmail_48h": "no inbox mail in 48 h",
-   "cell25": "leadership 放任最差 (least recent)"
-  },
-  "line3": "hour 15 -> BIG NEWS; 听风的蚕 has no new video; alternation gives day's top story: Kyiv strikes after the ceasefire (AP + Euronews, 26 Dec) -> 基辅遭袭",
-  "searches": [
-   {
-    "area": 2,
-    "query": "world news December 27 2026 / top news December 26 2026 Reuters AP",
-    "top_results": [
-     "AP Top Stories 26 Dec",
-     "Euronews bulletin 26 Dec"
-    ],
-    "used": "基辅遭袭",
-    "rejected_because": null
-   },
-   {
-    "area": 5,
-    "query": "isometric CRPG news this week December 2026",
-    "top_results": [
-     "Revenge of the Firstborn (shown)",
-     "turnbasedlovers Dec 2026 lists"
-    ],
-    "used": null,
-    "rejected_because": "nothing new within 3 days"
-   },
-   {
-    "area": 5,
-    "query": "RPG game announcement release date December 27 2026",
-    "top_results": [
-     "RPGamer round-up 13-20 Dec",
-     "Sword & Fairy Twin Blades (shown)"
-    ],
-    "used": null,
-    "rejected_because": "already shown"
-   },
-   {
-    "area": "world",
-    "query": "哈尔滨冰雪大世界 2026 开园",
-    "top_results": [
-     "新华网 16 Dec 2026: 28th Ice-Snow World opens"
-    ],
-    "used": "哈市冰雪/冰雕满园",
-    "rejected_because": null
-   },
-   {
-    "area": "nearby",
-    "query": "Bellarine mini golf Wallington",
-    "top_results": [
-     "Bellarine Adventure Golf (Visit Geelong Bellarine)"
-    ],
-    "used": "沃灵顿镇/迷你高球",
-    "rejected_because": null
-   },
-   {
-    "area": "work",
-    "query": "university redundancies hiring December 2026",
-    "top_results": [
-     "THE pre-Christmas redundancy wave (2 Dec)",
-     "Nottingham (9 Dec)"
-    ],
-    "used": null,
-    "rejected_because": "older than 14 days"
-   },
-   {
-    "area": "ai",
-    "query": "AI model release announced December 26 2026",
-    "top_results": [
-     "TechTarget 21 Dec: Gemini Helium and Titanium"
-    ],
-    "used": "网安模型",
-    "rejected_because": null
-   },
-   {
-    "area": "fm",
-    "query": "FM27 tactic download December 2026 fmscout",
-    "top_results": [
-     "Central Lock 4-2-2-2 (1 Dec)"
-    ],
-    "used": null,
-    "rejected_because": "older than 14 days -> classic 四三三阵"
-   },
-   {
-    "area": "youth",
-    "query": "适我主义 年轻人 消费 含义",
-    "top_results": [
-     "chinanews 13 Jul 2026 (no definition)"
-    ],
-    "used": null,
-    "rejected_because": "meaning not confirmed -> 幽灵岗位 instead"
-   },
-   {
-    "area": "recommend",
-    "query": "第62届金马奖 最佳剧情片",
-    "top_results": [
-     "大濛 won best feature"
-    ],
-    "used": null,
-    "rejected_because": "mainland form 大蒙 ambiguous on the watch"
-   }
-  ],
-  "thoughts": {
-   "fresh": "poem 树影伸手/够到车门; 魔鬼辞典 家族聚会/近况答辩; 怪念头 (photo 13:29) 红桌布上/面包开会; 冷眼 烧烤区里/没人烧烤; singles 后人交费, 刚坐蚁来; plot 守株待兔/兔子外卖; pet line 瞄准海鸥",
-   "library": "story 恶龙退休 (3rd run); parallel 两个月亮 (3rd); others/places/cloud kept by schedule",
-   "live": "moments.md 13:29 used"
-  },
-  "corner": {
-   "circle": [
-    "家和事兴",
-    "吉人天相"
-   ],
-   "corner8": "随遇而安/怡然自得",
-   "corner1": "勇悦",
-   "idiom": "兔丝燕麦",
-   "explanation": "有名无实",
-   "pet": "悍匪贝丝",
-   "pet_line": "瞄准海鸥 (Space Beth guards the picnic from the gulls with her long gun)",
-   "zhenyan": "淡泊明志/宁静致远"
-  },
-  "scores": [
-   {
-    "item": "all cells",
-    "score": "4-5",
-    "replaced": [
-     "年货人潮 (shown 26 Dec)",
-     "欢乐时光 (ambiguous common phrase) -> 夜以继日",
-     "several RECOMMEND, anime and song picks already shown within their windows",
-     "恢复满格, 身体回血, 多喝白水 (shown within 24 h)",
-     "师走廿七 (shown today) -> 埃塞十八"
-    ]
-   }
-  ],
-  "notes": "Pools exhausted inside windows for when-to-buy, AI jobs, AI-prof, eating tricks, leadership: least-recent used. No youth item outside 5 days with a confirmed meaning: least recent 幽灵岗位.",
   "checks": {
    "grid21_40x4": true,
    "grid21b_40x4": true,

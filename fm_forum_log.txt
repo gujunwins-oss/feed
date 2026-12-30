@@ -65,3 +65,4 @@
 2026-12-30|四一二三|classic formation 4-1-2-3 (one holding midfielder, two eights, front three); DLP newest video already shown, next 11 days old; no FM tactic post within 14 days found|fallback
 2026-12-30|肋部进攻|classic attacking idea (half-space attacks); FM tactic search 30 Dec 11:23 found only undated fmscout file lists, nothing dated within 14 days|fallback
 2026-12-30|压迫陷阱|classic FM tactic idea (pressing trap); newest DLP video (Playmaking Wing Back, 13 h) already shown today as 组织翼卫|fallback
+2026-12-30|两翼齐飞|classic tactic idea (attack down both wings); no new FM tactic post found this run|classic

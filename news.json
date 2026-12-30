@@ -1,48 +1,56 @@
 {
- "updated": "2026-12-30T01:23:00Z",
+ "updated": "2026-12-30T02:23:00Z",
  "day_type": "Wednesday, family holiday (up since 07:45)",
  "health_status": "ok",
  "items": [
   {
-   "title": "恩稿待读",
+   "title": "回历二十",
    "area": "1",
-   "category": "work",
-   "source": "Gmail (co-author draft waiting)",
+   "category": "calendar",
+   "source": "convertdate (Islamic 20 Rajab 1448)",
    "url": "",
-   "why": "a co-author's draft is waiting for his reading; shown in turn with the date"
+   "why": "no event due today; date in another calendar"
   },
   {
-   "title": "大风关窗",
+   "title": "风急添衣",
    "area": "2",
    "category": "weather",
    "source": "Open-Meteo",
    "url": "",
-   "why": "gusts near sixty through the afternoon"
+   "why": "gusts above sixty and a cool afternoon"
   },
   {
-   "title": "不会提问|让它问你",
+   "title": "太上台星/应变无停",
    "area": "3",
-   "category": "AI tip",
-   "source": "ai_pair_bank.txt",
+   "category": "spell",
+   "source": "spell_bank (净心神咒)",
    "url": "",
-   "why": "no new 听风的蚕 video and no news that passes; AI tip turn after a spell"
+   "why": "no new video or news that passes; spell turn"
   },
   {
-   "title": "塔维拉镇|古桥盐田",
+   "title": "潮州古城/湘子古桥",
    "area": "7",
    "category": "retirement place",
    "source": "retire_places.txt",
-   "url": "https://www.lonelyplanet.com/points-of-interest/ponte-romana/475196",
-   "why": "warm, stable town with an old bridge and salt pans"
+   "url": "https://m.maigoo.com/citiao/3938.html",
+   "why": "warm, stable place; the old Guangji (Xiangzi) bridge"
   },
   {
-   "title": "强度偏低|能上强度|深睡略少|走路达标|步数回升",
-   "area": "11-15",
+   "title": "走路太轻",
+   "area": "19",
    "category": "health",
    "source": "intervals.icu",
    "url": "",
-   "why": "no minutes at or above 120 in seven days of walks; readiness high; deep sleep a little under his usual share; steps up on the week before"
+   "why": "walks every day but almost no minutes at high heart rate in 7 days"
+  },
+  {
+   "title": "桂爬顶层/蒂法击掌",
+   "area": "serial",
+   "category": "day serial",
+   "source": "今日",
+   "url": "",
+   "why": "episode 5 from today's moment"
   }
  ],
- "text": "恩稿待读\n大风关窗\n不会提问\n让它问你\n世界何事\n算命先生\n塔维拉镇\n画饼充饥\n尾迹久留\n风会计费\n强度偏低\n能上强度\n深睡略少\n走路达标\n步数回升\n没算到雨\n古桥盐田\n饼送外卖\n高空潮湿\n帆船破产\n门框划船\n深蹲开髋\n健身竞速\n空档就练\n想象海边\n全城停电\n釜底抽薪\n枕上眼罩\n癫笑小丑\n百代过客\n放假照起\n番茄炖鱼\n夏吃素面\n天气护身\n菜条蘸酱\n镜子还亮\n琼岛春阴\n替我补觉\n娃比我疯\n时光如客\n打折消息\n省钱秘籍\n省时妙招\n大风拍门\n艾斯冰封\n因材施教\n风没颜色\n孩子放假\n道海呈祥\n磨刀误工\n问卡近况\n露天电影\n情场招数\n又纯又欲\n钉入长钉\n因钱施教\n全靠树演\n父母加班\n行云流水\n扫地必风\n教授职场\n智能治学\n脑内工具\n谈判技巧\n工作提醒\n鱼王鱼王\n读清平调\n应景配歌\n新人新歌\n小区观鸟\n智能技巧\n交给机器\n智能新闻\n科技硬件\n智能游戏\n灵笼灵笼\n拖延厨师\n压迫陷阱\n游戏新闻\n魔界村村\n"
+ "text": "回历二十\n风急添衣\n太上台星\n应变无停\n世界何事\n寿衣打折\n潮州古城\n孟母三迁\n荚状云现\n鬼也怕黑\n走路太轻\n晚饭少油\n睡眠安稳\n昨步近万\n呼吸持平\n买一送一\n湘子古桥\n学区涨价\n像艘飞碟\n点灯睡觉\n抱娃深蹲\n跪坐伸踝\n冲刺间歇\n默认一套\n全身扫描\n猎人迷路\n夏草梦迹\n她爬上去\n祁同伟伟\n拳拳盛意\n天天走动\n番茄虾仁\n冷水踏步\n天气护身\n细嚼慢咽\n鹿来指路\n借刀杀人\n天往后退\n逆风也上\n真心厚意\n打折消息\n省钱秘籍\n省时妙招\n桂爬顶层\n蒂法击掌\n室内乐园\n零比零时\n娃娃机前\n光照云表\n条条都堵\n给婷拜年\n香肠烧烤\n情场招数\n隐藏巨乳\n双鱼比目\n付费放电\n人人都赢\n被抓的人\n宝铎含风\n拍照必眨\n教授职场\n智能治学\n脑内工具\n谈判技巧\n工作提醒\n春江水暖\n梦天梦天\n应景配歌\n新人新歌\n一人公司\n智能技巧\n交给机器\n智能新闻\n科技硬件\n宿敌系统\n银之匙匙\n直塞保安\n两翼齐飞\n游戏新闻\n巫术巫术"
 }
