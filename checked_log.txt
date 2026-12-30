@@ -108,3 +108,5 @@
 2026-12-31 00:23|接近终点|https://movie.douban.com/awards/cannes/78/nominees (2025 Cannes Jury Prize, Sirât)
 2026-12-31 05:23|广东开平/田间碉楼 -> 稻田塔楼|https://whc.unesco.org/en/list/1112 (Kaiping Diaolou and Villages, towers among rice fields)
 2026-12-31 05:23|黄发台背/庞眉皓发|https://www.zdic.net/hant/庞眉 ; https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=25555
+2026-12-31 06:23|光风霁月/冰壶秋月|https://www.zdic.net/hant/光风霁月 ; 冰壶秋月 汉典: 比喻品德清白廉洁
+2026-12-31 06:23|马德拉岛/水渠步道|https://en.wikipedia.org/wiki/Levada (Madeira levada walks)

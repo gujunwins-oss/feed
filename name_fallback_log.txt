@@ -73,3 +73,6 @@
 2026-12-31 05:23|grid21b.txt|30|年轻风向|every A-F youth_bank item shown within 5 days; bank needs refresh (Monday)
 2026-12-31 05:23|grid21b.txt|39|游戏新闻|no PC RPG news within 3 days not already shown
 2026-12-31 05:23|grid21b.txt|35|智能游戏|nothing current within 60 days
+2026-12-31 06:23|grid21b.txt|30|年轻风向|every usable youth_bank item shown within 5 days; rest marked 待核 or group H
+2026-12-31 06:23|grid21b.txt|39|游戏新闻|no fresh PC RPG news searched this run
+2026-12-31 06:23|grid21b.txt|35|智能游戏|nothing current within 60 days
