@@ -276,3 +276,6 @@
 2026-12-30|31|大麦掺饭|煮饭时掺一把大麦等全谷|10-health-core 强 (whole grains); strong items all within 14 days, least recently shown chosen; file not re-read this run
 2026-12-30|31|定时起床|每天同一时间起床|10-health-core 强 (regular sleep timing); Windred et al. 2024 Sleep 47(1) zsad253 https://doi.org/10.1093/sleep/zsad253; strong items all within 14 days, least recently shown; file not re-read this run
 2026-12-30|31|吃到八分|吃到八分饱就放下筷子|10-health-core 强 (portion, hara hachi bu); strong items all within 14 days, least recently shown chosen; file not re-read this run
+2026-12-31|31|喂奶暗灯|夜里喂奶只开暗灯，强光会压住褪黑素|https://pubmed.ncbi.nlm.nih.gov/7434030/ (Lewy et al. 1980, Science: bright light suppressed nocturnal melatonin)
+2026-12-31|32|深睡在前|深睡多在前半夜|https://www.sleepfoundation.org/stages-of-sleep
+2026-12-31|35|梦在后半|做梦睡眠在后半夜更长|https://www.sleepfoundation.org/stages-of-sleep

@@ -1,5 +1,80 @@
 [
  {
+  "time": "2026-12-31 00:23 (Sydney)",
+  "day_type": "Thursday 31 Dec, holiday; MIDNIGHT RUN (first one)",
+  "rules_file": "watch-face-rules.md (modified 2026-12-30 09:27Z) downloaded whole, ends with END OF RULES",
+  "health": {
+   "facets": "computed in code from intervals.icu: last 7 nights avg about 7.1 h, no debt; resting HR 58 on the last full day, below the 28-day mean; steps high on 28 and 29 Dec; readiness 89 vs 80 usual; sleep score 7-day mean up about 16% on the week before; deep sleep share up 18%",
+   "finding": "七夜睡足, 静息回落, 步数连高, 恢复满格; trend 睡质渐好 (sleep score)"
+  },
+  "weather": {
+   "source": "Open-Meteo daily limit; met.no read: cloudy, about 13 degrees, light wind, no rain",
+   "cell2": "云厚无雨"
+  },
+  "calendar": {
+   "line1": "midnight rule: new date in another calendar, 师走卅一 (Japanese old month name); calendars and Gmail not read this run (no work or appointments at night)"
+  },
+  "searches": [
+   {
+    "area": "night fact",
+    "query": "wombats nocturnal cube-shaped poo fact",
+    "used": "袋熊夜出/便便方形 (CSIRO)"
+   },
+   {
+    "area": "line 7/17 night sight",
+    "query": "Abbey Caves Whangarei glow worms",
+    "used": "旺阿雷港/洞里萤光"
+   },
+   {
+    "area": "idiom synonym",
+    "query": "落月屋梁 暮云春树",
+    "used": "落月屋梁/暮云春树"
+   },
+   {
+    "area": "sleep facts",
+    "query": "deep sleep first half of night REM; light suppresses melatonin",
+    "used": "深睡在前, 梦在后半, 喂奶暗灯"
+   },
+   {
+    "area": "recommend",
+    "query": "2025 戛纳 获奖 中文片名",
+    "used": "接近终点"
+   }
+  ],
+  "moon": "PyEphem: moonrise 00:45 AEDT, 52% lit (last quarter 16:59 AEDT); cloud cover high, so 9/19 = 半月东升/零点三刻 and the poem 云把月亮/藏进口袋",
+  "corner": {
+   "circle": [
+    "清静无为",
+    "高枕无忧"
+   ],
+   "corner8": "长烟一空 / 皓月千里 (moon pair)",
+   "grid_mantra": "天长地久 / 到彼岸去 (singles)",
+   "corner1": "无月",
+   "idiom": "落月屋梁",
+   "explanation": "暮云春树 (rarer synonym)",
+   "pet": "腹黑维斯",
+   "pet_line": "我替你醒"
+  },
+  "scores": [
+   {
+    "item": "all face cells",
+    "score": ">=4",
+    "replaced": "睡美人醒, 影子值班, 凿壁 plot, 嫦娥 plot, 白日之下, 枯叶 (inside windows); jp.py hand fixes: 皓月千里, 醒来放假, 満格才圓, 脚趾放鬆, 鬆開眉頭"
+   }
+  ],
+  "checks": {
+   "40_lines_each_4_cjk": true,
+   "no_traditional": true,
+   "no_repeat_vs_last_run": true,
+   "no_ba_fillers": true,
+   "privacy": true,
+   "jp_py": true,
+   "title_test": true,
+   "information_test": true,
+   "note": "midnight rule: news, work, money, AI, football, game news and youth cells written as their names; interests file, 10-health-core.md, poem-style-guide.md, humor-bank.md, festivals.md not re-read this run; beauty, fengyue, guocui pools exhausted within their windows, least recent used"
+  }
+ },
+ {
   "time": "2026-12-30 21:23 (Sydney)",
   "day_type": "Wednesday, holiday; up",
   "rules_file": "watch-face-rules.md (modified 2026-12-30 09:27Z) downloaded whole, ends with END OF RULES",
@@ -5661,187 +5736,6 @@
    "no_fillers": true,
    "no_dup_cells": true,
    "no_same_day_repeat": true,
-   "guocui_differ": true,
-   "no_latin_digits_secrets": true,
-   "privacy_scan": true,
-   "searches_logged": true,
-   "pairs_10_apart": true
-  }
- },
- {
-  "time": "2026-12-27T20:23:00Z (07:23 run)",
-  "day_type": "Monday (holiday week) -> daycare-day rules; FIRST RUN AFTER HE IS UP",
-  "wake_gate": "UP: today's wellness has last night's sleep (sleepSecs present); health-folder logs updated 07:19-07:20",
-  "rules_file": "watch-face-rules.md (modified 2026-12-27 09:25Z) downloaded whole, ends with END OF RULES",
-  "health": {
-   "facets": {
-    "last_night_h": 7.29,
-    "deep_share": 0.11,
-    "rem_share": 0.22,
-    "sleep_7d_vs_prev7_pct": -9.5,
-    "hrv_7d_vs_prev7_pct": 54.3,
-    "restingHR_7d_vs_prev7_pct": 0.5,
-    "stress_index_7d_vs_prev7_pct": -11.8,
-    "steps_7d_vs_prev7_pct": 3.0,
-    "ctl": 5.4,
-    "ctl_peak42": 8.6,
-    "days_since_walk": 2,
-    "days_since_strength": 9
-   },
-   "finding": "sleep verdict 睡足七时 (7.3 h, deep share normal for him); stress index down -> 压力回落; fitness below its 42-day peak -> 体能下滑; hot afternoon -> 趁凉推车; trend rotates to resting HR (+0.5%) -> 心率持平",
-   "line1_subtopic": "睡眠"
-  },
-  "weather": {
-   "source": "Open-Meteo forecast rate-limited -> api.met.no: cloudy morning, clear from 13:00, about 32 C at 17:00, clear-sky UV 12 at 13:00; air us_aqi 34-50 (Open-Meteo air API); CFA Central: today MODERATE, Tuesday 29 Dec EXTREME, no TFB; BOM Vic: marine wind and Gippsland flood items only",
-   "cell1": "明日火险 (official danger, every run)",
-   "cell2": "阳光刺眼 (glare turn: cloud ~10% at midday in midsummer; radiation variable unavailable from met.no, estimated)",
-   "cell34": "涂防晒霜 (UV 8+)"
-  },
-  "calendar": {
-   "personal": "Tue 29 Dec kids items and a personal session; fire danger keeps cell 1",
-   "work": "fetched; no events"
-  },
-  "work": {
-   "gmail_48h": "no important mail (Otter digest, ANZAM notice, IT held mail, forum digest); no Scholar alerts",
-   "cell25": "leadership 授权赋能 (least recent)",
-   "cell21": "康奈换帅 (AACSB People and Places, 21 Dec 2026)"
-  },
-  "line3": "hour 7 odd -> BIG NEWS: nothing passes; 听风的蚕 newest already shown; almanac has only 沐浴 (shown) -> TODAY IN HISTORY 南澳建立 (1836; wikimedia feed 429, en REST feed read)",
-  "deals": "first run after up: shopping-list.md has no 等打折 lines and 【缺】 checks are Wednesday-only; OzBargain popular 24 h read, no standout in his kinds -> when-to-buy 六月买鞋",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news December 2026",
-    "top_results": [
-     "Owlcat Isometric Sale 2026 (sale, excluded)",
-     "Top 10 upcoming isometric RPGs 2027",
-     "Swordhaven roadmap (June 2025, stale)"
-    ],
-    "used": null,
-    "rejected_because": "nothing new within 3 days"
-   },
-   {
-    "area": 5,
-    "query": "RPG PC game announced release date news December 27 2026",
-    "top_results": [
-     "Wardens of Avalon (shown)",
-     "Sword & Fairy Twin Blades (shown)",
-     "Arisen Force: Vonimir (action, shown)"
-    ],
-    "used": null,
-    "rejected_because": "shown within 14 days"
-   },
-   {
-    "area": 5,
-    "query": "PC RPG strategy game news announced December 26 OR 27 2026 Steam",
-    "top_results": [
-     "Turn Based Lovers new turn-based RPGs 19 Dec 2026",
-     "Vaunted (26 Mar 2026)"
-    ],
-    "used": "英雄更新 (HoMM Olden Era final 2026 update, 17 Dec)",
-    "rejected_because": null
-   },
-   {
-    "area": 2,
-    "query": "Australia news December 28 2026",
-    "top_results": [
-     "Somalia bombing",
-     "Chile drought",
-     "Gaza sewage"
-    ],
-    "used": null,
-    "rejected_because": "fails ONLY NEWS THAT TOUCHES HIS LIFE"
-   },
-   {
-    "area": "ai",
-    "query": "AI model released December 27 2026",
-    "top_results": [
-     "fourweekmba 7 models in 11 days",
-     "thursdai Dec releases"
-    ],
-    "used": "万事问机 (term)",
-    "rejected_because": "no unshown story within 48 h"
-   },
-   {
-    "area": "nearby",
-    "query": "Geelong Bellarine what's on this week school holidays December 2026",
-    "top_results": [
-     "Visit Geelong Bellarine school holidays",
-     "NYE guide 9 Dec 2026"
-    ],
-    "used": "波塔灵顿|坐船进城",
-    "rejected_because": null
-   },
-   {
-    "area": "work",
-    "query": "university job cuts OR hiring business school professors announced December 2026",
-    "top_results": [
-     "AACSB People and Places 21 Dec 2026",
-     "THE Nov cuts (3 Dec 2025, old)"
-    ],
-    "used": "康奈换帅",
-    "rejected_because": null
-   },
-   {
-    "area": "song",
-    "query": "杭盖乐队 希格希格 歌曲",
-    "top_results": [
-     "last.fm 杭盖 Drinking Song",
-     "last.fm 杭盖乐队 乌兰巴托的夜"
-    ],
-    "used": "乌兰巴托",
-    "rejected_because": null
-   },
-   {
-    "area": "recommend",
-    "query": "2025 金马奖 最佳剧情片 得主",
-    "top_results": [
-     "大濛 (2025)",
-     "善男信女 (2026)"
-    ],
-    "used": null,
-    "rejected_because": "both shown within 30 days; least-recent 借命而生 used"
-   }
-  ],
-  "thoughts": {
-   "fresh": "photo moment 07:19 -> 林做闹钟/不设贪睡; couplet 云叠好被/天光赤脚; 套话 收到收到/没有打开; 冷眼 节日放假/快递没放; 反向鸡汤 忍一时疯; pet line 换我喂奶",
-   "library": "plot 伊卡洛斯/涂了防晒; sky old line 日光下澈/影布石上 (柳宗元 小石潭记); story 数羊百只 run 4 of 4; parallel 风能存着 run 2 of 3; 别人活法 and 落脚 keep the morning pair until noon",
-   "live": "moments.md 07:19 used"
-  },
-  "corner": {
-   "circle": [
-    "心想事成",
-    "笑口常开"
-   ],
-   "corner8": "包罗天地/养育群生",
-   "corner1": "震香",
-   "idiom": "名从主人",
-   "explanation": "主人定名 (gloss: 东西叫什么由主人说了算)",
-   "pet": "甜葛丽特",
-   "pet_line": "换我喂奶 (Gretel of Black Lagoon, who swaps identities with her twin, offers to take the feeding shift)",
-   "zhenyan": "天朗气清/惠风和畅"
-  },
-  "scores": [
-   {
-    "item": "all cells",
-    "score": "4-5",
-    "replaced": [
-     "恢复够好 (shown in 24 h) -> 压力回落",
-     "many bank picks within their windows (17 runs a day exhaust young banks): least-recent used (借命而生, 夏日山中, 宇宙兄弟, 豆豉蒸鱼, 天外魔境, 易得不珍, 布里丹驴)",
-     "穿鞋就算 -> 垫子铺着",
-     "偷梁换柱 chosen so 国粹 A and B differ (金蝉脱壳 shared 蝉 with 蝉声入岩)"
-    ]
-   }
-  ],
-  "notes": "06-happiness-interests.md still not found in AI Persona folder; Monday bank refreshes not done this run (banks still small: when-to-buy 9, eating 13, AI jobs 15, training pool 16). 吃饱再逛 excluded (retracted study).",
-  "checks": {
-   "grid21_40x4": true,
-   "grid21b_40x4": true,
-   "grid12_8x12": true,
-   "corner_shapes": true,
-   "simplified": true,
-   "no_fillers": true,
-   "no_dup_cells": true,
    "guocui_differ": true,
    "no_latin_digits_secrets": true,
    "privacy_scan": true,

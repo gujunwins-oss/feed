@@ -102,3 +102,7 @@
 2026-12-30 20:23|巴瑟尔顿/木桥入海|https://en.wikipedia.org/wiki/Busselton_Jetty ; https://www.busselton.wa.gov.au/discover/tourism/busselton-jetty.aspx
 2026-12-30 21:23|福建东山/风动奇石|https://gs.ctrip.com/html5/you/sight/334/140554.html
 2026-12-30 21:23|枕石漱流/山栖谷饮|https://chinesenotes.com/words/153126.html ; https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=11215
+2026-12-31 00:23|旺阿雷港/洞里萤光|https://www.lonelyplanet.com/new-zealand/northland-and-the-bay-of-islands/whangarei/attractions/abbey-caves/a/poi-sig/1159879/362736 (Abbey Caves full of glowworms)
+2026-12-31 00:23|落月屋梁/暮云春树|chengyu.txt gloss (怀念朋友); https://en.5000yan.com/chinese-idioms/evening-clouds-spring-trees.html (longing for a distant friend)
+2026-12-31 00:23|袋熊夜出/便便方形|https://www.csiro.au/en/news/All/Articles/2022/July/10-things-about-wombats
+2026-12-31 00:23|接近终点|https://movie.douban.com/awards/cannes/78/nominees (2025 Cannes Jury Prize, Sirât)
