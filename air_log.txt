@@ -70,3 +70,4 @@
 2026-12-31 07:23|air|空气干净 (us_aqi about 50, not shown)
 2026-12-31|08|air|us_aqi about 50, clean
 2026-12-31|09|air|us_aqi about 51, not worth showing
+2026-12-31|10|air|空气一般 (not shown)

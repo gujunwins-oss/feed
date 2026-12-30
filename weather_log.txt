@@ -64,3 +64,4 @@
 2026-12-31 07:23|line2 云厚风凉 (Open-Meteo daily limit, met.no: cloudy, about 13-17 degrees, wind 23-30 km/h, no rain; BOM: marine wind only)
 2026-12-31 08:23|met.no (Open-Meteo daily limit): cloudy, cool, wind 23-30 km/h, no rain|风凉带衫
 2026-12-31 09:23|met.no (Open-Meteo daily limit): overcast, about 15-17 degrees, wind 23-28 km/h, no rain; air clean|云遮凉爽
+2026-12-31 10:23|line2|午后露日|met.no (Open-Meteo daily limit): overcast to 13:00 then about half cloud 14:00, 16-17 degrees, wind 24-30 km/h, no rain; air us_aqi 52

@@ -1,5 +1,87 @@
 [
  {
+  "time": "2026-12-31 10:23 (Sydney)",
+  "day_type": "Thursday 31 Dec, New Year's Eve holiday; up, last night synced",
+  "rules_file": "watch-face-rules.md (modified 2026-12-30 09:27Z) downloaded whole, ends with END OF RULES",
+  "health": {
+   "facets": "computed in code: HRV 7-day mean far above its 28-day level, readiness 88; sleep 7-day mean +6 percent on the week before; REM share up about a fifth; resting HR 7-day mean up under 5 percent; steps 7-day mean +41 percent; no strength session for 12 days; no session yet today",
+   "finding": "恢复充沛, 午前快走, 做梦变长, 力量久停; trend 睡眠渐长"
+  },
+  "weather": {
+   "source": "Open-Meteo daily limit; met.no overcast then half cloud after 14:00, wind 24-30 km/h, no rain; air us_aqi 52",
+   "cell2": "午后露日"
+  },
+  "calendar": {
+   "personal": "nothing through 2 Jan",
+   "work": "nothing through 2 Jan; no new important mail",
+   "line1": "festival preview 明日元旦"
+  },
+  "searches": [
+   {
+    "area": "news 1",
+    "query": "AI model release announced December 30 2026",
+    "used": null,
+    "rejected_because": "trackers list nothing dated after 24 Dec"
+   },
+   {
+    "area": "news 4",
+    "query": "superannuation changes 1 January 2027 Australia announced",
+    "used": null,
+    "rejected_because": "no new rule within 14 days"
+   },
+   {
+    "area": "game news",
+    "query": "PC RPG news December 30 2026 announced release date",
+    "used": null,
+    "rejected_because": "only items already shown or older"
+   },
+   {
+    "area": "retire place",
+    "query": "Cape Byron Lighthouse Byron Bay walk",
+    "used": "拜伦湾镇/海角灯塔"
+   },
+   {
+    "area": "idiom synonym",
+    "query": "倚马千言 立马万言 成语 意思",
+    "used": "立马万言/倚马千言 (both: writes fast, quick talent)"
+   }
+  ],
+  "thoughts": {
+   "fresh": "poem 小手合拢/藏住早安; 成语新解 画地为牢/居家办公; 怪念头 洗衣机里/袜子私奔; 冷眼 机场限液/免税卖酒; 反向鸡汤 天降大锅; 墨菲 刚到就关; serial ep 7 酸奶埋果/五条嫌淡",
+   "library": "AI tip 回信难写/说清对谁; dark story 安全培训/摔断了腿; plot 阿里巴巴/忘了密码; parallel 影子卖钱/夜里清仓; story 外星来信/催交物业; sky 飞机影子/套着彩环"
+  },
+  "corner": {
+   "circle": [
+    "平安喜乐",
+    "笑门来福"
+   ],
+   "corner8": "合抱之木 / 生于毫末 (pair); grid singles 其疾如风, 明心见性",
+   "corner1": "元云",
+   "idiom": "立马万言",
+   "explanation": "倚马千言 (rarer synonym)",
+   "pet": "莎凯瑞甘",
+   "pet_line": "虫群代购"
+  },
+  "scores": [
+   {
+    "item": "all face cells",
+    "score": ">=4",
+    "replaced": "many first picks were within their repeat windows; 练啥先定 and 海鸥翱翔 (not in Japanese font)"
+   }
+  ],
+  "checks": {
+   "40_lines_each_4_cjk": true,
+   "no_traditional": true,
+   "no_repeat_today_same_cell": true,
+   "no_ba_fillers": true,
+   "privacy": true,
+   "jp_py": true,
+   "title_test": true,
+   "information_test": true,
+   "note": "年轻风向, 游戏新闻, 智能游戏 show names; 阿裏巴巴 corrected to 阿里巴巴 by hand in pair21 and big21"
+  }
+ },
+ {
   "time": "2026-12-31 09:23 (Sydney)",
   "day_type": "Thursday 31 Dec, New Year's Eve holiday; up (logs 08:36), last night synced",
   "rules_file": "watch-face-rules.md (modified 2026-12-30 09:27Z) downloaded whole, ends with END OF RULES",
@@ -5324,139 +5406,6 @@
    "grid12_8x12": true,
    "corner_shapes": true,
    "pair_files": true,
-   "simplified": true,
-   "no_fillers": true,
-   "guocui_differ": true,
-   "no_dup_cells": true,
-   "no_latin_digits_secrets": true,
-   "privacy_scan": true,
-   "no_same_day_repeat": true,
-   "searches_logged": true,
-   "pairs_10_apart": true
-  }
- },
- {
-  "time": "2026-12-28T02:23:00Z (13:23 run)",
-  "day_type": "Monday public holiday -> no work-day items; he is up (lunch out after the beach)",
-  "rules_file": "watch-face-rules.md (modified 2026-12-28 00:48Z) downloaded whole, ends with END OF RULES",
-  "health": {
-   "facets": {
-    "last_night_h": 7.29,
-    "sleep_7d_vs_prev7_pct": -13.1,
-    "rem_7d_vs_prev7_pct": -29.6,
-    "hrv_today_vs_28d": "30 vs 28.7 (back to his usual after a high week)",
-    "walks_today_min": 63,
-    "days_since_real_session": 9
-   },
-   "finding": "veg at breakfast and lunch -> 蔬菜到位; 39 degrees tomorrow, 25 at 6am -> 明早早练; 7-day sleep 13% under the week before -> 本周欠觉; he said still hungry after lunch -> 饿就加餐; trend REM -> 做梦渐少",
-   "line1_subtopic": "饮食"
-  },
-  "weather": {
-   "source": "Open-Meteo forecast + air quality (us_aqi 49-51), BOM VIC warnings (severe weather for other districts), CFA TFB Central Tue",
-   "cell1": "明日禁火",
-   "cell2": "阳光刺眼 (glare turn)",
-   "cell34": "带上墨镜"
-  },
-  "calendar": {
-   "personal": "no events today; tomorrow kids outings + one appointment (danger holds cell 1)",
-   "work": "fetched; no events"
-  },
-  "work": {
-   "gmail_48h": "only notifications and newsletters -> no important mail",
-   "cell25": "leadership 偏心伤团",
-   "cell21": "德禁内升 (work facts bank)"
-  },
-  "line3": "hour 13 odd -> BIG NEWS: nothing passes; 听风的蚕 12.27 video already shown; almanac used -> TODAY IN HISTORY 首见海王 (Galileo, Neptune, 1612)",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news December 28 2026",
-    "top_results": [
-     "Owlcat isometric sale 2026 (sale, not used)",
-     "Revenge of the Firstborn (shown 27 Dec)"
-    ],
-    "used": null,
-    "rejected_because": "nothing new within 3 days"
-   },
-   {
-    "area": 5,
-    "query": "PC RPG announcement release date December 2026 RPG Codex RPGWatch",
-    "top_results": [
-     "RPGamer round-up Dec 6-13",
-     "RPG Site 2026 list"
-    ],
-    "used": null,
-    "rejected_because": "older than 3 days"
-   },
-   {
-    "area": 5,
-    "query": "RPG game announced December 27 2026",
-    "top_results": [
-     "RPGamer Most Anticipated 2027 (21 Dec)",
-     "Sword & Fairy Twin Blades (shown)"
-    ],
-    "used": "占卜新作 (Diviner)",
-    "rejected_because": null
-   },
-   {
-    "area": 2,
-    "query": "Australia news 28 December 2026 oil price interest rate",
-    "top_results": [
-     "RBA held 8 Dec"
-    ],
-    "used": null,
-    "rejected_because": "no decision today or yesterday"
-   },
-   {
-    "area": "ai",
-    "query": "AI model release news December 28 2026",
-    "top_results": [
-     "December 2026 release trackers"
-    ],
-    "used": "表演过剩 (term)",
-    "rejected_because": "no unshown story within 48 h"
-   },
-   {
-    "area": "youth",
-    "query": "Collins / Oxford word of the year 2026",
-    "top_results": [
-     "Collins: mogging",
-     "Oxford: slopaganda"
-    ],
-    "used": null,
-    "rejected_because": "both already in bank and shown within 5 days; youth bank thin, used longest-ago eligible 波点回潮"
-   }
-  ],
-  "thoughts": {
-   "fresh": "photo moment 13:16 lemongrass chicken rice -> 柠檬草里/没有柠檬; poem 汤里罗勒/划着小船 (basil on his pho); devil's dictionary 家庭度假/换地带娃; cold eye 导游讲景/景在背后; singles 能者过劳, 防晒漏背",
-   "library": "others 德国瓶子, good place 会安晚上 (old town walk), plot 吸血鬼来, sky 绿树阴浓 (old line, 高骈), parallel 云会掉毛, story 合影洗出"
-  },
-  "corner": {
-   "circle": [
-    "怡然自得",
-    "云淡风轻"
-   ],
-   "corner8": "石生而坚/兰生而芳 (pair, new)",
-   "grid_zhenyan": "万邪不侵 + 筋强骨壮 (singles)",
-   "corner1": "焱泰",
-   "idiom": "群轻折轴",
-   "explanation": "积小成灾 (gloss: 听任小的坏事发展下去)",
-   "pet": "老谋徐福",
-   "pet_line": "仙药是饭 (Xu Fu, who sailed east for the elixir, at a hungry lunch)"
-  },
-  "notes": "Interests file 06-happiness-interests.md not found by Drive search this run (recommendation exclusions checked against logs only). Youth bank and others/goodplace/sky banks still thin; humor single-cell banks exhausted, fresh lines written.",
-  "scores": [
-   {
-    "item": "all 80 cells",
-    "score": ">=4",
-    "replaced": "赤影战士 (in 90-day window) -> 吞食天地; several bank items found in logs replaced"
-   }
-  ],
-  "checks": {
-   "grid21_40x4": true,
-   "grid21b_40x4": true,
-   "grid12_8x12": true,
-   "corner_shapes": true,
    "simplified": true,
    "no_fillers": true,
    "guocui_differ": true,
