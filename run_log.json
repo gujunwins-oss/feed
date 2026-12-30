@@ -1,5 +1,91 @@
 [
  {
+  "time": "2026-12-30T03:23:00Z (14:23 run)",
+  "day_type": "Wednesday, holiday; up",
+  "rules_file": "watch-face-rules.md (modified 2026-12-29 23:06Z) downloaded whole, ends with END OF RULES",
+  "health": {
+   "facets": "computed in code against his own baselines (sleep, HRV, resting and sleeping HR, respiration, steps, readiness, sleep score; minutes at or above 100/110/120 from streams of the last 7 days' walks); figures not written here",
+   "finding": "恢复饱满 (readiness high), 雨停快走 (no minutes at or above 120 this week; rain now), 心率平缓, 呼吸平稳; trend 睡质渐好 (sleep score week on week)"
+  },
+  "weather": {
+   "source": "Open-Meteo forecast and air quality read; BOM warnings read (marine wind only); pollen not read",
+   "cell2": "细雨带伞"
+  },
+  "calendar": {
+   "personal": "read: nothing today or tomorrow",
+   "work": "read: nothing today or tomorrow",
+   "line1": "work item from mail: journal revise-and-resubmit (no name, no journal)"
+  },
+  "line3": "听风的蚕: newest 12.29 video, second showing in other words (first at 10:06); news kinds 4 and 8 searched, nothing new within 14 days",
+  "searches": [
+   {
+    "area": "news 4",
+    "query": "superannuation pension rule change announced December 2026 Australia",
+    "top_results": [
+     "SuperGuide super news December 2026",
+     "ATO better targeted super concessions (older)"
+    ],
+    "used": null,
+    "rejected_because": "no new rule announced within 14 days"
+   },
+   {
+    "area": "news 8",
+    "query": "Medicare PBS change 1 January 2027 announced",
+    "top_results": [
+     "health.gov.au cheaper medicines (Jan 2026)",
+     "PBS co-payment freeze"
+    ],
+    "used": null,
+    "rejected_because": "nothing new within 14 days"
+   },
+   {
+    "area": "game 39",
+    "query": "RPG PC announced release date news December 30 2026",
+    "top_results": [
+     "VGChartz: Tactics Wanderer announced (date unclear)",
+     "KeenGamer: Tainted Grail A King Foretold spring 2027 (15 Dec)"
+    ],
+    "used": "污痕终章 (nearest announcement)",
+    "rejected_because": null
+   }
+  ],
+  "thoughts": {
+   "fresh": "poem 雨丝斜织/风在收线; 怪念头 糖按颜色/不按味道 (13:52 moment); 冷眼 游乐场里/电视赢了; 广告真相 无限续杯/杯子很小; 反向鸡汤 活到老忙; 墨菲 放下就醒; plot 阿甘开跑/球鞋赞助; parallel 冰淇淋烫/冬天才卖; serial ep 6 奶尽林睡/纲手盖毯 (14:13 moment)",
+   "library": "dark story 减压课程/排到明年; sky old line 横柯上蔽/在昼犹昏; story 风吹日历/翻到昨天"
+  },
+  "corner": {
+   "circle": [
+    "随遇而安",
+    "宁静致远"
+   ],
+   "corner8": "桃之夭夭 / 灼灼其华 (pair)",
+   "grid_mantra": "紫气盈门 / 生生不息 (singles)",
+   "corner1": "破香",
+   "idiom": "花堆锦簇",
+   "explanation": "五色缤纷",
+   "pet": "专情托尔",
+   "pet_line": "骑龙回家"
+  },
+  "scores": [
+   {
+    "item": "all content cells",
+    "score": ">=4",
+    "replaced": "several bank picks inside repeat windows swapped (情感价值, 终南别业, 蓦然回首, 迷宫组曲 and others); 松 hand-corrected to 鬆 in pair21/big21 for 针眼松臀 and 耸肩再松"
+   }
+  ],
+  "checks": {
+   "40_lines_each_4_cjk": true,
+   "no_traditional": true,
+   "no_repeat_today_same_cell": true,
+   "no_ba_fillers": true,
+   "privacy": true,
+   "jp_py": true,
+   "title_test": true,
+   "interests_file": "not read this run; picks checked against repo logs only",
+   "note": "youth item 舒适拉满 and some pools reused inside their windows because banks are thin; sky_bank not grown this run"
+  }
+ },
+ {
   "time": "2026-12-30T02:23:00Z (13:23 run)",
   "day_type": "Wednesday, holiday; up",
   "rules_file": "watch-face-rules.md (modified 2026-12-29 23:06Z) downloaded whole, ends with END OF RULES",
@@ -6255,167 +6341,6 @@
    }
   ],
   "notes": "Many bank pools exhausted within windows; least recent used where allowed. 教授职场 still has no item within 14 days.",
-  "checks": {
-   "grid21_40x4": true,
-   "grid21b_40x4": true,
-   "grid12_8x12": true,
-   "corner_shapes": true,
-   "simplified": true,
-   "no_fillers": true,
-   "no_dup_cells": true,
-   "guocui_differ": true,
-   "no_latin_digits_secrets": true,
-   "pairs_10_apart": true,
-   "privacy_scan": true,
-   "searches_logged": true
-  }
- },
- {
-  "time": "2026-12-27T05:23:00Z (16:23 run)",
-  "day_type": "Sunday -> home-day rules",
-  "wake_gate": "UP (logs dated today; sleep synced)",
-  "rules_file": "watch-face-rules.md (modified 2026-12-26 07:04Z) downloaded whole, ends with END OF RULES",
-  "health": {
-   "facets": {
-    "sleep_last_night_h": 7.25,
-    "sleep_7d_vs_prev7_pct": -13.1,
-    "hrv_7d_vs_prev7_pct": 61.4,
-    "rhr_7d_vs_prev7_pct": -3.6,
-    "stress_index_7d_vs_prev7_pct": -11.8,
-    "respiration_7d_vs_prev7_pct": -0.8,
-    "readiness_today": 88,
-    "last_session": "walk 26 Dec"
-   },
-   "finding": "lunch log mostly lean meat with tomato, cucumber, greens -> 午餐菜足 (饮食); last night 7.25 h, above this week's mean -> 昨夜睡稳; tomorrow is a daycare day with a cool morning before a 30-degree afternoon -> hill repeats at the default verified spot 巴望冲坡; protect the 21:00 bedtime -> 晚饭早吃; trend rotates to respiration (-0.8%, under 5%) -> 呼吸持平; home day so no movement nagging",
-   "line1_subtopic": "饮食"
-  },
-  "weather": {
-   "source": "Open-Meteo forecast (after rate-limit retry) and air quality; BOM Vic: Gippsland flood warnings only; CFA Central no TFB",
-   "cell2": "阳光刺眼 (DNI 806 W/m2 at 16:00, cloud 13%; UV 7.6 under 8)",
-   "cell34": "墨镜护眼 (glare trigger true)",
-   "pollen": "not read"
-  },
-  "calendar": {
-   "personal": "today's outings already started; nothing tomorrow -> calendar form 回历 (Islamic 17 Rajab 1448)",
-   "work": "fetched; no events"
-  },
-  "work": {
-   "gmail_48h": "no inbox mail in 48 h; no new Scholar alerts",
-   "cell25": "leadership 伦理领导 (new bank item, Bedi et al. 2016 meta-analysis)"
-  },
-  "line3": "hour 16 -> TEMPLE LOT meaning: sanzenin 三千半吉 -> 月照天书 (matches rule check value)",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news December 27 2026",
-    "top_results": [
-     "Owlcat Isometric Sale (August, not current)",
-     "Revenge of the Firstborn (shown)"
-    ],
-    "used": null,
-    "rejected_because": "nothing new within 3 days"
-   },
-   {
-    "area": 5,
-    "query": "RPG PC game announced release date late December 2026",
-    "top_results": [
-     "Arisen Force: Vonimir launches 18 Jan 2027 (Gematsu, Dec 2026)",
-     "Tainted Grail: A King Foretold (shown)"
-    ],
-    "used": "一月奇幻",
-    "rejected_because": null
-   },
-   {
-    "area": 2,
-    "query": "Reserve Bank Australia OR oil price OR markets news December 27 2026",
-    "top_results": [
-     "RBA held 4.85% (Dec 2026 statement)",
-     "RBA minutes"
-    ],
-    "used": null,
-    "rejected_because": "no rate decision today or yesterday; no 3% market day"
-   },
-   {
-    "area": "ai",
-    "query": "AI news December 26 2026 new model launch",
-    "top_results": [
-     "thursdai December releases",
-     "fourweekmba 7 models in 11 days"
-    ],
-    "used": null,
-    "rejected_because": "nothing within 48 h not already shown -> term 末日概率"
-   },
-   {
-    "area": "work",
-    "query": "university job cuts OR hiring business school December 2026",
-    "top_results": [
-     "THE November cuts",
-     "Johns Hopkins Carey (June)"
-    ],
-    "used": null,
-    "rejected_because": "older than 14 days"
-   },
-   {
-    "area": "tech",
-    "query": "watchOS iOS update new feature late December 2026",
-    "top_results": [
-     "Macworld iOS 27.3 feature drop (14 Dec 2026)"
-    ],
-    "used": "网页深色",
-    "rejected_because": null
-   },
-   {
-    "area": 5,
-    "query": "游民星空 RPG 新作 发售日 公布 12月",
-    "top_results": [
-     "rpgamer round-up 10 Dec",
-     "rpgsite Silver Palace"
-    ],
-    "used": null,
-    "rejected_because": "nothing fresh"
-   },
-   {
-    "area": "video",
-    "query": "YouTube @madcatclan @zhuweiyi @chinesefoodtour @TheDeepLyingPlaymaker",
-    "top_results": [
-     "madcat newest 10 days old",
-     "zhuweiyi 12.26 subjects shown"
-    ],
-    "used": null,
-    "rejected_because": "no new video in window"
-   }
-  ],
-  "thoughts": {
-   "fresh": "poem 风掀纸巾/飞成白鸽; parallel 人能光合/午饭靠晒; 定律 布鲁克斯/加人更慢; 冷眼 健身中心/电梯排队; singles 量力而躺, 插口必反; pet line 丝线看娃",
-   "library": "story 恶龙退休 (4th run, last); plot 守株待兔 (2nd run); 怪念头 晒太阳是/太阳晒你; others/places/cloud kept by schedule",
-   "live": "moments.md: no new line in last 3 h"
-  },
-  "corner": {
-   "circle": [
-    "八方威神",
-    "无病息灾"
-   ],
-   "corner8": "天高云淡/心旷神怡",
-   "corner1": "威福",
-   "idiom": "反哺之情",
-   "explanation": "回报父母",
-   "pet": "狂妄多弗",
-   "pet_line": "丝线看娃 (Doflamingo, loyal to the family, offers his strings to keep the toddler from wandering off at the picnic)",
-   "zhenyan": "大音希声/大象无形"
-  },
-  "scores": [
-   {
-    "item": "all cells",
-    "score": "4-5",
-    "replaced": [
-     "冬月十九 (shown today) -> 回历十七",
-     "夏饮麦茶, 竹帘, 夏至吃面 (within 30 days) -> 夏吃香鱼",
-     "many RECOMMEND/anime/poem/song candidates already shown in their windows",
-     "朗斯代尔, 艾迪斯角 (within 10 days) -> 吉朗海滨 古董木马"
-    ]
-   }
-  ],
-  "notes": "Banks exhausted within windows for when-to-buy, AI jobs, AI-prof, eating tricks, health truths: least recent used; new items added to eating_trick_bank (吃饭关屏) and leadership_bank (伦理领导). Training pool round complete: new round started at 塔巴塔式.",
   "checks": {
    "grid21_40x4": true,
    "grid21b_40x4": true,

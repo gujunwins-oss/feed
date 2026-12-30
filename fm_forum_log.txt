@@ -66,3 +66,4 @@
 2026-12-30|肋部进攻|classic attacking idea (half-space attacks); FM tactic search 30 Dec 11:23 found only undated fmscout file lists, nothing dated within 14 days|fallback
 2026-12-30|压迫陷阱|classic FM tactic idea (pressing trap); newest DLP video (Playmaking Wing Back, 13 h) already shown today as 组织翼卫|fallback
 2026-12-30|两翼齐飞|classic tactic idea (attack down both wings); no new FM tactic post found this run|classic
+2026-12-30|防线前提|classic tactic term (high defensive line); newest DLP video (15 h) already shown today|classic

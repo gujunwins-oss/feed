@@ -83,3 +83,5 @@
 2026-12-30 12:23|zhuweiyi|newest 12.29 video (19 h) shown 10:06; nothing newer|none
 2026-12-30 12:23|TheDeepLyingPlaymaker|Playmaking Wing Back (13 h) already shown today|none
 2026-12-30 12:23|madcatclan|newest video 13 days old|none
+2026-12-30 14:23|zhuweiyi|newest 12.29 video (20 h) shown second time in other words|lines 3-4
+2026-12-30 14:23|TheDeepLyingPlaymaker|newest video (15 h) already shown today|none

@@ -65,3 +65,4 @@
 2026-12-30|智能游戏|nothing current within 60 days; cell shows its name
 2026-12-30|智能游戏|nothing current within 60 days; cell shows its name
 2026-12-30|宿敌系统|lasting fact: Shadow of Mordor Nemesis System; nothing current within 60 days, others shown more recently|https://en.wikipedia.org/wiki/Middle-earth:_Shadow_of_Mordor
+2026-12-30|导演调怪|lasting fact: Left 4 Dead AI Director adjusts enemies to player stress; nothing current within 60 days|https://en.wikipedia.org/wiki/Left_4_Dead
