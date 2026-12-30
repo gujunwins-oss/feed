@@ -30,7 +30,7 @@
 戈佐海岛|Victoria|MT|14.0|26.1|0.0|海蚀盐田|
 圣雷莫城|Sanremo|IT|9.1|25.6|0.2|鲜花歌节|
 陶尔米纳|Taormina|IT|10.5|27.7|8.6|剧场火山|
-索伦托镇|Sorrento|IT|10.2|26.7|3.4|柠檬悬崖|
+索伦托镇|Sorrento|IT|10.2|26.7|3.4|柠檬悬崖|https://charmingitaly.com/article/lemons-sorrento-amalfi-coast
 拉帕洛镇|Rapallo|IT|9.1|25.4|1.8||
 阿尔盖罗|Alghero|IT|11.5|26.3|7.8|海神岩洞|
 卡利亚里|Cagliari|IT|11.0|27.3|6.6|火烈鸟湖|

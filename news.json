@@ -1,56 +1,64 @@
 {
- "updated": "2026-12-30T04:23:00Z",
+ "updated": "2026-12-30T05:23:00Z",
  "day_type": "Wednesday, family holiday (up since 07:45)",
  "health_status": "ok",
  "items": [
   {
-   "title": "周三三十",
+   "title": "给卡回信",
    "area": "1",
-   "category": "calendar",
-   "source": "code",
+   "category": "work",
+   "source": "Gmail",
    "url": "",
-   "why": "no event or new work item due; date in the Gregorian form, not yet shown today"
+   "why": "a co-author asked today to finish a joint paper; first name shown as one character"
   },
   {
-   "title": "风雨加衣",
+   "title": "阵雨备伞",
    "area": "2",
    "category": "weather",
    "source": "Open-Meteo",
    "url": "",
-   "why": "drizzle now, strong gusts, feels cool; rain likely in the next three hours"
+   "why": "rain chance about three in four over the next two hours, strong gusts"
   },
   {
-   "title": "想听真话/叫它反驳",
+   "title": "体有金光/覆映吾身",
    "area": "3",
-   "category": "AI tip",
-   "source": "ai_pair_bank",
+   "category": "spell",
+   "source": "spell_bank 金光神咒",
    "url": "",
-   "why": "no new 听风的蚕 video and no news that passes; AI tip turn"
+   "why": "no new video or news that passes; spell turn after the last AI tip"
   },
   {
-   "title": "该跳绳了",
-   "area": "19",
+   "title": "今天走足",
+   "area": "11",
    "category": "health",
    "source": "intervals.icu",
    "url": "",
-   "why": "last rope or strength session eleven days ago"
+   "why": "two walks this afternoon, about 45 minutes in all"
   },
   {
-   "title": "没练到喘",
-   "area": "19",
+   "title": "该练力量",
+   "area": "12",
    "category": "health",
-   "source": "intervals.icu streams",
-   "url": "",
-   "why": "no minutes at or above 120 bpm in the last week of walks"
-  },
-  {
-   "title": "静息持平",
-   "area": "19",
-   "category": "health trend",
    "source": "intervals.icu",
    "url": "",
-   "why": "resting heart rate week on week within 5 percent"
+   "why": "no strength session for eleven days"
+  },
+  {
+   "title": "索伦托镇/柠檬悬崖",
+   "area": "7",
+   "category": "retire place",
+   "source": "retire_places.txt",
+   "url": "https://charmingitaly.com/article/lemons-sorrento-amalfi-coast",
+   "why": "warm, stable place; lemon groves on the cliffs"
+  },
+  {
+   "title": "奶昔排队/吉良嫌吵",
+   "area": "b4",
+   "category": "serial",
+   "source": "今日",
+   "url": "",
+   "why": "episode 8: queueing for a milkshake"
   }
  ],
- "text": "周三三十风雨加衣想听真话\n叫它反驳世界何事风水大师\n冲绳那霸糖果屋里糙面云起\n雨要签收该跳绳了没练到喘\n晚饭清淡状态正好静息持平\n房贷断供首里古城巫婆戒糖\n海浪翻天不签不下靠墙静蹲\n摇头摆尾日式健走放歌就起\n哼鸣长呼鬼来借宿好雪片片\n伞骨撑开日向雏田好问则裕\n少吃加工豆腐沙拉夏饮麦茶\n天气护身列单再买嫌没网络\n打草惊蛇藏一片晴柔拳松肩\n有疑就问打折消息省钱秘籍\n省时妙招林尝面包银时眼馋\n锦上添花雨伞一生糖果货架\n"
+ "text": "给卡回信阵雨备伞体有金光\n覆映吾身世界何事理财顾问\n索伦托镇老人与海黑云翻墨\n队伍倒排今天走足该练力量\n夜里睡稳晚饭多菜步数渐多\n住在车里柠檬悬崖鱼骨拍卖\n白雨跳珠晚到先拿臀桥练臀\n婴式松背塔巴塔式先站起来\n双吸长叹门铃响了焚香点茶\n银鹿悬空格里菲斯盈盈一水\n定时入睡豆腐沙拉喝酸梅汤\n天气护身香料替盐按的是我\n花云钟声奔向菜单队首归我\n相隔不远打折消息省钱秘籍\n省时妙招奶昔排队吉良嫌吵\n商场长椅图上大海商场没窗\n"
 }

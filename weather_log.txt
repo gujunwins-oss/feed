@@ -54,3 +54,4 @@
 2026-12-30 08:23|line2 午间阵雨 (Open-Meteo daily limit after retry -> met.no: partly cloudy, wind ~31-33 km/h, light showers ~12-14h and 16h; BOM: marine wind warning only)|line34 午前出门
 2026-12-30 09:23|line2 中午有雨 (Open-Meteo daily limit after a 20 s retry -> met.no: cloudy, wind ~31-33 km/h, light showers ~12-14h; BOM: marine wind warning only)|line34 带伞出门
 2026-12-30 12:23|line2 大风关窗 (Open-Meteo: gusts 58-63 km/h now to 16h, 17 degrees, rain chance up to 56% at 16h, UV 4; BOM: marine wind warning only)|line34 retired name
+2026-12-30 16:23|line2 阵雨备伞 (Open-Meteo: drizzle code at 16h, rain chance 72-76% for 16-17h, gusts about 62 km/h, cloud 65-70%, UV low; BOM: marine wind warning only)|line34 retired name

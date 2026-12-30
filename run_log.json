@@ -1,5 +1,99 @@
 [
  {
+  "time": "2026-12-30T05:23:00Z (16:23 run)",
+  "day_type": "Wednesday, holiday; up",
+  "rules_file": "watch-face-rules.md (modified 2026-12-29 23:06Z) downloaded whole, ends with END OF RULES",
+  "health": {
+   "facets": "computed in code against his own baselines (sleep, HRV, resting and sleeping HR, respiration, steps, readiness; minutes at or above 100/110/120 from streams of the walks of the last days); figures not written here",
+   "finding": "今天走足 (two afternoon walks), 该练力量 (no strength for 11 days), 夜里睡稳 (sleeping HR below 28-day mean), 晚饭多菜 (lunch out, few vegetables); trend 步数渐多 (7-day mean of steps up on the week before)"
+  },
+  "weather": {
+   "source": "Open-Meteo forecast and air quality read; BOM warnings read (marine wind only); pollen not read",
+   "cell2": "阵雨备伞"
+  },
+  "calendar": {
+   "personal": "read: nothing today or tomorrow",
+   "work": "read: nothing today or tomorrow",
+   "line1": "new co-author mail asking to finish a paper (after the 14:23 run): 给卡回信"
+  },
+  "line3": "听风的蚕 checked, nothing newer than 12.29 (shown twice); news kinds 7 and 10 searched, nothing passes; spell 体有金光/覆映吾身",
+  "searches": [
+   {
+    "area": "news 7",
+    "query": "childcare subsidy OR paid parental leave Australia change announced December 2026",
+    "top_results": [
+     "Services Australia new year changes (Jan 2026)",
+     "3 Day Guarantee (Jan 2026)"
+    ],
+    "used": null,
+    "rejected_because": "older than 14 days"
+   },
+   {
+    "area": "news 10",
+    "query": "Victoria NSW train strike flight cancellations power outage 30 December 2026",
+    "top_results": [
+     "older Sydney Trains disputes and storms"
+    ],
+    "used": null,
+    "rejected_because": "nothing within 3 days"
+   },
+   {
+    "area": "game 39",
+    "query": "RPG PC game announced release date news December 30 2026",
+    "top_results": [
+     "Wardens of Avalon 9 Feb 2027",
+     "Arisen Force: Vonimir 18 Jan 2027",
+     "Tainted Grail: A King Foretold"
+    ],
+    "used": null,
+    "rejected_because": "older than 3 days or already shown"
+   },
+   {
+    "area": "line 17 check",
+    "query": "Sorrento lemons cliffs Sorrento coast lemon groves",
+    "top_results": [
+     "charmingitaly.com Lemons of Sorrento"
+    ],
+    "used": "柠檬悬崖",
+    "rejected_because": null
+   }
+  ],
+  "thoughts": {
+   "fresh": "poem 银鹿悬空/奔向菜单; 魔鬼辞典 商场长椅/男人寄存; 怪念头 图上大海/永远平静; 冷眼 商场没窗/雨白下了; plot 老人与海/鱼骨拍卖; parallel 队伍倒排/晚到先拿; 反向鸡汤 先到先等; 墨菲 轮到就修; serial ep 8 奶昔排队/吉良嫌吵 (moment 16:04)",
+   "library": "story 门铃响了/按的是我; sky 黑云翻墨/白雨跳珠; dark story 理财顾问/住在车里"
+  },
+  "corner": {
+   "circle": [
+    "风调雨顺",
+    "心神安宁"
+   ],
+   "corner8": "七元焕明 / 山海静波 (pair)",
+   "grid_mantra": "虚极静笃 / 财运亨通 (singles)",
+   "corner1": "斩泰",
+   "idiom": "盈盈一水",
+   "explanation": "相隔不远",
+   "pet": "格里菲斯",
+   "pet_line": "队首归我"
+  },
+  "scores": [
+   {
+    "item": "all content cells",
+    "score": ">=4",
+    "replaced": "地图上海 (read as a city) -> 图上大海; 今天走够 (够 not in the Japanese font) -> 今天走足; jp fixes 格里, 鐘"
+   }
+  ],
+  "checks": {
+   "40_lines_each_4_cjk": true,
+   "no_traditional": true,
+   "no_repeat_today_same_cell": true,
+   "no_ba_fillers": true,
+   "privacy": true,
+   "jp_py": true,
+   "title_test": true,
+   "note": "many banks thin (anime, old games, poem titles, beauty, fengyue, guocui): oldest-shown or never-shown items used; sky_bank not grown this run; pet profile card not opened (character drawn from the table)"
+  }
+ },
+ {
   "time": "2026-12-30T04:23:00Z (15:23 run)",
   "day_type": "Wednesday, holiday; up",
   "rules_file": "watch-face-rules.md (modified 2026-12-29 23:06Z) downloaded whole, ends with END OF RULES",
@@ -6088,199 +6182,6 @@
    }
   ],
   "notes": "Many banks exhausted within windows; least recent used where allowed (health truth, AI tip, tech, eating trick, time saver). TRAINING pool not grown this run; sky_bank.txt not yet created.",
-  "checks": {
-   "grid21_40x4": true,
-   "grid21b_40x4": true,
-   "grid12_8x12": true,
-   "corner_shapes": true,
-   "simplified": true,
-   "no_fillers": true,
-   "no_dup_cells": true,
-   "guocui_differ": true,
-   "no_latin_digits_secrets": true,
-   "pairs_10_apart": true,
-   "privacy_scan": true,
-   "searches_logged": true
-  }
- },
- {
-  "time": "2026-12-27T07:23:00Z (18:23 run)",
-  "day_type": "Sunday -> home-day rules",
-  "wake_gate": "UP (logs dated today; sleep synced)",
-  "rules_file": "watch-face-rules.md (modified 2026-12-27 07:07Z) downloaded whole, ends with END OF RULES; new 18:02 rules applied: 魔改剧情 and 抬头看天 change every run; 地牢围攻 never again",
-  "health": {
-   "facets": {
-    "sleep_last_night_h": 7.25,
-    "sleep_7d_vs_prev7_pct": -17.3,
-    "hrv_7d_vs_prev7_pct": 66.5,
-    "restingHR_7d": 61.0,
-    "restingHR_28d": 64.1,
-    "readiness_7d_vs_prev7_pct": -0.8,
-    "deep_7d_vs_prev7_pct": 62.1,
-    "ctl_trend": "8.5 (3 Dec) -> 5.5"
-   },
-   "finding": "home-day evening: acknowledge the day (辛苦一天); resting HR 7-day below 28-day baseline -> 心率回落; tomorrow cool morning before a hot afternoon -> 明早快走; bedtime weak point -> 手机离床; trend rotates to readiness (-0.8%) -> 状态持平; no movement nagging",
-   "line1_subtopic": "照顾"
-  },
-  "weather": {
-   "source": "Open-Meteo forecast rate-limited (twice, 20 s wait) -> api.met.no fallback: fair, ~20 C, wind ~20 km/h, no rain; tonight ~16-17 C, fog early tomorrow, tomorrow ~30 C afternoon; air quality us_aqi ~29; BOM Vic: Gippsland flood items only; pollen not read",
-   "cell2": "依旧晴好 (nothing on the list; pollen not read so plain sky words, unchanged since last run)",
-   "cell34": "现在好走 (no trigger due before 19:00; pleasant now)"
-  },
-  "calendar": {
-   "personal": "nothing left today or tomorrow -> calendar form 今日大安 (六曜, least recently used form today)",
-   "work": "fetched; no events"
-  },
-  "work": {
-   "gmail_48h": "no important mail (IT held-mail notice, forum digest)",
-   "cell25": "leadership 服务领导 (confirmed: Hoch et al. 2018 J Management meta-analysis)"
-  },
-  "line3": "hour 18 even -> ALMANAC: cnlunar goodThing includes 牧养 -> 宜放牛羊 (not shown today); new 听风的蚕 12.27 video left for the 19:23 BIG NEWS turn",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news this week December 2026",
-    "top_results": [
-     "Revenge of the Firstborn (shown)",
-     "turnbasedlovers Dec 2026 lists"
-    ],
-    "used": null,
-    "rejected_because": "nothing new within 3 days"
-   },
-   {
-    "area": 5,
-    "query": "PC RPG game announced release date December 26 2026",
-    "top_results": [
-     "Wardens of Avalon 9 Feb 2027 (action)",
-     "Tainted Grail spring 2027 (shown)",
-     "Arisen Force 18 Jan (shown)"
-    ],
-    "used": null,
-    "rejected_because": "action RPG / shown"
-   },
-   {
-    "area": 5,
-    "query": "turn-based isometric RPG release date announced 2027 news",
-    "top_results": [
-     "Calame Feb 2027 (shown)",
-     "Forge of the Fae March 2027 (gematsu 15 Oct 2026)",
-     "Threads of Time summer 2027"
-    ],
-    "used": "三月妖精",
-    "rejected_because": null
-   },
-   {
-    "area": 2,
-    "query": "world news December 27 2026",
-    "top_results": [
-     "no world-scale event affecting Australia"
-    ],
-    "used": null,
-    "rejected_because": "fails ONLY NEWS THAT TOUCHES HIS LIFE (and hour 18 is an almanac turn)"
-   },
-   {
-    "area": "ai",
-    "query": "AI news December 27 2026 new model release",
-    "top_results": [
-     "thursdai December releases",
-     "fourweekmba"
-    ],
-    "used": null,
-    "rejected_because": "nothing within 48 h not already shown -> term 表演过剩"
-   },
-   {
-    "area": "work",
-    "query": "university redundancies OR hiring professor business school December 2026",
-    "top_results": [
-     "THE pre-Christmas redundancy wave (older than 14 days)",
-     "Nottingham surplus"
-    ],
-    "used": null,
-    "rejected_because": "nothing dated within 14 days"
-   },
-   {
-    "area": "fm",
-    "query": "Football Manager 27 tactic December 2026 fmscout",
-    "top_results": [
-     "The Central Lock strikerless 4-2-2-2 (footballmanagerblog, 1 Dec 2026)"
-    ],
-    "used": null,
-    "rejected_because": "older than 14 days -> classic term 区域防守"
-   },
-   {
-    "area": "nearby",
-    "query": "Geelong Bellarine Surf Coast family events 28 29 30 December 2026",
-    "top_results": [
-     "NYE fireworks (limit reached)",
-     "general guides"
-    ],
-    "used": null,
-    "rejected_because": "no new dated event -> 安格尔西 / 河上划船"
-   },
-   {
-    "area": "training",
-    "query": "超级组训练 superset 是什么 健身",
-    "top_results": [
-     "Healthline: What is a superset",
-     "Peloton: what is a superset"
-    ],
-    "used": "超级组练",
-    "rejected_because": null
-   },
-   {
-    "area": "song",
-    "query": "Tommy Emmanuel Here Comes the Sun guitar",
-    "top_results": [
-     "no confirmed recording"
-    ],
-    "used": null,
-    "rejected_because": "unconfirmed -> his own instrumental Angelina"
-   },
-   {
-    "area": "video",
-    "query": "YouTube @zhuweiyi @chinesefoodtour @madcatclan @TheDeepLyingPlaymaker",
-    "top_results": [
-     "zhuweiyi 12.27 (44 min)",
-     "chinesefoodtour 4 days (Fuling)",
-     "madcatclan 10 days",
-     "DLP 8 days"
-    ],
-    "used": null,
-    "rejected_because": "zhuweiyi kept for next odd hour; others outside window"
-   }
-  ],
-  "thoughts": {
-   "fresh": "poem 浴盆里的/月亮打滑; 怪念头 公园野餐/蚂蚁赴宴; 冷眼 保险广告/理赔不播; singles 早起早堵, 刚买就降; pet line 陪你喝奶",
-   "library": "story 灯塔熄灯/船都到家 (run 2 of 4); parallel 人能光合/午饭靠晒 (run 2 of 3); others and places afternoon pair kept; plot 唐僧取经/网上下载 (bank); cloud 卷云细丝/全是冰晶; 成语新解 铁杵成针/论文修改 (bank)",
-   "live": "moments.md: no new line in last 3 h"
-  },
-  "corner": {
-   "circle": [
-    "清静无为",
-    "万家灯火"
-   ],
-   "corner8": "落霞孤鹜/秋水长天",
-   "corner1": "毅宁",
-   "idiom": "一路风清",
-   "explanation": "安定升平",
-   "pet": "纯情里昂",
-   "pet_line": "陪你喝奶 (Léon, the hitman who drinks milk every day, offers to keep the night feeder company with a glass)",
-   "zhenyan": "天地玄宗/万炁本根"
-  },
-  "scores": [
-   {
-    "item": "all cells",
-    "score": "4-5",
-    "replaced": [
-     "无限流量/十G封顶 (Latin letter G)",
-     "买一送一 pair and 年终总结 pair (near-repeats within 30 days) -> 铁杵成针/论文修改",
-     "导师更富, 泡面来电 (within 14 days) -> 早起早堵, 刚买就降",
-     "保险比价 -> 话费降档 (avoid two 保险 cells on one page)",
-     "朗斯代尔, 东滩, 悠扬 (nearby within 10 days) -> 安格尔西/河上划船"
-    ]
-   }
-  ],
-  "notes": "Many bank pools exhausted within windows; least recent used where allowed. 教授职场 still has no item within 14 days.",
   "checks": {
    "grid21_40x4": true,
    "grid21b_40x4": true,
