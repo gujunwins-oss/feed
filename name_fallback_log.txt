@@ -82,3 +82,6 @@
 2026-12-31 08:23|grid21b.txt|30|年轻风向|every checked youth_bank item shown within 5 days
 2026-12-31 08:23|grid21b.txt|35|智能游戏|nothing current found
 2026-12-31 08:23|grid21b.txt|39|游戏新闻|search found no PC RPG news dated within 3 days
+2026-12-31 09:23|grid21b.txt|30|年轻风向|only group G/H items unshown in 5 days; groups A-F all shown
+2026-12-31 09:23|grid21b.txt|35|智能游戏|nothing current found
+2026-12-31 09:23|grid21b.txt|39|游戏新闻|search found no PC RPG news dated within 3 days (PC Gamer Tainted Grail piece is from Jan 2026)
