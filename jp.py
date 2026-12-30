@@ -2,7 +2,7 @@
 """Last step of every run: writes the watch files in Japanese kanji.
 Reads grid21.txt, grid21b.txt, corner8_cn.txt (Simplified Chinese, never changed here)
 Writes pair21.txt, pair21b.txt (20 boxes each), big21.txt, big21b.txt (12 boxes each), corner8.txt. Usage: python3 jp.py"""
-import os, sys, subprocess
+import os, re, sys, subprocess
 from datetime import datetime
 from zoneinfo import ZoneInfo
 T=[1,3,2,34,4,5,6,16,7,17,11,12,13,14,15,24,9,19,28,38,21,23,22,25,26,36,8,18,10,20,32,35,33,31,30,40,27,37,29,39]
@@ -88,7 +88,18 @@ def jp(s):
         while i>=0:
             r[i:i+len(w)]=list(k); i=s.find(w,i+1)
     return "".join(r)
+# items that tell him nothing (his request, 30 Dec 2026): week number, "unchanged", empty weather phrases, bare formations
+def low_value():
+    bad=[]
+    for f in ("grid21.txt","grid21b.txt"):
+        for n,x in enumerate(open(f,encoding="utf-8").read().split(),1):
+            if (f=="grid21.txt" and ((n==1 and re.search("第.+周|周数|年第",x)) or (n in (11,12,13,14,15) and "持平" in x)
+                or (n==2 and x in ("一切都好","天气没事","放心出门","今夜安稳")))) or (f=="grid21b.txt" and n==38 and re.fullmatch("[一二三四五六]{3,4}阵?",x)):
+                bad.append(f"{f} line {n}: {x}")
+    return bad
 def main():
+    bad=low_value()
+    if bad: sys.exit("LOW VALUE, rewrite and run again: "+"; ".join(bad))
     lost=[]
     def write(dst,lines):
         out=[jp(x) for x in lines]
