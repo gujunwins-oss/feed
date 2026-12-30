@@ -1,48 +1,80 @@
 {
- "updated": "2026-12-30T06:23:00Z",
+ "updated": "2026-12-30T07:23:00Z",
  "day_type": "Wednesday, family holiday (up since 07:45)",
  "health_status": "ok",
  "items": [
   {
-   "title": "恩稿待读",
+   "title": "论文大修",
    "area": "1",
    "category": "work",
    "source": "Gmail",
    "url": "",
-   "why": "a co-author shared a draft manuscript for the team to read; first name shown as one character"
+   "why": "a journal asked for a major revision of a team paper; work items shown in turn"
   },
   {
-   "title": "风凉带伞",
+   "title": "阵风添衣",
    "area": "2",
    "category": "weather",
    "source": "Open-Meteo",
    "url": "",
-   "why": "rain chance high for the next two hours with a cool fresh wind"
+   "why": "gusts near sixty with a cool evening; showers easing"
   },
   {
-   "title": "论文太长/先要提纲",
+   "title": "侵掠如火/不动如山",
    "area": "3",
-   "category": "AI tip",
-   "source": "ai_pair_bank",
+   "category": "spell",
+   "source": "孙子兵法",
    "url": "",
-   "why": "no new video or qualifying news; AI tip turn after last run's spell"
+   "why": "no new video and no news that passed; spell turn after the AI tip"
   },
   {
-   "title": "云南建水/古井豆腐",
+   "title": "大马槟城/壁画小吃",
    "area": "7",
    "category": "retirement place",
    "source": "retire_places.txt",
-   "url": "https://news.qq.com/rain/a/20220313A08RPW00",
-   "why": "warm town known for tofu made with old well water"
+   "url": "https://www.lonelyplanet.com/articles/guide-to-george-town-penang-malaysia",
+   "why": "warm, stable place; known for street murals and hawker food"
   },
   {
-   "title": "老滚风游",
+   "title": "反诈讲座/讲师被骗",
+   "area": "6",
+   "category": "dark story",
+   "source": "今日",
+   "url": "",
+   "why": "fresh two-part dark joke"
+  },
+  {
+   "title": "步行达标",
+   "area": "11",
+   "category": "health",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "three walks this afternoon, about an hour in all"
+  },
+  {
+   "title": "睡质渐好",
+   "area": "15",
+   "category": "health trend",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "sleep score week mean up about 16 percent on the week before"
+  },
+  {
+   "title": "阵雨收摊/埼玉晾衣",
+   "area": "b4",
+   "category": "serial",
+   "source": "今日",
+   "url": "",
+   "why": "episode 10: the showers ease off"
+  },
+  {
+   "title": "笨蛋三圈",
    "area": "39",
-   "category": "game",
-   "source": "RPG Site",
-   "url": "https://www.rpgsite.net/news/21903-scrolls-like-rpg-ardenfall-launches-in-early-access-on-january-25-2027",
-   "why": "Ardenfall, Elder-Scrolls-like RPG, Early Access 25 Jan 2027"
+   "category": "pet",
+   "source": "宠物名表",
+   "url": "",
+   "why": "this hour's pet teases the three short walks"
   }
  ],
- "text": "恩稿待读风凉带伞论文太长\n先要提纲世界何事情感导师\n云南建水唐吉诃德雨滴大了\n山会散步体能回升九点前睡\n晚饭少脂明早跳绳恢复渐好\n三度离婚古井豆腐投资风电\n底下压平地图日更仰卧抬腿\n仰卧扭腰交叉训练换着花样\n握拳再松字典缺页胡笳十八\n绳网轻晃帕姆普维笔墨横姿\n多吃全谷豆腐沙拉鲷鱼当季\n天气护身三餐按点少了再见\n玄秘塔碑她比天高沙拉喂兔\n诗画多姿打折消息省钱秘籍\n省时妙招又走一圈五条嫌慢\n新年特惠顶风走路烟花三分\n"
+ "text": "论文大修\n阵风添衣\n侵掠如火\n不动如山\n世界何事\n反诈讲座\n大马槟城\n乌鸦喝水\n云销雨霁\n猫交房租\n步行达标\n九点前睡\n晚饭少脂\n明早跳绳\n睡质渐好\n讲师被骗\n壁画小吃\n自带吸管\n彩彻区明\n房东养猫\n相扑深蹲\n蝴蝶开胯\n高强间歇\n叫上家人\n走路慢呼\n影子先走\n醉渔唱晚\n风撕开云\n傲明日香\n百忍成金\n今天少盐\n豆腐沙拉\n夏日午睡\n天气护身\n冻菜也行\n说赶时间\n履霜坚冰\n漏下金线\n笨蛋三圈\n忍耐可贵\n打折消息\n省钱秘籍\n省时妙招\n阵雨收摊\n埼玉晾衣\n下次一起\n洗澡唱歌\n导游讲解\n山高水长\n量钱而行\n约卡咖啡\n自带酒水\n情场招数\n熟透蜜桃\n青蛙之姿\n这次别来\n声音变好\n景点看腻\n无事是贵\n白衣必溅\n教授职场\n智能治学\n脑内工具\n谈判技巧\n工作提醒\n利益区域\n读丽人行\n应景配歌\n新人新歌\n大车挤位\n智能技巧\n交给机器\n智能新闻\n科技硬件\n智能游戏\n异度侵入\n掩护司机\n快速反击\n游戏新闻\n伊苏伊苏"
 }

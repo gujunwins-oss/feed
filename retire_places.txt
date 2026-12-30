@@ -99,7 +99,7 @@
 大雅台市|Tagaytay|PH|21.0|24.6|0.0|湖中火山|
 伊洛伊洛|Iloilo|PH|26.1|28.5|15.0|老教堂城|
 爱妮岛镇|El Nido|PH|26.8|28.4|0.0|石灰岩湖|
-大马槟城|George Town|MY|26.5|28.1|0.8|壁画小吃|
+大马槟城|George Town|MY|26.5|28.1|0.8|壁画小吃|https://www.lonelyplanet.com/articles/guide-to-george-town-penang-malaysia (street art murals and hawker food of George Town)
 大马怡保|Ipoh|MY|25.4|27.6|9.2|山洞古寺|
 马六甲城|Malacca|MY|25.9|27.8|0.8|红屋老街|
 兰卡威岛|Langkawi|MY|26.5|28.5|12.0|天空吊桥|

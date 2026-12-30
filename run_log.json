@@ -1,5 +1,98 @@
 [
  {
+  "time": "2026-12-30T07:23:00Z (18:23 run)",
+  "day_type": "Wednesday, holiday; up",
+  "rules_file": "watch-face-rules.md (modified 2026-12-30 05:40Z) downloaded whole, ends with END OF RULES",
+  "health": {
+   "facets": "computed in code against his own baselines (sleep, sleep score, HRV, resting and sleeping HR, steps, fitness and fatigue, today's three walks); figures not written here",
+   "finding": "步行达标 (three walks this afternoon), 九点前睡, 晚饭少脂 (rich lunch), 明早跳绳 (no rope or strength for eleven days); trend 睡质渐好 (sleep score, a different measure from the last run's HRV)"
+  },
+  "weather": {
+   "source": "Open-Meteo after one 20 s retry (first call: daily limit); met.no read too; air quality read; pollen not read",
+   "cell2": "阵风添衣"
+  },
+  "calendar": {
+   "personal": "read: nothing today or tomorrow",
+   "work": "read: nothing today or tomorrow",
+   "line1": "work items in turn: 论文大修 (journal major revision)"
+  },
+  "searches": [
+   {
+    "area": "news 5",
+    "query": "Reserve Bank of Australia announcement December 2026",
+    "top_results": [
+     "RBA holds at 4.85% (8 Dec 2026)"
+    ],
+    "used": null,
+    "rejected_because": "decision older than 14 days"
+   },
+   {
+    "area": "news 6",
+    "query": "Victoria rental law OR land tax change announced late December 2026",
+    "top_results": [
+     "SRO and Consumer Affairs Victoria pages, no dated change within 14 days"
+    ],
+    "used": null,
+    "rejected_because": "nothing new within 14 days"
+   },
+   {
+    "area": "line 17 check",
+    "query": "George Town Penang street art murals hawker food",
+    "top_results": [
+     "Lonely Planet guide to George Town",
+     "Time Out Penang street art"
+    ],
+    "used": "壁画小吃",
+    "rejected_because": null
+   },
+   {
+    "area": "game 39",
+    "query": "PC RPG news December 29 2026",
+    "top_results": [
+     "PC Gamer December archive",
+     "RPG Site news pages"
+    ],
+    "used": null,
+    "rejected_because": "nothing within 3 days not already shown; cell shows its name"
+   }
+  ],
+  "thoughts": {
+   "fresh": "dark story 反诈讲座/讲师被骗; 套话 下次一起/这次别来; 怪念头 洗澡唱歌/声音变好; 冷眼 导游讲解/景点看腻; 反向鸡汤 量钱而行; 墨菲 白衣必溅; parallel 猫交房租/房东养猫; poem 风撕开云/漏下金线; serial ep 10 阵雨收摊/埼玉晾衣 (weather)",
+   "library": "story 影子先走/说赶时间; plot 乌鸦喝水/自带吸管; sky 云销雨霁/彩彻区明 (cloud old line)"
+  },
+  "corner": {
+   "circle": [
+    "云淡风轻",
+    "虚室生白"
+   ],
+   "corner8": "空谷传声 / 虚堂习听 (pair)",
+   "grid_mantra": "山高水长 / 无事是贵 (singles)",
+   "corner1": "啸晴",
+   "idiom": "百忍成金",
+   "explanation": "忍耐可贵",
+   "pet": "傲明日香",
+   "pet_line": "笨蛋三圈"
+  },
+  "scores": [
+   {
+    "item": "all content cells",
+    "score": ">=4",
+    "replaced": "今走够量 and 噘嘴慢呼 (characters not in Japanese font) -> 步行达标, 走路慢呼; many first picks already shown within their windows -> replaced by unshown items"
+   }
+  ],
+  "checks": {
+   "40_lines_each_4_cjk": true,
+   "no_traditional": true,
+   "no_repeat_today_same_cell": true,
+   "no_ba_fillers": true,
+   "privacy": true,
+   "jp_py": true,
+   "title_test": true,
+   "information_test": true,
+   "note": "many banks exhausted within their windows (fengyue, guocui, recommend kinds): least-recently-shown or fresh items used; 10-health-core.md, poem-style-guide.md, humor-bank.md and the pet card not re-read this run; 游戏新闻 and 智能游戏 show their names"
+  }
+ },
+ {
   "time": "2026-12-30T06:23:00Z (17:23 run)",
   "day_type": "Wednesday, holiday; up",
   "rules_file": "watch-face-rules.md (modified 2026-12-30 05:40Z) downloaded whole, ends with END OF RULES",
@@ -5931,182 +6024,6 @@
    "no_latin_digits_secrets": true,
    "privacy_scan": true,
    "searches_logged": true
-  }
- },
- {
-  "time": "2026-12-27T09:23:00Z (20:23 run)",
-  "day_type": "Sunday -> home-day rules",
-  "wake_gate": "UP (logs dated today; sleep synced)",
-  "rules_file": "watch-face-rules.md (modified 2026-12-27 09:17Z) downloaded whole, ends with END OF RULES",
-  "health": {
-   "facets": {
-    "sleep_last_night_h": 7.25,
-    "sleep_7d_vs_prev7_pct": -13.1,
-    "hrv_7d_vs_prev7_pct": 61.4,
-    "restingHR_7d_vs_prev7_pct": -3.6,
-    "baevsky_7d_vs_prev7_pct": -11.8,
-    "steps_7d_vs_prev7_pct": 2.5,
-    "REM_7d_vs_prev7_pct": -29.6
-   },
-   "finding": "20:23 bedtime wash cue 先去刷牙; recovery above own norm 恢复够好; dinner had beans, veg and chicken 晚饭均衡; week sleep below 28-day mean 早睡还债; trend rotates to dreaming sleep 做梦渐少 (not yet shown today)",
-   "line1_subtopic": "照顾"
-  },
-  "weather": {
-   "source": "Open-Meteo forecast rate-limited (2 retries) -> api.met.no: clear calm night, fog early tomorrow, ~30 C and very high clear-sky UV tomorrow afternoon; air us_aqi ~30-40 (Open-Meteo air API); pollen saved value of day (moderate); BOM Vic: Gippsland flood items only; CFA: no TFB today/tomorrow",
-   "cell2": "今夜安稳",
-   "cell34": "明早出门 (tomorrow: go out in the morning before midday heat and UV)"
-  },
-  "calendar": {
-   "personal": "next items Tue 29 Dec (kids outings) - not today/tomorrow; Hebrew calendar form 犹太十七 (least recently used today)",
-   "work": "fetched; no events"
-  },
-  "work": {
-   "gmail_48h": "no important mail (IT held-mail notice, forum digest); no Scholar alerts",
-   "cell25": "leadership 谦逊领导 (bank exhausted in window; least recent sourced)"
-  },
-  "line3": "hour 20 even -> TODAY IN HISTORY: Apollo 8 splashdown 27 Dec 1968 -> 绕月归来 (Wikimedia API rate-limited; en.wikipedia REST onthisday feed read)",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news December 27 2026",
-    "top_results": [
-     "Owlcat isometric sale (sales excluded)",
-     "Revenge of the Firstborn (shown)"
-    ],
-    "used": null,
-    "rejected_because": "nothing new within 3 days"
-   },
-   {
-    "area": 5,
-    "query": "PC RPG announced release date trailer December 26 2026",
-    "top_results": [
-     "Wardens of Avalon 9 Feb 2027 (shown)",
-     "Tainted Grail spring 2027 (shown)",
-     "Lords of the Fallen II (action)"
-    ],
-    "used": null,
-    "rejected_because": "shown or action"
-   },
-   {
-    "area": 5,
-    "query": "upcoming isometric turn-based RPG 2027 release date PC announced",
-    "top_results": [
-     "Calame Feb 2027 (shown)",
-     "The Backworld Q2 2027",
-     "Beaten Path 2027"
-    ],
-    "used": "战棋新作 (Beaten Path)",
-    "rejected_because": null
-   },
-   {
-    "area": 2,
-    "query": "Australia news December 27 2026 interest rates fuel war",
-    "top_results": [
-     "RBA December hold (8 Dec)"
-    ],
-    "used": null,
-    "rejected_because": "nothing passes ONLY NEWS THAT TOUCHES HIS LIFE; hour 20 is history turn"
-   },
-   {
-    "area": "ai",
-    "query": "AI model release news December 27 2026",
-    "top_results": [
-     "thursdai December list",
-     "fourweekmba seven models in 11 days"
-    ],
-    "used": "新克劳德 (not shown today)",
-    "rejected_because": null
-   },
-   {
-    "area": "work",
-    "query": "university business school job cuts OR redundancies OR hiring professors news December 2026",
-    "top_results": [
-     "THE pre-Christmas redundancy wave",
-     "Nottingham staff changes"
-    ],
-    "used": null,
-    "rejected_because": "nothing dated within 14 days"
-   },
-   {
-    "area": "fm",
-    "query": "Football Manager 26 tactic December 2026 fm-arena OR fmscout new tactic",
-    "top_results": [
-     "Epic store FM26 tactics guide",
-     "FM Scout tactic listings"
-    ],
-    "used": null,
-    "rejected_because": "no dated post within 14 days -> classic 五三二阵"
-   },
-   {
-    "area": "world",
-    "query": "Prague / Edinburgh Christmas markets 2026 dates",
-    "top_results": [
-     "Prague markets open until 6 Jan 2027",
-     "Edinburgh's Christmas 2026"
-    ],
-    "used": null,
-    "rejected_because": "both cities shown within days with similar scenes -> Budapest Rudas Baths"
-   },
-   {
-    "area": "recommend",
-    "query": "金马奖 2024 最佳剧情片 漂亮朋友 耿军",
-    "top_results": [
-     "RFA 23 Nov 2024: Chinese films take best feature, director, actor"
-    ],
-    "used": "漂亮朋友",
-    "rejected_because": null
-   }
-  ],
-  "thoughts": {
-   "fresh": "poem 桌布鼓风/像要出海; 怪念头 from 18:48 moment 纸碗见底/黑米留守; 冷眼 年初健身/二月清净; 套话翻译 都挺好的/没有亮点; plot 三顾茅庐/门口扫码; parallel 钟表会累/下午变慢; pet line 仇人我收",
-   "library": "story 灯塔熄灯/船都到家 (run 4 of 4); sky old line 泉眼无声/树阴照水 (杨万里《小池》); singles 熟能生厌, 刷牙想糖 (least recent in bank)",
-   "live": "moments.md 18:33 and 18:48 unused; 18:48 used"
-  },
-  "corner": {
-   "circle": [
-    "致虚守静",
-    "一觉天明"
-   ],
-   "corner8": "虚室生白/吉祥止止",
-   "corner1": "露月",
-   "idiom": "豁然顿悟",
-   "explanation": "彻底明白 (gloss: 形容彻底晓悟)",
-   "pet": "阎魔爱爱",
-   "pet_line": "仇人我收 (Hell Girl, loyal to the troop: whoever wronged him today, she takes it from here)",
-   "zhenyan": "明月松间/清泉石上"
-  },
-  "scores": [
-   {
-    "item": "all cells",
-    "score": "4-5",
-    "replaced": [
-     "恬然自足 (idiom within 30 days) -> 豁然顿悟",
-     "布城/爱城 scenes too recent -> 布达浴场",
-     "夏吃白食 (within 30 days) -> 初物添寿",
-     "万事如旧/周日失眠 (within 14 days) -> 熟能生厌/刷牙想糖",
-     "回头再说/改天请客 tops within 30 days -> 都挺好的",
-     "约源咖啡 -> 给肯发图",
-     "礁石寻蟹 shown today -> 看大船进",
-     "灰羽联盟/终末旅行 -> 盗梦侦探",
-     "国宝/隔壁房间/情感价值 within 30 days -> 漂亮朋友"
-    ]
-   }
-  ],
-  "notes": "Most banks exhausted within their windows; least-recent sourced items reused. TRAINING pool not grown this run; sky_bank.txt not created; amy log not read (file says the face task must not read it).",
-  "checks": {
-   "grid21_40x4": true,
-   "grid21b_40x4": true,
-   "grid12_8x12": true,
-   "corner_shapes": true,
-   "simplified": true,
-   "no_fillers": true,
-   "no_dup_cells": true,
-   "guocui_differ": true,
-   "pairs_10_apart": true,
-   "no_latin_digits_secrets": true,
-   "privacy_scan": true,
-   "searches_logged": true,
-   "privacy_note": "米 only in 黑米 (rice)"
   }
  }
 ]
