@@ -72,3 +72,4 @@
 2026-12-30|边卫内收|classic tactic idea (inverted full-backs tucking into midfield); no FM tactic post within 14 days found this run|classic
 2026-12-30|快速反击|classic tactic idea (fast counter-attack); no FM tactic post within 14 days found this run|classic
 2026-12-30|边路过载|classic tactic idea (overload one flank); no FM tactic post within 14 days found this run|classic
+2026-12-30|门将出球|classic tactic idea (build-up through a ball-playing goalkeeper); no FM tactic post within 14 days found|classic

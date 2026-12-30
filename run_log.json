@@ -1,5 +1,109 @@
 [
  {
+  "time": "2026-12-30 20:23 (Sydney)",
+  "day_type": "Wednesday, holiday; up",
+  "rules_file": "watch-face-rules.md (modified 2026-12-30 08:31Z) downloaded whole, ends with END OF RULES",
+  "health": {
+   "facets": "computed in code: 7-day vs prior 7-day sleep score +16%, steps +31%, HRV up, resting HR below 28-day mean, no night under 6 h this week; three walks today; no strength or core session since 19 Dec",
+   "finding": "散步三趟 (three walks today), 一周睡足 (no sleep debt this week), 明练核心 (no core work for 11 days), 九点洗漱 (bedtime cue), trend 睡质见好 (sleep score; HRV was last run)"
+  },
+  "weather": {
+   "source": "Open-Meteo daily limit; met.no read; air quality read (clean); BOM Victoria warnings: marine wind only",
+   "cell2": "风凉添衣"
+  },
+  "calendar": {
+   "personal": "read: nothing through 1 Jan",
+   "work": "read: nothing through 1 Jan",
+   "line1": "work items in turn: 恩稿待读"
+  },
+  "searches": [
+   {
+    "area": "news 8",
+    "query": "Medicare PBS changes 1 January 2027 announced",
+    "top_results": [
+     "health.gov.au cheaper medicines pages (2026-01)",
+     "PM release on PBS co-payment freeze (older)"
+    ],
+    "used": null,
+    "rejected_because": "nothing new within 14 days"
+   },
+   {
+    "area": "news 10",
+    "query": "flight cancellations OR power outage OR train strike Victoria NSW December 30 2026",
+    "top_results": [
+     "Sydney bomb-cyclone flight disruption reports (older)"
+    ],
+    "used": null,
+    "rejected_because": "nothing within 3 days"
+   },
+   {
+    "area": "line 17 check",
+    "query": "Busselton Jetty 1.8 km longest timber jetty southern hemisphere",
+    "top_results": [
+     "Wikipedia Busselton Jetty",
+     "City of Busselton tourism page"
+    ],
+    "used": "木桥入海",
+    "rejected_because": null
+   },
+   {
+    "area": "bottom 35",
+    "query": "AI NPC game feature announced December 2026",
+    "top_results": [
+     "Ubisoft Teammates (Nov 2025)",
+     "PUBG Ally (older)"
+    ],
+    "used": null,
+    "rejected_because": "nothing within 60 days; cell shows its name"
+   },
+   {
+    "area": "bottom 39",
+    "query": "RPG announced release date news December 29 2026 PC",
+    "top_results": [
+     "Arisen Force: Vonimir 18 Jan 2027",
+     "Wardens of Avalon 9 Feb 2027"
+    ],
+    "used": null,
+    "rejected_because": "older than 3 days and shown within 14 days"
+   }
+  ],
+  "thoughts": {
+   "fresh": "poem 风把晚霞/吹凉一半; serial ep 12 晚风敲窗/银古点烟 (weather, no new moment); 怪念头 夏天太阳/比娃晚睡; 冷眼 说明书厚/从没人看; 套话 改天约饭/客气而已; 反向鸡汤 学贷改命; 墨菲 躺下没电; story 关灯数羊/羊在数我; plot 负荆请罪/荆条缺货; parallel 月亮请假/星星代班",
+   "library": "spell 三魂永久/魄无丧倾 (净心神咒); dark story 正念老师/骂了司机; sky 斜阳照墟/穷巷牛羊 (light old line)"
+  },
+  "corner": {
+   "circle": [
+    "致虚守静",
+    "上善若水"
+   ],
+   "corner8": "七八个星 / 两三点雨 (pair)",
+   "grid_mantra": "一片冰心 / 一起坚强 (singles)",
+   "corner1": "露寂",
+   "idiom": "华封三祝",
+   "explanation": "寿富多子",
+   "pet": "疯扎马斯",
+   "pet_line": "凡人洗漱"
+  },
+  "scores": [
+   {
+    "item": "all content cells",
+    "score": ">=4",
+    "replaced": "司马砸缸, 偷猎队医 and 一周睡够 (characters missing from the Japanese font); 三顾茅庐 and 龟兔赛跑 (shown within 12 days); many bank first picks shown within their windows"
+   }
+  ],
+  "checks": {
+   "40_lines_each_4_cjk": true,
+   "no_traditional": true,
+   "no_repeat_today_same_cell": true,
+   "no_ba_fillers": true,
+   "privacy": true,
+   "jp_py": true,
+   "title_test": true,
+   "information_test": true,
+   "note": "thin-bank growth not done this run; 10-health-core.md, poem-style-guide.md and humor-bank.md not re-read this run"
+  }
+ },
+ {
   "time": "2026-12-30T08:23:00Z (19:23 run)",
   "day_type": "Wednesday, holiday; up",
   "rules_file": "watch-face-rules.md (modified 2026-12-30 05:40Z) downloaded whole, ends with END OF RULES",
@@ -5783,173 +5887,6 @@
    }
   ],
   "notes": "Interests file 06-happiness-interests.md not found in the AI Persona folder by title search this run; RECOMMEND exclusions checked against recommended.txt. Small fallback banks (when-to-buy, AI news, game news) cycle; least recent or new sourced items used.",
-  "checks": {
-   "grid21_40x4": true,
-   "grid21b_40x4": true,
-   "grid12_8x12": true,
-   "corner_shapes": true,
-   "simplified": true,
-   "no_fillers": true,
-   "no_dup_cells": true,
-   "guocui_differ": true,
-   "no_latin_digits_secrets": true,
-   "privacy_scan": true,
-   "searches_logged": true,
-   "pairs_10_apart": true
-  }
- },
- {
-  "time": "2026-12-27T18:23:00Z (05:23 run)",
-  "day_type": "Monday -> daycare day; before he is up",
-  "wake_gate": "NOT UP: no health-folder file modified since 27 Dec 19:40; no sleep for 28 Dec in intervals.icu; steps none",
-  "rules_file": "watch-face-rules.md (modified 2026-12-27 09:25Z) downloaded whole, ends with END OF RULES",
-  "health": {
-   "facets": {
-    "sleep_7d_vs_prev7_pct": -13.1,
-    "steps_7d_vs_prev7_pct": -1.2,
-    "hrv_7d_vs_prev7_pct": 61.4,
-    "restingHR_7d_vs_prev7_pct": -0.8,
-    "REM_7d_vs_prev7_pct": -29.6,
-    "deep_7d_vs_prev7_pct": 52.3,
-    "ctl_latest": 5.4
-   },
-   "finding": "pre-wake: data cells 11-14 are a four-line poem; trend line 15 rotates to sleep (7-day mean 13% below the week before) -> 睡眠渐短",
-   "line1_subtopic": "睡眠"
-  },
-  "weather": {
-   "source": "Open-Meteo forecast rate-limited -> api.met.no: fog about 07:00, clear and hot afternoon (about 31), clear-sky UV about 12 at 13:00 with little cloud; tomorrow about 37; air us_aqi 34-50; BOM Vic: marine wind and Gippsland flood items only; CFA Central: Tuesday 29 Dec EXTREME fire danger, no TFB yet",
-   "cell1": "明日火险 (official danger, tomorrow)",
-   "cell2": "紫外爆表",
-   "cell34": "趁凉出门"
-  },
-  "calendar": {
-   "personal": "Tue 29 Dec kids items and a personal session (preview shown Sunday); fire-danger line takes cell 1",
-   "work": "fetched; no events"
-  },
-  "work": {
-   "gmail_48h": "no important mail (Otter digest, ANZAM membership notice, IT held mail, forum digest); no Scholar alerts",
-   "cell25": "leadership 道德领导 (new bank item, Hoch et al. 2018)"
-  },
-  "line3": "hour 5 odd -> BIG NEWS turn: nothing passes; 听风的蚕 12.27 video is the chip-law story already shown with no new turn -> TODAY IN HISTORY 首场电影 (Lumière, 28 Dec 1895)",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news December 28 2026",
-    "top_results": [
-     "Owlcat Isometric Sale 2026 (sales excluded)",
-     "Revenge of the Firstborn (shown)"
-    ],
-    "used": null,
-    "rejected_because": "nothing new within 3 days"
-   },
-   {
-    "area": 5,
-    "query": "PC RPG game announcement release date news December 27 2026",
-    "top_results": [
-     "Tainted Grail: A King Foretold (shown)",
-     "Wardens of Avalon 9 Feb 2027 (shown)",
-     "Sword & Fairy Twin Blades (shown)"
-    ],
-    "used": null,
-    "rejected_because": "all shown within 14 days"
-   },
-   {
-    "area": 5,
-    "query": "RPG news this week PC announced trailer December 26 2026",
-    "top_results": [
-     "RPGamer round-up 13-20 Dec",
-     "galaxus trailers 12-19 Dec"
-    ],
-    "used": "神界新作 (least recent fallback)",
-    "rejected_because": null
-   },
-   {
-    "area": 2,
-    "query": "Australia major news December 28 2026",
-    "top_results": [
-     "cyber attacks follow-up",
-     "misc world items"
-    ],
-    "used": null,
-    "rejected_because": "fails ONLY NEWS THAT TOUCHES HIS LIFE"
-   },
-   {
-    "area": "ai",
-    "query": "AI news new model release December 27 2026",
-    "top_results": [
-     "Ling-3.3-flash 26 Dec (shown)",
-     "December release trackers"
-    ],
-    "used": "末日概率 (term of the trade)",
-    "rejected_because": "no unshown story within 48 h"
-   },
-   {
-    "area": "work",
-    "query": "university business school professor redundancies OR hiring announcement December 2026",
-    "top_results": [
-     "AACSB People and Places Dec 2026",
-     "THE pre-Christmas redundancy wave"
-    ],
-    "used": null,
-    "rejected_because": "nothing dated within 14 days"
-   },
-   {
-    "area": "nearby",
-    "query": "Fairy Park Anakie opening hours school holidays December 2026",
-    "top_results": [
-     "fairypark.com admission",
-     "Time Out Melbourne Fairy Park"
-    ],
-    "used": "仙子乐园|童话城堡",
-    "rejected_because": null
-   },
-   {
-    "area": "video",
-    "query": "YouTube @zhuweiyi @chinesefoodtour @madcatclan @TheDeepLyingPlaymaker",
-    "top_results": [
-     "zhuweiyi 12.27 (11 h, chip story)",
-     "chinesefoodtour 4 d",
-     "madcatclan 10 d",
-     "DLP 9 d"
-    ],
-    "used": null,
-    "rejected_because": "outside windows or story already shown"
-   }
-  ],
-  "thoughts": {
-   "fresh": "pre-wake poem 雾吞海面/鸥声先醒/窗帘泛白/娃梦翻身 (fog forecast); couplet 雾把海折/太阳拆开; plot 倒拔垂柳/绿化罚款 (Water Margin); pet line 多睡押魂",
-   "library": "怪念头 海豚睡觉/半脑轮班; 冷眼 天气预报/错了照播; 套话 稍等一下/半个小时; story 数羊百只 run 2 of 4; parallel 钟表会累 run 3 of 3",
-   "live": "moments.md newest 18:53 yesterday (older than 3 h): none used"
-  },
-  "corner": {
-   "circle": [
-    "紫气东来",
-    "福生无量"
-   ],
-   "corner8": "天地自然/秽炁分散",
-   "corner1": "令晴",
-   "idiom": "拔茅连茹",
-   "explanation": "互相举荐 (gloss: 比喻互相推荐)",
-   "pet": "墨菲斯托",
-   "pet_line": "多睡押魂 (Mephisto of Faust: sleep longer, pawn your soul to me)",
-   "zhenyan": "东方既白/旭日东升"
-  },
-  "scores": [
-   {
-    "item": "all cells",
-    "score": "4-5",
-    "replaced": [
-     "宜泡个澡 (shown in 24 h) -> 首场电影",
-     "街头探戈 (shown in 24 h) -> 古董市集",
-     "步数持平 (shown in 24 h) -> 睡眠渐短",
-     "循环训练 -> 间歇健走",
-     "落语心中, 火枪英雄 (shown within windows) -> 神之山岭, 大魔界村",
-     "bank items shown within 24 h replaced by new sourced items: 记账一月, 只碰一次, 道德领导, 答卷混过, 拍照翻译",
-     "走走停停 (contains 走走) -> 平原摩西"
-    ]
-   }
-  ],
-  "notes": "Monday first-run bank refreshes only partly done (5 new sourced items added); several small banks (when-to-buy, eating trick, AI tips) still cycle within 24 h and least-recent items were reused. Health-core strong items all used within 14 days; added 家人同吃 (item 5). Fengyue, seduction, beauty and guocui pools cycle within their windows; least recent used.",
   "checks": {
    "grid21_40x4": true,
    "grid21b_40x4": true,

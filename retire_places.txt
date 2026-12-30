@@ -7,7 +7,7 @@
 澳洲珀斯|Perth|AU|13.4|24.1|15.8|国王公园|
 曼哲拉城|Mandurah|AU|13.4|23.5|7.1|海豚运河|
 奥尔巴尼|Albany|AU|12.3|19.5|0.6|天然石桥|
-巴瑟尔顿|Busselton|AU|12.8|22.2|6.0|木桥入海|
+巴瑟尔顿|Busselton|AU|12.8|22.2|6.0|木桥入海|https://en.wikipedia.org/wiki/Busselton_Jetty
 阿德莱德|Adelaide|AU|11.1|22.5|9.4|中央市场|
 维克托港|Victor Harbor|AU|11.6|19.8|5.2|马拉轨车|
 科夫斯港|Coffs Harbour|AU|14.0|23.6|1.5|大香蕉园|
