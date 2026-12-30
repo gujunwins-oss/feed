@@ -1,40 +1,48 @@
 {
- "updated": "2026-12-30T00:23:00Z",
+ "updated": "2026-12-30T01:23:00Z",
  "day_type": "Wednesday, family holiday (up since 07:45)",
  "health_status": "ok",
  "items": [
   {
-   "title": "驱邪缚魅|保命护身",
-   "area": "3",
-   "category": "spell",
-   "source": "spell_bank.txt (净心神咒)",
+   "title": "恩稿待读",
+   "area": "1",
+   "category": "work",
+   "source": "Gmail (co-author draft waiting)",
    "url": "",
-   "why": "no new 听风的蚕 video and no news that passes; spell turn after an AI tip"
+   "why": "a co-author's draft is waiting for his reading; shown in turn with the date"
   },
   {
-   "title": "纳皮尔城|装饰艺术",
-   "area": "7",
-   "category": "retirement place",
-   "source": "retire_places.txt",
-   "url": "https://www.heritage.org.nz/list-details/7022/Napier%20City%20Centre%20Historic%20Area",
-   "why": "the town was rebuilt in Art Deco after the 1931 earthquake"
-  },
-  {
-   "title": "风大加衣",
+   "title": "大风关窗",
    "area": "2",
    "category": "weather",
    "source": "Open-Meteo",
    "url": "",
-   "why": "gusts around sixty this afternoon and a cool day"
+   "why": "gusts near sixty through the afternoon"
   },
   {
-   "title": "可练力量",
-   "area": "11",
+   "title": "不会提问|让它问你",
+   "area": "3",
+   "category": "AI tip",
+   "source": "ai_pair_bank.txt",
+   "url": "",
+   "why": "no new 听风的蚕 video and no news that passes; AI tip turn after a spell"
+  },
+  {
+   "title": "塔维拉镇|古桥盐田",
+   "area": "7",
+   "category": "retirement place",
+   "source": "retire_places.txt",
+   "url": "https://www.lonelyplanet.com/points-of-interest/ponte-romana/475196",
+   "why": "warm, stable town with an old bridge and salt pans"
+  },
+  {
+   "title": "强度偏低|能上强度|深睡略少|走路达标|步数回升",
+   "area": "11-15",
    "category": "health",
    "source": "intervals.icu",
    "url": "",
-   "why": "readiness high and no strength session for over ten days"
+   "why": "no minutes at or above 120 in seven days of walks; readiness high; deep sleep a little under his usual share; steps up on the week before"
   }
  ],
- "text": "犹太二十\n风大加衣\n驱邪缚魅\n保命护身\n世界何事\n心灵大师\n纳皮尔城\n凿壁借光\n双层彩虹\n时间可借\n可练力量\n梦睡充足\n静息心低\n睡近七时\n深睡渐长\n雇了保镖\n装饰艺术\n邻居收费\n颜色相反\n周一还款\n弓步练腿\n天鹅开髋\n挪威四四\n边聊边走\n逐段放松\n退休那天\n快雪时晴\n风推窗帘\n可可海克\n长绳系景\n多吃豆类\n冬瓜虾仁\n夏多喝水\n天气护身\n坚果替片\n系统续约\n鹊华秋色\n屋子起航\n娃比货贵\n留住时光\n打折消息\n省钱秘籍\n省时妙招\n昨走近万\n五郎喊饿\n年后再说\n大风天里\n停车罚单\n银碗盛雪\n好人加班\n给婷发图\n固定露面\n情场招数\n可爱虎牙\n双燕同心\n今年白说\n衣服快干\n市府进账\n明月藏鹭\n刚晾就雨\n教授职场\n智能治学\n脑内工具\n谈判技巧\n工作提醒\n额尔古纳\n读山海经\n应景配歌\n新人新歌\n蛋白拉满\n智能技巧\n交给机器\n智能新闻\n科技硬件\n智能游戏\n魔女之旅\n内切门卫\n肋部进攻\n游戏新闻\n迷宫寺院"
+ "text": "恩稿待读\n大风关窗\n不会提问\n让它问你\n世界何事\n算命先生\n塔维拉镇\n画饼充饥\n尾迹久留\n风会计费\n强度偏低\n能上强度\n深睡略少\n走路达标\n步数回升\n没算到雨\n古桥盐田\n饼送外卖\n高空潮湿\n帆船破产\n门框划船\n深蹲开髋\n健身竞速\n空档就练\n想象海边\n全城停电\n釜底抽薪\n枕上眼罩\n癫笑小丑\n百代过客\n放假照起\n番茄炖鱼\n夏吃素面\n天气护身\n菜条蘸酱\n镜子还亮\n琼岛春阴\n替我补觉\n娃比我疯\n时光如客\n打折消息\n省钱秘籍\n省时妙招\n大风拍门\n艾斯冰封\n因材施教\n风没颜色\n孩子放假\n道海呈祥\n磨刀误工\n问卡近况\n露天电影\n情场招数\n又纯又欲\n钉入长钉\n因钱施教\n全靠树演\n父母加班\n行云流水\n扫地必风\n教授职场\n智能治学\n脑内工具\n谈判技巧\n工作提醒\n鱼王鱼王\n读清平调\n应景配歌\n新人新歌\n小区观鸟\n智能技巧\n交给机器\n智能新闻\n科技硬件\n智能游戏\n灵笼灵笼\n拖延厨师\n压迫陷阱\n游戏新闻\n魔界村村\n"
 }

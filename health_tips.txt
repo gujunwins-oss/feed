@@ -266,3 +266,4 @@
 2026-12-30|31|少蘸酱油|蘸料少用酱油，减盐|10-health-core 强 item 7 (减盐少腌); DASH-Sodium trial, Sacks et al. 2001, NEJM 344:3-10, https://www.nejm.org/doi/full/10.1056/NEJM200101043440101
 2026-12-30|31|家人同吃|和家人朋友一起吃饭，真正联系|10-health-core 强 item 5; Holt-Lunstad et al. 2010, PLoS Medicine 7(7):e1000316, https://doi.org/10.1371/journal.pmed.1000316
 2026-12-30|31|多吃豆类|多吃豆类，吃原样食物|10-health-core 强 item 1 (read this run); PREDIMED, NEJM 2018 doi:10.1056/NEJMoa1800389; strong items all within 14 days, least recently shown
+2026-12-30|31|放假照起|放假也按平常时间起床，作息规律|10-health-core 强 item 4 (规律作息); Windred et al. 2024, SLEEP 47(1):zsad253, https://doi.org/10.1093/sleep/zsad253

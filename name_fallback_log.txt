@@ -55,3 +55,5 @@
 2026-12-30 10:23|grid21b.txt|35|智能游戏|no current AI-in-games item; lasting facts within 21 days
 2026-12-30 11:23|grid21b.txt|35|智能游戏|nothing current within 60 days
 2026-12-30 11:23|grid21b.txt|39|游戏新闻|no PC RPG news within 3 days not already shown
+2026-12-30 12:23|grid21b.txt|35|智能游戏|nothing current within 60 days
+2026-12-30 12:23|grid21b.txt|39|游戏新闻|no PC RPG news within 3 days not already shown

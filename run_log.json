@@ -1,5 +1,111 @@
 [
  {
+  "time": "2026-12-30T01:23:00Z (12:23 run)",
+  "day_type": "Wednesday, holiday; up",
+  "rules_file": "watch-face-rules.md (modified 2026-12-29 23:06Z) downloaded whole, ends with END OF RULES",
+  "health": {
+   "facets": "computed in code against his own 28-day baselines (sleep, deep and dream share, HRV, resting and sleeping HR, readiness, steps, minutes at or above 100/110/120/130 bpm from streams of the last 7 days' walks); figures not written to this public file",
+   "finding": "强度偏低 (no minutes at or above 120 in 7 days), 能上强度 (readiness high), 深睡略少, 走路达标; trend 步数回升 (7 days vs the 7 before)"
+  },
+  "weather": {
+   "source": "Open-Meteo forecast and air quality read; BOM warnings read (marine wind only); pollen page not readable",
+   "cell2": "大风关窗"
+  },
+  "calendar": {
+   "personal": "read: nothing today or tomorrow",
+   "work": "read: nothing today or tomorrow",
+   "line1": "co-author draft waiting (Gmail), in turn with the date"
+  },
+  "line3": "听风的蚕 checked: newest video shown 10:06, second showing not before 14:06; news kinds 3 and 4 searched, nothing passes; AI tip turn",
+  "searches": [
+   {
+    "area": "news 3",
+    "query": "journal retraction OR research funder new policy announced December 2026",
+    "top_results": [
+     "Retraction Watch weekend reads 26 Dec 2026",
+     "THE: scientists made to declare retractions (undated)"
+    ],
+    "used": null,
+    "rejected_because": "nothing that touches his life or clearly new within 14 days"
+   },
+   {
+    "area": "news 4",
+    "query": "superannuation rule change 1 January 2027 Australia announced",
+    "top_results": [
+     "ATO superannuation legislation pages",
+     "Moneymag: money changes 2027"
+    ],
+    "used": null,
+    "rejected_because": "no new rule announced within 14 days"
+   },
+   {
+    "area": "retire check",
+    "query": "Tavira Roman bridge salt pans Ria Formosa",
+    "top_results": [
+     "Lonely Planet: Ponte Romana",
+     "Visit Portugal: a walk around Tavira"
+    ],
+    "used": "塔维拉镇|古桥盐田",
+    "rejected_because": null
+   },
+   {
+    "area": "game 39",
+    "query": "PC RPG release date announced trailer December 29 2026",
+    "top_results": [
+     "Wardens of Avalon 9 Feb 2027 (older)",
+     "Ardenfall EA 25 Jan 2027 (older)"
+    ],
+    "used": null,
+    "rejected_because": "nothing within 3 days not shown"
+   },
+   {
+    "area": "recommend 26",
+    "query": "第62届金马奖 最佳剧情片 2025 入围; Jarmusch Golden Lion Chinese title",
+    "top_results": [
+     "金马奖2025 得奖名单 (幸福之路, 地母)",
+     "Father Mother Sister Brother (no settled mainland title)"
+    ],
+    "used": "鱼王 (Astafyev) instead",
+    "rejected_because": "幸福之路 ambiguous with Russell's book; Jarmusch title not settled; most recent picks inside 30 days"
+   }
+  ],
+  "thoughts": {
+   "fresh": "poem 枕上眼罩/替我补觉 (07:58 moment); story 全城停电/镜子还亮; plot 画饼充饥/饼送外卖; parallel 风会计费/帆船破产; 怪念头 风没颜色/全靠树演; 冷眼 孩子放假/父母加班; 成语新解 因材施教/因钱施教; 反向鸡汤 磨刀误工; 墨菲 扫地必风; serial ep 4 大风拍门/艾斯冰封 (no new moment since 09:42; the wind)",
+   "library": "dark story 算命先生/没算到雨 (showers later); sky 尾迹久留/高空潮湿"
+  },
+  "corner": {
+   "circle": [
+    "诸邪退散",
+    "家和事兴"
+   ],
+   "corner8": "窗含西岭 / 门泊东吴 (pair)",
+   "grid_mantra": "道海呈祥 / 行云流水 (singles)",
+   "corner1": "罡宁",
+   "idiom": "百代过客",
+   "explanation": "时光如客",
+   "pet": "癫笑小丑 (Joker)",
+   "pet_line": "娃比我疯"
+  },
+  "scores": [
+   {
+    "item": "all content cells",
+    "score": ">=4",
+    "replaced": "走量够了 -> 走路达标 (够 missing in Japanese font); 海鸥逆风 (poems.txt within 30 days), 铁杵磨针, 龟兔赛跑, 古德哈特, 辛苦你了, 网红, 自助, 积分 items inside repeat windows; 癲笑小醜 corrected by hand to 小丑 in pair21 and big21"
+   }
+  ],
+  "checks": {
+   "40_lines_each_4_cjk": true,
+   "no_traditional": true,
+   "no_repeat_today_same_cell": true,
+   "no_ba_fillers": true,
+   "privacy": true,
+   "jp_py": true,
+   "title_test": true,
+   "interests_file": "not found by Drive search this run (06-happiness-interests.md query returned nothing); picks checked against repo logs only",
+   "thin_bank_topped_up": "retire_places field 8 for 塔维拉镇 only"
+  }
+ },
+ {
   "time": "2026-12-30T00:23:00Z (11:23 run)",
   "day_type": "Wednesday, holiday; up",
   "rules_file": "watch-face-rules.md (modified 2026-12-29 23:06Z) downloaded whole, ends with END OF RULES",
@@ -6390,147 +6496,6 @@
    }
   ],
   "notes": "Pools exhausted inside windows for when-to-buy, AI jobs, AI-prof, eating tricks, leadership: least-recent used. No youth item outside 5 days with a confirmed meaning: least recent 幽灵岗位.",
-  "checks": {
-   "grid21_40x4": true,
-   "grid21b_40x4": true,
-   "grid12_8x12": true,
-   "corner_shapes": true,
-   "simplified": true,
-   "no_fillers": true,
-   "no_dup_cells": true,
-   "guocui_differ": true,
-   "no_latin_digits_secrets": true,
-   "pairs_10_apart": true,
-   "privacy_scan": true,
-   "searches_logged": true
-  }
- },
- {
-  "time": "2026-12-27T03:23:00Z (14:23 run)",
-  "day_type": "Sunday -> home-day rules",
-  "wake_gate": "UP (logs dated today; sleep synced)",
-  "rules_file": "watch-face-rules.md (modified 2026-12-26 07:04Z) downloaded whole, ends with END OF RULES",
-  "health": {
-   "facets": {
-    "sleep_7d_vs_prev7_pct": -13.1,
-    "hrv_7d_vs_prev7_pct": 61.4,
-    "rhr_7d_vs_prev7_pct": -0.8,
-    "stress_index_7d_vs_prev7_pct": -11.8,
-    "rem_7d_vs_prev7_pct": -29.6,
-    "ctl": 5.5,
-    "ramp": -0.89,
-    "last_session": "walk 26 Dec, 26 min; no new activity"
-   },
-   "finding": "home day, no nagging: gentle pram loop at the park; fitness drifting slightly -> hill repeats tomorrow morning (daycare day, cooler morning before a warm day); afternoon snack after a light lunch -> mini cucumber; rinse after picnic lunch; trend rotates to stress index (down) -> 压力渐降",
-   "line1_subtopic": "活动"
-  },
-  "weather": {
-   "source": "Open-Meteo forecast and air quality (worked); BOM Vic warnings: Gippsland floods only",
-   "cell2": "阳光刺眼 (shortwave 884 W/m2 now, 914 at 15:00; glare turn)",
-   "cell34": "带上墨镜 (glare trigger still true)"
-  },
-  "calendar": {
-   "personal": "today's events already started; next personal event 29 Dec -> calendar form 农历 冬月十九",
-   "work": "fetched; no events"
-  },
-  "work": {
-   "gmail_48h": "not re-read this run (no important mail found at 13:23)",
-   "cell25": "leadership 仆人领导 (new bank item, Hoch et al. 2018 meta-analysis)"
-  },
-  "line3": "hour 14 -> TODAY IN HISTORY; Wikimedia API rate-limited this run -> verified event from history_day_log (达尔文航)",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news December 27 2026",
-    "top_results": [
-     "Owlcat isometric sale 2026",
-     "Revenge of the Firstborn announced (turnbasedlovers)"
-    ],
-    "used": "长子复仇",
-    "rejected_because": null
-   },
-   {
-    "area": 5,
-    "query": "RPG PC game announced release date news December 26 2026",
-    "top_results": [
-     "Wardens of Avalon 9 Feb 2027 (shown)",
-     "Sword & Fairy Twin Blades 28 May 2027 (shown 26 Dec)"
-    ],
-    "used": null,
-    "rejected_because": "already shown within 14 days"
-   },
-   {
-    "area": 5,
-    "query": "Shadow of the Road release date",
-    "top_results": [
-     "delayed to 10 Mar 2027 (gamespace, bleedingcool)"
-    ],
-    "used": null,
-    "rejected_because": "same game shown earlier as 浪人战棋 style item"
-   },
-   {
-    "area": 2,
-    "query": "world news December 27 2026 top story",
-    "top_results": [
-     "mostly 2025 pages"
-    ],
-    "used": null,
-    "rejected_because": "nothing dated that hits his money or safety"
-   },
-   {
-    "area": "ai",
-    "query": "new AI model released December 26 2026",
-    "top_results": [
-     "nocode.mba tracker Dec 2026",
-     "siliconangle 18 Dec"
-    ],
-    "used": "表演过剩 (term)",
-    "rejected_because": "no story within 48 h not already shown"
-   },
-   {
-    "area": "nearby",
-    "query": "Adventure Park Geelong open December 2026",
-    "top_results": [
-     "ausleisure: 30th season 2026/27"
-    ],
-    "used": null,
-    "rejected_because": "shown within 10 days; used 吉拉林加 wildlife sanctuary instead"
-   }
-  ],
-  "thoughts": {
-   "fresh": "poem 树荫挪步/毯子追去; 成语新解 沉鱼落雁/全靠滤镜; 怪念头 (photo 13:48) 自带面包/压轴登场; 冷眼 健康讲座/先送鸡蛋; singles 熟能生累, 墨镜在车; pet line 众生皆饱",
-   "library": "story 恶龙退休 (2nd run); parallel 两个月亮 (2nd); others/places/plot/cloud kept by schedule",
-   "live": "moments.md 13:48 used"
-  },
-  "corner": {
-   "circle": [
-    "逍遥自在",
-    "天伦之乐"
-   ],
-   "corner8": "长风破浪/直挂云帆",
-   "corner1": "锋松",
-   "idiom": "造化小儿",
-   "explanation": "戏称命运",
-   "pet": "如来佛祖",
-   "pet_line": "众生皆饱 (the Buddha blesses all beings at the picnic feast)",
-   "zhenyan": "云卷云舒/潮起潮落"
-  },
-  "scores": [
-   {
-    "item": "all cells",
-    "score": "4-5",
-    "replaced": [
-     "冒险乐园 (10-day)",
-     "有备无钱, 知足常饿 (14-day)",
-     "我仍在此, 秘密特工, 里斯本丸 (30-day)",
-     "妄想代理, 蓦然回首, 末日酒店 (60-day)",
-     "辋川闲居, 山中留客 (90-day), 寻隐者不遇 (textbook)",
-     "天外魔境, 迷宫组曲 (90-day)",
-     "晚饭少盐 (restates 少盐少腌 shown today)"
-    ]
-   }
-  ],
-  "notes": "Many pools exhausted inside their windows; least-recent or fresh items used. YouTube channels: no video inside its window. New bank item: 仆人领导.",
   "checks": {
    "grid21_40x4": true,
    "grid21b_40x4": true,
