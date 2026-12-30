@@ -20,7 +20,8 @@ BIG_B=[(t(7),t(17)),(t(6),t(16)),(b(4),b(5)),(t(28),t(38)),
  (b(15),b(14)),([b(26),b(27)],b(36)),([b(39),b(35)],b(40)),(b(37),b(38))]
 def turn():
     n=datetime.now(ZoneInfo("Australia/Sydney"))
-    return n.toordinal()*17+min(max(n.hour-5,0),16)
+    # 18 turns a day: 0-16 for the 05:00-21:00 runs, 17 for the midnight run (his request, 30 Dec 2026)
+    return n.toordinal()*18+(17 if n.hour<5 else min(n.hour-5,16))
 def big(boxes,k):
     out=[]
     for x in boxes:
