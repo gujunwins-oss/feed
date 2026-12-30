@@ -59,3 +59,4 @@
 2026-12-30 18:23|rain chance falling from 60% now to 33% by 19h, gusts near 59 km/h, cloud clearing, cool|阵雨收摊 serial; line2 阵风添衣
 2026-12-30 19:23|line2|云散风缓|met.no (Open-Meteo daily limit after two retries)
 2026-12-30 20:23|line2|风凉添衣|met.no (Open-Meteo daily limit): about 14 degrees, wind near 30 km/h, partly cloudy, no rain
+2026-12-30 21:23|met.no (Open-Meteo daily limit); air clean; BOM marine wind only|夜凉加被

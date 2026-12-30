@@ -1,5 +1,110 @@
 [
  {
+  "time": "2026-12-30 21:23 (Sydney)",
+  "day_type": "Wednesday, holiday; up",
+  "rules_file": "watch-face-rules.md (modified 2026-12-30 09:27Z) downloaded whole, ends with END OF RULES",
+  "health": {
+   "facets": "computed in code: last night about 7 h, deep share a little under usual; stress index today above the 28-day band; readiness high; 7-day steps well up on the week before; three easy walks today with almost no time at 120+; two fried meals logged today",
+   "finding": "手机离床 (phone-down cue), 今日偏累 (stress index high today), 明天少炸 (fried food at dinner), 明可加量 (recovered, can push tomorrow), trend 步数回升 (steps; sleep was last run)"
+  },
+  "weather": {
+   "source": "Open-Meteo daily limit; met.no read; air quality read (clean); BOM Victoria warnings: marine wind only",
+   "cell2": "夜凉加被"
+  },
+  "calendar": {
+   "personal": "read: nothing through 1 Jan",
+   "work": "read: nothing through 1 Jan",
+   "line1": "work items in turn: 论文大修"
+  },
+  "searches": [
+   {
+    "area": "news 2",
+    "query": "university job cuts redundancies voluntary early retirement scheme announced December 2026",
+    "top_results": [
+     "THE: New wave of redundancy schemes announced pre-Christmas (2 Dec)",
+     "Ulster to cut 450 jobs (older)"
+    ],
+    "used": null,
+    "rejected_because": "older than 14 days"
+   },
+   {
+    "area": "news 9",
+    "query": "Food Standards Australia recall December 2026 baby food",
+    "top_results": [
+     "FSANZ recall alerts index",
+     "Alfamino infant formula recall (older)"
+    ],
+    "used": null,
+    "rejected_because": "nothing new within 14 days"
+   },
+   {
+    "area": "line 7/17 check",
+    "query": "东山岛 风动石",
+    "top_results": [
+     "携程 东山风动石景区"
+    ],
+    "used": "福建东山/风动奇石",
+    "rejected_because": null
+   },
+   {
+    "area": "idiom synonym check",
+    "query": "枕石漱流 / 岩居穴处",
+    "top_results": [
+     "chinesenotes 枕石漱流",
+     "MOE 成语典 山栖谷饮"
+    ],
+    "used": "枕石漱流/山栖谷饮 (岩居穴处 not confirmed, dropped)",
+    "rejected_because": null
+   },
+   {
+    "area": "recommend",
+    "query": "2025 金马奖 最佳剧情片 得主",
+    "top_results": [
+     "大濛 (2025)",
+     "善男信女 (2026)"
+    ],
+    "used": null,
+    "rejected_because": "both already shown within 30 days; 塔洛 used instead"
+   }
+  ],
+  "thoughts": {
+   "fresh": "serial finale ep 13 桂敢爬网/托尔喝彩 (moment 12:31); poem 海浪翻身/说着梦话; 魔鬼辞典 亲子假期/换地加班; 怪念头 夏夜九点/天才肯黑; 冷眼 跨年烟花/狗在发抖; 反向鸡汤 辞旧迎旧; 墨菲 倒数就困",
+   "library": "AI tip 聊得太久/开个新窗; dark story 狮子很乖/昨天说的; story 会议结束/明年再议; plot 哈姆雷特/想开去玩; parallel 闹钟心软/让你再睡; sky 卷层云薄/太阳有圈; grid mantra pair 饥来吃饭/困来即眠"
+  },
+  "corner": {
+   "circle": [
+    "一觉天明",
+    "心神安宁"
+   ],
+   "corner8": "复归婴儿 / 莲中宝珠 (singles)",
+   "grid_mantra": "饥来吃饭 / 困来即眠 (pair)",
+   "corner1": "关静",
+   "idiom": "枕石漱流",
+   "explanation": "山栖谷饮 (rarer synonym, checked)",
+   "pet": "萨史密斯",
+   "pet_line": "手机归我"
+  },
+  "scores": [
+   {
+    "item": "all content cells",
+    "score": ">=4",
+    "replaced": "many first picks already shown within windows (宝水, 商山早行, 竹里馆, 日挂中天, 善男信女); 噘嘴慢呼 skipped (噘 not in Japanese font); jp.py fixes by hand: 親子假期, 鬧鐘心軟, 煙寺晩鐘, 皺臉再鬆"
+   }
+  ],
+  "checks": {
+   "40_lines_each_4_cjk": true,
+   "no_traditional": true,
+   "no_repeat_today_same_cell": true,
+   "no_ba_fillers": true,
+   "privacy": true,
+   "jp_py": true,
+   "title_test": true,
+   "information_test": true,
+   "daily_audit_written": true,
+   "note": "thin-bank growth and sky_bank additions not done this run; 10-health-core.md, poem-style-guide.md and humor-bank.md not re-read this run; banks for recommend, anime, poem titles, FM roles, friends and eating tricks are exhausted within their windows"
+  }
+ },
+ {
   "time": "2026-12-30 20:23 (Sydney)",
   "day_type": "Wednesday, holiday; up",
   "rules_file": "watch-face-rules.md (modified 2026-12-30 08:31Z) downloaded whole, ends with END OF RULES",
@@ -5729,164 +5834,6 @@
    }
   ],
   "notes": "06-happiness-interests.md still not found in AI Persona folder; Monday bank refreshes not done this run (banks still small: when-to-buy 9, eating 13, AI jobs 15, training pool 16). 吃饱再逛 excluded (retracted study).",
-  "checks": {
-   "grid21_40x4": true,
-   "grid21b_40x4": true,
-   "grid12_8x12": true,
-   "corner_shapes": true,
-   "simplified": true,
-   "no_fillers": true,
-   "no_dup_cells": true,
-   "guocui_differ": true,
-   "no_latin_digits_secrets": true,
-   "privacy_scan": true,
-   "searches_logged": true,
-   "pairs_10_apart": true
-  }
- },
- {
-  "time": "2026-12-27T19:23:00Z (06:23 run)",
-  "day_type": "Monday -> daycare day; before he is up",
-  "wake_gate": "NOT UP: no health-folder file modified since 27 Dec 19:40; no sleep or steps for 28 Dec in intervals.icu",
-  "rules_file": "watch-face-rules.md (modified 2026-12-27 09:25Z) downloaded whole, ends with END OF RULES",
-  "health": {
-   "facets": {
-    "sleep_7d_vs_prev7_pct": -13.1,
-    "deep_7d_vs_prev7_pct": 52.3,
-    "REM_7d_vs_prev7_pct": -29.6,
-    "hrv_7d_vs_prev7_pct": 61.4,
-    "restingHR_7d_vs_prev7_pct": -0.8,
-    "steps_7d_vs_prev7_pct": -1.2,
-    "ctl_latest": 5.4
-   },
-   "finding": "pre-wake: cells 11-14 are a four-line poem; trend rotates from sleep to deep sleep (+52%) -> 深睡渐长",
-   "line1_subtopic": "睡眠"
-  },
-  "weather": {
-   "source": "Open-Meteo forecast rate-limited -> api.met.no: cloudy morning, clear and about 32 C afternoon, clear-sky UV about 12 at 13:00; tomorrow about 37 and windy; air us_aqi 39-50 (Open-Meteo air API); pollen moderate (airmine nearest city); BOM Vic: marine wind and Gippsland flood items only; CFA Central: today MODERATE, Tuesday 29 Dec EXTREME, no TFB",
-   "cell1": "明日火险 (official danger, every run)",
-   "cell2": "紫外爆表 (only true item)",
-   "cell34": "上午出门"
-  },
-  "calendar": {
-   "personal": "Tue 29 Dec kids items and a personal session; fire danger takes cell 1",
-   "work": "fetched; no events"
-  },
-  "work": {
-   "gmail_48h": "no important mail (Otter digest, ANZAM notice, IT held mail, forum digest); no Scholar alerts",
-   "cell25": "leadership 辱虐管理 (Mackey et al. 2017 meta-analysis)"
-  },
-  "line3": "hour 6 even -> ALMANAC: cnlunar goodThing 沐浴 only -> 宜泡个澡",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news December 28 2026",
-    "top_results": [
-     "Owlcat Isometric Sale 2026 (sale, excluded)",
-     "Revenge of the Firstborn (shown)",
-     "Top 10 upcoming isometric RPGs 2027 (5 Nov 2026)"
-    ],
-    "used": "索拉续作 (Solasta II, from the 2027 list)",
-    "rejected_because": null
-   },
-   {
-    "area": 5,
-    "query": "PC RPG announcement release date news December 28 2026",
-    "top_results": [
-     "Tainted Grail: A King Foretold (shown)",
-     "Wardens of Avalon (shown)"
-    ],
-    "used": null,
-    "rejected_because": "shown within 14 days"
-   },
-   {
-    "area": 2,
-    "query": "Australia news December 28 2026",
-    "top_results": [
-     "misc world items (Somalia, Chile drought, Gaza sewage)"
-    ],
-    "used": null,
-    "rejected_because": "fails ONLY NEWS THAT TOUCHES HIS LIFE; hour 6 is almanac turn"
-   },
-   {
-    "area": "ai",
-    "query": "AI model release announced December 27 2026 (+ thursdai, fourweekmba pages)",
-    "top_results": [
-     "nothing dated 22-28 Dec"
-    ],
-    "used": "开放新模 (GPT-6.3 Astra, 11 Dec, not yet shown)",
-    "rejected_because": null
-   },
-   {
-    "area": "tech",
-    "query": "iPhone OR Apple Watch OR GPU news December 27 2026",
-    "top_results": [
-     "iOS 27.3 (19 Dec, shown)"
-    ],
-    "used": "更新系统 (safety item)",
-    "rejected_because": "no fresh device news within 48 h"
-   },
-   {
-    "area": "fm",
-    "query": "Football Manager 26 tactic download new December 2026 (+ FM Scout listing)",
-    "top_results": [
-     "Vanilla Plus ME 12 Dec",
-     "Blue Lock 12 Dec"
-    ],
-    "used": "四一四一 (classic formation fallback)",
-    "rejected_because": "no tactic post within 14 days"
-   },
-   {
-    "area": "work",
-    "query": "university job cuts professors announced December 2026",
-    "top_results": [
-     "THE pre-Christmas redundancy wave",
-     "UVM cuts 11 Dec"
-    ],
-    "used": null,
-    "rejected_because": "nothing dated within 14 days"
-   },
-   {
-    "area": "world",
-    "query": "Toyosu market calendar December 2026",
-    "top_results": [
-     "Toyosu business day calendar 2026"
-    ],
-    "used": "东京都厅|年末收工 (Japan government offices last workday 28 Dec)",
-    "rejected_because": null
-   }
-  ],
-  "thoughts": {
-   "fresh": "pre-wake poem 彩鹦抢枝/露躲草尖/水杯盛凉/热在路上 (cloudy morning, hot afternoon); couplet 云替太阳/值个早班; plot 闻鸡起舞/物业来电; 魔鬼辞典 年终总结/复制去年; pet line 鼾声已录",
-   "library": "怪念头 最早闹钟/只响四点; 冷眼 球员伤停/队医健康; story 数羊百只 run 3 of 4; parallel 风能存着 run 1 of 3; sky 天上浮云/斯须改变 (杜甫 可叹)",
-   "live": "moments.md newest 18:53 yesterday (older than 3 h): none used"
-  },
-  "corner": {
-   "circle": [
-    "金鸡报晓",
-    "平安喜乐"
-   ],
-   "corner8": "体有金光/覆映吾身",
-   "corner1": "觉和",
-   "idiom": "余光分人",
-   "explanation": "顺手帮人 (gloss: 比喻顺便帮助别人)",
-   "pet": "安静声波",
-   "pet_line": "鼾声已录 (Soundwave the listener: your snoring is on tape)",
-   "zhenyan": "云在青天/水在瓶中"
-  },
-  "scores": [
-   {
-    "item": "all cells",
-    "score": "4-5",
-    "replaced": [
-     "节奏跑法 (shown in 24 h) -> 超级组练",
-     "美泉市集 (city shown 2 days ago) -> 东京都厅",
-     "跨年烟花 (shown more than 3 times) -> 吉朗植园",
-     "bank items shown within windows replaced: 白日之下, 边水往事 -> 南方车站; 地球运动 -> 幻日夜羽; 问婷近况 -> 婷视频聊"
-    ]
-   }
-  ],
-  "notes": "Interests file 06-happiness-interests.md not found in the AI Persona folder by title search this run; RECOMMEND exclusions checked against recommended.txt. Small fallback banks (when-to-buy, AI news, game news) cycle; least recent or new sourced items used.",
   "checks": {
    "grid21_40x4": true,
    "grid21b_40x4": true,

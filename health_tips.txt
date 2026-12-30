@@ -275,3 +275,4 @@
 2026-12-30|31|今天少盐|今天饭菜少放盐，少吃腌制咸食|10-health-core 强 item 7; DASH-Sodium trial, Sacks et al. 2001, NEJM 344:3-10, https://doi.org/10.1056/NEJM200101043440101; least recently shown strong item
 2026-12-30|31|大麦掺饭|煮饭时掺一把大麦等全谷|10-health-core 强 (whole grains); strong items all within 14 days, least recently shown chosen; file not re-read this run
 2026-12-30|31|定时起床|每天同一时间起床|10-health-core 强 (regular sleep timing); Windred et al. 2024 Sleep 47(1) zsad253 https://doi.org/10.1093/sleep/zsad253; strong items all within 14 days, least recently shown; file not re-read this run
+2026-12-30|31|吃到八分|吃到八分饱就放下筷子|10-health-core 强 (portion, hara hachi bu); strong items all within 14 days, least recently shown chosen; file not re-read this run
