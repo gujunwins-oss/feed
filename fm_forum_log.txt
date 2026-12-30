@@ -76,3 +76,4 @@
 2026-12-30|后点包抄|classic tactic idea (runs to the far post on crosses); no FM tactic post within 14 days found this run|classic
 2026-12-31|长传转移|classic tactic idea (long diagonal switch of play); no dated FM tactic post within 14 days searched this run|classic
 2026-12-31|边锋内收|classic tactic idea (inverted winger cutting inside onto his strong foot); no dated FM tactic post searched this run|classic
+2026-12-31|前场反抢|classic tactic idea (counter-press right after losing the ball); no dated FM tactic post searched this run|classic

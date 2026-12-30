@@ -1,5 +1,93 @@
 [
  {
+  "time": "2026-12-31 07:23 (Sydney)",
+  "day_type": "Thursday 31 Dec, New Year's Eve holiday; before he is up (no log entry today, no sleep synced, no steps)",
+  "rules_file": "watch-face-rules.md (modified 2026-12-30 09:27Z) downloaded whole, ends with END OF RULES",
+  "health": {
+   "facets": "computed in code from intervals.icu: last night not synced; readiness 7-day mean about 89 vs 80 over 28 days; fatigue (ATL) eased from 5.1 to 4.4 after three easy walks; deep sleep 7-night mean +18% on the week before; REM +11%; fitness about 5.7",
+   "finding": "恢复正旺, 疲劳已退, 今可加量, 做梦变多; trend 深睡渐长 (deep sleep; sleep score and steps used earlier today)"
+  },
+  "weather": {
+   "source": "Open-Meteo daily limit; met.no read: cloudy, 13 to 17 degrees, wind 23-30 km/h, no rain; air clean (us_aqi about 50); BOM Victoria: marine wind only",
+   "cell2": "云厚风凉"
+  },
+  "calendar": {
+   "personal": "read: nothing through 2 Jan",
+   "work": "read: nothing through 2 Jan",
+   "line1": "work item turn: 卡约写稿 (Gmail, collaborator asks to finish a paper)"
+  },
+  "searches": [
+   {
+    "area": "news 1",
+    "query": "AI model release announcement December 30 2026",
+    "used": null,
+    "rejected_because": "no release confirmed within 3 days from a maker's page"
+   },
+   {
+    "area": "news 10",
+    "query": "Victoria NSW train strike outage New Year's Eve 2026",
+    "used": null,
+    "rejected_because": "only older Sydney strike stories"
+   },
+   {
+    "area": "idiom synonym",
+    "query": "蒸沙成饭 / 炊沙作饭 成语",
+    "used": "磨砖成镜/炊沙作饭 (zdic 磨砖成镜; hanbook 炊沙作饭 work fruitlessly)"
+   },
+   {
+    "area": "retire place",
+    "query": "Taiping Lake Gardens rain trees",
+    "used": "大马太平/湖边雨树"
+   },
+   {
+    "area": "sky",
+    "query": "why cumulus have flat bases",
+    "used": "云底齐平/到此成云"
+   },
+   {
+    "area": "recommend",
+    "query": "2025 金马奖 入围",
+    "used": null,
+    "rejected_because": "幸福之路 shown 18 Dec; 美国女孩 used"
+   }
+  ],
+  "thoughts": {
+   "fresh": "dark story 年会抽奖/老板中奖; plot 年兽下山/见房价跑; poem 窗帘鼓起/风想进来; 套话翻译 回头再聊/到此为止; 怪念头 太阳跨年/毫不知情; 冷眼 烟花十分/扫街一夜; 反向鸡汤 新年新坑; 墨菲 放假必病; serial ep 4 风推云走/悟空想骑",
+   "library": "spell 智慧明净/心神安宁 (净心神咒); story 阎王加班/小鬼罢工; parallel 梦要门票/黄牛蹲床; grid mantra pair 拂几微尘/洗砚宿墨 (小窗幽记)"
+  },
+  "corner": {
+   "circle": [
+    "旭日东升",
+    "吉星高照"
+   ],
+   "corner8": "好事成双 / 上御九天 (singles)",
+   "grid_mantra": "拂几微尘 / 洗砚宿墨 (pair)",
+   "corner1": "震素",
+   "idiom": "磨砖成镜",
+   "explanation": "炊沙作饭 (rarer synonym)",
+   "pet": "狩魔冥冥",
+   "pet_line": "鞭到你醒"
+  },
+  "scores": [
+   {
+    "item": "all face cells",
+    "score": ">=4",
+    "replaced": "隔壁房间, 幸福之路, 生息之地 and 南极料理人 shown within 30 days; 七宝奇谋, 猫捉老鼠, 影子传说 within 90 days; 梦绕枯野 skipped (death poem)"
+   }
+  ],
+  "checks": {
+   "40_lines_each_4_cjk": true,
+   "no_traditional": true,
+   "no_repeat_today_same_cell": true,
+   "no_ba_fillers": true,
+   "privacy": true,
+   "jp_py": true,
+   "title_test": true,
+   "information_test": true,
+   "note": "年轻风向, 游戏新闻 and 智能游戏 show their names"
+  }
+ },
+ {
   "time": "2026-12-31 06:23 (Sydney)",
   "day_type": "Thursday 31 Dec, holiday (New Year's Eve); before he is up (no log entry today, no sleep synced, no steps)",
   "rules_file": "watch-face-rules.md (modified 2026-12-30 09:27Z) downloaded whole, ends with END OF RULES",
@@ -5471,154 +5559,6 @@
    "no_latin_digits_secrets": true,
    "privacy_scan": true,
    "no_same_day_repeat": true,
-   "searches_logged": true,
-   "pairs_10_apart": true
-  }
- },
- {
-  "time": "2026-12-27T23:23:00Z (10:23 run)",
-  "day_type": "Monday (holiday week) -> daycare-day rules; he is up",
-  "rules_file": "watch-face-rules.md (modified 2026-12-27 22:54Z) downloaded whole, ends with END OF RULES; couplet-bank.txt copied to repo (first run without couplet_bank.txt)",
-  "health": {
-   "facets": {
-    "last_night_h": 7.29,
-    "deep_share": 0.11,
-    "avg_sleeping_hr": 64,
-    "avg_sleeping_hr_28d": 61.75,
-    "hrv_today": 30,
-    "hrv_28d": 28.7,
-    "morning_walk_min": 49,
-    "min_ge_120": 0.1,
-    "steps_7d_vs_prev7_pct": 1.5
-   },
-   "finding": "sleeping heart rate about one SD above his baseline on a warm night -> 睡时心快 + 今夜开扇 (overnight near 25); easy walk (0 min at 120) -> 散步没喘; yesterday waited too long for lunch and overate -> 午饭别拖; trend rotates to steps -> 步数持平",
-   "line1_subtopic": "睡眠"
-  },
-  "weather": {
-   "source": "Open-Meteo forecast rate-limited -> api.met.no; air Open-Meteo us_aqi 44-52; pollen saved value moderate; CFA Total Fire Ban Central Tue 29 Dec; BOM nothing for his area",
-   "cell1": "明日禁火",
-   "cell2": "紫外爆表 (clear-sky UV 8.8-12.3 in next hours, cloud 10-40%)",
-   "cell34": "涂防晒霜"
-  },
-  "calendar": {
-   "personal": "kids outings Tuesday lose cell 1 to official danger",
-   "work": "fetched; no events"
-  },
-  "work": {
-   "gmail_48h": "no mail",
-   "cell25": "leadership 心理安全",
-   "cell21": "挪威自荐 (work facts bank)"
-  },
-  "line3": "hour 10 even -> TEMPLE LOT place and grade: iwashimizu 八幡大吉 (computed)",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news announced December 2026",
-    "top_results": [
-     "Swordhaven Iron Conspiracy (old)",
-     "Calame Feb 2027 (shown)",
-     "Tainted Grail (shown)"
-    ],
-    "used": null,
-    "rejected_because": "old or shown"
-   },
-   {
-    "area": 5,
-    "query": "RPG PC game news December 28 2026",
-    "top_results": [
-     "RPGamer round-ups 6-20 Dec",
-     "PC Gamer December updates"
-    ],
-    "used": null,
-    "rejected_because": "nothing within 3 days"
-   },
-   {
-    "area": 5,
-    "query": "new CRPG announced Steam late December 2026 (extended) + TurnBasedLovers 26 Dec site check",
-    "top_results": [
-     "Starfinder: Afterlight EA 21 Jan 2027",
-     "Stratagem Lost 9 Feb 2027"
-    ],
-    "used": "星际定档",
-    "rejected_because": null
-   },
-   {
-    "area": 2,
-    "query": "Australia news December 28 2026",
-    "top_results": [
-     "SBS world briefs"
-    ],
-    "used": null,
-    "rejected_because": "fails ONLY NEWS THAT TOUCHES HIS LIFE"
-   },
-   {
-    "area": "recommend",
-    "query": "2025 金马奖 最佳剧情片",
-    "top_results": [
-     "2026 金马 善男信女 (shown 24 Dec)",
-     "2025 大蒙 (shown)"
-    ],
-    "used": null,
-    "rejected_because": "shown within 30 days; picked 小小的我 (2024)"
-   },
-   {
-    "area": "fm",
-    "query": "FM26 tactic December 2026 fmscout",
-    "top_results": [
-     "FM Scout tactics index"
-    ],
-    "used": "四二四阵 fallback",
-    "rejected_because": "no post within 14 days"
-   },
-   {
-    "area": "world",
-    "query": "Copacabana Réveillon montagem palcos",
-    "top_results": [
-     "Diário do Rio 17 Dec: three stages being assembled"
-    ],
-    "used": "里约科帕|跨年搭台",
-    "rejected_because": null
-   },
-   {
-    "area": "ai",
-    "query": "AI model release December 27 2026",
-    "top_results": [
-     "thursdai Dec list: latest 24 Dec"
-    ],
-    "used": "开放音效 (23 Dec, most recent unshown)",
-    "rejected_because": null
-   }
-  ],
-  "thoughts": {
-   "fresh": "photo moment 09:30 oval and creek -> 水沟映天/天也照镜; poem 风在空场/独自带球",
-   "library": "others 苏格兰人, good place 杜布城墙, sky 叶上初阳 (苏幕遮), parallel 鞋能认路, new plot 神笔马良, new story 退休当天"
-  },
-  "corner": {
-   "circle": [
-    "身强体健",
-    "道法自然"
-   ],
-   "corner8": "见素抱朴/少私寡欲",
-   "corner1": "破云",
-   "idiom": "绣虎雕龙",
-   "explanation": "文辞华美 (gloss: 比喻文章的辞藻华丽)",
-   "pet": "痴情雷禅",
-   "pet_line": "别学我饿 (Raizen starved himself for centuries for a vow: do not copy his hunger, eat lunch on time)",
-   "zhenyan": "春有百花/夏有凉风"
-  },
-  "notes": "Many small pools exhausted within their windows; least recently shown or newly written items used. New humor lines written (学费无涯, 涂完转阴, 辛苦一下/没有加钱, 救生员守/整天没游). No thin-bank item added this run.",
-  "checks": {
-   "grid21_40x4": true,
-   "grid21b_40x4": true,
-   "grid12_8x12": true,
-   "corner_shapes": true,
-   "simplified": true,
-   "no_fillers": true,
-   "no_dup_cells": true,
-   "no_same_day_repeat": true,
-   "guocui_differ": true,
-   "no_latin_digits_secrets": true,
-   "privacy_scan": true,
    "searches_logged": true,
    "pairs_10_apart": true
   }

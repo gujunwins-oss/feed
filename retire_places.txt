@@ -199,7 +199,7 @@
 澳门路环|澳门 路环|MO|15.3|28.0|0.2|蛋挞老店|
 大马亚庇|Kota Kinabalu|MY|25.9|27.6|0.2|神山日落|
 大马古晋|Kuching|MY|25.2|26.8|1.6|猫城河滨|
-大马太平|Taiping Perak|MY|25.8|27.5|0.8|雨湖老树|
+大马太平|Taiping Perak|MY|25.8|27.5|0.8|湖边雨树|https://en.wikipedia.org/wiki/Taiping_Lake_Gardens
 洛维纳镇|Lovina Bali|ID|26.6|28.2|0.6|清晨海豚|
 贝都古山|Bedugul Bali|ID|17.6|19.3|0.0|湖上水庙|
 印尼日惹|Yogyakarta|ID|25.0|26.1|1.6|千年佛塔|
