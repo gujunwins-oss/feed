@@ -64,3 +64,5 @@
 2026-12-30 16:23|grid21b.txt|35|智能游戏|nothing current; lasting facts recently shown
 2026-12-30 18:23|grid21b.txt|39|游戏新闻|no fresh PC game news within 3 days
 2026-12-30 18:23|grid21b.txt|35|智能游戏|nothing current; lasting facts recently shown
+2026-12-30 19:23|grid21b.txt|39|游戏新闻|no PC game news within 3 days not shown
+2026-12-30 19:23|grid21b.txt|35|智能游戏|nothing current within 60 days

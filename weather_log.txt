@@ -57,3 +57,4 @@
 2026-12-30 16:23|line2 阵雨备伞 (Open-Meteo: drizzle code at 16h, rain chance 72-76% for 16-17h, gusts about 62 km/h, cloud 65-70%, UV low; BOM: marine wind warning only)|line34 retired name
 2026-12-30 17:23|rain chance high next hours, cool wind|风凉带伞
 2026-12-30 18:23|rain chance falling from 60% now to 33% by 19h, gusts near 59 km/h, cloud clearing, cool|阵雨收摊 serial; line2 阵风添衣
+2026-12-30 19:23|line2|云散风缓|met.no (Open-Meteo daily limit after two retries)

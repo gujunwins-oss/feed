@@ -1,6 +1,6 @@
 纳皮尔城|Napier|NZ|10.2|19.6|0.1|装饰艺术|https://www.heritage.org.nz/list-details/7022/Napier%20City%20Centre%20Historic%20Area (Art Deco rebuild after the 1931 earthquake)
 陶朗加港|Tauranga|NZ|10.5|19.7|0.0|火山看海|https://en.wikipedia.org/wiki/Mount_Maunganui
-吉斯伯恩|Gisborne|NZ|10.5|19.6|0.0|冲浪酒庄|
+吉斯伯恩|Gisborne|NZ|10.5|19.6|0.0|冲浪酒庄|https://www.newzealand.com/au/gisborne/
 旺阿雷港|Whangarei|NZ|12.1|20.5|0.0|城边瀑布|
 凯里凯里|Kerikeri|NZ|12.1|20.0|0.0|橘园石屋|
 怀蒂昂格|Whitianga|NZ|11.5|20.1|0.0|沙滩热泉|

@@ -1,5 +1,99 @@
 [
  {
+  "time": "2026-12-30T08:23:00Z (19:23 run)",
+  "day_type": "Wednesday, holiday; up",
+  "rules_file": "watch-face-rules.md (modified 2026-12-30 05:40Z) downloaded whole, ends with END OF RULES",
+  "health": {
+   "facets": "computed in code: 7-day vs prior 7-day (steps +31%, HRV +49%, sleep score +12%), 28-day baselines, today three walks, CTL rising; figures not written here",
+   "finding": "压力退潮 (HRV well above usual), 明日清淡 (two rich meals today), 明早冲坡 (recovered, no hard session for ~12 days), 心跳更稳 (resting HR below usual), trend 变异走高 (HRV; sleep score was last run)"
+  },
+  "weather": {
+   "source": "Open-Meteo daily limit after retries; met.no read; air quality read (clean); pollen not read",
+   "cell2": "云散风缓"
+  },
+  "calendar": {
+   "personal": "read: nothing today or tomorrow",
+   "work": "read: nothing today or tomorrow",
+   "line1": "work items in turn: 给卡回信 (co-author asking to finish a paper)"
+  },
+  "searches": [
+   {
+    "area": "news 1",
+    "query": "AI model release announcement December 29 2026",
+    "top_results": [
+     "release trackers for December 2026"
+    ],
+    "used": null,
+    "rejected_because": "nothing within 3 days not already shown"
+   },
+   {
+    "area": "news 3",
+    "query": "journal retractions OR research funder new rules announced late December 2026",
+    "top_results": [
+     "Retraction Watch weekend reads 12, 19, 26 Dec"
+    ],
+    "used": null,
+    "rejected_because": "no new rule or large case within 14 days that passes"
+   },
+   {
+    "area": "line 17 check",
+    "query": "Gisborne New Zealand surf beaches chardonnay wineries",
+    "top_results": [
+     "newzealand.com Gisborne",
+     "nzwine.com Gisborne"
+    ],
+    "used": "冲浪酒庄",
+    "rejected_because": null
+   },
+   {
+    "area": "game 39",
+    "query": "PC RPG news December 30 2026 announced release date",
+    "top_results": [
+     "Wardens of Avalon 9 Feb 2027",
+     "Ardenfall EA 25 Jan 2027",
+     "Tainted Grail spring 2027"
+    ],
+    "used": null,
+    "rejected_because": "all older than 3 days and shown within 14 days; cell shows its name"
+   }
+  ],
+  "thoughts": {
+   "fresh": "成语新解 居安思危/先得有居; 怪念头 番茄挂珠/刚冲完凉 (moment 19:02); 冷眼 新年计划/文具大卖; 反向鸡汤 钱只生钱; 墨菲 哄睡门响; poem 暮色把云/叠进海里; serial ep 11 林喝晚奶/云龙站岗 (moment 19:12)",
+   "library": "dark story 专家辟谣/货已卖空; story 宝藏挖出/一张欠条; plot 渔夫金鱼/金鱼涨价; parallel 路会自卷/上班更近; sky 水中头影/四射光芒 (light and shadow)"
+  },
+  "corner": {
+   "circle": [
+    "恬淡虚无",
+    "清心寡欲"
+   ],
+   "corner8": "知者不言 / 春华秋实 (singles)",
+   "grid_mantra": "云散长空 / 前溪月落 (pair)",
+   "corner1": "觉安",
+   "idiom": "灼艾分痛",
+   "explanation": "兄弟情深",
+   "pet": "高启兰兰",
+   "pet_line": "鱼要清蒸"
+  },
+  "scores": [
+   {
+    "item": "all content cells",
+    "score": ">=4",
+    "replaced": "first picks already shown within windows (苦尽租来, 古德哈特, 乘船而去, 秋浦歌 and others) replaced by unshown items"
+   }
+  ],
+  "checks": {
+   "40_lines_each_4_cjk": true,
+   "no_traditional": true,
+   "no_repeat_today_same_cell": true,
+   "no_ba_fillers": true,
+   "privacy": true,
+   "jp_py": true,
+   "title_test": true,
+   "information_test": true,
+   "note": "line 1 work item 给卡回信 returns in turn (also 16:23); several banks worn thin, least recently shown items used; 10-health-core.md, poem-style-guide.md and humor-bank.md not re-read this run"
+  }
+ },
+ {
   "time": "2026-12-30T07:23:00Z (18:23 run)",
   "day_type": "Wednesday, holiday; up",
   "rules_file": "watch-face-rules.md (modified 2026-12-30 05:40Z) downloaded whole, ends with END OF RULES",
@@ -5869,161 +5963,6 @@
    "privacy_scan": true,
    "searches_logged": true,
    "pairs_10_apart": true
-  }
- },
- {
-  "time": "2026-12-27T10:23:00Z (21:23 run)",
-  "day_type": "Sunday -> home-day rules",
-  "wake_gate": "UP (logs dated today; sleep synced)",
-  "rules_file": "watch-face-rules.md (modified 2026-12-27 09:25Z) downloaded whole, ends with END OF RULES",
-  "health": {
-   "facets": {
-    "sleep_last_night_h": 7.25,
-    "sleep_7d_vs_prev7_pct": -13.1,
-    "hrv_7d_vs_prev7_pct": 61.4,
-    "restingHR_7d": 61.3,
-    "respiration_7d_vs_prev7_pct": -0.8,
-    "atl_7d_vs_prev7_pct": -31.5,
-    "deep_7d_vs_prev7_pct": 52.3
-   },
-   "finding": "21:23 phone-down cue 手机放远; he noted long gaps before lunch and dinner led to overeating -> 午饭提早; breathing rate in sleep steady -> 呼吸平稳; tomorrow ~31 C -> 明天补水; trend rotates to fatigue (ATL -31%) -> 疲劳渐消",
-   "line1_subtopic": "照顾"
-  },
-  "weather": {
-   "source": "Open-Meteo rate-limited (3 tries) -> api.met.no: clear calm night, fog about 03:00-07:00, tomorrow ~31 C, clear-sky UV ~12 at 13:00; Open-Meteo air us_aqi ~31; pollen saved value of day; BOM Vic: Gippsland floods only; CFA Central: no TFB, Tuesday 29 Dec forecast EXTREME (not today or tomorrow)",
-   "cell2": "凌晨起雾",
-   "cell34": "明天戴帽"
-  },
-  "calendar": {
-   "personal": "Tue 29 Dec kids items (preview runs were at first run and 18:23); nothing today or tomorrow -> calendar form 波斯初六 (least recently used today)",
-   "work": "fetched; no events"
-  },
-  "work": {
-   "gmail_48h": "no important mail (IT held-mail notice, forum digest); no Scholar alerts",
-   "cell25": "leadership 共享领导 (least recent sourced)"
-  },
-  "line3": "hour 21 odd -> BIG NEWS turn: 听风的蚕 12.27 video is the chip-law story already shown today; no world story passes the bar -> ALMANAC 宜帮孤老 (恤孤茕, not shown today)",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news December 27 2026",
-    "top_results": [
-     "Owlcat Isometric Sale (sales excluded)",
-     "Revenge of the Firstborn (shown)"
-    ],
-    "used": null,
-    "rejected_because": "nothing new within 3 days"
-   },
-   {
-    "area": 5,
-    "query": "RPG game announced release date PC December 27 2026",
-    "top_results": [
-     "Sword & Fairy Twin Blades 28 May 2027 (shown)",
-     "Arisen Force: Vonimir 18 Jan (shown)",
-     "Elements Destiny launched 8 Dec"
-    ],
-    "used": "元素命运 (nearest release not shown)",
-    "rejected_because": null
-   },
-   {
-    "area": 2,
-    "query": "Australia news December 27 2026 major",
-    "top_results": [
-     "cyber attacks follow-up",
-     "misc world items"
-    ],
-    "used": null,
-    "rejected_because": "fails ONLY NEWS THAT TOUCHES HIS LIFE"
-   },
-   {
-    "area": "ai",
-    "query": "AI news December 27 2026 new model release + tracker pages",
-    "top_results": [
-     "Ant Ling-3.3-flash 26 Dec",
-     "Tencent Hy4.1 flash 24 Dec"
-    ],
-    "used": "百灵新版",
-    "rejected_because": null
-   },
-   {
-    "area": "work",
-    "query": "university business school professor job cuts OR hiring December 2026",
-    "top_results": [
-     "AACSB People and Places Dec 2026",
-     "Yale SOM openings (undated)"
-    ],
-    "used": null,
-    "rejected_because": "nothing dated within 14 days"
-   },
-   {
-    "area": "nearby",
-    "query": "Barwon Heads stand up paddle board hire Barwon River",
-    "top_results": [
-     "Paddle Life Barwon Heads equipment hire (Visit Melbourne)"
-    ],
-    "used": "巴望河口|租板划桨",
-    "rejected_because": null
-   },
-   {
-    "area": "video",
-    "query": "YouTube @zhuweiyi @chinesefoodtour @madcatclan @TheDeepLyingPlaymaker",
-    "top_results": [
-     "zhuweiyi 12.27 (3 h, chip story)",
-     "chinesefoodtour 4 d (shown twice)",
-     "madcatclan 10 d",
-     "DLP 8 d"
-    ],
-    "used": null,
-    "rejected_because": "outside windows or story already shown"
-   }
-  ],
-  "thoughts": {
-   "fresh": "poem 海雾连夜/打包上岸 (fog forecast); 怪念头 from 18:33 moment 玉米黑豆/祖籍美洲; 冷眼 早睡视频/半夜最火; 广告真相 无限流量/用完限速 (bank line rewritten, no Latin letter); plot 白雪公主/苹果送检; story 数羊百只/一只回头 (new); pet line 明早煎饺",
-   "library": "sky haiku 雾里钟声/打着旋儿 (Buson); parallel 钟表会累 run 2 of 3; others and places afternoon pairs kept",
-   "live": "moments.md 18:33 used"
-  },
-  "corner": {
-   "circle": [
-    "心如止水",
-    "高枕无忧"
-   ],
-   "corner8": "大道无形/生育天地",
-   "corner1": "无安",
-   "idiom": "雪泥鸿爪",
-   "explanation": "往事留痕 (gloss: 往事留下的淡淡痕迹)",
-   "pet": "豪二阶堂",
-   "pet_line": "明早煎饺 (Nikaido, gyoza cook of Hungry Bug: tomorrow morning she fries gyoza, so off to bed)",
-   "zhenyan": "真气从之/精神内守"
-  },
-  "scores": [
-   {
-    "item": "all cells",
-    "score": "4-5",
-    "replaced": [
-     "十G封顶 (Latin letter) -> 用完限速",
-     "睡前备衣 (shown today) -> 备好娃包 (new bank item)",
-     "清蒸鲈鱼/希腊烤鱼/酸菜鱼片/蒜蓉芥兰 (within 30 days) -> 虾仁蒸蛋",
-     "风流一代 (within 30 days) -> 圣无花果",
-     "地球冒险 (within 90 days) -> cheat 笛子跳关",
-     "地球运动 (within 60 days) -> 平家物语",
-     "蓝湖 chosen over Rome/Athens (cities shown within days)"
-    ]
-   }
-  ],
-  "notes": "Health core strong items all used within 14 days; least recent reused (多吃豆类). TRAINING pool grown by one (节奏跑法, tempo run). Time-saver bank grown by one (备好娃包). amy log not read (file says the face task must not read it).",
-  "checks": {
-   "grid21_40x4": true,
-   "grid21b_40x4": true,
-   "grid12_8x12": true,
-   "corner_shapes": true,
-   "simplified": true,
-   "no_fillers": true,
-   "no_dup_cells": true,
-   "guocui_differ": true,
-   "pairs_10_apart": true,
-   "no_latin_digits_secrets": true,
-   "privacy_scan": true,
-   "searches_logged": true
   }
  }
 ]
