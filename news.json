@@ -1,48 +1,56 @@
 {
- "updated": "2026-12-30T03:23:00Z",
+ "updated": "2026-12-30T04:23:00Z",
  "day_type": "Wednesday, family holiday (up since 07:45)",
  "health_status": "ok",
  "items": [
   {
-   "title": "论文大修",
+   "title": "周三三十",
    "area": "1",
-   "category": "work",
-   "source": "Gmail (journal decision thread, unreplied)",
+   "category": "calendar",
+   "source": "code",
    "url": "",
-   "why": "a revise-and-resubmit came in today; nothing on the calendars"
+   "why": "no event or new work item due; date in the Gregorian form, not yet shown today"
   },
   {
-   "title": "细雨带伞",
+   "title": "风雨加衣",
    "area": "2",
    "category": "weather",
    "source": "Open-Meteo",
    "url": "",
-   "why": "drizzle now, rain likely in the next three hours"
+   "why": "drizzle now, strong gusts, feels cool; rain likely in the next three hours"
   },
   {
-   "title": "古巴还手/另有阳谋",
+   "title": "想听真话/叫它反驳",
    "area": "3",
-   "category": "video",
-   "source": "听风的蚕 video 12.29",
-   "url": "https://www.youtube.com/@zhuweiyi/videos",
-   "why": "second showing of the day, in other words"
+   "category": "AI tip",
+   "source": "ai_pair_bank",
+   "url": "",
+   "why": "no new 听风的蚕 video and no news that passes; AI tip turn"
   },
   {
-   "title": "陶朗加港/火山看海",
-   "area": "7",
-   "category": "retire",
-   "source": "retire_places.txt",
-   "url": "https://en.wikipedia.org/wiki/Mount_Maunganui",
-   "why": "warm, stable retirement place"
+   "title": "该跳绳了",
+   "area": "19",
+   "category": "health",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "last rope or strength session eleven days ago"
   },
   {
-   "title": "污痕终章",
-   "area": "b39",
-   "category": "game",
-   "source": "KeenGamer 15 Dec 2026",
-   "url": "https://www.keengamer.com/articles/news/tainted-grail-a-king-foretold-is-the-series-final-big-adventure-coming-spring-2027/",
-   "why": "nearest RPG announcement; nothing within 3 days"
+   "title": "没练到喘",
+   "area": "19",
+   "category": "health",
+   "source": "intervals.icu streams",
+   "url": "",
+   "why": "no minutes at or above 120 bpm in the last week of walks"
+  },
+  {
+   "title": "静息持平",
+   "area": "19",
+   "category": "health trend",
+   "source": "intervals.icu",
+   "url": "",
+   "why": "resting heart rate week on week within 5 percent"
   }
  ],
- "text": "论文大修细雨带伞古巴还手\n另有阳谋世界何事减压课程\n陶朗加港阿甘开跑横柯上蔽\n冰淇淋烫恢复饱满雨停快走\n心率平缓呼吸平稳睡质渐好\n排到明年火山看海球鞋赞助\n在昼犹昏冬天才卖反向卷腹\n针眼松臀稳态有氧累就散步\n耸肩再松风吹日历吾唯知足\n雨丝斜织专情托尔花堆锦簇\n不喝甜饮豆腐沙拉夏吃毛豆\n天气护身备好再饿翻到昨天\n曲院风荷风在收线骑龙回家\n五色缤纷打折消息省钱秘籍\n省时妙招奶尽林睡纲手盖毯\n无限续杯糖按颜色游乐场里"
+ "text": "周三三十风雨加衣想听真话\n叫它反驳世界何事风水大师\n冲绳那霸糖果屋里糙面云起\n雨要签收该跳绳了没练到喘\n晚饭清淡状态正好静息持平\n房贷断供首里古城巫婆戒糖\n海浪翻天不签不下靠墙静蹲\n摇头摆尾日式健走放歌就起\n哼鸣长呼鬼来借宿好雪片片\n伞骨撑开日向雏田好问则裕\n少吃加工豆腐沙拉夏饮麦茶\n天气护身列单再买嫌没网络\n打草惊蛇藏一片晴柔拳松肩\n有疑就问打折消息省钱秘籍\n省时妙招林尝面包银时眼馋\n锦上添花雨伞一生糖果货架\n"
 }

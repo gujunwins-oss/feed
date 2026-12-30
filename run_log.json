@@ -1,5 +1,90 @@
 [
  {
+  "time": "2026-12-30T04:23:00Z (15:23 run)",
+  "day_type": "Wednesday, holiday; up",
+  "rules_file": "watch-face-rules.md (modified 2026-12-29 23:06Z) downloaded whole, ends with END OF RULES",
+  "health": {
+   "facets": "computed in code against his own 28-day baselines (sleep, HRV, resting and sleeping HR, respiration, steps, readiness, sleep score; minutes at or above 100/110/120 from streams of the last 7 days walks); figures not written here",
+   "finding": "该跳绳了 (no rope or strength since 19 Dec), 没练到喘 (0 min at or above 120 this week), 晚饭清淡 (lunch out with fried sides), 状态正好 (readiness high); trend 静息持平"
+  },
+  "weather": {
+   "source": "Open-Meteo forecast and air quality read; BOM warnings read (marine wind only); pollen not read",
+   "cell2": "风雨加衣"
+  },
+  "calendar": {
+   "personal": "read: nothing today or tomorrow",
+   "work": "read: nothing today or tomorrow",
+   "line1": "both work items already shown twice today; Gregorian date form 周三三十"
+  },
+  "line3": "听风的蚕 checked, nothing newer than 12.29 (shown twice); news kinds 1 and 2 searched, nothing passes; AI tip",
+  "searches": [
+   {
+    "area": "news 1",
+    "query": "AI model release announced December 29 2026",
+    "top_results": [
+     "month round-ups only (turingpost, thursdai)"
+    ],
+    "used": null,
+    "rejected_because": "no dated release within 3 days"
+   },
+   {
+    "area": "news 2",
+    "query": "university job cuts professors announced late December 2026",
+    "top_results": [
+     "THE pre-Christmas redundancy wave (older than 14 days)",
+     "UVM 11 Dec"
+    ],
+    "used": null,
+    "rejected_because": "older than 14 days or no change"
+   },
+   {
+    "area": "game 39",
+    "query": "PC RPG news December 30 2026",
+    "top_results": [
+     "PC Gamer news archive December 2026",
+     "RPGamer round-up 6-13 Dec"
+    ],
+    "used": null,
+    "rejected_because": "nothing within 3 days not shown"
+   }
+  ],
+  "thoughts": {
+   "fresh": "poem 伞骨撑开/藏一片晴; 成语新解 锦上添花/按勺收费; 怪念头 雨伞一生/多在晴天; 冷眼 糖果货架/正对娃眼; dark story 风水大师/房贷断供; plot 糖果屋里/巫婆戒糖; parallel 雨要签收/不签不下; 反向鸡汤 时间贬值; 墨菲 排到售罄; serial ep 7 林尝面包/银时眼馋 (care log 13:00)",
+   "library": "story 鬼来借宿/嫌没网络; sky 糙面云起/海浪翻天"
+  },
+  "corner": {
+   "circle": [
+    "万事大吉",
+    "雨过天晴"
+   ],
+   "corner8": "普告万灵 / 脚下生风 (singles)",
+   "grid_mantra": "潮平两岸 / 风正一帆 (pair)",
+   "corner1": "锋茶",
+   "idiom": "好问则裕",
+   "explanation": "有疑就问",
+   "pet": "日向雏田",
+   "pet_line": "柔拳松肩"
+  },
+  "scores": [
+   {
+    "item": "all content cells",
+    "score": ">=4",
+    "replaced": "many bank picks inside their repeat windows swapped for unshown ones (anime, poem title, old game, FM, guocui, fengyue, beauty, humour singles); jp fixes 麺包, 首里, 簽"
+   }
+  ],
+  "checks": {
+   "40_lines_each_4_cjk": true,
+   "no_traditional": true,
+   "no_repeat_today_same_cell": true,
+   "no_ba_fillers": true,
+   "privacy": true,
+   "jp_py": true,
+   "title_test": true,
+   "interests_file": "06-happiness-interests.md not found in the AI Persona folder this run; picks checked against repo logs only",
+   "note": "many banks thin (youth, anime, old games, humour singles, eating tricks): oldest-shown or fresh items used; sky_bank not grown this run"
+  }
+ },
+ {
   "time": "2026-12-30T03:23:00Z (14:23 run)",
   "day_type": "Wednesday, holiday; up",
   "rules_file": "watch-face-rules.md (modified 2026-12-29 23:06Z) downloaded whole, ends with END OF RULES",
@@ -6192,151 +6277,6 @@
      "导师更富, 泡面来电 (within 14 days) -> 早起早堵, 刚买就降",
      "保险比价 -> 话费降档 (avoid two 保险 cells on one page)",
      "朗斯代尔, 东滩, 悠扬 (nearby within 10 days) -> 安格尔西/河上划船"
-    ]
-   }
-  ],
-  "notes": "Many bank pools exhausted within windows; least recent used where allowed. 教授职场 still has no item within 14 days.",
-  "checks": {
-   "grid21_40x4": true,
-   "grid21b_40x4": true,
-   "grid12_8x12": true,
-   "corner_shapes": true,
-   "simplified": true,
-   "no_fillers": true,
-   "no_dup_cells": true,
-   "guocui_differ": true,
-   "no_latin_digits_secrets": true,
-   "pairs_10_apart": true,
-   "privacy_scan": true,
-   "searches_logged": true
-  }
- },
- {
-  "time": "2026-12-27T06:23:00Z (17:23 run)",
-  "day_type": "Sunday -> home-day rules",
-  "wake_gate": "UP (logs dated today; sleep synced)",
-  "rules_file": "watch-face-rules.md (modified 2026-12-27 05:40Z) downloaded whole, ends with END OF RULES; new NEWS MUST SHOW WHAT IS NEW and ONLY NEWS THAT TOUCHES HIS LIFE applied",
-  "health": {
-   "facets": {
-    "sleep_last_night_h": 7.25,
-    "sleep_7d_vs_prev7_pct": -13.1,
-    "hrv_7d_vs_prev7_pct": 61.4,
-    "stress_index_7d_vs_prev7_pct": -11.8,
-    "steps_7d_vs_prev7_pct": -1.2,
-    "readiness_today": 88
-   },
-   "finding": "HRV 7-day mean well above prior week -> 身体回血; stress index down -> 压力回落; 7-day sleep 13% below prior week -> 睡眠欠账 with move 九点上床; trend rotates to steps (-1.2%) -> 步数持平; home day, no movement nagging",
-   "line1_subtopic": "恢复"
-  },
-  "weather": {
-   "source": "Open-Meteo forecast rate-limited after two retries -> api.met.no fallback (cloud ~30%, wind ~22 km/h, no rain); Open-Meteo air quality us_aqi 28; BOM Vic: Gippsland flood items only",
-   "cell2": "傍晚晴好 (nothing on the list; pollen not read so plain sky words)",
-   "cell34": "傍晚出门 (no trigger due; best time outside)"
-  },
-  "calendar": {
-   "personal": "today's outings already started; next event 29 Dec (not today/tomorrow) -> calendar form 公历 周日廿七",
-   "work": "fetched; no events"
-  },
-  "work": {
-   "gmail_48h": "no important mail (IT notice, forum notice)",
-   "cell25": "leadership 女帅不输"
-  },
-  "line3": "hour 17 odd -> BIG NEWS: no rate decision, property rule or 3% market day; no world story passes ONLY NEWS THAT TOUCHES HIS LIFE; 听风的蚕 newest video (12.26 chips) already shown today -> ALMANAC (cnlunar 裁制) 宜做新衣",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news December 27 2026",
-    "top_results": [
-     "Owlcat Isometric Sale (not current)",
-     "Revenge of the Firstborn (shown)"
-    ],
-    "used": null,
-    "rejected_because": "nothing new within 3 days"
-   },
-   {
-    "area": 5,
-    "query": "PC RPG release date announced December 2026",
-    "top_results": [
-     "Wardens of Avalon 9 Feb 2027 (action RPG)",
-     "Tainted Grail spring 2027 (shown)"
-    ],
-    "used": null,
-    "rejected_because": "action RPG / already shown"
-   },
-   {
-    "area": 5,
-    "query": "turn-based RPG PC release date announced this week December 2026",
-    "top_results": [
-     "Shadow of the Road November release (progameguides)"
-    ],
-    "used": "武士妖怪",
-    "rejected_because": null
-   },
-   {
-    "area": 2,
-    "query": "world news December 27 2026",
-    "top_results": [
-     "no world-scale event affecting Australia"
-    ],
-    "used": null,
-    "rejected_because": "fails ONLY NEWS THAT TOUCHES HIS LIFE"
-   },
-   {
-    "area": "ai",
-    "query": "AI model launch news December 27 2026",
-    "top_results": [
-     "thursdai December releases",
-     "fourweekmba"
-    ],
-    "used": null,
-    "rejected_because": "nothing within 48 h not already shown -> term 万事问机"
-   },
-   {
-    "area": "nearby",
-    "query": "Bellarine Peninsula events this week December 2026",
-    "top_results": [
-     "NYE fireworks (already shown 3+ times)"
-    ],
-    "used": null,
-    "rejected_because": "event showing limit reached"
-   },
-   {
-    "area": "video",
-    "query": "YouTube @zhuweiyi @chinesefoodtour @madcatclan @TheDeepLyingPlaymaker",
-    "top_results": [
-     "zhuweiyi 12.26 chips (20 h, shown today)",
-     "others older than window"
-    ],
-    "used": null,
-    "rejected_because": "no new video in window"
-   }
-  ],
-  "thoughts": {
-   "fresh": "poem 风叠桌布/海收余光; 成语新解 闭门造车/远程办公; 冷眼 防晒广告/模特在晒; singles 大路收费, 洗澡铃响; pet line 宴罢奉茶",
-   "library": "story 灯塔熄灯/船都到家 (new, run 1 of 4); plot, others, places, cloud, parallel kept by schedule; 怪念头 童年暑假/比现在长",
-   "live": "moments.md: no new line in last 3 h"
-  },
-  "corner": {
-   "circle": [
-    "恬淡虚无",
-    "平安无事"
-   ],
-   "corner8": "云淡风轻/心平气和",
-   "corner1": "咄茶",
-   "idiom": "白衣卿相",
-   "explanation": "布衣大才",
-   "pet": "伊娜塞拉",
-   "pet_line": "宴罢奉茶 (Inara Serra, the gracious Companion, offers tea after the long family gathering)",
-   "zhenyan": "采菊东篱/悠然见山"
-  },
-  "scores": [
-   {
-    "item": "all cells",
-    "score": "4-5",
-    "replaced": [
-     "对牛弹琴 pair (within 30 days) -> 闭门造车/远程办公",
-     "知足常穷, 早起更困, 吃亏是亏 (within 30 days) -> 大路收费",
-     "unconfirmed 待核 bank items skipped (轮流开车, 自恋易选, 作业重设, 估他退路, 适我主义)"
     ]
    }
   ],
