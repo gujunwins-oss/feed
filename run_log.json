@@ -1,5 +1,95 @@
 [
  {
+  "time": "2026-12-31 05:23 (Sydney)",
+  "day_type": "Thursday 31 Dec, holiday (New Year's Eve); before he is up (no log entry today, no sleep synced, no steps)",
+  "rules_file": "watch-face-rules.md (modified 2026-12-30 09:27Z) downloaded whole, ends with END OF RULES",
+  "health": {
+   "facets": "computed in code from intervals.icu: last night not yet synced; 7-night sleep mean about 7.1 h vs 7.1 the week before; steps 24-29 Dec mean about 8,000 vs about 5,400 the week before (+47%); fitness (CTL) about 5.7, down from about 6.6 mid-December; no strength or core session since 19 Dec; three easy walks yesterday, about an hour in all; fried chicken dinner yesterday",
+   "finding": "今练核心, 体能微降, 昨走三趟, 今日清淡; trend 步数大涨 (steps; sleep score was last run)"
+  },
+  "weather": {
+   "source": "Open-Meteo daily limit; met.no read: cloudy, about 13 degrees at dawn, wind about 20 km/h, little rain chance; air quality clean (us_aqi about 50); BOM Victoria: marine wind only",
+   "cell2": "晨凉加衣"
+  },
+  "calendar": {
+   "personal": "read: nothing through 1 Jan",
+   "work": "read: nothing through 1 Jan",
+   "line1": "work items in turn: 恩稿待读 (Gmail, collaborator draft)"
+  },
+  "searches": [
+   {
+    "area": "news 4",
+    "query": "superannuation changes 1 January 2027 Australia announced",
+    "used": null,
+    "rejected_because": "nothing new within 14 days"
+   },
+   {
+    "area": "news 6",
+    "query": "Victoria rental law changes land tax announced December 2026",
+    "used": null,
+    "rejected_because": "nothing new within 14 days"
+   },
+   {
+    "area": "idiom synonym",
+    "query": "庞眉皓发 成语 意思 黄发台背",
+    "used": "黄发台背/庞眉皓发"
+   },
+   {
+    "area": "recommend",
+    "query": "奥山大史 ぼくのお日さま 中文片名",
+    "used": null,
+    "rejected_because": "mainland title not confirmed; 东京奏鸣曲 used"
+   },
+   {
+    "area": "youth",
+    "query": "2026 word of the year",
+    "used": null,
+    "rejected_because": "all already in bank"
+   },
+   {
+    "area": "game news",
+    "query": "RPG PC news December 30 2026",
+    "used": null,
+    "rejected_because": "nothing within 3 days not shown"
+   }
+  ],
+  "thoughts": {
+   "fresh": "poem 海鸥把天/衔走一角; 魔鬼辞典 跨年派对/集体熬夜; 怪念头 年末日历/只剩封底; 冷眼 元旦健身/二月空场; 反向鸡汤 新年旧我; 墨菲 假期必雨; story 跨年倒数/数到负一; plot 孔融让梨/梨有虫眼; parallel 每月跨年/烟花缺货; serial ep 2 鸟先起床/五郎饿了",
+   "library": "spell 洞慧交彻/五炁腾腾 (金光神咒); dark story 婚礼很贵/离更贵些; sky old line 日影反照/室始洞然 (项脊轩志); grid mantra pair 手抚长松/仰视白云 (小窗幽记)"
+  },
+  "corner": {
+   "circle": [
+    "紫气东来",
+    "百无禁忌"
+   ],
+   "corner8": "吉祥如意 / 龙腾虎跃 (singles)",
+   "grid_mantra": "手抚长松 / 仰视白云 (pair)",
+   "corner1": "喝吉",
+   "idiom": "黄发台背",
+   "explanation": "庞眉皓发 (rarer synonym)",
+   "pet": "狂傲吉尔",
+   "pet_line": "准你赖床"
+  },
+  "scores": [
+   {
+    "item": "all face cells",
+    "score": ">=4",
+    "replaced": "田间碉楼 -> 稻田塔楼 and 叼走一角 -> 衔走一角 (characters missing from the Japanese font); 年终总结, 新年特惠, 海风翻书, 看看腊尽 shown recently; jp.py hand fixes: 黄髪台背, 龐眉皓髪"
+   }
+  ],
+  "checks": {
+   "40_lines_each_4_cjk": true,
+   "no_traditional": true,
+   "no_repeat_today_same_cell": true,
+   "no_ba_fillers": true,
+   "privacy": true,
+   "jp_py": true,
+   "title_test": true,
+   "information_test": true,
+   "note": "年轻风向, 游戏新闻 and 智能游戏 show their names; interests file, 10-health-core.md, poem-style-guide.md, humor-bank.md not re-read this run"
+  }
+ },
+ {
   "time": "2026-12-31 00:23 (Sydney)",
   "day_type": "Thursday 31 Dec, holiday; MIDNIGHT RUN (first one)",
   "rules_file": "watch-face-rules.md (modified 2026-12-30 09:27Z) downloaded whole, ends with END OF RULES",
@@ -5610,137 +5700,6 @@
    "searches_logged": true,
    "pairs_10_apart": true,
    "bank_additions_done": true
-  }
- },
- {
-  "time": "2026-12-27T21:23:00Z (08:23 run)",
-  "day_type": "Monday (holiday week) -> daycare-day rules; he is up",
-  "wake_gate": "UP (sleep synced; logs 07:19-08:18)",
-  "rules_file": "watch-face-rules.md (modified 2026-12-27 20:56Z) downloaded whole, ends with END OF RULES",
-  "health": {
-   "facets": {
-    "hrv_7d_vs_prev7_pct": 54.3,
-    "restingHR_7d": 62.7,
-    "steps_7d_vs_prev7_pct": 1.5,
-    "sleep_7d_vs_prev7_pct": -9.5,
-    "ctl": 5.4,
-    "days_since_strength": 9
-   },
-   "finding": "activity first (not sleep, last item 1 was sleep): 九天未练 / 恢复不错 / 可以加练; heat after noon -> 午后避晒; trend rotates to HRV (+54%) -> 变异渐升",
-   "line1_subtopic": "活动"
-  },
-  "weather": {
-   "source": "Open-Meteo forecast rate-limited -> api.met.no; air Open-Meteo us_aqi 39-50; CFA Central today MODERATE, Tue EXTREME, no TFB; BOM Vic: marine wind, Gippsland floods only",
-   "cell1": "明日火险",
-   "cell2": "紫外爆表 (clear-sky UV about 12 at 13:00, cloud clears by noon; turn after glare)",
-   "cell34": "上午出门 (no trigger in next 2 h; afternoon about 32)"
-  },
-  "calendar": {
-   "personal": "Tue kids items and a personal session; official danger keeps cell 1",
-   "work": "fetched; no events"
-  },
-  "work": {
-   "gmail_48h": "no important mail",
-   "cell25": "leadership 家长领导 (new bank item)",
-   "cell21": "七年一休 (how professors work elsewhere; no unshown news within 90 days)"
-  },
-  "line3": "hour 8 even -> TODAY IN HISTORY; wikimedia feeds unreadable -> verified by search: Westminster Abbey consecrated 28 Dec 1065 -> 西敏寺成",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news December 28 2026",
-    "top_results": [
-     "Owlcat Isometric Sale 2026 (sale)",
-     "Top 10 upcoming isometric RPGs 2027",
-     "Revenge of the Firstborn (shown)"
-    ],
-    "used": null,
-    "rejected_because": "nothing new within 3 days"
-   },
-   {
-    "area": 5,
-    "query": "PC RPG game announced news December 27 2026",
-    "top_results": [
-     "Roadless (4 Dec 2026)",
-     "Tactics Wanderer (shown)",
-     "Tainted Grail: A King Foretold (shown)"
-    ],
-    "used": "文字新作 (Roadless)",
-    "rejected_because": null
-   },
-   {
-    "area": 2,
-    "query": "Australia news December 28 2026 major",
-    "top_results": [
-     "cyber attacks follow-up",
-     "misc world items"
-    ],
-    "used": null,
-    "rejected_because": "fails ONLY NEWS THAT TOUCHES HIS LIFE; hour 8 is history turn"
-   },
-   {
-    "area": "history",
-    "query": "Westminster Abbey consecrated 28 December 1065",
-    "top_results": [
-     "History Today: The consecration of Westminster Abbey",
-     "Westminster Abbey official history"
-    ],
-    "used": "西敏寺成",
-    "rejected_because": null
-   },
-   {
-    "area": "work",
-    "query": "university business school job cuts OR redundancies announced December 2026",
-    "top_results": [
-     "THE pre-Christmas redundancy wave (older)",
-     "THE tracker updated 19 Nov"
-    ],
-    "used": null,
-    "rejected_because": "nothing unshown within 14 days"
-   },
-   {
-    "area": "ai",
-    "query": "AI model release announced December 27 2026",
-    "top_results": [
-     "thursdai December page (newest 17 Dec, shown)",
-     "fourweekmba December round-up"
-    ],
-    "used": null,
-    "rejected_because": "no unshown story within 48 h -> term 氛围编程"
-   }
-  ],
-  "thoughts": {
-   "fresh": "photo moment 08:11 breakfast bowl -> 酸奶下雪/麦片过冬; couplet 灰云卷帘/海探出蓝; 套话 随便都行/别选那个; 冷眼 原价标签/没人付过",
-   "library": "every pair cell changed per the 07:55 rule: others 丹麦跨年 (New Year window), slow train 锡兰火车, plot 刻舟求剑, sky 桉叶竖挂, parallel 雨是咖啡, story 快递到了"
-  },
-  "corner": {
-   "circle": [
-    "万事大吉",
-    "精神抖擞"
-   ],
-   "corner8": "行到水穷/坐看云起",
-   "corner1": "刚圆",
-   "idiom": "拿云攫石",
-   "explanation": "古树参天 (gloss: 形容古树高耸入云)",
-   "pet": "苦命新田",
-   "pet_line": "花瓶收高 (Nitta of Hinamatsuri, the yakuza who collects vases that his kid keeps breaking, at the start of a day with a toddler loose)",
-   "zhenyan": "长风破浪/直挂云帆"
-  },
-  "notes": "Many 30-day windows are exhausted for small pools (seduction, 国粹, health truth, eating tricks); least recently shown item used. Thin bank grown: leadership_bank +1.",
-  "checks": {
-   "grid21_40x4": true,
-   "grid21b_40x4": true,
-   "grid12_8x12": true,
-   "corner_shapes": true,
-   "simplified": true,
-   "no_fillers": true,
-   "no_dup_cells": true,
-   "no_same_day_repeat": true,
-   "guocui_differ": true,
-   "no_latin_digits_secrets": true,
-   "privacy_scan": true,
-   "searches_logged": true,
-   "pairs_10_apart": true
   }
  }
 ]

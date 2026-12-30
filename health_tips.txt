@@ -279,3 +279,4 @@
 2026-12-31|31|喂奶暗灯|夜里喂奶只开暗灯，强光会压住褪黑素|https://pubmed.ncbi.nlm.nih.gov/7434030/ (Lewy et al. 1980, Science: bright light suppressed nocturnal melatonin)
 2026-12-31|32|深睡在前|深睡多在前半夜|https://www.sleepfoundation.org/stages-of-sleep
 2026-12-31|35|梦在后半|做梦睡眠在后半夜更长|https://www.sleepfoundation.org/stages-of-sleep
+2026-12-31|31|蔬菜半盘|每餐蔬菜占半盘|10-health-core 强 (vegetables); Harvard Healthy Eating Plate https://nutritionsource.hsph.harvard.edu/healthy-eating-plate/; strong items all within 14 days, least recently shown; file not re-read this run
