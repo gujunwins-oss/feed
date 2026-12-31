@@ -85,3 +85,4 @@
 2027-01-01 08:23|air|us_aqi 48-50; Open-Meteo forecast limit; pollen not read
 2027-01-01 08:34|air|us_aqi 48-50; Open-Meteo forecast limit; pollen not read
 2027-01-01 09:23|air|us_aqi 50; Open-Meteo forecast limit; pollen not read
+2027-01-01 10:23|air|us_aqi 50; Open-Meteo forecast limit; pollen not read

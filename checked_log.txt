@@ -147,3 +147,6 @@
 2027-01-01 08:34|卖刀买犊/卖剑买牛|https://en.5000yan.com/chinese-idioms/sell-swords-buy-oxen.html ; chengyu.txt gloss
 2027-01-01 09:23|濠梁之上/濠濮间想|https://www.zdic.net/hans/濠濮间想 ; https://www.zdic.net/hans/濠梁之上
 2027-01-01 09:23|埃斯特角/沙中巨手|https://en.wikipedia.org/wiki/La_Mano_de_Punta_del_Este
+2027-01-01 10:23|贞下起元/无往不复|https://zdic.net/hans/贞下起元 ; https://www.zdic.net/hans/无往不复
+2027-01-01 10:23|阿威罗城/彩船运河|https://www.portugalvisitor.com/portugal-culture/moliceiros
+2027-01-01 10:23|元旦休市|https://www.financecalendar.com/event/asx-new-year-s-day-2027/

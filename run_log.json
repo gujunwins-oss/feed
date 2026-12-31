@@ -1,5 +1,91 @@
 [
  {
+  "time": "2027-01-01 10:23",
+  "day_type": "Friday 1 Jan 2027, New Year's Day public holiday; up (breakfast logged)",
+  "rules_file": "watch-face-rules.md (modified 2026-12-31 07:25Z) downloaded whole, ends with END OF RULES",
+  "health": {
+   "facets": "intervals.icu wellness 42 d, activities 28 d, streams 7 d against his own baselines; figures kept out of this public file",
+   "finding": "heart-rate variability below last week's level -> easy walk is enough; yesterday over ten thousand steps; walks have almost no brisk minutes; no strength work for about two weeks; trend: dreaming sleep up week on week"
+  },
+  "weather": {
+   "source": "Open-Meteo daily limit (retried after 20 s); met.no fallback; air-quality API us_aqi 50; BOM: marine wind warning only",
+   "cell2": "午晒戴帽"
+  },
+  "calendar": {
+   "line1": "no calendar events today; the three work mail items were each shown earlier today, so the festival turn: 元旦休市 (checked)"
+  },
+  "searches": [
+   {
+    "area": "channels",
+    "query": "channel_feed.py",
+    "used": "no unshown video in 24 h; turn AI tip -> 别问能否/直接说改"
+   },
+   {
+    "area": "game",
+    "query": "game_feeds.py",
+    "used": "old game pick 松鼠大战"
+   },
+   {
+    "area": "retirement place",
+    "query": "Aveiro moliceiro boats canals",
+    "used": "阿威罗城/彩船运河"
+   },
+   {
+    "area": "idiom synonym",
+    "query": "贞下起元 / 无往不复 zdic",
+    "used": "both zdic pages read"
+   },
+   {
+    "area": "line 1",
+    "query": "ASX New Year's Day 2027 closed",
+    "used": "元旦休市"
+   },
+   {
+    "area": "habit",
+    "query": "Dai Milkman Riis fresh start effect",
+    "used": "confirmed, not shown this run"
+   },
+   {
+    "area": "gmail",
+    "query": "inbox 2 days",
+    "used": "three important unreplied work threads, all shown earlier today"
+   }
+  ],
+  "thoughts": {
+   "fresh": "虚惊一场, 天使词典, 理想日子, 偏偏顺利, 奇怪念头 (moment 08:39), plot, parallel world, story, poem, serial ep 7, pet line",
+   "library": "corner pair 狗吠深巷/鸡鸣桑树, grid singles 道法自然/日月长明, calm_pick 超时传送"
+  },
+  "corner": {
+   "circle": [
+    "天朗气清",
+    "吉祥如意"
+   ],
+   "corner8": "狗吠深巷 / 鸡鸣桑树 (pair)",
+   "corner1": "毅暖",
+   "idiom": "贞下起元",
+   "explanation": "无往不复",
+   "pet": "高育良良",
+   "pet_line": "读史泡茶"
+  },
+  "scores": [
+   {
+    "item": "face cells",
+    "score": ">=4",
+    "replaced": "poem image changed from sun to the ball so it does not echo the serial; 一人之下 chapter not confirmed, so the anime cell shows a recommendation"
+   }
+  ],
+  "checks": {
+   "40_lines_each_4_cjk": true,
+   "no_traditional": true,
+   "no_repeat_today_same_cell": true,
+   "no_ba_fillers": true,
+   "privacy": true,
+   "jp_py": true,
+   "title_test": true,
+   "information_test": true
+  }
+ },
+ {
   "time": "2027-01-01 09:23",
   "day_type": "Friday 1 Jan 2027, New Year's Day public holiday; up (breakfast and sleep logged)",
   "rules_file": "watch-face-rules.md (modified 2026-12-31 07:25Z) downloaded whole, ends with END OF RULES",
@@ -4392,124 +4478,6 @@
    "thin_bank_topup": false,
    "all_health_files_read": false,
    "sky_bank_created": true
-  }
- },
- {
-  "time": "2026-12-29T04:23:00Z (15:23 run)",
-  "day_type": "Tuesday home day (family holiday); up",
-  "rules_file": "watch-face-rules.md (modified 2026-12-29 04:16Z) downloaded whole, ends with END OF RULES",
-  "health": {
-   "facets": "last night about 7.0 h asleep, about 4 h awake in between (night feeds); sleeping HR 61 (lower than night before); HRV 30 vs 28-day about 29; 75-minute walk this morning; 7-day sleep -2.5% vs week before (flat); steps 7-day +24%",
-   "finding": "sleep enough in hours but broken -> in bed by 21:00; recovery steady; heat -> sip water often"
-  },
-  "weather": {
-   "source": "Open-Meteo + air quality (us_aqi about 30); BOM: marine wind warning only",
-   "cell2": "傍晚骤凉 (major weather later today, second announcement)",
-   "cell34": "降温开窗"
-  },
-  "calendar": {
-   "personal": "no event due; date cell 回历十九 (Islamic 19 Rajab 1448, computed)",
-   "work": "no events"
-  },
-  "work": {
-   "gmail_24h": "only the co-author thread already shown 05:23 -> leadership finding 看脸选人"
-  },
-  "line3": "hour 15 odd: new 听风的蚕 video (2 h old) on the US strike on Cuba, confirmed by NBC, Al Jazeera, NPR -> 美袭古巴",
-  "searches": [
-   {
-    "area": 2,
-    "query": "US strike Cuba December 28 2026",
-    "top_results": [
-     "Al Jazeera 26 Dec warship",
-     "NBC"
-    ],
-    "used": null,
-    "rejected_because": "needed confirmation"
-   },
-   {
-    "area": 2,
-    "query": "United States airstrikes Cuba Russia reaction",
-    "top_results": [
-     "Al Jazeera 28 Dec world reacts",
-     "NBC US launches military strike on Cuba",
-     "NPR 28 Dec"
-    ],
-    "used": "美袭古巴",
-    "rejected_because": null
-   },
-   {
-    "area": 5,
-    "query": "isometric CRPG announced release date late December 2026",
-    "top_results": [
-     "Titan Quest II 19 Jan 2027",
-     "Arisen Force: Vonimir 18 Jan 2027",
-     "Calame Feb 2027"
-    ],
-    "used": null,
-    "rejected_because": "all shown within 14 days"
-   },
-   {
-    "area": 2,
-    "query": "Australia news December 29 2026 interest rates fuel shortage",
-    "top_results": [
-     "RBA hold 8 Dec"
-    ],
-    "used": null,
-    "rejected_because": "nothing new that touches his life"
-   },
-   {
-    "area": "ai",
-    "query": "AI model released December 28 2026",
-    "top_results": [
-     "fourweekmba December releases",
-     "thursdai.news"
-    ],
-    "used": null,
-    "rejected_because": "no unshown release confirmed"
-   }
-  ],
-  "thoughts": {
-   "fresh": "poem 桃汁顺腕/淌成夏天; 怪念头 油桃就是/光头桃子 (14:58 moment); 套话 我再想想/答案是不; 冷眼 热浪来袭/冰店过年; 反向鸡汤 活到老卷; 墨菲 酷热停电; parallel 汗能发电/夏天暴富; plot 小王子来/玫瑰过敏",
-   "library": "story 画里的人/翻了个身; sky 滚轴云来/一根长卷"
-  },
-  "corner": {
-   "circle": [
-    "心神安宁",
-    "神清气爽"
-   ],
-   "corner8": "乱石穿空/惊涛拍岸 (pair)",
-   "grid_zhenyan": "苦尽甘来/得意忘言 (singles)",
-   "corner1": "勇乐",
-   "idiom": "博观约取",
-   "explanation": "广读精取",
-   "pet": "晓美焰焰",
-   "pet_line": "倒回清晨"
-  },
-  "scores": [
-   {
-    "item": "all 80 cells",
-    "score": ">=4",
-    "replaced": "睡够却碎 (夠 not in Japanese font) -> 睡长却碎; 辛苦你了 and 麦茶 within their windows -> new lines"
-   }
-  ],
-  "checks": {
-   "grid21_40x4": true,
-   "grid21b_40x4": true,
-   "corner_shapes": true,
-   "pair_files": true,
-   "big_files": true,
-   "simplified": true,
-   "no_dup_cells": true,
-   "no_latin_digits_secrets": true,
-   "privacy_scan": true,
-   "no_same_day_repeat": true,
-   "searches_logged": true,
-   "pairs_10_apart": true,
-   "japanese_font": true,
-   "names_on_retired_cells": true,
-   "title_test": true,
-   "thin_bank_topup": false,
-   "all_health_files_read": false
   }
  }
 ]

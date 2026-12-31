@@ -51,7 +51,7 @@
 菲利普岛|Cowes|AU|10.8|19.2|2.6|企鹅归巢|
 埃里塞拉|Ericeira|PT|12.2|20.1|0.8|悬崖白村|
 塞图巴尔|Setúbal|PT|11.6|23.5|11.6|海豚渔市|
-阿威罗城|Aveiro|PT|10.5|19.9|0.4|彩船运河|
+阿威罗城|Aveiro|PT|10.5|19.9|0.4|彩船运河|https://www.portugalvisitor.com/portugal-culture/moliceiros (moliceiro boats on the Aveiro canals)
 纳扎雷镇|Nazaré|PT|11.8|19.6|0.4|世界巨浪|
 佩尼切镇|Peniche|PT|12.2|19.8|0.4||
 布拉加城|Braga|PT|8.6|22.0|4.0|百级圣阶|
