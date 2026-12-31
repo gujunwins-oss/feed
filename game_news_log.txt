@@ -69,3 +69,4 @@
 2026-12-31|游戏新闻|no PC RPG news within 3 days not already shown (search 31 Dec 11:23: only archive pages); cell shows its name|pcgamer.com, rpgsite.net
 2026-12-31|英雄内测|Heroes of Might and Magic III Remake opens PvP playtest sign-ups, 23-24 Jan 2027|https://turnbasedlovers.com/feed/
 2026-12-31|异端跳票|Warhammer 40,000: Dark Heresy (Owlcat) delayed by four weeks to February 2027; beta for founders extended to 11 Feb|https://www.eurogamer.net/warhammer-40000-dark-heresy-delayed-february-2027 ; https://turnbasedlovers.com/news/warhammer-40000-dark-heresy-delayed-as-owlcat-extends-the-beta/
+2026-12-31|尘冢转正|Dustgrave (turn-based sandbox RPG) leaves Early Access in January 2027|https://turnbasedlovers.com/news/turn-based-sandbox-rpg-dustgrave-leaves-early-access-in-january-2027/

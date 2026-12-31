@@ -1,5 +1,86 @@
 [
  {
+  "time": "2026-12-31 14:23 (Sydney)",
+  "day_type": "Thursday 31 Dec, New Year's Eve; up (08:36)",
+  "rules_file": "watch-face-rules.md (modified 2026-12-31 02:49Z) downloaded whole, ends with END OF RULES",
+  "health": {
+   "facets": "computed in code: last night 7.4 h (already shown); HRV 7-day mean about 37 vs 28-day about 30 (recovery good); steps last 7 days about 8,200/day vs 5,800 the week before; fitness (CTL) 7-day mean down about 8 percent; three walks yesterday; lunch logged with melted cheese",
+   "finding": "可练跳绳, 晚饭少油, 傍晚再走 (UV 8 now), 变异高位; trend 体能渐降 (CTL, not shown today)"
+  },
+  "weather": {
+   "source": "Open-Meteo: 36% cloud, gusts 53 km/h, UV 8.05 now / 8.55 at 15:00, direct sun up to 785 W/m2; air us_aqi 53",
+   "cell2": "刺眼墨镜 (glare turn; UV shown last run)"
+  },
+  "calendar": {
+   "personal": "nothing through 1 Jan",
+   "work": "nothing through 1 Jan; no new important mail since 13:23",
+   "line1": "calendar turn: Ethiopian 4/22 (code) -> 埃塞廿二"
+  },
+  "searches": [
+   {
+    "area": "channels",
+    "query": "channel_feed.py (unreadable) + youtube videos pages",
+    "used": "阿星 武隆溶洞/千桌火锅 (turn after 听风)",
+    "rejected_because": "no 听风 video in 24h not shown"
+   },
+   {
+    "area": "game",
+    "query": "game_feeds.py",
+    "used": "Dustgrave leaves Early Access Jan 2027 -> 尘冢转正"
+   },
+   {
+    "area": "idiom synonym",
+    "query": "冠履倒易 成语 解释 章甫荐履 (moe idioms dictionary ID 12852: 比喻上下颠倒)",
+    "used": "章甫荐履/冠履倒易"
+   },
+   {
+    "area": "retirement place check",
+    "query": "阳朔 遇龙河 竹筏漂流",
+    "used": "广西阳朔/遇龙竹筏 (post.smzdm.com)"
+   },
+   {
+    "area": "season",
+    "query": "Port Phillip flathead season",
+    "used": null,
+    "rejected_because": "VFA page gives no season; used 冷荞麦面 (Japanese summer food) instead"
+   }
+  ],
+  "thoughts": {
+   "fresh": "poem 风来荡着/路边秋千; parallel 旧物会哭/没人敢扔; plot 龟兔赛跑/兔子打车; 广告真相 极简生活/先买全套; 冷眼 硬垃圾日/邻居先挑; 怪念头 烤三明治/芝士想逃 (13:36 moment); serial ep 11 旧物上街/华强验货 (14:13 moment); 反向鸡汤 勤能补位; 墨菲 扔完升值",
+   "library": "dark story 首富建议/别太看钱; story 宝藏挖出/一张欠条; sky 离地越远/影子越虚"
+  },
+  "corner": {
+   "circle": [
+    "心旷神怡",
+    "知足常乐"
+   ],
+   "corner8": "阴阳常调 / 日月常明 (pair, 列子); grid singles 北斗度厄 / 年年有余",
+   "corner1": "犇晴",
+   "idiom": "章甫荐履",
+   "explanation": "冠履倒易 (rarer synonym)",
+   "pet": "高杉晋助",
+   "pet_line": "世界也扔"
+  },
+  "scores": [
+   {
+    "item": "all face cells",
+    "score": ">=4",
+    "replaced": "昨走三回 (same idea as 昨走三趟 today) -> 变异高位; 盯人翻译 (盯 not in Japanese font) -> 拼抢门卫; seasonal seafood unverified -> 冷荞麦面"
+   }
+  ],
+  "checks": {
+   "40_lines_each_4_cjk": true,
+   "no_traditional": true,
+   "no_repeat_today_same_cell": true,
+   "no_ba_fillers": true,
+   "privacy": true,
+   "jp_py": true,
+   "title_test": true,
+   "information_test": true,
+   "note": "冷蕎麦面 corrected to 冷蕎麦麺 by hand in pair21 and big21; 年轻风向 bank all within 5 days, name left (jp.py fills)"
+  }
+ },
+ {
   "time": "2026-12-31 13:23 (Sydney)",
   "day_type": "Thursday 31 Dec, New Year's Eve; up (08:36)",
   "rules_file": "watch-face-rules.md (modified 2026-12-31 02:13Z) downloaded whole, ends with END OF RULES",
@@ -5018,170 +5099,6 @@
    "corner_shapes": true,
    "pair_files": true,
    "big_files": true,
-   "simplified": true,
-   "no_fillers": true,
-   "guocui_differ": true,
-   "no_dup_cells": true,
-   "no_latin_digits_secrets": true,
-   "privacy_scan": true,
-   "no_same_day_repeat": true,
-   "searches_logged": true,
-   "pairs_10_apart": true,
-   "japanese_font": true
-  }
- },
- {
-  "time": "2026-12-28T06:23:00Z (17:23 run)",
-  "day_type": "Monday public holiday -> home day; he is up",
-  "rules_file": "watch-face-rules.md (modified 2026-12-28 05:39Z) downloaded whole, ends with END OF RULES",
-  "health": {
-   "facets": {
-    "last_night_h": 7.29,
-    "hrv_today": 30,
-    "hrv_7d_mean": 43.4,
-    "sleep_7d_vs_prev7": "-9.5%",
-    "walks_today_min": 64,
-    "days_since_training": 9
-   },
-   "finding": "walked over an hour -> 今天走足; HRV below week -> 恢复稍慢; bedtime phone -> 放机早睡; late dinner hunger yesterday -> 晚饭早吃; trend sleep -> 睡眠渐短",
-   "line1_subtopic": "活动"
-  },
-  "weather": {
-   "source": "Open-Meteo (after 2 retries) + air quality us_aqi 52 + met.no check, BOM VIC (marine wind only), CFA TFB Central Tue Extreme",
-   "cell1": "明日禁火",
-   "cell2": "阳光刺眼",
-   "cell34": "带上墨镜"
-  },
-  "calendar": {
-   "personal": "kids outings tomorrow; official danger holds cell 1",
-   "work": "fetched; no events"
-  },
-  "work": {
-   "gmail_48h": "receipt, notifications, membership reminder -> nothing important",
-   "cell25": "leadership 培训有效",
-   "cell21": "瑞典专利 (work facts)"
-  },
-  "line3": "hour 17 odd: no news passes; 听风的蚕 shown; almanac + temple lot used -> cell name 新闻历史",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news announcement December 28 2026",
-    "top_results": [
-     "Calame Feb 2027 (shown)",
-     "Revenge of the Firstborn (Feb 2025, shown)",
-     "Swordhaven (shown)"
-    ],
-    "used": null,
-    "rejected_because": "shown or old"
-   },
-   {
-    "area": 5,
-    "query": "PC RPG news December 27 2026 announced release date strategy game",
-    "top_results": [
-     "Disciples: Domination (Feb 2026)",
-     "Tactics Wanderer (shown)",
-     "Shadow of the Road (shown)"
-    ],
-    "used": null,
-    "rejected_because": "old or shown -> cell name 游戏新闻"
-   },
-   {
-    "area": 2,
-    "query": "Australia news December 28 2026",
-    "top_results": [
-     "SBS world briefs"
-    ],
-    "used": null,
-    "rejected_because": "nothing touches his life"
-   },
-   {
-    "area": "ai",
-    "query": "AI news December 27 2026 new model release announced",
-    "top_results": [
-     "fourweekmba 11-21 Dec releases (shown)"
-    ],
-    "used": "世界模型 (term)",
-    "rejected_because": "no unshown story within 48 h"
-   },
-   {
-    "area": "fm",
-    "query": "Football Manager 27 tactic shared December 2026",
-    "top_results": [
-     "Central Lock 4-2-2-2, 1 Dec 2026"
-    ],
-    "used": "高位反抢 (fallback)",
-    "rejected_because": "older than 14 days"
-   },
-   {
-    "area": "song",
-    "query": "超载乐队 高旗 呼吸乐队 不要告别",
-    "top_results": [
-     "last.fm 高旗＆超载乐队 不要告别"
-    ],
-    "used": "不要告别",
-    "rejected_because": null
-   },
-   {
-    "area": "youth",
-    "query": "word of the year 2026",
-    "top_results": [
-     "Cambridge: human (ITV 18 Nov 2026)"
-    ],
-    "used": "做个真人",
-    "rejected_because": null
-   },
-   {
-    "area": "recommend",
-    "query": "2025 金马奖 / 戛纳获奖名单",
-    "top_results": [
-     "大濛",
-     "幸福之路",
-     "突然"
-    ],
-    "used": null,
-    "rejected_because": "shown within 30 days or no settled Chinese title -> 糜骨之壤"
-   },
-   {
-    "area": "thin bank",
-    "query": "best time to buy a car Australia June",
-    "top_results": [
-     "carexpert, mynrma"
-    ],
-    "used": "added 六月买车 to when_to_buy_bank",
-    "rejected_because": null
-   }
-  ],
-  "thoughts": {
-   "fresh": "poem 鞋里的沙/倒出海声; 成语新解 画饼充饥/期权激励; 冷眼 商场夏天/冷过冬天",
-   "library": "others 瑞典孩子, slow train 甘号列车, plot 叶公好龙, sky old line 返景入深, parallel 话有重量, story 猫写日记"
-  },
-  "corner": {
-   "circle": [
-    "家和事兴",
-    "气定神闲"
-   ],
-   "corner8": "青山在门/白云当户 (pair)",
-   "grid_zhenyan": "诸邪退散 + 水到渠成 (singles)",
-   "corner1": "锋悦",
-   "idiom": "西窗剪烛",
-   "explanation": "思念妻子 (gloss: 指思念远方妻子)",
-   "pet": "霸威震天",
-   "pet_line": "海滩已占 (Megatron sees the family beach day as a conquest)"
-  },
-  "notes": "Name fallbacks: top 3 新闻历史, bottom 39 游戏新闻 (logged). Thin bank: +1 when_to_buy (六月买车). New TRAINING item 交叉训练. Many 30-day windows exhausted (recommend, guocui, seduction): least recently shown or new checked items used.",
-  "scores": [
-   {
-    "item": "all 80 cells",
-    "score": ">=4",
-    "replaced": "窄距拳撑 (near-dup of 宽距拳撑) -> 滑冰侧跳; poem images ice/bucket/hat (recent) -> 鞋里的沙"
-   }
-  ],
-  "checks": {
-   "grid21_40x4": true,
-   "grid21b_40x4": true,
-   "grid12_8x12": true,
-   "corner_shapes": true,
-   "pair_files": true,
    "simplified": true,
    "no_fillers": true,
    "guocui_differ": true,
