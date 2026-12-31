@@ -9,12 +9,13 @@ T=[1,3,2,34,4,5,6,16,7,17,11,12,13,14,15,24,9,19,28,38,21,23,22,25,26,36,8,18,10
 B=[1,2,3,32,4,5,11,12,13,15,25,21,24,23,31,22,33,34,14,30,6,16,7,17,8,18,10,20,9,19,28,29,26,27,36,40,35,39,37,38]
 # 31 Dec 2026, 14:50 (his decision): 年轻风向 joins the news box, 时令 joins 新菜; bottom box 6 is an EMPTY box kept for new content
 # (lines 28 and 29 of grid21b.txt hold placeholder names, so fill() lends it spare cells until he picks something).
+# 31 Dec 2026, 15:00: 新菜, 健康真理 and 吃的诀窍 take turns in the left half of top box 8; its right half (line 33, name 时令养生) is EMPTY, kept for new content.
 # 12-box layout. ("t",n) = line n of grid21.txt, ("b",n) = line n of grid21b.txt.
 # half = one cell or a list that takes turns; a box given as [ (left,right), ... ] takes turns as whole pairs.
 t=lambda n:("t",n)
 b=lambda n:("b",n)
 BIG_T=[(t(1),t(2)),(t(3),t(4)),(t(9),t(19)),(t(29),t(39)),
- (t(11),t(12)),(t(15),[t(23),t(24)]),(t(21),[t(22),t(25)]),(t(32),[t(31),t(35)]),
+ (t(11),t(12)),(t(15),[t(23),t(24)]),(t(21),[t(22),t(25)]),([t(32),t(31),t(35)],t(33)),
  (t(10),t(20)),(t(8),t(18)),
  (t(26),t(36)),(t(30),t(40))]
 BIG_B=[(t(7),t(17)),(t(6),t(16)),(b(4),b(5)),(t(28),t(38)),
