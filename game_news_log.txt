@@ -67,3 +67,4 @@
 2026-12-31|游戏新闻|no PC RPG news within 3 days not already shown (search 31 Dec 05:23: Tainted Grail, Ardenfall, Vonimir older or shown); cell shows its name|rpgsite.net, invenglobal.com
 2026-12-31|游戏新闻|no PC RPG news within 3 days not already shown (search 31 Dec 10:23: Wardens of Avalon, Ardenfall, Tainted Grail older or shown); cell shows its name|rpgsite.net, pcgamer.com
 2026-12-31|游戏新闻|no PC RPG news within 3 days not already shown (search 31 Dec 11:23: only archive pages); cell shows its name|pcgamer.com, rpgsite.net
+2026-12-31|英三内测|Heroes of Might and Magic III Remake opens PvP playtest sign-ups, 23-24 Jan 2027|https://turnbasedlovers.com/feed/
