@@ -1,5 +1,94 @@
 [
  {
+  "time": "2026-12-31 21:23",
+  "day_type": "holiday",
+  "rules_file": "newest rules file downloaded whole, ends with END OF RULES",
+  "health": {
+   "facets": "computed from intervals.icu: last night 7.4 h; 7-day steps 8,247 vs 5,416 the week before (+52%); deep sleep 7-day +14% vs 28-day; resting HR 59 vs 28-day 63.6; CTL 6.2 rising; no strength session since 19 Dec; 78-min pram walk today",
+   "finding": "放下手机 (bedtime cue), 本周动多, 深睡见长, 明早深蹲; trend 走得更多"
+  },
+  "weather": {
+   "cell2": "云开风缓 (Open-Meteo daily limit; met.no: cloud 97% -> 36% by 22:00, wind 35 -> 26 km/h, no rain; BOM: only a marine wind warning; AQI 50)"
+  },
+  "calendar": {
+   "line1": "no events tonight or tomorrow in either calendar -> 柬埔寨 calendar 柬一廿二 (its once-a-day turn)"
+  },
+  "searches": [
+   {
+    "area": "channels",
+    "query": "channel_feed.py",
+    "used": null,
+    "rejected_because": "no video in 24h not shown; turn = AI tip"
+   },
+   {
+    "area": "game",
+    "query": "game_feeds.py",
+    "used": "old game 天地创造",
+    "rejected_because": "fresh stories shown or no clear Chinese name"
+   },
+   {
+    "area": "idiom synonym",
+    "query": "濠濮间想 / 含哺鼓腹 checks",
+    "used": "鼓腹击壤 / 鼓腹而游 (MOE 成语典 ID 15027)",
+    "rejected_because": "濠濮间想 could not be confirmed"
+   },
+   {
+    "area": "retirement place",
+    "query": "Coimbra Joanina library bats",
+    "used": "科英布拉/蝙蝠护书"
+   },
+   {
+    "area": "recommend",
+    "query": "2025 金马奖 得奖名单; 2026 柏林 金熊",
+    "used": "幸福之路 (repeat after 13 days: the pools are used up inside their windows)"
+   },
+   {
+    "area": "anime/game/poem",
+    "query": "雾山五行, 魔眼杀机, 三年除夜",
+    "used": "星空清理 and 天地创造 (oldest in logs), 三年除夜 (wikisource 全唐诗)"
+   }
+  ],
+  "thoughts": {
+   "fresh": "bright pairs, Dao soup, parallel world, plot, story, poem, shower thought, serial finale, pet line",
+   "library": "haiku 云峰散了/随手重做, spell pair, mantra singles"
+  },
+  "corner": {
+   "circle": [
+    "月白风清",
+    "心无挂碍"
+   ],
+   "corner8": "凶秽消散 / 道炁常存 (spell pair, first in the corner since the 13:30 rule)",
+   "corner1": "真静",
+   "idiom": "鼓腹击壤",
+   "explanation": "鼓腹而游",
+   "pet": "孤波罗斯",
+   "pet_line": "强敌是床"
+  },
+  "audit": [
+   "2026-12-31|grid21.txt|37|国粹之二|7",
+   "2026-12-31|grid21b.txt|39|游戏新闻|9"
+  ],
+  "scores": [
+   {
+    "item": "face cells",
+    "score": ">=4",
+    "replaced": "假日照起 kanji corrected from 仮 to 假, 抱膝松腰 to 鬆 in pair/big files"
+   }
+  ],
+  "notes": "recommendation, anime and game banks exhausted within their windows; oldest items reused",
+  "checks": {
+   "40_lines_each_4_cjk": true,
+   "no_traditional": true,
+   "no_repeat_today_same_cell": true,
+   "no_ba_fillers": true,
+   "privacy": true,
+   "jp_py": true,
+   "title_test": true,
+   "information_test": true,
+   "daily_audit": true
+  }
+ },
+ {
   "time": "2026-12-31 20:23",
   "day_type": "holiday",
   "rules_file": "newest rules file downloaded whole, ends with END OF RULES",
@@ -4679,133 +4768,6 @@
     "item": "all 80 cells",
     "score": ">=4",
     "replaced": "麦茶解暑, 玉米当季 (shown within 30 days); 长传厨师, 高位逼抢, 赛车机胜, 抛砖引玉 (repeat windows)"
-   }
-  ],
-  "checks": {
-   "grid21_40x4": true,
-   "grid21b_40x4": true,
-   "corner_shapes": true,
-   "pair_files": true,
-   "big_files": true,
-   "simplified": true,
-   "no_fillers": true,
-   "guocui_differ": true,
-   "no_dup_cells": true,
-   "no_latin_digits_secrets": true,
-   "privacy_scan": true,
-   "no_same_day_repeat": true,
-   "searches_logged": true,
-   "pairs_10_apart": true,
-   "japanese_font": true,
-   "names_on_retired_cells": true
-  }
- },
- {
-  "time": "2026-12-28T20:23:00Z (07:23 run)",
-  "day_type": "Tuesday home day (family holiday); NOT up yet: no health-folder file modified since 28 Dec 09:06Z, no sleep synced for today, no steps",
-  "rules_file": "watch-face-rules.md (modified 2026-12-28 09:17Z) downloaded whole, ends with END OF RULES",
-  "reads": "health folder listed (no change since last run); interests file (now in Arrietty folder), 宠物名表.md, 档案-04 card of 阿佛洛狄忒, humor-bank.md, 10-health-core.md read; moments.md unchanged (no line within 3 h)",
-  "health": {
-   "facets": "7-day vs prior 7-day: sleep -9.5%, HRV +54%, deep +66%, REM -12%, resting HR +2%, steps +1.5%",
-   "finding": "pre-wake: cells 11-14 poem; trend 步数持平 (measure differs from 05:23 and 06:23)"
-  },
-  "weather": {
-   "source": "Open-Meteo daily limit -> met.no; air-quality API us_aqi about 40; BOM VIC warnings read: Severe Weather Warning (damaging winds on the afternoon cool change, his area included)",
-   "cell2": "大风预警 (order 1: storm warning in force for his area today)",
-   "cell34": "上午出门"
-  },
-  "calendar": {
-   "personal": "two kids outings and one appointment today, shown from the first run after he is up; this run shows the date 周二廿九 (公历 form)",
-   "work": "fetched; no events"
-  },
-  "work": {
-   "gmail_48h": "co-author draft mail still unanswered (shown 05:23; not repeated same day) -> leadership finding 外向当头",
-   "cell21": "work fact 西五年奖"
-  },
-  "line3": "hour 7 odd = big news: nothing passes; no unshown 听风的蚕 video today -> far place 尼斯长堤",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news December 29 2026",
-    "top_results": [
-     "Owlcat isometric sale 2026",
-     "Revenge of the Firstborn announcement (shown 12-27)",
-     "Top 10 upcoming isometric RPGs 2027"
-    ],
-    "used": null,
-    "rejected_because": "sales or shown within 14 days"
-   },
-   {
-    "area": 5,
-    "query": "RPG PC game announcement release date December 2026 Owlcat OR Larian OR Obsidian",
-    "top_results": [
-     "Larian Divinity gameplay reveal PAX East 2027 (14 Dec, shown 12-28)"
-    ],
-    "used": null,
-    "rejected_because": "shown within 14 days"
-   },
-   {
-    "area": 5,
-    "query": "RPG Codex news December 2026 release announced (site check)",
-    "top_results": [
-     "RPG Site RPGs of 2026 list"
-    ],
-    "used": null,
-    "rejected_because": "nothing dated within 3 days -> 游戏新闻 shows its name"
-   },
-   {
-    "area": 2,
-    "query": "Australia news December 29 2026",
-    "top_results": [
-     "SBS world briefs",
-     "AAP topics"
-    ],
-    "used": null,
-    "rejected_because": "nothing that touches his life; no rate decision"
-   },
-   {
-    "area": "ai",
-    "query": "AI model released December 28 2026",
-    "top_results": [
-     "fourweekmba seven models in 11 days",
-     "thursdai.news Dec 2026"
-    ],
-    "used": "长上下文 (term)",
-    "rejected_because": "no unshown story within 48 h"
-   },
-   {
-    "area": "recommend",
-    "query": "2025 威尼斯电影节 主竞赛 获奖 中文片名",
-    "top_results": [
-     "Xinhua 8 Sep 2025: 父母姐弟 Golden Lion (shown 12-18), 恩典, 寂静的朋友 (shown)"
-    ],
-    "used": "一念无明 (older HK deep cut; fresh titles shown within 30 days or ambiguous)",
-    "rejected_because": null
-   }
-  ],
-  "thoughts": {
-   "fresh": "pre-wake poem 蝉先开嗓/云往东赶/奶瓶晾干/娃梦里笑; poem 风把海面/揉成皱纸; plot 孔明借风/利息太高; parallel 风要驾照/超速扣分; 反向鸡汤 乘风破伞; 墨菲 撑伞就翻; 广告真相 步行可达/走半小时; 冷眼 大风停航/酒店满房",
-   "library": "sky haiku 大风刮来/野猪也吹; story 鬼屋倒闭/鬼去讨薪; 怪念头 找了半天/眼镜在脸"
-  },
-  "corner": {
-   "circle": [
-    "东方既白",
-    "百无禁忌"
-   ],
-   "corner8": "无病息灾/镇宅平安 (singles)",
-   "grid_zhenyan": "风生户牖/云起梁栋 (pair)",
-   "corner1": "雷宁",
-   "idiom": "矮人观场",
-   "explanation": "随人附和",
-   "pet": "魅惑阿芙",
-   "pet_line": "衣服多余"
-  },
-  "notes": "北斗神拳 converted to 北闘 by jp.py; set back to 北斗 in pair21b and big21b. 松 in 鞋带松臀 and 绷脚再松 set to 鬆 (loosen). 公平耗神 skipped (resource-depletion finding). Several banks thin: least recently shown used.",
-  "scores": [
-   {
-    "item": "all 80 cells",
-    "score": ">=4",
-    "replaced": "心静不凉, 放假必雨, 无限流量, 跨年 pair (shown recently); 父母姐弟 and other titles (shown within 30 days)"
    }
   ],
   "checks": {

@@ -90,3 +90,4 @@
 2026-12-31|拉开宽度|classic tactic idea (stretch the pitch with width); no dated FM tactic post new this run|classic
 2026-12-31|角球短开|classic set-piece idea (take corners short to pull markers out); no dated FM tactic post new this run|classic
 2026-12-31|假九回撤|classic tactic idea (false nine drops deep to pull a centre-back out); no dated FM tactic post new this run|classic
+2026-12-31|门将出球|classic tactic idea (goalkeeper plays it short from the back); no dated FM tactic post new this run|classic

@@ -24,7 +24,7 @@
 拉古什镇|Lagos|PT|12.9|23.7|5.4|金色岩洞|
 葡国法鲁|Faro|PT|12.9|25.4|4.4|泻湖古城|
 波尔图城|Porto|PT|10.3|20.3|0.4|河边酒窖|
-科英布拉|Coimbra|PT|10.1|22.0|8.4|千年学府|
+科英布拉|Coimbra|PT|10.1|22.0|8.4|蝙蝠护书|https://www.smithsonianmag.com/smart-news/bats-act-as-pest-control-at-two-old-portuguese-libraries-9950711/
 亚速尔岛|Ponta Delgada|PT|14.9|22.8|0.0|火山温泉|
 瓦莱塔城|Valletta|MT|13.7|28.1|6.0|石头古都|
 戈佐海岛|Victoria|MT|14.0|26.1|0.0|海蚀盐田|
