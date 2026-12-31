@@ -1,5 +1,78 @@
 [
  {
+  "time": "2026-12-31 16:23",
+  "day_type": "holiday",
+  "rules_file": "downloaded whole, ends with END OF RULES",
+  "health": {
+   "facets": "computed in code from intervals.icu against his own baselines (sleep, steps, recovery, strength gap)",
+   "finding": "推墙十下, 晚饭多菜, 昨夜睡足, 身体回血; trend 步数回升"
+  },
+  "weather": {
+   "cell2": "阵风加衣 (gusty and cool; nothing in the top bands)"
+  },
+  "calendar": {
+   "line1": "work item"
+  },
+  "searches": [
+   {
+    "area": "channels",
+    "query": "videos pages of the three channels",
+    "used": null,
+    "rejected_because": "no new video in 24h; youth bank all within 5 days; AI tip turn"
+   },
+   {
+    "area": "game",
+    "query": "game_feeds.py",
+    "used": "old game 辐射战略",
+    "rejected_because": "fresh stories shown or unclear in 4 characters"
+   },
+   {
+    "area": "idiom synonym",
+    "query": "zdic 啸傲湖山",
+    "used": "啸傲湖山 / 啸傲风月"
+   },
+   {
+    "area": "retirement place",
+    "query": "Taketomi water buffalo cart",
+    "used": "冲绳竹富/水牛拉车"
+   }
+  ],
+  "thoughts": {
+   "fresh": "虚惊, 偏偏顺利, 平行世界, 魔改剧情, 八字小说, poem, 怪念头, serial written this run",
+   "library": "sky, 天使词典, 理想日子 from banks"
+  },
+  "corner": {
+   "circle": [
+    "云淡风轻",
+    "福寿安康"
+   ],
+   "corner8": "春和景明 / 波澜不惊",
+   "corner1": "龘宁",
+   "idiom": "啸傲湖山",
+   "explanation": "啸傲风月",
+   "pet": "苏格拉斯",
+   "pet_line": "今夜歇业"
+  },
+  "scores": [
+   {
+    "item": "face cells",
+    "score": ">=4",
+    "replaced": "unconfirmed idiom synonym and an unconfirmed habit item swapped"
+   }
+  ],
+  "checks": {
+   "40_lines_each_4_cjk": true,
+   "no_traditional": true,
+   "no_repeat_today_same_cell": true,
+   "no_ba_fillers": true,
+   "privacy": true,
+   "jp_py": true,
+   "title_test": true,
+   "information_test": true,
+   "note": "衝縄 corrected by hand to 沖縄 in pair21 and big21b"
+  }
+ },
+ {
   "time": "2026-12-31 15:23 (Sydney)",
   "day_type": "Thursday 31 Dec, New Year's Eve; up (08:36)",
   "rules_file": "watch-face-rules.md (modified 2026-12-31 02:49Z) downloaded whole, ends with END OF RULES",
@@ -4916,147 +4989,6 @@
   "checks": {
    "grid21_40x4": true,
    "grid21b_40x4": true,
-   "corner_shapes": true,
-   "pair_files": true,
-   "big_files": true,
-   "simplified": true,
-   "no_fillers": true,
-   "guocui_differ": true,
-   "no_dup_cells": true,
-   "no_latin_digits_secrets": true,
-   "privacy_scan": true,
-   "no_same_day_repeat": true,
-   "searches_logged": true,
-   "pairs_10_apart": true,
-   "japanese_font": true,
-   "names_on_retired_cells": true
-  }
- },
- {
-  "time": "2026-12-28T08:23:00Z (19:23 run)",
-  "day_type": "Monday public holiday -> home day; he is up",
-  "rules_file": "watch-face-rules.md (modified 2026-12-28 07:06Z) downloaded whole, ends with END OF RULES",
-  "health": {
-   "facets": "last night's sleep, two walks today, week-on-week sleep, sleep score, HRV, resting HR, stress index (values not stored here)",
-   "finding": "bedtime before the night feed -> 九点上床; cherries after pizza -> 樱桃收尾; two walks today -> 步行充足; HRV week up -> 恢复向好; sleep-score trend down >5% -> 睡质渐降",
-   "line1_subtopic": "睡眠"
-  },
-  "weather": {
-   "source": "Open-Meteo daily limit (2 tries) -> met.no (30.7C 19:00, clear, ~23 km/h); air us_aqi 52; pollen saved moderate; BOM VIC: marine wind, fire weather (ignored by rule), Gippsland flood",
-   "cell2": "晴空无云",
-   "cell34": "八点再走"
-  },
-  "calendar": {
-   "personal": "kids outing tomorrow shown last run -> calendar date this run (日本旧名)",
-   "work": "fetched; no events"
-  },
-  "work": {
-   "gmail_48h": "nothing important",
-   "cell25": "leadership 关系出活",
-   "cell21": "work facts 意靠国评"
-  },
-  "line3": "hour 19 odd: no news passes, no new 听风的蚕 video -> far place 京都梅早",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news announced December 28 2026",
-    "top_results": [
-     "Revenge of the Firstborn (shown)",
-     "Swordhaven (shown)",
-     "Calame Feb 2027 (shown)"
-    ],
-    "used": null,
-    "rejected_because": "shown or not new"
-   },
-   {
-    "area": 5,
-    "query": "CRPG release date January 2027 Steam announced",
-    "top_results": [
-     "Dark Heresy 28 Jan 2027 (shown)",
-     "Ardenfall EA 25 Jan 2027",
-     "Titan Quest II 19 Jan 2027 (shown)"
-    ],
-    "used": null,
-    "rejected_because": "shown within 14 days or not his taste"
-   },
-   {
-    "area": 5,
-    "query": "PC RPG strategy game release date announced this week December 2026",
-    "top_results": [
-     "December 2026 turn-based releases",
-     "Calame",
-     "Disciples Domination (old)"
-    ],
-    "used": null,
-    "rejected_because": "old or shown"
-   },
-   {
-    "area": 2,
-    "query": "Australia breaking news December 28 2026",
-    "top_results": [
-     "SBS world briefs"
-    ],
-    "used": null,
-    "rejected_because": "nothing touches his life"
-   },
-   {
-    "area": "recommend",
-    "query": "2025年 金马奖 最佳剧情片 得主",
-    "top_results": [
-     "大濛 (2025)",
-     "善男信女 (2026)"
-    ],
-    "used": null,
-    "rejected_because": "both shown within 30 days; least recent 白衣苍狗 used"
-   },
-   {
-    "area": "ai",
-    "query": "AI model released December 27 2026",
-    "top_results": [
-     "December 2026 release trackers"
-    ],
-    "used": "term 混合专家",
-    "rejected_because": "no single verifiable story within 48 h"
-   },
-   {
-    "area": "song",
-    "query": "Alcest band Souvenirs d'un autre monde song",
-    "top_results": [
-     "Wikipedia, last.fm"
-    ],
-    "used": null,
-    "rejected_because": "not a fit for the hour"
-   }
-  ],
-  "thoughts": {
-   "fresh": "poem 暑气退潮/蝉声上岸; 套话翻译 辛苦大家/还没完呢; 怪念头 圣诞火鸡/吃到新年; 冷眼 理发师傅/谁剪他头; 反向鸡汤 桥头收费; 墨菲 下班来活",
-   "library": "others 匈牙利人, plot 关羽过关, sky 一道残阳 (old line), parallel 书会咬人, story 侦探结案"
-  },
-  "corner": {
-   "circle": [
-    "颐养天年",
-    "宁静致远"
-   ],
-   "corner8": "一轩明月/花影参差 (pair)",
-   "grid_zhenyan": "随缘自在/气象万千 (singles)",
-   "corner1": "吼定",
-   "idiom": "风雨时若",
-   "explanation": "风调雨顺 (gloss: 指风调雨顺)",
-   "pet": "狂罗贝塔",
-   "pet_line": "吵娃者毙 (Roberta the guard-maid: whoever wakes the kids is finished)"
-  },
-  "notes": "Most bank repeat windows are exhausted after many runs today; least recently shown items used, nothing repeated from earlier runs today. Font fixes: 够 -> 步行充足, 抛 -> 多案同出 (bank line added); 関系 corrected to 関係 in pair21b and big21b. Moment 18:25 had already been used last run; logged.",
-  "scores": [
-   {
-    "item": "all 80 cells",
-    "score": ">=4",
-    "replaced": "原则同意/细节否决 (too close to an anchor), 心平气和 (shown today), 九点再走 (clashed with 九点上床)"
-   }
-  ],
-  "checks": {
-   "grid21_40x4": true,
-   "grid21b_40x4": true,
-   "grid12_8x12": true,
    "corner_shapes": true,
    "pair_files": true,
    "big_files": true,

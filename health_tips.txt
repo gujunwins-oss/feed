@@ -290,3 +290,4 @@
 2026-12-31|31|少吃火腿|少吃火腿等加工肉，属少吃超加工食物|10-health-core 强 item 1 (吃原样食物，少吃超加工)
 2026-12-31|31|改橄榄油|炒菜凉拌改用橄榄油|10-health-core 强 item 1 (olive oil, PREDIMED, Estruch et al. 2018 NEJM); least recently shown strong item
 2026-12-31|31|饭后散步|饭后起身散步，天天动|10-health-core.md 强 item 3
+2026-12-31|31|常练力量|每周练两次力量|10-health-core 强 (muscle strengthening twice a week); no strength session logged since 19 Dec; all strong items within 14 days, least recent used
