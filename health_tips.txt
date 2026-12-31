@@ -296,3 +296,6 @@
 2026-12-31|31|多吃绿叶|多吃蔬菜，尤其深绿叶菜|10-health-core 强 item 1; Aune et al. 2017 Int J Epidemiol https://doi.org/10.1093/ije/dyw319; strong items all within 14 days, least recent used
 2026-12-31|31|每周吃鱼|每周吃几次鱼，代替部分红肉|10-health-core 强 item 1 (fish); Mozaffarian & Rimm 2006, JAMA 296(15):1885-1899, https://doi.org/10.1001/jama.296.15.1885; all strong items within 14 days, least recently shown chosen; file not re-read this run
 2026-12-31|31|假日照起|keep the usual wake time on holidays too: regularity predicts health better than sleep length|10-health-core.md strong item 4 (UK Biobank sleep regularity)
+2027-01-01|31|夜醒寻常|brief awakenings at night are normal; most fall back asleep|https://www.sleepfoundation.org/how-sleep-works/how-to-fall-back-asleep
+2027-01-01|32|体温夜降|core body temperature falls during the night, lowest before dawn|https://www.sleepfoundation.org/how-sleep-works/sleep-and-body-temperature
+2027-01-01|35|别看时钟|checking the clock after waking makes it harder to fall back asleep|https://www.sleepfoundation.org/how-sleep-works/how-to-fall-back-asleep

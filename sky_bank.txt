@@ -7,3 +7,4 @@
 半月东升/零点三刻|night; computed with PyEphem for the coast south-west of Geelong, 31 Dec 2026: moonrise 00:45 AEDT, 52% lit, last quarter 16:59 AEDT
 云底齐平/到此成云|https://wxguys.ssec.wisc.edu/2025/01/07/flat-bottom-clouds (rising air cools to the condensation level, so cumulus bases are flat)
 层云低垂/只飘毛雨|https://cloudatlas.wmo.int/en/stratus-st.html (stratus: low grey layer; precipitation from it is drizzle)
+木星火星/东北结伴|night; PyEphem for the Bellarine coast, 1 Jan 2027 01:00-03:00 AEDT: Jupiter mag -2.2 and Mars rise together in the north-east (az 44-68), moon 42% rises 01:09
