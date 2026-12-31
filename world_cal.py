@@ -16,6 +16,13 @@ def ethiopian(g):
     r = (g.toordinal() + 1721425 - 1723856) % 1461
     n = r % 365 + 365 * (r // 1460)
     return n // 30 + 1, n % 30 + 1
+# Maya 260-day count: 20 day names (meanings: Smithsonian National Museum of the American Indian), numbers 1 to 13.
+# Check values: 31 Dec 2026 = 5 Ak'b'al, 25 May 2026 = 6 Ak'b'al (sacredroad.org).
+MAYA = "海水 大风 黑夜 渔网 羽蛇 死神 小鹿 种子 还债 小狗 纺线 道路 玉米 豹子 飞鸟 意志 智慧 石刀 打雷 太阳".split()
+def maya(g):
+    n = (g - date(2026, 12, 31)).days
+    k = (4 + n) % 13 + 1
+    return ("玛" + M[k] if k <= 10 else "玛雅") + MAYA[(2 + n) % 20]
 def libs():
     try: import convertdate, lunardate, nepali_datetime
     except ImportError:
@@ -25,6 +32,7 @@ def forms(g):
     out = {}
     def put(name, c, md): out[name] = c + M[md[0]] + day(md[1])
     put("埃塞", "埃", ethiopian(g))
+    out["玛雅"] = maya(g)
     try:
         from convertdate import hebrew, islamic, persian
         for name, c, k in (("犹太", "犹", hebrew), ("伊朗", "朗", persian), ("回历", "回", islamic)):
