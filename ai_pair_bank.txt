@@ -1,30 +1,26 @@
-# ai_pair_bank.txt, 30 Dec 2026: left (his situation)|right (what to tell the AI). Lines 3 and 4 of grid21.txt in turn with spells.
-论文太长|先要提纲
-答案太泛|给它范例
-怕它瞎编|要它附源
-不会提问|让它问你
-回信难写|说清对谁
-数字很多|叫它写码
-结果不对|贴回报错
-改稿太狠|只准挑错
-想听真话|叫它反驳
-任务很大|拆成几步
-聊得太久|开个新窗
-重复干活|存成技能
-每天都做|设定时跑
-合同难懂|要它划险
-开会太长|录音总结
-表格很乱|拍照转表
-英文怪味|让它润色
-做决定时|列正反面
-学新东西|让它考你
-起名没谱|一次要十
-讲课备料|编个案例
-审稿之前|先列弱点
-文风不像|喂它旧文
-旅行计划|给它限制
-查文献时|逐条核对
-答得啰嗦|限定字数
-格式不对|画个样子
-答完再问|还漏什么
-说错事实|叫它重查
+# 31 Dec 2026, rebuilt: left|right|the full tip|source. Only tips from the makers' own guides or tested by them. P=platform.claude.com prompting best practices, F=platform.claude.com prompting-claude-fable-5, C=code.claude.com best-practices, U=support.claude.com usage-limit-best-practices, W=claude.com working-with-claude-fable-5-in-claude-cowork, S=support.claude.com claude-code-power-user-tips, A=academy.claude.com the-task-loop
+长文放前|问题压尾|put long documents first and the question last; up to 30% better on complex multi-document inputs|P
+读长文前|先摘原句|have it quote the relevant passages before answering, so it stays on what matters|P
+只说要啥|别说不要|say what to do instead of what not to do|P
+讲明理由|它会变通|explain why a rule matters and it applies the rule to cases you did not name|P
+样例三五|胜过说明|3 to 5 varied examples steer it better than a description|P
+没想清楚|让它审你|ask it to interview you until it could write the brief|C
+动手之前|先交方案|ask for a plan and approve it before any work starts|C
+做完查错|换窗再审|a checker in a fresh conversation finds more than asking it to criticise itself|F
+别问能否|直接说改|"can you suggest changes" gets suggestions; "change it" gets the change|P
+少写必须|越吼越偏|words like CRITICAL and MUST make recent models overdo it|P
+多列假设|标上把握|in research have it track competing explanations with a confidence for each|P
+给它标准|自己验收|give it a way to check its own output; the single most useful habit in the makers' guide|S
+问题攒齐|一次发完|related questions in one message use less of your limit|U
+常用资料|放进项目|project files are cached and count less when reused|U
+换个话题|另开对话|a long chat is carried along with every new message|U
+方向跑偏|当场打断|interrupt and steer; no need to wait for the end|A
+先要三版|挑中再做|ask for three directions with a small sample of each|W
+改稿整篇|别切小段|send the whole text for editing at once|U
+难活调高|小事调低|set the effort level by the difficulty of the job|W
+换窗之前|进度存档|have it save progress to a file before starting a fresh conversation|P
+想要做满|就得明说|it does not go beyond the request unless told to|P
+外行看懂|它才看懂|show the prompt to someone without context; if they are lost, so is it|P
+资料命令|分开标好|put instructions, background and material under separate labels|P
+查证难题|多源互对|ask it to check a claim across several sources|P
+差不多了|只改那处|if the draft is mostly right, say what to change instead of starting over|A
