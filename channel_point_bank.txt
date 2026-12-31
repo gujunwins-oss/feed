@@ -1,9 +1,9 @@
 # left|right|channel|video date|basis: title, description, or news (background fact from a news report, not the presenter's words)
 镓锗走私|流向日本|听风|2026-12-31|title
 伪报品名|骗许可证|听风|2026-12-31|news 163.com, qq.com
-偷运九吨|老板十年|听风|2026-12-31|news 163.com, qq.com (9377 kg, ten years)
+私运九吨|老板十年|听风|2026-12-31|news 163.com, qq.com (9377 kg, ten years)
 两家日企|罚了五亿|听风|2026-12-31|news ifeng.com, sohu.com
-打的古巴|盯的俄国|听风|2026-12-28|title
+打的古巴|冲着俄国|听风|2026-12-28|title
 古巴还手|另有阳谋|听风|2026-12-29|title
 美国立法|荷兰照办|听风|2026-12-27|title
 武隆溶洞|千桌火锅|阿星|2026-12-23|description
