@@ -6,19 +6,17 @@
 样例三五|胜过说明|3 to 5 varied examples steer it better than a description|P
 没想清楚|让它审你|ask it to interview you until it could write the brief|C
 动手之前|先交方案|ask for a plan and approve it before any work starts|C
-做完查错|换窗再审|a checker in a fresh conversation finds more than asking it to criticise itself|F
+做完查错|新开对话|a checker in a fresh conversation finds more than asking it to criticise itself|F
 别问能否|直接说改|"can you suggest changes" gets suggestions; "change it" gets the change|P
 少写必须|越吼越偏|words like CRITICAL and MUST make recent models overdo it|P
 多列假设|标上把握|in research have it track competing explanations with a confidence for each|P
 给它标准|自己验收|give it a way to check its own output; the single most useful habit in the makers' guide|S
-问题攒齐|一次发完|related questions in one message use less of your limit|U
 常用资料|放进项目|project files are cached and count less when reused|U
 换个话题|另开对话|a long chat is carried along with every new message|U
-方向跑偏|当场打断|interrupt and steer; no need to wait for the end|A
 先要三版|挑中再做|ask for three directions with a small sample of each|W
 改稿整篇|别切小段|send the whole text for editing at once|U
 难活调高|小事调低|set the effort level by the difficulty of the job|W
-换窗之前|进度存档|have it save progress to a file before starting a fresh conversation|P
+开新之前|进度存档|have it save progress to a file before starting a fresh conversation|P
 想要做满|就得明说|it does not go beyond the request unless told to|P
 外行看懂|它才看懂|show the prompt to someone without context; if they are lost, so is it|P
 资料命令|分开标好|put instructions, background and material under separate labels|P
