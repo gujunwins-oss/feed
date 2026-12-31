@@ -72,3 +72,4 @@
 2026-12-31|09|air|us_aqi about 51, not worth showing
 2026-12-31|10|air|空气一般 (not shown)
 2026-12-31|11|air|us_aqi about 52, not worth showing
+2026-12-31|12|air|us_aqi about 53, not worth showing

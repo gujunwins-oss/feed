@@ -116,3 +116,6 @@
 2026-12-31 10:23|立马万言/倚马千言|https://www.hanbook.com/chinese-dictionary/words/yi3-ma3-qian1-yan2-dash-off-a-thousand-words-at-the-side-of-a-horse-
 2026-12-31 11:23|凯里凯里|橘园石屋|https://www.heritage.org.nz/list-details/5/Stone%20Store ; https://teara.govt.nz/en/photograph/15997/citrus-orchards-kerikeri-1947
 2026-12-31 11:23|露往霜来/日居月诸|chengyu.txt gloss (岁月迁移时光流逝); https://kaweah.freedombox.rocks/kiwix/wiktionary_en_all_maxi_2023-04/%E6%97%A5%E5%B1%85%E6%9C%88%E8%AB%B8 (time flies, Shijing)
+2026-12-31 12:23|眠云卧石/枕石漱流|https://www.zdic.net/hans/眠云卧石 ; https://www.zdic.net/hans/枕石漱流
+2026-12-31 12:23|卡斯凯什/地狱之口|https://en.wikipedia.org/wiki/Boca_do_Inferno
+2026-12-31 12:23|驯鹿宝贝|already in log before? new title, Netflix 2024 miniseries Baby Reindeer

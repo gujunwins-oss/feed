@@ -286,3 +286,4 @@
 2026-12-31|31|早吃燕麦|早餐吃一碗燕麦（家里燕麦今天补货）|10-health-core 强 (oats, beta-glucan); Whitehead et al. 2014 AJCN; strong items all within 14 days, least recently shown apart from one that does not fit him
 2026-12-31|31|定个盼头|给新一年定个盼头，有生活目标|10-health-core 强 item 17 (purpose in life; meta-analysis, Cohen, Bavishi & Rozanski 2016, Psychosomatic Medicine 78(2):122-133)
 2026-12-31|31|酱料减半|少放酱油等酱料，减盐|10-health-core 强 item 7 (减盐少腌); DASH-Sodium trial, Sacks et al. 2001 NEJM; strong items all within 14 days, least recently shown
+2026-12-31|31|白水解渴|渴了喝白水，不喝含糖饮料|10-health-core 强 item 1 (不喝含糖饮料); Malik et al. 2019 Circulation 139:2113 (sugar-sweetened beverages and mortality)
