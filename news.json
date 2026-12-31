@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-31 16:23",
+ "updated": "2026-12-31 17:23",
  "day_type": "holiday",
  "health_status": "ok",
  "items": [
   {
-   "title": "少写必须/越吼越偏",
-   "area": "ai",
-   "category": "AI tip",
-   "source": "platform.claude.com prompting best practices",
-   "url": "",
-   "why": "Strong words like MUST make recent models overdo a rule."
+   "title": "伪报品名/骗许可证",
+   "area": "channel",
+   "category": "听风 point",
+   "source": "sina.cn",
+   "url": "https://sina.cn/news/detail/5317041708864220.html",
+   "why": "Background fact on the case his video covers."
   },
   {
-   "title": "辐射战略",
+   "title": "废都物语",
    "area": "game",
    "category": "old game",
    "source": "game_feeds.py",
@@ -20,5 +20,5 @@
    "why": "No fresh PC RPG story left unshown."
   }
  ],
- "text": "给卡回信\n阵风加衣\n少写必须\n越吼越偏\n世界何事\n门外狂敲\n冲绳竹富\n夸父追日\n树下光斑\n不许倒数\n推墙十下\n晚饭多菜\n昨夜睡足\n身体回血\n步数回升\n风来拜年\n水牛拉车\n树下纳凉\n都是太阳\n新年自来\n宽距拳撑\n快乐婴儿\n金字塔组\n自己来挑\n慢吸慢呼\n祖传宝剑\n桂花雪梨\n树影铺路\n苏格拉斯\n啸傲湖山\n常练力量\n柠檬烤鱼\n脱衣舞厅\n天气护身\n与人同吃\n拿来切瓜\n国粹之二\n车轮慢读\n今夜歇业\n啸傲风月\n打折消息\n省钱秘籍\n省时妙招\n树影推车\n王也蹭车\n所谓散步\n路边旧物\n客服秒接\n金光正炁\n随手一拍\n祝尼新年\n亲子小组\n情场招数\n天然丰胸\n满载宝船\n风来按摩\n等新主人\n是个真人\n气色红润\n娃刚好笑\n教授职场\n智能治学\n脑内工具\n谈判技巧\n工作提醒\n苦雨之地\n幽居幽居\n应景配歌\n新人新歌\n年轻风向\n智能技巧\n交给机器\n智能新闻\n科技硬件\n智能游戏\n大护法法\n直塞队医\n控球压制\n辐射战略\n雨滴排队"
+ "text": "期刊大修\n晴天风凉\n伪报品名\n骗许可证\n世界何事\n地底巨响\n日月潭边\n精卫填海\n淡积云白\n钟表退休\n推车走足\n下回快走\n变异回升\n蹲起十下\n本周睡足\n鼹鼠搬家\n环湖骑车\n坐看浪花\n晴天棉花\n看影开饭\n臀桥练臀\n蝴蝶开胯\n挪威四四\n坐久起身\n哼鸣长呼\n恶龙守宝\n蜜醋黄瓜\n小虫搭车\n阴大蛇丸\n百龄眉寿\n豆代红肉\n柠檬烤鱼\n狮城芽笼\n天气护身\n饿就吃果\n只为晒背\n国粹之二\n不问终点\n长生靠睡\n龟鹤遐寿\n打折消息\n省钱秘籍\n省时妙招\n斜阳拉影\n春丽拉筋\n所谓大风\n今晚睡觉\n跑步一圈\n花香暗度\n云不打卡\n约肯视频\n跑步小组\n情场招数\n妖娆入骨\n丹凤将雏\n免费吹头\n明年起床\n风在背后\n松影参差\n天也没塌\n教授职场\n智能治学\n脑内工具\n谈判技巧\n工作提醒\n东京家族\n李凝幽居\n大厨歇火\n蹲着吃面\n年轻风向\n智能技巧\n交给机器\n智能新闻\n科技硬件\n智能游戏\n怪物之子\n工兵门卫\n高位造越\n废都物语\n乌龙送礼"
 }

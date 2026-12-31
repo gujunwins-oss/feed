@@ -1,5 +1,95 @@
 [
  {
+  "time": "2026-12-31 17:23",
+  "day_type": "holiday",
+  "rules_file": "newest rules file downloaded whole, ends with END OF RULES",
+  "health": {
+   "facets": "computed in code against his own baselines (sleep, recovery, steps, walk effort, strength gap)",
+   "finding": "推车走足, 下回快走, 变异回升, 蹲起十下; trend 本周睡足"
+  },
+  "weather": {
+   "cell2": "晴天风凉"
+  },
+  "calendar": {
+   "line1": "work item"
+  },
+  "searches": [
+   {
+    "area": "channels",
+    "query": "videos pages",
+    "used": "听风 bank point",
+    "rejected_because": null
+   },
+   {
+    "area": "channel fact",
+    "query": "镓 锗 走私 伪报品名",
+    "used": "sina.cn"
+   },
+   {
+    "area": "game",
+    "query": "game_feeds.py",
+    "used": "old game 废都物语",
+    "rejected_because": "fresh stories shown or unclear"
+   },
+   {
+    "area": "FM",
+    "query": "Football Manager 26 news",
+    "used": null,
+    "rejected_because": "no dated tactic post; classic idea"
+   },
+   {
+    "area": "retirement place",
+    "query": "日月潭 环湖自行车道",
+    "used": "日月潭边/环湖骑车"
+   },
+   {
+    "area": "recommend",
+    "query": "生息之地",
+    "used": null,
+    "rejected_because": "shown within 30 days"
+   },
+   {
+    "area": "idiom synonym",
+    "query": "zdic",
+    "used": "百龄眉寿 / 龟鹤遐寿"
+   }
+  ],
+  "thoughts": {
+   "fresh": "joke pairs, parallel world, plot, story, poem, shower thought, serial, pet line",
+   "library": "sky, mantra pair"
+  },
+  "corner": {
+   "circle": [
+    "天朗气清",
+    "年年如意"
+   ],
+   "corner8": "为生举杯 / 心生欢喜",
+   "corner1": "悟喜",
+   "idiom": "百龄眉寿",
+   "explanation": "龟鹤遐寿",
+   "pet": "阴大蛇丸",
+   "pet_line": "长生靠睡"
+  },
+  "scores": [
+   {
+    "item": "face cells",
+    "score": ">=4",
+    "replaced": "海鸥翱翔 (font) -> 丹凤将雏; repeat titles replaced"
+   }
+  ],
+  "checks": {
+   "40_lines_each_4_cjk": true,
+   "no_traditional": true,
+   "no_repeat_today_same_cell": true,
+   "no_ba_fillers": true,
+   "privacy": true,
+   "jp_py": true,
+   "title_test": true,
+   "information_test": true,
+   "note": "鍾表 corrected by hand to 鐘表"
+  }
+ },
+ {
   "time": "2026-12-31 16:23",
   "day_type": "holiday",
   "rules_file": "downloaded whole, ends with END OF RULES",
@@ -4876,133 +4966,6 @@
    "japanese_font": true,
    "names_on_retired_cells": true,
    "daily_audit": true
-  }
- },
- {
-  "time": "2026-12-28T09:23:00Z (20:23 run)",
-  "day_type": "Monday public holiday -> home day; he is up",
-  "rules_file": "watch-face-rules.md (modified 2026-12-28 09:17Z) downloaded whole, ends with END OF RULES",
-  "health": {
-   "facets": "last night's sleep, sleep score, HRV week-on-week, resting and sleeping HR, stress index, walks today (values not stored here)",
-   "finding": "20:23 teeth cue 睡前刷牙; early to bed 提早躺好; 心率平稳; warm night 床头放水; week-on-week sleep down >5% 睡眠渐短",
-   "line1_subtopic": "照顾"
-  },
-  "weather": {
-   "source": "Open-Meteo daily limit -> met.no (clear, warm night, moderate wind); air us_aqi 52; BOM VIC warnings read (fire weather ignored by rule)",
-   "cell2": "晴夜偏暖",
-   "cell34": "开着风扇"
-  },
-  "calendar": {
-   "personal": "kids outing tomorrow -> 明早戏水 (alternating with calendar date)",
-   "work": "fetched; no events"
-  },
-  "work": {
-   "gmail_48h": "one important work mail -> 合著初稿",
-   "cell21": "work facts 荷兰速聘"
-  },
-  "line3": "hour 20 even = temple lot, already shown today -> far place 槟城壁画",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news December 28 2026",
-    "top_results": [
-     "Revenge of the Firstborn (shown)",
-     "isometric sale (sale)",
-     "Empeiria overview"
-    ],
-    "used": "Empeiria -> 控时战棋",
-    "rejected_because": "others shown within 14 days or sales"
-   },
-   {
-    "area": 5,
-    "query": "RPG Codex new CRPG announced release date 2027",
-    "top_results": [
-     "Clockwork Revolution 2027 (June news, FPS)",
-     "Tainted Grail spring 2027 (shown)",
-     "Ardenfall EA Jan 2027"
-    ],
-    "used": null,
-    "rejected_because": "old, shown or not his taste"
-   },
-   {
-    "area": 2,
-    "query": "Australia news December 28 2026 Reserve Bank oil war",
-    "top_results": [
-     "RBA December hold (not today)"
-    ],
-    "used": null,
-    "rejected_because": "nothing new today passes the bar"
-   },
-   {
-    "area": "ai",
-    "query": "AI model launch announced December 27 2026",
-    "top_results": [
-     "release trackers Dec 2026"
-    ],
-    "used": "term 多智能体",
-    "rejected_because": "no single verifiable story within 48 h"
-   },
-   {
-    "area": "recommend",
-    "query": "2026 威尼斯电影节 金狮奖 获奖影片 中文片名",
-    "top_results": [
-     "Xinhua 2026-09-14 winners list"
-    ],
-    "used": "列夫兰道",
-    "rejected_because": "other winners shown within 30 days or excluded country"
-   },
-   {
-    "area": "game",
-    "query": "Empeiria isometric RPG release date Steam",
-    "top_results": [
-     "Steam app page (date to be announced)"
-    ],
-    "used": "控时战棋",
-    "rejected_because": null
-   }
-  ],
-  "thoughts": {
-   "fresh": "poem 海风翻窗/进来找娃; 怪念头 from photo moment 桂画小人/头下长腿; 广告真相 一键退订/藏在页底; 冷眼 婚庆司仪/饭菜凉透",
-   "library": "plot 睡美人醒, sky haiku 夏云走过, parallel 灯泡怕黑, story 美梦醒来"
-  },
-  "corner": {
-   "circle": [
-    "清静无为",
-    "心神安宁"
-   ],
-   "corner8": "知白守黑/月白风清 (singles)",
-   "grid_zhenyan": "雨过山青/云开月白 (pair)",
-   "corner1": "悟安",
-   "idiom": "流风回雪",
-   "explanation": "轻逸飘摇",
-   "pet": "寂寞玛妮",
-   "pet_line": "划船接你"
-  },
-  "notes": "Many bank windows exhausted after a full day; oldest eligible items used; no cell repeats an earlier item today outside the exceptions.",
-  "scores": [
-   {
-    "item": "all 80 cells",
-    "score": ">=4",
-    "replaced": "dishes, recommend, anime and poem picks inside their repeat windows"
-   }
-  ],
-  "checks": {
-   "grid21_40x4": true,
-   "grid21b_40x4": true,
-   "corner_shapes": true,
-   "pair_files": true,
-   "big_files": true,
-   "simplified": true,
-   "no_fillers": true,
-   "guocui_differ": true,
-   "no_dup_cells": true,
-   "no_latin_digits_secrets": true,
-   "privacy_scan": true,
-   "no_same_day_repeat": true,
-   "searches_logged": true,
-   "pairs_10_apart": true,
-   "japanese_font": true,
-   "names_on_retired_cells": true
   }
  }
 ]
