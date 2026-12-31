@@ -118,7 +118,7 @@
 拉塞雷纳|La Serena|CL|11.8|19.0|0.0|灯塔长滩|
 吉隆坡城|Mont Kiara, Kuala Lumpur|MY|25.7|27.6|6.8|双塔花园|
 泰国曼谷|Sukhumvit, Bangkok|TH|26.3|29.9|29.2|水上市场|
-昆明呈贡|Chenggong, Kunming|CN|9.9|21.0|0.0|斗南花市|
+昆明呈贡|Chenggong, Kunming|CN|9.9|21.0|0.0|斗南花市|https://www.news.cn/local/20250214/757a28449313424f9cd154697d606c82/c.html (Dounan, Chenggong: Asia flower capital, cut-flower market)
 昆明海埂|Haigeng, Kunming|CN|9.4|20.8|0.0|红嘴海鸥|
 安宁温泉|Wenquan, Anning, Kunming|CN|9.5|20.7|0.0||
 云南澄江|Fuxian Lake, Chengjiang|CN|10.2|21.3|0.0|抚仙清湖|

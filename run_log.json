@@ -1,5 +1,82 @@
 [
  {
+  "time": "2027-01-01 05:23",
+  "day_type": "Friday 1 Jan 2027, New Year's Day public holiday; not up yet (no log entry today, last night's sleep not synced)",
+  "rules_file": "watch-face-rules.md (modified 2026-12-31 07:25Z) downloaded whole, ends with END OF RULES",
+  "health": {
+   "facets": "intervals.icu: HRV 7-day 36.6 vs 28-day 29.7; resting HR 59 (28-day 63.6); 7-day sleep 7.2 h (+6%); steps 7-day 8,161 vs 5,804 the week before (+41%); 31 Dec walk 78 min, 66 min >=100 bpm, 11 >=110, 0 >=120; no strength session since 19 Dec; CTL 6.0",
+   "finding": "恢复饱满, 深蹲十个, 快走几段, 觉已睡足; trend 步数大增 (sleep trend shown last run)"
+  },
+  "weather": {
+   "source": "Open-Meteo daily limit; met.no; BOM: only marine wind warning; AQI 50",
+   "cell2": "凉晨添衣 (about 12 degrees at dawn, cloud clearing, no rain within 3 h)"
+  },
+  "calendar": {
+   "line1": "no events today in either calendar; work items in turn: 期刊大修 (major revision thread, unreplied, collaborators active 31 Dec); 元旦 greeting kept for the first run after he is up"
+  },
+  "searches": [
+   {
+    "area": "channels",
+    "query": "channel_feed.py",
+    "used": "疯猫 2026-12-31T12:24 C&C fan game video -> 命令征服/同人续作"
+   },
+   {
+    "area": "game",
+    "query": "game_feeds.py",
+    "used": "潜行续章 (Eurogamer: Stalker 2 next-chapter New Year teaser)"
+   },
+   {
+    "area": "retirement place",
+    "query": "昆明呈贡 斗南花卉市场",
+    "used": "昆明呈贡/斗南花市 (news.cn); 昆明海埂 dropped: 埂 not in the watch font"
+   },
+   {
+    "area": "idiom synonym",
+    "query": "东家之子 宋玉东墙",
+    "used": "宋玉东墙/东家之子 (zdic 东家子)"
+   },
+   {
+    "area": "gmail",
+    "query": "inbox 2 days",
+    "used": "work items for line 1"
+   }
+  ],
+  "thoughts": {
+   "fresh": "虚惊一场, 天使词典, 理想日子, 道家鸡汤, 奇怪念头, plot, parallel world, story, poem, serial ep 2, pet line",
+   "library": "couplet 问余何意/笑而不答, singles 虚而待物/喜鹊登枝, calm_pick 工兵待命"
+  },
+  "corner": {
+   "circle": [
+    "紫气东来",
+    "万象更新"
+   ],
+   "corner8": "虚而待物 / 喜鹊登枝 (singles)",
+   "corner1": "露朴",
+   "idiom": "宋玉东墙",
+   "explanation": "东家之子",
+   "pet": "狠玛奇玛",
+   "pet_line": "乖狗回窝"
+  },
+  "scores": [
+   {
+    "item": "face cells",
+    "score": ">=4",
+    "replaced": "昆明海埂->昆明呈贡 (埂), 睡眠够数->觉已睡足 (够), 乒乓乒乓->千年女优 (乒乓), 粉丝续作->同人续作 (meaning in kanji); hand fixes 征, 斗"
+   }
+  ],
+  "notes": "recommend, anime, beauty, fengyue and friends pools used up inside their windows; least recent reused",
+  "checks": {
+   "40_lines_each_4_cjk": true,
+   "no_traditional": true,
+   "no_repeat_today_same_cell": true,
+   "no_ba_fillers": true,
+   "privacy": true,
+   "jp_py": true,
+   "title_test": true,
+   "information_test": true
+  }
+ },
+ {
   "time": "2027-01-01 00:23",
   "day_type": "Friday 1 Jan 2027, public holiday; MIDNIGHT RUN",
   "rules_file": "watch-face-rules.md (modified 2026-12-31 07:25Z) downloaded whole, ends with END OF RULES",
@@ -4575,140 +4652,6 @@
     "item": "all 80 cells",
     "score": ">=4",
     "replaced": "生成效应 (ends in 效应), several RECOMMEND/anime titles shown within window, 吃亏没福 (near 吃亏是亏)"
-   }
-  ],
-  "checks": {
-   "grid21_40x4": true,
-   "grid21b_40x4": true,
-   "corner_shapes": true,
-   "pair_files": true,
-   "big_files": true,
-   "simplified": true,
-   "no_fillers": true,
-   "guocui_differ": true,
-   "no_dup_cells": true,
-   "no_latin_digits_secrets": true,
-   "privacy_scan": true,
-   "no_same_day_repeat": true,
-   "searches_logged": true,
-   "pairs_10_apart": true,
-   "japanese_font": true,
-   "names_on_retired_cells": true
-  }
- },
- {
-  "time": "2026-12-28T22:23:00Z (09:23 run)",
-  "day_type": "Tuesday home day (family holiday); up (care-log 08:10, food-log 08:45)",
-  "rules_file": "watch-face-rules.md (modified 2026-12-28 09:17Z) downloaded whole, ends with END OF RULES",
-  "reads": "health folder listed; new entries in food-log, medication-log, care-log read; moments.md (08:45 line used for 怪念头); 宠物名表.md; 档案-01 card for the pet; dishes-library.md; humor-bank.md",
-  "health": {
-   "facets": "last night about 7.0 h asleep, deep sleep about 26 min vs 28-day mean 36, three feeds; HRV 30 vs 29; stress index 5.7 vs 7.7 (low); steps yesterday 10439; 7-day steps mean +24% vs prior 7 days",
-   "finding": "deep sleep short -> protect the midday car nap; heat 38 later -> drink; trend steps up"
-  },
-  "weather": {
-   "source": "Open-Meteo daily limit -> met.no; air-quality us_aqi about 36; BOM warnings list no severe warning now",
-   "cell2": "多云渐热",
-   "cell34": "上午出门"
-  },
-  "calendar": {
-   "personal": "one 11:00 generic appointment (shown at the 10:23 run per every-second-run rule); this run shows a calendar date 师走廿九",
-   "work": "fetched; no events"
-  },
-  "work": {
-   "gmail_48h": "one co-author mail unanswered, already shown 05:23 -> leadership finding 话多当头"
-  },
-  "line3": "hour 9 odd: no news passes; 听风的蚕 newest shown -> far place 会安灯笼",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news December 29 2026",
-    "top_results": [
-     "Owlcat isometric sale (older)",
-     "Revenge of the Firstborn overview (Feb 2025)"
-    ],
-    "used": null,
-    "rejected_because": "nothing fresh"
-   },
-   {
-    "area": 5,
-    "query": "RPG PC game announcement this week release date 2027 Steam",
-    "top_results": [
-     "Tactics Wanderer announced for PC (VGChartz, hours old)",
-     "Wardens of Avalon (12 Jun 2026)"
-    ],
-    "used": "流浪战棋",
-    "rejected_because": null
-   },
-   {
-    "area": 2,
-    "query": "Australia news 29 December 2026",
-    "top_results": [
-     "SBS world briefs",
-     "AAP topics"
-    ],
-    "used": null,
-    "rejected_because": "nothing that touches his life"
-   },
-   {
-    "area": "ai",
-    "query": "AI news December 29 2026 new model launch",
-    "top_results": [
-     "December 2026 trackers"
-    ],
-    "used": null,
-    "rejected_because": "no unshown story within 48 h"
-   },
-   {
-    "area": "work",
-    "query": "university job cuts OR hiring professor management December 2026 Times Higher Education",
-    "top_results": [
-     "THE pre-Christmas redundancy wave (shown 26 Dec)"
-    ],
-    "used": null,
-    "rejected_because": "shown or older than 14 days"
-   },
-   {
-    "area": "recommend",
-    "query": "2026年 豆瓣 年度 文艺片 外语片 榜单; 针线少女 豆瓣",
-    "top_results": [
-     "Douban 2025 annual list (cold-door picks all shown within 30 days)"
-    ],
-    "used": "教皇选举",
-    "rejected_because": null
-   },
-   {
-    "area": "bank",
-    "query": "Scamwatch warning December 2026",
-    "top_results": [
-     "ACNC fake charity scams before Christmas"
-    ],
-    "used": "added 假慈善款 to tech_safety_bank",
-    "rejected_because": null
-   }
-  ],
-  "thoughts": {
-   "fresh": "poem 云层捂热/等风掀盖; 怪念头 from 08:45 moment 麦片泳池/黄瓜仰泳; plot 冰雪女王/中暑请假; story 镜子起雾/写着晚安",
-   "library": "parallel 床会送人/直达公司; sky old line 白云回望/青霭入看"
-  },
-  "corner": {
-   "circle": [
-    "道法自然",
-    "百事顺遂"
-   ],
-   "corner8": "竹报平安/风火无间 (singles)",
-   "grid_zhenyan": "花光树影/错杂篱边 (pair)",
-   "corner1": "毅喜",
-   "idiom": "东壁余光",
-   "explanation": "利人无损",
-   "pet": "达克赛德",
-   "pet_line": "热浪跪下"
-  },
-  "notes": "Several banks exhausted inside their windows (humor single cells, guocui, friends, when-to-buy): least recent used. FM role 手抛中卫 replaced by 扑救中卫 (拋 not in Japanese font).",
-  "scores": [
-   {
-    "item": "all 80 cells",
-    "score": ">=4",
-    "replaced": "手抛中卫 (font), 海鲜烩饭 (mussels), 阿喀琉斯 plot (within 12 days), cherry poem (image within 7 days)"
    }
   ],
   "checks": {

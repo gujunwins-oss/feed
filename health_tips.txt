@@ -299,3 +299,4 @@
 2027-01-01|31|夜醒寻常|brief awakenings at night are normal; most fall back asleep|https://www.sleepfoundation.org/how-sleep-works/how-to-fall-back-asleep
 2027-01-01|32|体温夜降|core body temperature falls during the night, lowest before dawn|https://www.sleepfoundation.org/how-sleep-works/sleep-and-body-temperature
 2027-01-01|35|别看时钟|checking the clock after waking makes it harder to fall back asleep|https://www.sleepfoundation.org/how-sleep-works/how-to-fall-back-asleep
+2027-01-01|31|全谷早餐|choose whole-grain breakfast (oats, wholegrain bread)|10-health-core 强 item 1 (多全谷); Aune et al. 2016 BMJ 353:i2716, https://doi.org/10.1136/bmj.i2716; least recently shown strong item

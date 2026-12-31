@@ -91,3 +91,4 @@
 2026-12-31|角球短开|classic set-piece idea (take corners short to pull markers out); no dated FM tactic post new this run|classic
 2026-12-31|假九回撤|classic tactic idea (false nine drops deep to pull a centre-back out); no dated FM tactic post new this run|classic
 2026-12-31|门将出球|classic tactic idea (goalkeeper plays it short from the back); no dated FM tactic post new this run|classic
+2027-01-01|边锋换位|classic tactic idea (wingers swap flanks during the match); no dated FM tactic post searched this run|classic
