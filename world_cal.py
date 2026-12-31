@@ -25,7 +25,7 @@ def forms(g):
     put("埃塞", "埃", ethiopian(g))
     try:
         from convertdate import hebrew, islamic, persian
-        for name, c, k in (("犹太", "犹", hebrew), ("波斯", "波", persian), ("回历", "回", islamic)):
+        for name, c, k in (("犹太", "犹", hebrew), ("伊朗", "朗", persian), ("回历", "回", islamic)):
             put(name, c, k.from_gregorian(g.year, g.month, g.day)[1:])
     except ImportError: pass
     try:
