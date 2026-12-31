@@ -3,7 +3,7 @@
 吉斯伯恩|Gisborne|NZ|10.5|19.6|0.0|冲浪酒庄|https://www.newzealand.com/au/gisborne/
 旺阿雷港|Whangarei|NZ|12.1|20.5|0.0|城边瀑布|
 凯里凯里|Kerikeri|NZ|12.1|20.0|0.0|橘园石屋|
-怀蒂昂格|Whitianga|NZ|11.5|20.1|0.0|沙滩热泉|
+怀蒂昂格|Whitianga|NZ|11.5|20.1|0.0|沙滩热泉|https://allaboutwhitianga.co.nz/explore/hot-water-beach
 澳洲珀斯|Perth|AU|13.4|24.1|15.8|国王公园|
 曼哲拉城|Mandurah|AU|13.4|23.5|7.1|海豚运河|
 奥尔巴尼|Albany|AU|12.3|19.5|0.6|天然石桥|

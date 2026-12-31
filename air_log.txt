@@ -75,3 +75,4 @@
 2026-12-31|12|air|us_aqi about 53, not worth showing
 2026-12-31|13|UV|紫外很强 (shown as 转晴防晒)
 2026-12-31|14|glare|阳光刺眼 (shown as 刺眼墨镜)
+2026-12-31|15|air|空气一般 (us_aqi 53)

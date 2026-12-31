@@ -1,5 +1,97 @@
 [
  {
+  "time": "2026-12-31 15:23 (Sydney)",
+  "day_type": "Thursday 31 Dec, New Year's Eve; up (08:36)",
+  "rules_file": "watch-face-rules.md (modified 2026-12-31 02:49Z) downloaded whole, ends with END OF RULES",
+  "health": {
+   "facets": "computed in code from intervals.icu against his own baselines (sleep, sleep score, HRV, steps, fitness trend, activities); food trend from the log",
+   "finding": "傍晚冲坡, 体能在掉, 睡眠充足, 奶酪偏多; trend 睡质变好"
+  },
+  "weather": {
+   "source": "Open-Meteo: 16.8 C, cloud 42%, gusts 54 km/h, UV 8.55 at 15:00, direct 785 W/m2; air us_aqi 53",
+   "cell2": "紫外补霜 (UV turn; glare shown last run)"
+  },
+  "calendar": {
+   "personal": "no events today or tomorrow",
+   "work": "no events",
+   "line1": "world_cal.py (new format from 15:33): 回历 7/21 -> 回七廿一"
+  },
+  "searches": [
+   {
+    "area": "channels",
+    "query": "channel_feed.py (unreadable) + youtube videos pages",
+    "used": "听风 turn: 两家日企/罚了五亿 from bank, re-checked",
+    "rejected_because": "no new video in 24h"
+   },
+   {
+    "area": "channel point check",
+    "query": "镓锗 走私 日本 判决 2026",
+    "top_results": [
+     "scmp.com 23 Dec 2026: China fines Japanese firms",
+     "asianews.network 24 Dec 2026"
+    ],
+    "used": "445m + 73.55m yuan fines on two Japanese-funded firms for gallium exports"
+   },
+   {
+    "area": "game",
+    "query": "game_feeds.py",
+    "used": "Valve Steam Best of 2026 -> 蒸汽年榜"
+   },
+   {
+    "area": "FM tactics",
+    "query": "Football Manager 26 tactic December 2026",
+    "used": null,
+    "rejected_because": "only evergreen lists; used classic idea 短传渗透"
+   },
+   {
+    "area": "idiom synonym",
+    "query": "北风之恋 / 越鸟南枝 dictionary",
+    "used": "北风之恋 (zdic) with 首丘之情",
+    "rejected_because": "越鸟南枝 not found as 成语"
+   },
+   {
+    "area": "retirement place check",
+    "query": "Whitianga Hot Water Beach",
+    "used": "怀蒂昂格/沙滩热泉 (allaboutwhitianga.co.nz)"
+   }
+  ],
+  "thoughts": {
+   "fresh": "poem 浪尖驮光/碎成银币; parallel 风也收费/今天巨贵; plot 司马破缸/缸主索赔; 套话 明年一定/今年没戏; 怪念头 风吹日历/提前翻年; 冷眼 新年愿望/跑鞋大卖; 反向鸡汤 从头再懒; 墨菲 倒数必卡; serial ep 12 阵风扫街/威利补觉 (no new moment)",
+   "library": "dark story 魔鬼来电/推销贷款; story 地球退租/押金不退; sky 云想衣裳/春风拂槛 (李白)"
+  },
+  "corner": {
+   "circle": [
+    "气定神闲",
+    "福至心灵"
+   ],
+   "corner8": "去来无碍 / 岁岁安康 (singles); grid pair 弱之胜强 / 柔之胜刚",
+   "corner1": "冲松",
+   "idiom": "北风之恋",
+   "explanation": "首丘之情",
+   "pet": "紫霞仙子",
+   "pet_line": "剑别扔掉"
+  },
+  "scores": [
+   {
+    "item": "face cells",
+    "score": ">=4",
+    "replaced": "睡眠够了/奶酪已够/司马砸缸 (够 砸 not in Japanese font) -> 睡眠充足/奶酪偏多/司马破缸; several bank repeats swapped (电脑线圈, 樱桃正甜, 新年计划)"
+   }
+  ],
+  "checks": {
+   "40_lines_each_4_cjk": true,
+   "no_traditional": true,
+   "no_repeat_today_same_cell": true,
+   "no_ba_fillers": true,
+   "privacy": true,
+   "jp_py": true,
+   "title_test": true,
+   "information_test": true,
+   "note": "松 corrected to 鬆 by hand in pair21 (承山鬆腿, 鬆開牙関) and big21; 年轻风向 bank all within 5 days, name left (jp.py fills)"
+  },
+  "note_layout": "rebased onto his 15:25-15:35 layout changes: line 33 left empty (时令养生 name), line 1 in world_cal.py form"
+ },
+ {
   "time": "2026-12-31 14:23 (Sydney)",
   "day_type": "Thursday 31 Dec, New Year's Eve; up (08:36)",
   "rules_file": "watch-face-rules.md (modified 2026-12-31 02:49Z) downloaded whole, ends with END OF RULES",
@@ -4979,136 +5071,6 @@
    "pairs_10_apart": true,
    "japanese_font": true,
    "names_on_retired_cells": true
-  }
- },
- {
-  "time": "2026-12-28T07:23:00Z (18:23 run)",
-  "day_type": "Monday public holiday -> home day; he is up",
-  "rules_file": "watch-face-rules.md (modified 2026-12-28 07:06Z) downloaded whole, ends with END OF RULES",
-  "health": {
-   "facets": "sleep, recovery, resting heart rate, fitness trend, walks and light sleep computed against his own baselines (values not stored here)",
-   "finding": "richer food two days running -> 明天清淡; protect the sleep block before the night feed -> 夜奶前睡; fitness ticked up -> 体能止跌; home-day evening -> 带娃辛苦; light-sleep trend -> 浅睡渐少",
-   "line1_subtopic": "饮食"
-  },
-  "weather": {
-   "source": "Open-Meteo daily limit (3 tries) -> met.no (31.7C 18:00, clear, ~25 km/h, UV clear-sky 2); air us_aqi 52; pollen saved moderate; BOM VIC: marine wind, fire weather (ignored by rule), Gippsland flood",
-   "cell2": "晴热未退",
-   "cell34": "晚些出门"
-  },
-  "calendar": {
-   "personal": "family item due tomorrow -> line 1",
-   "work": "fetched; no events"
-  },
-  "work": {
-   "gmail_48h": "nothing important",
-   "cell25": "leadership 缺觉骂人",
-   "cell21": "work facts 德国晚成"
-  },
-  "line3": "hour 18 almanac already shown (宜泡个澡 only) -> far place 尾道多猫",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news December 28 2026",
-    "top_results": [
-     "Owlcat isometric sale 2026",
-     "Revenge of the Firstborn (shown)",
-     "Top 10 upcoming isometric 2027 (shown)"
-    ],
-    "used": null,
-    "rejected_because": "shown or not new"
-   },
-   {
-    "area": 5,
-    "query": "CRPG Steam release announced December 27/28 2026",
-    "top_results": [
-     "Tainted Grail: A King Foretold (16 Dec 2026)",
-     "Ardenfall EA 25 Jan 2027",
-     "Dungeons of Dusk Feb 2027"
-    ],
-    "used": "圣杯新作",
-    "rejected_because": null
-   },
-   {
-    "area": 5,
-    "query": "RPG game announced release date December 2026 PC strategy news",
-    "top_results": [
-     "Calame Feb 2027",
-     "Tactics Wanderer (shown)",
-     "Disciples Domination (old)"
-    ],
-    "used": null,
-    "rejected_because": "shown or old"
-   },
-   {
-    "area": 2,
-    "query": "Australia news December 28 2026",
-    "top_results": [
-     "SBS world briefs"
-    ],
-    "used": null,
-    "rejected_because": "nothing touches his life"
-   },
-   {
-    "area": "song",
-    "query": "山人乐队 代表作",
-    "top_results": [
-     "last.fm 山人 左脚调"
-    ],
-    "used": "左脚调调",
-    "rejected_because": null
-   },
-   {
-    "area": "thin bank",
-    "query": "Netherlands tenure track years to tenure",
-    "top_results": [
-     "academictransfer blog 2 May 2024"
-    ],
-    "used": "added 荷兰速聘 to work_facts_bank",
-    "rejected_because": null
-   }
-  ],
-  "thoughts": {
-   "fresh": "poem 沙上爪印/一路逗号; 广告真相 包邮到家/运费在价; 冷眼 烟花一响/狗在发抖; photo moment -> 掉片培根/纸盒先尝",
-   "library": "others 丹麦寿星, plot 掩耳盗铃, sky 航迹成云, parallel 太阳打卡, story 龙来应聘"
-  },
-  "corner": {
-   "circle": [
-    "天伦之乐",
-    "知足常乐"
-   ],
-   "corner8": "心安是福/闲云野鹤 (singles)",
-   "grid_zhenyan": "星明月朗/足可观瞻 (pair)",
-   "corner1": "诚静",
-   "idiom": "焚香扫地",
-   "explanation": "清幽隐居 (gloss: 形容清幽的隐居生活)",
-   "pet": "杰克泰勒",
-   "pet_line": "写信给儿 (Jax writes letters to his sons)"
-  },
-  "notes": "Many repeat windows exhausted (recommend, anime, poem title, songs, friends, mind tools): least recently shown or new checked items used. Font fixes: 够 -> 带娃辛苦, 偷 -> FM role 古典保安. Near-dup fixes: 卧蝶开胯 -> 狮身伸腰, 写申诉信 -> 解释公式.",
-  "scores": [
-   {
-    "item": "all 80 cells",
-    "score": ">=4",
-    "replaced": "卧蝶开胯, 写申诉信, 带娃够累, 偷猎理疗"
-   }
-  ],
-  "checks": {
-   "grid21_40x4": true,
-   "grid21b_40x4": true,
-   "grid12_8x12": true,
-   "corner_shapes": true,
-   "pair_files": true,
-   "big_files": true,
-   "simplified": true,
-   "no_fillers": true,
-   "guocui_differ": true,
-   "no_dup_cells": true,
-   "no_latin_digits_secrets": true,
-   "privacy_scan": true,
-   "no_same_day_repeat": true,
-   "searches_logged": true,
-   "pairs_10_apart": true,
-   "japanese_font": true
   }
  }
 ]

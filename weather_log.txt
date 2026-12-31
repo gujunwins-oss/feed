@@ -69,3 +69,4 @@
 2026-12-31 12:23|line2|毛雨带伞|Open-Meteo: drizzle now (code 51), overcast, about 15 degrees, wind 24 km/h gusts to 50; clearing from 14:00 with UV 8; air us_aqi 53
 2026-12-31 13:23|overcast, drizzle over, gusts 52 km/h; clearing from 14:00 with UV 8-8.5, shortwave 930 W/m2; us_aqi 53|转晴防晒
 2026-12-31 14:23|partly cloudy (36% cloud), gusts 53 km/h, UV 8.05 now and 8.55 at 15:00, direct sun 676-785 W/m2 under 40% cloud; us_aqi 53|刺眼墨镜
+2026-12-31 15:23|紫外补霜|UV 8.55 at 15:00 (UV turn after glare)

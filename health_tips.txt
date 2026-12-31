@@ -289,3 +289,4 @@
 2026-12-31|31|白水解渴|渴了喝白水，不喝含糖饮料|10-health-core 强 item 1 (不喝含糖饮料); Malik et al. 2019 Circulation 139:2113 (sugar-sweetened beverages and mortality)
 2026-12-31|31|少吃火腿|少吃火腿等加工肉，属少吃超加工食物|10-health-core 强 item 1 (吃原样食物，少吃超加工)
 2026-12-31|31|改橄榄油|炒菜凉拌改用橄榄油|10-health-core 强 item 1 (olive oil, PREDIMED, Estruch et al. 2018 NEJM); least recently shown strong item
+2026-12-31|31|饭后散步|饭后起身散步，天天动|10-health-core.md 强 item 3
