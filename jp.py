@@ -81,7 +81,7 @@ def converter():
         m=table(); return lambda s:"".join(m.get(c,c) for c in s)
 conv=converter()
 # Words whose kanji depends on the word, not the character (needed when only the character table is available).
-WORDS={"果干":"果乾","千里":"千里","万里":"万里",'干尼亚':'干尼亜','布德瓦':'布徳瓦',"叮当":"叮当","皇后":"皇后","太后":"太后","王后":"王后","影后":"影后","天后":"天后","歌后":"歌后","视后":"視后","后羿":"后羿","后土":"后土","后妃":"后妃","后宫":"後宮",
+WORDS={"果干":"果乾","今里":"今里","斯托里区":"斯托里区","巴巴里岸":"巴巴里岸","旧里":"旧里","宝斗老里":"宝斗老里","千里":"千里","万里":"万里",'干尼亚':'干尼亜','布德瓦':'布徳瓦',"叮当":"叮当","皇后":"皇后","太后":"太后","王后":"王后","影后":"影后","天后":"天后","歌后":"歌后","视后":"視后","后羿":"后羿","后土":"后土","后妃":"后妃","后宫":"後宮",
 "头发":"頭髪","长发":"長髪","短发":"短髪","白发":"白髪","理发":"理髪","洗发":"洗髪","卷发":"巻髪","假发":"仮髪","银发":"銀髪","剪发":"剪髪",
 "干杯":"乾杯","干净":"乾浄","饼干":"餅乾","晒干":"晒乾","晾干":"晾乾","干燥":"乾燥"}
 def jp(s):
@@ -113,9 +113,7 @@ def auto_cells():
         on=n==33 or left[k%len(left)]==t(27)   # a drink that is not on the face this turn is not used up
         if seen and (seen[-1][1]==str(k) or not on): L[n-1]=seen[-1][2]; continue
         last={x[2]:i for i,x in enumerate(seen)}
-        if n==33:   # places and services take turns
-            kind={x[0]:x[1] for x in rows}; p=kind.get(seen[-1][2]) if seen else None
-            rows=[x for x in rows if x[1]!=p]
+        if n==33: rows=[x for x in rows if x[1]=="地"]   # districts only (his decision, 31 Dec 2026, 17:28)
         o=sorted((x[0] for x in rows),key=lambda x:last.get(x,-1))
         fresh=[x for x in o if x not in last]
         L[n-1]=random.choice(fresh or o[:max(1,len(o)//4)])
