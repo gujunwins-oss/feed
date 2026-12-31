@@ -7,8 +7,8 @@ from datetime import datetime
 from zoneinfo import ZoneInfo
 T=[1,3,2,34,4,5,6,16,7,17,11,12,13,14,15,24,9,19,28,38,21,23,22,25,26,36,8,18,10,20,32,35,33,31,30,40,27,37,29,39]
 B=[1,2,3,32,4,5,11,12,13,15,25,21,24,23,31,22,33,34,14,30,6,16,7,17,8,18,10,20,9,19,28,29,26,27,36,40,35,39,37,38]
-# 31 Dec 2026, 14:50 (his decision): 年轻风向 joins the news box, 时令 joins 新菜; bottom box 6 is an EMPTY box kept for new content
-# (lines 28 and 29 of grid21b.txt hold placeholder names, so fill() lends it spare cells until he picks something).
+# 31 Dec 2026, 14:50 (his decision): 年轻风向 joins the news box, 时令 joins 新菜.
+# 31 Dec 2026, 16:51 (his decision): bottom box 6 = 世界角落, a scene pair (lines 28 and 29 of grid21b.txt) that jp.py fills from scene_bank.txt.
 # 31 Dec 2026, 16:12 (his decision): top box 8 = 食 beside 色. Left half: 新菜 (32), 健康真理 (31), 吃的诀窍 (35) and 养生饮品 (27) take turns, a drink every other time.
 # Right half: 红灯夜话 (33). jp.py itself fills lines 27 and 33 from drink_bank.txt and redlight_bank.txt (auto_cells); the task only writes their names.
 # 12-box layout. ("t",n) = line n of grid21.txt, ("b",n) = line n of grid21b.txt.
@@ -34,7 +34,7 @@ def big(boxes,k):
     return out
 # a cell that had nothing to say shows its own name in the grid files; in the 12-box files it gives its place
 # to a cell with content (another one of its own list, else one of SPARE that is not on the face)
-NAMES={"t":'今日要事 天气要点 今日新闻 新闻下句 世界何事 虚惊一场 落脚远方 魔改剧情 抬头看天 平行世界 健康数据 健康数据 健康数据 健康数据 健康趋势 虚惊下句 远方下句 剧情下句 看天下句 平行下句 常用锻炼 瑜伽拉伸 怎样练好 怎样开练 呼吸放松 八字小说 养生饮品 原创小诗 宠物名字 四字成语 健康真理 新菜推荐 红灯夜话 天气护身 吃的诀窍 小说下句 国粹之二 小诗下句 宠物台词 成语解释'.split(),"b":'打折消息 省钱秘籍 省时妙招 今日连载 连载弹幕 天使词典 奇怪念头 理想日子 此刻真言 道家鸡汤 联系何人 交友门路 情场招数 美人词句 风月之事 词典下句 念头下句 日子下句 真言下句 鸡汤下句 教授职场 智能治学 脑内工具 谈判技巧 工作提醒 书影推荐 诗歌推荐 应景配歌 新人新歌 年轻风向 智能技巧 交给机器 智能新闻 科技硬件 智能游戏 动漫推荐 足球怪位 足球战术 游戏新闻 放假记忆'.split()}
+NAMES={"t":'今日要事 天气要点 今日新闻 新闻下句 世界何事 虚惊一场 落脚远方 魔改剧情 抬头看天 平行世界 健康数据 健康数据 健康数据 健康数据 健康趋势 虚惊下句 远方下句 剧情下句 看天下句 平行下句 常用锻炼 瑜伽拉伸 怎样练好 怎样开练 呼吸放松 八字小说 养生饮品 原创小诗 宠物名字 四字成语 健康真理 新菜推荐 红灯夜话 天气护身 吃的诀窍 小说下句 国粹之二 小诗下句 宠物台词 成语解释'.split(),"b":'打折消息 省钱秘籍 省时妙招 今日连载 连载弹幕 天使词典 奇怪念头 理想日子 此刻真言 道家鸡汤 联系何人 交友门路 情场招数 美人词句 风月之事 词典下句 念头下句 日子下句 真言下句 鸡汤下句 教授职场 智能治学 脑内工具 谈判技巧 工作提醒 书影推荐 诗歌推荐 世界角落 角落下句 年轻风向 智能技巧 交给机器 智能新闻 科技硬件 智能游戏 动漫推荐 足球怪位 足球战术 游戏新闻 放假记忆'.split()}
 SPARE=[t(13),t(14),t(25),t(22),t(24),t(23),t(31),t(35),b(26),b(27),b(35),b(39)]
 # an empty cell is filled from its own subject first, so that no box shows something foreign to its title
 GROUPS=[[t(13),t(14),t(25),t(22),t(24),t(23),t(31),t(35)]+[t(11),t(12),t(15),t(21),t(32)],
@@ -121,6 +121,22 @@ def auto_cells():
         L[n-1]=random.choice(fresh or o[:max(1,len(o)//4)])
         if on: open(log,"a",encoding="utf-8").write(f"{datetime.now(ZoneInfo('Australia/Melbourne')):%Y-%m-%d %H:%M}|{k}|{L[n-1]}\n")
     open("grid21.txt","w",encoding="utf-8").write("\n".join(L)+"\n")
+    # lines 28 and 29 of grid21b.txt: one scene pair from scene_bank.txt; every kind once before a kind returns, unused pairs first
+    L=open("grid21b.txt",encoding="utf-8").read().split()
+    rows=[l.rstrip("\n").split("|") for l in open("scene_bank.txt",encoding="utf-8") if l.strip() and l[0]!="#"]
+    seen=[l.rstrip("\n").split("|") for l in open("scene_log.txt",encoding="utf-8")] if os.path.exists("scene_log.txt") else []
+    if seen and seen[-1][1]==str(k): L[27],L[28]=seen[-1][2:4]
+    else:
+        last={x[2]:i for i,x in enumerate(seen)}; kinds=sorted({x[2] for x in rows})
+        lk={x[4]:i for i,x in enumerate(seen)}
+        n={q:sum(x[4]==q for x in seen) for q in kinds}   # least used kinds only, the longest unseen half of them
+        low=sorted((q for q in kinds if n[q]==min(n.values())),key=lambda q:lk.get(q,-1))
+        kind=random.choice(low[:(len(low)+1)//2])
+        ps=sorted((x for x in rows if x[2]==kind),key=lambda x:last.get(x[0],-1))
+        x=random.choice([p for p in ps if p[0] not in last] or ps[:2])
+        L[27],L[28]=x[0],x[1]
+        open("scene_log.txt","a",encoding="utf-8").write(f"{datetime.now(ZoneInfo('Australia/Melbourne')):%Y-%m-%d %H:%M}|{k}|{x[0]}|{x[1]}|{kind}\n")
+    open("grid21b.txt","w",encoding="utf-8").write("\n".join(L)+"\n")
 def main():
     auto_cells()
     bad=low_value()
