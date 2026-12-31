@@ -37,7 +37,7 @@
 锡拉库萨|Syracuse|IT|12.1|28.8|13.8|希腊剧场|https://www.visitsicily.info/en/evento-new/classical-performances-at-the-greek-theater-of-syracuse/
 切法卢镇|Cefalù|IT|12.3|28.6|12.0|巨岩教堂|
 赫瓦尔岛|Hvar|HR|9.4|27.5|4.4|薰衣草田|
-干尼亚港|Chania|GR|13.0|27.9|3.4|古港灯塔|
+干尼亚港|Chania|GR|13.0|27.9|3.4|古港灯塔|https://greeka.com/crete/chania/sightseeing/lighthouse-chania
 希腊科孚|Corfu|GR|11.6|28.5|13.6|双堡古城|
 埃斯特角|Punta del Este|UY|11.0|22.5|1.4|沙中巨手|
 科洛尼亚|Colonia del Sacramento|UY|11.1|24.6|3.4|石街老城|

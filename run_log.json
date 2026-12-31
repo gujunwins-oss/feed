@@ -1,5 +1,92 @@
 [
  {
+  "time": "2027-01-01 07:23",
+  "day_type": "Friday 1 Jan 2027, New Year's Day public holiday; not up yet (no log entry today, last night's sleep not synced, no steps)",
+  "rules_file": "watch-face-rules.md (modified 2026-12-31 07:25Z) downloaded whole, ends with END OF RULES",
+  "health": {
+   "facets": "intervals.icu wellness (42 days), activities (28 days) and streams (7 days) read and computed against his own baselines; figures kept out of this public file",
+   "finding": "recovery above usual, no high-effort minutes this week, long walk yesterday, no strength work lately; trend: sleep up week on week"
+  },
+  "weather": {
+   "source": "Open-Meteo daily limit (retried after 20 s); met.no fallback; air-quality API us_aqi 49-50",
+   "cell2": "阵雨带伞 (light showers about 09:00)"
+  },
+  "calendar": {
+   "line1": "no events today or tomorrow; one work item in turn"
+  },
+  "searches": [
+   {
+    "area": "channels",
+    "query": "channel_feed.py",
+    "used": "no unshown video in 24 h; 听风 turn -> bank point 美国立法/荷兰照办 (title 12.27)"
+   },
+   {
+    "area": "game",
+    "query": "game_feeds.py",
+    "used": "old game pick 龙腾世纪 (no fresh story both fitting and clear in 4 characters)"
+   },
+   {
+    "area": "retirement place",
+    "query": "Chania Venetian harbour lighthouse old port",
+    "used": "干尼亚港/古港灯塔 (greeka.com)"
+   },
+   {
+    "area": "idiom synonym",
+    "query": "遏云绕梁 成语 释义 歌声 裂石穿云",
+    "used": "遏云绕梁/裂石穿云 (zdic.net/hans/裂石穿云)"
+   },
+   {
+    "area": "recommend",
+    "query": "2025 金马奖 最佳剧情片 入围 名单 + 2026 nominations page",
+    "used": "狂忘警探 (Arrested Memory, SABU; 63rd Golden Horse best narrative nominee, stheadline.com)"
+   },
+   {
+    "area": "anime",
+    "query": "2026年度动画 冷门佳作",
+    "used": "none; picked 灰与幻想 (Grimgar, 2016) from knowledge, not in logs"
+   },
+   {
+    "area": "gmail",
+    "query": "inbox 2 days",
+    "used": "work item for line 1"
+   }
+  ],
+  "thoughts": {
+   "fresh": "虚惊一场, 天使词典, 理想日子, 偏偏顺利, 奇怪念头, plot, parallel world, story, poem, serial ep 3, pet line",
+   "library": "singles 鸟语花香/消灾解厄, corner pair 白日放歌/青春作伴, calm_pick 汽水退瓶"
+  },
+  "corner": {
+   "circle": [
+    "一元复始",
+    "三阳开泰"
+   ],
+   "corner8": "白日放歌 / 青春作伴 (pair)",
+   "corner1": "醒福",
+   "idiom": "遏云绕梁",
+   "explanation": "裂石穿云",
+   "pet": "憨塞拉斯",
+   "pet_line": "抱炮补觉"
+  },
+  "scores": [
+   {
+    "item": "face cells",
+    "score": ">=4",
+    "replaced": "海鸥翱翔->爱之熔合 (翱 not in watch font); 阵雨在路->云里有雨 (avoid same words as cell 2); poem rewritten so it does not repeat the rain"
+   }
+  ],
+  "notes": "recommend, anime, fengyue pools nearly used up inside their windows; anime chosen fresh",
+  "checks": {
+   "40_lines_each_4_cjk": true,
+   "no_traditional": true,
+   "no_repeat_today_same_cell": true,
+   "no_ba_fillers": true,
+   "privacy": true,
+   "jp_py": true,
+   "title_test": true,
+   "information_test": true
+  }
+ },
+ {
   "time": "2027-01-01 05:23",
   "day_type": "Friday 1 Jan 2027, New Year's Day public holiday; not up yet (no log entry today, last night's sleep not synced)",
   "rules_file": "watch-face-rules.md (modified 2026-12-31 07:25Z) downloaded whole, ends with END OF RULES",
@@ -4563,114 +4650,6 @@
    "japanese_font": true,
    "names_on_retired_cells": true,
    "title_test": true
-  }
- },
- {
-  "time": "2026-12-28T23:23:00Z (10:23 run)",
-  "day_type": "Tuesday home day (family holiday); up (care-log 08:10, food-log 08:45)",
-  "rules_file": "watch-face-rules.md (modified 2026-12-28 09:17Z) downloaded whole, ends with END OF RULES",
-  "reads": "health folder listed (no file changed since the 09:23 run); food-log and care-log re-read; moments.md newest 08:45 already used; temple-lots.json; humor-bank.md; poem-style-guide.md; 宠物名表.md; 档案-03 card for the pet; 06-happiness-interests.md (now in the Arrietty folder)",
-  "health": {
-   "facets": "last night about 7.0 h asleep, deep about 26 min vs 28-day mean 36; HRV 30 vs 29; stress index 5.7 vs 7.7; 7-day stress index -11% vs prior week; sleep 7d -9.5%",
-   "finding": "deep sleep short -> protect the midday car nap with the air conditioning on (38C later); stress trend down"
-  },
-  "weather": {
-   "source": "Open-Meteo daily limit -> met.no; air-quality us_aqi about 34; BOM: no severe weather warning (fire weather warning not shown by rule)",
-   "cell2": "热风扑面",
-   "cell34": "趁早回屋"
-  },
-  "calendar": {
-   "personal": "one 11:00 generic appointment; this is the last run before it -> 十一点约",
-   "work": "fetched; no events"
-  },
-  "work": {
-   "gmail_48h": "one co-author mail unanswered, already shown 05:23 -> leadership finding 公平耗神"
-  },
-  "line3": "hour 10 even: temple lot; place and grade shown 08:23, so the meaning 水面渐平",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG announcement December 2026",
-    "top_results": [
-     "Calame launches Feb 2027 (Nov 2026)",
-     "Swordhaven full launch (Dec 2026)",
-     "Tainted Grail: A King Foretold spring 2027"
-    ],
-    "used": null,
-    "rejected_because": "all shown within 14 days"
-   },
-   {
-    "area": 5,
-    "query": "PC RPG news December 29 2026 (+ PC Gamer archive read)",
-    "top_results": [
-     "PC Gamer 28 Dec: Deus Ex writer interview",
-     "Tabletop Simulator AI statement"
-    ],
-    "used": "黑暗异端 (nearest release)",
-    "rejected_because": "no fresh RPG news in 3 days"
-   },
-   {
-    "area": 2,
-    "query": "Australia news December 29 2026",
-    "top_results": [
-     "SBS world briefs"
-    ],
-    "used": null,
-    "rejected_because": "nothing that touches his life"
-   },
-   {
-    "area": "ai",
-    "query": "AI news December 28 2026 new model release (+ ai-tldr, ThursdAI read)",
-    "top_results": [
-     "Gemini cryptanalysis safeguards (27 Dec, ai-tldr only)",
-     "Claude Desktop module item (27 Dec)"
-    ],
-    "used": null,
-    "rejected_because": "no maker page or two mainstream reports confirmed"
-   }
-  ],
-  "thoughts": {
-   "fresh": "poem 果壳咧嘴/笑出绿光 (pistachio breakfast); 套话 我先看看/不会买的; 冷眼 跨年烟花/清洁加班; singles 中间更难, 晒被就雨",
-   "library": "story 外星旅游/只看猫咪; parallel 雪是热的/滑着出汗; plot 狐狸葡萄/改酿醋了; sky haiku 滚烫太阳/江推入海; 怪念头 窗帘一拉/白天变夜"
-  },
-  "corner": {
-   "circle": [
-    "心平气和",
-    "平安喜乐"
-   ],
-   "corner8": "困则打睡/觉则行履 (pair)",
-   "grid_zhenyan": "广结善缘/气沉丹田 (singles)",
-   "corner1": "剑茶",
-   "idiom": "冰壶秋月",
-   "explanation": "品格清白",
-   "pet": "闲乌苏拉",
-   "pet_line": "灵感靠睡"
-  },
-  "notes": "Many banks exhausted inside their windows (humor singles and pairs, hacks, friends, ai tips, ai_prof, mind, recommend list): least recent used or new lines written. Added 曼恩峡谷 to mind_bank (thin bank). 30-day RECOMMEND log is nearly saturated; picked 白日青春.",
-  "scores": [
-   {
-    "item": "all 80 cells",
-    "score": ">=4",
-    "replaced": "生成效应 (ends in 效应), several RECOMMEND/anime titles shown within window, 吃亏没福 (near 吃亏是亏)"
-   }
-  ],
-  "checks": {
-   "grid21_40x4": true,
-   "grid21b_40x4": true,
-   "corner_shapes": true,
-   "pair_files": true,
-   "big_files": true,
-   "simplified": true,
-   "no_fillers": true,
-   "guocui_differ": true,
-   "no_dup_cells": true,
-   "no_latin_digits_secrets": true,
-   "privacy_scan": true,
-   "no_same_day_repeat": true,
-   "searches_logged": true,
-   "pairs_10_apart": true,
-   "japanese_font": true,
-   "names_on_retired_cells": true
   }
  }
 ]
