@@ -67,3 +67,4 @@
 2026-12-31 10:23|line2|午后露日|met.no (Open-Meteo daily limit): overcast to 13:00 then about half cloud 14:00, 16-17 degrees, wind 24-30 km/h, no rain; air us_aqi 52
 2026-12-31 11:23|line2|细雨带伞|Open-Meteo: drizzle now (code 51), overcast, about 15 degrees, wind 23 km/h gusts to 46; UV 8 from 14:00; air us_aqi 52
 2026-12-31 12:23|line2|毛雨带伞|Open-Meteo: drizzle now (code 51), overcast, about 15 degrees, wind 24 km/h gusts to 50; clearing from 14:00 with UV 8; air us_aqi 53
+2026-12-31 13:23|overcast, drizzle over, gusts 52 km/h; clearing from 14:00 with UV 8-8.5, shortwave 930 W/m2; us_aqi 53|转晴防晒
