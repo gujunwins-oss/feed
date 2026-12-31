@@ -39,7 +39,7 @@
 赫瓦尔岛|Hvar|HR|9.4|27.5|4.4|薰衣草田|
 干尼亚港|Chania|GR|13.0|27.9|3.4|古港灯塔|https://greeka.com/crete/chania/sightseeing/lighthouse-chania
 希腊科孚|Corfu|GR|11.6|28.5|13.6|双堡古城|
-埃斯特角|Punta del Este|UY|11.0|22.5|1.4|沙中巨手|
+埃斯特角|Punta del Este|UY|11.0|22.5|1.4|沙中巨手|https://en.wikipedia.org/wiki/La_Mano_de_Punta_del_Este (La Mano sculpture on Playa Brava, 1982)
 科洛尼亚|Colonia del Sacramento|UY|11.1|24.6|3.4|石街老城|
 奥克兰城|Auckland|NZ|11.6|20.1|0.0|帆船满港|
 派希亚镇|Paihia|NZ|12.3|20.4|0.0|岛湾乘船|

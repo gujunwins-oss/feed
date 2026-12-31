@@ -76,3 +76,4 @@
 2026-12-31 20:23|夜风加衫|met.no fallback (Open-Meteo daily limit): 15C falling to 13, wind about 37 km/h, cloud 30-95%, no rain; nothing in the top bands
 2027-01-01 07:23|阵雨带伞|met.no fallback (Open-Meteo daily limit): 12C, cloud 74%, light rain showers about 09:00 (0.1 mm), UV clear-sky 8+ from 11:00 under cloud
 2027-01-01 08:23|飘雨带伞|met.no fallback (Open-Meteo daily limit): 13.5C, cloud 38% rising to 59-91% by 09-10, light rain showers about 09:00 (0.1 mm), max about 20C; no BOM warning for land (marine wind warning only)
+2027-01-01 09:23|雨后防晒|met.no fallback (Open-Meteo daily limit): light shower now (0.1 mm) then dry, cloud 91% clearing to 33% by 12:00, clear-sky UV 8-11 from 11:00; no BOM land warning

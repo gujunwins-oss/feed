@@ -145,3 +145,5 @@
 2027-01-01 08:23|剪烛西窗/对床夜雨|https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=36594 ; https://en.5000yan.com/chinese-idioms/rainy-night-bed-talk.html
 2027-01-01 08:34|云南澄江/抚仙湖清|https://www.chinanews.com/gn/2020/07-25/9247692.shtml
 2027-01-01 08:34|卖刀买犊/卖剑买牛|https://en.5000yan.com/chinese-idioms/sell-swords-buy-oxen.html ; chengyu.txt gloss
+2027-01-01 09:23|濠梁之上/濠濮间想|https://www.zdic.net/hans/濠濮间想 ; https://www.zdic.net/hans/濠梁之上
+2027-01-01 09:23|埃斯特角/沙中巨手|https://en.wikipedia.org/wiki/La_Mano_de_Punta_del_Este

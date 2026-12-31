@@ -1,5 +1,86 @@
 [
  {
+  "time": "2027-01-01 09:23",
+  "day_type": "Friday 1 Jan 2027, New Year's Day public holiday; up (breakfast and sleep logged)",
+  "rules_file": "watch-face-rules.md (modified 2026-12-31 07:25Z) downloaded whole, ends with END OF RULES",
+  "health": {
+   "facets": "intervals.icu wellness 42 d, activities 28 d, streams 7 d computed against his own baselines; figures kept out of this public file",
+   "finding": "deep sleep longer than usual last night; heart-rate variability below last week's level -> easy day; walked four days running with little brisk effort; no strength work for about two weeks; trend: steps up strongly week on week"
+  },
+  "weather": {
+   "source": "Open-Meteo daily limit (retried after 20 s); met.no fallback; air-quality API us_aqi 50; BOM: marine wind warning only",
+   "cell2": "雨后防晒"
+  },
+  "calendar": {
+   "line1": "no calendar events today; three important work mails unreplied -> 回信三封"
+  },
+  "searches": [
+   {
+    "area": "channels",
+    "query": "channel_feed.py",
+    "used": "no unshown video in 24 h; turn 年轻风向 -> 吃谷过年/周边年货"
+   },
+   {
+    "area": "game",
+    "query": "game_feeds.py",
+    "used": "old game pick 影子传说"
+   },
+   {
+    "area": "retirement place",
+    "query": "Punta del Este La Mano sculpture",
+    "used": "埃斯特角/沙中巨手 (wikipedia)"
+   },
+   {
+    "area": "idiom synonym",
+    "query": "濠濮间想 濠梁之上 zdic",
+    "used": "zdic both pages"
+   },
+   {
+    "area": "gmail",
+    "query": "inbox 2 days",
+    "used": "three important unreplied work threads"
+   },
+   {
+    "area": "fm online",
+    "query": "fm_online.py",
+    "used": "四万两千"
+   }
+  ],
+  "thoughts": {
+   "fresh": "虚惊一场, 天使词典, 理想日子, 道家鸡汤, 奇怪念头 (moment), plot, parallel world, story, poem, serial ep 6, pet line",
+   "library": "grid couplet 万物并作/吾以观复, corner singles 年年如意/曳尾涂中, calm_pick 灯光修好"
+  },
+  "corner": {
+   "circle": [
+    "福满乾坤",
+    "岁岁安康"
+   ],
+   "corner8": "年年如意 / 曳尾涂中 (singles)",
+   "corner1": "起茶",
+   "idiom": "濠梁之上",
+   "explanation": "濠濮间想",
+   "pet": "嗜血雷电",
+   "pet_line": "斩击放假"
+  },
+  "scores": [
+   {
+    "item": "face cells",
+    "score": ">=4",
+    "replaced": "林趴垫上->林伏垫上 and 海鸥翱翔->攀树而上 (characters missing from the watch font); 雨脚刚走 avoided (in poems.txt within 30 days)"
+   }
+  ],
+  "checks": {
+   "40_lines_each_4_cjk": true,
+   "no_traditional": true,
+   "no_repeat_today_same_cell": true,
+   "no_ba_fillers": true,
+   "privacy": true,
+   "jp_py": true,
+   "title_test": true,
+   "information_test": true
+  }
+ },
+ {
   "time": "2027-01-01 08:34",
   "day_type": "Friday 1 Jan 2027, New Year's Day public holiday; extra run outside the schedule; up (last night's sleep now synced, breakfast logged)",
   "rules_file": "watch-face-rules.md (modified 2026-12-31 07:25Z) downloaded whole, ends with END OF RULES",
@@ -4429,141 +4510,6 @@
    "title_test": true,
    "thin_bank_topup": false,
    "all_health_files_read": false
-  }
- },
- {
-  "time": "2026-12-29T03:23:00Z (14:23 run)",
-  "day_type": "Tuesday home day (family holiday); up",
-  "rules_file": "watch-face-rules.md (modified 2026-12-29 03:16Z) downloaded whole, ends with END OF RULES",
-  "health": {
-   "facets": "last night about 7.0 h, deep about 26 min (short); sleeping HR 61; respiration 14.7 (flat week on week); 7-day sleep about 9.5% below the week before; steps 7-day +12%; 75-minute slow walk this morning; heat about 36 now",
-   "finding": "sleep short this week -> early night; morning walk done; recovery fine; heat -> keep still this afternoon"
-  },
-  "weather": {
-   "source": "Open-Meteo + air quality (us_aqi about 28); BOM: marine wind warning only",
-   "cell2": "大风呼呼 (gusts about 60 now; wind turn of the rotation; glare and heat also true)",
-   "cell34": "屋里避热"
-  },
-  "calendar": {
-   "personal": "no event due; date cell 埃塞二十 (Ethiopian 4/20, computed)",
-   "work": "no events"
-  },
-  "work": {
-   "gmail_48h": "co-author draft already shown 05:23; nothing else important -> leadership finding 过智减分"
-  },
-  "line3": "hour 14 even: ALMANAC 宜聚个餐 (cnlunar 宴会)",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news December 2026",
-    "top_results": [
-     "Swordhaven: Iron Conspiracy roadmap (turnbasedlovers)",
-     "Owlcat isometric sale 2026",
-     "Wolcen II roadmap (7 Dec)"
-    ],
-    "used": null,
-    "rejected_because": "nothing fresh within 3 days not already shown"
-   },
-   {
-    "area": 5,
-    "query": "Rock Paper Shotgun RPG announcement this week",
-    "top_results": [
-     "Roadless (PC Gamer, Dec)",
-     "WANE (Sep)"
-    ],
-    "used": null,
-    "rejected_because": "already shown or old"
-   },
-   {
-    "area": 2,
-    "query": "Australia news 29 December 2026",
-    "top_results": [
-     "SBS world briefs",
-     "AAP Australia topics"
-    ],
-    "used": null,
-    "rejected_because": "nothing that touches his life"
-   },
-   {
-    "area": "ai",
-    "query": "AI model launch announced December 28 2026",
-    "top_results": [
-     "fourweekmba: 7 models in 11 days",
-     "thursdai.news December releases"
-    ],
-    "used": null,
-    "rejected_because": "no unshown story confirmed by maker page or two reports"
-   },
-   {
-    "area": "tech",
-    "query": "iOS update OR graphics card OR chip news December 28 2026",
-    "top_results": [
-     "MacRumors 26 Dec top stories iOS 27.3 (released 17-19 Dec)"
-    ],
-    "used": null,
-    "rejected_because": "older than 7 days"
-   },
-   {
-    "area": "games",
-    "query": "PC RPG strategy game announced release date December 27 2026",
-    "top_results": [
-     "Calame Feb 2027 (gematsu Nov)",
-     "Tactics Wanderer (vgchartz)"
-    ],
-    "used": null,
-    "rejected_because": "shown within 14 days"
-   },
-   {
-    "area": "fm",
-    "query": "Football Manager 27 tactic download FM Scout late December 2026",
-    "top_results": [
-     "Central Lock 4-2-2-2 (1 Dec 2026)"
-    ],
-    "used": null,
-    "rejected_because": "older than 14 days -> classic term 双后腰阵"
-   }
-  ],
-  "thoughts": {
-   "fresh": "poem 海风改道/傍晚送凉; 怪念头 迷你萝卜/大的削成 (13:30 moment); 成语新解 不劳而获/被动收入; 冷眼 预报失准/从不道歉; 反向鸡汤 苦尽贷来; 墨菲 扫完起风; parallel 影子怕热/缩到脚底; plot 老鼠嫁女/猫当伴郎",
-   "library": "story 黑洞点评/只进没出; sky 疏条交映/有时见日"
-  },
-  "corner": {
-   "circle": [
-    "心旷神怡",
-    "平安喜乐"
-   ],
-   "corner8": "但愿波平/子孙满堂 (singles)",
-   "grid_zhenyan": "飞流直下/疑是银河 (pair)",
-   "corner1": "冲晴",
-   "idiom": "骑驴觅驴",
-   "explanation": "就在身边",
-   "pet": "琼霍洛韦",
-   "pet_line": "排班归我"
-  },
-  "scores": [
-   {
-    "item": "all 80 cells",
-    "score": ">=4",
-    "replaced": "上午走够 and 聪明不够 (夠 missing in Japanese font) -> 上午走足, 过智减分; 躲到脚底 -> 缩到脚底; many bank items within their windows -> least recently shown"
-   }
-  ],
-  "checks": {
-   "grid21_40x4": true,
-   "grid21b_40x4": true,
-   "corner_shapes": true,
-   "pair_files": true,
-   "big_files": true,
-   "simplified": true,
-   "no_dup_cells": true,
-   "no_latin_digits_secrets": true,
-   "privacy_scan": true,
-   "no_same_day_repeat": true,
-   "searches_logged": true,
-   "pairs_10_apart": true,
-   "japanese_font": true,
-   "names_on_retired_cells": true,
-   "title_test": true,
-   "thin_bank_topup": false
   }
  }
 ]

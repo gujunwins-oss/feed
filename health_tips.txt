@@ -303,3 +303,4 @@
 2027-01-01|31|清淡少盐|eat less salt and fewer salted or pickled foods today|10-health-core.md strong item 7 (减盐、少腌制; China Kadoorie Biobank, DASH sodium trial)
 2027-01-01|31|约友吃饭|share a meal with friends; strong item 5 of 10-health-core (relationships and community, eating together)|10-health-core.md strong item 5 (Holt-Lunstad et al. 2010 PLoS Med meta-analysis of social relationships and mortality)
 2027-01-01|31|一周两练|strength work twice a week|10-health-core 强 (muscle-strengthening twice a week; Australian physical activity guidelines); least recently shown strong item that fits (no strength session lately)
+2027-01-01|31|日行八千|walk about 8,000 steps a day|10-health-core.md strong item 3 (天天动, 8,000-10,000 steps a day; least recently shown strong idea)
