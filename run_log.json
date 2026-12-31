@@ -1,5 +1,77 @@
 [
  {
+  "time": "2026-12-31 18:23",
+  "day_type": "holiday",
+  "rules_file": "newest rules file downloaded whole, ends with END OF RULES",
+  "health": {
+   "facets": "computed in code from intervals.icu against his own baselines (sleep, sleep score trend, walk effort from HR stream, strength gap, food trend)",
+   "finding": "明天清淡, 快走加点, 推车一时, 拳撑十个; trend 睡眠渐好"
+  },
+  "weather": {
+   "cell2": "风凉添衣 (cool, gusty, nothing in the top bands)"
+  },
+  "calendar": {
+   "line1": "work item"
+  },
+  "searches": [
+   {
+    "area": "channels",
+    "query": "videos pages of the three channels",
+    "used": "疯猫 bank point",
+    "rejected_because": "no new video in 24h"
+   },
+   {
+    "area": "game",
+    "query": "game_feeds.py",
+    "used": "old game 泰坦之旅",
+    "rejected_because": "fresh stories shown or unclear"
+   },
+   {
+    "area": "idiom synonym",
+    "query": "zdic",
+    "used": "运斤成风 / 大匠运斤"
+   },
+   {
+    "area": "retirement place",
+    "query": "Kuching wikipedia",
+    "used": "大马古晋/满街猫雕"
+   }
+  ],
+  "thoughts": {
+   "fresh": "joke pairs, parallel world, plot, story, poem, shower thought, serial, pet line",
+   "library": "sky, mantra singles, corner couplet"
+  },
+  "corner": {
+   "circle": [
+    "三阳开泰",
+    "福星高照"
+   ],
+   "corner8": "春江潮水 / 海上明月",
+   "corner1": "啸云",
+   "idiom": "运斤成风",
+   "explanation": "大匠运斤",
+   "pet": "吴雷庵庵",
+   "pet_line": "先揉指节"
+  },
+  "scores": [
+   {
+    "item": "face cells",
+    "score": ">=4",
+    "replaced": "先擀个面 and 随手一抛 reworded (font)"
+   }
+  ],
+  "checks": {
+   "40_lines_each_4_cjk": true,
+   "no_traditional": true,
+   "no_repeat_today_same_cell": true,
+   "no_ba_fillers": true,
+   "privacy": true,
+   "jp_py": true,
+   "title_test": true,
+   "information_test": true
+  }
+ },
+ {
   "time": "2026-12-31 17:23",
   "day_type": "holiday",
   "rules_file": "newest rules file downloaded whole, ends with END OF RULES",
@@ -4846,126 +4918,6 @@
    "pairs_10_apart": true,
    "japanese_font": true,
    "names_on_retired_cells": true
-  }
- },
- {
-  "time": "2026-12-28T10:23:00Z (21:23 run)",
-  "day_type": "Monday public holiday -> home day; he is up (in bed since about 19:56)",
-  "rules_file": "watch-face-rules.md (modified 2026-12-28 09:17Z) downloaded whole, ends with END OF RULES",
-  "health": {
-   "facets": "last night's sleep and deep share, HRV and resting HR vs 28-day baseline, sleeping HR, stress index, today's two walks and minutes at 100/110/120 bpm, 7-day vs prior 7-day trends (values not stored here)",
-   "finding": "21:23 phone-down cue 放下手机; plan real ab work tomorrow 明日练腹; deep sleep above his norm 深睡不错; two cheese-heavy dinners in a row 少吃芝士; trend 静息持平 (resting HR change under 5%)",
-   "line1_subtopic": "照顾"
-  },
-  "weather": {
-   "source": "Open-Meteo daily limit -> met.no (clear, warm night, moderate wind); air us_aqi 50; BOM VIC warnings read (none for his area that count)",
-   "cell2": "夜暖无云",
-   "cell34": "窗开条缝"
-  },
-  "calendar": {
-   "personal": "kids outing tomorrow shown at 20:23, so calendar date 波斯初七 this run",
-   "work": "fetched; no events"
-  },
-  "work": {
-   "gmail_48h": "the one important co-author mail still unanswered, but 合著初稿 was shown last run (no cell may stand still) -> leadership finding 魅力过头",
-   "cell21": "work fact 西六年奖"
-  },
-  "line3": "hour 21 odd = big news: nothing passes the bar, no new 听风的蚕 video -> far place 鼓浪无车",
-  "searches": [
-   {
-    "area": 2,
-    "query": "Australia news December 28 2026",
-    "top_results": [
-     "SBS world briefs",
-     "AAP topics"
-    ],
-    "used": null,
-    "rejected_because": "nothing that touches his life; no rate decision"
-   },
-   {
-    "area": 5,
-    "query": "isometric CRPG news announcement December 2026",
-    "top_results": [
-     "Swordhaven full launch (shown)",
-     "Calame Feb 2027 (shown)",
-     "Tainted Grail 2027 (shown)",
-     "Wolcen II roadmap (action RPG)"
-    ],
-    "used": null,
-    "rejected_because": "all shown within 14 days or not his taste"
-   },
-   {
-    "area": 5,
-    "query": "Esoteric Ebb release date launch window",
-    "top_results": [
-     "released 3 March 2026"
-    ],
-    "used": null,
-    "rejected_because": "old"
-   },
-   {
-    "area": "ai",
-    "query": "new AI model release December 27 28 2026",
-    "top_results": [
-     "release trackers Dec 2026"
-    ],
-    "used": "腾讯新模 (most recent sourced not shown today)",
-    "rejected_because": "no single verifiable story within 48 h"
-   },
-   {
-    "area": "hacks",
-    "query": "free trial subscription set reminder cancel before it renews",
-    "top_results": [
-     "FTC free trials",
-     "BBB free trials and subscriptions"
-    ],
-    "used": "试用设醒 (new bank item)",
-    "rejected_because": null
-   }
-  ],
-  "thoughts": {
-   "fresh": "poem 吊扇转着/搅匀夏夜; 怪念头 from photo moment 19:32 一碗樱桃/分着更甜; 魔鬼辞典 节后返工/假装很忙; 冷眼 跨年倒数/秒针照常; plot 司马破缸/缸是文物; parallel 睡眠能存/周末取息; story 半夜闹鬼/被娃哭跑",
-   "library": "sky old line 泉眼无声/树阴照水"
-  },
-  "corner": {
-   "circle": [
-    "恬淡虚无",
-    "一觉天明"
-   ],
-   "corner8": "其寝不梦/其觉无忧 (pair)",
-   "grid_zhenyan": "安时处顺/六根清净 (singles)",
-   "corner1": "关梦",
-   "idiom": "枕典席文",
-   "explanation": "以书为伴",
-   "pet": "叶轻眉眉",
-   "pet_line": "天下我扛"
-  },
-  "notes": "Daily audit written (all active lines 15+). One new checked item added to the thinnest bank (hacks money: 试用设醒). 游戏新闻 shows its own name: nothing real and unshown. jp.py: 砸 not in Japanese font, reworded to 司马破缸; 抛 conversion issue avoided by choosing 手挥琵琶.",
-  "scores": [
-   {
-    "item": "all 80 cells",
-    "score": ">=4",
-    "replaced": "司马砸缸 (font), 抛砖引玉 (font), 有机会的 bank pair (contains 吧), group-chat bank pairs (blacklist)"
-   }
-  ],
-  "checks": {
-   "grid21_40x4": true,
-   "grid21b_40x4": true,
-   "corner_shapes": true,
-   "pair_files": true,
-   "big_files": true,
-   "simplified": true,
-   "no_fillers": true,
-   "guocui_differ": true,
-   "no_dup_cells": true,
-   "no_latin_digits_secrets": true,
-   "privacy_scan": true,
-   "no_same_day_repeat": true,
-   "searches_logged": true,
-   "pairs_10_apart": true,
-   "japanese_font": true,
-   "names_on_retired_cells": true,
-   "daily_audit": true
   }
  }
 ]

@@ -73,3 +73,4 @@
 2026-12-31|蒸汽年榜|Valve's Steam Best of 2026 list published (most played were mostly older games)|https://www.eurogamer.net/steam-best-of-2026-most-played-top-sellers
 2026-12-31|辐射战略|no fresh PC RPG story left unshown in game_feeds.py (FF Tactics tease and Athena Crisis sequel not recognisable in 4 characters); old game pick Fallout Tactics (2001, isometric tactical RPG)|game_feeds.py
 2026-12-31|废都物语|no fresh story in game_feeds.py both new and clear in 4 characters; old game pick Lunatic Dawn (1990s Japanese PC RPG)|game_feeds.py
+2026-12-31|泰坦之旅|no fresh PC RPG story left unshown in game_feeds.py that is clear in 4 characters; old game pick Titan Quest (2006, isometric action RPG)|game_feeds.py
