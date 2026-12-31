@@ -1,5 +1,89 @@
 [
  {
+  "time": "2026-12-31 19:23",
+  "day_type": "holiday",
+  "rules_file": "newest rules file downloaded whole, ends with END OF RULES",
+  "health": {
+   "facets": "computed in code from intervals.icu against his own baselines (78-min pram walk today, 0 min >=120 bpm; 7-day sleep 7.2 h; resting HR 59 vs 28-day 63.6; sleep score 7-day +14%; no strength since 19 Dec)",
+   "finding": "今日走足, 七天睡足, 心跳回落, 力量可补; trend 睡分渐高"
+  },
+  "weather": {
+   "cell2": "晴晚风急 (wind 30, gusts 58, nothing in the top bands)"
+  },
+  "calendar": {
+   "line1": "no events today; all work items already shown today -> Tibetan calendar 藏冬廿三 (first showing of 西藏 today)"
+  },
+  "searches": [
+   {
+    "area": "channels",
+    "query": "channel_feed.py",
+    "top_results": [
+     "12.31镓锗稀土走私案（下）"
+    ],
+    "used": "听风 bank point 私运九吨/老板十年",
+    "rejected_because": "no video in 24h not shown"
+   },
+   {
+    "area": "channel fact",
+    "query": "刘留 走私锗镓 有期徒刑十年",
+    "top_results": [
+     "sina.cn",
+     "huxiu.com 2026-06-30"
+    ],
+    "used": "9377 kg, ten years"
+   },
+   {
+    "area": "game",
+    "query": "game_feeds.py",
+    "used": "old game 富甲天下",
+    "rejected_because": "fresh stories already shown or unclear in 4 characters"
+   },
+   {
+    "area": "idiom synonym",
+    "query": "如锥画沙 如印印泥 成语",
+    "used": "如锥画沙 / 画沙印泥 (zdic entry in results)"
+   },
+   {
+    "area": "retirement place",
+    "query": "Greek Theatre of Syracuse performances",
+    "used": "锡拉库萨/希腊剧场"
+   }
+  ],
+  "thoughts": {
+   "fresh": "bright pairs, parallel world, plot, story, poem, shower thought, serial, pet line",
+   "library": "sky old line, couplet pair, mantra singles"
+  },
+  "corner": {
+   "circle": [
+    "诸邪退散",
+    "心神安宁"
+   ],
+   "corner8": "愿你平安 / 享福无穷 (singles)",
+   "corner1": "焱圆",
+   "idiom": "如锥画沙",
+   "explanation": "画沙印泥",
+   "pet": "躁小布欧",
+   "pet_line": "烟花太小"
+  },
+  "scores": [
+   {
+    "item": "face cells",
+    "score": ">=4",
+    "replaced": "今日走够 and 已经睡够 reworded (夠 not in font)"
+   }
+  ],
+  "checks": {
+   "40_lines_each_4_cjk": true,
+   "no_traditional": true,
+   "no_repeat_today_same_cell": true,
+   "no_ba_fillers": true,
+   "privacy": true,
+   "jp_py": true,
+   "title_test": true,
+   "information_test": true
+  }
+ },
+ {
   "time": "2026-12-31 18:23",
   "day_type": "holiday",
   "rules_file": "newest rules file downloaded whole, ends with END OF RULES",
@@ -4778,127 +4862,6 @@
     "item": "all 80 cells",
     "score": ">=4",
     "replaced": "七转八倒 (means writhing in pain), many titles shown within 30 days"
-   }
-  ],
-  "checks": {
-   "grid21_40x4": true,
-   "grid21b_40x4": true,
-   "corner_shapes": true,
-   "pair_files": true,
-   "big_files": true,
-   "simplified": true,
-   "no_fillers": true,
-   "guocui_differ": true,
-   "no_dup_cells": true,
-   "no_latin_digits_secrets": true,
-   "privacy_scan": true,
-   "no_same_day_repeat": true,
-   "searches_logged": true,
-   "pairs_10_apart": true,
-   "japanese_font": true,
-   "names_on_retired_cells": true
-  }
- },
- {
-  "time": "2026-12-28T18:23:00Z (05:23 run)",
-  "day_type": "Tuesday home day (family holiday); NOT up yet: no log entry today, no sleep synced, no steps",
-  "rules_file": "watch-face-rules.md (modified 2026-12-28 09:17Z) downloaded whole, ends with END OF RULES",
-  "health": {
-   "facets": "7-day vs prior 7-day means of sleep, HRV, resting HR, steps, sleeping HR, respiration, sleep score, SpO2, deep sleep",
-   "finding": "pre-wake: cells 11-14 are a four-line poem; trend 深睡渐长 (deep sleep up more than 5%)",
-   "line1_subtopic": "date"
-  },
-  "weather": {
-   "source": "Open-Meteo daily limit -> met.no: warm dawn, hot afternoon then a cool change; air us_aqi about 40; BOM VIC warnings read (only a fire weather warning, which is never shown)",
-   "cell2": "清晨已暖",
-   "cell34": "趁早出门"
-  },
-  "calendar": {
-   "personal": "two kids outings and one appointment today, shown from the first run after he is up; this run shows the date 冬月廿一",
-   "work": "fetched; no events"
-  },
-  "work": {
-   "gmail_48h": "one co-author mail with a draft still unanswered -> 合著待回",
-   "cell21": "work fact 清华五年"
-  },
-  "line3": "hour 5 odd = big news: nothing passes the bar; new 听风的蚕 video (7 h) -> 镓锗走私",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news December 2026",
-    "top_results": [
-     "Swordhaven full launch (shown)",
-     "Owlcat isometric sale",
-     "Top 10 upcoming isometric RPGs 2027 (5 Nov 2026)"
-    ],
-    "used": null,
-    "rejected_because": "all shown within 14 days, a sale, or old"
-   },
-   {
-    "area": 5,
-    "query": "RPG release date announced December 28 2026 PC",
-    "top_results": [
-     "Wardens of Avalon 9 Feb 2027 (shown)",
-     "Arisen Force: Vonimir 18 Jan 2027 (action RPG)",
-     "Tainted Grail spring 2027"
-    ],
-    "used": null,
-    "rejected_because": "shown within 14 days or not his taste -> 游戏新闻 shows its name"
-   },
-   {
-    "area": 2,
-    "query": "Australia news December 29 2026",
-    "top_results": [
-     "SBS world briefs",
-     "AAP topics"
-    ],
-    "used": null,
-    "rejected_because": "nothing that touches his life; no rate decision"
-   },
-   {
-    "area": "ai",
-    "query": "AI model release news December 28 2026",
-    "top_results": [
-     "TechTarget 21 Dec (Gemini Helium, Titanium, Mistral 5; shown)",
-     "ThursdAI Dec 2026 (latest 24 Dec)"
-    ],
-    "used": "模型瘦身 (Neutrino-2, 23 Dec, most recent not shown)",
-    "rejected_because": null
-   },
-   {
-    "area": "recommend",
-    "query": "2025 金马奖 最佳剧情片 入围 片名",
-    "top_results": [
-     "2025 winners (地母, 幸福之路: shown)",
-     "2026 nominees page"
-    ],
-    "used": "告别年代 (告别的年代, 2026 最佳导演提名)",
-    "rejected_because": null
-   }
-  ],
-  "thoughts": {
-   "fresh": "pre-wake poem 海风敲窗/林睡如船/天边发白/桉叶先醒; poem 浪把天光/推上沙滩; plot 嫦娥奔月/月租太贵; parallel 夏热可借/冬天来还; story 雪人来访/借住冰箱",
-   "library": "sky 树冠害羞/互不碰头; humor bank pairs"
-  },
-  "corner": {
-   "circle": [
-    "紫气东来",
-    "旭日东升"
-   ],
-   "corner8": "鸿福齐天/永保长生 (singles)",
-   "grid_zhenyan": "云收雾卷/杲日当空 (pair)",
-   "corner1": "元暖",
-   "idiom": "敲金击玉",
-   "explanation": "诗文铿锵",
-   "pet": "从容蓝染",
-   "pet_line": "酷暑是幻"
-  },
-  "notes": "U盘三插 rejected (Latin letter). Several banks exhausted inside their windows; least recently shown used.",
-  "scores": [
-   {
-    "item": "all 80 cells",
-    "score": ">=4",
-    "replaced": "U盘三插 (Latin), 生成效应 (ends in 效应), 吃饱再逛 (retracted study)"
    }
   ],
   "checks": {
