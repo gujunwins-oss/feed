@@ -10,14 +10,16 @@ def day(d):
     if d == 10: return "初十"
     if d in (20, 30): return {20: "二十", 30: "三十"}[d]
     return ("初", "十", "廿", "卅")[d // 10] + N[d % 10]
+def digits(y):
+    return "".join("零一二三四五六七八九"[int(c)] for c in "%03d" % y)[-3:]
 def ethiopian(g):
     r = (g.toordinal() + 1721425 - 1723856) % 1461
     n = r % 365 + 365 * (r // 1460)
     return n // 30 + 1, n % 30 + 1
 def libs():
-    try: import convertdate, lunardate
+    try: import convertdate, lunardate, nepali_datetime
     except ImportError:
-        subprocess.run([sys.executable, "-m", "pip", "install", "-q", "--break-system-packages", "convertdate", "lunardate"],
+        subprocess.run([sys.executable, "-m", "pip", "install", "-q", "--break-system-packages", "convertdate", "lunardate", "nepali-datetime"],
                        stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 def forms(g):
     out = {}
@@ -28,6 +30,17 @@ def forms(g):
         for name, c, k in (("犹太", "犹", hebrew), ("伊朗", "朗", persian), ("回历", "回", islamic)):
             put(name, c, k.from_gregorian(g.year, g.month, g.day)[1:])
     except ImportError: pass
+    try:
+        import nepali_datetime
+        n = nepali_datetime.date.from_datetime_date(g)
+        put("尼泊尔", "尼", (n.month, n.day))
+        if g.day == 1: out["尼泊尔年"] = "尼" + digits(n.year)
+    except ImportError: pass
+    # same month and day as ours, only the year differs: on the 1st of a month only
+    if g.day == 1:
+        out["泰国年"] = "泰" + digits(g.year + 543)
+        out["民国年"] = "民" + digits(g.year - 1911)
+        out["令和年"] = "令和" + digits(g.year - 2018)[-2:]
     try:
         from lunardate import LunarDate
         l = getattr(LunarDate, "from_solar_date", None) or LunarDate.fromSolarDate
