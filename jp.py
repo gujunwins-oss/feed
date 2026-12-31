@@ -9,13 +9,14 @@ T=[1,3,2,34,4,5,6,16,7,17,11,12,13,14,15,24,9,19,28,38,21,23,22,25,26,36,8,18,10
 B=[1,2,3,32,4,5,11,12,13,15,25,21,24,23,31,22,33,34,14,30,6,16,7,17,8,18,10,20,9,19,28,29,26,27,36,40,35,39,37,38]
 # 31 Dec 2026, 14:50 (his decision): 年轻风向 joins the news box, 时令 joins 新菜; bottom box 6 is an EMPTY box kept for new content
 # (lines 28 and 29 of grid21b.txt hold placeholder names, so fill() lends it spare cells until he picks something).
-# 31 Dec 2026, 15:00: 新菜, 健康真理 and 吃的诀窍 take turns in the left half of top box 8; its right half (line 33, name 时令养生) is EMPTY, kept for new content.
+# 31 Dec 2026, 16:12 (his decision): top box 8 = 食 beside 色. Left half: 新菜 (32), 健康真理 (31), 吃的诀窍 (35) and 养生饮品 (27) take turns, a drink every other time.
+# Right half: 红灯夜话 (33). jp.py itself fills lines 27 and 33 from drink_bank.txt and redlight_bank.txt (auto_cells); the task only writes their names.
 # 12-box layout. ("t",n) = line n of grid21.txt, ("b",n) = line n of grid21b.txt.
 # half = one cell or a list that takes turns; a box given as [ (left,right), ... ] takes turns as whole pairs.
 t=lambda n:("t",n)
 b=lambda n:("b",n)
 BIG_T=[(t(1),t(2)),(t(3),t(4)),(t(9),t(19)),(t(29),t(39)),
- (t(11),t(12)),(t(15),[t(23),t(24)]),(t(21),[t(22),t(25)]),([t(32),t(31),t(35)],t(33)),
+ (t(11),t(12)),(t(15),[t(23),t(24)]),(t(21),[t(22),t(25)]),([t(32),t(27),t(31),t(27),t(32),t(27),t(35)],t(33)),
  (t(10),t(20)),(t(8),t(18)),
  (t(26),t(36)),(t(30),t(40))]
 BIG_B=[(t(7),t(17)),(t(6),t(16)),(b(4),b(5)),(t(28),t(38)),
@@ -33,10 +34,10 @@ def big(boxes,k):
     return out
 # a cell that had nothing to say shows its own name in the grid files; in the 12-box files it gives its place
 # to a cell with content (another one of its own list, else one of SPARE that is not on the face)
-NAMES={"t":'今日要事 天气要点 今日新闻 新闻下句 世界何事 虚惊一场 落脚远方 魔改剧情 抬头看天 平行世界 健康数据 健康数据 健康数据 健康数据 健康趋势 虚惊下句 远方下句 剧情下句 看天下句 平行下句 常用锻炼 瑜伽拉伸 怎样练好 怎样开练 呼吸放松 八字小说 国粹之一 原创小诗 宠物名字 四字成语 健康真理 新菜推荐 时令养生 天气护身 吃的诀窍 小说下句 国粹之二 小诗下句 宠物台词 成语解释'.split(),"b":'打折消息 省钱秘籍 省时妙招 今日连载 连载弹幕 天使词典 奇怪念头 理想日子 此刻真言 道家鸡汤 联系何人 交友门路 情场招数 美人词句 风月之事 词典下句 念头下句 日子下句 真言下句 鸡汤下句 教授职场 智能治学 脑内工具 谈判技巧 工作提醒 书影推荐 诗歌推荐 应景配歌 新人新歌 年轻风向 智能技巧 交给机器 智能新闻 科技硬件 智能游戏 动漫推荐 足球怪位 足球战术 游戏新闻 放假记忆'.split()}
-SPARE=[t(13),t(14),t(25),t(22),t(24),t(23),t(33),t(31),t(35),b(26),b(27),b(35),b(39)]
+NAMES={"t":'今日要事 天气要点 今日新闻 新闻下句 世界何事 虚惊一场 落脚远方 魔改剧情 抬头看天 平行世界 健康数据 健康数据 健康数据 健康数据 健康趋势 虚惊下句 远方下句 剧情下句 看天下句 平行下句 常用锻炼 瑜伽拉伸 怎样练好 怎样开练 呼吸放松 八字小说 养生饮品 原创小诗 宠物名字 四字成语 健康真理 新菜推荐 红灯夜话 天气护身 吃的诀窍 小说下句 国粹之二 小诗下句 宠物台词 成语解释'.split(),"b":'打折消息 省钱秘籍 省时妙招 今日连载 连载弹幕 天使词典 奇怪念头 理想日子 此刻真言 道家鸡汤 联系何人 交友门路 情场招数 美人词句 风月之事 词典下句 念头下句 日子下句 真言下句 鸡汤下句 教授职场 智能治学 脑内工具 谈判技巧 工作提醒 书影推荐 诗歌推荐 应景配歌 新人新歌 年轻风向 智能技巧 交给机器 智能新闻 科技硬件 智能游戏 动漫推荐 足球怪位 足球战术 游戏新闻 放假记忆'.split()}
+SPARE=[t(13),t(14),t(25),t(22),t(24),t(23),t(31),t(35),b(26),b(27),b(35),b(39)]
 # an empty cell is filled from its own subject first, so that no box shows something foreign to its title
-GROUPS=[[t(13),t(14),t(25),t(22),t(24),t(23),t(33),t(31),t(35)]+[t(11),t(12),t(15),t(21),t(32)],
+GROUPS=[[t(13),t(14),t(25),t(22),t(24),t(23),t(31),t(35)]+[t(11),t(12),t(15),t(21),t(32)],
  [b(26),b(27),b(36)],[b(35),b(39),b(40),b(37),b(38)]]
 def near(c): return [q for g in GROUPS if c in g for q in g]+SPARE
 def fill(boxes_list,k,G):
@@ -80,7 +81,7 @@ def converter():
         m=table(); return lambda s:"".join(m.get(c,c) for c in s)
 conv=converter()
 # Words whose kanji depends on the word, not the character (needed when only the character table is available).
-WORDS={"千里":"千里","万里":"万里",'干尼亚':'干尼亜','布德瓦':'布徳瓦',"叮当":"叮当","皇后":"皇后","太后":"太后","王后":"王后","影后":"影后","天后":"天后","歌后":"歌后","视后":"視后","后羿":"后羿","后土":"后土","后妃":"后妃","后宫":"後宮",
+WORDS={"果干":"果乾","千里":"千里","万里":"万里",'干尼亚':'干尼亜','布德瓦':'布徳瓦',"叮当":"叮当","皇后":"皇后","太后":"太后","王后":"王后","影后":"影后","天后":"天后","歌后":"歌后","视后":"視后","后羿":"后羿","后土":"后土","后妃":"后妃","后宫":"後宮",
 "头发":"頭髪","长发":"長髪","短发":"短髪","白发":"白髪","理发":"理髪","洗发":"洗髪","卷发":"巻髪","假发":"仮髪","银发":"銀髪","剪发":"剪髪",
 "干杯":"乾杯","干净":"乾浄","饼干":"餅乾","晒干":"晒乾","晾干":"晾乾","干燥":"乾燥"}
 def jp(s):
@@ -101,7 +102,27 @@ def low_value():
                 or (n==2 and x in ("一切都好","天气没事","放心出门","今夜安稳")))) or (f=="grid21b.txt" and n==38 and re.fullmatch("[一二三四五六]{3,4}阵?",x)):
                 bad.append(f"{f} line {n}: {x}")
     return bad
+def auto_cells():
+    # lines 27 and 33 of grid21.txt: the item shown longest ago; one per turn however often this script runs
+    import random
+    L=open("grid21.txt",encoding="utf-8").read().split()
+    k=turn(); left=BIG_T[7][0]
+    for n,bank,log in ((27,"drink_bank.txt","drink_log.txt"),(33,"redlight_bank.txt","redlight_log.txt")):
+        rows=[l.rstrip("\n").split("|") for l in open(bank,encoding="utf-8") if l.strip() and l[0]!="#"]
+        seen=[l.rstrip("\n").split("|") for l in open(log,encoding="utf-8")] if os.path.exists(log) else []
+        on=n==33 or left[k%len(left)]==t(27)   # a drink that is not on the face this turn is not used up
+        if seen and (seen[-1][1]==str(k) or not on): L[n-1]=seen[-1][2]; continue
+        last={x[2]:i for i,x in enumerate(seen)}
+        if n==33:   # places and services take turns
+            kind={x[0]:x[1] for x in rows}; p=kind.get(seen[-1][2]) if seen else None
+            rows=[x for x in rows if x[1]!=p]
+        o=sorted((x[0] for x in rows),key=lambda x:last.get(x,-1))
+        fresh=[x for x in o if x not in last]
+        L[n-1]=random.choice(fresh or o[:max(1,len(o)//4)])
+        if on: open(log,"a",encoding="utf-8").write(f"{datetime.now(ZoneInfo('Australia/Melbourne')):%Y-%m-%d %H:%M}|{k}|{L[n-1]}\n")
+    open("grid21.txt","w",encoding="utf-8").write("\n".join(L)+"\n")
 def main():
+    auto_cells()
     bad=low_value()
     if bad: sys.exit("LOW VALUE, rewrite and run again: "+"; ".join(bad))
     lost=[]
