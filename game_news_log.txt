@@ -75,3 +75,4 @@
 2026-12-31|废都物语|no fresh story in game_feeds.py both new and clear in 4 characters; old game pick Lunatic Dawn (1990s Japanese PC RPG)|game_feeds.py
 2026-12-31|泰坦之旅|no fresh PC RPG story left unshown in game_feeds.py that is clear in 4 characters; old game pick Titan Quest (2006, isometric action RPG)|game_feeds.py
 2026-12-31|富甲天下|no fresh PC story in game_feeds.py both new and clear in 4 characters (Dark Heresy delay and HoMM3 playtest already shown); old game pick Rich Man / 富甲天下 (1994 Taiwanese strategy board game)|game_feeds.py
+2026-12-31|圆桌骑士|game_feeds.py: no fresh story left unshown that is clear in 4 characters (Sengoku Shadow Strikers, Athena Crisis sequel have no recognisable Chinese name); old game pick Knights of the Round (Capcom arcade, 1991)

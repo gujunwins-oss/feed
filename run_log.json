@@ -1,5 +1,88 @@
 [
  {
+  "time": "2026-12-31 20:23",
+  "day_type": "holiday",
+  "rules_file": "newest rules file downloaded whole, ends with END OF RULES",
+  "health": {
+   "facets": "computed in code from intervals.icu: CTL 5.51 (27 Dec) -> 6.19 rising; today 78-min pram walk, 66 min >=100 bpm, 0 min >=120; 7-day sleep 7.2 h vs 6.8 h week before; HRV 7-day 36.6 vs 28-day 29.7; REM 7-day +21%",
+   "finding": "体能回升, 今夜早睡 (bedtime run), 走快一点, 恢复正好; trend 做梦渐多"
+  },
+  "weather": {
+   "cell2": "夜风加衫 (met.no fallback; wind ~37 km/h, cooling, no rain)"
+  },
+  "calendar": {
+   "line1": "no events in either calendar; no new work mail since items shown today -> 缅甸 calendar 缅九廿二 (first 缅甸 today)"
+  },
+  "searches": [
+   {
+    "area": "channels",
+    "query": "channel_feed.py",
+    "used": null,
+    "rejected_because": "no video in 24h not shown"
+   },
+   {
+    "area": "youth refresh",
+    "query": "2026年度十大网络流行语 发布",
+    "top_results": [
+     "gmw.cn 2026-12-01",
+     "hk01 2026年内地十大流行语",
+     "yzwb.net"
+    ],
+    "used": "来华扫货 (China Haul)"
+   },
+   {
+    "area": "idiom synonym",
+    "query": "雪夜访戴 成语 山阴乘兴",
+    "used": "山阴乘兴 / 雪夜访戴"
+   },
+   {
+    "area": "retirement place",
+    "query": "Sea Cliff Bridge Wollongong",
+    "used": "卧龙岗城/悬海大桥"
+   },
+   {
+    "area": "game",
+    "query": "game_feeds.py",
+    "used": "old game 圆桌骑士",
+    "rejected_because": "fresh stories shown or no clear Chinese name"
+   }
+  ],
+  "thoughts": {
+   "fresh": "bright pairs, parallel world, plot, story, poem, shower thought, serial, pet line",
+   "library": "sky old line 竹怜新雨/山爱夕阳, couplet pair, mantra singles"
+  },
+  "corner": {
+   "circle": [
+    "致虚守静",
+    "一觉天明"
+   ],
+   "corner8": "沙鸥翔集 / 锦鳞游泳 (pair)",
+   "corner1": "觉安",
+   "idiom": "山阴乘兴",
+   "explanation": "雪夜访戴",
+   "pet": "慵露科亚",
+   "pet_line": "躺着倒数"
+  },
+  "scores": [
+   {
+    "item": "face cells",
+    "score": ">=4",
+    "replaced": "刷牙踮脚 (踮) and 海鸥翱翔 (翱) not in Japanese font -> 衣服先摆, 骏马奔驰; 冲凉 kanji corrected to 沖, 放松 to 放鬆 in pair/big files"
+   }
+  ],
+  "notes": "many rec banks exhausted within their windows; 骏马奔驰 repeats within 30 days because the fengyue pool is used up; pet card file not re-read (character known)",
+  "checks": {
+   "40_lines_each_4_cjk": true,
+   "no_traditional": true,
+   "no_repeat_today_same_cell": true,
+   "no_ba_fillers": true,
+   "privacy": true,
+   "jp_py": true,
+   "title_test": true,
+   "information_test": true
+  }
+ },
+ {
   "time": "2026-12-31 19:23",
   "day_type": "holiday",
   "rules_file": "newest rules file downloaded whole, ends with END OF RULES",
@@ -4723,145 +4806,6 @@
     "item": "all 80 cells",
     "score": ">=4",
     "replaced": "心静不凉, 放假必雨, 无限流量, 跨年 pair (shown recently); 父母姐弟 and other titles (shown within 30 days)"
-   }
-  ],
-  "checks": {
-   "grid21_40x4": true,
-   "grid21b_40x4": true,
-   "corner_shapes": true,
-   "pair_files": true,
-   "big_files": true,
-   "simplified": true,
-   "no_fillers": true,
-   "guocui_differ": true,
-   "no_dup_cells": true,
-   "no_latin_digits_secrets": true,
-   "privacy_scan": true,
-   "no_same_day_repeat": true,
-   "searches_logged": true,
-   "pairs_10_apart": true,
-   "japanese_font": true,
-   "names_on_retired_cells": true
-  }
- },
- {
-  "time": "2026-12-28T19:23:00Z (06:23 run)",
-  "day_type": "Tuesday home day (family holiday); NOT up yet: no health-folder file modified since 28 Dec evening, no sleep synced for today, no steps",
-  "rules_file": "watch-face-rules.md (modified 2026-12-28 09:17Z) downloaded whole, ends with END OF RULES",
-  "reads": "health folder listed: no file modified since the 05:23 run (latest 28 Dec 09:06Z), contents unchanged since last read; festivals.md (no row today), humor-bank.md, 宠物名表.md read; moments.md unchanged (no line within 3 h)",
-  "health": {
-   "facets": "7-day vs prior 7-day means: sleep -9.5%, HRV +54%, deep sleep +66%, resting HR +2%, steps +1.5%",
-   "finding": "pre-wake: cells 11-14 poem; trend 睡眠渐短 (different measure from 05:23 深睡渐长)"
-  },
-  "weather": {
-   "source": "Open-Meteo daily limit (retried after 20 s) -> met.no: 25 deg at dawn, partly cloudy, wind 30s km/h, 38 deg by 16-17h then a gusty cool change about 18h; air us_aqi about 40; BOM VIC warnings read (fire weather warning only, never shown); pollen not read",
-   "cell2": "多云风暖",
-   "cell34": "清早好走",
-   "major_weather": "heat and cool change kept for the first run after he is up"
-  },
-  "calendar": {
-   "personal": "two kids outings and one appointment today, shown from the first run after he is up; this run shows the date as 六曜 今日先胜",
-   "work": "fetched; no events"
-  },
-  "work": {
-   "gmail_48h": "co-author draft mail still unanswered (shown 05:23 as 合著待回; not repeated same day) -> leadership finding 领导可替",
-   "cell21": "work fact 七年一休"
-  },
-  "line3": "hour 6 even = ALMANAC: 宜大扫除 (cnlunar goodThing 扫舍宇)",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG announcement December 2026",
-    "top_results": [
-     "Swordhaven full launch Dec (shown)",
-     "Calame Feb 2027 (shown 26 Dec)",
-     "Tainted Grail: A King Foretold spring 2027 (shown)"
-    ],
-    "used": null,
-    "rejected_because": "all shown within 14 days or old"
-   },
-   {
-    "area": 5,
-    "query": "PC RPG news December 28 2026",
-    "top_results": [
-     "PC Gamer news archive Dec 2026",
-     "RPG Site PC news"
-    ],
-    "used": null,
-    "rejected_because": "nothing dated within 3 days -> 游戏新闻 shows its name"
-   },
-   {
-    "area": 2,
-    "query": "Australia news December 29 2026",
-    "top_results": [
-     "SBS world briefs",
-     "AAP topics"
-    ],
-    "used": null,
-    "rejected_because": "nothing that touches his life; no rate decision"
-   },
-   {
-    "area": "ai",
-    "query": "AI model release December 28 2026",
-    "top_results": [
-     "thursdai.news releases 2026-12",
-     "fourweekmba seven models in 11 days"
-    ],
-    "used": "提示缓存 (term)",
-    "rejected_because": "no unshown story within 48 h"
-   },
-   {
-    "area": "work",
-    "query": "university hiring professor management business school December 2026 news",
-    "top_results": [
-     "AACSB People and Places Dec 2026",
-     "Yale SOM faculty openings"
-    ],
-    "used": null,
-    "rejected_because": "no dated hiring/cuts news -> work fact"
-   },
-   {
-    "area": "recommend",
-    "query": "2026 戛纳电影节 主竞赛 入围片单 中文片名",
-    "top_results": [
-     "Xinhua 10 Apr 2026: 奈义日记, 突如其来, 盒子里的羊"
-    ],
-    "used": "冈仁波齐 (older deep cut; all fresh 4-character titles found shown within 30 days)",
-    "rejected_because": null
-   },
-   {
-    "area": "old game",
-    "query": "仙乐传说 Tales of Phantasia 1995 超级任天堂",
-    "top_results": [
-     "Wikipedia Tales of Phantasia"
-    ],
-    "used": "仙乐传说",
-    "rejected_because": null
-   }
-  ],
-  "thoughts": {
-   "fresh": "pre-wake poem 风先起床/窗帘鼓帆/鸟啄晨光/露在草尖; poem 热浪翻墙/篱笆打盹; 反向鸡汤 条条修路; 墨菲 一修就凉; 套话 你定就好/定了挨骂; 冷眼 冰淇淋车/冬天去哪",
-   "library": "sky 远山发蓝/空气染的; story 雕像下班/鸽子失业; plot 八戒散伙/真去种田; parallel 镜子迟到/慢你三秒; 怪念头 企鹅其实/也有膝盖"
-  },
-  "corner": {
-   "circle": [
-    "福生无量",
-    "好运连连"
-   ],
-   "corner8": "丛竹夹道/乔松拂云 (pair)",
-   "grid_zhenyan": "乘物游心/福寿安康 (singles)",
-   "corner1": "罡朴",
-   "idiom": "浮云富贵",
-   "explanation": "轻看名利",
-   "pet": "傲万磁王",
-   "pet_line": "人类怕热"
-  },
-  "notes": "练啥先定 reworded 先定练法 (啥 not in Japanese font). 松 in 毛虫松背/握拳再松 set to 鬆 in pair/big files (loosen). Thin-bank top-up skipped this run (could not confirm a new work fact in time).",
-  "scores": [
-   {
-    "item": "all 80 cells",
-    "score": ">=4",
-    "replaced": "七转八倒 (means writhing in pain), many titles shown within 30 days"
    }
   ],
   "checks": {

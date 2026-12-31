@@ -71,3 +71,4 @@
 2026-12-31 17:23|none|no new channel video in 24h; 听风 bank point
 2026-12-31 18:23|none|no new channel video in 24h (videos pages read; feeds unreadable); 疯猫 bank point
 2026-12-31 19:23|none|no new channel video in 24h (feeds read); turn 听风 -> bank point 私运九吨/老板十年
+2026-12-31 20:23|none|no channel video in 24h not shown (channel_feed.py read); turn 年轻风向 -> 来华扫货/老外开箱 (bank refresh: 2026 十大流行语 China Haul, two sources)
