@@ -1,5 +1,82 @@
 [
  {
+  "time": "2027-01-01 08:23",
+  "day_type": "Friday 1 Jan 2027, New Year's Day public holiday; counted as up from the 8:23 run (no log entry today, last night's sleep not synced yet)",
+  "rules_file": "watch-face-rules.md (modified 2026-12-31 07:25Z) downloaded whole, ends with END OF RULES",
+  "health": {
+   "facets": "intervals.icu wellness 42 d, activities 28 d, streams 7 d computed against his own baselines; figures kept out of this public file",
+   "finding": "walked four days running, little brisk effort; recovery and stress markers good; no strength work lately; trend: dream sleep up week on week"
+  },
+  "weather": {
+   "source": "Open-Meteo daily limit (retried after 20 s); met.no fallback; air-quality API us_aqi 48-50",
+   "cell2": "飘雨带伞 (light showers about 09:00)"
+  },
+  "calendar": {
+   "line1": "no events today; first run after he is up -> New Year greeting once (元旦快乐)"
+  },
+  "searches": [
+   {
+    "area": "channels",
+    "query": "channel_feed.py",
+    "used": "no unshown video in 24 h; turn 阿星 -> bank point 涪陵榨菜/拿来烧鱼"
+   },
+   {
+    "area": "game",
+    "query": "game_feeds.py",
+    "used": "old game pick 主题医院"
+   },
+   {
+    "area": "retirement place",
+    "query": "Lagos Portugal Ponta da Piedade golden cliffs grottoes",
+    "used": "拉古什镇/金色岩洞 (algarvetips.com)"
+   },
+   {
+    "area": "idiom synonym",
+    "query": "剪烛西窗 对床夜雨 成语",
+    "used": "剪烛西窗/对床夜雨 (moe.edu.tw, 5000yan)"
+   },
+   {
+    "area": "gmail",
+    "query": "inbox 2 days",
+    "used": "no new important unreplied mail needing a line-1 item this run (greeting took the run)"
+   }
+  ],
+  "thoughts": {
+   "fresh": "虚惊一场, 理想日子, 道家鸡汤, 奇怪念头, plot, parallel world, story, poem, serial ep 4, pet line",
+   "library": "天使词典 bank pair, grid couplet 此中有真/欲辨已忘, corner singles 这也为好/万事大吉, calm_pick 酒馆听曲"
+  },
+  "corner": {
+   "circle": [
+    "笑门来福",
+    "心想事成"
+   ],
+   "corner8": "这也为好 / 万事大吉 (singles)",
+   "corner1": "喝甜",
+   "idiom": "剪烛西窗",
+   "explanation": "对床夜雨",
+   "pet": "特兰克斯",
+   "pet_line": "收剑松肩"
+  },
+  "scores": [
+   {
+    "item": "face cells",
+    "score": ">=4",
+    "replaced": "poem and pick cells re-picked to avoid repeat windows (情感价值, 雨过山村, 海兽之子 still inside their windows)"
+   }
+  ],
+  "notes": "recommend, anime, poem-title, eating-trick and friends pools are used up inside their windows; least-recent or fresh checked picks used",
+  "checks": {
+   "40_lines_each_4_cjk": true,
+   "no_traditional": true,
+   "no_repeat_today_same_cell": true,
+   "no_ba_fillers": true,
+   "privacy": true,
+   "jp_py": true,
+   "title_test": true,
+   "information_test": true
+  }
+ },
+ {
   "time": "2027-01-01 07:23",
   "day_type": "Friday 1 Jan 2027, New Year's Day public holiday; not up yet (no log entry today, last night's sleep not synced, no steps)",
   "rules_file": "watch-face-rules.md (modified 2026-12-31 07:25Z) downloaded whole, ends with END OF RULES",
@@ -4500,138 +4577,6 @@
     "item": "all 80 cells",
     "score": ">=4",
     "replaced": "妄想代理/海兽之子 (shown within 60 days) -> 鬼灯冷彻; 赤色要塞 -> cheat 上下左右 (Sonic level select)"
-   }
-  ],
-  "checks": {
-   "grid21_40x4": true,
-   "grid21b_40x4": true,
-   "corner_shapes": true,
-   "pair_files": true,
-   "big_files": true,
-   "simplified": true,
-   "no_dup_cells": true,
-   "no_latin_digits_secrets": true,
-   "privacy_scan": true,
-   "no_same_day_repeat": true,
-   "searches_logged": true,
-   "pairs_10_apart": true,
-   "japanese_font": true,
-   "names_on_retired_cells": true,
-   "title_test": true
-  }
- },
- {
-  "time": "2026-12-29T00:23:00Z (11:23 run)",
-  "day_type": "Tuesday home day (family holiday); up",
-  "rules_file": "watch-face-rules.md (modified 2026-12-28 23:44Z) downloaded whole, ends with END OF RULES",
-  "health": {
-   "facets": "last night about 6.9 h but very broken; deep about 26 min (short); HRV 30 steady; resting HR 63 yesterday; steps yesterday 10.4k; 7-day HRV mean up vs prior week",
-   "finding": "protect the midday nap after a broken night; heat 39 later"
-  },
-  "weather": {
-   "source": "Open-Meteo + air quality (us_aqi about 33); BOM: no severe warning for the area",
-   "cell2": "阴天也晃 (brightness over 550 under cloud over 80)",
-   "cell34": "带上墨镜"
-  },
-  "calendar": {
-   "personal": "11:00 appointment already started; date cell 波斯初八",
-   "work": "no events"
-  },
-  "work": {
-   "gmail_48h": "co-author draft already shown 05:23 -> leadership finding 骂声下传"
-  },
-  "line3": "hour 11 odd: no news passes, no new 听风的蚕 video -> far place 冰岛极光",
-  "searches": [
-   {
-    "area": 2,
-    "query": "Australia news December 29 2026",
-    "top_results": [
-     "SBS world briefs"
-    ],
-    "used": null,
-    "rejected_because": "nothing that touches his life"
-   },
-   {
-    "area": 5,
-    "query": "isometric CRPG news this week December 2026",
-    "top_results": [
-     "Revenge of the Firstborn overview (Feb 2025)",
-     "RPGamer round-up Dec 6-13"
-    ],
-    "used": null,
-    "rejected_because": "old or shown"
-   },
-   {
-    "area": 5,
-    "query": "PC RPG game announcement December 28 2026",
-    "top_results": [
-     "Roadless (shown)",
-     "Tainted Grail (shown)"
-    ],
-    "used": null,
-    "rejected_because": "shown within 14 days"
-   },
-   {
-    "area": 5,
-    "query": "January 2027 PC RPG release dates turn-based isometric",
-    "top_results": [
-     "RPGamer most anticipated 2027 (Dec 2026)"
-    ],
-    "used": "明年期待",
-    "rejected_because": null
-   },
-   {
-    "area": "ai",
-    "query": "AI model release news December 28 2026",
-    "top_results": [
-     "thursdai releases Dec: Voice Isolator 1.5 (22 Dec)"
-    ],
-    "used": "开源降噪",
-    "rejected_because": null
-   },
-   {
-    "area": "tech",
-    "query": "iOS 27.3 / watchOS / GPU news December 27 2026",
-    "top_results": [
-     "iOS 27.3 released 17-19 Dec"
-    ],
-    "used": null,
-    "rejected_because": "older than 7 days"
-   },
-   {
-    "area": "sky",
-    "query": "fogbow / lightning temperature / pelican thermals",
-    "top_results": [
-     "Met Office fogbow",
-     "NWS lightning temperature",
-     "Birds in Backyards pelicans"
-    ],
-    "used": "sky_bank.txt created with 3 checked items",
-    "rejected_because": null
-   }
-  ],
-  "thoughts": {
-   "fresh": "poem 蝉把正午/拧得更紧; 怪念头 from moment 10:29 黄瓜一咬/全屋听见; 魔鬼辞典 自助餐厅/回本比赛; 冷眼 防晒广告/模特在棚",
-   "library": "story 机器失眠/数人入睡; plot 拔苗助长/苗去投诉; parallel 猫管银行/存鱼取鱼"
-  },
-  "corner": {
-   "circle": [
-    "清静无为",
-    "知足常乐"
-   ],
-   "corner8": "大巧若拙/家有余庆 (singles)",
-   "grid_zhenyan": "清闲无事/坐卧随心 (pair)",
-   "corner1": "威松",
-   "idiom": "研精钩深",
-   "explanation": "钻研精微",
-   "pet": "自恋沙鲁",
-   "pet_line": "完美午睡"
-  },
-  "scores": [
-   {
-    "item": "all 80 cells",
-    "score": ">=4",
-    "replaced": "黄瓜木耳 (same image as 怪念头 on the face) -> 鹰嘴豆沙"
    }
   ],
   "checks": {

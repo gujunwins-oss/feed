@@ -21,7 +21,7 @@
 卡斯凯什|Cascais|PT|12.8|19.9|0.2|地狱之口|https://en.wikipedia.org/wiki/Boca_do_Inferno
 里斯本城|Lisbon|PT|11.8|22.7|6.2|电车爬坡|
 塔维拉镇|Tavira|PT|12.8|26.4|6.2|古桥盐田|https://www.lonelyplanet.com/points-of-interest/ponte-romana/475196 ; https://www.visitportugal.com/en/content/a-walk-around-tavira (old bridge over the Gilão; salt pans of the Ria Formosa)
-拉古什镇|Lagos|PT|12.9|23.7|5.4|金色岩洞|
+拉古什镇|Lagos|PT|12.9|23.7|5.4|金色岩洞|https://www.algarvetips.com/beaches/lagos/ponta-da-piedade (golden cliffs and grottoes of Ponta da Piedade)
 葡国法鲁|Faro|PT|12.9|25.4|4.4|泻湖古城|
 波尔图城|Porto|PT|10.3|20.3|0.4|河边酒窖|
 科英布拉|Coimbra|PT|10.1|22.0|8.4|蝙蝠护书|https://www.smithsonianmag.com/smart-news/bats-act-as-pest-control-at-two-old-portuguese-libraries-9950711/

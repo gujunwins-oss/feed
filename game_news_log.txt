@@ -79,3 +79,4 @@
 2026-12-31|天地创造|game_feeds.py: no fresh story left unshown that is clear in 4 characters (Sengoku Shadow Strikers, Athena Crisis sequel, Underkeep have no recognisable Chinese name); old game pick Terranigma (SFC 1995)|game_feeds.py
 2027-01-01|潜行续章|GSC Game World released a cryptic New Year teaser for the next chapter of Stalker 2: Heart of Chornobyl, pointing to 2027|https://www.eurogamer.net/stalker-2-next-chapter-teaser-2027-monolith
 2027-01-01|龙腾世纪|game_feeds.py: fresh stories (Metro 2039 studio declared undesirable, Kingdom Come director AI prototype, Thick as Thieves open source) political or not clear in 4 characters; old game pick Dragon Age: Origins (2009 party RPG)|game_feeds.py
+2027-01-01|主题医院|game_feeds.py: fresh stories (Metro 2039 studio, Kingdom Come director AI prototype, Thick as Thieves open source, War of Banners) political, already shown or not clear in 4 characters; old game pick Theme Hospital (Bullfrog, 1997 management sim)|game_feeds.py
