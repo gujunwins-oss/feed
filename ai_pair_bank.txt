@@ -1,7 +1,7 @@
 # 31 Dec 2026, rebuilt: left|right|the full tip|source. Only tips from the makers' own guides or tested by them. P=platform.claude.com prompting best practices, F=platform.claude.com prompting-claude-fable-5, C=code.claude.com best-practices, U=support.claude.com usage-limit-best-practices, W=claude.com working-with-claude-fable-5-in-claude-cowork, S=support.claude.com claude-code-power-user-tips, A=academy.claude.com the-task-loop
 长文放前|问题压尾|put long documents first and the question last; up to 30% better on complex multi-document inputs|P
 读长文前|先摘原句|have it quote the relevant passages before answering, so it stays on what matters|P
-只说要啥|别说不要|say what to do instead of what not to do|P
+只说想要|别说不要|say what to do instead of what not to do|P
 讲明理由|它会变通|explain why a rule matters and it applies the rule to cases you did not name|P
 样例三五|胜过说明|3 to 5 varied examples steer it better than a description|P
 没想清楚|让它审你|ask it to interview you until it could write the brief|C
