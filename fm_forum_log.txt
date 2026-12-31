@@ -94,3 +94,4 @@
 2027-01-01|边锋换位|classic tactic idea (wingers swap flanks during the match); no dated FM tactic post searched this run|classic
 2027-01-01|后腰前插|classic tactic idea (defensive midfielder makes late forward runs); no FM tactic post searched this run|classic
 2027-01-01|角球前点|classic set-piece idea (aim corners at the near post for flick-ons); no dated FM tactic post searched this run|classic
+2027-01-01|门将出击|classic tactic idea (sweeper keeper rushes out to close down through balls); no dated FM tactic post searched this run|classic

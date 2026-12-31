@@ -1,5 +1,87 @@
 [
  {
+  "time": "2027-01-01 08:34",
+  "day_type": "Friday 1 Jan 2027, New Year's Day public holiday; extra run outside the schedule; up (last night's sleep now synced, breakfast logged)",
+  "rules_file": "watch-face-rules.md (modified 2026-12-31 07:25Z) downloaded whole, ends with END OF RULES",
+  "health": {
+   "facets": "intervals.icu wellness 42 d, activities 28 d computed against his own baselines; figures kept out of this public file",
+   "finding": "last night's deep sleep longer than usual; heart-rate variability below its 7-day level today -> easy pace; resting heart rate low; no strength work lately; trend: sleep score up week on week"
+  },
+  "weather": {
+   "source": "Open-Meteo daily limit; met.no; air-quality API us_aqi 47-50; BOM: marine wind warning only",
+   "cell2": "微雨备伞 (light shower around 09:00)"
+  },
+  "calendar": {
+   "line1": "no events today; work items already shown today; 1st of month -> month name 立干燥月 (world_cal.py 月名2)"
+  },
+  "searches": [
+   {
+    "area": "channels",
+    "query": "channel_feed.py",
+    "used": "听风 turn -> 人工智能/也有官僚 (12.21 title)"
+   },
+   {
+    "area": "game",
+    "query": "game_feeds.py",
+    "used": "old game pick 嘉蒂外传"
+   },
+   {
+    "area": "retirement place",
+    "query": "澄江 抚仙湖",
+    "used": "云南澄江/抚仙湖清 (chinanews.com)"
+   },
+   {
+    "area": "idiom synonym",
+    "query": "卖刀买犊 卖剑买牛",
+    "used": "5000yan"
+   },
+   {
+    "area": "gmail",
+    "query": "inbox 1 day",
+    "used": "no new important mail since the items shown earlier today"
+   },
+   {
+    "area": "series",
+    "query": "一人之下 page",
+    "used": "new chapter for today could not be confirmed; not shown"
+   }
+  ],
+  "thoughts": {
+   "fresh": "虚惊一场, 天使词典, 理想日子, 偏偏顺利, 奇怪念头, plot, parallel world, story, poem, serial ep 5, pet line",
+   "library": "corner pair 莫听穿林/何妨吟啸, grid singles 开运招福/无用之用, calm_pick 马已喂饱"
+  },
+  "corner": {
+   "circle": [
+    "岁岁平安",
+    "福星高照"
+   ],
+   "corner8": "莫听穿林 / 何妨吟啸 (pair)",
+   "corner1": "震水",
+   "idiom": "卖刀买犊",
+   "explanation": "卖剑买牛",
+   "pet": "吉良吉影",
+   "pet_line": "睡满八时"
+  },
+  "scores": [
+   {
+    "item": "face cells",
+    "score": ">=4",
+    "replaced": "八时才够->睡满八时 (够 not in watch font); 偷猎保洁->冲吊保洁 (偷 not in font); 钟只两格->表只两格 (钟 converted wrongly)"
+   }
+  ],
+  "notes": "anime and fengyue pools used up inside their windows; least recent used",
+  "checks": {
+   "40_lines_each_4_cjk": true,
+   "no_traditional": true,
+   "no_repeat_today_same_cell": true,
+   "no_ba_fillers": true,
+   "privacy": true,
+   "jp_py": true,
+   "title_test": true,
+   "information_test": true
+  }
+ },
+ {
   "time": "2027-01-01 08:23",
   "day_type": "Friday 1 Jan 2027, New Year's Day public holiday; counted as up from the 8:23 run (no log entry today, last night's sleep not synced yet)",
   "rules_file": "watch-face-rules.md (modified 2026-12-31 07:25Z) downloaded whole, ends with END OF RULES",
@@ -4482,119 +4564,6 @@
    "names_on_retired_cells": true,
    "title_test": true,
    "thin_bank_topup": false
-  }
- },
- {
-  "time": "2026-12-29T01:23:00Z (12:23 run)",
-  "day_type": "Tuesday home day (family holiday); up",
-  "rules_file": "watch-face-rules.md (modified 2026-12-28 23:44Z) downloaded whole, ends with END OF RULES",
-  "health": {
-   "facets": "last night about 6.9 h, deep about 26 min (short); HRV 30; sleeping HR 61 (lower than the night before); respiration 14.7; 7-day sleep about 9.5% below the week before; resting HR 7-day vs prior +2% (flat); no real workout since 19 Dec but home day, no nagging",
-   "finding": "sleep debt building -> early night tonight; calm signs overnight"
-  },
-  "weather": {
-   "source": "Open-Meteo + air quality (us_aqi about 32); BOM: no land warning, marine wind warning only",
-   "cell2": "傍晚变天 (noon announcement of major weather: heat near 39 then cool change, gusts near 88 about 18:00)",
-   "cell34": "关窗挡热"
-  },
-  "calendar": {
-   "personal": "11:00 appointment already started; date cell 犹太十九 (Hebrew 19 Tevet, convertdate)",
-   "work": "no events"
-  },
-  "work": {
-   "gmail_48h": "only the co-author draft, already shown 05:23 -> leadership finding 师带升职"
-  },
-  "line3": "hour 12 even: ALMANAC 宜补城墙",
-  "searches": [
-   {
-    "area": 2,
-    "query": "Australia news December 29 2026",
-    "top_results": [
-     "SBS world briefs"
-    ],
-    "used": null,
-    "rejected_because": "nothing that touches his life"
-   },
-   {
-    "area": 5,
-    "query": "isometric CRPG news December 29 2026",
-    "top_results": [
-     "Owlcat isometric sale 2026",
-     "TurnBasedLovers top 10 upcoming isometric RPGs 2027 (5 Nov 2026)"
-    ],
-    "used": "众神徽章",
-    "rejected_because": null
-   },
-   {
-    "area": 5,
-    "query": "RPG Codex news late December 2026 announcement",
-    "top_results": [
-     "rpgcodex user pages only"
-    ],
-    "used": null,
-    "rejected_because": "nothing dated"
-   },
-   {
-    "area": "ai",
-    "query": "AI model release new feature announced December 28 2026",
-    "top_results": [
-     "Momentic AI updates (22 Dec ChatGPT financial tools, single source)",
-     "nocode.mba tracker (undated)"
-    ],
-    "used": null,
-    "rejected_because": "not confirmed by maker page or two reports"
-   },
-   {
-    "area": "fm",
-    "query": "Football Manager 27 tactic shared this week FM Scout December 2026",
-    "top_results": [
-     "Central Lock 4-2-2-2 (footballmanagerblog, 1 Dec 2026)"
-    ],
-    "used": null,
-    "rejected_because": "older than 14 days -> classic term 交叉换位"
-   }
-  ],
-  "thoughts": {
-   "fresh": "poem 冰块叮当/化成午后; 怪念头 风扇摇头/谁都照顾; 套话翻译 改天聚聚/今年不聚; 冷眼 冰箱制冷/背后发烫; 反向鸡汤 心静也热; parallel 热量能寄/冬天收件",
-   "library": "story 时钟倒走/老板变小; plot 西西弗斯/石头请假; sky 幡状云垂/雨没落地; murphy 修工一到",
-   "moments": "no new moment since 10:29 (already used)"
-  },
-  "corner": {
-   "circle": [
-    "心想事成",
-    "吉星高照"
-   ],
-   "corner8": "白露横江/水光接天 (pair)",
-   "grid_zhenyan": "福泽绵长/正胜吾胜 (singles)",
-   "corner1": "燃淼",
-   "idiom": "酌水知源",
-   "explanation": "不忘根本",
-   "pet": "户愚吕弟",
-   "pet_line": "强者耐热"
-  },
-  "scores": [
-   {
-    "item": "all 80 cells",
-    "score": ">=4",
-    "replaced": "妄想代理/海兽之子 (shown within 60 days) -> 鬼灯冷彻; 赤色要塞 -> cheat 上下左右 (Sonic level select)"
-   }
-  ],
-  "checks": {
-   "grid21_40x4": true,
-   "grid21b_40x4": true,
-   "corner_shapes": true,
-   "pair_files": true,
-   "big_files": true,
-   "simplified": true,
-   "no_dup_cells": true,
-   "no_latin_digits_secrets": true,
-   "privacy_scan": true,
-   "no_same_day_repeat": true,
-   "searches_logged": true,
-   "pairs_10_apart": true,
-   "japanese_font": true,
-   "names_on_retired_cells": true,
-   "title_test": true
   }
  }
 ]

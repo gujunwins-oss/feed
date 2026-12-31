@@ -121,7 +121,7 @@
 昆明呈贡|Chenggong, Kunming|CN|9.9|21.0|0.0|斗南花市|https://www.news.cn/local/20250214/757a28449313424f9cd154697d606c82/c.html (Dounan, Chenggong: Asia flower capital, cut-flower market)
 昆明海埂|Haigeng, Kunming|CN|9.4|20.8|0.0|红嘴海鸥|
 安宁温泉|Wenquan, Anning, Kunming|CN|9.5|20.7|0.0||
-云南澄江|Fuxian Lake, Chengjiang|CN|10.2|21.3|0.0|抚仙清湖|
+云南澄江|Fuxian Lake, Chengjiang|CN|10.2|21.3|0.0|抚仙湖清|https://www.chinanews.com/gn/2020/07-25/9247692.shtml
 云南弥勒|Mile, Yunnan|CN|10.6|23.2|2.4|红砖艺园|
 云南建水|Jianshui, Yunnan|CN|12.7|24.2|1.6|古井豆腐|https://news.qq.com/rain/a/20220313A08RPW00
 云南普洱|Simao, Pu'er|CN|14.1|22.7|0.0|茶山咖啡|
