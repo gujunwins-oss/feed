@@ -1,4 +1,4 @@
-# lines 23|24 of grid21.txt: left|right|kind. 练 = a little casual movement, a strong body, as a joke; 走 = walking a city across, hills, sea swimming: calm, nothing to win or gain. The two kinds take turns.
+# lines 23|24 of grid21.txt: left|right|kind. 练 = a little casual movement, a strong body, as a joke; 走 = walking a city across, hills, sea swimming: calm, nothing to win or gain. The kind changes every second run.
 随便练练|满身肌肉|练
 练三分钟|一天有劲|练
 歇着那天|肌肉在长|练
