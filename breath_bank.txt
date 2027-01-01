@@ -8,7 +8,7 @@
 哼声呼气|鼻子通气|静|N
 一声叹气|胸口不闷|静|B
 手放肚上|气沉下来|静|Z
-箱式呼吸|开会稳神|静|P even sides, feel it, no need to count
+#箱式呼吸|开会稳神|静|P even sides, feel it, no need to count
 嘘字长呼|疏肝解郁|静|T 六字诀
 呼字长呼|脾胃舒服|饭|T 六字诀
 饭后腹呼|少点反酸|饭|E
@@ -30,7 +30,7 @@
 练完长呼|心率快降|练|Z
 慢走鼻呼|边走边歇|练|P
 侧肋吸气|拉伸加深|练|P
-四七八呼|睡前放松|睡|Z only lightly, skip the hold when unpleasant
+#四七八呼|睡前放松|睡|Z only lightly, skip the hold when unpleasant
 呼比吸长|入睡更快|睡|Z
 跟雨声呼|念头变少|睡|Z
 从脚松起|呼着睡着|睡|Z with body scan
