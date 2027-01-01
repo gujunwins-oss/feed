@@ -109,3 +109,4 @@
 2027-01-01|反击快打|classic tactic idea (win the ball deep, break fast into space); no dated FM tactic post searched this run|classic
 2027-01-01|高位反抢|classic tactic idea (press high, win the ball back near their goal); no dated FM tactic post searched this run|classic
 2027-01-02|后腰回撤|classic tactic idea (defensive midfielder drops between the centre-backs to start play); no dated FM post searched this run|classic
+2027-01-02|快发角球|classic tactic idea (take corners quickly before the defence sets); no dated FM post searched this run|classic

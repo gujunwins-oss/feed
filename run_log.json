@@ -1,5 +1,66 @@
 [
  {
+  "time": "2027-01-02 06:23",
+  "day_type": "Saturday 2 Jan 2027, home day; before he is up (no log entries today, last night not synced)",
+  "rules_file": "watch-face-rules.md (modified 2027-01-01 08:53Z) downloaded whole, 1444 lines, ends with END OF RULES",
+  "health": {
+   "facets": "intervals.icu: last night not synced; 7 nights vs 7 before: sleep +4% (6.7 to 7.5 h rising), sleep score +11%, REM +11%, deep -15%, HRV -13%, steps +64%; no strength since 19 Dec, rope since 17 Dec",
+   "finding": "strength glutes and push: 蚌式开合/宽距拳撑; heart and lungs rope (least done; fog makes slopes wet): 原地空跳/草上轻落; account 睡分上涨/深睡少了; sleep 睡得渐长/做梦变多; stretch 鞋带松臀; breakfast 酸种吐司/煎蛋番茄"
+  },
+  "weather": {
+   "source": "met.no fallback, Open-Meteo air quality, BOM warnings RSS (none)",
+   "cell2": "晨雾慢行"
+  },
+  "calendar": {
+   "line1": "no events on either calendar today; Gmail: nothing due today (a co-authored R&R thread is for the team after the holidays, not shown); 柬一廿四 from world_cal.py"
+  },
+  "searches": [
+   {
+    "area": "very big news",
+    "query": "world news January 2 2027",
+    "top_results": [
+     "nothing dated 2027"
+    ],
+    "used": null,
+    "rejected_because": "nothing found"
+   }
+  ],
+  "thoughts": {
+   "fresh": "story 导航说到/前面是海, parallel 鞋会认路/迷路绝种, plot 西天不去/经自寄来, poem 鸟衔晨光/放在窗台, angel dictionary 所谓雾天/城市磨皮, pet line 甜圈换桃",
+   "library": "walk 上海弄堂/晾衣滴水, sky 树下光斑, idiom 壶中日月, corner pair 天官赐福/百无禁忌, grid singles 长命百岁/白云生处"
+  },
+  "corner": {
+   "circle": [
+    "旭日东升",
+    "福生无量"
+   ],
+   "corner8": "天官赐福 / 百无禁忌 (pair)",
+   "corner1": "觉云",
+   "idiom": "壶中日月",
+   "pet": "大大尼克 (Den of Thieves; previous 坚韧日轮, 银魂)",
+   "pet_line": "甜圈换桃"
+  },
+  "scores": [
+   {
+    "item": "face cells",
+    "score": ">=4",
+    "replaced": "story 天气预报/自己带伞 (shown 1 Jan 18:23), contact 肯周末聊 (overused), FM 压迫门将 (echoed 门将 of the inbox line)"
+   }
+  ],
+  "checks": {
+   "40_lines_each_4_cjk": true,
+   "no_traditional": true,
+   "no_repeat_vs_today": true,
+   "no_ba_fillers": true,
+   "privacy": true,
+   "jp_py": true,
+   "not_in_japanese_font": "none",
+   "title_test": true,
+   "information_test": true,
+   "one_spirit": true
+  }
+ },
+ {
   "time": "2027-01-02 05:23",
   "day_type": "Saturday 2 Jan 2027, home day; before he is up",
   "rules_file": "watch-face-rules.md (modified 2027-01-01 08:53Z) downloaded whole, 1444 lines, ends with END OF RULES",
@@ -3843,112 +3904,6 @@
    "title_test": true,
    "interests_file": "not read this run; picks checked against repo logs only",
    "note": "宿敌系统 (AI in games) reused within 21 days rather than leave a health cell in the game box"
-  }
- },
- {
-  "time": "2026-12-30T01:23:00Z (12:23 run)",
-  "day_type": "Wednesday, holiday; up",
-  "rules_file": "watch-face-rules.md (modified 2026-12-29 23:06Z) downloaded whole, ends with END OF RULES",
-  "health": {
-   "facets": "computed in code against his own 28-day baselines (sleep, deep and dream share, HRV, resting and sleeping HR, readiness, steps, minutes at or above 100/110/120/130 bpm from streams of the last 7 days' walks); figures not written to this public file",
-   "finding": "强度偏低 (no minutes at or above 120 in 7 days), 能上强度 (readiness high), 深睡略少, 走路达标; trend 步数回升 (7 days vs the 7 before)"
-  },
-  "weather": {
-   "source": "Open-Meteo forecast and air quality read; BOM warnings read (marine wind only); pollen page not readable",
-   "cell2": "大风关窗"
-  },
-  "calendar": {
-   "personal": "read: nothing today or tomorrow",
-   "work": "read: nothing today or tomorrow",
-   "line1": "co-author draft waiting (Gmail), in turn with the date"
-  },
-  "line3": "听风的蚕 checked: newest video shown 10:06, second showing not before 14:06; news kinds 3 and 4 searched, nothing passes; AI tip turn",
-  "searches": [
-   {
-    "area": "news 3",
-    "query": "journal retraction OR research funder new policy announced December 2026",
-    "top_results": [
-     "Retraction Watch weekend reads 26 Dec 2026",
-     "THE: scientists made to declare retractions (undated)"
-    ],
-    "used": null,
-    "rejected_because": "nothing that touches his life or clearly new within 14 days"
-   },
-   {
-    "area": "news 4",
-    "query": "superannuation rule change 1 January 2027 Australia announced",
-    "top_results": [
-     "ATO superannuation legislation pages",
-     "Moneymag: money changes 2027"
-    ],
-    "used": null,
-    "rejected_because": "no new rule announced within 14 days"
-   },
-   {
-    "area": "retire check",
-    "query": "Tavira Roman bridge salt pans Ria Formosa",
-    "top_results": [
-     "Lonely Planet: Ponte Romana",
-     "Visit Portugal: a walk around Tavira"
-    ],
-    "used": "塔维拉镇|古桥盐田",
-    "rejected_because": null
-   },
-   {
-    "area": "game 39",
-    "query": "PC RPG release date announced trailer December 29 2026",
-    "top_results": [
-     "Wardens of Avalon 9 Feb 2027 (older)",
-     "Ardenfall EA 25 Jan 2027 (older)"
-    ],
-    "used": null,
-    "rejected_because": "nothing within 3 days not shown"
-   },
-   {
-    "area": "recommend 26",
-    "query": "第62届金马奖 最佳剧情片 2025 入围; Jarmusch Golden Lion Chinese title",
-    "top_results": [
-     "金马奖2025 得奖名单 (幸福之路, 地母)",
-     "Father Mother Sister Brother (no settled mainland title)"
-    ],
-    "used": "鱼王 (Astafyev) instead",
-    "rejected_because": "幸福之路 ambiguous with Russell's book; Jarmusch title not settled; most recent picks inside 30 days"
-   }
-  ],
-  "thoughts": {
-   "fresh": "poem 枕上眼罩/替我补觉 (07:58 moment); story 全城停电/镜子还亮; plot 画饼充饥/饼送外卖; parallel 风会计费/帆船破产; 怪念头 风没颜色/全靠树演; 冷眼 孩子放假/父母加班; 成语新解 因材施教/因钱施教; 反向鸡汤 磨刀误工; 墨菲 扫地必风; serial ep 4 大风拍门/艾斯冰封 (no new moment since 09:42; the wind)",
-   "library": "dark story 算命先生/没算到雨 (showers later); sky 尾迹久留/高空潮湿"
-  },
-  "corner": {
-   "circle": [
-    "诸邪退散",
-    "家和事兴"
-   ],
-   "corner8": "窗含西岭 / 门泊东吴 (pair)",
-   "grid_mantra": "道海呈祥 / 行云流水 (singles)",
-   "corner1": "罡宁",
-   "idiom": "百代过客",
-   "explanation": "时光如客",
-   "pet": "癫笑小丑 (Joker)",
-   "pet_line": "娃比我疯"
-  },
-  "scores": [
-   {
-    "item": "all content cells",
-    "score": ">=4",
-    "replaced": "走量够了 -> 走路达标 (够 missing in Japanese font); 海鸥逆风 (poems.txt within 30 days), 铁杵磨针, 龟兔赛跑, 古德哈特, 辛苦你了, 网红, 自助, 积分 items inside repeat windows; 癲笑小醜 corrected by hand to 小丑 in pair21 and big21"
-   }
-  ],
-  "checks": {
-   "40_lines_each_4_cjk": true,
-   "no_traditional": true,
-   "no_repeat_today_same_cell": true,
-   "no_ba_fillers": true,
-   "privacy": true,
-   "jp_py": true,
-   "title_test": true,
-   "interests_file": "not found by Drive search this run (06-happiness-interests.md query returned nothing); picks checked against repo logs only",
-   "thin_bank_topped_up": "retire_places field 8 for 塔维拉镇 only"
   }
  }
 ]

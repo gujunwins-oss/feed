@@ -705,3 +705,5 @@
 2027-01-02 00:23|idiom|月地云阶|single A|corner pair 明月到窗/凉风拂座 (小窗幽记); grid singles 涤除玄览/来即家人
 2027-01-02 05:23|circle|紫气东来/东方既白
 2027-01-02 05:23|idiom|金碧辉映|single A|corner singles 瑞气盈门/鹤千龟万; grid pair 东眺海门/明镜漾空 (徐霞客游记)
+2027-01-02 06:23|circle|旭日东升/福生无量
+2027-01-02 06:23|idiom|壶中日月|single|corner pair 天官赐福/百无禁忌; grid singles 长命百岁/白云生处
