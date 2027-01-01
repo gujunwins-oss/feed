@@ -1,5 +1,78 @@
 [
  {
+  "time": "2027-01-02 09:23 (fired 09:23; an earlier session had already committed a run at 09:06)",
+  "day_type": "Saturday 2 Jan 2027, home day; up (life log 09:00, food log 09:17)",
+  "rules_file": "watch-face-rules.md (modified 2027-01-01 08:53Z) downloaded whole, 1444 lines, ends with END OF RULES",
+  "health": {
+   "facets": "last night 7.5 h, deep sleep about 39 min (above the 7-night mean), 7-night mean sleep about 7.1 h; steps 7 days vs 7 before up about 70%, daily mean near 10,000; no rope since 17 Dec, no core since 18 Dec, no strength since 19 Dec; no workout today yet",
+   "finding": "strength 侧撑沉髋/靠墙俯卧; cardio 无绳跳绳/树荫草地 (UV very strong from late morning); account 日走近万/跳绳没碰; sleep 深睡略多/周均七时; stretch 方形开臀; breakfast not yet logged: 酸奶腰果/牛油果片; line 31 eating trick 三餐按点"
+  },
+  "weather": {
+   "source": "met.no fallback (Open-Meteo daily limit), Open-Meteo air quality (us_aqi about 35), BOM warnings RSS (none)",
+   "cell2": "日毒遮阳 (日毒躲荫 rejected: 躲 not in Japanese font)"
+  },
+  "calendar": {
+   "line1": "no events on either calendar; Gmail: co-author thread with a direct question to him, shown as 卡等你回 (date shown last run)"
+  },
+  "searches": [
+   {
+    "area": "very big news",
+    "query": "breaking news 2 January 2027",
+    "top_results": [
+     "nothing dated 2027"
+    ],
+    "used": null,
+    "rejected_because": "nothing found"
+   },
+   {
+    "area": "walk fact",
+    "query": "Blue Mountains blue haze eucalyptus oil",
+    "top_results": [
+     "Eucalyptus oil - Wikipedia"
+    ],
+    "used": "蓝山步道/桉油发蓝",
+    "rejected_because": null
+   }
+  ],
+  "channels": "听风, 阿星, 疯猫: none due",
+  "fm_online": "65927 -> 六万六千",
+  "thoughts": {
+   "fresh": "story 许愿池满/池也许愿, parallel 汗会说话/健身房吵, plot 精卫不填/退潮成滩, poem 香蕉长斑/太阳盖章, angel dictionary 所谓奶嘴/静音按钮, pet line 芯片乘凉",
+   "library": "walk 蓝山步道/桉油发蓝 (hill after city), sky 棉花云起, idiom 簇锦团花, corner pair 落花慵扫/留衬苍苔, grid singles 召龙致雨/乘物游心"
+  },
+  "corner": {
+   "circle": [
+    "神清气爽",
+    "竹报平安"
+   ],
+   "corner8": "落花慵扫 / 留衬苍苔",
+   "corner1": "刚乐",
+   "idiom": "簇锦团花",
+   "pet": "无情终结 (previous 笑迪妮莎, different work)",
+   "pet_line": "芯片乘凉"
+  },
+  "scores": [
+   {
+    "item": "face cells",
+    "score": ">=4",
+    "replaced": "宽距拳撑 (shown 06:23) -> 靠墙俯卧; 鸽式开臀 (05:23) -> 方形开臀; 空手跳绳 (00:23) -> 无绳跳绳; 龙式压胯 (07:23) -> not used; 刘备三顾 (31 Dec) -> 精卫不填; 日毒躲荫 -> 日毒遮阳"
+   }
+  ],
+  "notes": "jp.py auto cells kept the picks of the 09:06 commit (same hourly turn)",
+  "checks": {
+   "40_lines_each_4_cjk": true,
+   "no_traditional": true,
+   "no_repeat_vs_today": true,
+   "no_ba_fillers": true,
+   "privacy": true,
+   "jp_py": true,
+   "not_in_japanese_font": "none",
+   "title_test": true,
+   "information_test": true,
+   "one_spirit": true
+  }
+ },
+ {
   "time": "2027-01-02 09:23 (fired 09:02)",
   "day_type": "Saturday 2 Jan 2027, home day; up (woke 08:48, life log 09:00)",
   "rules_file": "watch-face-rules.md (modified 2027-01-01 08:53Z) downloaded whole, 1444 lines, ends with END OF RULES",
@@ -3726,100 +3799,6 @@
    "jp_py": true,
    "title_test": true,
    "note": "thin banks (season, guocui, anime, poem titles): oldest-shown or fresh items used; 10-health-core.md, poem-style-guide.md and humor-bank.md not re-read this run; pet profile card not opened"
-  }
- },
- {
-  "time": "2026-12-30T05:23:00Z (16:23 run)",
-  "day_type": "Wednesday, holiday; up",
-  "rules_file": "watch-face-rules.md (modified 2026-12-29 23:06Z) downloaded whole, ends with END OF RULES",
-  "health": {
-   "facets": "computed in code against his own baselines (sleep, HRV, resting and sleeping HR, respiration, steps, readiness; minutes at or above 100/110/120 from streams of the walks of the last days); figures not written here",
-   "finding": "今天走足 (two afternoon walks), 该练力量 (no strength for 11 days), 夜里睡稳 (sleeping HR below 28-day mean), 晚饭多菜 (lunch out, few vegetables); trend 步数渐多 (7-day mean of steps up on the week before)"
-  },
-  "weather": {
-   "source": "Open-Meteo forecast and air quality read; BOM warnings read (marine wind only); pollen not read",
-   "cell2": "阵雨备伞"
-  },
-  "calendar": {
-   "personal": "read: nothing today or tomorrow",
-   "work": "read: nothing today or tomorrow",
-   "line1": "new co-author mail asking to finish a paper (after the 14:23 run): 给卡回信"
-  },
-  "line3": "听风的蚕 checked, nothing newer than 12.29 (shown twice); news kinds 7 and 10 searched, nothing passes; spell 体有金光/覆映吾身",
-  "searches": [
-   {
-    "area": "news 7",
-    "query": "childcare subsidy OR paid parental leave Australia change announced December 2026",
-    "top_results": [
-     "Services Australia new year changes (Jan 2026)",
-     "3 Day Guarantee (Jan 2026)"
-    ],
-    "used": null,
-    "rejected_because": "older than 14 days"
-   },
-   {
-    "area": "news 10",
-    "query": "Victoria NSW train strike flight cancellations power outage 30 December 2026",
-    "top_results": [
-     "older Sydney Trains disputes and storms"
-    ],
-    "used": null,
-    "rejected_because": "nothing within 3 days"
-   },
-   {
-    "area": "game 39",
-    "query": "RPG PC game announced release date news December 30 2026",
-    "top_results": [
-     "Wardens of Avalon 9 Feb 2027",
-     "Arisen Force: Vonimir 18 Jan 2027",
-     "Tainted Grail: A King Foretold"
-    ],
-    "used": null,
-    "rejected_because": "older than 3 days or already shown"
-   },
-   {
-    "area": "line 17 check",
-    "query": "Sorrento lemons cliffs Sorrento coast lemon groves",
-    "top_results": [
-     "charmingitaly.com Lemons of Sorrento"
-    ],
-    "used": "柠檬悬崖",
-    "rejected_because": null
-   }
-  ],
-  "thoughts": {
-   "fresh": "poem 银鹿悬空/奔向菜单; 魔鬼辞典 商场长椅/男人寄存; 怪念头 图上大海/永远平静; 冷眼 商场没窗/雨白下了; plot 老人与海/鱼骨拍卖; parallel 队伍倒排/晚到先拿; 反向鸡汤 先到先等; 墨菲 轮到就修; serial ep 8 奶昔排队/吉良嫌吵 (moment 16:04)",
-   "library": "story 门铃响了/按的是我; sky 黑云翻墨/白雨跳珠; dark story 理财顾问/住在车里"
-  },
-  "corner": {
-   "circle": [
-    "风调雨顺",
-    "心神安宁"
-   ],
-   "corner8": "七元焕明 / 山海静波 (pair)",
-   "grid_mantra": "虚极静笃 / 财运亨通 (singles)",
-   "corner1": "斩泰",
-   "idiom": "盈盈一水",
-   "explanation": "相隔不远",
-   "pet": "格里菲斯",
-   "pet_line": "队首归我"
-  },
-  "scores": [
-   {
-    "item": "all content cells",
-    "score": ">=4",
-    "replaced": "地图上海 (read as a city) -> 图上大海; 今天走够 (够 not in the Japanese font) -> 今天走足; jp fixes 格里, 鐘"
-   }
-  ],
-  "checks": {
-   "40_lines_each_4_cjk": true,
-   "no_traditional": true,
-   "no_repeat_today_same_cell": true,
-   "no_ba_fillers": true,
-   "privacy": true,
-   "jp_py": true,
-   "title_test": true,
-   "note": "many banks thin (anime, old games, poem titles, beauty, fengyue, guocui): oldest-shown or never-shown items used; sky_bank not grown this run; pet profile card not opened (character drawn from the table)"
   }
  }
 ]

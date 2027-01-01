@@ -90,3 +90,4 @@
 2027-01-02 07:23|雾散晾衣|Open-Meteo over daily limit; met.no: fog at 07:00 clearing, clear sky by 08:00, about 14 rising to 22 degrees, light wind, humidity falling to about 60% by 10:00, UV about 8 by 11:00, no rain; air us_aqi about 37; BOM Victoria warnings feed: none
 2027-01-02 08:23|晴空防晒|Open-Meteo over daily limit; met.no: clear sky, about 14 rising to 22 degrees, UV about 6 at 10:00 and 8 or more from 11:00 to 15:00, light wind, no rain; air us_aqi about 35; BOM Victoria warnings feed: none
 2027-01-02 09:23|强晒戴帽|Open-Meteo over daily limit; met.no: clear, about 16 rising to 22 degrees, UV about 8.5 at 11:00 and 11-12 at 13:00, wind up to about 27 km/h afternoon, no rain; air us_aqi about 34; BOM Victoria warnings feed: none
+2027-01-02 09:23|日毒遮阳|Open-Meteo over daily limit; met.no: clear now, partly cloudy from 11:00, about 16 rising to 22 degrees, clear-sky UV 8.5 at 11:00; air us_aqi about 35; BOM Victoria warnings feed: none
