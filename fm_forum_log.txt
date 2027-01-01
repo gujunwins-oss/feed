@@ -110,3 +110,4 @@
 2027-01-01|高位反抢|classic tactic idea (press high, win the ball back near their goal); no dated FM tactic post searched this run|classic
 2027-01-02|后腰回撤|classic tactic idea (defensive midfielder drops between the centre-backs to start play); no dated FM post searched this run|classic
 2027-01-02|快发角球|classic tactic idea (take corners quickly before the defence sets); no dated FM post searched this run|classic
+2027-01-02|前场三角|classic tactic idea (three attackers pass in short triangles to break a press); no dated FM post searched this run|classic

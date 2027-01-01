@@ -1,5 +1,66 @@
 [
  {
+  "time": "2027-01-02 07:23",
+  "day_type": "Saturday 2 Jan 2027, home day; not up yet (no log entries today, last night not synced)",
+  "rules_file": "watch-face-rules.md (modified 2027-01-01 08:53Z) downloaded whole, 1444 lines, ends with END OF RULES",
+  "health": {
+   "facets": "intervals.icu: last night not synced; 7 days vs 7 before: steps +64% (about 9400 vs 5700), sleep score +11%, HRV lower, VO2 max 32.7 falling from 34.6 in early Dec; night before last 7.5 h, best score of the week; no strength since 19 Dec, no hill or stair sprint since 19 Dec",
+   "finding": "strength 扶墙后踢/上斜拳撑 (单腿臀桥 shown at midnight, replaced); heart and lungs hill sprints because VO2 max is falling, after the fog dries 陡坡冲刺/雾干再冲; account 心肺略降/步数大涨; sleep 前晚最好/睡七时半; stretch 龙式压胯; breakfast 酸奶杏子/配把腰果; line 31 eating trick 冻菜也行 (least recent)"
+  },
+  "weather": {
+   "source": "met.no fallback (Open-Meteo daily limit), Open-Meteo air quality, BOM warnings RSS (none)",
+   "cell2": "雾散晾衣"
+  },
+  "calendar": {
+   "line1": "no events on either calendar today; Gmail: receipts and a newsletter only; 埃四廿四 from world_cal.py"
+  },
+  "searches": [
+   {
+    "area": "very big news",
+    "query": "world news January 2 2027",
+    "top_results": [
+     "nothing dated 2027"
+    ],
+    "used": null,
+    "rejected_because": "nothing found"
+   }
+  ],
+  "thoughts": {
+   "fresh": "story 机器觉醒/先请年假, parallel 影子下班/傍晚没影, plot 灰姑不去/舞会搬来, poem 阳光擦干/草尖露水, angel dictionary 所谓周六/闹钟放假, pet line 赖床炼气",
+   "library": "walk 熊野古道/杉树夹道 (hill after city), sky 淡积云白, idiom 鸢飞鱼跃, grid pair 云开日出/水绿山青 (五灯会元), corner singles 春眠不觉/吉人天相"
+  },
+  "corner": {
+   "circle": [
+    "天朗气清",
+    "一元复始"
+   ],
+   "corner8": "春眠不觉 / 吉人天相 (singles)",
+   "corner1": "悟明",
+   "idiom": "鸢飞鱼跃",
+   "pet": "低调方羽 (方羽, 史上最强炼气期; previous 大大尼克, Den of Thieves)",
+   "pet_line": "赖床炼气"
+  },
+  "scores": [
+   {
+    "item": "face cells",
+    "score": ">=4",
+    "replaced": "樱桃正甜 (shown yesterday) -> 冻菜也行; 酸奶油桃 (29 Dec) -> 酸奶杏子; 手抛司机, 弱侧转移 (recent) -> 鱼跃门卫, 前场三角; 单腿臀桥 (midnight) -> 扶墙后踢; kanji 擦幹/霧幹 corrected to 乾"
+   }
+  ],
+  "checks": {
+   "40_lines_each_4_cjk": true,
+   "no_traditional": true,
+   "no_repeat_vs_today": true,
+   "no_ba_fillers": true,
+   "privacy": true,
+   "jp_py": true,
+   "not_in_japanese_font": "none",
+   "title_test": true,
+   "information_test": true,
+   "one_spirit": true
+  }
+ },
+ {
   "time": "2027-01-02 06:23",
   "day_type": "Saturday 2 Jan 2027, home day; before he is up (no log entries today, last night not synced)",
   "rules_file": "watch-face-rules.md (modified 2027-01-01 08:53Z) downloaded whole, 1444 lines, ends with END OF RULES",
@@ -3808,102 +3869,6 @@
    "title_test": true,
    "interests_file": "not read this run; picks checked against repo logs only",
    "note": "youth item 舒适拉满 and some pools reused inside their windows because banks are thin; sky_bank not grown this run"
-  }
- },
- {
-  "time": "2026-12-30T02:23:00Z (13:23 run)",
-  "day_type": "Wednesday, holiday; up",
-  "rules_file": "watch-face-rules.md (modified 2026-12-29 23:06Z) downloaded whole, ends with END OF RULES",
-  "health": {
-   "facets": "computed in code against his own baselines (sleep, HRV, resting and sleeping HR, respiration, steps, readiness, minutes at or above 100/110/120 from streams of the last 7 days' walks); figures not written here",
-   "finding": "走路太轻 (no minutes at or above 120 in 7 days), 晚饭少油 (cheesy lunch), 睡眠安稳, 昨步近万; trend 呼吸持平"
-  },
-  "weather": {
-   "source": "Open-Meteo forecast and air quality read; BOM warnings read (marine wind only); pollen not read",
-   "cell2": "风急添衣"
-  },
-  "calendar": {
-   "personal": "read: nothing today or tomorrow",
-   "work": "read: nothing today or tomorrow",
-   "line1": "date in another calendar (Islamic), the co-author draft shown at 12:23"
-  },
-  "line3": "听风的蚕 checked: no video newer than 12.29 (shown 10:06); news kinds 6 and 7 searched, nothing passes; spell turn",
-  "searches": [
-   {
-    "area": "news 6",
-    "query": "Victoria land tax rental property change announced December 2026",
-    "top_results": [
-     "SRO: changes to state taxes Nov 2025",
-     "SRO: tax relief amendment act 2026 (older)"
-    ],
-    "used": null,
-    "rejected_because": "nothing announced within 14 days"
-   },
-   {
-    "area": "news 7",
-    "query": "childcare subsidy parental leave change 1 January 2027 Australia",
-    "top_results": [
-     "Services Australia: 3 Day Guarantee (Jan 2026)",
-     "ACECQA CCS activity test"
-    ],
-    "used": null,
-    "rejected_because": "no new change within 14 days"
-   },
-   {
-    "area": "retire check",
-    "query": "潮州 广济桥 湘子桥 古城",
-    "top_results": [
-     "maigoo 潮州广济桥文物旅游景区",
-     "chinadaily 2021"
-    ],
-    "used": "潮州古城|湘子古桥",
-    "rejected_because": null
-   },
-   {
-    "area": "game 39",
-    "query": "RPG PC release date announced December 29 2026",
-    "top_results": [
-     "Gematsu: Arisen Force Vonimir 18 Jan 2027 (already shown)",
-     "RPG Site: Elements Destiny 8 Dec"
-    ],
-    "used": null,
-    "rejected_because": "nothing within 3 days not already shown"
-   }
-  ],
-  "thoughts": {
-   "fresh": "poem 她爬上去/天往后退 (12:30 moment); 怪念头 零比零时/人人都赢 (12:42 moment); 冷眼 娃娃机前/被抓的人; 魔鬼辞典 室内乐园/付费放电; 反向鸡汤 条条都堵; 墨菲 拍照必眨; serial ep 5 桂爬顶层/蒂法击掌 (12:31 moment)",
-   "library": "dark story 寿衣打折/买一送一; sky 荚状云现/像艘飞碟; plot 孟母三迁/学区涨价; parallel 鬼也怕黑/点灯睡觉; story 猎人迷路/鹿来指路"
-  },
-  "corner": {
-   "circle": [
-    "知足常乐",
-    "清静无为"
-   ],
-   "corner8": "御风而行 / 日进斗金 (singles)",
-   "grid_mantra": "光照云表 / 宝铎含风 (pair)",
-   "corner1": "威朴",
-   "idiom": "拳拳盛意",
-   "explanation": "真心厚意",
-   "pet": "祁同伟伟",
-   "pet_line": "逆风也上"
-  },
-  "scores": [
-   {
-    "item": "all content cells",
-    "score": ">=4",
-    "replaced": "睡眠够用 -> 睡眠安稳 (够 missing in Japanese font); 日進闘金 corrected by hand to 斗 in corner8.txt; many bank items inside repeat windows skipped; 游戏新闻 shows its name"
-   }
-  ],
-  "checks": {
-   "40_lines_each_4_cjk": true,
-   "no_traditional": true,
-   "no_repeat_today_same_cell": true,
-   "no_ba_fillers": true,
-   "privacy": true,
-   "jp_py": true,
-   "title_test": true,
-   "interests_file": "not read this run; picks checked against repo logs only",
-   "note": "宿敌系统 (AI in games) reused within 21 days rather than leave a health cell in the game box"
   }
  }
 ]
