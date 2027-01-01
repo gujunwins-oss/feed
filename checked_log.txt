@@ -154,3 +154,5 @@
 2027-01-01 11:23|月明千里/停云落月|chengyu.txt gloss (月明千里: 友人或恋人相隔遥远); https://www.zdic.net/hans/停 (停云落月: 在信中表示对友人的思慕)
 2027-01-01 12:23|戈佐海岛/海蚀盐田|https://visitgozo.com/places/salt-pans/ ; https://atlasobscura.com/places/xwejni-salt-pans
 2027-01-01 12:23|实获我心/先得我心|https://www.zdic.net/hans/实获我心 ; https://www.zdic.net/hans/先得我心 (both: someone says exactly what I think)
+2027-01-01 13:23|浮翠流丹/光彩陆离|https://www.zdic.net/hans/浮翠流丹 ; https://www.zdic.net/hans/光彩陆离 (both: bright, many-coloured)
+2027-01-01 13:23|奥尔巴尼/天然石桥|https://en.wikipedia.org/wiki/Torndirrup_National_Park (Natural Bridge, granite, near Albany)

@@ -1,5 +1,81 @@
 [
  {
+  "time": "2027-01-01 13:23",
+  "day_type": "Friday 1 Jan 2027, New Year's Day public holiday; up",
+  "rules_file": "watch-face-rules.md (modified 2027-01-01 02:04Z) downloaded whole, ends with END OF RULES",
+  "health": {
+   "facets": "intervals.icu wellness 42 d, activities 28 d, against his own baselines; figures kept out of this public file",
+   "finding": "two walks done today; recent load above his usual -> rest this afternoon; readiness above usual; steps up week on week"
+  },
+  "weather": {
+   "source": "Open-Meteo forecast and air quality; BOM warnings RSS",
+   "cell2": "晃眼墨镜 (glare turn; direct sun about 720 W/m2)"
+  },
+  "calendar": {
+   "line1": "no calendar events, no new important mail in the last 2 hours; year form of the 1st: 令和零九 (world_cal.py)"
+  },
+  "searches": [
+   {
+    "area": "channels",
+    "query": "channel_feed.py",
+    "used": "no video due; turn 年轻风向 -> 痛包痛柜/挂满周边"
+   },
+   {
+    "area": "game",
+    "query": "game_feeds.py",
+    "used": "old game pick 特救指令"
+   },
+   {
+    "area": "idiom synonym",
+    "query": "zdic 浮翠流丹, 光彩陆离",
+    "used": "both idioms confirmed"
+   },
+   {
+    "area": "retirement place",
+    "query": "Torndirrup National Park",
+    "used": "奥尔巴尼/天然石桥"
+   },
+   {
+    "area": "gmail",
+    "query": "inbox newer_than:2h",
+    "used": "nothing new"
+   }
+  ],
+  "thoughts": {
+   "fresh": "虚惊一场, 天使词典, 理想日子, 道家鸡汤, 奇怪念头 (from a 12:36 moment), plot, parallel world, story, poem, serial ep 10, pet line",
+   "library": "grid pair 白云澹泞/水注沧溟, corner singles 云蒸霞蔚/乐在其中, calm_pick 酒已倒满"
+  },
+  "corner": {
+   "circle": [
+    "心旷神怡",
+    "笑门来福"
+   ],
+   "corner8": "云蒸霞蔚 / 乐在其中 (singles)",
+   "corner1": "焱悦",
+   "idiom": "浮翠流丹",
+   "explanation": "光彩陆离",
+   "pet": "疯尤贝尔",
+   "pet_line": "太阳切半"
+  },
+  "scores": [
+   {
+    "item": "face cells",
+    "score": ">=4",
+    "replaced": "海鸥翱翔 -> 缱绻相申 (翱 missing from the Japanese font); 鍾 -> 鐘 corrected in pair and big files"
+   }
+  ],
+  "checks": {
+   "40_lines_each_4_cjk": true,
+   "no_traditional": true,
+   "no_repeat_today_same_cell": true,
+   "no_ba_fillers": true,
+   "privacy": true,
+   "jp_py": true,
+   "title_test": true,
+   "information_test": true
+  }
+ },
+ {
   "time": "2027-01-01 12:23",
   "day_type": "Friday 1 Jan 2027, New Year's Day public holiday; up",
   "rules_file": "watch-face-rules.md (modified 2026-12-31 07:25Z) downloaded whole, ends with END OF RULES",
@@ -4324,122 +4400,6 @@
    "no_latin_digits_secrets": true,
    "privacy_scan": true,
    "searches_logged": true,
-   "japanese_font": true,
-   "names_on_retired_cells": true,
-   "title_test": true,
-   "thin_bank_topup": false,
-   "all_health_files_read": false
-  }
- },
- {
-  "time": "2026-12-29T07:23:00Z (18:23 run)",
-  "day_type": "Tuesday home day (family holiday); up",
-  "rules_file": "watch-face-rules.md (modified 2026-12-29 06:14Z) downloaded whole, ends with END OF RULES",
-  "health": {
-   "facets": "last night about 7.0 h, deep sleep short; 75-minute walk today with no minutes at or above 120 bpm; HRV 30 near baseline; resting HR 7-day flat; stress index 7-day -11%",
-   "finding": "walk was easy -> hill session tomorrow morning; bed by nine; short walk after a large dinner"
-  },
-  "weather": {
-   "source": "Open-Meteo + air quality (us_aqi about 34); BOM: only a marine wind warning",
-   "cell2": "大风呼呼",
-   "cell34": "远离大树"
-  },
-  "calendar": {
-   "personal": "nothing due; date cell 今日丁丑 (day pillar, computed)",
-   "work": "no events"
-  },
-  "work": {
-   "cell25": "leadership finding 智力非王 (no new important mail item; co-author thread already shown today)"
-  },
-  "line3": "hour 18 even: retirement place 法国芒通 (FR, after VN)",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news this week December 2026",
-    "top_results": [
-     "turnbasedlovers Dec 2026 lists",
-     "Steam isometric RPG sale 2026"
-    ],
-    "used": null,
-    "rejected_because": "nothing new within 3 days not shown"
-   },
-   {
-    "area": 5,
-    "query": "PC game announcement December 28 2026 RPG strategy",
-    "top_results": [
-     "Tactics Wanderer announced (already shown)",
-     "PC Gamer new games 2027"
-    ],
-    "used": null,
-    "rejected_because": "already shown or not fresh"
-   },
-   {
-    "area": 2,
-    "query": "Reserve Bank of Australia news December 29 2026 markets oil",
-    "top_results": [
-     "RBA holds 4.85% (8 Dec)",
-     "RBA minutes"
-    ],
-    "used": null,
-    "rejected_because": "no decision today or yesterday; nothing touches his life"
-   },
-   {
-    "area": "ai",
-    "query": "AI model release announced December 28 2026",
-    "top_results": [
-     "nocode.mba tracker 2026/12",
-     "thursdai releases 2026-12"
-    ],
-    "used": null,
-    "rejected_because": "no unshown release confirmed within 7 days"
-   },
-   {
-    "area": "fm",
-    "query": "Football Manager 26 tactic December 2026 FM Scout",
-    "top_results": [
-     "FM Scout FM26 tactics index"
-    ],
-    "used": null,
-    "rejected_because": "no dated post within 14 days"
-   }
-  ],
-  "thoughts": {
-   "fresh": "poem 凉风数着/晾衣夹子; 怪念头 外婆夹菜/光盘无望 (moment 17:35); 冷眼 排队半天/办事两分; 广告真相 安静社区/末班无车; 反向鸡汤 日积月债; 墨菲 刚躺就饿; parallel 风须排队/才有阵风; plot 龙猫等车/末班取消; story 我关窗户/风在屋里; pet line 风停别信",
-   "library": "sky 不畏浮云/自缘身在"
-  },
-  "corner": {
-   "circle": [
-    "恬淡虚无",
-    "福寿康宁"
-   ],
-   "corner8": "魂魄长宁/眉开眼笑 (singles)",
-   "grid_zhenyan": "宠辱不惊/去留无意 (pair)",
-   "corner1": "觉月",
-   "idiom": "桃花潭水",
-   "explanation": "友情深厚",
-   "pet": "尼克弗瑞",
-   "pet_line": "风停别信"
-  },
-  "scores": [
-   {
-    "item": "all 80 cells",
-    "score": ">=4",
-    "replaced": "many bank picks already shown within windows swapped; 聪明不够 reworded to 智力非王 (够 not in Japanese font); kanji fixed 丁醜->丁丑, 九竜->九龍"
-   }
-  ],
-  "checks": {
-   "grid21_40x4": true,
-   "grid21b_40x4": true,
-   "corner_shapes": true,
-   "pair_files": true,
-   "big_files": true,
-   "simplified": true,
-   "no_dup_cells": true,
-   "no_latin_digits_secrets": true,
-   "privacy_scan": true,
-   "no_same_day_repeat": true,
-   "searches_logged": true,
-   "pairs_10_apart": true,
    "japanese_font": true,
    "names_on_retired_cells": true,
    "title_test": true,
