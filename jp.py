@@ -24,7 +24,7 @@ x=lambda n:("x",n)
 # 15:27 (his decision): real news takes the day|weather box for the run it has news; sky in bottom box 2; a second friend in bottom box 5
 NEWS=[(t(3),t(4)),(t(1),t(2))]
 BIG_T=[NEWS,(x(1),x(2)),(x(3),x(4)),(x(5),x(6)),
- (t(11),t(12)),[(t(15),t(13)),(t(23),t(24))],(t(21),[t(22),t(25)]),([t(32),t(35),t(32),t(31)],t(27)),
+ (t(11),t(12)),[(t(15),t(13)),(t(23),t(24))],(t(21),[t(22),t(25)]),([t(32),t(35)],t(27)),
  (t(10),t(20)),(x(7),x(8)),
  (t(26),t(36)),(x(9),x(10))]
 BIG_B=[(t(7),t(17)),(t(9),t(30)),(x(11),x(12)),(t(28),t(38)),
