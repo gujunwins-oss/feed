@@ -175,7 +175,7 @@ def auto_cells():
         now=[x for x in seen if x[1]==str(k) and x[2]==tag]
         if now: return now[-1][3]
         last={x[3]:i for i,x in enumerate(seen)}
-        now=set(open("grid21.txt",encoding="utf-8").read().split())   # never what another box says in this run
+        now=set(open("grid21.txt",encoding="utf-8").read().split())|set(L)   # never what another box says in this run
         rows=[r for r in rows if not now&set(r.split("|"))] or rows
         x=random.choice([r for r in rows if r not in last] or sorted(rows,key=lambda r:last.get(r,-1))[:max(1,len(rows)//4)])
         open(log,"a",encoding="utf-8").write(f"{datetime.now(ZoneInfo('Australia/Melbourne')):%Y-%m-%d %H:%M}|{k}|{tag}|{x}\n")
