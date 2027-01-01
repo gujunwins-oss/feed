@@ -1,5 +1,78 @@
 [
  {
+  "time": "2027-01-01 15:23",
+  "day_type": "Friday 1 Jan 2027, New Year's Day public holiday; up",
+  "rules_file": "watch-face-rules.md (modified 2027-01-01 04:22Z) downloaded whole, ends with END OF RULES",
+  "health": {
+   "facets": "intervals.icu wellness 42 d and activities 28 d against his own baselines; figures kept out of this public file",
+   "finding": "deep sleep last night well above his usual; load today above his usual -> rest tonight; readiness high; breathing in sleep calm; dreaming sleep up week on week (line 15); resting heart rate 7-day below 28-day (lines 23/24, not on face this turn)"
+  },
+  "weather": {
+   "source": "Open-Meteo forecast and air quality; BOM warnings RSS (no warning for the area)",
+   "cell2": "晃眼墨镜 (brightness top band, glare turn)"
+  },
+  "calendar": {
+   "line1": "no events on either calendar; year form 泰五七零 (world_cal.py)"
+  },
+  "searches": [
+   {
+    "area": "channels",
+    "query": "channel_feed.py",
+    "used": "no video due; series update 异人更新 on lines 3/4"
+   },
+   {
+    "area": "idiom",
+    "query": "雨丝风片 成语",
+    "used": "confirmed"
+   },
+   {
+    "area": "walk",
+    "query": "Jimbocho book town",
+    "used": "神保町里/旧书成墙"
+   },
+   {
+    "area": "fm",
+    "query": "fm_online.py",
+    "used": "两万七千"
+   }
+  ],
+  "thoughts": {
+   "fresh": "plot, parallel world, story, poem, angel dictionary, shower thought, pet line",
+   "library": "couplet 春听鸟声/夏听蝉声, singles 天地无极/绿水长流"
+  },
+  "corner": {
+   "circle": [
+    "吉星高照",
+    "风和日丽"
+   ],
+   "corner8": "天地无极 / 绿水长流 (singles)",
+   "corner1": "烈香",
+   "idiom": "雨丝风片",
+   "explanation": "细雨微风",
+   "pet": "奥特坎宁",
+   "pet_line": "清空缓存"
+  },
+  "scores": [
+   {
+    "item": "face cells",
+    "score": ">=4",
+    "replaced": "海鸥翱翔 -> 织机往返 (翱 missing from the Japanese font); 冰上躺虾 dropped (same image as the poem)"
+   }
+  ],
+  "checks": {
+   "40_lines_each_4_cjk": true,
+   "no_traditional": true,
+   "no_repeat_today_same_cell": true,
+   "no_ba_fillers": true,
+   "privacy": true,
+   "jp_py": true,
+   "title_test": true,
+   "information_test": true,
+   "one_spirit": true
+  },
+  "note": "static routine files (sleep-routine, eating-habits, morning-routine, older food logs) not re-read this run"
+ },
+ {
   "time": "2027-01-01 14:23",
   "day_type": "Friday 1 Jan 2027, New Year's Day public holiday; up",
   "rules_file": "watch-face-rules.md (modified 2027-01-01 03:10Z) downloaded whole, ends with END OF RULES",
@@ -4275,122 +4348,6 @@
    "thin_bank_topup": true,
    "all_health_files_read": false,
    "pet_profile_card_read": false
-  }
- },
- {
-  "time": "2026-12-29T09:23:00Z (20:23 run)",
-  "day_type": "Tuesday home day (family holiday); up",
-  "rules_file": "watch-face-rules.md (modified 2026-12-29 06:14Z) downloaded whole, ends with END OF RULES",
-  "health": {
-   "facets": "last night about 6.9 h; 7-day sleep mean about 6.9 h vs 7.65 h the week before (down ~10%); HRV 30 at baseline, readiness 87; fatigue low; 75-minute walk today; no strength session since 19 Dec",
-   "finding": "less sleep this week -> wash now (20:23 cue); strength due; recovery fine; trend 睡眠渐短"
-  },
-  "weather": {
-   "source": "Open-Meteo + air quality (us_aqi ~34); BOM: marine wind warning only",
-   "cell2": "大风呼呼 (gusts ~65 km/h)",
-   "cell34": "关紧门窗"
-  },
-  "calendar": {
-   "personal": "nothing due; date cell 雪月初八 (French Republican calendar, Nivose 8, computed)",
-   "work": "no events"
-  },
-  "work": {
-   "cell25": "co-author draft manuscript email (28 Dec), unreplied -> 初稿待看"
-  },
-  "line3": "hour 20 even: temple lot (kifune) already shown today; no big news; retirement place 葡国法鲁 (PT, after CN)",
-  "searches": [
-   {
-    "area": 2,
-    "query": "ASX US stocks markets December 29 2026",
-    "top_results": [
-     "Morningstar Global Market Report 29 Dec",
-     "marketindex wraps"
-    ],
-    "used": null,
-    "rejected_because": "no 3% day or rate decision found"
-   },
-   {
-    "area": 5,
-    "query": "isometric CRPG news announced December 2026",
-    "top_results": [
-     "Swordhaven full launch",
-     "Revenge of the Firstborn",
-     "Calame Feb 2027"
-    ],
-    "used": null,
-    "rejected_because": "already shown or not within 3 days"
-   },
-   {
-    "area": 5,
-    "query": "RPG game release date announcement December 28 2026 PC",
-    "top_results": [
-     "Wardens of Avalon 9 Feb 2027",
-     "Sword & Fairy Twin Blades 28 May 2027",
-     "Vonimir 18 Jan 2027"
-    ],
-    "used": null,
-    "rejected_because": "all shown within 14 days"
-   },
-   {
-    "area": "ai",
-    "query": "AI model release announced December 28 2026",
-    "top_results": [
-     "thursdai releases 2026-12 (latest 23-24 Dec)",
-     "fourweekmba Dec releases"
-    ],
-    "used": null,
-    "rejected_because": "all releases within 7 days already shown"
-   },
-   {
-    "area": 27,
-    "query": "2025 金马奖 最佳剧情片 入围 名单",
-    "top_results": [
-     "stheadline 2025 winners: 大蒙, 众生相, 幸福之路, 地母, 我家的事"
-    ],
-    "used": "我家的事",
-    "rejected_because": null
-   }
-  ],
-  "thoughts": {
-   "fresh": "poem 剥开大虾/一口海潮; 怪念头 吃西兰花/像吃小树 (moment 17:34); 冷眼 大风警报/冲浪狂欢; 魔鬼辞典 自动续费/默认掏钱; 反向鸡汤 百忍成精; 墨菲 静音就来; parallel 被子会叫/九点点名; plot 铁杵磨针/磨成牙签; story 失物招领/领走失主",
-   "library": "sky 溪云初起/山雨欲来"
-  },
-  "corner": {
-   "circle": [
-    "心如止水",
-    "高枕无忧"
-   ],
-   "corner8": "一夜好眠/愿得安宁 (singles)",
-   "grid_zhenyan": "纸窗竹屋/灯火青荧 (pair)",
-   "corner1": "无静",
-   "idiom": "涂歌巷舞",
-   "explanation": "百姓欢乐",
-   "pet": "痞笑乌鸦",
-   "pet_line": "夜里我罩"
-  },
-  "scores": [
-   {
-    "item": "all 80 cells",
-    "score": ">=4",
-    "replaced": "乒乓乒乓 (not in Japanese font) -> 强风吹拂; 团建活动 and 智能家居 pairs (shown recently) -> 自动续费/默认掏钱"
-   }
-  ],
-  "checks": {
-   "grid21_40x4": true,
-   "grid21b_40x4": true,
-   "corner_shapes": true,
-   "pair_files": true,
-   "big_files": true,
-   "simplified": true,
-   "no_same_day_repeat": true,
-   "no_latin_digits_secrets": true,
-   "privacy_scan": true,
-   "searches_logged": true,
-   "japanese_font": true,
-   "names_on_retired_cells": true,
-   "title_test": true,
-   "thin_bank_topup": false,
-   "all_health_files_read": false
   }
  }
 ]
