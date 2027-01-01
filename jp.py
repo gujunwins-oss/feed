@@ -179,7 +179,7 @@ def auto_cells():
         open(log,"a",encoding="utf-8").write(f"{datetime.now(ZoneInfo('Australia/Melbourne')):%Y-%m-%d %H:%M}|{k}|{tag}|{x}\n")
         return x
     L[25],L[35]=pick("money_life_bank.txt","钱生钱","auto_log.txt").split("|")
-    L[9],L[19]=pick("minute_bank.txt","一分钟","auto_log.txt").split("|")
+    L[9]=pick("minute_bank.txt","一分左","auto_log.txt"); L[19]=pick("minute_bank.txt","一分右","auto_log.txt")
     L[3],L[4]=pick("well_body_bank.txt","身体好","auto_log.txt").split("|")
     L[7],L[17]=pick("muscle_bank.txt","肌肉","auto_log.txt").split("|")
     L[27],L[28]=pick("friend_life_bank.txt","好朋友","auto_log.txt").split("|")   # bottom box 6 since 1 Jan 2027, 15:34
