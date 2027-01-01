@@ -28,7 +28,7 @@ NEWS=[(t(3),t(4)),(t(1),t(2))]
 # stretch and breath, sleep, a friend, good friends turn up, muscle grows, well body
 MEAL=[(t(32),t(35)),(t(31),t(27))]   # the meal of this hour, else a truth about food beside a drink
 BIG_T=[NEWS,MEAL,(t(11),t(12)),(t(21),t(24)),
- (b(10),b(20)),(t(15),t(13)),(t(22),t(25)),(t(14),t(37)),
+ (b(10),b(20)),(t(15),t(13)),([t(22),b(1)],t(25)),(t(14),t(37)),
  (b(11),b(12)),(b(28),b(29)),(b(8),b(18)),(b(4),b(5))]
 BIG_B=[(t(7),t(17)),(t(9),t(30)),(t(26),t(36)),(t(28),t(38)),
  (t(10),t(20)),(b(39),b(40)),(b(6),b(16)),(t(29),t(39)),
@@ -183,6 +183,7 @@ def auto_cells():
     L[25],L[35]=pick("money_life_bank.txt","钱生钱","auto_log.txt").split("|")
     L[9]=pick("minute_bank.txt","一分左","auto_log.txt"); L[19]=pick("minute_bank.txt","一分右","auto_log.txt")
     L[3],L[4]=pick("body_vision_bank.txt","身体好","auto_log.txt").split("|")
+    L[0]=pick("balance_bank.txt","平衡","auto_log.txt") if 5<=datetime.now(ZoneInfo("Australia/Melbourne")).hour<19 else "打折消息"   # balance beside the breath, by day
     L[7],L[17]=pick("body_vision_bank.txt","肌肉","auto_log.txt").split("|")
     L[27],L[28]=pick("friend_life_bank.txt","好朋友","auto_log.txt").split("|")   # bottom box 6 since 1 Jan 2027, 15:34
     L[11]=pick("chat_spot_bank.txt","闲聊","auto_log.txt")   # right half of top box 9

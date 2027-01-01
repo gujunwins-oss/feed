@@ -1,0 +1,17 @@
+# line 1 of grid21b.txt (left half of top box 7, every other run until 19:00) from 1 Jan 2027, 19:21, filled by jp.py: balance, always with a wall or a chair within reach
+单腿站稳
+扶墙单脚
+脚跟走路
+脚尖走路
+一字走路
+脚跟走线
+前后脚站
+提膝停住
+单脚刷牙
+单脚数歌
+单脚画圈
+单脚转头
+单脚前点
+单脚侧点
+单脚后点
+单脚摆臂
