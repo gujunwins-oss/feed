@@ -187,7 +187,11 @@ def auto_cells():
     L[27],L[28]=pick("friend_life_bank.txt","好朋友","auto_log.txt").split("|")   # bottom box 6 since 1 Jan 2027, 15:34
     L[11]=pick("chat_spot_bank.txt","闲聊","auto_log.txt")   # right half of top box 9
     L[14]=pick("encounter_bank.txt","相遇","auto_log.txt")   # his life on the left, the beauty of line 14 on the right
-    L[6],L[16]="奇怪念头","念头下句"; L[38],L[39]=pick("absurd_calm_bank.txt","荒谬","auto_log.txt").split("|")   # memories and odd thoughts off the face since 1 Jan 2027, 15:30
+    L[6],L[16]="奇怪念头","念头下句"; 
+    # bottom box 6: a line the task wrote from his own day stays; names or an older item give way to the bank
+    cur=L[38]+"|"+L[39]; old=[l.rstrip("\n").split("|",3) for l in open("auto_log.txt",encoding="utf-8")]
+    if "游戏新闻" in cur or "放假记忆" in cur or any(x[3]==cur and x[1]!=str(k) for x in old if len(x)>3): L[38],L[39]=pick("absurd_calm_bank.txt","荒谬","auto_log.txt").split("|")
+    elif not any(x[1]==str(k) and x[3]==cur for x in old if len(x)>3): open("auto_log.txt","a",encoding="utf-8").write(f"{datetime.now(ZoneInfo('Australia/Melbourne')):%Y-%m-%d %H:%M}|{k}|荒谬|{cur}\n")   # memories and odd thoughts off the face since 1 Jan 2027, 15:30
     if k%2: L[36]=pick("fm_inbox_bank.txt","收件箱","auto_log.txt")
     open("grid21b.txt","w",encoding="utf-8").write("\n".join(L)+"\n")
 def main():
