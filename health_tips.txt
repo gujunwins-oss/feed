@@ -320,3 +320,4 @@
 2027-01-02|31|杏子上市|Victorian apricots are in season in summer (December to February)|seasonal produce, southern summer
 2027-01-02|31|全谷早餐|choose whole grains at breakfast (oats, wholegrain or sourdough bread)|10-health-core 强 (whole grains); his own example list for line 31
 2027-01-02|31|多吃绿叶|eat more leafy green vegetables|10-health-core 强 (vegetables, leafy greens)
+2027-01-02|31|蔬果过半|half the plate vegetables and fruit|10-health-core 强 (vegetables and fruit); all other strong food items within 14 days
