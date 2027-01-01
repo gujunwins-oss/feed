@@ -13,6 +13,7 @@ B=[1,2,3,32,4,5,11,12,13,15,25,21,24,23,31,22,33,34,14,30,6,16,7,17,8,18,10,20,9
 # Right half: 红灯夜话 (33). jp.py itself fills lines 27 and 33 from drink_bank.txt and redlight_bank.txt (auto_cells); the task only writes their names.
 # 1 Jan 2027, 15:04 (his decision): top box 8 = food on the left, drinks on the right, no red-light cell; lines 23/24 show only true health rises.
 # 1 Jan 2027 (his request): lines 23/24 are ONE pair from easy_train_bank.txt (随便练练|满身肌肉), in turn with 健康趋势 beside 健康数据 3.
+# 1 Jan 2027, 15:13 (his decisions): bottom box 1 = walking (t7/t17, walk_bank.txt); box 10 = his good life (b26/b36); box 11 = two memories (b39/b40); all football in box 12. No recommendations.
 # 12-box layout. ("t",n) = line n of grid21.txt, ("b",n) = line n of grid21b.txt.
 # half = one cell or a list that takes turns; a box given as [ (left,right), ... ] takes turns as whole pairs.
 t=lambda n:("t",n)
@@ -23,7 +24,7 @@ BIG_T=[(t(1),t(2)),(t(3),t(4)),(t(9),t(19)),(t(29),t(39)),
  (t(26),t(36)),(t(30),t(40))]
 BIG_B=[(t(7),t(17)),(t(6),t(16)),(b(4),b(5)),(t(28),t(38)),
  (b(11),b(12)),(b(28),b(29)),[(b(6),b(16)),(b(8),b(18)),(b(10),b(20))],(b(7),b(17)),
- (b(15),b(14)),([b(26),b(27)],b(36)),(b(39),b(40)),(b(37),b(38))]
+ (b(15),b(14)),(b(26),b(36)),(b(39),b(40)),(b(37),b(38))]
 def turn():
     n=datetime.now(ZoneInfo("Australia/Sydney"))
     # 18 turns a day: 0-16 for the 05:00-21:00 runs, 17 for the midnight run (his request, 30 Dec 2026)
@@ -37,7 +38,7 @@ def big(boxes,k):
 # a cell that had nothing to say shows its own name in the grid files; in the 12-box files it gives its place
 # to a cell with content (another one of its own list, else one of SPARE that is not on the face)
 NAMES={"t":'今日要事 天气要点 今日新闻 新闻下句 世界何事 虚惊一场 落脚远方 魔改剧情 抬头看天 平行世界 健康数据 健康数据 健康数据 健康数据 健康趋势 虚惊下句 远方下句 剧情下句 看天下句 平行下句 常用锻炼 瑜伽拉伸 怎样练好 怎样开练 呼吸放松 八字小说 养生饮品 原创小诗 宠物名字 四字成语 健康真理 新菜推荐 红灯夜话 天气护身 吃的诀窍 小说下句 国粹之二 小诗下句 宠物台词 成语解释'.split(),"b":'打折消息 省钱秘籍 省时妙招 今日连载 连载弹幕 天使词典 奇怪念头 理想日子 此刻真言 道家鸡汤 联系何人 交友门路 情场招数 美人词句 风月之事 词典下句 念头下句 日子下句 真言下句 鸡汤下句 教授职场 智能治学 脑内工具 谈判技巧 工作提醒 书影推荐 诗歌推荐 世界角落 角落下句 年轻风向 智能技巧 交给机器 智能新闻 科技硬件 智能游戏 动漫推荐 足球怪位 足球战术 游戏新闻 放假记忆'.split()}
-SPARE=[t(13),t(14),t(25),t(22),t(24),t(23),t(31),t(35),b(26),b(27),b(35),b(39)]
+SPARE=[t(13),t(14),t(25),t(22),t(24),t(23),t(31),t(35),b(35)]
 # an empty cell is filled from its own subject first, so that no box shows something foreign to its title
 GROUPS=[[t(13),t(14),t(25),t(22),t(24),t(23),t(31),t(35)]+[t(11),t(12),t(15),t(21),t(32)],
  [b(26),b(27),b(36)],[b(35),b(39),b(40),b(37),b(38)]]
@@ -156,6 +157,20 @@ def auto_cells():
         x=random.choice([p for p in ps if p[0] not in last] or ps[:2])
         L[27],L[28]=x[0],x[1]
         open("scene_log.txt","a",encoding="utf-8").write(f"{datetime.now(ZoneInfo('Australia/Melbourne')):%Y-%m-%d %H:%M}|{k}|{x[0]}|{x[1]}|{kind}\n")
+    # lines 26|36: a pair of good_life_bank.txt; lines 39 and 40: two memories of different kinds; line 37 on every other turn: the FM inbox
+    def pick(bank,tag,log):
+        rows=[l.strip() for l in open(bank,encoding="utf-8") if l.strip() and l[0]!="#"]
+        seen=[l.rstrip("\n").split("|",3) for l in open(log,encoding="utf-8")] if os.path.exists(log) else []
+        now=[x for x in seen if x[1]==str(k) and x[2]==tag]
+        if now: return now[-1][3]
+        last={x[3]:i for i,x in enumerate(seen)}
+        x=random.choice([r for r in rows if r not in last] or sorted(rows,key=lambda r:last.get(r,-1))[:max(1,len(rows)//4)])
+        open(log,"a",encoding="utf-8").write(f"{datetime.now(ZoneInfo('Australia/Melbourne')):%Y-%m-%d %H:%M}|{k}|{tag}|{x}\n")
+        return x
+    L[25],L[35]=pick("good_life_bank.txt","好日子","auto_log.txt").split("|")
+    M=["holiday_bank.txt","game_sound_bank.txt","game_haven_bank.txt","loading_bank.txt"]
+    L[38]=pick(M[0] if k%2 else M[2],"忆左","auto_log.txt"); L[39]=pick(M[1] if k%2 else M[3],"忆右","auto_log.txt")
+    if k%2: L[36]=pick("fm_inbox_bank.txt","收件箱","auto_log.txt")
     open("grid21b.txt","w",encoding="utf-8").write("\n".join(L)+"\n")
 def main():
     auto_cells()
