@@ -19,14 +19,16 @@ B=[1,2,3,32,4,5,11,12,13,15,25,21,24,23,31,22,33,34,14,30,6,16,7,17,8,18,10,20,9
 t=lambda n:("t",n)
 b=lambda n:("b",n)
 # 1 Jan 2027, 15:22 (his decision): squares he emptied and will fill one by one; they show their own place until then
-HOLD='下二左空 下二右空 下三左空 下三右空 下五右空 下六左空 下六右空'.split()
+HOLD='上二左空 上二右空 上三左空 上三右空 下三左空 下三右空 下六左空 下六右空'.split()
 x=lambda n:("x",n)
-BIG_T=[(t(1),t(2)),(t(3),t(4)),(t(9),t(19)),(t(29),t(39)),
+# 15:27 (his decision): real news takes the day|weather box for the run it has news; sky in bottom box 2; a second friend in bottom box 5
+NEWS=[(t(3),t(4)),(t(1),t(2))]
+BIG_T=[NEWS,(x(1),x(2)),(x(3),x(4)),(t(29),t(39)),
  (t(11),t(12)),[(t(15),t(13)),(t(23),t(24))],(t(21),[t(22),t(25)]),([t(32),t(35),t(32),t(31)],t(27)),
  (t(10),t(20)),(t(8),t(18)),
  (t(26),t(36)),(t(30),t(40))]
-BIG_B=[(t(7),t(17)),(x(1),x(2)),(x(3),x(4)),(t(28),t(38)),
- (b(11),x(5)),(x(6),x(7)),(b(6),b(16)),(b(7),b(17)),
+BIG_B=[(t(7),t(17)),(t(9),t(19)),(x(5),x(6)),(t(28),t(38)),
+ (b(11),b(12)),(x(7),x(8)),(b(6),b(16)),(b(7),b(17)),
  (b(15),b(14)),(b(26),b(36)),(b(39),b(40)),(b(37),b(38))]
 def turn():
     n=datetime.now(ZoneInfo("Australia/Sydney"))
@@ -52,6 +54,7 @@ def fill(boxes_list,k,G):
     for boxes in boxes_list:
         out=[]
         for x in boxes:
+            if x is NEWS: x=x[0] if not any(empty(c) for c in x[0]) else x[1]
             if isinstance(x,list):
                 # AI news and tech: shown as a pair only when both are real; one alone stands beside an AI tip; none: left out
                 x=[(p if not (empty(p[0]) or empty(p[1])) else ((b(33) if not empty(b(33)) else b(34)),b(31))) if p==(b(33),b(34)) else p for p in x]
@@ -173,6 +176,7 @@ def auto_cells():
         open(log,"a",encoding="utf-8").write(f"{datetime.now(ZoneInfo('Australia/Melbourne')):%Y-%m-%d %H:%M}|{k}|{tag}|{x}\n")
         return x
     L[25],L[35]=pick("good_life_bank.txt","好日子","auto_log.txt").split("|")
+    L[14]=pick("encounter_bank.txt","相遇","auto_log.txt")   # his life on the left, the beauty of line 14 on the right
     M=["holiday_bank.txt","game_sound_bank.txt","game_haven_bank.txt","loading_bank.txt"]
     L[38]=pick(M[0] if k%2 else M[2],"忆左","auto_log.txt"); L[39]=pick(M[1] if k%2 else M[3],"忆右","auto_log.txt")
     if k%2: L[36]=pick("fm_inbox_bank.txt","收件箱","auto_log.txt")
