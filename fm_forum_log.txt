@@ -111,3 +111,4 @@
 2027-01-02|后腰回撤|classic tactic idea (defensive midfielder drops between the centre-backs to start play); no dated FM post searched this run|classic
 2027-01-02|快发角球|classic tactic idea (take corners quickly before the defence sets); no dated FM post searched this run|classic
 2027-01-02|前场三角|classic tactic idea (three attackers pass in short triangles to break a press); no dated FM post searched this run|classic
+2027-01-02|逼到边路|classic tactic idea (press so the opponent is pushed to the touchline and trapped there); no dated FM post searched this run|classic
