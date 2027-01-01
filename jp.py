@@ -182,8 +182,8 @@ def auto_cells():
         return x
     L[25],L[35]=pick("money_life_bank.txt","钱生钱","auto_log.txt").split("|")
     L[9]=pick("minute_bank.txt","一分左","auto_log.txt"); L[19]=pick("minute_bank.txt","一分右","auto_log.txt")
-    L[3],L[4]=pick("well_body_bank.txt","身体好","auto_log.txt").split("|")
-    L[7],L[17]=pick("muscle_bank.txt","肌肉","auto_log.txt").split("|")
+    L[3],L[4]=pick("body_vision_bank.txt","身体好","auto_log.txt").split("|")
+    L[7],L[17]=pick("body_vision_bank.txt","肌肉","auto_log.txt").split("|")
     L[27],L[28]=pick("friend_life_bank.txt","好朋友","auto_log.txt").split("|")   # bottom box 6 since 1 Jan 2027, 15:34
     L[11]=pick("chat_spot_bank.txt","闲聊","auto_log.txt")   # right half of top box 9
     L[14]=pick("encounter_bank.txt","相遇","auto_log.txt")   # his life on the left, the beauty of line 14 on the right
