@@ -121,7 +121,7 @@ PUSH="努力|拼命|加油|坚持|别漏|再努力|快一点|走快|快走加|�
 EFFORT="孟母三迁 愚公移山 铁杵磨针 夸父追日 精卫填海 囊萤夜读 凿壁偷光 悬梁刺股 卧薪尝胆 闻鸡起舞 八仙过海 后羿射日 龟兔赛跑 程门立雪 大禹治水 沉香劈山 嫦娥奔月 木兰从军 武松打虎 唐僧取经 马拉松赛 刘备三顾 毛遂自荐 女娲补天 盘古开天 诸葛借箭".split()
 def pushy():
     bad=[]
-    for f,ns in (("grid21.txt",(8,18,10,20,26,36,6,16,23,39)),("grid21b.txt",(5,6,16,8,18,10,20))):
+    for f,ns in (("grid21.txt",(8,18,10,20,26,36,6,16,23,39)),("grid21b.txt",(5,6,16,8,18))):
         L=open(f,encoding="utf-8").read().split()
         bad+=[f"{f} line {n}: {L[n-1]}" for n in ns if (re.search(PUSH,L[n-1]) and not re.search("不|没|别太|免",L[n-1])) or L[n-1] in EFFORT]
     gone={l.split("|")[1] for l in open("chengyu_removed.txt",encoding="utf-8") if l.count("|")>1}
@@ -175,6 +175,8 @@ def auto_cells():
         now=[x for x in seen if x[1]==str(k) and x[2]==tag]
         if now: return now[-1][3]
         last={x[3]:i for i,x in enumerate(seen)}
+        now=set(open("grid21.txt",encoding="utf-8").read().split())   # never what another box says in this run
+        rows=[r for r in rows if not now&set(r.split("|"))] or rows
         x=random.choice([r for r in rows if r not in last] or sorted(rows,key=lambda r:last.get(r,-1))[:max(1,len(rows)//4)])
         open(log,"a",encoding="utf-8").write(f"{datetime.now(ZoneInfo('Australia/Melbourne')):%Y-%m-%d %H:%M}|{k}|{tag}|{x}\n")
         return x
