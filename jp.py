@@ -19,16 +19,16 @@ B=[1,2,3,32,4,5,11,12,13,15,25,21,24,23,31,22,33,34,14,30,6,16,7,17,8,18,10,20,9
 t=lambda n:("t",n)
 b=lambda n:("b",n)
 # 1 Jan 2027, 15:22 (his decision): squares he emptied and will fill one by one; they show their own place until then
-HOLD='上二左空 上二右空 上三左空 上三右空 上四左空 上四右空 上十左空 上十右空 十二左空 十二右空 下三左空 下三右空'.split()
+HOLD='上二左空 上二右空 上三左空 上三右空 上四左空 上四右空 上九左空 上九右空 上十左空 上十右空 十一左空 十一右空'.split()
 x=lambda n:("x",n)
 # 15:27 (his decision): real news takes the day|weather box for the run it has news; sky in bottom box 2; a second friend in bottom box 5
 NEWS=[(t(3),t(4)),(t(1),t(2))]
+# 1 Jan 2027, 16:16 (his decision): the upper rectangle is for today and health, the lower one for stories and pictures
 BIG_T=[NEWS,(x(1),x(2)),(x(3),x(4)),(x(5),x(6)),
- (t(11),t(12)),[(t(15),t(13)),(t(23),t(24))],(t(21),[t(22),t(25)]),([t(32),t(35)],t(27)),
- (t(10),t(20)),(x(7),x(8)),
- (t(26),t(36)),(x(9),x(10))]
-BIG_B=[(t(7),t(17)),(t(9),t(30)),(x(11),x(12)),(t(28),t(38)),
- (b(11),b(12)),(b(28),b(29)),(b(6),b(16)),(t(29),t(39)),
+ (t(11),t(12)),[(t(15),t(13)),(t(23),t(24))],(t(21),[t(22),t(25)]),([t(32),t(35),t(31)],t(27)),
+ (x(7),x(8)),(x(9),x(10)),(x(11),x(12)),(b(11),b(12))]
+BIG_B=[(t(7),t(17)),(t(9),t(30)),(t(26),t(36)),(t(28),t(38)),
+ (t(10),t(20)),(b(28),b(29)),(b(6),b(16)),(t(29),t(39)),
  (b(15),b(14)),(b(26),b(36)),(t(8),t(18)),(b(37),b(38))]
 def turn():
     n=datetime.now(ZoneInfo("Australia/Sydney"))
@@ -177,6 +177,7 @@ def auto_cells():
         return x
     L[25],L[35]=pick("good_life_bank.txt","好日子","auto_log.txt").split("|")
     L[27],L[28]=pick("friend_life_bank.txt","好朋友","auto_log.txt").split("|")   # bottom box 6 since 1 Jan 2027, 15:34
+    L[11]=pick("social_truth_bank.txt","社交","auto_log.txt").split("|")[0]   # right half of top box 12
     L[14]=pick("encounter_bank.txt","相遇","auto_log.txt")   # his life on the left, the beauty of line 14 on the right
     L[38],L[39],L[6],L[16]="游戏新闻","放假记忆","奇怪念头","念头下句"   # memories and odd thoughts off the face since 1 Jan 2027, 15:30
     if k%2: L[36]=pick("fm_inbox_bank.txt","收件箱","auto_log.txt")

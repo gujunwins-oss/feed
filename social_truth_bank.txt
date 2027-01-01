@@ -1,0 +1,22 @@
+# item|what the study found|source. Line 12 of grid21b.txt (right half of top box 12) from 1 Jan 2027, filled by jp.py. Papers checked to exist in OpenAlex, 1 Jan 2027.
+常和人聚|people with stronger social ties live longer|Holt-Lunstad et al. 2010, PLoS Medicine
+点头之交|small talk with acquaintances also lifts the day|Sandstrom & Dunn 2014, PSPB
+车上搭话|commuters who talked to a stranger enjoyed the ride more than they expected|Epley & Schroeder 2014, JEP General
+一起大笑|laughing together raises the pain threshold|Dunbar et al. 2012, Proc R Soc B
+一起唱歌|singing together bonds strangers fast|Pearce et al. 2015, R Soc Open Science
+拥抱防病|more hugs, fewer stress-related colds|Cohen et al. 2015, Psychological Science
+突然问候|reaching out of the blue is appreciated more than the sender thinks|Liu et al. 2022, JPSP
+写信道谢|thank-you letters please more than the writer expects|Kumar & Epley 2018, Psychological Science
+好事就说|telling someone good news adds to the joy|Gable et al. 2004, JPSP
+深聊不僵|deep talk is less awkward than expected|Kardas et al. 2022, JPSP
+电话更亲|a voice call bonds more than text|Kumar & Epley 2021, JEP General
+同桌吃饭|people who eat with others feel happier and closer|Dunbar 2017, Adaptive Human Behavior and Physiology
+夸人一句|compliments please more than the giver thinks|Boothby & Bohns 2021, PSPB
+开口求助|people say yes to a request for help more often than we guess|Flynn & Lake 2008, JPSP
+请客更乐|spending on others makes people happier than on themselves|Dunn et al. 2008, Science
+其实讨喜|people like us more after a chat than we think|Boothby et al. 2018, Psychological Science
+有伴坡缓|a hill looks less steep with a friend beside you|Schnall et al. 2008, JESP
+同步划船|moving in time together raises the pain threshold|Cohen et al. 2010, Biology Letters
+朋友防寒|more kinds of social ties, fewer colds|Cohen et al. 1997, JAMA
+同看更香|an experience shared feels stronger; chocolate tasted better|Boothby et al. 2014, Psychological Science
+牵手止痛|holding a partner's hand eases pain|Goldstein et al. 2018, PNAS
