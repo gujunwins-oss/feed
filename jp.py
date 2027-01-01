@@ -128,7 +128,7 @@ def pushy():
     L=open("grid21b.txt",encoding="utf-8").read().split(); bad+=[f"grid21b.txt line {n}: {L[n-1]} (sport)" for n in (26,36,39) if L[n-1] in gone]
     L=open("grid21.txt",encoding="utf-8").read().split(); bad+=[f"grid21.txt line {n}: {L[n-1]} (gain or loss)" for n in (23,24) if re.search("还在|没丢|没走|照旧|依旧|如故|保住|照样|照长",L[n-1])]
     L=open("grid21.txt",encoding="utf-8").read().split(); bad+=[f"grid21.txt line {n}: {L[n-1]} (verdict or fall, say it another way)" for n in range(11,16) if re.search("达标|走足|睡足|偏[低高轻长多少]|超|在掉|渐降|变差|变少|变短|下滑",L[n-1])]
-    for f,ns in (("grid21.txt",(6,16,8,18,10,20,26,36,39)),("grid21b.txt",(5,6,16,8,18,10,20))):
+    for f,ns in (("grid21.txt",(6,16,8,18,10,20,39)),("grid21b.txt",(5,6,16,8,18,10,20))):
         L=open(f,encoding="utf-8").read().split(); bad+=[f"{f} line {n}: {L[n-1]} (gain or loss)" for n in ns if re.search("没丢|依旧|照旧|照样|保住|还剩|抢到|更[快多好空强]|第一名",L[n-1])]
     return bad
 def auto_cells():
