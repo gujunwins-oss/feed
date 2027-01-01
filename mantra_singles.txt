@@ -29,12 +29,9 @@
 不动如山|any
 兼爱非攻|any
 拳禅一如|any
-精力善用|any
 自他共荣|any
-正胜吾胜|any
 空手无先|any
 来留去送|any
-甩手直冲|any
 以柔克刚|any
 舍己从人|any
 引进落空|any
@@ -45,20 +42,16 @@
 保持残心|any
 永不独行|any
 轻松在昨|any
-因为山在|any
 与子同袍|any
 气吞山河|any
 但愿波平|any
 终将过去|any
 这也为好|any
-更待何时|any
 为生举杯|any
-修补世界|any
 愿你平安|any
 慢中有安|any
 早已写定|any
 来即家人|any
-走起走起|any
 你即天地|any
 我即本源|any
 愿得安宁|any
@@ -115,8 +108,6 @@
 宣威三界|any
 风火无间|any
 皆阵列前|any
-直捣黄龙|any
-所向披靡|any
 九气扬霞|any
 三景焕彩|any
 海澄岳峙|any
@@ -150,7 +141,6 @@
 道法自然|any
 致虚守静|any
 无用之用|any
-扶摇直上|any
 一念放下|any
 平安喜乐|any
 无病息灾|any
@@ -270,10 +260,8 @@
 时和岁丰|any
 悠闲自在|any
 不急不躁|any
-心无旁骛|any
 举杯邀月|any
 竹杖芒鞋|any
-千里之行|any
 筋强骨壮|any
 气血充盈|any
 百病不生|any
@@ -298,7 +286,6 @@
 气色红润|any
 腿脚利索|any
 细水长流|any
-积少成多|any
 被动收入|work days
 准点下班|work days
 带薪休假|work days

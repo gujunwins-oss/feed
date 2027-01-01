@@ -104,6 +104,15 @@ def low_value():
                 or (n==2 and x in ("一切都好","天气没事","放心出门","今夜安稳")))) or (f=="grid21b.txt" and n==38 and re.fullmatch("[一二三四五六]{3,4}阵?",x)):
                 bad.append(f"{f} line {n}: {x}")
     return bad
+# wu wei (his order, 1 Jan 2027): no cell may push him to try harder; a story, joke or health cell with such a word stops the run
+PUSH="努力|拼命|加油|坚持|别漏|再努力|快一点|走快|快走加|加点|加练|加码|提速|待练|该练|久停|突破|冲刺|挑战|必胜|苦练|力竭|可增|可补|差一点|差点|再来|再快|再多|十个|十下|二十"
+EFFORT="孟母三迁 愚公移山 铁杵磨针 夸父追日 精卫填海 囊萤夜读 凿壁偷光 悬梁刺股 卧薪尝胆 闻鸡起舞 八仙过海 后羿射日 龟兔赛跑 程门立雪 大禹治水 沉香劈山 嫦娥奔月 木兰从军 武松打虎 唐僧取经 马拉松赛 刘备三顾 毛遂自荐 女娲补天 盘古开天 诸葛借箭".split()
+def pushy():
+    bad=[]
+    for f,ns in (("grid21.txt",(8,18,10,20,26,36,6,16,11,12,13,14,15,23,24,39)),("grid21b.txt",(5,6,16,8,18,10,20))):
+        L=open(f,encoding="utf-8").read().split()
+        bad+=[f"{f} line {n}: {L[n-1]}" for n in ns if (re.search(PUSH,L[n-1]) and not re.search("不|没|别太|免",L[n-1])) or L[n-1] in EFFORT]
+    return bad
 def auto_cells():
     # lines 27 and 33 of grid21.txt: the item shown longest ago; one per turn however often this script runs
     import random
@@ -139,7 +148,7 @@ def auto_cells():
     open("grid21b.txt","w",encoding="utf-8").write("\n".join(L)+"\n")
 def main():
     auto_cells()
-    bad=low_value()
+    bad=low_value()+pushy()
     if bad: sys.exit("LOW VALUE, rewrite and run again: "+"; ".join(bad))
     lost=[]
     def write(dst,lines):
