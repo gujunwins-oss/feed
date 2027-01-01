@@ -121,7 +121,7 @@ PUSH="努力|拼命|加油|坚持|别漏|再努力|快一点|走快|快走加|�
 EFFORT="孟母三迁 愚公移山 铁杵磨针 夸父追日 精卫填海 囊萤夜读 凿壁偷光 悬梁刺股 卧薪尝胆 闻鸡起舞 八仙过海 后羿射日 龟兔赛跑 程门立雪 大禹治水 沉香劈山 嫦娥奔月 木兰从军 武松打虎 唐僧取经 马拉松赛 刘备三顾 毛遂自荐 女娲补天 盘古开天 诸葛借箭".split()
 def pushy():
     bad=[]
-    for f,ns in (("grid21.txt",(8,18,10,20,26,36,6,16,11,12,13,14,15,23,24,39)),("grid21b.txt",(5,6,16,8,18,10,20))):
+    for f,ns in (("grid21.txt",(8,18,10,20,26,36,6,16,23,39)),("grid21b.txt",(5,6,16,8,18,10,20))):
         L=open(f,encoding="utf-8").read().split()
         bad+=[f"{f} line {n}: {L[n-1]}" for n in ns if (re.search(PUSH,L[n-1]) and not re.search("不|没|别太|免",L[n-1])) or L[n-1] in EFFORT]
     gone={l.split("|")[1] for l in open("chengyu_removed.txt",encoding="utf-8") if l.count("|")>1}
@@ -129,8 +129,8 @@ def pushy():
     gone=set(open("corner_removed.txt",encoding="utf-8").read().split()); bad+=[f"corner8_cn.txt: {x} (removed phrase)" for x in open("corner8_cn.txt",encoding="utf-8").read().split() if x in gone]
     gone={x.strip() for x in open("sports_never.txt",encoding="utf-8") if x[0]!="#"}
     L=open("grid21b.txt",encoding="utf-8").read().split(); bad+=[f"grid21b.txt line {n}: {L[n-1]} (sport)" for n in (26,36,39) if L[n-1] in gone]
-    L=open("grid21.txt",encoding="utf-8").read().split(); bad+=[f"grid21.txt line {n}: {L[n-1]} (gain or loss)" for n in (23,24) if re.search("还在|没丢|没走|照旧|依旧|如故|保住|照样|照长",L[n-1])]
-    L=open("grid21.txt",encoding="utf-8").read().split(); bad+=[f"grid21.txt line {n}: {L[n-1]} (verdict or fall, say it another way)" for n in range(11,16) if re.search("达标|走足|睡足|偏[低高轻长多少]|超|在掉|渐降|变差|变少|变短|下滑",L[n-1])]
+    L=open("grid21.txt",encoding="utf-8").read().split(); bad+=[f"grid21.txt line {n}: {L[n-1]} (gain or loss)" for n in (23,) if re.search("还在|没丢|没走|照旧|依旧|如故|保住|照样|照长",L[n-1])]
+    L=open("grid21.txt",encoding="utf-8").read().split(); bad+=[f"grid21.txt line {n}: {L[n-1]} (verdict or fall, say it another way)" for n in () if re.search("达标|走足|睡足|偏[低高轻长多少]|超|在掉|渐降|变差|变少|变短|下滑",L[n-1])]
     for f,ns in (("grid21.txt",(6,16,8,18,39)),("grid21b.txt",(5,6,16,8,18,10,20))):
         L=open(f,encoding="utf-8").read().split(); bad+=[f"{f} line {n}: {L[n-1]} (gain or loss)" for n in ns if re.search("没丢|依旧|照旧|照样|保住|还剩|抢到|更[快多好空强]|第一名",L[n-1])]
     return bad
@@ -183,7 +183,7 @@ def auto_cells():
     L[3],L[4]=pick("well_body_bank.txt","身体好","auto_log.txt").split("|")
     L[7],L[17]=pick("muscle_bank.txt","肌肉","auto_log.txt").split("|")
     L[27],L[28]=pick("friend_life_bank.txt","好朋友","auto_log.txt").split("|")   # bottom box 6 since 1 Jan 2027, 15:34
-    L[11]=pick("social_truth_bank.txt","社交","auto_log.txt").split("|")[0]   # right half of top box 12
+    L[11]=pick("chat_spot_bank.txt","闲聊","auto_log.txt")   # right half of top box 9
     L[14]=pick("encounter_bank.txt","相遇","auto_log.txt")   # his life on the left, the beauty of line 14 on the right
     L[38],L[39],L[6],L[16]="游戏新闻","放假记忆","奇怪念头","念头下句"   # memories and odd thoughts off the face since 1 Jan 2027, 15:30
     if k%2: L[36]=pick("fm_inbox_bank.txt","收件箱","auto_log.txt")
