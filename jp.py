@@ -27,9 +27,11 @@ NEWS=[(t(3),t(4)),(t(1),t(2))]
 # 1 Jan 2027, 16:51 (his decision): the upper rectangle is his day in order: today, food, can I train, half an hour, one minute, how it went,
 # stretch and breath, sleep, a friend, good friends turn up, muscle grows, well body
 MEAL=[(t(32),t(35)),(t(31),t(27))]   # the meal of this hour, else a truth about food beside a drink
-BIG_T=[NEWS,MEAL,(t(11),t(12)),(t(21),t(24)),
- (b(10),b(20)),(t(15),t(13)),([t(22),b(1)],t(25)),(t(14),t(37)),
- (b(11),b(12)),(b(28),b(29)),(b(8),b(18)),(b(4),b(5))]
+# 1 Jan 2027, 19:50 (his decision): today, eating, breath, massage and points, strength, heart and lungs, one minute, stretch and balance,
+# true account, sleep, friends (two kinds by turns), body vision
+BIG_T=[NEWS,MEAL,(b(7),b(17)),(b(4),b(5)),
+ (t(11),t(12)),(t(21),t(24)),(b(10),b(20)),(t(22),b(1)),
+ (t(15),t(13)),(t(14),t(37)),[(b(11),b(12)),(b(28),b(29))],(b(8),b(18))]
 BIG_B=[(t(7),t(17)),(t(9),t(30)),(t(26),t(36)),(t(28),t(38)),
  (t(10),t(20)),(b(39),b(40)),(b(6),b(16)),(t(29),t(39)),
  (b(15),b(14)),(b(26),b(36)),(t(8),t(18)),(b(37),b(38))]
@@ -182,13 +184,22 @@ def auto_cells():
         return x
     L[25],L[35]=pick("money_life_bank.txt","钱生钱","auto_log.txt").split("|")
     L[9]=pick("minute_bank.txt","一分左","auto_log.txt"); L[19]=pick("minute_bank.txt","一分右","auto_log.txt")
-    L[3],L[4]=pick("body_vision_bank.txt","身体好","auto_log.txt").split("|")
-    L[0]=pick("balance_bank.txt","平衡","auto_log.txt") if 5<=datetime.now(ZoneInfo("Australia/Melbourne")).hour<19 else "打折消息"   # balance beside the breath, by day
+    two=lambda f,w=None:["|".join(l.strip().split("|")[:2]) for l in open(f,encoding="utf-8") if l.strip() and l[0]!="#" and (w is None or l.strip().split("|")[2] in w)]
+    L[3],L[4]=pick("massage_bank.txt","按摩","auto_log.txt",two("massage_bank.txt")).split("|")   # top box 4
+    h=datetime.now(ZoneInfo("Australia/Melbourne")).hour
+    L[0]=pick("balance_bank.txt" if 5<=h<19 else "bed_stretch_bank.txt","平衡" if 5<=h<19 else "床上","auto_log.txt")   # right half of top box 8
     L[7],L[17]=pick("body_vision_bank.txt","肌肉","auto_log.txt").split("|")
     L[27],L[28]=pick("friend_life_bank.txt","好朋友","auto_log.txt").split("|")   # bottom box 6 since 1 Jan 2027, 15:34
     L[11]=pick("chat_spot_bank.txt","闲聊","auto_log.txt")   # right half of top box 9
     L[14]=pick("encounter_bank.txt","相遇","auto_log.txt")   # his life on the left, the beauty of line 14 on the right
-    L[6],L[16]="奇怪念头","念头下句"; 
+    # top box 3: method | what it is good for; the one that suits this run's training first, unless shown in the last runs; otherwise by the hour
+    kind=("早练" if h<9 else "练静" if h<12 else "饭静" if h<14 else "练静" if h<18 else "饭静" if h<20 else "睡") if h>=5 else "睡"
+    g=open("grid21.txt",encoding="utf-8").read().split(); move="".join(g[q-1] for q in (11,12,21,24)); R=two("breath_bank.txt",kind)
+    if "练" in kind:
+        late=[l.rstrip("\n").split("|",3)[3] for l in open("auto_log.txt",encoding="utf-8") if "|呼吸|" in l][-12:]
+        fit=[r for w,m in (("坡","缩唇慢呼"),("绳","鼻吸嘴呼"),("床","落地呼气"),("蹲","起身呼气"),("俯卧撑","推起呼气"),("平板","浅呼不憋"),("死虫","伸腿呼气")) if w in move for r in R if r.startswith(m) and r not in late]
+        R=fit[:1] or R
+    L[6],L[16]=pick("breath_bank.txt","呼吸","auto_log.txt",R).split("|")
     # bottom box 6: a line the task wrote from his own day stays; names or an older item give way to the bank
     cur=L[38]+"|"+L[39]; old=[l.rstrip("\n").split("|",3) for l in open("auto_log.txt",encoding="utf-8")]
     if "游戏新闻" in cur or "放假记忆" in cur or any(x[3]==cur and x[1]!=str(k) for x in old if len(x)>3): 
