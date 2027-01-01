@@ -575,3 +575,32 @@
 2027-01-01|乐道忘饥|toil, study or climbing
 2027-01-01|饮水辨源|toil, study or climbing
 2027-01-01|桑弧蓬矢|toil, study or climbing
+2027-01-01|独鹤鸡群|above others, gain or loss
+2027-01-01|逸辈殊伦|above others, gain or loss
+2027-01-01|矫矫不群|above others, gain or loss
+2027-01-01|日下无双|above others, gain or loss
+2027-01-01|冠绝一时|above others, gain or loss
+2027-01-01|千古独步|above others, gain or loss
+2027-01-01|青云独步|above others, gain or loss
+2027-01-01|斗南一人|above others, gain or loss
+2027-01-01|寡二少双|above others, gain or loss
+2027-01-01|干霄凌云|above others, gain or loss
+2027-01-01|概日凌云|above others, gain or loss
+2027-01-01|价增一顾|above others, gain or loss
+2027-01-01|王后卢前|above others, gain or loss
+2027-01-01|夺席谈经|above others, gain or loss
+2027-01-01|衣锦昼游|above others, gain or loss
+2027-01-01|南州冠冕|above others, gain or loss
+2027-01-01|压卷之作|above others, gain or loss
+2027-01-01|青蓝冰水|above others, gain or loss
+2027-01-01|一世龙门|above others, gain or loss
+2027-01-01|乞浆得酒|above others, gain or loss
+2027-01-01|求浆得酒|above others, gain or loss
+2027-01-01|日益月滋|above others, gain or loss
+2027-01-01|日增月盛|above others, gain or loss
+2027-01-01|日新月盛|above others, gain or loss
+2027-01-01|保泰持盈|above others, gain or loss
+2027-01-01|保盈持泰|above others, gain or loss
+2027-01-01|妙绝时人|above others, gain or loss
+2027-01-01|合浦还珠|above others, gain or loss
+2027-01-01|还年却老|above others, gain or loss
