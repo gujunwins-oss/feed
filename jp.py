@@ -191,12 +191,12 @@ def auto_cells():
     # bottom box 6: a line the task wrote from his own day stays; names or an older item give way to the bank
     cur=L[38]+"|"+L[39]; old=[l.rstrip("\n").split("|",3) for l in open("auto_log.txt",encoding="utf-8")]
     if "游戏新闻" in cur or "放假记忆" in cur or any(x[3]==cur and x[1]!=str(k) for x in old if len(x)>3): 
-        # true absurd events of the last 45 days, each once; then the timeless bank
+        # true absurd events of the last 45 days, each once; one turn in four; otherwise the absurd side of ordinary life
         from datetime import timedelta
         today=datetime.now(ZoneInfo("Australia/Melbourne")).date(); shown={x[3] for x in old if len(x)>3 and x[1]!=str(k)}
         ev=[l.split("|") for l in open("absurd_news_bank.txt",encoding="utf-8") if l.strip() and l[0]!="#"]
         ev=["|".join(x[:2]) for x in ev if x[2]>=str(today-timedelta(days=45)) and "|".join(x[:2]) not in shown]
-        L[38],L[39]=pick("absurd_calm_bank.txt","荒谬","auto_log.txt",ev if ev and k%3 else None).split("|")
+        L[38],L[39]=pick("life_absurd_bank.txt","荒谬","auto_log.txt",ev if ev and k%4==0 else None).split("|")
     elif not any(x[1]==str(k) and x[3]==cur for x in old if len(x)>3): open("auto_log.txt","a",encoding="utf-8").write(f"{datetime.now(ZoneInfo('Australia/Melbourne')):%Y-%m-%d %H:%M}|{k}|荒谬|{cur}\n")   # memories and odd thoughts off the face since 1 Jan 2027, 15:30
     if k%2: L[36]=pick("fm_inbox_bank.txt","收件箱","auto_log.txt")
     open("grid21b.txt","w",encoding="utf-8").write("\n".join(L)+"\n")
