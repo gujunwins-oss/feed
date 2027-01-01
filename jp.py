@@ -118,6 +118,7 @@ def pushy():
     gone=set(open("corner_removed.txt",encoding="utf-8").read().split()); bad+=[f"corner8_cn.txt: {x} (removed phrase)" for x in open("corner8_cn.txt",encoding="utf-8").read().split() if x in gone]
     gone={x.strip() for x in open("sports_never.txt",encoding="utf-8") if x[0]!="#"}
     L=open("grid21b.txt",encoding="utf-8").read().split(); bad+=[f"grid21b.txt line {n}: {L[n-1]} (sport)" for n in (26,36,39) if L[n-1] in gone]
+    L=open("grid21.txt",encoding="utf-8").read().split(); bad+=[f"grid21.txt line {n}: {L[n-1]} (gain or loss)" for n in (23,24) if re.search("还在|没丢|没走|照旧|依旧|如故|保住|照样|照长|在长|渐|成型",L[n-1])]
     return bad
 def auto_cells():
     # lines 27 and 33 of grid21.txt: the item shown longest ago; one per turn however often this script runs
