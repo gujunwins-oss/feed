@@ -1,5 +1,5 @@
-# 听风: prints ONLY videos due in this run (rule of 1 Jan 2027). Published 05:00-17:59 Melbourne -> due that evening, runs 18-21;
-# published 18:00-04:59 -> due next morning, runs 5-9. Otherwise "听风|NONE DUE". Optional argument: a Melbourne time, 2027-01-01T18:23, for tests.
+# All three channels: prints ONLY videos due in this run (rule of 1 Jan 2027). Published 05:00-17:59 Melbourne -> due that evening, runs 18-21;
+# published 18:00-04:59 -> due next morning, runs 5-9. Otherwise "<channel>|NONE DUE". Optional argument: a Melbourne time, 2027-01-01T18:23, for tests.
 # Prints the newest videos of the three channels he follows: channel|published UTC|title|first 300 characters of the description
 import subprocess,re,html,sys
 from datetime import datetime,timedelta
@@ -20,7 +20,7 @@ for n,c in C:
     shown=0
     for e in es:
         t=re.search(r"<title>(.*?)<",e); p=re.search(r"<published>(.*?)<",e); d=re.search(r"<media:description>(.*?)</media:description>",e,re.S)
-        if n=="听风" and not (p and due(p[1])): continue
+        if not (p and due(p[1])): continue
         shown+=1
         print("|".join([n,p[1][:16] if p else "",html.unescape(t[1]) if t else "",html.unescape(d[1])[:300].replace("\n"," ") if d else ""]))
     if es and not shown: print(n+"|NONE DUE")
