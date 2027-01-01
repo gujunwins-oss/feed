@@ -1,11 +1,4 @@
 # left|right|channel|video date|basis: title, description, or news (background fact from a news report, not the presenter's words)
-镓锗走私|流向日本|听风|2026-12-31|title
-伪报品名|骗许可证|听风|2026-12-31|news 163.com, qq.com
-私运九吨|老板十年|听风|2026-12-31|news 163.com, qq.com (9377 kg, ten years)
-两家日企|罚了五亿|听风|2026-12-31|news ifeng.com, sohu.com
-打的古巴|冲着俄国|听风|2026-12-28|title
-古巴还手|另有阳谋|听风|2026-12-29|title
-美国立法|荷兰照办|听风|2026-12-27|title
 武隆溶洞|千桌火锅|阿星|2026-12-23|description
 丰都鬼城|红油土鸡|阿星|2026-12-06|description
 涪陵榨菜|拿来烧鱼|阿星|2026-12-15|description
@@ -16,4 +9,3 @@
 战争机器|猛男归来|疯猫|2026-10-06|title
 皇牌空战|玩八十时|疯猫|2026-10-24|description
 全境封锁|中央公园|疯猫|2026-11-07|description
-人工智能|也有官僚|听风|2026-12-21|title
