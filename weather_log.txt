@@ -82,3 +82,4 @@
 2027-01-01 12:23|强晒涂霜|Open-Meteo: clear now (cloud 7%), cool breeze with gusts about 43 km/h, UV about 8.5 from 13:00 to 15:00; BOM not re-read
 2027-01-01 13:23|晃眼墨镜|Open-Meteo: cloud about 40%, 13:00 direct sun about 720 W/m2, UV about 8.5 into mid-afternoon; BOM: marine wind warning only
 2027-01-01 14:23|暴晒遮阳|Open-Meteo: cloud about 40-58%, UV about 8.4 at 14:00-15:00, direct sun about 625 W/m2 (no glare); BOM: marine wind warning only
+2027-01-01 20:23|晴空转凉|met.no: clear, cloud under 30%, about 18 degrees falling to 16 by 22:00, no rain; Open-Meteo over daily limit; no warning read

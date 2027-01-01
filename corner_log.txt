@@ -697,3 +697,5 @@
 2027-01-01 18:23|circle|清风明月/高枕无忧
 2027-01-01 19:23|circle|清静无为/诸邪退散
 2027-01-01 19:23|idiom|恬淡寡欲|single A|corner singles 动止咸宁/各安方位; grid pair 明月可人/清风披坐 (小窗幽记)
+2027-01-01 20:23|circle|一觉天明/心神安宁
+2027-01-01 20:23|idiom|清莹秀澈|single A|corner pair 不生不灭/不垢不净; grid singles 健康长寿/辟除妖恶

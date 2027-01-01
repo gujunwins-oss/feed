@@ -1,5 +1,71 @@
 [
  {
+  "time": "2027-01-01 20:23",
+  "day_type": "Friday 1 Jan 2027, New Year's Day public holiday; up",
+  "rules_file": "watch-face-rules.md (modified 2027-01-01 08:53Z) downloaded whole, ends with END OF RULES",
+  "health": {
+   "facets": "intervals.icu wellness 42 d, activities 28 d",
+   "finding": "three walks today, load well above usual -> gentle heart-and-lung relative from similar_bank; strength groups longest missed: glutes/back and push; walking minutes far above last week; last night deep sleep the longest of the past week; bedtime sleep box"
+  },
+  "weather": {
+   "source": "met.no fallback (Open-Meteo daily limit), Open-Meteo air quality",
+   "cell2": "晴空转凉 (clear, cooling, no rain)"
+  },
+  "calendar": {
+   "line1": "no events on either calendar; month name 苏狼窝月 from world_cal.py (1st of month)"
+  },
+  "searches": [
+   {
+    "area": "channels",
+    "query": "channel_feed.py",
+    "used": null,
+    "rejected_because": "听风 13:51 shown at 18:23; others none due"
+   },
+   {
+    "area": "very big news",
+    "query": "world news January 1 2027",
+    "top_results": [
+     "nothing dated today"
+    ],
+    "used": null,
+    "rejected_because": "nothing found"
+   }
+  ],
+  "thoughts": {
+   "fresh": "plot 铁杵, story ghost clock-in, parallel world sleep savings, poem evening breeze, angel dictionary pillow, pet line (银 via water)",
+   "library": "corner pair 不生不灭/不垢不净 (heart sutra), grid singles 健康长寿/辟除妖恶; absurd pair left to jp.py"
+  },
+  "corner": {
+   "circle": [
+    "一觉天明",
+    "心神安宁"
+   ],
+   "corner8": "不生不灭 / 不垢不净",
+   "corner1": "咄宁",
+   "idiom": "清莹秀澈",
+   "pet": "空灵小银",
+   "pet_line": "水说你困"
+  },
+  "scores": [
+   {
+    "item": "face cells",
+    "score": ">=4",
+    "replaced": "倒箭/快乐婴儿 (recent), 拖鞋并排 (30-day), 嫦娥/后羿 (shown today), 肯 (shown today)"
+   }
+  ],
+  "checks": {
+   "40_lines_each_4_cjk": true,
+   "no_traditional": true,
+   "no_repeat_today_same_cell": true,
+   "no_ba_fillers": true,
+   "privacy": true,
+   "jp_py": true,
+   "title_test": true,
+   "information_test": true,
+   "one_spirit": true
+  }
+ },
+ {
   "time": "2027-01-01 19:23",
   "day_type": "Friday 1 Jan 2027, New Year's Day public holiday; up",
   "rules_file": "watch-face-rules.md (modified 2027-01-01 08:22Z) downloaded whole, ends with END OF RULES",
@@ -4012,122 +4078,6 @@
    "jp_py": true,
    "title_test": true,
    "thin_bank_topped_up": "friends_bank +1, work_facts_bank +1"
-  }
- },
- {
-  "time": "2026-12-29T21:23:00Z (08:23 run)",
-  "day_type": "Wednesday, family holiday; UP (baby woke 07:45, logs from 07:58; last night's sleep synced)",
-  "rules_file": "watch-face-rules.md (modified 2026-12-29 06:14Z) downloaded whole, ends with END OF RULES",
-  "health": {
-   "facets": "last night about 6.97 h asleep, sleep score 74 (28-day mean 70), fell asleep late (22:20); readiness 89; HRV 7-day 44 vs 29 week before; resting HR yesterday 58 vs 28-day 64; steps 7-day +47%; baevsky stress index 7-day -7%; last 7 days 0 min at or above 120 bpm on walks; no strength since 19 Dec; CTL 5.6 vs 42-day peak 8.6",
-   "finding": "睡足七时 (sleep verdict), 适合冲坡 (recovered and walks too easy; 18 degrees), 入睡太晚, 心率回落; trend 压力渐降"
-  },
-  "weather": {
-   "source": "Open-Meteo daily limit after a 20 s retry -> met.no: partly cloudy, wind 31-33 km/h, light showers about 12-14h and 16h; air us_aqi about 22; pollen not readable; BOM: marine wind warning only",
-   "cell2": "午间阵雨",
-   "cell34": "午前出门"
-  },
-  "calendar": {
-   "personal": "Google iCal read: no events 30 Dec-1 Jan; date cell 波斯初九 (Persian 1405/10/9, computed)",
-   "work": "Outlook iCal read: no events"
-  },
-  "work": {
-   "cell25": "only important mail is the co-author draft already shown today -> leadership finding 共享领导"
-  },
-  "line3": "hour 8 even: temple lot asakusa 浅草大吉 (computed by the rule's hash)",
-  "deals": "first run after up: shopping list has no 等打折 lines; Wednesday 【缺】 check: specials pages unreadable -> no deal; OzBargain front page: nothing half price in his kinds -> when-to-buy 八月暖炉",
-  "searches": [
-   {
-    "area": 2,
-    "query": "world news December 30 2026 markets oil",
-    "top_results": [
-     "rttnews oil dip",
-     "newsquawk Dec 21"
-    ],
-    "used": null,
-    "rejected_because": "no rate decision, 3% day or life-changing story"
-   },
-   {
-    "area": 5,
-    "query": "isometric CRPG news December 30 2026",
-    "top_results": [
-     "Revenge of the Firstborn",
-     "Owlcat isometric sale"
-    ],
-    "used": null,
-    "rejected_because": "older or shown"
-   },
-   {
-    "area": 5,
-    "query": "RPG PC game announced release date December 30 2026",
-    "top_results": [
-     "Vonimir 18 Jan (shown)",
-     "Tainted Grail spring 2027 (shown)"
-    ],
-    "used": null,
-    "rejected_because": "shown within 14 days or undated"
-   },
-   {
-    "area": "ai",
-    "query": "AI model launch announced December 29 2026 OR December 30 2026",
-    "top_results": [
-     "fourweekmba Dec releases",
-     "thursdai Dec releases"
-    ],
-    "used": null,
-    "rejected_because": "all within 7 days already shown"
-   },
-   {
-    "area": "work",
-    "query": "professor tenure OR academic pay university news December 2026",
-    "top_results": [
-     "Oldenburg ten professorships (undated)"
-    ],
-    "used": null,
-    "rejected_because": "no dated item within 14 days"
-   },
-   {
-    "area": "deals",
-    "query": "Woolworths Coles half price specials 30 December 2026",
-    "top_results": [
-     "grocerize half-price pages (unreadable)"
-    ],
-    "used": null,
-    "rejected_because": "could not confirm"
-   }
-  ],
-  "thoughts": {
-   "fresh": "poem 恐龙围兜/兜住晨光; story 灯塔守夜/船在看他; plot 完璧归赵/快递保价; parallel 影子会饿/正午最瘦; 套话翻译 马上就好/再等半天; 冷眼 外卖准时/骑手在跑; 怪念头 (photo moment 08:14) 温水洗脸/脸先醒了",
-   "library": "反向鸡汤 高处房贵; 墨菲 胶带无头; sky 彩虹外红/里圈是紫 (showers with sun today)"
-  },
-  "corner": {
-   "circle": [
-    "神清气爽",
-    "百无禁忌"
-   ],
-   "corner8": "千岩竞秀 / 万壑争流 (pair)",
-   "grid_mantra": "精神抖擞 / 遍照金刚 (singles)",
-   "corner1": "醒暖",
-   "idiom": "星行夜归",
-   "explanation": "早出晚归",
-   "pet": "阴弗利萨 (Frieza, Dragon Ball; card in 档案-01)",
-   "pet_line": "猴子才懒"
-  },
-  "scores": [
-   {
-    "item": "all content cells",
-    "score": ">=4",
-    "replaced": "抛砖引玉 -> 反客为主 (拋 missing in Japanese font); many first picks inside repeat windows"
-   }
-  ],
-  "checks": {
-   "40_lines_each_4_cjk": true,
-   "no_traditional": true,
-   "no_repeat_today_same_cell": true,
-   "no_ba_fillers": true,
-   "privacy": true,
-   "jp_py": true,
-   "festival_table_beyond_30_days": true
   }
  }
 ]
