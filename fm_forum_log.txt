@@ -97,3 +97,4 @@
 2027-01-01|门将出击|classic tactic idea (sweeper keeper rushes out to close down through balls); no dated FM tactic post searched this run|classic
 2027-01-01|伪九回撤|classic tactic idea (false nine drops deep to pull a centre-back out); no FM tactic post within 14 days searched this run|classic
 2027-01-01|二点争抢|classic tactic idea (fight for second balls after long balls and clearances); no dated FM tactic post searched this run|classic
+2027-01-01|快速转换|classic tactic idea (counter the moment the ball is won); no dated FM tactic post searched this run|classic

@@ -1,5 +1,81 @@
 [
  {
+  "time": "2027-01-01 11:23",
+  "day_type": "Friday 1 Jan 2027, New Year's Day public holiday; up",
+  "rules_file": "watch-face-rules.md (modified 2026-12-31 07:25Z) downloaded whole, ends with END OF RULES",
+  "health": {
+   "facets": "intervals.icu wellness 42 d, activities 28 d, streams of 4 recent walks, against his own baselines; figures kept out of this public file",
+   "finding": "late-morning walk was the brisk-est this week (about ten minutes at 120 bpm or more); heart-rate variability below last week's level -> easy afternoon; last night's sleep steady; no strength work for about two weeks; trend: weekly activity minutes up sharply"
+  },
+  "weather": {
+   "source": "Open-Meteo forecast and air quality; BOM marine only",
+   "cell2": "刺眼墨镜 (glare turn; UV was shown last run)"
+  },
+  "calendar": {
+   "line1": "no calendar events; no new work mail; month-name turn of the 1st: 苏狼窝月 (world_cal.py)"
+  },
+  "searches": [
+   {
+    "area": "channels",
+    "query": "channel_feed.py",
+    "used": "no unshown video in 24 h; turn 听风 -> 打的古巴/冲着俄国 (12.28 title)"
+   },
+   {
+    "area": "game",
+    "query": "game_feeds.py",
+    "used": "old game pick 梦幻之星"
+   },
+   {
+    "area": "retirement place",
+    "query": "澎湖 七美 双心石沪",
+    "used": "台湾澎湖/双心石沪"
+   },
+   {
+    "area": "idiom synonym",
+    "query": "停云落月 zdic",
+    "used": "zdic 停 page gloss read"
+   },
+   {
+    "area": "gmail",
+    "query": "inbox 1 day",
+    "used": "no new important work mail"
+   }
+  ],
+  "thoughts": {
+   "fresh": "虚惊一场, 天使词典, 理想日子, 道家鸡汤, 奇怪念头 (moment 09:02), plot, parallel world, story, poem, serial ep 8, pet line",
+   "library": "grid pair 天上清光/人间和气, corner singles 大美不言/丹田通畅, calm_pick 河边摸鱼"
+  },
+  "corner": {
+   "circle": [
+    "心宽体健",
+    "身轻如燕"
+   ],
+   "corner8": "大美不言 / 丹田通畅 (singles)",
+   "corner1": "龘松",
+   "idiom": "月明千里",
+   "explanation": "停云落月",
+   "pet": "雷舒史密",
+   "pet_line": "陪闺女玩"
+  },
+  "scores": [
+   {
+    "item": "face cells",
+    "score": ">=4",
+    "replaced": "three characters missing from the Japanese font reworded (够, 踮, 翱); cloud images thinned so only the sky cell and the parallel world use them; 面 -> 麺 fixed by hand in the scene pair"
+   }
+  ],
+  "checks": {
+   "40_lines_each_4_cjk": true,
+   "no_traditional": true,
+   "no_repeat_today_same_cell": true,
+   "no_ba_fillers": true,
+   "privacy": true,
+   "jp_py": true,
+   "title_test": true,
+   "information_test": true
+  }
+ },
+ {
   "time": "2027-01-01 10:23",
   "day_type": "Friday 1 Jan 2027, New Year's Day public holiday; up (breakfast logged)",
   "rules_file": "watch-face-rules.md (modified 2026-12-31 07:25Z) downloaded whole, ends with END OF RULES",
@@ -4390,94 +4466,6 @@
    "title_test": true,
    "thin_bank_topup": false,
    "all_health_files_read": false
-  }
- },
- {
-  "time": "2026-12-29T05:23:00Z (16:23 run)",
-  "day_type": "Tuesday home day (family holiday); up",
-  "rules_file": "watch-face-rules.md (modified 2026-12-29 04:32Z) downloaded whole, ends with END OF RULES",
-  "health": {
-   "facets": "last night about 6.9 h asleep; 75-minute walk this morning; HRV 30; 7-day sleep -9.5% vs week before; steps 7-day +12%",
-   "finding": "enough walking for a 39-degree day -> no more training; sleep down -> lights out at nine"
-  },
-  "weather": {
-   "source": "Open-Meteo + air quality (us_aqi about 32); BOM: marine wind warning only",
-   "cell2": "阳光刺眼 (glare; heat and wind already shown today)",
-   "cell34": "屋里等凉 (cool change due about 18:00)"
-  },
-  "calendar": {
-   "personal": "no event due; date cell 冬月廿一 (lunar 11/21, computed)",
-   "work": "no events"
-  },
-  "work": {
-   "gmail_48h": "only the co-author thread already shown 05:23 -> leadership finding 个高吃香"
-  },
-  "line3": "hour 16 even -> retirement place 肇庆星湖 (CN, not the country of the previous place)",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric RPG news December 28 2026",
-    "top_results": [
-     "RPGamer round-up 13-20 Dec",
-     "turnbasedlovers 2027 list"
-    ],
-    "used": null,
-    "rejected_because": "nothing new within 3 days not shown"
-   },
-   {
-    "area": "ai",
-    "query": "AI model release announced December 29 2026",
-    "top_results": [
-     "fourweekmba December releases",
-     "thursdai.news December"
-    ],
-    "used": null,
-    "rejected_because": "no unshown release confirmed within 7 days"
-   }
-  ],
-  "thoughts": {
-   "fresh": "poem 风扯床单/想去远方; 怪念头 热风扑面/像吹风机; 冷眼 高温预警/电费暗笑; 定律 布兰多利/辟谣更难; 反向鸡汤 勤劳致累; 墨菲 晾衣就刮; pet line 热浪亦空",
-   "library": "story 招聘启事/写着我岗; plot 精卫填海/承包工程; parallel 颜色限购/彩虹涨价; sky 离地越远/影子越虚"
-  },
-  "corner": {
-   "circle": [
-    "无病息灾",
-    "宁静致远"
-   ],
-   "corner8": "自在安乐/清炁上腾 (singles)",
-   "grid_zhenyan": "得了也好/失了也好 (pair)",
-   "corner1": "啸闲",
-   "idiom": "水木清华",
-   "explanation": "园景清秀",
-   "pet": "闭目沙加",
-   "pet_line": "热浪亦空"
-  },
-  "scores": [
-   {
-    "item": "all 80 cells",
-    "score": ">=4",
-    "replaced": "走够别练, 聪明不够, 电费偷笑, 区域盯防 (characters missing in Japanese font or tactic within window) -> 走足别练, 个高吃香, 电费暗笑, 中路渗透"
-   }
-  ],
-  "checks": {
-   "grid21_40x4": true,
-   "grid21b_40x4": true,
-   "corner_shapes": true,
-   "pair_files": true,
-   "big_files": true,
-   "simplified": true,
-   "no_dup_cells": true,
-   "no_latin_digits_secrets": true,
-   "privacy_scan": true,
-   "no_same_day_repeat": true,
-   "searches_logged": true,
-   "pairs_10_apart": true,
-   "japanese_font": true,
-   "names_on_retired_cells": true,
-   "title_test": true,
-   "thin_bank_topup": false,
-   "all_health_files_read": false,
-   "sky_bank_created": true
   }
  }
 ]
