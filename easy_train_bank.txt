@@ -85,3 +85,22 @@
 睡个好觉|深睡变长|实|deep sleep up on the week before
 推车看海|步数自涨|实|steps up on the week before
 晒晒太阳|压力在降|实|stress down on the week before
+走走老街|摄氧量涨|实|vo2max above its value 28 days ago
+推车上坡|摄氧在升|实|vo2max above its value 28 days ago
+跳跳海浪|心肺变强|实|vo2max or ctl above its value 28 days ago
+闲逛半天|体能在涨|实|ctl above its value 14 days ago
+睡到天亮|静息心低|实|restingHR 7-day mean below the 28-day mean
+听着海声|心率在降|实|restingHR 7-day mean below the 28-day mean
+梦里散步|睡眠心慢|实|avgSleepingHR 7-day mean below the 28-day mean
+打个呼噜|变异涨了|实|hrv 7-day mean above the 28-day mean
+抱娃入睡|变异走高|实|hrv 7-day mean above the 28-day mean
+慢慢呼气|呼吸变慢|实|respiration 7-day mean below the 28-day mean, both in the normal range
+开窗睡觉|血氧很好|实|spO2 last night 96 or more
+做了好梦|梦睡变长|实|REMSleep 7-day mean above the week before
+早早上床|睡得变长|实|sleepSecs 7-day mean above the week before
+关灯听雨|睡分涨了|实|sleepScore 7-day mean above the week before
+睡个懒觉|深睡多了|实|DeepSleep last night above the 28-day mean
+发呆一天|疲劳退了|实|atl below its value 7 days ago
+陪米喝茶|压力变轻|实|baevskySI 7-day mean below the 28-day mean
+歇足两天|状态满格|实|readiness or recovery today at the top of its last 28 days
+带娃闲逛|快走多了|实|minutes at 120 bpm or more, 7 days above the 7 before
