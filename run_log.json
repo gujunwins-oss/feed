@@ -1,5 +1,70 @@
 [
  {
+  "time": "2027-01-01 17:23",
+  "day_type": "Friday 1 Jan 2027, New Year's Day public holiday; up",
+  "rules_file": "watch-face-rules.md (modified 2027-01-01 06:10Z) downloaded whole, ends with END OF RULES",
+  "health": {
+   "facets": "intervals.icu wellness 42 d and activities 28 d against his own baselines",
+   "finding": "no core or hill session in 14 days -> core as the lesson; two walks today, load above usual -> easy half hour; VO2 max trend down over the month (line 15); evening low hour for sleep box"
+  },
+  "weather": {
+   "source": "Open-Meteo forecast and air quality; BOM warnings (marine only)",
+   "cell2": "傍晚放晴 (nothing to act on; cloud clearing toward evening)"
+  },
+  "calendar": {
+   "line1": "no events on either calendar; month name of the 1st: 捷结冰月 (world_cal.py)"
+  },
+  "searches": [
+   {
+    "area": "channels",
+    "query": "channel_feed.py",
+    "used": "no video due (outside windows)"
+   },
+   {
+    "area": "very big news",
+    "query": "world news January 1 2027",
+    "top_results": [
+     "no dated result for today"
+    ],
+    "used": null,
+    "rejected_because": "nothing found"
+   }
+  ],
+  "thoughts": {
+   "fresh": "walk, plot, parallel world, story, poem, angel dictionary, pet line, sky",
+   "library": "corner singles 流霞散光/心花怒放, grid pair 轻案绳床/寻常福地"
+  },
+  "corner": {
+   "circle": [
+    "海阔天空",
+    "随遇而安"
+   ],
+   "corner8": "流霞散光 / 心花怒放 (singles)",
+   "corner1": "关和",
+   "idiom": "水佩风裳",
+   "pet": "安娜威廉",
+   "pet_line": "唇色配霞"
+  },
+  "scores": [
+   {
+    "item": "face cells",
+    "score": ">=4",
+    "replaced": "睡前一套 -> 铺垫慢做 (two 睡前 side by side); plot picks 唐僧/叶公/刻舟 used within 12 days"
+   }
+  ],
+  "checks": {
+   "40_lines_each_4_cjk": true,
+   "no_traditional": true,
+   "no_repeat_today_same_cell": true,
+   "no_ba_fillers": true,
+   "privacy": true,
+   "jp_py": true,
+   "title_test": true,
+   "information_test": true,
+   "one_spirit": true
+  }
+ },
+ {
   "time": "2027-01-01 16:23",
   "day_type": "Friday 1 Jan 2027, New Year's Day public holiday; up",
   "rules_file": "watch-face-rules.md (modified 2027-01-01 05:17Z) downloaded whole, ends with END OF RULES",
@@ -4146,124 +4211,6 @@
     "item": "all 80 cells",
     "score": ">=4",
     "replaced": "many first picks inside repeat windows (日挂中天, 生息之地, 幸福之路, 四五一阵, 玉米正甜, 鲷鱼当季, 晨光赤脚 image, 影子先走 clashed with sky cell); 徳洛麗糸 hand-corrected to 徳洛麗絲 in pair21/big21"
-   }
-  ],
-  "checks": {
-   "grid21_40x4": true,
-   "grid21b_40x4": true,
-   "corner_shapes": true,
-   "pair_files": true,
-   "big_files": true,
-   "simplified": true,
-   "no_same_day_repeat": true,
-   "no_latin_digits_secrets": true,
-   "privacy_scan": true,
-   "searches_logged": true,
-   "japanese_font": true,
-   "names_on_retired_cells": true,
-   "title_test": true,
-   "thin_bank_topup": false,
-   "sky_bank_three_new": false,
-   "all_health_files_read": false,
-   "pet_profile_card_read": true
-  }
- },
- {
-  "time": "2026-12-29T18:23:00Z (05:23 run)",
-  "day_type": "Wednesday, family holiday; NOT up yet (no log entry today after 04:00, no sleep synced, no steps)",
-  "rules_file": "watch-face-rules.md (modified 2026-12-29 06:14Z) downloaded whole, ends with END OF RULES",
-  "health": {
-   "facets": "no sleep for last night yet; 7-day sleep about 7.06 h vs 7.24 h week before (-2.5%, flat); sleep score 7-day 72 vs 64 (+12%); resting HR 62.7 vs 60.7 (flat); steps 7-day +24%; yesterday 75-minute walk, 0 min at or above 120 bpm, 24 min at or above 100; no strength since 19 Dec",
-   "finding": "walk too easy -> hill session today (max about 18 degrees); recovery fine; sleep slightly short this week; trend 睡眠变好 (sleep score)"
-  },
-  "weather": {
-   "source": "Open-Meteo daily limit exceeded -> met.no fallback (wind 28-35 km/h, partly cloudy, light showers about 13-14h); BOM: marine wind warning only; air us_aqi about 21",
-   "cell2": "多云有风",
-   "cell34": "早上出门"
-  },
-  "calendar": {
-   "personal": "Google iCal refused (Google 'Sorry' page); Calendar connector: no events 30 Dec - 1 Jan; date cell 冬月廿二 (lunar 11/22, computed)",
-   "work": "Outlook iCal read: no events"
-  },
-  "work": {
-   "cell25": "unreplied co-author draft mail (28 Dec) -> 初稿待看"
-  },
-  "line3": "hour 5 odd: no new 听风的蚕 video since 12.29; no rate decision, 3% market day or world story passes -> retirement place 希腊科孚 (GR, after CN)",
-  "searches": [
-   {
-    "area": 2,
-    "query": "news December 30 2026",
-    "top_results": [
-     "no dated 30 Dec items"
-    ],
-    "used": null,
-    "rejected_because": "nothing passes the bar"
-   },
-   {
-    "area": 5,
-    "query": "isometric RPG CRPG news announced this week December 2026",
-    "top_results": [
-     "RPGamer round-ups Dec 6-20",
-     "Revenge of the Firstborn",
-     "Calame"
-    ],
-    "used": null,
-    "rejected_because": "older than 3 days or shown within 14 days"
-   },
-   {
-    "area": "ai",
-    "query": "AI model launch announced December 29 2026",
-    "top_results": [
-     "fourweekmba Dec releases",
-     "thursdai Dec releases"
-    ],
-    "used": null,
-    "rejected_because": "all within 7 days already shown"
-   },
-   {
-    "area": "fm",
-    "query": "Football Manager 26 tactic shared December 2026 FM Scout",
-    "top_results": [
-     "FM Scout FM26 tactics index",
-     "Epic store FM26 tactics article"
-    ],
-    "used": null,
-    "rejected_because": "no dated post within 14 days confirmed; classic formation 二三五阵"
-   },
-   {
-    "area": "video",
-    "query": "youtube @zhuweiyi videos",
-    "top_results": [
-     "12.29 古巴会还手吗",
-     "12.28 美国打击古巴"
-    ],
-    "used": null,
-    "rejected_because": "already considered 29 Dec"
-   }
-  ],
-  "thoughts": {
-   "fresh": "poem 海鸥衔着/第一缕光; 冷眼 烟花十秒/清洁一夜; 广告真相 跨年特惠/年年都有; 反向鸡汤 多劳多扣; 墨菲 排队最慢 (single-cell banks all inside 14 days)",
-   "library": "plot 梁祝没死/合伙开店; parallel 电梯横走/直达海边; story 刺客到了/目标请假; sky 半亩方塘/天光云影; 怪念头 黄瓜身上/九成是水",
-   "live": "none"
-  },
-  "corner": {
-   "circle": [
-    "福生无量",
-    "东方既白"
-   ],
-   "corner8": "一炁初分 / 时和岁丰 (singles)",
-   "grid_zhenyan": "云生片片/雨点霏霏 (pair, 五灯会元)",
-   "corner1": "起素",
-   "idiom": "却行求前",
-   "explanation": "倒退求进",
-   "pet": "木超级球 (Superball, Sam & Max; card in 档案-04)",
-   "pet_line": "闹钟止步"
-  },
-  "scores": [
-   {
-    "item": "all 80 cells",
-    "score": ">=4",
-    "replaced": "many first picks inside repeat windows (东京教父, 秘密特工, 我仍在此, 隔岸观火, 抛砖引玉 not in Japanese font, and others)"
    }
   ],
   "checks": {
