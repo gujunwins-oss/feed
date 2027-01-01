@@ -11,13 +11,14 @@ B=[1,2,3,32,4,5,11,12,13,15,25,21,24,23,31,22,33,34,14,30,6,16,7,17,8,18,10,20,9
 # 31 Dec 2026, 16:51 (his decision): bottom box 6 = 世界角落, a scene pair (lines 28 and 29 of grid21b.txt) that jp.py fills from scene_bank.txt.
 # 31 Dec 2026, 16:12 (his decision): top box 8 = 食 beside 色. Left half: 新菜 (32), 健康真理 (31), 吃的诀窍 (35) and 养生饮品 (27) take turns, a drink every other time.
 # Right half: 红灯夜话 (33). jp.py itself fills lines 27 and 33 from drink_bank.txt and redlight_bank.txt (auto_cells); the task only writes their names.
+# 1 Jan 2027, 15:04 (his decision): top box 8 = food on the left, drinks on the right, no red-light cell; lines 23/24 show only true health rises.
 # 1 Jan 2027 (his request): lines 23/24 are ONE pair from easy_train_bank.txt (随便练练|满身肌肉), in turn with 健康趋势 beside 健康数据 3.
 # 12-box layout. ("t",n) = line n of grid21.txt, ("b",n) = line n of grid21b.txt.
 # half = one cell or a list that takes turns; a box given as [ (left,right), ... ] takes turns as whole pairs.
 t=lambda n:("t",n)
 b=lambda n:("b",n)
 BIG_T=[(t(1),t(2)),(t(3),t(4)),(t(9),t(19)),(t(29),t(39)),
- (t(11),t(12)),[(t(15),t(13)),(t(23),t(24))],(t(21),[t(22),t(25)]),([t(32),t(27),t(31),t(27),t(32),t(27),t(35)],t(33)),
+ (t(11),t(12)),[(t(15),t(13)),(t(23),t(24))],(t(21),[t(22),t(25)]),([t(32),t(35),t(32),t(31)],t(27)),
  (t(10),t(20)),(t(8),t(18)),
  (t(26),t(36)),(t(30),t(40))]
 BIG_B=[(t(7),t(17)),(t(6),t(16)),(b(4),b(5)),(t(28),t(38)),
@@ -127,14 +128,14 @@ def auto_cells():
     # lines 27 and 33 of grid21.txt: the item shown longest ago; one per turn however often this script runs
     import random
     L=open("grid21.txt",encoding="utf-8").read().split()
-    k=turn(); left=BIG_T[7][0]
-    for n,bank,log in ((27,"drink_bank.txt","drink_log.txt"),(33,"redlight_bank.txt","redlight_log.txt")):
+    k=turn()
+    L[32]="红灯夜话"   # off the face since 1 Jan 2027
+    for n,bank,log in ((27,"drink_bank.txt","drink_log.txt"),):
         rows=[l.rstrip("\n").split("|") for l in open(bank,encoding="utf-8") if l.strip() and l[0]!="#"]
         seen=[l.rstrip("\n").split("|") for l in open(log,encoding="utf-8")] if os.path.exists(log) else []
-        on=n==33 or left[k%len(left)]==t(27)   # a drink that is not on the face this turn is not used up
+        on=True
         if seen and (seen[-1][1]==str(k) or not on): L[n-1]=seen[-1][2]; continue
         last={x[2]:i for i,x in enumerate(seen)}
-        if n==33: rows=[x for x in rows if x[1]=="地"]   # districts only (his decision, 31 Dec 2026, 17:28)
         o=sorted((x[0] for x in rows),key=lambda x:last.get(x,-1))
         fresh=[x for x in o if x not in last]
         L[n-1]=random.choice(fresh or o[:max(1,len(o)//4)])
