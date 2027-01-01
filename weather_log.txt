@@ -79,3 +79,4 @@
 2027-01-01 09:23|雨后防晒|met.no fallback (Open-Meteo daily limit): light shower now (0.1 mm) then dry, cloud 91% clearing to 33% by 12:00, clear-sky UV 8-11 from 11:00; no BOM land warning
 2027-01-01 10:23|午晒戴帽|met.no fallback (Open-Meteo daily limit): dry, cloud 78-91% thinning to 33% by 12:00, clear-sky UV 8-11 from 11:00, wind about 25 km/h; BOM: marine wind warning only
 2027-01-01 11:23|刺眼墨镜|Open-Meteo: clear now (cloud 4%), 13:00 direct sun about 720 W/m2 with 34% cloud, UV about 8.5 at 13:00; BOM: marine wind warning only
+2027-01-01 12:23|强晒涂霜|Open-Meteo: clear now (cloud 7%), cool breeze with gusts about 43 km/h, UV about 8.5 from 13:00 to 15:00; BOM not re-read

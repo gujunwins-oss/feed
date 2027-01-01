@@ -152,3 +152,5 @@
 2027-01-01 10:23|元旦休市|https://www.financecalendar.com/event/asx-new-year-s-day-2027/
 2027-01-01 11:23|台湾澎湖/双心石沪|https://touch.travel.qunar.com/poi/8458623 ; https://www.cw.com.tw/article/5116694
 2027-01-01 11:23|月明千里/停云落月|chengyu.txt gloss (月明千里: 友人或恋人相隔遥远); https://www.zdic.net/hans/停 (停云落月: 在信中表示对友人的思慕)
+2027-01-01 12:23|戈佐海岛/海蚀盐田|https://visitgozo.com/places/salt-pans/ ; https://atlasobscura.com/places/xwejni-salt-pans
+2027-01-01 12:23|实获我心/先得我心|https://www.zdic.net/hans/实获我心 ; https://www.zdic.net/hans/先得我心 (both: someone says exactly what I think)

@@ -116,3 +116,4 @@
 2027-01-01 09:23|channels|feeds read: no video in 24h not shown; turn 年轻风向 -> 吃谷过年/周边年货 (youth_bank G)
 2027-01-01 10:23|channels|feeds read: no video in 24h not shown; turn AI tip -> 别问能否/直接说改
 2027-01-01 11:23|channels|feeds read: no video in 24h not shown; turn 听风 -> bank point 打的古巴/冲着俄国
+2027-01-01 12:23|channels|feeds read: no video in 24h not shown; turn 疯猫 -> bank point 全境封锁/中央公园

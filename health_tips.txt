@@ -306,3 +306,4 @@
 2027-01-01|31|日行八千|walk about 8,000 steps a day|10-health-core.md strong item 3 (天天动, 8,000-10,000 steps a day; least recently shown strong idea)
 2027-01-01|31|白米掺糙|mix brown rice into white rice; strong item 1 of 10-health-core (whole foods, more whole grains)|10-health-core.md strong item 1
 2027-01-01|31|常吃坚果|eat a handful of unsalted nuts regularly|10-health-core.md strong item 1 (nuts: Adventist and Golestan cohorts, PREDIMED)
+2027-01-01|31|全家同桌|和家人一起坐下吃饭|10-health-core 强 item 5 (relationships, eating together); all strong items inside 14 days, least recently shown chosen

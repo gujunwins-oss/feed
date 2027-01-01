@@ -27,7 +27,7 @@
 科英布拉|Coimbra|PT|10.1|22.0|8.4|蝙蝠护书|https://www.smithsonianmag.com/smart-news/bats-act-as-pest-control-at-two-old-portuguese-libraries-9950711/
 亚速尔岛|Ponta Delgada|PT|14.9|22.8|0.0|火山温泉|
 瓦莱塔城|Valletta|MT|13.7|28.1|6.0|石头古都|
-戈佐海岛|Victoria|MT|14.0|26.1|0.0|海蚀盐田|
+戈佐海岛|Victoria|MT|14.0|26.1|0.0|海蚀盐田|https://visitgozo.com/places/salt-pans/
 圣雷莫城|Sanremo|IT|9.1|25.6|0.2|鲜花歌节|
 陶尔米纳|Taormina|IT|10.5|27.7|8.6|剧场火山|
 索伦托镇|Sorrento|IT|10.2|26.7|3.4|柠檬悬崖|https://charmingitaly.com/article/lemons-sorrento-amalfi-coast

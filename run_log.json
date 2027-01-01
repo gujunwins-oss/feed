@@ -1,5 +1,81 @@
 [
  {
+  "time": "2027-01-01 12:23",
+  "day_type": "Friday 1 Jan 2027, New Year's Day public holiday; up",
+  "rules_file": "watch-face-rules.md (modified 2026-12-31 07:25Z) downloaded whole, ends with END OF RULES",
+  "health": {
+   "facets": "intervals.icu wellness 42 d, activities 28 d, streams of 5 recent walks, against his own baselines; figures kept out of this public file",
+   "finding": "two walks already today (the second one easy); heart-rate variability below last week's level -> easy afternoon; last night the best sleep score of the week; no strength work lately -> wall sit; trend: stress index down week on week"
+  },
+  "weather": {
+   "source": "Open-Meteo forecast and air quality",
+   "cell2": "强晒涂霜 (UV 8+ from 13:00; glare shown last run)"
+  },
+  "calendar": {
+   "line1": "no calendar events; no new important mail since the three items shown earlier today; month-name turn of the 1st: 波伐木月 (world_cal.py)"
+  },
+  "searches": [
+   {
+    "area": "channels",
+    "query": "channel_feed.py",
+    "used": "no unshown video in 24 h; turn 疯猫 -> 全境封锁/中央公园"
+   },
+   {
+    "area": "game",
+    "query": "game_feeds.py",
+    "used": "old game pick 成龙踢馆"
+   },
+   {
+    "area": "retirement place",
+    "query": "Gozo Xwejni salt pans",
+    "used": "戈佐海岛/海蚀盐田"
+   },
+   {
+    "area": "idiom synonym",
+    "query": "实获我心 先得我心 zdic",
+    "used": "both zdic pages found"
+   },
+   {
+    "area": "gmail",
+    "query": "inbox 1 day",
+    "used": "no new important work mail"
+   }
+  ],
+  "thoughts": {
+   "fresh": "虚惊一场, 天使词典, 理想日子, 偏偏顺利, 奇怪念头, plot, parallel world, story, poem, serial ep 9, pet line",
+   "library": "corner pair 扫石弹琴/卷帘看鹤, grid singles 万福金安/悠闲自在, calm_pick 马站房顶"
+  },
+  "corner": {
+   "circle": [
+    "平安喜乐",
+    "惠风和畅"
+   ],
+   "corner8": "扫石弹琴 / 卷帘看鹤 (pair)",
+   "corner1": "罡晴",
+   "idiom": "实获我心",
+   "explanation": "先得我心",
+   "pet": "冷硬严良",
+   "pet_line": "胡子刮了"
+  },
+  "scores": [
+   {
+    "item": "face cells",
+    "score": ">=4",
+    "replaced": "够 missing from the Japanese font, 今日走够 -> 今日走足; contact changed so it does not repeat a line shown on 30 Dec"
+   }
+  ],
+  "checks": {
+   "40_lines_each_4_cjk": true,
+   "no_traditional": true,
+   "no_repeat_today_same_cell": true,
+   "no_ba_fillers": true,
+   "privacy": true,
+   "jp_py": true,
+   "title_test": true,
+   "information_test": true
+  }
+ },
+ {
   "time": "2027-01-01 11:23",
   "day_type": "Friday 1 Jan 2027, New Year's Day public holiday; up",
   "rules_file": "watch-face-rules.md (modified 2026-12-31 07:25Z) downloaded whole, ends with END OF RULES",
@@ -4349,103 +4425,6 @@
     "item": "all 80 cells",
     "score": ">=4",
     "replaced": "many bank picks already shown within windows swapped; 聪明不够 reworded to 智力非王 (够 not in Japanese font); kanji fixed 丁醜->丁丑, 九竜->九龍"
-   }
-  ],
-  "checks": {
-   "grid21_40x4": true,
-   "grid21b_40x4": true,
-   "corner_shapes": true,
-   "pair_files": true,
-   "big_files": true,
-   "simplified": true,
-   "no_dup_cells": true,
-   "no_latin_digits_secrets": true,
-   "privacy_scan": true,
-   "no_same_day_repeat": true,
-   "searches_logged": true,
-   "pairs_10_apart": true,
-   "japanese_font": true,
-   "names_on_retired_cells": true,
-   "title_test": true,
-   "thin_bank_topup": false,
-   "all_health_files_read": false
-  }
- },
- {
-  "time": "2026-12-29T06:23:00Z (17:23 run)",
-  "day_type": "Tuesday home day (family holiday); up",
-  "rules_file": "watch-face-rules.md (modified 2026-12-29 06:14Z) downloaded whole, ends with END OF RULES",
-  "health": {
-   "facets": "last night about 6.9 h asleep; 75-minute walk this morning; HRV 30; 7-day sleep -9.5% vs week before; resting HR 7-day +2% (flat)",
-   "finding": "walked enough today; sleep down -> asleep by nine; hydrate after heat"
-  },
-  "weather": {
-   "source": "Open-Meteo + air quality (us_aqi about 33); BOM severe weather warning for Central district in force",
-   "cell2": "大风预警",
-   "cell34": "关紧门窗 (gusts near 90 km/h with the cool change)"
-  },
-  "calendar": {
-   "personal": "nothing due; date cell 极月廿九 (old Japanese name for December, day 29; every other calendar already shown today)",
-   "work": "no events"
-  },
-  "work": {
-   "gmail_48h": "only the co-author thread already shown 05:23 -> leadership finding 领导像男"
-  },
-  "line3": "hour 17 odd: no news passed ONLY NEWS THAT TOUCHES HIS LIFE; 听风的蚕 newest videos already shown -> retirement place 越南美奈 (VN, after CN)",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news December 29 2026",
-    "top_results": [
-     "Owlcat isometric sale 2026",
-     "turnbasedlovers 2027 list"
-    ],
-    "used": null,
-    "rejected_because": "nothing new within 3 days not shown"
-   },
-   {
-    "area": "ai",
-    "query": "AI model launch announced this week December 2026",
-    "top_results": [
-     "nocode.mba release tracker 2026/12",
-     "thursdai.news 2026-12"
-    ],
-    "used": null,
-    "rejected_because": "no unshown release confirmed within 7 days"
-   },
-   {
-    "area": 2,
-    "query": "Australia news December 29 2026 interest rates oil markets",
-    "top_results": [
-     "RBA minutes keep hikes and cuts in play",
-     "RBA holds at 4.85%"
-    ],
-    "used": null,
-    "rejected_because": "no rate decision today or yesterday; nothing touches his life"
-   }
-  ],
-  "thoughts": {
-   "fresh": "poem 凉风翻窗/热浪退海; 怪念头 南风进屋/像开冰箱; 冷眼 一月健身/二月转卡; 套话 我都可以/除了这个; 反向鸡汤 山前堵车; 墨菲 穿短就凉; parallel 风有工资/傍晚加班; plot 伯乐相马/马投简历; pet line 风也无名",
-   "library": "story 电梯满员/只有我在; sky 云缝漏光/其实平行"
-  },
-  "corner": {
-   "circle": [
-    "诸邪退散",
-    "致虚守静"
-   ],
-   "corner8": "万物不伤/群生不夭 (pair)",
-   "grid_zhenyan": "百邪不侵/自在逍遥 (singles)",
-   "corner1": "霆寂",
-   "idiom": "松风水月",
-   "explanation": "清高脱俗",
-   "pet": "约翰李贝",
-   "pet_line": "风也无名"
-  },
-  "scores": [
-   {
-    "item": "all 80 cells",
-    "score": ">=4",
-    "replaced": "several bank picks already shown within their windows swapped for the least recently shown"
    }
   ],
   "checks": {
