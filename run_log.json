@@ -1,5 +1,87 @@
 [
  {
+  "time": "2027-01-01 14:23",
+  "day_type": "Friday 1 Jan 2027, New Year's Day public holiday; up",
+  "rules_file": "watch-face-rules.md (modified 2027-01-01 03:10Z) downloaded whole, ends with END OF RULES",
+  "health": {
+   "facets": "intervals.icu wellness 42 d and activities 28 d against his own baselines; figures kept out of this public file",
+   "finding": "last night the best sleep score of the week; two walks this morning and load above his usual -> rest this afternoon; breathing rate in sleep calm; stress index low; week: sleep score up week on week (line 15)"
+  },
+  "weather": {
+   "source": "Open-Meteo forecast and air quality; BOM warnings RSS",
+   "cell2": "暴晒遮阳 (UV about 8.4 now; 躲 missing from the Japanese font, reworded)"
+  },
+  "calendar": {
+   "line1": "no calendar events on either calendar; no new important mail since the items shown earlier today; year form of the 1st: 尼零八三 (world_cal.py)"
+  },
+  "searches": [
+   {
+    "area": "channels",
+    "query": "channel_feed.py",
+    "used": "no video due; turn AI tip -> 长文放前/问题压尾"
+   },
+   {
+    "area": "game",
+    "query": "game_feeds.py",
+    "used": "old game pick 三国英杰"
+   },
+   {
+    "area": "series",
+    "query": "m.ac.qq.com 一人之下",
+    "used": "chapter 791 out 1 Jan 2027 -> 异人更新"
+   },
+   {
+    "area": "idiom synonym",
+    "query": "zdic 裁月镂云, 裁云剪水",
+    "used": "both confirmed"
+   },
+   {
+    "area": "retirement place",
+    "query": "海口骑楼老街",
+    "used": "海南海口/骑楼老街"
+   },
+   {
+    "area": "gmail",
+    "query": "inbox newer_than:2d",
+    "used": "nothing new"
+   }
+  ],
+  "thoughts": {
+   "fresh": "虚惊一场, 天使词典, 理想日子, 偏偏顺利, 奇怪念头 (13:54 moment), plot, parallel world, story, poem (13:39 moment), serial ep 11 (14:17 moment), pet line, walk pair",
+   "library": "corner pair 山中习静/松下清斋, grid singles 鼓腹而游/吉庆有余, calm_pick 五锋齐飞"
+  },
+  "corner": {
+   "circle": [
+    "笑口常开",
+    "财源滚滚"
+   ],
+   "corner8": "山中习静 / 松下清斋 (pair)",
+   "corner1": "霆泰",
+   "idiom": "裁月镂云",
+   "explanation": "裁云剪水",
+   "pet": "坊屋春道",
+   "pet_line": "天台午睡"
+  },
+  "scores": [
+   {
+    "item": "face cells",
+    "score": ">=4",
+    "replaced": "暴晒躲荫 -> 暴晒遮阳 (躲 missing from the Japanese font)"
+   }
+  ],
+  "checks": {
+   "40_lines_each_4_cjk": true,
+   "no_traditional": true,
+   "no_repeat_today_same_cell": true,
+   "no_ba_fillers": true,
+   "privacy": true,
+   "jp_py": true,
+   "title_test": true,
+   "information_test": true,
+   "one_spirit": true
+  }
+ },
+ {
   "time": "2027-01-01 13:23",
   "day_type": "Friday 1 Jan 2027, New Year's Day public holiday; up",
   "rules_file": "watch-face-rules.md (modified 2027-01-01 02:04Z) downloaded whole, ends with END OF RULES",
@@ -4291,102 +4373,6 @@
     "item": "all 80 cells",
     "score": ">=4",
     "replaced": "乒乓乒乓 (not in Japanese font) -> 强风吹拂; 团建活动 and 智能家居 pairs (shown recently) -> 自动续费/默认掏钱"
-   }
-  ],
-  "checks": {
-   "grid21_40x4": true,
-   "grid21b_40x4": true,
-   "corner_shapes": true,
-   "pair_files": true,
-   "big_files": true,
-   "simplified": true,
-   "no_same_day_repeat": true,
-   "no_latin_digits_secrets": true,
-   "privacy_scan": true,
-   "searches_logged": true,
-   "japanese_font": true,
-   "names_on_retired_cells": true,
-   "title_test": true,
-   "thin_bank_topup": false,
-   "all_health_files_read": false
-  }
- },
- {
-  "time": "2026-12-29T08:23:00Z (19:23 run)",
-  "day_type": "Tuesday home day (family holiday); up",
-  "rules_file": "watch-face-rules.md (modified 2026-12-29 06:14Z) downloaded whole, ends with END OF RULES",
-  "health": {
-   "facets": "last night about 6.9 h; HRV 30 near baseline; fatigue low; 75-minute easy walk today; SpO2 7-day flat; big dinner logged",
-   "finding": "walk target met; phone away at bedtime; fatigue low; nothing more to eat before bed"
-  },
-  "weather": {
-   "source": "Open-Meteo + air quality (us_aqi about 34); BOM: only a marine wind warning",
-   "cell2": "大风未停",
-   "cell34": "收好衣物"
-  },
-  "calendar": {
-   "personal": "nothing due; date cell 儒略十六 (Julian calendar, computed)",
-   "work": "no events"
-  },
-  "work": {
-   "cell25": "leadership finding 谦逊领导"
-  },
-  "line3": "hour 19 odd: 听风的蚕 new 12.29 video asks whether Cuba will retaliate, no confirmed new turn; no world story passes; retirement place 贵州荔波 (CN, after FR)",
-  "searches": [
-   {
-    "area": 2,
-    "query": "Cuba response retaliation US strike December 29 2026",
-    "top_results": [
-     "Díaz-Canel vows to defend sovereignty (okdiario)",
-     "Al Jazeera 17-19 Dec Cuba defences"
-    ],
-    "used": null,
-    "rejected_because": "no confirmed new development since the strike"
-   },
-   {
-    "area": 5,
-    "query": "isometric RPG news announcement December 29 2026",
-    "top_results": [
-     "Revenge of the Firstborn overview",
-     "Tainted Grail: A King Foretold spring 2027",
-     "Arisen Force: Vonimir 18 Jan 2027"
-    ],
-    "used": null,
-    "rejected_because": "not within 3 days or not his kind"
-   },
-   {
-    "area": "ai",
-    "query": "AI model release December 28 2026",
-    "top_results": [
-     "thursdai releases 2026-12",
-     "nocode.mba tracker 2026/12"
-    ],
-    "used": null,
-    "rejected_because": "no unshown release confirmed within 7 days"
-   }
-  ],
-  "thoughts": {
-   "fresh": "poem 胡萝卜片/排成落日; 怪念头 第二盘饭/总是更香 (moment 17:51); 冷眼 冷风一来/空调失业; 套话 我没生气/你完蛋了; 反向鸡汤 吃苦耐老; 墨菲 收衣雨停; parallel 影子会累/正午躺平; plot 牛郎织女/喜鹊罢工; story 猫望墙角/墙也在看",
-   "library": "sky 彩虹现身/背对太阳"
-  },
-  "corner": {
-   "circle": [
-    "天地无极",
-    "安之若素"
-   ],
-   "corner8": "独卧林泉/旷然自适 (pair)",
-   "grid_zhenyan": "专气致柔/祝你吉祥 (singles)",
-   "corner1": "真如",
-   "idiom": "燕雀相贺",
-   "explanation": "祝贺新居",
-   "pet": "暴布罗利",
-   "pet_line": "狂风太弱"
-  },
-  "scores": [
-   {
-    "item": "all 80 cells",
-    "score": ">=4",
-    "replaced": "many bank picks inside repeat windows swapped for longest-ago; 走路够量 and 猫盯墙角 reworded (够, 盯 not in Japanese font)"
    }
   ],
   "checks": {
