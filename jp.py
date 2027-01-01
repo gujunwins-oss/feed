@@ -18,12 +18,15 @@ B=[1,2,3,32,4,5,11,12,13,15,25,21,24,23,31,22,33,34,14,30,6,16,7,17,8,18,10,20,9
 # half = one cell or a list that takes turns; a box given as [ (left,right), ... ] takes turns as whole pairs.
 t=lambda n:("t",n)
 b=lambda n:("b",n)
+# 1 Jan 2027, 15:22 (his decision): squares he emptied and will fill one by one; they show their own place until then
+HOLD='下二左空 下二右空 下三左空 下三右空 下五右空 下六左空 下六右空'.split()
+x=lambda n:("x",n)
 BIG_T=[(t(1),t(2)),(t(3),t(4)),(t(9),t(19)),(t(29),t(39)),
  (t(11),t(12)),[(t(15),t(13)),(t(23),t(24))],(t(21),[t(22),t(25)]),([t(32),t(35),t(32),t(31)],t(27)),
  (t(10),t(20)),(t(8),t(18)),
  (t(26),t(36)),(t(30),t(40))]
-BIG_B=[(t(7),t(17)),(t(6),t(16)),(b(4),b(5)),(t(28),t(38)),
- (b(11),b(12)),(b(28),b(29)),[(b(6),b(16)),(b(8),b(18)),(b(10),b(20))],(b(7),b(17)),
+BIG_B=[(t(7),t(17)),(x(1),x(2)),(x(3),x(4)),(t(28),t(38)),
+ (b(11),x(5)),(x(6),x(7)),(b(6),b(16)),(b(7),b(17)),
  (b(15),b(14)),(b(26),b(36)),(b(39),b(40)),(b(37),b(38))]
 def turn():
     n=datetime.now(ZoneInfo("Australia/Sydney"))
@@ -37,7 +40,7 @@ def big(boxes,k):
     return out
 # a cell that had nothing to say shows its own name in the grid files; in the 12-box files it gives its place
 # to a cell with content (another one of its own list, else one of SPARE that is not on the face)
-NAMES={"t":'今日要事 天气要点 今日新闻 新闻下句 世界何事 虚惊一场 落脚远方 魔改剧情 抬头看天 平行世界 健康数据 健康数据 健康数据 健康数据 健康趋势 虚惊下句 远方下句 剧情下句 看天下句 平行下句 常用锻炼 瑜伽拉伸 怎样练好 怎样开练 呼吸放松 八字小说 养生饮品 原创小诗 宠物名字 四字成语 健康真理 新菜推荐 红灯夜话 天气护身 吃的诀窍 小说下句 国粹之二 小诗下句 宠物台词 成语解释'.split(),"b":'打折消息 省钱秘籍 省时妙招 今日连载 连载弹幕 天使词典 奇怪念头 理想日子 此刻真言 道家鸡汤 联系何人 交友门路 情场招数 美人词句 风月之事 词典下句 念头下句 日子下句 真言下句 鸡汤下句 教授职场 智能治学 脑内工具 谈判技巧 工作提醒 书影推荐 诗歌推荐 世界角落 角落下句 年轻风向 智能技巧 交给机器 智能新闻 科技硬件 智能游戏 动漫推荐 足球怪位 足球战术 游戏新闻 放假记忆'.split()}
+NAMES={"x":["-"]*len(HOLD),"t":'今日要事 天气要点 今日新闻 新闻下句 世界何事 虚惊一场 落脚远方 魔改剧情 抬头看天 平行世界 健康数据 健康数据 健康数据 健康数据 健康趋势 虚惊下句 远方下句 剧情下句 看天下句 平行下句 常用锻炼 瑜伽拉伸 怎样练好 怎样开练 呼吸放松 八字小说 养生饮品 原创小诗 宠物名字 四字成语 健康真理 新菜推荐 红灯夜话 天气护身 吃的诀窍 小说下句 国粹之二 小诗下句 宠物台词 成语解释'.split(),"b":'打折消息 省钱秘籍 省时妙招 今日连载 连载弹幕 天使词典 奇怪念头 理想日子 此刻真言 道家鸡汤 联系何人 交友门路 情场招数 美人词句 风月之事 词典下句 念头下句 日子下句 真言下句 鸡汤下句 教授职场 智能治学 脑内工具 谈判技巧 工作提醒 书影推荐 诗歌推荐 世界角落 角落下句 年轻风向 智能技巧 交给机器 智能新闻 科技硬件 智能游戏 动漫推荐 足球怪位 足球战术 游戏新闻 放假记忆'.split()}
 SPARE=[t(13),t(14),t(25),t(22),t(24),t(23),t(31),t(35),b(35)]
 # an empty cell is filled from its own subject first, so that no box shows something foreign to its title
 GROUPS=[[t(13),t(14),t(25),t(22),t(24),t(23),t(31),t(35)]+[t(11),t(12),t(15),t(21),t(32)],
@@ -146,7 +149,9 @@ def auto_cells():
     L=open("grid21b.txt",encoding="utf-8").read().split()
     rows=[l.rstrip("\n").split("|") for l in open("scene_bank.txt",encoding="utf-8") if l.strip() and l[0]!="#"]
     seen=[l.rstrip("\n").split("|") for l in open("scene_log.txt",encoding="utf-8")] if os.path.exists("scene_log.txt") else []
-    if seen and seen[-1][1]==str(k): L[27],L[28]=seen[-1][2:4]
+    SCENES=False   # off the face since 1 Jan 2027, 15:22
+    if not SCENES: L[27],L[28]="世界角落","角落下句"
+    elif seen and seen[-1][1]==str(k): L[27],L[28]=seen[-1][2:4]
     else:
         last={x[2]:i for i,x in enumerate(seen)}; kinds=sorted({x[2] for x in rows})
         lk={x[4]:i for i,x in enumerate(seen)}
@@ -188,7 +193,7 @@ def main():
         L=open(src,encoding="utf-8").read().split()
         assert len(L)==40 and sorted(o)==list(range(1,41))
         write(dst,[L[i-1] for i in o])
-    G={"t":open("grid21.txt",encoding="utf-8").read().split(),"b":open("grid21b.txt",encoding="utf-8").read().split()}
+    G={"t":open("grid21.txt",encoding="utf-8").read().split(),"b":open("grid21b.txt",encoding="utf-8").read().split(),"x":HOLD}
     for dst,c in zip(("big21.txt","big21b.txt"),fill((BIG_T,BIG_B),turn(),G)):
         assert len(c)==24
         write(dst,[G[f][n-1] for f,n in c])
