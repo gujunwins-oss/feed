@@ -148,6 +148,8 @@
 安居乐业|any
 笑门来福|any
 心想事成|any
+财源滚滚|any
+金玉满堂|any
 一阳来复|winter solstice
 万邪不侵|any
 化险为夷|any
@@ -165,6 +167,8 @@
 万事如意|any
 丰衣足食|any
 吉人天相|any
+日进斗金|any
+富贵吉祥|any
 百邪不侵|any
 消灾解厄|any
 转危为安|any
@@ -186,11 +190,14 @@
 上德若谷|any
 游心太玄|any
 福禄寿喜|any
+财运亨通|any
+财源广进|any
 双喜临门|any
 喜从天降|any
 吉祥安康|any
 福寿安康|any
 岁岁年年|any
+花开富贵|any
 竹报平安|any
 鸿运当头|any
 吉日良辰|any
@@ -210,6 +217,7 @@
 寿元无量|any
 家有余庆|any
 家宅兴旺|any
+金银满屋|any
 年丰人寿|any
 万福金安|any
 百福骈臻|any
@@ -242,6 +250,7 @@
 吃嘛嘛香|any
 白头偕老|any
 百年好合|any
+盆满钵满|any
 吃穿不愁|any
 安享晚年|any
 安康如意|any
@@ -256,6 +265,8 @@
 气血充盈|any
 百病不生|any
 脚下生风|any
+钱多事少|work days
+财务自由|work days
 百事顺遂|any
 诸事皆宜|any
 宜室宜家|any
@@ -274,9 +285,11 @@
 气色红润|any
 腿脚利索|any
 细水长流|any
+被动收入|work days
 准点下班|work days
 带薪休假|work days
 不用开会|work days
+年终加薪|work days
 鸿福齐天|any
 福泽绵长|any
 岁岁安康|any
@@ -303,6 +316,7 @@
 吃饱睡好|any
 舒筋活络|any
 气沉丹田|any
+工资到账|work days
 提前下班|work days
 摸鱼快乐|work days
 周五万岁|work days
@@ -322,6 +336,7 @@
 心愿成就|any
 吉祥如意|any
 开运招福|any
+招财进宝|any
 年年有余|any
 衣食无忧|any
 万法归宗|any
