@@ -1,5 +1,81 @@
 [
  {
+  "time": "2027-01-01 19:23",
+  "day_type": "Friday 1 Jan 2027, New Year's Day public holiday; up",
+  "rules_file": "watch-face-rules.md (modified 2027-01-01 08:22Z) downloaded whole, ends with END OF RULES",
+  "health": {
+   "facets": "intervals.icu wellness 42 d, activities 28 d",
+   "finding": "three walks today, load above usual -> easy strength (glutes/back never logged, push last 17 Dec) and a gentle walk relative from similar_bank (walks done); sleep score week over week up about 11 percent, HRV down about 12 percent (box 6); bed prep in sleep box"
+  },
+  "weather": {
+   "source": "Open-Meteo forecast and air quality; BOM warnings (marine only)",
+   "cell2": "西晒墨镜 (direct beam above 700 W/m2, cloud 5 percent)"
+  },
+  "calendar": {
+   "line1": "no events on either calendar; month names and years of the 1st all shown; 西藏 calendar 藏冬廿四 (world_cal.py)"
+  },
+  "searches": [
+   {
+    "area": "channels",
+    "query": "channel_feed.py",
+    "used": null,
+    "rejected_because": "听风 13:51 already shown at 18:23; others none due"
+   },
+   {
+    "area": "very big news",
+    "query": "breaking news January 1 2027",
+    "top_results": [
+     "no result dated today"
+    ],
+    "used": null,
+    "rejected_because": "nothing found"
+   },
+   {
+    "area": "season check",
+    "query": "Victoria cherry season December January peak",
+    "used": "樱桃正甜"
+   },
+   {
+    "area": "sky check",
+    "query": "golden hour why sunlight looks warmer",
+    "used": "西墙染金"
+   }
+  ],
+  "thoughts": {
+   "fresh": "walk bank pair, plot 曹冲, parallel world (wind at red lights), story (robot crying), poem (kitchen after dinner), angel dictionary, pet line, absurd pair from his day (supermarket specials / slow tomato)",
+   "library": "corner singles 动止咸宁/各安方位, grid pair 明月可人/清风披坐"
+  },
+  "corner": {
+   "circle": [
+    "清静无为",
+    "诸邪退散"
+   ],
+   "corner8": "动止咸宁 / 各安方位 (singles)",
+   "corner1": "敕素",
+   "idiom": "恬淡寡欲",
+   "pet": "艳芙蕾雅",
+   "pet_line": "施咒熄灯"
+  },
+  "scores": [
+   {
+    "item": "face cells",
+    "score": ">=4",
+    "replaced": "所谓哈欠 (in bank), 眼波流转 (30-day), 快乐婴儿/呼比吸长 (recent), poem 晚风 image (recent)"
+   }
+  ],
+  "checks": {
+   "40_lines_each_4_cjk": true,
+   "no_traditional": true,
+   "no_repeat_today_same_cell": true,
+   "no_ba_fillers": true,
+   "privacy": true,
+   "jp_py": true,
+   "title_test": true,
+   "information_test": true,
+   "one_spirit": true
+  }
+ },
+ {
   "time": "2027-01-01 18:23",
   "day_type": "Friday 1 Jan 2027, New Year's Day public holiday; up",
   "rules_file": "watch-face-rules.md (modified 2027-01-01 07:08Z) downloaded whole, ends with END OF RULES",
@@ -4052,121 +4128,6 @@
    "privacy": true,
    "jp_py": true,
    "festival_table_beyond_30_days": true
-  }
- },
- {
-  "time": "2026-12-29T20:23:00Z (07:23 run)",
-  "day_type": "Wednesday, family holiday; NOT up yet (no health-folder entry dated today, no sleep synced for today, no steps)",
-  "rules_file": "watch-face-rules.md (modified 2026-12-29 06:14Z) downloaded whole, ends with END OF RULES",
-  "health": {
-   "facets": "no sleep for last night yet; 7-day sleep 7.06 h vs 7.24 h (-2.5%); deep sleep 7-day +38%; HRV 7-day 43 vs 29 week before; readiness 88; resting HR steady; steps 7-day +24%; yesterday 75-min walk 0 min at or above 120 bpm, 24 min at or above 100; no strength since 19 Dec; CTL 5.6 vs 42-day peak 8.6",
-   "finding": "recovery full (恢复充足) -> strength due (该练力量); walk too easy (昨走太慢); fitness drifting (体能微降); trend 深睡渐长"
-  },
-  "weather": {
-   "source": "Open-Meteo daily limit (two retries) -> met.no: clear dawn, wind 29-33 km/h, light showers 12-14h; air us_aqi ~22; BOM marine wind warning only",
-   "cell2": "晴转阵雨",
-   "cell34": "趁早出门"
-  },
-  "calendar": {
-   "personal": "no events 30 Dec-1 Jan; date cell 师走三十 (old Japanese month name)",
-   "work": "Outlook iCal read: no events"
-  },
-  "work": {
-   "cell25": "only important mail is the co-author draft already shown at 05:23 -> leadership finding"
-  },
-  "line3": "hour 7 odd: 听风的蚕 12.29 video has no confirmed new development; nothing passes -> retirement place 普者黑湖 (CN Yunnan, after VN)",
-  "searches": [
-   {
-    "area": 2,
-    "query": "Cuba United States strike response December 29 2026",
-    "top_results": [
-     "aljazeera 26 Dec warship near Cuba",
-     "foxnews Trump weighing options"
-    ],
-    "used": null,
-    "rejected_because": "no confirmed new development; already shown 29 Dec"
-   },
-   {
-    "area": 2,
-    "query": "ASX Wall Street stocks December 30 2026 market close",
-    "top_results": [
-     "tradingeconomics: Australian shares 3-session decline"
-    ],
-    "used": null,
-    "rejected_because": "no 3% day"
-   },
-   {
-    "area": 5,
-    "query": "isometric CRPG news December 30 2026",
-    "top_results": [
-     "Revenge of the Firstborn",
-     "Owlcat isometric sale"
-    ],
-    "used": null,
-    "rejected_because": "older or shown"
-   },
-   {
-    "area": 5,
-    "query": "RPG PC game announced release date December 29 2026",
-    "top_results": [
-     "Tactics Wanderer announced for PC (VGChartz, no date)",
-     "Vonimir 18 Jan",
-     "Twin Blades May 2027"
-    ],
-    "used": null,
-    "rejected_because": "date unconfirmed or shown within 14 days"
-   },
-   {
-    "area": "ai",
-    "query": "AI model released December 29 2026",
-    "top_results": [
-     "fourweekmba Dec releases",
-     "itmedia 2026 review"
-    ],
-    "used": null,
-    "rejected_because": "all shown within 7 days"
-   },
-   {
-    "area": "work",
-    "query": "university business school professor hiring OR job cuts December 2026",
-    "top_results": [
-     "AACSB People and Places Dec 2026",
-     "THE November cuts"
-    ],
-    "used": null,
-    "rejected_because": "no dated item within 14 days not shown"
-   }
-  ],
-  "thoughts": {
-   "fresh": "poem 风在沙滩/签下名字; story 海螺贴耳/里面占线; plot 奥德修斯/导航更新; parallel 云要报税/天天放晴; 广告真相 年终清仓/年年都清; 冷眼 机场延误/咖啡大卖; 反向鸡汤 始于首付; 墨菲 借伞就晴",
-   "library": "怪念头 倒车时候/音乐调低; sky 卷积云密/一天鱼鳞; couplet 清露晨流/新桐初引 (世说新语)"
-  },
-  "corner": {
-   "circle": [
-    "旭日东升",
-    "笑门来福"
-   ],
-   "corner8": "三阳开泰 / 庖丁解牛 (singles)",
-   "corner1": "元云",
-   "idiom": "神闲气静",
-   "explanation": "从容安静",
-   "pet": "空条徐伦 (Jolyne, Stone Ocean; card in 档案-02)",
-   "pet_line": "抽丝挡风"
-  },
-  "scores": [
-   {
-    "item": "all content cells",
-    "score": ">=4",
-    "replaced": "many first picks inside repeat windows"
-   }
-  ],
-  "checks": {
-   "40_lines_each_4_cjk": true,
-   "no_traditional": true,
-   "no_repeat_today_same_cell": true,
-   "no_ba_fillers": true,
-   "privacy": true,
-   "jp_py": true
   }
  }
 ]

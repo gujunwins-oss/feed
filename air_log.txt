@@ -94,3 +94,4 @@
 2027-01-01 16:23|air|us_aqi 48; brightness top band (about 800 W/m2), UV 7; pollen not read
 2027-01-01 17:23|air|us_aqi 48; brightness mid band (about 640 W/m2), UV 6, cloud clearing; pollen not read
 2027-01-01 18:23|air|us_aqi 47; clear, light breeze, brightness mid band, UV 4 falling; pollen not read
+2027-01-01 19:23|air|us_aqi 47; clear, light breeze, low sun glare (direct beam about 720 W/m2), UV 2 falling; pollen not read

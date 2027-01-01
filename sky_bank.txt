@@ -8,3 +8,4 @@
 云底齐平/到此成云|https://wxguys.ssec.wisc.edu/2025/01/07/flat-bottom-clouds (rising air cools to the condensation level, so cumulus bases are flat)
 层云低垂/只飘毛雨|https://cloudatlas.wmo.int/en/stratus-st.html (stratus: low grey layer; precipitation from it is drizzle)
 木星火星/东北结伴|night; PyEphem for the Bellarine coast, 1 Jan 2027 01:00-03:00 AEDT: Jupiter mag -2.2 and Mars rise together in the north-east (az 44-68), moon 42% rises 01:09
+西墙染金/低阳偏暖|https://www.timeanddate.com/astronomy/golden-hour.html (golden hour: low sun, light travels through more air, looks warm and golden)
