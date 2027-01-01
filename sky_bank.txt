@@ -10,3 +10,4 @@
 木星火星/东北结伴|night; PyEphem for the Bellarine coast, 1 Jan 2027 01:00-03:00 AEDT: Jupiter mag -2.2 and Mars rise together in the north-east (az 44-68), moon 42% rises 01:09
 西墙染金/低阳偏暖|https://www.timeanddate.com/astronomy/golden-hour.html (golden hour: low sun, light travels through more air, looks warm and golden)
 天狼当头|night; PyEphem for the Bellarine coast, 2 Jan 2027 01:23 AEDT: Sirius (mag -1.4) at altitude 69 degrees, almost straight overhead; moon 33% lit rises 01:36
+雾散见蓝|met.no forecast for the Bellarine coast, 2 Jan 2027: fog 06:00-07:00, clear sky (cloud about 6%) by 08:00

@@ -703,3 +703,5 @@
 2027-01-01 21:23|idiom|模山范水|single A|corner singles 无拘无束/举杯邀月; grid pair 明月别枝/清风半夜 (辛弃疾 西江月·夜行黄沙道中)
 2027-01-02 00:23|circle|清静无为/一觉天明
 2027-01-02 00:23|idiom|月地云阶|single A|corner pair 明月到窗/凉风拂座 (小窗幽记); grid singles 涤除玄览/来即家人
+2027-01-02 05:23|circle|紫气东来/东方既白
+2027-01-02 05:23|idiom|金碧辉映|single A|corner singles 瑞气盈门/鹤千龟万; grid pair 东眺海门/明镜漾空 (徐霞客游记)

@@ -1,7 +1,7 @@
 # ONLY these three (his decision, 31 Dec 2026, 12:54): 一人之下, 一拳超人, 葬送的芙莉莲. Nothing else is ever announced.
 # date(Melbourne)|四字|what|source. Checked 31 Dec 2026. Runs correct and add dates for these three only.
 2027-01-01|异人更新|一人之下 comic, new chapter every Friday (790 on 25 Dec 2026; check that 1 Jan has one)|https://m.ac.qq.com/comic/index/id/531490
-2027-01-02|异人六季|一人之下 animation season 6 starts|https://m.ac.qq.com/comic/index/id/531490
+# 2027-01-02 checked: wrong, season 6 began 2 Jan 2026 on Tencent Video (ithome.com/0/981/530.htm); removed|异人六季|一人之下 animation season 6 starts|https://m.ac.qq.com/comic/index/id/531490
 2027-01-10|一拳动画|一拳超人 season 3 part 2 starts 9 Jan|https://www.mangahorizon.fr/en/blogs/actualites/anime-hiver-2027
 # 一拳超人 manga: about every two weeks (246 in mid December); show 一拳更新 on the day a new chapter is really out
 # 葬送的芙莉莲 manga: back some time in 2027, no date yet; show 芙莉莲归 when it is back, 芙莲更新 for later chapters; season 3 in October 2027

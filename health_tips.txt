@@ -317,3 +317,4 @@
 2027-01-01|31|香料替盐|season with herbs and spices instead of salt|eating_trick_bank.txt (least recently shown)
 2027-01-01|31|改橄榄油|炒菜凉拌改用橄榄油|10-health-core 强 item 1 (olive oil, PREDIMED, Estruch et al. 2018 NEJM https://doi.org/10.1056/NEJMoa1800389); all strong items within 14 days, least recently shown fitted to a fried dinner
 2027-01-02|31|小碗盛饭|serve rice in a small bowl: eat to about 80 percent full, small portions|10-health-core 强 item 2 (吃到八分饱、小份量; CALERIE, Hall 2019); all strong food items shown within 14 days, least recently shown (30 Dec) chosen
+2027-01-02|31|杏子上市|Victorian apricots are in season in summer (December to February)|seasonal produce, southern summer

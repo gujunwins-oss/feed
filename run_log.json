@@ -1,5 +1,72 @@
 [
  {
+  "time": "2027-01-02 05:23",
+  "day_type": "Saturday 2 Jan 2027, home day; before he is up",
+  "rules_file": "watch-face-rules.md (modified 2027-01-01 08:53Z) downloaded whole, 1444 lines, ends with END OF RULES",
+  "health": {
+   "facets": "intervals.icu wellness 42 d, activities 28 d: last night not synced yet; 7 nights mean 7.1 h; week vs week sleep score +11%, steps +64%, walking minutes about 391 vs 49, HRV -12%; no strength since 19 Dec, rope since 17 Dec, stair/hill sprint since 19 Dec",
+   "finding": "strength: glutes and push -> 侧卧抬腿/靠墙推撑; heart and lungs: stair sprints, first at half speed (cool morning) -> 台阶冲坡/首趟半速; account 走路六时/力量没碰; sleep 七夜平均/七时出头; stretch 鸽式开臀; breakfast 燕麦酸奶/配开心果"
+  },
+  "weather": {
+   "source": "met.no fallback (Open-Meteo daily limit), Open-Meteo air quality",
+   "cell2": "晨凉加衣"
+  },
+  "calendar": {
+   "line1": "no events on either calendar today; Gmail: receipts only; 缅九廿四 from world_cal.py (缅甸 due daily)"
+  },
+  "searches": [
+   {
+    "area": "very big news",
+    "query": "breaking world news January 2 2027",
+    "top_results": [
+     "nothing dated 2027"
+    ],
+    "used": null,
+    "rejected_because": "nothing found"
+   },
+   {
+    "area": "series",
+    "query": "一人之下 第六季 动画 定档",
+    "used": null,
+    "rejected_because": "season 6 began 2 Jan 2026, not 2027; series_watch line corrected"
+   }
+  ],
+  "thoughts": {
+   "fresh": "story 算命先生/自己迷路, parallel 雨会转弯/伞没人买, plot 悬梁不悬/睡醒就会, poem 雾先醒来/把海藏起, angel dictionary 所谓晨雾/海在赖床, pet line 雾我晒散",
+   "library": "walk 浅水走着/小鱼啄脚 (sea after hill), grid pair 东眺海门/明镜漾空, corner singles 瑞气盈门/鹤千龟万; jp.py banks for the rest"
+  },
+  "corner": {
+   "circle": [
+    "紫气东来",
+    "东方既白"
+   ],
+   "corner8": "瑞气盈门 / 鹤千龟万 (singles)",
+   "corner1": "醒松",
+   "idiom": "金碧辉映",
+   "pet": "坚韧日轮 (日轮, 银魂; previous 精雷蒙德, 绅士们)",
+   "pet_line": "雾我晒散"
+  },
+  "scores": [
+   {
+    "item": "face cells",
+    "score": ">=4",
+    "replaced": "first jp.py pass used stale grid (rope breath pick); auto logs reset and jp.py rerun"
+   }
+  ],
+  "checks": {
+   "40_lines_each_4_cjk": true,
+   "no_traditional": true,
+   "no_repeat_vs_last_run": true,
+   "no_ba_fillers": true,
+   "privacy": true,
+   "jp_py": true,
+   "not_in_japanese_font": "none",
+   "title_test": true,
+   "information_test": true,
+   "one_spirit": true
+  }
+ },
+ {
   "time": "2027-01-02 00:23",
   "day_type": "Saturday 2 Jan 2027, home day; MIDNIGHT RUN",
   "rules_file": "watch-face-rules.md (modified 2027-01-01 08:53Z) downloaded whole, 1444 lines, ends with END OF RULES",
@@ -3882,108 +3949,6 @@
    "title_test": true,
    "interests_file": "not found by Drive search this run (06-happiness-interests.md query returned nothing); picks checked against repo logs only",
    "thin_bank_topped_up": "retire_places field 8 for 塔维拉镇 only"
-  }
- },
- {
-  "time": "2026-12-30T00:23:00Z (11:23 run)",
-  "day_type": "Wednesday, holiday; up",
-  "rules_file": "watch-face-rules.md (modified 2026-12-29 23:06Z) downloaded whole, ends with END OF RULES",
-  "health": {
-   "facets": "computed in code against his own baselines (sleep, deep and dream sleep, readiness, HRV, resting HR, steps); figures not written to this public file",
-   "finding": "可练力量, 梦睡充足, 静息心低, 睡近七时; trend 深睡渐长 (7 days vs the 7 before)"
-  },
-  "weather": {
-   "source": "Open-Meteo forecast and air quality read",
-   "cell2": "风大加衣 (gusts near sixty this afternoon; glare and showers later)"
-  },
-  "calendar": {
-   "personal": "read: nothing today or tomorrow",
-   "work": "read: nothing today or tomorrow",
-   "line1": "one co-author draft waiting (shown 10:23); this run the date in another calendar (犹太二十) so the cell does not stand still"
-  },
-  "line3": "听风的蚕 checked: nothing new; news kinds 2 and 10 searched, nothing passes; spell turn",
-  "searches": [
-   {
-    "area": "news 2",
-    "query": "university job cuts professors redundancies December 2026",
-    "top_results": [
-     "THE: new wave of redundancy schemes (2 Dec 2026)"
-    ],
-    "used": null,
-    "rejected_because": "older than 14 days"
-   },
-   {
-    "area": "news 10",
-    "query": "Victoria NSW train strike or power outage or flight disruption 29-30 Dec 2026",
-    "top_results": [
-     "The Nightly: NYE train action (17 Dec 2024)"
-    ],
-    "used": null,
-    "rejected_because": "2024 article"
-   },
-   {
-    "area": "retire check",
-    "query": "Napier New Zealand Art Deco 1931 earthquake",
-    "top_results": [
-     "Heritage NZ: Napier City Centre Historic Area"
-    ],
-    "used": "纳皮尔城|装饰艺术",
-    "rejected_because": null
-   },
-   {
-    "area": "game 39",
-    "query": "PC RPG game announced release date news December 30 2026",
-    "top_results": [
-     "Ardenfall EA 25 Jan 2027",
-     "Tainted Grail spring 2027 (shown)"
-    ],
-    "used": null,
-    "rejected_because": "nothing within 3 days not shown"
-   },
-   {
-    "area": "fm 38",
-    "query": "FM26 OR FM27 tactic download fmscout December 2026",
-    "top_results": [
-     "fmscout file lists (undated)"
-    ],
-    "used": null,
-    "rejected_because": "no dated tactic post within 14 days; classic term 肋部进攻"
-   }
-  ],
-  "thoughts": {
-   "fresh": "poem 风推窗帘/屋子起航; story 退休那天/系统续约; plot 凿壁借光/邻居收费; parallel 时间可借/周一还款; 怪念头 大风天里/衣服快干; 冷眼 停车罚单/市府进账; 套话翻译 年后再说/今年白说; 反向鸡汤 好人加班; 墨菲 刚晾就雨; serial ep 3 昨走近万/五郎喊饿 (no new moment; yesterday's steps)",
-   "library": "dark story 心灵大师/雇了保镖; sky 双层彩虹/颜色相反 (showers with sun this afternoon)"
-  },
-  "corner": {
-   "circle": [
-    "万事亨通",
-    "心神安宁"
-   ],
-   "corner8": "从容不迫 / 七曜齐明 (singles)",
-   "grid_mantra": "银碗盛雪 / 明月藏鹭 (pair, 五灯会元)",
-   "corner1": "剑松",
-   "idiom": "长绳系景",
-   "explanation": "留住时光",
-   "pet": "可可海克 (Jormungand)",
-   "pet_line": "娃比货贵"
-  },
-  "scores": [
-   {
-    "item": "all content cells",
-    "score": ">=4",
-    "replaced": "做梦够长 -> 梦睡充足 and 凿壁偷光 -> 凿壁借光 (够, 偷 missing in Japanese font); 系统续签 -> 系统续约 (kanji); many first picks inside repeat windows (一场意外, 问刘十九, 向山进发, 重装机兵, 孟母三迁, 柠檬烤鸡, 烧心文学 meaning unchecked)"
-   }
-  ],
-  "checks": {
-   "40_lines_each_4_cjk": true,
-   "no_traditional": true,
-   "no_repeat_today_same_cell": true,
-   "no_ba_fillers": true,
-   "privacy": true,
-   "jp_py": true,
-   "title_test": true,
-   "interests_file": "not found by Drive search this run (title query returned nothing); picks checked against repo logs only",
-   "thin_bank_topped_up": "retire_places field 8 for 纳皮尔城 only"
   }
  }
 ]

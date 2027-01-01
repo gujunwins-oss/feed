@@ -85,3 +85,4 @@
 2027-01-01 20:23|晴空转凉|met.no: clear, cloud under 30%, about 18 degrees falling to 16 by 22:00, no rain; Open-Meteo over daily limit; no warning read
 2027-01-01 21:23|夜凉盖被|met.no: clear night, about 16.7 degrees falling to 14 by 01:00, humidity rising to about 90%, wind about 17-24 km/h, no rain; Open-Meteo over daily limit; no warning read
 2027-01-02 00:23|云散星明|Open-Meteo over daily limit; met.no: fair night, cloud about 31% at midnight clearing to 2% by 04:00, about 15 degrees falling to 13, wind 10-19 km/h, humid, no rain
+2027-01-02 05:23|晨凉加衣|Open-Meteo over daily limit; met.no: clear, about 12 degrees at 05:00, fog 06-07, clear by 08, UV to about 12 at 13:00 under cloud, no rain; air us_aqi about 38
