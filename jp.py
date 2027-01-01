@@ -31,7 +31,7 @@ BIG_T=[NEWS,MEAL,(t(11),t(12)),(t(21),t(24)),
  (b(10),b(20)),(t(15),t(13)),(t(22),t(25)),(t(14),t(37)),
  (b(11),b(12)),(b(28),b(29)),(b(8),b(18)),(b(4),b(5))]
 BIG_B=[(t(7),t(17)),(t(9),t(30)),(t(26),t(36)),(t(28),t(38)),
- (t(10),t(20)),(x(1),x(2)),(b(6),b(16)),(t(29),t(39)),
+ (t(10),t(20)),(b(39),b(40)),(b(6),b(16)),(t(29),t(39)),
  (b(15),b(14)),(b(26),b(36)),(t(8),t(18)),(b(37),b(38))]
 def turn():
     n=datetime.now(ZoneInfo("Australia/Sydney"))
@@ -187,7 +187,7 @@ def auto_cells():
     L[27],L[28]=pick("friend_life_bank.txt","好朋友","auto_log.txt").split("|")   # bottom box 6 since 1 Jan 2027, 15:34
     L[11]=pick("chat_spot_bank.txt","闲聊","auto_log.txt")   # right half of top box 9
     L[14]=pick("encounter_bank.txt","相遇","auto_log.txt")   # his life on the left, the beauty of line 14 on the right
-    L[38],L[39],L[6],L[16]="游戏新闻","放假记忆","奇怪念头","念头下句"   # memories and odd thoughts off the face since 1 Jan 2027, 15:30
+    L[6],L[16]="奇怪念头","念头下句"; L[38],L[39]=pick("absurd_calm_bank.txt","荒谬","auto_log.txt").split("|")   # memories and odd thoughts off the face since 1 Jan 2027, 15:30
     if k%2: L[36]=pick("fm_inbox_bank.txt","收件箱","auto_log.txt")
     open("grid21b.txt","w",encoding="utf-8").write("\n".join(L)+"\n")
 def main():
