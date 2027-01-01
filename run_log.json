@@ -1,5 +1,75 @@
 [
  {
+  "time": "2027-01-01 16:23",
+  "day_type": "Friday 1 Jan 2027, New Year's Day public holiday; up",
+  "rules_file": "watch-face-rules.md (modified 2027-01-01 05:17Z) downloaded whole, ends with END OF RULES",
+  "health": {
+   "facets": "intervals.icu wellness 42 d and activities 28 d against his own baselines; figures kept out of this public file",
+   "finding": "HRV 7-day above 28-day; two walks today, load above usual -> enough done; spO2 fine; deep sleep last night above usual; steps best mover week on week (line 15); stress index 7-day below 28-day (lines 23/24)"
+  },
+  "weather": {
+   "source": "Open-Meteo forecast and air quality; BOM warnings RSS (marine only, nothing for the area)",
+   "cell2": "光强护眼 (brightness top band)"
+  },
+  "calendar": {
+   "line1": "no events on either calendar; last year form of the 1st: 民一一六 (world_cal.py)"
+  },
+  "searches": [
+   {
+    "area": "channels",
+    "query": "channel_feed.py",
+    "used": "no video due"
+   },
+   {
+    "area": "very big news",
+    "query": "breaking news 1 January 2027",
+    "top_results": [
+     "no dated result for today"
+    ],
+    "used": null,
+    "rejected_because": "nothing found"
+   },
+   {
+    "area": "idiom",
+    "query": "云窗月户 成语 意思",
+    "used": "kept"
+   }
+  ],
+  "thoughts": {
+   "fresh": "walk, plot, parallel world, story, poem, angel dictionary, pet line, sky",
+   "library": "corner pair 锦城丝管/半入江风, grid singles 安然无恙/大道至简"
+  },
+  "corner": {
+   "circle": [
+    "云卷云舒",
+    "怡然自得"
+   ],
+   "corner8": "锦城丝管 / 半入江风 (pair)",
+   "corner1": "元闲",
+   "idiom": "云窗月户",
+   "pet": "南卡拉汉",
+   "pet_line": "跳完泡脚"
+  },
+  "scores": [
+   {
+    "item": "face cells",
+    "score": ">=4",
+    "replaced": "走得够了 -> 走得尽兴 (够 missing from the Japanese font); 夸父/后羿 plots already used, 哪吒 chosen"
+   }
+  ],
+  "checks": {
+   "40_lines_each_4_cjk": true,
+   "no_traditional": true,
+   "no_repeat_today_same_cell": true,
+   "no_ba_fillers": true,
+   "privacy": true,
+   "jp_py": true,
+   "title_test": true,
+   "information_test": true,
+   "one_spirit": true
+  }
+ },
+ {
   "time": "2027-01-01 15:23",
   "day_type": "Friday 1 Jan 2027, New Year's Day public holiday; up",
   "rules_file": "watch-face-rules.md (modified 2027-01-01 04:22Z) downloaded whole, ends with END OF RULES",
@@ -4214,140 +4284,6 @@
    "sky_bank_three_new": false,
    "all_health_files_read": false,
    "pet_profile_card_read": true
-  }
- },
- {
-  "time": "2026-12-29T10:23:00Z (21:23 run)",
-  "day_type": "Tuesday home day (family holiday); up",
-  "rules_file": "watch-face-rules.md (modified 2026-12-29 06:14Z) downloaded whole, ends with END OF RULES",
-  "health": {
-   "facets": "last night about 7.0 h; 7-day sleep mean about 7.06 h vs 7.24 h the week before (about -2.5%); HRV 30 vs 28-day mean about 24; resting HR 7-day 62.7 vs 60.7 (flat); steps 7-day mean about 7030 vs 5670 (+24%); 75-minute walk today; no strength session since 19 Dec",
-   "finding": "21:23 phone-down cue 放下手机; sleep slightly short this week -> 今晚补觉; recovery good; strength due tomorrow; trend 步数回升"
-  },
-  "weather": {
-   "source": "Open-Meteo daily limit exceeded -> met.no fallback (wind about 33 km/h, cloudy); BOM Severe Weather Warning (damaging winds, coastal south of the state) in force, easing late evening; Open-Meteo air quality us_aqi about 32",
-   "cell2": "大风预警",
-   "cell34": "关紧门窗"
-  },
-  "calendar": {
-   "personal": "nothing due today after 11:00 or tomorrow; date cell 第五三周 (ISO week 53, computed)",
-   "work": "no events"
-  },
-  "work": {
-   "cell25": "only important mail is the co-author draft already shown today (初稿待看) -> leadership finding 变革领导"
-  },
-  "line3": "hour 21 odd: no new 听风的蚕 video since the 19:23 run; no rate decision, 3% market day or world story passes -> retirement place 西昌邛海 (CN Sichuan, after PT)",
-  "searches": [
-   {
-    "area": 2,
-    "query": "stock market news December 29 2026",
-    "top_results": [
-     "virginiabusiness: US stocks end down as tech shares drop ahead of New Year"
-    ],
-    "used": null,
-    "rejected_because": "no 3% day"
-   },
-   {
-    "area": 5,
-    "query": "isometric CRPG news announced December 29 2026",
-    "top_results": [
-     "Revenge of the Firstborn",
-     "Swordhaven full launch",
-     "Calame Feb 2027",
-     "Tainted Grail: A King Foretold spring 2027"
-    ],
-    "used": null,
-    "rejected_because": "older than 3 days or shown within 14 days"
-   },
-   {
-    "area": 5,
-    "query": "PC RPG game news this week December 2026 release date announced",
-    "top_results": [
-     "RPGamer round-up Dec 6-13",
-     "PC Gamer December updates"
-    ],
-    "used": null,
-    "rejected_because": "not within 3 days"
-   },
-   {
-    "area": "ai",
-    "query": "AI model released announced December 28/29 2026",
-    "top_results": [
-     "thursdai releases 2026-12",
-     "fourweekmba Dec releases"
-    ],
-    "used": null,
-    "rejected_because": "all within 7 days already shown"
-   },
-   {
-    "area": "tech",
-    "query": "iOS update OR Apple Watch OR graphics card news December 29 2026",
-    "top_results": [
-     "iOS 27.3 released (17-19 Dec)"
-    ],
-    "used": null,
-    "rejected_because": "older than 7 days"
-   },
-   {
-    "area": 27,
-    "query": "2025 戛纳 一种关注 获奖 影片 中文片名",
-    "top_results": [
-     "douban Cannes 78 winners",
-     "狂野时代 special award"
-    ],
-    "used": null,
-    "rejected_because": "狂野时代 and 情感价值 shown within 30 days; used 南极料理人 (2009 deep cut, healing food film, not in interests file)"
-   },
-   {
-    "area": "check",
-    "query": "Getting to Yes separate the people from the problem; Morning Glory cloud; snowflakes six sides",
-    "used": "对事不人 confirmed; two sky_bank items added",
-    "rejected_because": null
-   }
-  ],
-  "thoughts": {
-   "fresh": "poem 风刚下班/树还喘气; 怪念头 孩子睡着/房子变大; 冷眼 闹钟准时/从没被夸; 广告真相 七天退货/八天才到; 反向鸡汤 大器晚付; 墨菲 关窗风停; story 床底有人/也在失眠",
-   "library": "plot 愚公嫌累/搬家完事; parallel 梦能录下/法院传唤; sky 肥皂泡上/正倒两景",
-   "live": "none"
-  },
-  "corner": {
-   "circle": [
-    "心无挂碍",
-    "一觉天明"
-   ],
-   "corner8": "白云在天/明月在地 (pair)",
-   "grid_zhenyan": "安之若素/流辉下映 (singles)",
-   "corner1": "咄默",
-   "idiom": "风不鸣条",
-   "explanation": "天下太平",
-   "pet": "笑面神威",
-   "pet_line": "养壮再打"
-  },
-  "scores": [
-   {
-    "item": "all 80 cells",
-    "score": ">=4",
-    "replaced": "many first picks (情感价值, 宝石之国, 江村即事, 希魔复活, 赤色要塞, 迷宫组曲, 看看腊尽 and others) were inside their repeat windows and were replaced"
-   }
-  ],
-  "audit": "daily audit written to repeat_audit.txt: only name cells 33, 34, 39 of grid21b below 15",
-  "checks": {
-   "grid21_40x4": true,
-   "grid21b_40x4": true,
-   "corner_shapes": true,
-   "pair_files": true,
-   "big_files": true,
-   "simplified": true,
-   "no_same_day_repeat": true,
-   "no_latin_digits_secrets": true,
-   "privacy_scan": true,
-   "searches_logged": true,
-   "japanese_font": true,
-   "names_on_retired_cells": true,
-   "title_test": true,
-   "thin_bank_topup": true,
-   "all_health_files_read": false,
-   "pet_profile_card_read": false
   }
  }
 ]

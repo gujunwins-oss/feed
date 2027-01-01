@@ -310,3 +310,4 @@
 2027-01-01|31|少吃加工|eat fewer ultra-processed foods|10-health-core 强 item 1; Hall et al. 2019 Cell Metabolism 30(1):67, https://doi.org/10.1016/j.cmet.2019.05.008
 2027-01-01|31|小份慢吃|小份量，吃到八分饱就停|10-health-core 强 item 2 (内经食饮有节、冲绳腹八分)
 2027-01-01|31|常和人聚|keep regular contact with friends and family|10-health-core 强 item (relationships); all strong items inside 14 days, least recently shown chosen
+2027-01-01|31|鲜鱼胜熏|choose fresh fish over salted smoked fish|10-health-core 强 item 7 (减盐、少腌制; DASH-Sodium, Sacks et al. 2001 NEJM); all strong items within 14 days, least recent idea fitted to the day

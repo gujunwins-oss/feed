@@ -102,3 +102,4 @@
 2027-01-01|后插抢点|classic tactic idea (midfielder arrives late into the box to meet the cross); no dated FM tactic post searched this run|classic
 2027-01-01|边路重叠|classic tactic idea (full-back overlaps the winger on the flank); no dated FM tactic post searched this run|classic
 2027-01-01|身后直塞|classic tactic idea (through balls in behind the defence); no dated FM tactic post searched this run|classic
+2027-01-01|门将短传|classic tactic idea (keeper plays short to build from the back); no dated FM post searched this run|classic

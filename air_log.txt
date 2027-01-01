@@ -91,3 +91,4 @@
 2027-01-01 13:23|air|us_aqi 50; pollen not read
 2027-01-01 14:23|air|us_aqi 49; pollen not read
 2027-01-01 15:23|air|us_aqi 49; brightness top band, UV 8; pollen not read
+2027-01-01 16:23|air|us_aqi 48; brightness top band (about 800 W/m2), UV 7; pollen not read
