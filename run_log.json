@@ -1,5 +1,77 @@
 [
  {
+  "time": "2027-01-01 21:23",
+  "day_type": "Friday 1 Jan 2027, New Year's Day public holiday; up",
+  "rules_file": "watch-face-rules.md (modified 2027-01-01 08:53Z) downloaded whole, ends with END OF RULES",
+  "health": {
+   "facets": "intervals.icu wellness 42 d, activities 28 d",
+   "finding": "three walks today, load above usual -> gentle walk relative from similar_bank; strength groups longest missed: glutes (never logged) and push (17 Dec); week vs week: fitness (CTL) up about 17 percent, stress index down about 5 percent; bedtime phone-down cue in sleep box"
+  },
+  "weather": {
+   "source": "met.no fallback (Open-Meteo daily limit), Open-Meteo air quality",
+   "cell2": "夜凉盖被 (clear night, falling to about 14 degrees, humid)"
+  },
+  "calendar": {
+   "line1": "no events on either calendar; month name 波伐木月 from world_cal.py (1st of month, last unshown); Gmail checked: only co-author threads, no deadline or direct question shown"
+  },
+  "searches": [
+   {
+    "area": "channels",
+    "query": "channel_feed.py",
+    "used": null,
+    "rejected_because": "听风 13:51 already shown at 18:23; others none due"
+   },
+   {
+    "area": "very big news",
+    "query": "breaking news world January 1 2027",
+    "top_results": [
+     "no result dated 2027"
+    ],
+    "used": null,
+    "rejected_because": "nothing found"
+   },
+   {
+    "area": "FM",
+    "query": "fm_online.py",
+    "used": "四万三千 (43020 players)"
+   }
+  ],
+  "thoughts": {
+   "fresh": "story zombie/household register, parallel world pillows, poem insects sewing the night, angel dictionary face wash, absurd pair from his day (points expiring / rice bowl), pet line 无根生",
+   "library": "plot 夸父不追 (dao_bank), walk 京都小巷 (walk_bank), sky 远山发蓝, corner singles 无拘无束/举杯邀月, grid pair 明月别枝/清风半夜"
+  },
+  "corner": {
+   "circle": [
+    "月白风清",
+    "心如止水"
+   ],
+   "corner8": "无拘无束 / 举杯邀月 (singles)",
+   "corner1": "无静",
+   "idiom": "模山范水",
+   "pet": "无根生生",
+   "pet_line": "哪都能睡"
+  },
+  "scores": [
+   {
+    "item": "face cells",
+    "score": ">=4",
+    "replaced": "饥来吃饭 pair (shown 30 Dec), 半蝶拉腿 (recent), 马洛 pair (shown 17:51)"
+   }
+  ],
+  "audit": "daily audit written to repeat_audit.txt",
+  "checks": {
+   "40_lines_each_4_cjk": true,
+   "no_traditional": true,
+   "no_repeat_today_same_cell": true,
+   "no_ba_fillers": true,
+   "privacy": true,
+   "jp_py": true,
+   "title_test": true,
+   "information_test": true,
+   "one_spirit": true
+  }
+ },
+ {
   "time": "2027-01-01 20:23",
   "day_type": "Friday 1 Jan 2027, New Year's Day public holiday; up",
   "rules_file": "watch-face-rules.md (modified 2027-01-01 08:53Z) downloaded whole, ends with END OF RULES",
@@ -3948,136 +4020,6 @@
    "jp_py": true,
    "title_test": true,
    "thin_bank_topped_up": "retire_places field 8 for 海南博鳌 only; no new bank items this run"
-  }
- },
- {
-  "time": "2026-12-29T22:23:00Z (09:23 run)",
-  "day_type": "Wednesday, family holiday; UP (baby woke 07:45, logs from 07:58, last night synced)",
-  "rules_file": "watch-face-rules.md (modified 2026-12-29 06:14Z) downloaded whole, ends with END OF RULES",
-  "health": {
-   "facets": "sleep 6.97 h, REM 27% (high), deep 8.4%; 7-day sleep mean 7.1 h, no debt; readiness 7d 88.6 vs 85.1; HRV 7d 44 vs 28.7; resting HR 7d 62.3 vs 60.3 (+3%, flat); steps 7d +47%; 0 min >=120 bpm on walks in 7 days; no strength since 19 Dec; CTL 5.6 vs 42-day peak 8.6",
-   "finding": "身体回血, 快走出汗 (lines 11-12), 做梦睡足, 睡眠不欠; trend 心率持平 (facets changed from the last three runs)"
-  },
-  "weather": {
-   "source": "Open-Meteo daily limit after 20 s retry -> met.no: cloudy, wind 31-33 km/h, light showers 12-14h; air us_aqi ~22; BOM marine wind warning only",
-   "cell2": "中午有雨",
-   "cell34": "带伞出门"
-  },
-  "calendar": {
-   "personal": "Google iCal read: no events 30 Dec-1 Jan; date cell 埃塞廿一 (Ethiopian 4/21, computed)",
-   "work": "Outlook iCal read: no events"
-  },
-  "work": {
-   "cell25": "only important mail is the co-author draft already shown today -> leadership finding 真诚领导"
-  },
-  "line3": "hour 9 odd: 听风的蚕 videos already handled, no news passes -> retirement place 卡利亚里",
-  "searches": [
-   {
-    "area": 5,
-    "query": "isometric CRPG news December 2026",
-    "top_results": [
-     "Owlcat isometric sale 2026",
-     "Revenge of the Firstborn",
-     "Swordhaven full launch December"
-    ],
-    "used": null,
-    "rejected_because": "older or already shown"
-   },
-   {
-    "area": 5,
-    "query": "RPG PC game release date announced December 29 2026",
-    "top_results": [
-     "Vonimir 18 Jan (shown)",
-     "Wardens of Avalon 9 Feb (rpgsite)",
-     "Tainted Grail spring 2027 (shown)"
-    ],
-    "used": null,
-    "rejected_because": "shown within 14 days or not within 3 days"
-   },
-   {
-    "area": 2,
-    "query": "Reserve Bank oil prices markets news December 30 2026",
-    "top_results": [
-     "RBA held 4.85% (Dec 8)",
-     "RBA minutes"
-    ],
-    "used": null,
-    "rejected_because": "no rate decision, 3% day or life-changing story"
-   },
-   {
-    "area": 2,
-    "query": "US strike Cuba December 2026",
-    "top_results": [
-     "US warship off Cuba (Dec 24-26)",
-     "planning reports"
-    ],
-    "used": null,
-    "rejected_because": "strike already shown 29 Dec; no new confirmed turn"
-   },
-   {
-    "area": "ai",
-    "query": "AI model release announced December 29 2026",
-    "top_results": [
-     "fourweekmba December releases",
-     "thursdai December releases"
-    ],
-    "used": null,
-    "rejected_because": "all within 7 days already shown"
-   },
-   {
-    "area": "work",
-    "query": "university professors management hiring cuts news December 2026",
-    "top_results": [
-     "THE pre-Christmas redundancy wave (shown 26 Dec)",
-     "UC hiring pause (old)"
-    ],
-    "used": null,
-    "rejected_because": "no unshown item within 14 days"
-   },
-   {
-    "area": "friends",
-    "query": "Huang 2017 question-asking increases liking follow-up questions study",
-    "top_results": [
-     "HKS: It doesn't hurt to ask",
-     "NPR 2017"
-    ],
-    "used": "多提追问",
-    "rejected_because": null
-   }
-  ],
-  "thoughts": {
-   "fresh": "poem 雨还在路/风先进门; story 我回到家/我已睡下; plot 大闹天宫/玉帝报修; parallel 雨要订阅/免费细雨; 成语新解 精兵简政/简到你了; 冷眼 汽车一生/大多停着; 怪念头 (photo moment 08:22) 一碗早餐/半个菜园",
-   "library": "反向鸡汤 慢工被裁; 墨菲 忘带附件; sky old line 东边日出/道是无晴 (sun and showers today)"
-  },
-  "corner": {
-   "circle": [
-    "心想事成",
-    "阖家欢乐"
-   ],
-   "corner8": "海晏河清 / 身轻如燕 (singles)",
-   "grid_mantra": "泛泛鱼舟 / 闲闲鸥鸟 (pair)",
-   "corner1": "棒福",
-   "idiom": "渭川千亩",
-   "explanation": "竹林繁茂",
-   "pet": "曼弗雷迪 (Dwight Manfredi, Tulsa King; card in 档案-03)",
-   "pet_line": "牢里照练"
-  },
-  "scores": [
-   {
-    "item": "all content cells",
-    "score": ">=4",
-    "replaced": "聪明不够 -> 真诚领导 and 镍币男孩 -> 怜悯种种 (夠, 鎳 missing in Japanese font); many first picks inside repeat windows"
-   }
-  ],
-  "checks": {
-   "40_lines_each_4_cjk": true,
-   "no_traditional": true,
-   "no_repeat_today_same_cell": true,
-   "no_ba_fillers": true,
-   "privacy": true,
-   "jp_py": true,
-   "title_test": true,
-   "thin_bank_topped_up": "friends_bank +1, work_facts_bank +1"
   }
  }
 ]

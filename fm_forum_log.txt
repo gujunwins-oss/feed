@@ -107,3 +107,4 @@
 2027-01-01|三角传递|classic tactic idea (short triangles of passes); search found no dated FM26 tactic post this run|classic
 2027-01-01|门前包抄|classic tactic idea (runners attack the box for crosses); no dated FM tactic post searched this run|classic
 2027-01-01|反击快打|classic tactic idea (win the ball deep, break fast into space); no dated FM tactic post searched this run|classic
+2027-01-01|高位反抢|classic tactic idea (press high, win the ball back near their goal); no dated FM tactic post searched this run|classic

@@ -315,3 +315,4 @@
 2027-01-01|31|豆代红肉|beans in place of red meat|10-health-core 强 item 1 (beans); Song et al. 2016 JAMA Intern Med, doi 10.1001/jamainternmed.2016.4182
 2027-01-01|31|樱桃正甜|Victorian cherries are in peak season around Christmas and January|https://www.melbournefoodandwine.com.au/eat/cherries-expert-tips-on-picking-storing-cooking-and-eating-them/
 2027-01-01|31|香料替盐|season with herbs and spices instead of salt|eating_trick_bank.txt (least recently shown)
+2027-01-01|31|改橄榄油|炒菜凉拌改用橄榄油|10-health-core 强 item 1 (olive oil, PREDIMED, Estruch et al. 2018 NEJM https://doi.org/10.1056/NEJMoa1800389); all strong items within 14 days, least recently shown fitted to a fried dinner
