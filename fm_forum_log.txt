@@ -104,3 +104,4 @@
 2027-01-01|身后直塞|classic tactic idea (through balls in behind the defence); no dated FM tactic post searched this run|classic
 2027-01-01|门将短传|classic tactic idea (keeper plays short to build from the back); no dated FM post searched this run|classic
 2027-01-01|撞墙配合|classic tactic idea (one-two wall pass to break a line); no dated FM tactic post searched this run|classic
+2027-01-01|三角传递|classic tactic idea (short triangles of passes); search found no dated FM26 tactic post this run|classic

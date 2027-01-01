@@ -312,3 +312,4 @@
 2027-01-01|31|常和人聚|keep regular contact with friends and family|10-health-core 强 item (relationships); all strong items inside 14 days, least recently shown chosen
 2027-01-01|31|鲜鱼胜熏|choose fresh fish over salted smoked fish|10-health-core 强 item 7 (减盐、少腌制; DASH-Sodium, Sacks et al. 2001 NEJM); all strong items within 14 days, least recent idea fitted to the day
 2027-01-01|31|蔬菜过半|fill half the plate with vegetables|10-health-core 强 (vegetables and fruit)
+2027-01-01|31|豆代红肉|beans in place of red meat|10-health-core 强 item 1 (beans); Song et al. 2016 JAMA Intern Med, doi 10.1001/jamainternmed.2016.4182

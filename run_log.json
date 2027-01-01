@@ -1,5 +1,79 @@
 [
  {
+  "time": "2027-01-01 18:23",
+  "day_type": "Friday 1 Jan 2027, New Year's Day public holiday; up",
+  "rules_file": "watch-face-rules.md (modified 2027-01-01 07:08Z) downloaded whole, ends with END OF RULES",
+  "health": {
+   "facets": "intervals.icu wellness 42 d and activities 28 d",
+   "finding": "core and hill sprints untouched 14 days -> box 3 (easy forms, load above usual after three walks today); easy after-dinner walk for box 4; sleep length week over week up about 6 percent (line 15); evening -> bed prep in sleep box"
+  },
+  "weather": {
+   "source": "Open-Meteo forecast and air quality; BOM warnings (marine only)",
+   "cell2": "晴空微风"
+  },
+  "calendar": {
+   "line1": "no events on either calendar; month name of the 1st: 立干燥月 (world_cal.py)"
+  },
+  "searches": [
+   {
+    "area": "channels",
+    "query": "channel_feed.py",
+    "used": "听风 programme of 13:51 due in the evening window"
+   },
+   {
+    "area": "very big news",
+    "query": "breaking news January 1 2027",
+    "top_results": [
+     "no dated result for today"
+    ],
+    "used": null,
+    "rejected_because": "nothing found"
+   },
+   {
+    "area": "FM tactics",
+    "query": "Football Manager 26 tactic December 2026",
+    "top_results": [
+     "FM Scout tactics index (undated)"
+    ],
+    "used": null,
+    "rejected_because": "no post dated within 14 days; classic idea used"
+   }
+  ],
+  "thoughts": {
+   "fresh": "walk, plot, parallel world, story, poem, angel dictionary, pet line, sky, absurd pair from his day (empty special-offer shelf)",
+   "library": "corner pair 蓬窗夜启/月白于霜 (小窗幽记), grid singles 吃饱睡好/一元复始"
+  },
+  "corner": {
+   "circle": [
+    "清风明月",
+    "高枕无忧"
+   ],
+   "corner8": "蓬窗夜启 / 月白于霜 (pair)",
+   "corner1": "令月",
+   "idiom": "寒木春华",
+   "pet": "鹿目圆圆",
+   "pet_line": "许愿吃饱"
+  },
+  "scores": [
+   {
+    "item": "face cells",
+    "score": ">=4",
+    "replaced": "娃啃黄瓜 -> 娃嚼黄瓜 (啃 missing from the Japanese font); 牛郎 plot used 31 Dec, 伯牙 chosen; 马洛 pair already shown at 17:51"
+   }
+  ],
+  "checks": {
+   "40_lines_each_4_cjk": true,
+   "no_traditional": true,
+   "no_repeat_today_same_cell": true,
+   "no_ba_fillers": true,
+   "privacy": true,
+   "jp_py": true,
+   "title_test": true,
+   "information_test": true,
+   "one_spirit": true
+  }
+ },
+ {
   "time": "2027-01-01 17:23",
   "day_type": "Friday 1 Jan 2027, New Year's Day public holiday; up",
   "rules_file": "watch-face-rules.md (modified 2027-01-01 06:10Z) downloaded whole, ends with END OF RULES",
@@ -4093,144 +4167,6 @@
    "no_ba_fillers": true,
    "privacy": true,
    "jp_py": true
-  }
- },
- {
-  "time": "2026-12-29T19:23:00Z (06:23 run)",
-  "day_type": "Wednesday, family holiday; NOT up yet (no health-folder file changed since 29 Dec evening, no sleep synced, no steps)",
-  "rules_file": "watch-face-rules.md (modified 2026-12-29 06:14Z) downloaded whole, ends with END OF RULES",
-  "health": {
-   "facets": "no sleep for last night yet; 7-day sleep 7.06 h vs 7.24 h (-2.5%, flat); HRV 7-day 43 vs 29 the week before (well up); readiness 88 vs 85; resting HR 62.7 vs 64.2 (28-day), steady; steps 7-day +24%; yesterday 75-minute walk 0 min at or above 120 bpm, 24 min at or above 100; fitness (CTL) 6.2 -> 5.6 over 10 days; no strength since 19 Dec",
-   "finding": "recovery full -> strength due today; fitness drifting slightly; resting HR steady; trend 步数回升"
-  },
-  "weather": {
-   "source": "Open-Meteo daily limit (retried after 20 s) -> met.no fallback: clear dawn, wind ~30 km/h, light showers about 12-14h, clear-sky UV up to ~11 midday; Open-Meteo air quality us_aqi ~21; BOM: marine wind warning only",
-   "cell2": "晴朗有风",
-   "cell34": "九点前走"
-  },
-  "calendar": {
-   "personal": "read: no events in next 2 days; date cell 今日友引 (六曜, lunar 11/22, computed)",
-   "work": "Outlook iCal read: no events"
-  },
-  "work": {
-   "cell25": "only important mail is the co-author draft already shown today (初稿待看) -> leadership finding 权变奖赏"
-  },
-  "line3": "hour 6 even: retirement place 越南头顿 (VN, after GR)",
-  "searches": [
-   {
-    "area": 2,
-    "query": "stock market news December 30 2026 ASX Wall Street",
-    "top_results": [
-     "rttnews Australian market modestly lower",
-     "arincen market roundup Dec 30"
-    ],
-    "used": null,
-    "rejected_because": "no 3% day or rate decision"
-   },
-   {
-    "area": 5,
-    "query": "isometric CRPG news announced December 30 2026",
-    "top_results": [
-     "Revenge of the Firstborn",
-     "Swordhaven",
-     "Calame Feb 2027",
-     "Tainted Grail spring 2027"
-    ],
-    "used": null,
-    "rejected_because": "older than 3 days or shown within 14 days"
-   },
-   {
-    "area": 5,
-    "query": "RPG PC game release date announced trailer December 29 2026",
-    "top_results": [
-     "Wardens of Avalon 9 Feb 2027",
-     "Sword & Fairy Twin Blades",
-     "Vonimir 18 Jan"
-    ],
-    "used": null,
-    "rejected_because": "all shown within 14 days"
-   },
-   {
-    "area": "ai",
-    "query": "AI model released announced December 29 2026",
-    "top_results": [
-     "thursdai releases 2026-12",
-     "fourweekmba Dec releases"
-    ],
-    "used": null,
-    "rejected_because": "all within 7 days already shown"
-   },
-   {
-    "area": "tech",
-    "query": "Apple iOS watchOS update OR graphics card OR chip news December 29 2026",
-    "top_results": [
-     "iOS 27.3 released 19 Dec"
-    ],
-    "used": null,
-    "rejected_because": "older than 7 days"
-   },
-   {
-    "area": 27,
-    "query": "2025 金马奖 最佳剧情片 入围 影片 名单 华语",
-    "top_results": [
-     "stheadline 2025 winners"
-    ],
-    "used": null,
-    "rejected_because": "all within 30 days of recommended.txt; used 漫长季节 (series)"
-   },
-   {
-    "area": 27,
-    "query": "生息之地 霍猛 柏林 最佳导演 银熊",
-    "top_results": [
-     "thepaper: Huo Meng Silver Bear"
-    ],
-    "used": null,
-    "rejected_because": "shown 27 Dec, inside 30 days"
-   }
-  ],
-  "thoughts": {
-   "fresh": "poem 麻雀排队/电线发亮; 冷眼 新年决心/健身房赚",
-   "library": "怪念头 年纪越大/一年越短; 魔鬼辞典 平衡生活/两边都欠; story 图书归还/多了一章; plot 小红帽到/狼在养生; parallel 树会走路/森林搬家; sky 影子发蓝/天光染的",
-   "live": "none"
-  },
-  "corner": {
-   "circle": [
-    "紫气东来",
-    "天朗气清"
-   ],
-   "corner8": "月明松下 / 日出云中 (pair)",
-   "grid_zhenyan": "金鸡报晓/安居乐业 (singles)",
-   "corner1": "乾安",
-   "idiom": "粲花之论",
-   "explanation": "言论典雅",
-   "pet": "德洛丽丝 (Westworld; card in 档案-02)",
-   "pet_line": "别照剧本"
-  },
-  "scores": [
-   {
-    "item": "all 80 cells",
-    "score": ">=4",
-    "replaced": "many first picks inside repeat windows (日挂中天, 生息之地, 幸福之路, 四五一阵, 玉米正甜, 鲷鱼当季, 晨光赤脚 image, 影子先走 clashed with sky cell); 徳洛麗糸 hand-corrected to 徳洛麗絲 in pair21/big21"
-   }
-  ],
-  "checks": {
-   "grid21_40x4": true,
-   "grid21b_40x4": true,
-   "corner_shapes": true,
-   "pair_files": true,
-   "big_files": true,
-   "simplified": true,
-   "no_same_day_repeat": true,
-   "no_latin_digits_secrets": true,
-   "privacy_scan": true,
-   "searches_logged": true,
-   "japanese_font": true,
-   "names_on_retired_cells": true,
-   "title_test": true,
-   "thin_bank_topup": false,
-   "sky_bank_three_new": false,
-   "all_health_files_read": false,
-   "pet_profile_card_read": true
   }
  }
 ]
