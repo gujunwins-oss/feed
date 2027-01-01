@@ -113,6 +113,9 @@ def pushy():
     for f,ns in (("grid21.txt",(8,18,10,20,26,36,6,16,11,12,13,14,15,23,24,39)),("grid21b.txt",(5,6,16,8,18,10,20))):
         L=open(f,encoding="utf-8").read().split()
         bad+=[f"{f} line {n}: {L[n-1]}" for n in ns if (re.search(PUSH,L[n-1]) and not re.search("不|没|别太|免",L[n-1])) or L[n-1] in EFFORT]
+    gone={l.split("|")[1] for l in open("chengyu_removed.txt",encoding="utf-8") if l.count("|")>1}
+    L=open("grid21.txt",encoding="utf-8").read().split(); bad+=[f"grid21.txt line {n}: {L[n-1]} (removed idiom)" for n in (30,40) if L[n-1] in gone]
+    gone=set(open("corner_removed.txt",encoding="utf-8").read().split()); bad+=[f"corner8_cn.txt: {x} (removed phrase)" for x in open("corner8_cn.txt",encoding="utf-8").read().split() if x in gone]
     return bad
 def auto_cells():
     # lines 27 and 33 of grid21.txt: the item shown longest ago; one per turn however often this script runs
