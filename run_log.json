@@ -1,5 +1,49 @@
 [
  {
+  "time": "2027-01-03 00:23",
+  "day_type": "Sunday 3 Jan 2027, home day; MIDNIGHT RUN (section 9b)",
+  "rules_file": "watch-face-rules.md (modified 2027-01-02 08:35Z) downloaded whole, 145 lines, ends with END OF RULES",
+  "health": {
+   "facets": "intervals.icu wellness 84 d, activities 42 d: 7 days (27 Dec-2 Jan) vs 7 before: sleep length +9.8 percent, sleep score +16 percent, steps +79 percent, HRV -27 percent; 42 vs 42 before: CTL now vs 42 days ago -8.7 percent, resting HR +1.1 percent, VO2 max -6.8 percent, HRV -9.9 percent, sleep length +0.2 percent; only walks since 19 Dec",
+   "finding": "midnight lying-down relaxation 掌心摊开/眉心松开, 舌尖放下/床垫托住 (脚跟放沉 replaced: too close to jp.py 从脚松起); stretch 雨刷转髋; account 睡得更久/变异下滑; long42 体能下降/静息持平; sleep 侧躺抱枕/被角盖肩; food 燕麦降脂"
+  },
+  "weather": {
+   "source": "Open-Meteo over daily limit; met.no; Open-Meteo air quality; PyEphem moon; BOM feed not reached",
+   "cell2": "满天星斗"
+  },
+  "calendar": {
+   "line1": "藏冬廿六 from world_cal.py (first calendar of the new day, 西藏 due daily); no festival row for 3 Jan; calendars and mail not shown at night by rule"
+  },
+  "searches": [
+   {
+    "area": "night fact",
+    "query": "grey-headed flying fox pollinate eucalypts at night",
+    "top_results": [
+     "Queensland Government: Importance of flying-foxes"
+    ],
+    "used": "狐蝠夜食/顺手授粉 (leave at dusk, pollen sticks to fur, eucalypts make nectar at night)",
+    "rejected_because": null
+   }
+  ],
+  "channels": "not run (midnight rule)",
+  "corner": {
+   "corner8_cn": "星汉灿烂 / 若出其里 (night pair, clear starry sky)",
+   "corner8_shown": "jp.py idiom turn: 瑶林琼树 / 玉叶金柯",
+   "pet": "骄夏洛特 (档案-04, 侍魂; random from the 64 not yet shown; previous 海老原刚 from 寓言杀手, different work)",
+   "pet_line": "银甲当枕"
+  },
+  "replaced": "看林喝奶 for 偷看喝奶 (偷 not in Japanese font); 舌尖放下 for 脚跟放沉",
+  "files_unread": "none; health logs had no lines for 3 Jan yet",
+  "checks": {
+   "40_lines_each_4_cjk": true,
+   "opencc_t2s_unchanged": true,
+   "jp_py": true,
+   "not_in_japanese_font": "none",
+   "no_repeat_vs_today": true,
+   "privacy": true
+  }
+ },
+ {
   "time": "2027-01-02 21:23",
   "day_type": "Saturday 2 Jan 2027, home day; up; last evening run, after the evening snack (not a meal hour: names on 32|35, food truth on 31); from 19:00 in-bed stretch, from 18:00 bedtime sleep box",
   "rules_file": "watch-face-rules.md (modified 2027-01-02 08:35Z) downloaded whole, 145 lines, ends with END OF RULES",
@@ -3388,88 +3432,6 @@
    "title_test": true,
    "information_test": true,
    "note": "interests file not found by its title this run; 凱裏凱裏 corrected to 凱里凱里 by hand in pair21 and big21b; 趨吉避兇 corrected to 趨吉避凶 in corner8"
-  }
- },
- {
-  "time": "2026-12-31 10:23 (Sydney)",
-  "day_type": "Thursday 31 Dec, New Year's Eve holiday; up, last night synced",
-  "rules_file": "watch-face-rules.md (modified 2026-12-30 09:27Z) downloaded whole, ends with END OF RULES",
-  "health": {
-   "facets": "computed in code: HRV 7-day mean far above its 28-day level, readiness 88; sleep 7-day mean +6 percent on the week before; REM share up about a fifth; resting HR 7-day mean up under 5 percent; steps 7-day mean +41 percent; no strength session for 12 days; no session yet today",
-   "finding": "恢复充沛, 午前快走, 做梦变长, 力量久停; trend 睡眠渐长"
-  },
-  "weather": {
-   "source": "Open-Meteo daily limit; met.no overcast then half cloud after 14:00, wind 24-30 km/h, no rain; air us_aqi 52",
-   "cell2": "午后露日"
-  },
-  "calendar": {
-   "personal": "nothing through 2 Jan",
-   "work": "nothing through 2 Jan; no new important mail",
-   "line1": "festival preview 明日元旦"
-  },
-  "searches": [
-   {
-    "area": "news 1",
-    "query": "AI model release announced December 30 2026",
-    "used": null,
-    "rejected_because": "trackers list nothing dated after 24 Dec"
-   },
-   {
-    "area": "news 4",
-    "query": "superannuation changes 1 January 2027 Australia announced",
-    "used": null,
-    "rejected_because": "no new rule within 14 days"
-   },
-   {
-    "area": "game news",
-    "query": "PC RPG news December 30 2026 announced release date",
-    "used": null,
-    "rejected_because": "only items already shown or older"
-   },
-   {
-    "area": "retire place",
-    "query": "Cape Byron Lighthouse Byron Bay walk",
-    "used": "拜伦湾镇/海角灯塔"
-   },
-   {
-    "area": "idiom synonym",
-    "query": "倚马千言 立马万言 成语 意思",
-    "used": "立马万言/倚马千言 (both: writes fast, quick talent)"
-   }
-  ],
-  "thoughts": {
-   "fresh": "poem 小手合拢/藏住早安; 成语新解 画地为牢/居家办公; 怪念头 洗衣机里/袜子私奔; 冷眼 机场限液/免税卖酒; 反向鸡汤 天降大锅; 墨菲 刚到就关; serial ep 7 酸奶埋果/五条嫌淡",
-   "library": "AI tip 回信难写/说清对谁; dark story 安全培训/摔断了腿; plot 阿里巴巴/忘了密码; parallel 影子卖钱/夜里清仓; story 外星来信/催交物业; sky 飞机影子/套着彩环"
-  },
-  "corner": {
-   "circle": [
-    "平安喜乐",
-    "笑门来福"
-   ],
-   "corner8": "合抱之木 / 生于毫末 (pair); grid singles 其疾如风, 明心见性",
-   "corner1": "元云",
-   "idiom": "立马万言",
-   "explanation": "倚马千言 (rarer synonym)",
-   "pet": "莎凯瑞甘",
-   "pet_line": "虫群代购"
-  },
-  "scores": [
-   {
-    "item": "all face cells",
-    "score": ">=4",
-    "replaced": "many first picks were within their repeat windows; 练啥先定 and 海鸥翱翔 (not in Japanese font)"
-   }
-  ],
-  "checks": {
-   "40_lines_each_4_cjk": true,
-   "no_traditional": true,
-   "no_repeat_today_same_cell": true,
-   "no_ba_fillers": true,
-   "privacy": true,
-   "jp_py": true,
-   "title_test": true,
-   "information_test": true,
-   "note": "年轻风向, 游戏新闻, 智能游戏 show names; 阿裏巴巴 corrected to 阿里巴巴 by hand in pair21 and big21"
   }
  }
 ]

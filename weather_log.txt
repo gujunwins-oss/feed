@@ -102,3 +102,4 @@
 2027-01-02 19:23|晴天风大|Open-Meteo over its daily limit; met.no: clear, about 18 degrees falling to 16 by 21:00, wind about 29 km/h, UV under 1, no rain; air us_aqi about 35; BOM Victoria warnings read
 2027-01-02 20:23|晴夜渐凉|Open-Meteo over its daily limit; met.no: clear, about 17 degrees falling to 16 by 22:00, wind about 25 km/h, no rain, UV 0; air us_aqi 36; BOM Victoria warnings feed not reachable from this run
 2027-01-02 21:23|风缓星明|Open-Meteo over its daily limit; met.no: clear night, about 16 degrees easing to 15 by midnight, wind about 22 km/h easing to about 13, no rain, UV 0; air us_aqi about 34; BOM Victoria warnings feed not reachable from this run
+2027-01-03 00:23|满天星斗|Open-Meteo over its daily limit; met.no: clear night, 0-5% cloud, about 15 degrees easing to 13 by 03:00, wind about 11 km/h, no rain; moon rises about 02:06 (24% lit, PyEphem); air us_aqi 38; BOM Victoria warnings feed not reached
