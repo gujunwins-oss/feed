@@ -1,5 +1,66 @@
 [
  {
+  "time": "2027-01-02 13:23",
+  "day_type": "Saturday 2 Jan 2027, home day; up; out with the kids (life log 13:15)",
+  "rules_file": "watch-face-rules.md (modified 2027-01-02 02:09Z) downloaded whole, 1481 lines, ends with END OF RULES",
+  "health": {
+   "facets": "7 days vs 7 before: steps up about 72 percent, sleep score up about 11 percent, HRV down about 12 percent; 10 walks in 7 days, no hill sprints since 19 Dec, no strength logged in 14 days; 42 days vs 42 before: VO2 max down about 7 percent, sleep length flat (0.2 percent); lunch not logged yet (snack 12:03)",
+   "finding": "strength 臀桥慢抬/扶墙俯撑 (glutes and push, longest untouched); cardio 涉水快走/水到小腿 (gentle); account 散步十回/冲坡没碰; long42 心肺下降/睡眠持平; sleep 11-15 short rest 长椅闭眼/娃玩你歇; stretch 狮身伸腰; lunch 金枪鱼卷/夹满生菜"
+  },
+  "weather": {
+   "source": "Open-Meteo forecast and air quality",
+   "cell2": "暴晒撑伞 (UV turn; 暴晒躲荫 replaced: 躲 not in Japanese font)"
+  },
+  "calendar": {
+   "line1": "no events on either calendar; date turn: 回七廿三 (world_cal.py)"
+  },
+  "searches": [
+   {
+    "area": "very big news",
+    "query": "world news January 2 2027",
+    "top_results": [
+     "nothing dated 2 Jan 2027"
+    ],
+    "used": null,
+    "rejected_because": "nothing found"
+   }
+  ],
+  "channels": "听风, 阿星, 疯猫: none due",
+  "thoughts": {
+   "fresh": "story 闹钟辞职/理由失眠, parallel 下雨预约/伞店关门, plot 大禹不堵/河自入海, poem 滑梯尽头/笑声落地 (playground 13:15), pet line 睡足千年",
+   "library": "walk 屋久岛里/雨养苔藓 (hill turn), corner 松令人逸/桐令人清 (幽梦影), beauty 欲说还羞 (pool fully used within 30 days; longest ago)"
+  },
+  "corner": {
+   "circle": [
+    "心平气和",
+    "闲云野鹤"
+   ],
+   "corner8": "松令人逸 / 桐令人清",
+   "corner1": "震闲",
+   "pet": "友哈巴赫 (not shown this round; previous 花木九虎, different work)",
+   "pet_line": "睡足千年"
+  },
+  "scores": [
+   {
+    "item": "face cells",
+    "score": ">=4",
+    "replaced": "暴晒躲荫 -> 暴晒撑伞 (font); 眉梢带媚 -> 欲说还羞 (30-day window)"
+   }
+  ],
+  "checks": {
+   "40_lines_each_4_cjk": true,
+   "no_traditional": true,
+   "no_repeat_vs_today": true,
+   "no_ba_fillers": true,
+   "privacy": true,
+   "jp_py": true,
+   "not_in_japanese_font": "none",
+   "title_test": true,
+   "information_test": true,
+   "one_spirit": true
+  }
+ },
+ {
   "time": "2027-01-02 11:23",
   "day_type": "Saturday 2 Jan 2027, home day; up (life log 09:00 and 11:13, breakfast logged 09:33)",
   "rules_file": "watch-face-rules.md (modified 2027-01-01 08:53Z) downloaded whole, 1444 lines, ends with END OF RULES",
@@ -3646,100 +3707,6 @@
    "title_test": true,
    "information_test": true,
    "note": "thin-bank growth not done this run; 10-health-core.md, poem-style-guide.md and humor-bank.md not re-read this run"
-  }
- },
- {
-  "time": "2026-12-30T08:23:00Z (19:23 run)",
-  "day_type": "Wednesday, holiday; up",
-  "rules_file": "watch-face-rules.md (modified 2026-12-30 05:40Z) downloaded whole, ends with END OF RULES",
-  "health": {
-   "facets": "computed in code: 7-day vs prior 7-day (steps +31%, HRV +49%, sleep score +12%), 28-day baselines, today three walks, CTL rising; figures not written here",
-   "finding": "压力退潮 (HRV well above usual), 明日清淡 (two rich meals today), 明早冲坡 (recovered, no hard session for ~12 days), 心跳更稳 (resting HR below usual), trend 变异走高 (HRV; sleep score was last run)"
-  },
-  "weather": {
-   "source": "Open-Meteo daily limit after retries; met.no read; air quality read (clean); pollen not read",
-   "cell2": "云散风缓"
-  },
-  "calendar": {
-   "personal": "read: nothing today or tomorrow",
-   "work": "read: nothing today or tomorrow",
-   "line1": "work items in turn: 给卡回信 (co-author asking to finish a paper)"
-  },
-  "searches": [
-   {
-    "area": "news 1",
-    "query": "AI model release announcement December 29 2026",
-    "top_results": [
-     "release trackers for December 2026"
-    ],
-    "used": null,
-    "rejected_because": "nothing within 3 days not already shown"
-   },
-   {
-    "area": "news 3",
-    "query": "journal retractions OR research funder new rules announced late December 2026",
-    "top_results": [
-     "Retraction Watch weekend reads 12, 19, 26 Dec"
-    ],
-    "used": null,
-    "rejected_because": "no new rule or large case within 14 days that passes"
-   },
-   {
-    "area": "line 17 check",
-    "query": "Gisborne New Zealand surf beaches chardonnay wineries",
-    "top_results": [
-     "newzealand.com Gisborne",
-     "nzwine.com Gisborne"
-    ],
-    "used": "冲浪酒庄",
-    "rejected_because": null
-   },
-   {
-    "area": "game 39",
-    "query": "PC RPG news December 30 2026 announced release date",
-    "top_results": [
-     "Wardens of Avalon 9 Feb 2027",
-     "Ardenfall EA 25 Jan 2027",
-     "Tainted Grail spring 2027"
-    ],
-    "used": null,
-    "rejected_because": "all older than 3 days and shown within 14 days; cell shows its name"
-   }
-  ],
-  "thoughts": {
-   "fresh": "成语新解 居安思危/先得有居; 怪念头 番茄挂珠/刚冲完凉 (moment 19:02); 冷眼 新年计划/文具大卖; 反向鸡汤 钱只生钱; 墨菲 哄睡门响; poem 暮色把云/叠进海里; serial ep 11 林喝晚奶/云龙站岗 (moment 19:12)",
-   "library": "dark story 专家辟谣/货已卖空; story 宝藏挖出/一张欠条; plot 渔夫金鱼/金鱼涨价; parallel 路会自卷/上班更近; sky 水中头影/四射光芒 (light and shadow)"
-  },
-  "corner": {
-   "circle": [
-    "恬淡虚无",
-    "清心寡欲"
-   ],
-   "corner8": "知者不言 / 春华秋实 (singles)",
-   "grid_mantra": "云散长空 / 前溪月落 (pair)",
-   "corner1": "觉安",
-   "idiom": "灼艾分痛",
-   "explanation": "兄弟情深",
-   "pet": "高启兰兰",
-   "pet_line": "鱼要清蒸"
-  },
-  "scores": [
-   {
-    "item": "all content cells",
-    "score": ">=4",
-    "replaced": "first picks already shown within windows (苦尽租来, 古德哈特, 乘船而去, 秋浦歌 and others) replaced by unshown items"
-   }
-  ],
-  "checks": {
-   "40_lines_each_4_cjk": true,
-   "no_traditional": true,
-   "no_repeat_today_same_cell": true,
-   "no_ba_fillers": true,
-   "privacy": true,
-   "jp_py": true,
-   "title_test": true,
-   "information_test": true,
-   "note": "line 1 work item 给卡回信 returns in turn (also 16:23); several banks worn thin, least recently shown items used; 10-health-core.md, poem-style-guide.md and humor-bank.md not re-read this run"
   }
  }
 ]
