@@ -1,5 +1,67 @@
 [
  {
+  "time": "2027-01-02 11:23",
+  "day_type": "Saturday 2 Jan 2027, home day; up (life log 09:00 and 11:13, breakfast logged 09:33)",
+  "rules_file": "watch-face-rules.md (modified 2027-01-01 08:53Z) downloaded whole, 1444 lines, ends with END OF RULES",
+  "health": {
+   "facets": "last night about 7.5 h, deep about 39 min, score 73; sleeping heart rate 64, above its 7-day mean; steps 7 days vs 7 before up about 70 percent; daily load last 7 days about 77 vs 9 the week before; sleep score 7-day mean up about 11 percent; no workout today; core and push not done in 14 days",
+   "finding": "strength 肘撑抬腿/台边拳撑 (gentle, load high); cardio 长走一程/落潮硬沙 (easy after high load); account 睡得更好/运动大增; sleep at midday 陪娃午睡/眼罩挡光; stretch 仰卧扭腰; lunch hour, not logged: 番茄炒蛋/一碗糙米"
+  },
+  "weather": {
+   "source": "Open-Meteo forecast and air quality, BOM warnings RSS (none)",
+   "cell2": "刺眼墨镜 (glare turn; UV shown last three runs)"
+  },
+  "calendar": {
+   "line1": "no events on either calendar today; work item (reply on a paper revision, first-name character only) shown again after the date run: 回卡修稿"
+  },
+  "searches": [
+   {
+    "area": "very big news",
+    "query": "breaking news January 2 2027",
+    "top_results": [
+     "nothing dated 2 Jan 2027"
+    ],
+    "used": null,
+    "rejected_because": "nothing found"
+   }
+  ],
+  "channels": "听风, 阿星, 疯猫: none due",
+  "thoughts": {
+   "fresh": "story 僵尸出洞/先抹防晒, parallel 中午两回/午饭两顿, plot 刘备不去/孔明上门, poem 窗台木鸟/数着白云 (feeding under clouds 11:13), angel dictionary 所谓白云/天在晒被, pet line 踢完揉膝",
+   "library": "walk 爱丁堡里/有座火山 (city turn), sky 树下光圆, idiom 齿弊舌存, grid singles 富贵吉祥/长生久视"
+  },
+  "corner": {
+   "circle": [
+    "容光焕发",
+    "天朗气清"
+   ],
+   "corner8": "身轻目明 / 心神清朗",
+   "corner1": "啸茶",
+   "idiom": "齿弊舌存",
+   "pet": "花木九虎 (previous 孤赛琳娜, different work)",
+   "pet_line": "踢完揉膝"
+  },
+  "scores": [
+   {
+    "item": "face cells",
+    "score": ">=4",
+    "replaced": "对床夜雨 (shown 1 Jan as synonym) -> 齿弊舌存; 熟虾 lunch (lemon prawns dinner 1 Jan) -> 番茄炒蛋"
+   }
+  ],
+  "checks": {
+   "40_lines_each_4_cjk": true,
+   "no_traditional": true,
+   "no_repeat_vs_today": true,
+   "no_ba_fillers": true,
+   "privacy": true,
+   "jp_py": true,
+   "not_in_japanese_font": "none",
+   "title_test": true,
+   "information_test": true,
+   "one_spirit": true
+  }
+ },
+ {
   "time": "2027-01-02 10:23",
   "day_type": "Saturday 2 Jan 2027, home day; up (life log 09:00, breakfast logged 09:33)",
   "rules_file": "watch-face-rules.md (modified 2027-01-01 08:53Z) downloaded whole, 1444 lines, ends with END OF RULES",
@@ -3678,99 +3740,6 @@
    "title_test": true,
    "information_test": true,
    "note": "line 1 work item 给卡回信 returns in turn (also 16:23); several banks worn thin, least recently shown items used; 10-health-core.md, poem-style-guide.md and humor-bank.md not re-read this run"
-  }
- },
- {
-  "time": "2026-12-30T07:23:00Z (18:23 run)",
-  "day_type": "Wednesday, holiday; up",
-  "rules_file": "watch-face-rules.md (modified 2026-12-30 05:40Z) downloaded whole, ends with END OF RULES",
-  "health": {
-   "facets": "computed in code against his own baselines (sleep, sleep score, HRV, resting and sleeping HR, steps, fitness and fatigue, today's three walks); figures not written here",
-   "finding": "步行达标 (three walks this afternoon), 九点前睡, 晚饭少脂 (rich lunch), 明早跳绳 (no rope or strength for eleven days); trend 睡质渐好 (sleep score, a different measure from the last run's HRV)"
-  },
-  "weather": {
-   "source": "Open-Meteo after one 20 s retry (first call: daily limit); met.no read too; air quality read; pollen not read",
-   "cell2": "阵风添衣"
-  },
-  "calendar": {
-   "personal": "read: nothing today or tomorrow",
-   "work": "read: nothing today or tomorrow",
-   "line1": "work items in turn: 论文大修 (journal major revision)"
-  },
-  "searches": [
-   {
-    "area": "news 5",
-    "query": "Reserve Bank of Australia announcement December 2026",
-    "top_results": [
-     "RBA holds at 4.85% (8 Dec 2026)"
-    ],
-    "used": null,
-    "rejected_because": "decision older than 14 days"
-   },
-   {
-    "area": "news 6",
-    "query": "Victoria rental law OR land tax change announced late December 2026",
-    "top_results": [
-     "SRO and Consumer Affairs Victoria pages, no dated change within 14 days"
-    ],
-    "used": null,
-    "rejected_because": "nothing new within 14 days"
-   },
-   {
-    "area": "line 17 check",
-    "query": "George Town Penang street art murals hawker food",
-    "top_results": [
-     "Lonely Planet guide to George Town",
-     "Time Out Penang street art"
-    ],
-    "used": "壁画小吃",
-    "rejected_because": null
-   },
-   {
-    "area": "game 39",
-    "query": "PC RPG news December 29 2026",
-    "top_results": [
-     "PC Gamer December archive",
-     "RPG Site news pages"
-    ],
-    "used": null,
-    "rejected_because": "nothing within 3 days not already shown; cell shows its name"
-   }
-  ],
-  "thoughts": {
-   "fresh": "dark story 反诈讲座/讲师被骗; 套话 下次一起/这次别来; 怪念头 洗澡唱歌/声音变好; 冷眼 导游讲解/景点看腻; 反向鸡汤 量钱而行; 墨菲 白衣必溅; parallel 猫交房租/房东养猫; poem 风撕开云/漏下金线; serial ep 10 阵雨收摊/埼玉晾衣 (weather)",
-   "library": "story 影子先走/说赶时间; plot 乌鸦喝水/自带吸管; sky 云销雨霁/彩彻区明 (cloud old line)"
-  },
-  "corner": {
-   "circle": [
-    "云淡风轻",
-    "虚室生白"
-   ],
-   "corner8": "空谷传声 / 虚堂习听 (pair)",
-   "grid_mantra": "山高水长 / 无事是贵 (singles)",
-   "corner1": "啸晴",
-   "idiom": "百忍成金",
-   "explanation": "忍耐可贵",
-   "pet": "傲明日香",
-   "pet_line": "笨蛋三圈"
-  },
-  "scores": [
-   {
-    "item": "all content cells",
-    "score": ">=4",
-    "replaced": "今走够量 and 噘嘴慢呼 (characters not in Japanese font) -> 步行达标, 走路慢呼; many first picks already shown within their windows -> replaced by unshown items"
-   }
-  ],
-  "checks": {
-   "40_lines_each_4_cjk": true,
-   "no_traditional": true,
-   "no_repeat_today_same_cell": true,
-   "no_ba_fillers": true,
-   "privacy": true,
-   "jp_py": true,
-   "title_test": true,
-   "information_test": true,
-   "note": "many banks exhausted within their windows (fengyue, guocui, recommend kinds): least-recently-shown or fresh items used; 10-health-core.md, poem-style-guide.md, humor-bank.md and the pet card not re-read this run; 游戏新闻 and 智能游戏 show their names"
   }
  }
 ]

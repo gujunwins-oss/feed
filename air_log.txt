@@ -98,3 +98,4 @@
 2027-01-01 20:23|air|us_aqi 48; clear, light breeze about 14 km/h, cooling toward 16 degrees (met.no fallback: Open-Meteo daily limit); pollen not read
 2027-01-01 21:23|air|us_aqi 47; clear night, breeze about 17-24 km/h, cooling toward 14 degrees (met.no fallback); pollen not read
 2027-01-02 00:23|air|midnight run: air shown only as tonight sky; cloud clearing, light breeze (met.no fallback); pollen not read
+2027-01-02 11:23|air|us_aqi 34; glare high, UV rising to about 9; pollen not read
