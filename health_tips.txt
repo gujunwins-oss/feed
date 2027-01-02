@@ -331,3 +331,4 @@
 2027-01-02|31|葡萄上市|food in season: early Australian table grapes in shops from late December (season turn)|season
 2027-01-02|31|鱼替红肉|fish in place of some red meat|10-health-core 强 (fish several times a week instead of some red meat); all strong items within 14 days, least recently shown (每周吃鱼 31 Dec) reworded
 2027-01-03|31|燕麦降脂|oats lower LDL cholesterol (midnight calm food fact)|10-health-core D1 燕麦粥 证据强 (oat beta-glucan lowers LDL); all strong items within 14 days, least recently shown oats (早吃燕麦) reworded
+2027-01-03|31|黑加仑熟|blackcurrants ripen in Victorian summer (Dec-Jan); season turn (all eating tricks within 14 days)|season

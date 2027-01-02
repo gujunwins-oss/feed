@@ -1,5 +1,48 @@
 [
  {
+  "time": "2027-01-03 05:23",
+  "day_type": "Sunday 3 Jan 2027, home day; first morning run, breakfast hour (not yet logged)",
+  "rules_file": "watch-face-rules.md (modified 2027-01-02 08:35Z) downloaded whole, 145 lines, ends with END OF RULES",
+  "health": {
+   "facets": "7 days vs 7 before: sleep score +12.4 percent, steps +85 percent, REM +24 percent, deep -9.9 percent, HRV -32 percent; 42 vs 42 before: CTL -10.6 percent, VO2 max -6.9 percent, steps -7.3 percent, deep +8.1 percent; only walks since 19 Dec; last night not yet in intervals.icu",
+   "finding": "cardio 楼梯快上/扶栏走下 (hills clashed with jp.py 冲坡回气, stairs as interval); strength 死虫收腹/扶台斜撑; account 睡分上涨/力量没碰; long42 心肺下降/步数下降; sleep last seven nights 连夜七时/深睡略少; stretch 趾蹲松足; breakfast 燕麦牛奶/香蕉核桃; 31 season 黑加仑熟"
+  },
+  "weather": {
+   "source": "Open-Meteo over daily limit; met.no; Open-Meteo air quality",
+   "cell2": "晨晴微凉"
+  },
+  "calendar": {
+   "line1": "no events today on either calendar; one unanswered co-author mail thread (work item 给全回信)"
+  },
+  "searches": [
+   {
+    "area": "very big news",
+    "query": "Iran news 3 January 2027",
+    "top_results": [
+     "Iran International archive pages"
+    ],
+    "used": null,
+    "rejected_because": "no new dated turn found"
+   }
+  ],
+  "channels": "听风 video (2027-01-02T07:40) due in morning window: 伊朗领袖/凶多吉少; 阿星, 疯猫 none due",
+  "corner": {
+   "corner8_cn": "辉光交耀 / 守柔曰强 (two singles: Daoist chant, Laozi; both morning singles within 7 days)",
+   "pet": "辣丽贝卡 (档案-01, 赛博朋克边缘行者; random from 63 not yet shown; previous 骄夏洛特 different work)",
+   "pet_line": "擦枪等饭"
+  },
+  "replaced": "天亮冲坡/慢走下坡 -> 楼梯快上/扶栏走下 (jp.py 冲坡回气); 靠墙深蹲 -> 扶台斜撑 (jp.py 深蹲省劲); 许愿池满 and 唐僧 ideas dropped (within window); 山裏慢走 corrected to 山里慢走 in big21b.txt and pair21b.txt",
+  "files_unread": "health logs had no lines for 3 Jan; sleep-routine, moments, poem-style-guide not read this run",
+  "checks": {
+   "40_lines_each_4_cjk": true,
+   "opencc_t2s_unchanged": true,
+   "jp_py": true,
+   "not_in_japanese_font": "none",
+   "no_repeat_vs_today": true,
+   "privacy": true
+  }
+ },
+ {
   "time": "2027-01-03 00:23",
   "day_type": "Sunday 3 Jan 2027, home day; MIDNIGHT RUN (section 9b)",
   "rules_file": "watch-face-rules.md (modified 2027-01-02 08:35Z) downloaded whole, 145 lines, ends with END OF RULES",
@@ -3344,94 +3387,6 @@
    "title_test": true,
    "information_test": true,
    "note": "千裏之行 corrected to 千里之行 by hand in pair21b"
-  }
- },
- {
-  "time": "2026-12-31 11:23 (Sydney)",
-  "day_type": "Thursday 31 Dec, New Year's Eve holiday; up, last night synced",
-  "rules_file": "watch-face-rules.md (modified 2026-12-30 09:27Z) downloaded whole, ends with END OF RULES",
-  "health": {
-   "facets": "computed in code: sleep 7.4 h last night; steps about ten thousand on each of the last three days, 7-day mean +52 percent on the week before; three walks yesterday about an hour in all; no strength session for 12 days; sleep respiration lowest in nine nights; deep sleep 7-day mean +18 percent; resting HR 7-day mean +3 percent (not shown)",
-   "finding": "三天近万, 上肢待练, 呼吸放缓, 昨走一时; trend 深睡变多"
-  },
-  "weather": {
-   "source": "Open-Meteo: drizzle now, overcast, wind gusts to 46 km/h, UV 8 from 14:00; air us_aqi 52",
-   "cell2": "细雨带伞"
-  },
-  "calendar": {
-   "personal": "nothing through 2 Jan",
-   "work": "nothing through 2 Jan; no new important mail since last run",
-   "line1": "calendar turn: 六曜 今日先负 (festival preview shown 09:23 and 10:23)"
-  },
-  "searches": [
-   {
-    "area": "news 6",
-    "query": "Victoria land tax rental property change announced December 2026",
-    "used": null,
-    "rejected_because": "nothing new within 14 days"
-   },
-   {
-    "area": "news 7",
-    "query": "childcare subsidy change 1 January 2027 Australia",
-    "used": null,
-    "rejected_because": "only January 2026 changes"
-   },
-   {
-    "area": "game news",
-    "query": "PC RPG news December 31 2026",
-    "used": null,
-    "rejected_because": "archive pages only"
-   },
-   {
-    "area": "retire place",
-    "query": "Kerikeri Stone Store citrus orchards",
-    "used": "凯里凯里/橘园石屋"
-   },
-   {
-    "area": "idiom synonym",
-    "query": "日居月诸 成语 意思",
-    "used": "露往霜来/日居月诸"
-   },
-   {
-    "area": "recommend",
-    "query": "2025 第62届金马奖 最佳剧情片",
-    "used": null,
-    "rejected_because": "all recent winners shown within 30 days; used 阳光普照 (2019) instead"
-   }
-  ],
-  "thoughts": {
-   "fresh": "poem 雨丝太细/伞都不信; 广告真相 全年最低/明天更低; 怪念头 零点烟花/天在拍照; 冷眼 明年再见/其实明天; 反向鸡汤 旧债迎新; 墨菲 擦窗必雨; serial ep 8 飘起细雨/银时收衣; sky 层云低垂/只飘毛雨 (new, checked)",
-   "library": "spell 天地自然/秽炁分散; dark story 财富自由/书卖三十; plot 塞翁失马/马发定位; parallel 笑要充值/喜剧破产; story 客服转接/转回我家"
-  },
-  "corner": {
-   "circle": [
-    "万事如意",
-    "笑口常开"
-   ],
-   "corner8": "趋吉避凶 / 万法归宗 (singles); grid pair 空山无人/水流花开",
-   "corner1": "雷和",
-   "idiom": "露往霜来",
-   "explanation": "日居月诸 (rarer synonym)",
-   "pet": "冷艳十八",
-   "pet_line": "红包拿来"
-  },
-  "scores": [
-   {
-    "item": "all face cells",
-    "score": ">=4",
-    "replaced": "手抛保安 (拋 not in Japanese font) -> 出击厨师; many first picks within repeat windows"
-   }
-  ],
-  "checks": {
-   "40_lines_each_4_cjk": true,
-   "no_traditional": true,
-   "no_repeat_today_same_cell": true,
-   "no_ba_fillers": true,
-   "privacy": true,
-   "jp_py": true,
-   "title_test": true,
-   "information_test": true,
-   "note": "interests file not found by its title this run; 凱裏凱裏 corrected to 凱里凱里 by hand in pair21 and big21b; 趨吉避兇 corrected to 趨吉避凶 in corner8"
   }
  }
 ]
