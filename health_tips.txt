@@ -327,3 +327,4 @@
 2027-01-02|31|黑莓正熟|blackberries ripen in Victorian summer|seasonal produce, southern summer
 2027-01-02|31|与人同吃|eating trick: share meals with others (dinner at a friend's tonight)|eating_trick_bank.txt
 2027-01-02|31|整果胜汁|whole fruit rather than fruit juice|10-health-core 强 (whole fruit, not juice); all strong food items within 14 days, least recently shown (水果整吃 30 Dec) reworded
+2027-01-02|31|菜条蘸酱|eating trick: vegetable sticks with a healthy dip as a snack (carrot and celery with hummus at lunch)|eating_trick_bank.txt (Heart Foundation: Eating well to protect your heart)

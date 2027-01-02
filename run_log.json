@@ -1,5 +1,67 @@
 [
  {
+  "time": "2027-01-02 19:23",
+  "day_type": "Saturday 2 Jan 2027, home day; up; dinner at a friend's home finished 18:52 (meal lines show names, food truth and drink shown)",
+  "rules_file": "watch-face-rules.md (modified 2027-01-02 02:09Z) downloaded whole, 1481 lines, ends with END OF RULES",
+  "health": {
+   "facets": "last 7 days: 10 walks, two over an hour (29 and 31 Dec), no strength, core, rope, cycling or logged cooldown since 19 Dec; newer vs older half of 63 days: sleep +2.8 percent, steps -23 percent, HRV -5.6 percent (HRV and 恢复 words already used today); last night 7.5 h, HRV 28",
+   "finding": "strength 俯卧超人/侧撑抬腿; cardio 原地跳绳/换脚轻跳; account 长走两回/拉伸没记; long42 睡眠微升/步数大降; sleep 洗漱提前/全身扫描; stretch 倒箭消肿; food trick 菜条蘸酱"
+  },
+  "weather": {
+   "source": "Open-Meteo over daily limit; met.no; Open-Meteo air quality; BOM Victoria warnings (none)",
+   "cell2": "晴天风大"
+  },
+  "calendar": {
+   "line1": "no events on either calendar; co-author revision thread got a new reply today (18:38) naming him for the methodological comments: 给全回信"
+  },
+  "searches": [
+   {
+    "area": "very big news",
+    "query": "Iran strikes latest January 2 2027",
+    "top_results": [
+     "archive and July 2026 pages"
+    ],
+    "used": null,
+    "rejected_because": "no new turn beyond 15:23"
+   }
+  ],
+  "channels": "听风 older evening video shown (智能奇点/谁在盗火); 阿星 and 疯猫 none due",
+  "thoughts": {
+   "fresh": "story 吸血鬼来/先验血型, parallel 重力减半/雨慢慢落, plot 东施不效/西施来学, poem 坡下田黄/灯影量路 (19:08 moment: fields below the slope, long lamp shadows), pet line 噩梦归我",
+   "library": "walk 林间小道/脚下松软 (hill turn), corner8 竹影扫阶/月穿潭底, beauty 奇迹之躯 (unused in 30 days, no 型 label)"
+  },
+  "corner": {
+   "circle": [
+    "恬淡虚无",
+    "清心寡欲"
+   ],
+   "corner8": "竹影扫阶 / 月穿潭底",
+   "corner1": "关月",
+   "pet": "迪亚波罗 (Diablo, 档案-01 card; not shown this round; previous 性感狐狸 from Wanted, different work)",
+   "pet_line": "噩梦归我"
+  },
+  "scores": [
+   {
+    "item": "face cells",
+    "score": ">=4",
+    "replaced": "雨往 and 门会 parallels, 曹冲 plot, 李子/玉米/油桃 seasonal items, 变异下降 and 九点 sleep cell all shown before -> replaced"
+   }
+  ],
+  "checks": {
+   "40_lines_each_4_cjk": true,
+   "no_traditional": true,
+   "no_repeat_vs_today": true,
+   "no_ba_fillers": true,
+   "privacy": true,
+   "jp_py": true,
+   "not_in_japanese_font": "none",
+   "kanji_fixes": "松軟->鬆軟, 足三裏->足三里",
+   "title_test": true,
+   "information_test": true,
+   "one_spirit": true
+  }
+ },
+ {
   "time": "2027-01-02 18:23",
   "day_type": "Saturday 2 Jan 2027, home day; up; dinner at a friend's home, logged 17:38 and 18:16",
   "rules_file": "watch-face-rules.md (modified 2027-01-02 02:09Z) downloaded whole, 1481 lines, ends with END OF RULES",
@@ -3492,94 +3554,6 @@
    "title_test": true,
    "information_test": true,
    "note": "年轻风向, 游戏新闻 and 智能游戏 show their names; jp kanji fixed by hand: 麦夸里港, 重力放假"
-  }
- },
- {
-  "time": "2026-12-31 07:23 (Sydney)",
-  "day_type": "Thursday 31 Dec, New Year's Eve holiday; before he is up (no log entry today, no sleep synced, no steps)",
-  "rules_file": "watch-face-rules.md (modified 2026-12-30 09:27Z) downloaded whole, ends with END OF RULES",
-  "health": {
-   "facets": "computed in code from intervals.icu: last night not synced; readiness 7-day mean about 89 vs 80 over 28 days; fatigue (ATL) eased from 5.1 to 4.4 after three easy walks; deep sleep 7-night mean +18% on the week before; REM +11%; fitness about 5.7",
-   "finding": "恢复正旺, 疲劳已退, 今可加量, 做梦变多; trend 深睡渐长 (deep sleep; sleep score and steps used earlier today)"
-  },
-  "weather": {
-   "source": "Open-Meteo daily limit; met.no read: cloudy, 13 to 17 degrees, wind 23-30 km/h, no rain; air clean (us_aqi about 50); BOM Victoria: marine wind only",
-   "cell2": "云厚风凉"
-  },
-  "calendar": {
-   "personal": "read: nothing through 2 Jan",
-   "work": "read: nothing through 2 Jan",
-   "line1": "work item turn: 卡约写稿 (Gmail, collaborator asks to finish a paper)"
-  },
-  "searches": [
-   {
-    "area": "news 1",
-    "query": "AI model release announcement December 30 2026",
-    "used": null,
-    "rejected_because": "no release confirmed within 3 days from a maker's page"
-   },
-   {
-    "area": "news 10",
-    "query": "Victoria NSW train strike outage New Year's Eve 2026",
-    "used": null,
-    "rejected_because": "only older Sydney strike stories"
-   },
-   {
-    "area": "idiom synonym",
-    "query": "蒸沙成饭 / 炊沙作饭 成语",
-    "used": "磨砖成镜/炊沙作饭 (zdic 磨砖成镜; hanbook 炊沙作饭 work fruitlessly)"
-   },
-   {
-    "area": "retire place",
-    "query": "Taiping Lake Gardens rain trees",
-    "used": "大马太平/湖边雨树"
-   },
-   {
-    "area": "sky",
-    "query": "why cumulus have flat bases",
-    "used": "云底齐平/到此成云"
-   },
-   {
-    "area": "recommend",
-    "query": "2025 金马奖 入围",
-    "used": null,
-    "rejected_because": "幸福之路 shown 18 Dec; 美国女孩 used"
-   }
-  ],
-  "thoughts": {
-   "fresh": "dark story 年会抽奖/老板中奖; plot 年兽下山/见房价跑; poem 窗帘鼓起/风想进来; 套话翻译 回头再聊/到此为止; 怪念头 太阳跨年/毫不知情; 冷眼 烟花十分/扫街一夜; 反向鸡汤 新年新坑; 墨菲 放假必病; serial ep 4 风推云走/悟空想骑",
-   "library": "spell 智慧明净/心神安宁 (净心神咒); story 阎王加班/小鬼罢工; parallel 梦要门票/黄牛蹲床; grid mantra pair 拂几微尘/洗砚宿墨 (小窗幽记)"
-  },
-  "corner": {
-   "circle": [
-    "旭日东升",
-    "吉星高照"
-   ],
-   "corner8": "好事成双 / 上御九天 (singles)",
-   "grid_mantra": "拂几微尘 / 洗砚宿墨 (pair)",
-   "corner1": "震素",
-   "idiom": "磨砖成镜",
-   "explanation": "炊沙作饭 (rarer synonym)",
-   "pet": "狩魔冥冥",
-   "pet_line": "鞭到你醒"
-  },
-  "scores": [
-   {
-    "item": "all face cells",
-    "score": ">=4",
-    "replaced": "隔壁房间, 幸福之路, 生息之地 and 南极料理人 shown within 30 days; 七宝奇谋, 猫捉老鼠, 影子传说 within 90 days; 梦绕枯野 skipped (death poem)"
-   }
-  ],
-  "checks": {
-   "40_lines_each_4_cjk": true,
-   "no_traditional": true,
-   "no_repeat_today_same_cell": true,
-   "no_ba_fillers": true,
-   "privacy": true,
-   "jp_py": true,
-   "title_test": true,
-   "information_test": true,
-   "note": "年轻风向, 游戏新闻 and 智能游戏 show their names"
   }
  }
 ]
