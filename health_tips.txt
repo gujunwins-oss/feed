@@ -322,3 +322,4 @@
 2027-01-02|31|多吃绿叶|eat more leafy green vegetables|10-health-core 强 (vegetables, leafy greens)
 2027-01-02|31|蔬果过半|half the plate vegetables and fruit|10-health-core 强 (vegetables and fruit); all other strong food items within 14 days
 2027-01-02|31|桃子正甜|Victorian peaches are in season in summer|seasonal produce, southern summer
+2027-01-02|31|零食藏远|keep snacks out of sight and reach, fruit in view|eating_trick_bank.txt (placement and visibility)
