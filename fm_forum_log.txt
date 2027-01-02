@@ -120,3 +120,4 @@
 2027-01-02|中场后插|classic tactic idea (a midfielder makes a late run from deep into the box); no dated FM post searched this run|classic
 2027-01-02|中锋回撤|classic tactic idea (the centre-forward drops deep to link play and pull a centre-back out); no dated FM post searched this run|classic
 2027-01-02|斜传身后|classic tactic idea (a diagonal ball played in behind the full-back); no dated FM post searched this run|classic
+2027-01-02|短角配合|classic tactic idea (a short corner routine to pull markers out before the cross); no dated FM post searched this run|classic

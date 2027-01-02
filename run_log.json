@@ -1,5 +1,66 @@
 [
  {
+  "time": "2027-01-02 17:23",
+  "day_type": "Saturday 2 Jan 2027, home day; up; family at the park, dinner at a friend's planned (moments 16:18)",
+  "rules_file": "watch-face-rules.md (modified 2027-01-02 02:09Z) downloaded whole, 1481 lines, ends with END OF RULES",
+  "health": {
+   "facets": "last 7 days: 10 walks on 5 days, no cycling, strength or core; 42 days: fitness (CTL) 6.5 vs 7.1 42 days ago (-9 percent), resting HR newer half vs older half -2.3 percent; last night 7.5 h sleep, HRV 28; dinner hour, not logged",
+   "finding": "strength 侧撑静停/扶台斜撑; cardio 傍晚快走/先顶风走 (wind about 25 km/h); account 走路十趟/骑车没碰; long42 体能下降/静息微降; sleep low hour 门外吹风/不补午觉; stretch 天鹅开髋; dinner 鸡肉去皮/番茄黄瓜 (roast chicken planned); food line 与人同吃 (trick)"
+  },
+  "weather": {
+   "source": "Open-Meteo forecast and air quality, BOM Victoria warnings (none)",
+   "cell2": "斜阳墨镜 (glare the only trigger)"
+  },
+  "calendar": {
+   "line1": "no events on either calendar; date turn after the work item at 16:23: 农历 冬月廿五"
+  },
+  "searches": [
+   {
+    "area": "very big news",
+    "query": "world news January 2 2027 breaking",
+    "top_results": [
+     "archive pages only"
+    ],
+    "used": null,
+    "rejected_because": "nothing new; Iran strikes already shown at 15:23"
+   }
+  ],
+  "channels": "听风 none due; 阿星 and 疯猫 unreadable",
+  "thoughts": {
+   "fresh": "story 死神迟到/路上堵车, parallel 拖鞋认主/自己回家, plot 猴不捞月/月照猴窝, poem 她先落地/飘带晚到 (trampoline photo), walk 海边逆风/嘴唇发咸, pet line 烤鸡我切",
+   "library": "corner8 飘风不终/骤雨不终 (new pair, windy day), beauty 腰细臀圆 (least recent)"
+  },
+  "corner": {
+   "circle": [
+    "笑口常开",
+    "心宽体健"
+   ],
+   "corner8": "飘风不终 / 骤雨不终",
+   "corner1": "龘福",
+   "pet": "屠夫巴里 (档案-03 card; not shown this round; previous 全知天网, different work)",
+   "pet_line": "烤鸡我切"
+  },
+  "scores": [
+   {
+    "item": "face cells",
+    "score": ">=4",
+    "replaced": "烤鸡我剁 and 盯人前锋 (剁, 盯 missing in Japanese font) -> 烤鸡我切, 封堵前锋; 影子有重 too close to 影子会饿 -> 拖鞋认主; 秋千 and 黄瓜 poem images within 7 days -> 她先落地/飘带晚到; 猫尾扭腰 within 3 days -> 天鹅开髋"
+   }
+  ],
+  "checks": {
+   "40_lines_each_4_cjk": true,
+   "no_traditional": true,
+   "no_repeat_vs_today": true,
+   "no_ba_fillers": true,
+   "privacy": true,
+   "jp_py": true,
+   "not_in_japanese_font": "none",
+   "title_test": true,
+   "information_test": true,
+   "one_spirit": true
+  }
+ },
+ {
   "time": "2027-01-02 16:23",
   "day_type": "Saturday 2 Jan 2027, home day; up; family still at the park, dinner at a friend's planned (moments 16:18)",
   "rules_file": "watch-face-rules.md (modified 2027-01-02 02:09Z) downloaded whole, 1481 lines, ends with END OF RULES",
@@ -3520,96 +3581,6 @@
    "title_test": true,
    "information_test": true,
    "note": "年轻风向, 游戏新闻 and 智能游戏 show their names"
-  }
- },
- {
-  "time": "2026-12-31 05:23 (Sydney)",
-  "day_type": "Thursday 31 Dec, holiday (New Year's Eve); before he is up (no log entry today, no sleep synced, no steps)",
-  "rules_file": "watch-face-rules.md (modified 2026-12-30 09:27Z) downloaded whole, ends with END OF RULES",
-  "health": {
-   "facets": "computed in code from intervals.icu: last night not yet synced; 7-night sleep mean about 7.1 h vs 7.1 the week before; steps 24-29 Dec mean about 8,000 vs about 5,400 the week before (+47%); fitness (CTL) about 5.7, down from about 6.6 mid-December; no strength or core session since 19 Dec; three easy walks yesterday, about an hour in all; fried chicken dinner yesterday",
-   "finding": "今练核心, 体能微降, 昨走三趟, 今日清淡; trend 步数大涨 (steps; sleep score was last run)"
-  },
-  "weather": {
-   "source": "Open-Meteo daily limit; met.no read: cloudy, about 13 degrees at dawn, wind about 20 km/h, little rain chance; air quality clean (us_aqi about 50); BOM Victoria: marine wind only",
-   "cell2": "晨凉加衣"
-  },
-  "calendar": {
-   "personal": "read: nothing through 1 Jan",
-   "work": "read: nothing through 1 Jan",
-   "line1": "work items in turn: 恩稿待读 (Gmail, collaborator draft)"
-  },
-  "searches": [
-   {
-    "area": "news 4",
-    "query": "superannuation changes 1 January 2027 Australia announced",
-    "used": null,
-    "rejected_because": "nothing new within 14 days"
-   },
-   {
-    "area": "news 6",
-    "query": "Victoria rental law changes land tax announced December 2026",
-    "used": null,
-    "rejected_because": "nothing new within 14 days"
-   },
-   {
-    "area": "idiom synonym",
-    "query": "庞眉皓发 成语 意思 黄发台背",
-    "used": "黄发台背/庞眉皓发"
-   },
-   {
-    "area": "recommend",
-    "query": "奥山大史 ぼくのお日さま 中文片名",
-    "used": null,
-    "rejected_because": "mainland title not confirmed; 东京奏鸣曲 used"
-   },
-   {
-    "area": "youth",
-    "query": "2026 word of the year",
-    "used": null,
-    "rejected_because": "all already in bank"
-   },
-   {
-    "area": "game news",
-    "query": "RPG PC news December 30 2026",
-    "used": null,
-    "rejected_because": "nothing within 3 days not shown"
-   }
-  ],
-  "thoughts": {
-   "fresh": "poem 海鸥把天/衔走一角; 魔鬼辞典 跨年派对/集体熬夜; 怪念头 年末日历/只剩封底; 冷眼 元旦健身/二月空场; 反向鸡汤 新年旧我; 墨菲 假期必雨; story 跨年倒数/数到负一; plot 孔融让梨/梨有虫眼; parallel 每月跨年/烟花缺货; serial ep 2 鸟先起床/五郎饿了",
-   "library": "spell 洞慧交彻/五炁腾腾 (金光神咒); dark story 婚礼很贵/离更贵些; sky old line 日影反照/室始洞然 (项脊轩志); grid mantra pair 手抚长松/仰视白云 (小窗幽记)"
-  },
-  "corner": {
-   "circle": [
-    "紫气东来",
-    "百无禁忌"
-   ],
-   "corner8": "吉祥如意 / 龙腾虎跃 (singles)",
-   "grid_mantra": "手抚长松 / 仰视白云 (pair)",
-   "corner1": "喝吉",
-   "idiom": "黄发台背",
-   "explanation": "庞眉皓发 (rarer synonym)",
-   "pet": "狂傲吉尔",
-   "pet_line": "准你赖床"
-  },
-  "scores": [
-   {
-    "item": "all face cells",
-    "score": ">=4",
-    "replaced": "田间碉楼 -> 稻田塔楼 and 叼走一角 -> 衔走一角 (characters missing from the Japanese font); 年终总结, 新年特惠, 海风翻书, 看看腊尽 shown recently; jp.py hand fixes: 黄髪台背, 龐眉皓髪"
-   }
-  ],
-  "checks": {
-   "40_lines_each_4_cjk": true,
-   "no_traditional": true,
-   "no_repeat_today_same_cell": true,
-   "no_ba_fillers": true,
-   "privacy": true,
-   "jp_py": true,
-   "title_test": true,
-   "information_test": true,
-   "note": "年轻风向, 游戏新闻 and 智能游戏 show their names; interests file, 10-health-core.md, poem-style-guide.md, humor-bank.md not re-read this run"
   }
  }
 ]
