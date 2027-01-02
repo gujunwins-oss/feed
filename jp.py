@@ -215,7 +215,8 @@ def auto_cells():
     # FM shares one square since 2 Jan 2027: odd position (37), tactic (38), inbox (39), players online (40) by turns, right of the friend; the absurd pairs are off the face
     if odd: pick("idiom_pair_bank.txt","角成语","auto_log.txt")
     L[38]=pick("fm_inbox_bank.txt","收件箱","auto_log.txt"); L[39]=online() or "放假记忆"   # players of FM27 right now
-    L[8],L[18]=pick("see_laugh_bank.txt","看见笑话","auto_log.txt").split("|")   # bottom box 4
+    kind=("爸爸笑话 冷眼 娃 街头 爸爸笑话 翻译 怪念头 冷眼 墨菲 娃 黑色幽默".split())[k%11]   # the kinds of jokes by turns
+    L[8],L[18]=pick("see_laugh_bank.txt","看见笑话","auto_log.txt",two("see_laugh_bank.txt",kind)).split("|")   # bottom box 4
     open("grid21b.txt","w",encoding="utf-8").write("\n".join(L)+"\n")
 def main():
     auto_cells()
