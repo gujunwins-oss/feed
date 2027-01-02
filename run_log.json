@@ -1,5 +1,68 @@
 [
  {
+  "time": "2027-01-02 16:23",
+  "day_type": "Saturday 2 Jan 2027, home day; up; family still at the park, dinner at a friend's planned (moments 16:18)",
+  "rules_file": "watch-face-rules.md (modified 2027-01-02 02:09Z) downloaded whole, 1481 lines, ends with END OF RULES",
+  "health": {
+   "facets": "7 days vs 7 before: steps +72 percent, sleep length +10 percent, sleep score +16 percent, HRV -27 percent; walks on 5 of the last 7 days, no strength or core since 19 Dec; 42 days vs 42 before: sleep score +3.1 percent, blood oxygen +0.7 percent (other measures already shown today); afternoon snack hour, none logged",
+   "finding": "strength 扶椅深蹲/死虫慢伸; cardio 推车快走/树荫那侧 (at the park with the pram); account 五天走路/核心没碰; long42 睡分微升/血氧持平; sleep low hour 咖啡免了/九点前睡; stretch 垂身松背; snack 一捧樱桃/几粒杏仁; food line 黑莓正熟 (seasonal turn)"
+  },
+  "weather": {
+   "source": "Open-Meteo forecast and air quality, BOM Victoria warnings (none)",
+   "cell2": "强光墨镜 (glare turn; UV under 8 now)"
+  },
+  "calendar": {
+   "line1": "no events on either calendar; co-author revision thread still unreplied within 48 h, work item after the date run: 卡盼回音"
+  },
+  "searches": [
+   {
+    "area": "very big news",
+    "query": "Iran strikes latest January 2 2027",
+    "top_results": [
+     "Dawn: War returns to Iran with Israel, US strikes",
+     "NBC: War with Iran",
+     "ABC7: US strikes Iran and Tehran fires back"
+    ],
+    "used": null,
+    "rejected_because": "no new turn beyond the item shown at 15:23"
+   }
+  ],
+  "channels": "听风 none due; 阿星 and 疯猫 unreadable",
+  "thoughts": {
+   "fresh": "story 外星人到/先填表格, parallel 风会上色/床单全花, plot 寒号不垒/喜鹊分窝, poem 遮篷放低/梦不晒黑 (pram sunshade at the park), pet line 晒光充电",
+   "library": "walk 雨后山路/满鼻松香 (hill turn), corner8 白云深处/茅庵草舍, beauty 狐媚眼神 (least recent)"
+  },
+  "corner": {
+   "circle": [
+    "平安喜乐",
+    "天高云淡"
+   ],
+   "corner8": "白云深处 / 茅庵草舍",
+   "corner1": "霆暖",
+   "pet": "全知天网 (Skynet, 档案-05 card; not shown this round; previous 危险色欲, different work)",
+   "pet_line": "晒光充电"
+  },
+  "scores": [
+   {
+    "item": "face cells",
+    "score": ">=4",
+    "replaced": "拔苗/小猫/哪吒/和尚/狐狸/红帽 plots used recently -> 寒号不垒; 香蕉侧伸 shown often -> 垂身松背; 树影 and 奶嘴 poem images within 7 days -> 遮篷放低; 豆角/蜜瓜 seasonal used -> 黑莓正熟"
+   }
+  ],
+  "checks": {
+   "40_lines_each_4_cjk": true,
+   "no_traditional": true,
+   "no_repeat_vs_today": true,
+   "no_ba_fillers": true,
+   "privacy": true,
+   "jp_py": true,
+   "not_in_japanese_font": "none",
+   "title_test": true,
+   "information_test": true,
+   "one_spirit": true
+  }
+ },
+ {
   "time": "2027-01-02 15:23",
   "day_type": "Saturday 2 Jan 2027, home day; up; at a park meeting a friend with the older child (life log 14:59-15:22)",
   "rules_file": "watch-face-rules.md (modified 2027-01-02 02:09Z) downloaded whole, 1481 lines, ends with END OF RULES",
@@ -3547,81 +3610,6 @@
    "title_test": true,
    "information_test": true,
    "note": "年轻风向, 游戏新闻 and 智能游戏 show their names; interests file, 10-health-core.md, poem-style-guide.md, humor-bank.md not re-read this run"
-  }
- },
- {
-  "time": "2026-12-31 00:23 (Sydney)",
-  "day_type": "Thursday 31 Dec, holiday; MIDNIGHT RUN (first one)",
-  "rules_file": "watch-face-rules.md (modified 2026-12-30 09:27Z) downloaded whole, ends with END OF RULES",
-  "health": {
-   "facets": "computed in code from intervals.icu: last 7 nights avg about 7.1 h, no debt; resting HR 58 on the last full day, below the 28-day mean; steps high on 28 and 29 Dec; readiness 89 vs 80 usual; sleep score 7-day mean up about 16% on the week before; deep sleep share up 18%",
-   "finding": "七夜睡足, 静息回落, 步数连高, 恢复满格; trend 睡质渐好 (sleep score)"
-  },
-  "weather": {
-   "source": "Open-Meteo daily limit; met.no read: cloudy, about 13 degrees, light wind, no rain",
-   "cell2": "云厚无雨"
-  },
-  "calendar": {
-   "line1": "midnight rule: new date in another calendar, 师走卅一 (Japanese old month name); calendars and Gmail not read this run (no work or appointments at night)"
-  },
-  "searches": [
-   {
-    "area": "night fact",
-    "query": "wombats nocturnal cube-shaped poo fact",
-    "used": "袋熊夜出/便便方形 (CSIRO)"
-   },
-   {
-    "area": "line 7/17 night sight",
-    "query": "Abbey Caves Whangarei glow worms",
-    "used": "旺阿雷港/洞里萤光"
-   },
-   {
-    "area": "idiom synonym",
-    "query": "落月屋梁 暮云春树",
-    "used": "落月屋梁/暮云春树"
-   },
-   {
-    "area": "sleep facts",
-    "query": "deep sleep first half of night REM; light suppresses melatonin",
-    "used": "深睡在前, 梦在后半, 喂奶暗灯"
-   },
-   {
-    "area": "recommend",
-    "query": "2025 戛纳 获奖 中文片名",
-    "used": "接近终点"
-   }
-  ],
-  "moon": "PyEphem: moonrise 00:45 AEDT, 52% lit (last quarter 16:59 AEDT); cloud cover high, so 9/19 = 半月东升/零点三刻 and the poem 云把月亮/藏进口袋",
-  "corner": {
-   "circle": [
-    "清静无为",
-    "高枕无忧"
-   ],
-   "corner8": "长烟一空 / 皓月千里 (moon pair)",
-   "grid_mantra": "天长地久 / 到彼岸去 (singles)",
-   "corner1": "无月",
-   "idiom": "落月屋梁",
-   "explanation": "暮云春树 (rarer synonym)",
-   "pet": "腹黑维斯",
-   "pet_line": "我替你醒"
-  },
-  "scores": [
-   {
-    "item": "all face cells",
-    "score": ">=4",
-    "replaced": "睡美人醒, 影子值班, 凿壁 plot, 嫦娥 plot, 白日之下, 枯叶 (inside windows); jp.py hand fixes: 皓月千里, 醒来放假, 満格才圓, 脚趾放鬆, 鬆開眉頭"
-   }
-  ],
-  "checks": {
-   "40_lines_each_4_cjk": true,
-   "no_traditional": true,
-   "no_repeat_vs_last_run": true,
-   "no_ba_fillers": true,
-   "privacy": true,
-   "jp_py": true,
-   "title_test": true,
-   "information_test": true,
-   "note": "midnight rule: news, work, money, AI, football, game news and youth cells written as their names; interests file, 10-health-core.md, poem-style-guide.md, humor-bank.md, festivals.md not re-read this run; beauty, fengyue, guocui pools exhausted within their windows, least recent used"
   }
  }
 ]
