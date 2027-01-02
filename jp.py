@@ -35,9 +35,9 @@ LONG=[(t(33),t(34)),(b(31),b(32))]   # the last 42 days; only when the run wrote
 BIG_T=[NEWS,MEAL,(b(7),b(17)),(b(4),b(5)),
  (t(21),t(24)),(t(11),t(12)),(t(22),b(1)),(b(2),b(3)),
  (b(10),b(20)),(t(15),t(13)),LONG,(t(14),t(37))]
-# lower: walking and sea, poem, a friend to contact, FM | idiom; stories at 5 6 9 10; luck at 7 8 11 12 (money, beauty, body, friends).
+# lower: walking and sea, poem, a friend to contact | FM, seen | laughed at; stories at 5 6 9 10; luck at 7 8 11 12 (money, beauty, body, friends).
 # The four luck boxes share one order per turn: even = his life, then luck arrives; odd = luck arrives, then he enjoys it.
-BIG_B=[(t(7),t(17)),(t(28),t(38)),(b(11),b(12)),([b(37),b(38),b(39)],t(30)),
+BIG_B=[(t(7),t(17)),(t(28),t(38)),(b(11),[b(37),b(38),b(39),b(40)]),(b(9),b(19)),
  (t(26),t(36)),(t(10),t(20)),(b(26),b(36)),[(b(15),b(14)),(b(14),b(13))],
  (t(8),t(18)),(t(29),t(39)),(b(8),b(18)),(b(28),b(29))]
 def turn():
@@ -141,6 +141,10 @@ def pushy():
     for f,ns in (("grid21.txt",(6,16,8,18,39)),("grid21b.txt",(5,6,16,8,18,10,20))):
         L=open(f,encoding="utf-8").read().split(); bad+=[f"{f} line {n}: {L[n-1]} (gain or loss)" for n in ns if re.search("没丢|依旧|照旧|照样|保住|还剩|抢到|更[快多好空强]|第一名",L[n-1])]
     return bad
+def online():
+    import urllib.request, json, fm_online
+    try: return fm_online.four(json.load(urllib.request.urlopen(f"https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid={fm_online.APP}",timeout=15))["response"]["player_count"])
+    except Exception: return None
 def auto_cells():
     # lines 27 and 33 of grid21.txt: the item shown longest ago; one per turn however often this script runs
     import random
@@ -208,8 +212,10 @@ def auto_cells():
         fit=[r for w,m in (("坡","缩唇慢呼"),("绳","鼻吸嘴呼"),("床","落地呼气"),("蹲","起身呼气"),("俯卧撑","推起呼气"),("平板","浅呼不憋"),("死虫","伸腿呼气")) if w in move for r in R if r.startswith(m) and r not in late]
         R=fit[:1] or R
     L[6],L[16]=pick("breath_bank.txt","呼吸","auto_log.txt",R).split("|")
-    # FM shares one square since 2 Jan 2027: odd position (37), tactic (38), inbox (39) by turns; the absurd pairs are off the face
-    L[38]=pick("fm_inbox_bank.txt","收件箱","auto_log.txt"); L[39]="放假记忆"
+    # FM shares one square since 2 Jan 2027: odd position (37), tactic (38), inbox (39), players online (40) by turns, right of the friend; the absurd pairs are off the face
+    if odd: pick("idiom_pair_bank.txt","角成语","auto_log.txt")
+    L[38]=pick("fm_inbox_bank.txt","收件箱","auto_log.txt"); L[39]=online() or "放假记忆"   # players of FM27 right now
+    L[8],L[18]=pick("see_laugh_bank.txt","看见笑话","auto_log.txt").split("|")   # bottom box 4
     open("grid21b.txt","w",encoding="utf-8").write("\n".join(L)+"\n")
 def main():
     auto_cells()
@@ -232,6 +238,10 @@ def main():
         assert len(c)==24
         write(dst,[G[f][n-1] for f,n in c])
     L=open("corner8_cn.txt",encoding="utf-8").read().split(); assert len(L)==2
+    # his decision, 2 Jan 2027: on odd turns the corner shows two fine idioms instead of the couplet or spell
+    if turn()%2:
+        q=[l.rstrip("\n").split("|",3) for l in open("auto_log.txt",encoding="utf-8") if "|角成语|" in l]
+        L=next((x[3] for x in reversed(q) if x[1]==str(turn())),"|".join(L)).split("|")
     write("corner8.txt",L)
     print("NOT IN JAPANESE FONT:",lost or "none")
 if __name__=="__main__": main()
