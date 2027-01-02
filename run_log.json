@@ -1,5 +1,48 @@
 [
  {
+  "time": "2027-01-02 20:23",
+  "day_type": "Saturday 2 Jan 2027, home day; up; evening snack logged 20:20 (not a meal hour: names on 32|35, season turn on 31)",
+  "rules_file": "watch-face-rules.md (rebuilt, modified 2027-01-02 08:35Z) downloaded whole, 145 lines, ends with END OF RULES",
+  "health": {
+   "facets": "last 7 days vs 7 before: steps +79 percent (daily mean just over ten thousand), REM +24 percent, deep -16.5 percent; 42 vs 42 before: deep sleep +9.5 percent, VO2 max -6.8 percent; only walks since 19 Dec",
+   "finding": "strength 真空收腹/臀桥踏步; cardio 对空出拳/肘别打直 (indoor, after dark); account 日均过万/做梦变多; long42 深睡上升/心肺下降; sleep 热水泡脚/九点熄灯; stretch 抱膝摇背; food 葡萄上市 (season)"
+  },
+  "weather": {
+   "source": "Open-Meteo over daily limit; met.no; Open-Meteo air quality; BOM feed not reachable",
+   "cell2": "晴夜渐凉"
+  },
+  "calendar": {
+   "line1": "no events on either calendar; no new work mail; date turn: 柬一廿四 (柬埔寨 not yet shown today)"
+  },
+  "searches": [
+   {
+    "area": "very big news",
+    "query": "breaking news 2 January 2027",
+    "top_results": [
+     "CNN live: new US-Israeli attacks on Iran (1 Jan)"
+    ],
+    "used": null,
+    "rejected_because": "no new turn beyond 15:23"
+   }
+  ],
+  "channels": "听风 both evening videos already shown; 阿星, 疯猫 none due",
+  "corner": {
+   "corner8_cn": "人闲桂落 / 清静无为 (two singles)",
+   "corner8_shown": "jp.py idiom turn: 抱朴守拙 / 含章可贞",
+   "pet": "孙德胜胜 (档案-04; first random draw 耶稣基督 skipped as a religious figure; previous 迪亚波罗 different work)",
+   "pet_line": "胖子蹭瓜"
+  },
+  "replaced": "偷猎中卫 (偷 not in Japanese font) -> 拦截翻译; 客厅踏步/手臂大摆 clashed with jp.py 跟歌踏步 -> 对空出拳/肘别打直",
+  "checks": {
+   "40_lines_each_4_cjk": true,
+   "opencc_t2s_unchanged": true,
+   "jp_py": true,
+   "not_in_japanese_font": "none",
+   "no_repeat_vs_today": true,
+   "privacy": true
+  }
+ },
+ {
   "time": "2027-01-02 19:23",
   "day_type": "Saturday 2 Jan 2027, home day; up; dinner at a friend's home finished 18:52 (meal lines show names, food truth and drink shown)",
   "rules_file": "watch-face-rules.md (modified 2027-01-02 02:09Z) downloaded whole, 1481 lines, ends with END OF RULES",
@@ -3466,94 +3509,6 @@
    "title_test": true,
    "information_test": true,
    "note": "年轻风向, 游戏新闻, 智能游戏 show names; 鍾 fixed to 鐘 by hand in 钟表不知"
-  }
- },
- {
-  "time": "2026-12-31 08:23 (Sydney)",
-  "day_type": "Thursday 31 Dec, New Year's Eve holiday; up by the 8:23 rule (last night not yet synced)",
-  "rules_file": "watch-face-rules.md (modified 2026-12-30 09:27Z) downloaded whole, ends with END OF RULES",
-  "health": {
-   "facets": "computed in code: 7-day vs previous 7 days sleep score +16%, steps +47%, resting HR 62 vs 64 over 28 days, walks on 28, 29 and 30 Dec (about an hour each day); last night not synced",
-   "finding": "睡得更香, 断崖冲坡 (cool day, readiness high), 静息偏低, 连走三天; trend 步数回升"
-  },
-  "weather": {
-   "source": "Open-Meteo daily limit; met.no: cloudy 14-17, wind 23-30 km/h, no rain; air clean",
-   "cell2": "风凉带衫"
-  },
-  "calendar": {
-   "personal": "nothing through 2 Jan",
-   "work": "nothing through 2 Jan",
-   "line1": "work item turn: 期刊大修 (co-authors discussing a major revision)"
-  },
-  "searches": [
-   {
-    "area": "news 3",
-    "query": "ARC NHMRC new funding rule announced December 2026",
-    "used": null,
-    "rejected_because": "nothing new within 14 days"
-   },
-   {
-    "area": "news 2",
-    "query": "university redundancies academics announced late December 2026",
-    "used": null,
-    "rejected_because": "pre-Christmas wave older than 14 days"
-   },
-   {
-    "area": "idiom synonym",
-    "query": "牛角挂书 韦编三绝",
-    "used": "韦编三绝/牛角挂书 (zdic 韦编三绝; 5000yan 牛角挂书, both diligent study)"
-   },
-   {
-    "area": "retire place",
-    "query": "Koala Hospital Port Macquarie visitors",
-    "used": "麦夸里港/考拉医院"
-   },
-   {
-    "area": "recommend",
-    "query": "2025 金马奖 / 柏林 / 戛纳 winners",
-    "used": "我的阳光 (ぼくのお日さま, 2024 Cannes Un Certain Regard)",
-    "rejected_because": "大濛, 地母, 日挂中天 shown within 30 days"
-   },
-   {
-    "area": "game news",
-    "query": "CRPG news December 30 2026",
-    "used": null,
-    "rejected_because": "nothing dated within 3 days"
-   }
-  ],
-  "thoughts": {
-   "fresh": "poem 海换灰衣/风来抚平; 套话翻译 明年再说/永远不说; 怪念头 今年最后/一顿早饭; 冷眼 倒数十秒/全城最齐; 反向鸡汤 年年有欠; 墨菲 跨年必堵; plot 浦岛回乡/房已拆迁; serial ep 5 风没停过/艾斯叫好",
-   "library": "dark story 消防演习/真着火了; story 考古挖到/自己工牌; parallel 重力放假/鞋先飞走; sky 水光潋滟/山色空蒙 (苏轼); grid mantra singles 日日好日 + 元亨利贞; AI tip 任务很大/拆成几步"
-  },
-  "corner": {
-   "circle": [
-    "一元复始",
-    "岁岁平安"
-   ],
-   "corner8": "风来疏竹 / 雁度寒潭 (pair)",
-   "corner1": "令乐",
-   "idiom": "韦编三绝",
-   "explanation": "牛角挂书 (rarer synonym)",
-   "pet": "天道佩恩",
-   "pet_line": "推走旧年"
-  },
-  "scores": [
-   {
-    "item": "all face cells",
-    "score": ">=4",
-    "replaced": "大濛, 日挂中天, 终末旅行, 海兽之子, 宇宙兄弟, 赤色要塞, 迷宫组曲 shown within their windows"
-   }
-  ],
-  "checks": {
-   "40_lines_each_4_cjk": true,
-   "no_traditional": true,
-   "no_repeat_today_same_cell": true,
-   "no_ba_fillers": true,
-   "privacy": true,
-   "jp_py": true,
-   "title_test": true,
-   "information_test": true,
-   "note": "年轻风向, 游戏新闻 and 智能游戏 show their names; jp kanji fixed by hand: 麦夸里港, 重力放假"
   }
  }
 ]
