@@ -29,12 +29,17 @@ NEWS=[(t(3),t(4)),(t(1),t(2))]
 MEAL=[(t(32),t(35)),(t(31),t(27))]   # the meal of this hour, else a truth about food beside a drink
 # 1 Jan 2027, 19:50 (his decision): today, eating, breath, massage and points, strength, heart and lungs, one minute, stretch and balance,
 # true account, sleep, friends (two kinds by turns), body vision
+# 2 Jan 2027 (his decision, replaces the order above): today, eating, breath, points | heart and lungs, strength, stretch, neuromotor |
+# one-minute moves, last 7 days, last 42 days, sleep
+LONG=[(t(33),t(34)),(b(31),b(32))]   # the last 42 days; only when the run wrote no data there: a playful way to train (similar_bank.txt)
 BIG_T=[NEWS,MEAL,(b(7),b(17)),(b(4),b(5)),
- (t(11),t(12)),(t(21),t(24)),(b(10),b(20)),(t(22),b(1)),
- (t(15),t(13)),(t(14),t(37)),[(b(11),b(12)),(b(28),b(29))],(b(8),b(18))]
-BIG_B=[(t(7),t(17)),(t(9),t(30)),(t(26),t(36)),(t(28),t(38)),
- (t(10),t(20)),(b(39),b(40)),(b(6),b(16)),(t(29),t(39)),
- (b(15),b(14)),(b(26),b(36)),(t(8),t(18)),(b(37),b(38))]
+ (t(21),t(24)),(t(11),t(12)),(t(22),b(1)),(b(2),b(3)),
+ (b(10),b(20)),(t(15),t(13)),LONG,(t(14),t(37))]
+# lower: walking and sea, poem, a friend to contact, FM | idiom; stories at 5 6 9 10; luck at 7 8 11 12 (money, beauty, body, friends).
+# The four luck boxes share one order per turn: even = his life, then luck arrives; odd = luck arrives, then he enjoys it.
+BIG_B=[(t(7),t(17)),(t(28),t(38)),(b(11),b(12)),([b(37),b(38),b(39)],t(30)),
+ (t(26),t(36)),(t(10),t(20)),(b(26),b(36)),[(b(15),b(14)),(b(14),b(13))],
+ (t(8),t(18)),(t(29),t(39)),(b(8),b(18)),(b(28),b(29))]
 def turn():
     n=datetime.now(ZoneInfo("Australia/Sydney"))
     # 18 turns a day: 0-16 for the 05:00-21:00 runs, 17 for the midnight run (his request, 30 Dec 2026)
@@ -59,7 +64,7 @@ def fill(boxes_list,k,G):
     for boxes in boxes_list:
         out=[]
         for x in boxes:
-            if x is NEWS or x is MEAL: x=x[0] if not any(empty(c) for c in x[0]) else x[1]
+            if x is NEWS or x is MEAL or x is LONG: x=x[0] if not any(empty(c) for c in x[0]) else x[1]
             if isinstance(x,list):
                 # AI news and tech: shown as a pair only when both are real; one alone stands beside an AI tip; none: left out
                 x=[(p if not (empty(p[0]) or empty(p[1])) else ((b(33) if not empty(b(33)) else b(34)),b(31))) if p==(b(33),b(34)) else p for p in x]
@@ -141,7 +146,6 @@ def auto_cells():
     import random
     L=open("grid21.txt",encoding="utf-8").read().split()
     k=turn()
-    L[32]="红灯夜话"   # off the face since 1 Jan 2027
     for n,bank,log in ((27,"drink_bank.txt","drink_log.txt"),):
         rows=[l.rstrip("\n").split("|") for l in open(bank,encoding="utf-8") if l.strip() and l[0]!="#"]
         seen=[l.rstrip("\n").split("|") for l in open(log,encoding="utf-8")] if os.path.exists(log) else []
@@ -182,14 +186,18 @@ def auto_cells():
         x=random.choice([r for r in rows if r not in last] or sorted(rows,key=lambda r:last.get(r,-1))[:max(1,len(rows)//4)])
         open(log,"a",encoding="utf-8").write(f"{datetime.now(ZoneInfo('Australia/Melbourne')):%Y-%m-%d %H:%M}|{k}|{tag}|{x}\n")
         return x
-    L[25],L[35]=pick("money_life_bank.txt","钱生钱","auto_log.txt").split("|")
+    odd=k%2==1   # the order of the four luck boxes
+    L[25],L[35]=pick(*(("luck_money_bank.txt","财来了") if odd else ("money_life_bank.txt","钱生钱")),"auto_log.txt").split("|")
+    L[12]=pick("approach_bank.txt","搭讪","auto_log.txt")   # right half of bottom box 8 on odd turns
+    L[1],L[2]=pick("neuro_bank.txt","身法","auto_log.txt").split("|")   # top box 8
     L[9]=pick("minute_bank.txt","一分左","auto_log.txt"); L[19]=pick("minute_bank.txt","一分右","auto_log.txt")
     two=lambda f,w=None:["|".join(l.strip().split("|")[:2]) for l in open(f,encoding="utf-8") if l.strip() and l[0]!="#" and (w is None or l.strip().split("|")[2] in w)]
     L[3],L[4]=pick("massage_bank.txt","按摩","auto_log.txt",two("massage_bank.txt")).split("|")   # top box 4
+    L[30],L[31]=pick("similar_bank.txt","玩着练","auto_log.txt",["|".join(l.strip().split("|")[1:3]) for l in open("similar_bank.txt",encoding="utf-8") if l.strip() and l[0]!="#"]).split("|")   # stand-in for top box 11
     h=datetime.now(ZoneInfo("Australia/Melbourne")).hour
-    L[0]=pick("balance_bank.txt" if 5<=h<19 else "bed_stretch_bank.txt","平衡" if 5<=h<19 else "床上","auto_log.txt")   # right half of top box 8
-    L[7],L[17]=pick("body_vision_bank.txt","肌肉","auto_log.txt").split("|")
-    L[27],L[28]=pick("friend_life_bank.txt","好朋友","auto_log.txt").split("|")   # bottom box 6 since 1 Jan 2027, 15:34
+    L[0]=pick("stretch_day_bank.txt" if 5<=h<19 else "bed_stretch_bank.txt","拉伸" if 5<=h<19 else "床上","auto_log.txt")   # right half of top box 7
+    L[7],L[17]=pick(*(("luck_body_bank.txt","身强了") if odd else ("body_vision_bank.txt","肌肉")),"auto_log.txt").split("|")
+    L[27],L[28]=pick(*(("luck_friend_bank.txt","友来了") if odd else ("friend_life_bank.txt","好朋友")),"auto_log.txt").split("|")   # bottom box 6 since 1 Jan 2027, 15:34
     L[11]=pick("chat_spot_bank.txt","闲聊","auto_log.txt")   # right half of top box 9
     L[14]=pick("encounter_bank.txt","相遇","auto_log.txt")   # his life on the left, the beauty of line 14 on the right
     # top box 3: method | what it is good for; the one that suits this run's training first, unless shown in the last runs; otherwise by the hour
@@ -200,17 +208,8 @@ def auto_cells():
         fit=[r for w,m in (("坡","缩唇慢呼"),("绳","鼻吸嘴呼"),("床","落地呼气"),("蹲","起身呼气"),("俯卧撑","推起呼气"),("平板","浅呼不憋"),("死虫","伸腿呼气")) if w in move for r in R if r.startswith(m) and r not in late]
         R=fit[:1] or R
     L[6],L[16]=pick("breath_bank.txt","呼吸","auto_log.txt",R).split("|")
-    # bottom box 6: a line the task wrote from his own day stays; names or an older item give way to the bank
-    cur=L[38]+"|"+L[39]; old=[l.rstrip("\n").split("|",3) for l in open("auto_log.txt",encoding="utf-8")]
-    if "游戏新闻" in cur or "放假记忆" in cur or any(x[3]==cur and x[1]!=str(k) for x in old if len(x)>3): 
-        # true absurd events of the last 45 days, each once; one turn in four; otherwise the absurd side of ordinary life
-        from datetime import timedelta
-        today=datetime.now(ZoneInfo("Australia/Melbourne")).date(); shown={x[3] for x in old if len(x)>3 and x[1]!=str(k)}
-        ev=[l.split("|") for l in open("absurd_news_bank.txt",encoding="utf-8") if l.strip() and l[0]!="#"]
-        ev=["|".join(x[:2]) for x in ev if x[2]>=str(today-timedelta(days=45)) and "|".join(x[:2]) not in shown]
-        L[38],L[39]=pick("life_absurd_bank.txt","荒谬","auto_log.txt",ev if ev and k%4==0 else None).split("|")
-    elif not any(x[1]==str(k) and x[3]==cur for x in old if len(x)>3): open("auto_log.txt","a",encoding="utf-8").write(f"{datetime.now(ZoneInfo('Australia/Melbourne')):%Y-%m-%d %H:%M}|{k}|荒谬|{cur}\n")   # memories and odd thoughts off the face since 1 Jan 2027, 15:30
-    if k%2: L[36]=pick("fm_inbox_bank.txt","收件箱","auto_log.txt")
+    # FM shares one square since 2 Jan 2027: odd position (37), tactic (38), inbox (39) by turns; the absurd pairs are off the face
+    L[38]=pick("fm_inbox_bank.txt","收件箱","auto_log.txt"); L[39]="放假记忆"
     open("grid21b.txt","w",encoding="utf-8").write("\n".join(L)+"\n")
 def main():
     auto_cells()
