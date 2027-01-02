@@ -95,3 +95,4 @@
 2027-01-02 11:23|刺眼墨镜|Open-Meteo: mostly clear, about 20 degrees, UV 8 to 9 from noon, direct sun over 800 W/m2 with cloud under 40 percent now (glare turn), light wind; air us_aqi about 34; BOM Victoria warnings feed: none
 2027-01-02 13:23|暴晒撑伞|Open-Meteo: partly cloudy 20-21 degrees, UV about 9 now and 9.25 at 14:00 (UV turn after the glare turn), gusts to about 40 km/h later, no rain; air us_aqi about 33; BOM Victoria warnings feed not read this run
 2027-01-02 14:23|晃眼墨镜|Open-Meteo: clear, about 19-20 degrees, direct sun about 900 W/m2 with cloud under 10 percent from 15:00 (glare turn after UV turn), UV about 9, gusts to about 43 km/h, no rain; air us_aqi about 33
+2027-01-02 15:23|日烈戴帽|Open-Meteo (first call over daily limit, retry worked): clear, about 19-20 degrees, UV 8.85 now (UV turn after glare turn), direct sun about 900 W/m2, gusts to about 43 km/h, no rain; met.no agrees clear; air us_aqi about 33; BOM Victoria warnings: none
