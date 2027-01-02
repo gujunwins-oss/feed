@@ -126,3 +126,4 @@
 2027-01-02|边中结合|classic tactic idea (mix wing play with central combinations); no dated FM post searched this run|classic
 2027-01-02|争抢二点|classic tactic idea (win the second ball after long passes and clearances); no dated FM post searched this run|classic
 2027-01-03|压缩空间|classic tactic idea (keep the team compact, short distances between the lines); no dated FM post searched this run|classic
+2027-01-03|边卫留守|classic tactic idea (one full-back stays back to make a back three in possession while the other pushes on); no dated FM post searched this run|classic

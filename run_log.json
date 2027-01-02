@@ -1,5 +1,51 @@
 [
  {
+  "time": "2027-01-03 06:23",
+  "day_type": "Sunday 3 Jan 2027, home day; morning run, breakfast hour (not yet logged)",
+  "rules_file": "watch-face-rules.md (modified 2027-01-02 08:35Z) downloaded whole, 145 lines, ends with END OF RULES",
+  "health": {
+   "facets": "7 days vs 7 before: REM +24 percent, sleep score +16 percent, steps +79 percent, deep -16.5 percent, HRV -27 percent; only walks, no hills in 14 days; 42 vs 42 before: deep +9.5 percent, HRV -9.9 percent, CTL -10.6 percent, VO2 max -6.8 percent; last night not yet in intervals.icu, no night under about seven hours in the last seven",
+   "finding": "cardio 快上台阶/一级一步 (stairs as interval, same type as 05:23); strength 肘撑平板/墙上推撑 (core and push, same types, new moves); account 梦睡变长/爬坡没碰; long42 深睡上升/变异下降; sleep 没有短夜/睡分回升; stretch 蜻蜓开腿; breakfast 酸奶李子/全麦吐司; 31 truth 大麦降脂"
+  },
+  "weather": {
+   "source": "Open-Meteo forecast over daily limit; met.no; Open-Meteo air quality",
+   "cell2": "天蓝风轻"
+  },
+  "calendar": {
+   "line1": "no events today on either calendar; the one work item (co-author mail) already shown at 05:23; date turn 亚六十七 (亚美尼亚, not yet shown in this round)"
+  },
+  "searches": [
+   {
+    "area": "very big news",
+    "query": "Iran Khamenei news January 3 2027",
+    "top_results": [
+     "US News: Trump says Iranian supreme leader Khamenei is dead",
+     "Al Jazeera: Trump claims Mojtaba Khamenei killed in strikes",
+     "Iran International: bunker targeted"
+    ],
+    "used": null,
+    "rejected_because": "only one reliable source readable (US News and CNN refuse automated reading); Iran has not confirmed the death"
+   }
+  ],
+  "channels": "听风 morning video already shown at 05:23; 阿星, 疯猫 none due",
+  "corner": {
+   "corner8_cn": "日出连山 / 月圆当户 (pair after two singles; dawn, waning moon in the morning sky)",
+   "corner8_shown": "jp.py idiom turn: 风樯阵马 / 云垂海立",
+   "pet": "雪莉诺姆 (档案-02, 超时空要塞F; random from 62 not yet shown; previous 辣丽贝卡 different work)",
+   "pet_line": "朝阳打光"
+  },
+  "replaced": "天气预报 story idea (within 10 days) -> 门禁升级/老板卡住; 人能光合 parallel idea (within 30 days) -> 打嗝浮起/饭后贴顶; face beauty words all within 30 days -> new 眼尾勾人",
+  "files_unread": "health logs, moments.md and sleep-routine.md unchanged since the 05:23 run (no lines for 3 Jan), not read again",
+  "checks": {
+   "40_lines_each_4_cjk": true,
+   "opencc_t2s_unchanged": true,
+   "jp_py": true,
+   "not_in_japanese_font": "none",
+   "no_repeat_vs_today": true,
+   "privacy": true
+  }
+ },
+ {
   "time": "2027-01-03 05:23",
   "day_type": "Sunday 3 Jan 2027, home day; first morning run, breakfast hour (not yet logged)",
   "rules_file": "watch-face-rules.md (modified 2027-01-02 08:35Z) downloaded whole, 145 lines, ends with END OF RULES",
@@ -3305,88 +3351,6 @@
    "title_test": true,
    "information_test": true,
    "note": "零点鍾響 corrected to 零点鐘響 by hand in pair21 and big21"
-  }
- },
- {
-  "time": "2026-12-31 12:23 (Sydney)",
-  "day_type": "Thursday 31 Dec, New Year's Eve holiday; up (08:36)",
-  "rules_file": "watch-face-rules.md (modified 2026-12-31 01:16Z) downloaded whole, ends with END OF RULES",
-  "health": {
-   "facets": "computed in code: sleep 7.4 h last night (28-day mean 7.2); 7-day sleep +6%, REM +21%, sleep score +15% on the week before; steps 7-day +52%; walks of last 7 days reached 120 bpm for about 1 minute in all; resting HR yesterday below its 28-day mean; fatigue below fitness",
-   "finding": "散步偏轻, 推车快走, 静息仍低, 体力有余; trend 做梦渐多 (sleep +6% was shown earlier today)"
-  },
-  "weather": {
-   "source": "Open-Meteo: drizzle now (code 51), overcast, gusts to 50 km/h, clearing 14:00 with UV 8; air us_aqi 53",
-   "cell2": "毛雨带伞"
-  },
-  "calendar": {
-   "personal": "nothing through 2 Jan",
-   "work": "nothing through 2 Jan; no new important mail since 11:23",
-   "line1": "calendar turn: 犹太 21 Tevet 5787 (convertdate) -> 犹太廿一"
-  },
-  "searches": [
-   {
-    "area": "news 10",
-    "query": "Victoria train power outage flights cancelled 31 December 2026",
-    "used": null,
-    "rejected_because": "nothing within 3 days"
-   },
-   {
-    "area": "news 5",
-    "query": "Reserve Bank of Australia cash rate decision December 2026",
-    "used": null,
-    "rejected_because": "last decision 8 Dec, already older than the window"
-   },
-   {
-    "area": "idiom synonym",
-    "query": "眠云卧石 成语 意思 枕石漱流",
-    "used": "眠云卧石/枕石漱流 (zdic checked)"
-   },
-   {
-    "area": "retire place",
-    "query": "Cascais Boca do Inferno cliff chasm",
-    "used": "卡斯凯什/地狱之口"
-   },
-   {
-    "area": "recommend",
-    "query": "《我仍在此》 沃尔特·塞勒斯 2024",
-    "used": null,
-    "rejected_because": "shown 22 Dec, within 30 days; used 驯鹿宝贝 instead"
-   }
-  ],
-  "thoughts": {
-   "fresh": "poem 风把雨丝/梳向大海; 套话 抓紧推进/没人在推; 冷眼 包邮商品/运费在价; 反向鸡汤 苦尽甘贷; 墨菲 排哪哪慢; plot 三个和尚/叫了外卖; parallel 噪音收费/楼上破产; serial ep 9 蜡笔画毯/鲍勃递刷",
-   "library": "dark story 墓地涨价/死也观望; 怪念头 钥匙串里/一把不明; story 树洞回话/别再说了; sky old line 两个黄鹂/一行白鹭"
-  },
-  "corner": {
-   "circle": [
-    "心想事成",
-    "吉祥如意"
-   ],
-   "corner8": "寒来暑往 / 秋收冬藏 (pair); grid singles 千里之行 / 与神同明",
-   "corner1": "勇悦",
-   "idiom": "眠云卧石",
-   "explanation": "枕石漱流 (rarer synonym)",
-   "pet": "阿希莉帕",
-   "pet_line": "雨天好猎"
-  },
-  "scores": [
-   {
-    "item": "all face cells",
-    "score": ">=4",
-    "replaced": "睡眠渐长 (shown today) -> 做梦渐多; 偷猎门将 (偷 not in Japanese font) -> 抢点门将; many first picks inside repeat windows"
-   }
-  ],
-  "checks": {
-   "40_lines_each_4_cjk": true,
-   "no_traditional": true,
-   "no_repeat_today_same_cell": true,
-   "no_ba_fillers": true,
-   "privacy": true,
-   "jp_py": true,
-   "title_test": true,
-   "information_test": true,
-   "note": "千裏之行 corrected to 千里之行 by hand in pair21b"
   }
  }
 ]
