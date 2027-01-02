@@ -124,3 +124,4 @@
 2027-01-02|转移边路|classic tactic idea (switch play quickly to the far flank to find space); no dated FM post searched this run|classic
 2027-01-02|肋部插入|classic tactic idea (midfielders make runs into the half-spaces between full-back and centre-back); no dated FM post searched this run|classic
 2027-01-02|边中结合|classic tactic idea (mix wing play with central combinations); no dated FM post searched this run|classic
+2027-01-02|争抢二点|classic tactic idea (win the second ball after long passes and clearances); no dated FM post searched this run|classic

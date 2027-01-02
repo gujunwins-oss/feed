@@ -329,3 +329,4 @@
 2027-01-02|31|整果胜汁|whole fruit rather than fruit juice|10-health-core 强 (whole fruit, not juice); all strong food items within 14 days, least recently shown (水果整吃 30 Dec) reworded
 2027-01-02|31|菜条蘸酱|eating trick: vegetable sticks with a healthy dip as a snack (carrot and celery with hummus at lunch)|eating_trick_bank.txt (Heart Foundation: Eating well to protect your heart)
 2027-01-02|31|葡萄上市|food in season: early Australian table grapes in shops from late December (season turn)|season
+2027-01-02|31|鱼替红肉|fish in place of some red meat|10-health-core 强 (fish several times a week instead of some red meat); all strong items within 14 days, least recently shown (每周吃鱼 31 Dec) reworded

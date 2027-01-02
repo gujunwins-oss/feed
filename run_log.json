@@ -1,5 +1,48 @@
 [
  {
+  "time": "2027-01-02 21:23",
+  "day_type": "Saturday 2 Jan 2027, home day; up; last evening run, after the evening snack (not a meal hour: names on 32|35, food truth on 31); from 19:00 in-bed stretch, from 18:00 bedtime sleep box",
+  "rules_file": "watch-face-rules.md (modified 2027-01-02 08:35Z) downloaded whole, 145 lines, ends with END OF RULES",
+  "health": {
+   "facets": "last 7 days vs 7 before: steps +72 percent, resting HR +3.8 percent, HRV -12.6 percent, sleep score +10.8 percent; 42 vs 42 before: HRV -8.8 percent, sleep score +3.0 percent; only walks since 19 Dec, none logged today yet",
+   "finding": "strength 仰卧滑腿/侧卧蚌式 (lying, bedtime); cardio 明晨冲坡/上快下缓 (hills least done, VO2 max falling; morning, not dark); account 步数猛增/静息略高; long42 变异下降/睡分微升; sleep 窗帘拉严/盖条薄被; stretch 香蕉侧伸; food truth 鱼替红肉"
+  },
+  "weather": {
+   "source": "Open-Meteo over daily limit; met.no; Open-Meteo air quality; BOM feed not reachable",
+   "cell2": "风缓星明"
+  },
+  "calendar": {
+   "line1": "no events left today on either calendar; co-author thread already shown many times today; date turn: 玛七羽蛇 (Maya, not yet shown today)"
+  },
+  "searches": [
+   {
+    "area": "very big news",
+    "query": "breaking news 2 January 2027",
+    "top_results": [
+     "archive and 2026 pages only"
+    ],
+    "used": null,
+    "rejected_because": "no new turn beyond 15:23"
+   }
+  ],
+  "channels": "听风 both evening videos already shown; 阿星, 疯猫 none due",
+  "corner": {
+   "corner8_cn": "花间明月 / 松下凉风 (pair, moon turn after 18:00)",
+   "pet": "海老原刚 (档案-04, 寓言杀手; previous 孙德胜胜 different work)",
+   "pet_line": "凶脸敷膜"
+  },
+  "replaced": "床上臀桥 (clashed with jp.py 臀桥踏步) -> 侧卧蚌式; 足三裏按 corrected to 足三里按 in big21.txt and pair21b.txt",
+  "files_unread": "none",
+  "checks": {
+   "40_lines_each_4_cjk": true,
+   "opencc_t2s_unchanged": true,
+   "jp_py": true,
+   "not_in_japanese_font": "none",
+   "no_repeat_vs_today": true,
+   "privacy": true
+  }
+ },
+ {
   "time": "2027-01-02 20:23",
   "day_type": "Saturday 2 Jan 2027, home day; up; evening snack logged 20:20 (not a meal hour: names on 32|35, season turn on 31)",
   "rules_file": "watch-face-rules.md (rebuilt, modified 2027-01-02 08:35Z) downloaded whole, 145 lines, ends with END OF RULES",
@@ -3427,88 +3470,6 @@
    "title_test": true,
    "information_test": true,
    "note": "年轻风向, 游戏新闻, 智能游戏 show names; 阿裏巴巴 corrected to 阿里巴巴 by hand in pair21 and big21"
-  }
- },
- {
-  "time": "2026-12-31 09:23 (Sydney)",
-  "day_type": "Thursday 31 Dec, New Year's Eve holiday; up (logs 08:36), last night synced",
-  "rules_file": "watch-face-rules.md (modified 2026-12-30 09:27Z) downloaded whole, ends with END OF RULES",
-  "health": {
-   "facets": "computed in code: last night about 7.4 h, sleep score 73, deep share about 8 percent (low side of his usual), HRV 7-day mean up strongly vs previous week, steps 7-day mean +52 percent, readiness 88; walks daily, no strength or core session since 19 Dec; in bed early per routine log",
-   "finding": "早睡达标, 睡足七时, 该练力量, 深睡略少; trend 恢复渐强 (HRV)"
-  },
-  "weather": {
-   "source": "Open-Meteo daily limit; met.no overcast, wind 23-28 km/h, no rain; air us_aqi ~51",
-   "cell2": "云遮凉爽"
-  },
-  "calendar": {
-   "personal": "nothing through 2 Jan",
-   "work": "nothing through 2 Jan",
-   "line1": "work items already shown today; festival preview 明日元旦 (festivals.md 元旦 row)"
-  },
-  "searches": [
-   {
-    "area": "news 9",
-    "query": "Food Standards Australia recall December 2026",
-    "used": null,
-    "rejected_because": "newest recalls 19-23 Dec, coffee and biscuits, nothing for a family"
-   },
-   {
-    "area": "news 8",
-    "query": "Medicare bulk billing change 1 January 2027",
-    "used": null,
-    "rejected_because": "no new rule within 14 days"
-   },
-   {
-    "area": "game news",
-    "query": "CRPG RPG PC game news December 30 2026",
-    "used": null,
-    "rejected_because": "only January 2026 Tainted Grail article; nothing within 3 days"
-   },
-   {
-    "area": "retire place",
-    "query": "蒙自 过桥米线 发源地",
-    "used": "云南蒙自/过桥米线"
-   },
-   {
-    "area": "idiom synonym",
-    "query": "戛戛独造 翻空出奇",
-    "used": "翻空出奇/戛戛独造 (both: original, breaking with predecessors)"
-   }
-  ],
-  "thoughts": {
-   "fresh": "poem 云过红瓦/走得很慢; dark story 长寿秘诀/作者已故; plot 刘备三顾/孔明搬家; parallel 新年迟到/旧年加班; 广告真相 限量发售/仓库堆满; 怪念头 年末这天/钟表不知; 冷眼 烟花一刻/清扫通宵; 反向鸡汤 辞旧迎债; 墨菲 带伞就晴; serial ep 6 燕麦吃光/蒂法补货",
-   "library": "spell 青龙白虎/队仗纷纭 (净身神咒); story 渔夫收网/网里有门; haiku 下田的人/云来遮阳; grid couplet 爆竹声中/春风送暖"
-  },
-  "corner": {
-   "circle": [
-    "五福临门",
-    "家和事兴"
-   ],
-   "corner8": "生龙活虎 + 乾坤借法 (singles)",
-   "corner1": "起暖",
-   "idiom": "翻空出奇",
-   "explanation": "戛戛独造 (rarer synonym)",
-   "pet": "极端赤犬",
-   "pet_line": "熔岩取暖"
-  },
-  "scores": [
-   {
-    "item": "all face cells",
-    "score": ">=4",
-    "replaced": "情感价值, 平家物语, 倒钩队医, 门将出球, 所罗门之钥, 番茄炖鱼 (within windows); 睡够七时, 云踩红瓦 (not in Japanese font)"
-   }
-  ],
-  "checks": {
-   "40_lines_each_4_cjk": true,
-   "no_traditional": true,
-   "no_repeat_today_same_cell": true,
-   "no_ba_fillers": true,
-   "privacy": true,
-   "jp_py": true,
-   "title_test": true,
-   "information_test": true,
-   "note": "年轻风向, 游戏新闻, 智能游戏 show names; 鍾 fixed to 鐘 by hand in 钟表不知"
   }
  }
 ]
