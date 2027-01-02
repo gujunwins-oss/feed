@@ -129,3 +129,4 @@
 2027-01-02 15:23|very big news 美以炸核/伊射导弹 (ABC, Breaking Defense; Smartraveller notice 04:22Z); channel_feed.py: 听风, 阿星 NONE DUE, 疯猫 unreadable
 2027-01-02 16:23|no new turn of the Iran strikes found in one search (shown 15:23, not repeated); channel_feed.py: 听风 NONE DUE, 阿星 and 疯猫 unreadable
 2027-01-02 17:23|no very big news with a new turn in one search (Iran strikes shown 15:23); channel_feed.py: 听风 NONE DUE, 阿星 and 疯猫 unreadable
+2027-01-02 18:23|channel_feed.py: 听风 due (2 videos published 13:22 and 14:36 Melbourne, evening window): showed the newer 美袭伊朗/意在斩首; the 13:22 one waits for the next run; 阿星 and 疯猫 unreadable; very big news: no new turn beyond 15:23 in one search

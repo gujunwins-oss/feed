@@ -326,3 +326,4 @@
 2027-01-02|31|少吃加工|eat less processed food, more whole foods|10-health-core 强 (unprocessed whole foods); all strong food items within 14 days, least recently shown (原样食物 30 Dec) reworded for clarity
 2027-01-02|31|黑莓正熟|blackberries ripen in Victorian summer|seasonal produce, southern summer
 2027-01-02|31|与人同吃|eating trick: share meals with others (dinner at a friend's tonight)|eating_trick_bank.txt
+2027-01-02|31|整果胜汁|whole fruit rather than fruit juice|10-health-core 强 (whole fruit, not juice); all strong food items within 14 days, least recently shown (水果整吃 30 Dec) reworded

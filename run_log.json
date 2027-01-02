@@ -1,5 +1,76 @@
 [
  {
+  "time": "2027-01-02 18:23",
+  "day_type": "Saturday 2 Jan 2027, home day; up; dinner at a friend's home, logged 17:38 and 18:16",
+  "rules_file": "watch-face-rules.md (modified 2027-01-02 02:09Z) downloaded whole, 1481 lines, ends with END OF RULES",
+  "health": {
+   "facets": "last 7 days: 10 walks (3 yesterday), no rope, cycling, strength or core since 19 Dec; 42 days vs 42 before: respiration +2.9 percent, readiness -1.3 percent (measures not yet used today); last night 7.5 h, HRV 28; dinner logged so food box shows a food truth",
+   "finding": "strength 平板抬腿/分腿慢蹲; cardio 楼梯上下/扶栏慢下; account 昨走三回/瑜伽没碰; long42 呼吸微升/恢复持平; sleep from 18:00 调暗灯光/手机放远; stretch 鹿式转髋; food truth 整果胜汁"
+  },
+  "weather": {
+   "source": "Open-Meteo over daily limit; met.no fallback; Open-Meteo air quality; BOM Victoria warnings (none)",
+   "cell2": "晚凉加衣 (clear, breezy, cooling evening)"
+  },
+  "calendar": {
+   "line1": "no events on either calendar; co-author revision thread already shown many times today, date turn: 柏柏尔 柏腊二十"
+  },
+  "searches": [
+   {
+    "area": "very big news",
+    "query": "world news 2 January 2027",
+    "top_results": [
+     "archive pages only"
+    ],
+    "used": null,
+    "rejected_because": "no new turn; Iran strikes shown 15:23"
+   },
+   {
+    "area": "walk fact",
+    "query": "Rome nasoni public drinking fountains",
+    "top_results": [
+     "Turismo Roma: The Nasoni, the fountains of Rome",
+     "Wikipedia: Nasone"
+    ],
+    "used": "罗马街头/喷泉解渴",
+    "rejected_because": null
+   }
+  ],
+  "channels": "听风 two videos due this evening: newer shown (美袭伊朗/意在斩首), older next run; 阿星 and 疯猫 unreadable",
+  "thoughts": {
+   "fresh": "story 机器人哭/原来漏油, parallel 年龄倒长/爷爷换牙, plot 夸父不追/太阳来陪, poem 碗碟轻碰/斜阳添菜 (dinner at a friend's), pet line 弯道慢开",
+   "library": "walk 罗马街头/喷泉解渴 (city turn), corner8 千江有水/万里无云 (new pair, clear sky), beauty 丰盈饱满 (least recent)"
+  },
+  "corner": {
+   "circle": [
+    "心无挂碍",
+    "致虚守静"
+   ],
+   "corner8": "千江有水 / 万里无云",
+   "corner1": "真默",
+   "pet": "性感狐狸 (Fox, Wanted; 档案-03 card; not shown this round; previous 屠夫巴里 from The Boys, different work)",
+   "pet_line": "弯道慢开"
+  },
+  "scores": [
+   {
+    "item": "face cells",
+    "score": ">=4",
+    "replaced": "晚风 image within 7 days -> 碗碟轻碰/斜阳添菜; 刘备/灰姑/闹钟/猫 used recently -> 夸父不追, 机器人哭, 年龄倒长; 夕阳 twice on the face -> 太阳来陪; 潮平两岸 shown before -> 千江有水; 肘撑平板, 草地拳撑, 跳绳没碰, 空手跳绳 shown earlier today -> 平板抬腿, 分腿慢蹲, 瑜伽没碰, 楼梯上下/扶栏慢下"
+   }
+  ],
+  "checks": {
+   "40_lines_each_4_cjk": true,
+   "no_traditional": true,
+   "no_repeat_vs_today": true,
+   "no_ba_fillers": true,
+   "privacy": true,
+   "jp_py": true,
+   "not_in_japanese_font": "none",
+   "title_test": true,
+   "information_test": true,
+   "one_spirit": true
+  }
+ },
+ {
   "time": "2027-01-02 17:23",
   "day_type": "Saturday 2 Jan 2027, home day; up; family at the park, dinner at a friend's planned (moments 16:18)",
   "rules_file": "watch-face-rules.md (modified 2027-01-02 02:09Z) downloaded whole, 1481 lines, ends with END OF RULES",
@@ -3497,78 +3568,6 @@
     "item": "all face cells",
     "score": ">=4",
     "replaced": "隔壁房间, 幸福之路, 生息之地 and 南极料理人 shown within 30 days; 七宝奇谋, 猫捉老鼠, 影子传说 within 90 days; 梦绕枯野 skipped (death poem)"
-   }
-  ],
-  "checks": {
-   "40_lines_each_4_cjk": true,
-   "no_traditional": true,
-   "no_repeat_today_same_cell": true,
-   "no_ba_fillers": true,
-   "privacy": true,
-   "jp_py": true,
-   "title_test": true,
-   "information_test": true,
-   "note": "年轻风向, 游戏新闻 and 智能游戏 show their names"
-  }
- },
- {
-  "time": "2026-12-31 06:23 (Sydney)",
-  "day_type": "Thursday 31 Dec, holiday (New Year's Eve); before he is up (no log entry today, no sleep synced, no steps)",
-  "rules_file": "watch-face-rules.md (modified 2026-12-30 09:27Z) downloaded whole, ends with END OF RULES",
-  "health": {
-   "facets": "computed in code from intervals.icu: last night not synced; 7-night sleep mean about 7.1 h, steady; sleep score 7-day mean 73 vs 63 the week before (+16%); steps last 6 days about 8,000 vs 5,400; HRV back near its usual level; fitness about 5.7, slowly slipping; no strength or core session since 19 Dec; yesterday three easy walks, about an hour",
-   "finding": "觉足可练, 核心久停, 散步成习, 体能待补; trend 睡眠渐优 (sleep score; steps was last run)"
-  },
-  "weather": {
-   "source": "Open-Meteo daily limit; met.no read: cloudy dawn about 13 degrees, wind about 23 km/h, no rain; air clean (us_aqi about 50); BOM Victoria: marine wind only",
-   "cell2": "阴凉添衣"
-  },
-  "calendar": {
-   "personal": "read: nothing through 2 Jan",
-   "work": "read: nothing through 2 Jan",
-   "line1": "date turn after the 05:23 work item: 农历 冬月廿三 (computed with lunardate)"
-  },
-  "searches": [
-   {
-    "area": "news 5",
-    "query": "Reserve Bank of Australia cash rate decision December 2026",
-    "used": null,
-    "rejected_because": "last decision 8 Dec, older than a day"
-   },
-   {
-    "area": "news 7",
-    "query": "child care subsidy changes 1 January 2027 announced",
-    "used": null,
-    "rejected_because": "nothing new within 14 days"
-   },
-   {
-    "area": "idiom synonym",
-    "query": "冰壶秋月 成语 意思 光风霁月 近义词",
-    "used": "光风霁月/冰壶秋月"
-   }
-  ],
-  "thoughts": {
-   "fresh": "poem 风翻云页/海写新行; 广告真相 新年新我/年卡续费; 怪念头 日历换新/钉子还旧; 冷眼 全球跨年/时区排队; 反向鸡汤 愿望续杯; 墨菲 零点必卡; serial ep 3 天亮得慢/银古点烟",
-   "library": "AI tip 合同难懂/要它划险; dark story 悼词很美/认错了人; plot 皇后问镜/镜子下线; sky cloud old line 云霞出海/梅柳渡江; parallel 有星期八/专门发呆; story 镜子眨眼/我没有眨"
-  },
-  "corner": {
-   "circle": [
-    "东方既白",
-    "三阳开泰"
-   ],
-   "corner8": "海日生残 / 江春入旧 (pair)",
-   "grid_mantra": "万象更新 / 逍遥自在 (singles)",
-   "corner1": "敕祥",
-   "idiom": "光风霁月",
-   "explanation": "冰壶秋月 (rarer synonym)",
-   "pet": "飒爽春丽",
-   "pet_line": "百腿迎新"
-  },
-  "scores": [
-   {
-    "item": "all face cells",
-    "score": ">=4",
-    "replaced": "觉够可练 -> 觉足可练 (够 missing from the Japanese font); 噘嘴慢呼 skipped for the same reason"
    }
   ],
   "checks": {
