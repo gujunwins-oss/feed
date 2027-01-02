@@ -82,7 +82,7 @@ def fill(boxes_list,k,G):
                 if n: f[i]=n; used.add(n)
     return faces
 # source character -> form to show, whatever the converter says
-FIX={'钟':'鐘','炁':'気','撑':'撑','背':'背','绑':'縛',"吃":"吃","咽":"咽","须":"須","周":"周","僵":"僵","卜":"卜","娱":"娯","闲":"閑","朵":"朶","溉":"漑"}
+FIX={"抛":"抛",'钟':'鐘','炁':'気','撑':'撑','背':'背','绑':'縛',"吃":"吃","咽":"咽","须":"須","周":"周","僵":"僵","卜":"卜","娱":"娯","闲":"閑","朵":"朶","溉":"漑"}
 def ok(c):
     try: c.encode("euc_jis_2004"); return True
     except UnicodeEncodeError: return False
